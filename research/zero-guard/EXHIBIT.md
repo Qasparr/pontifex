@@ -44,6 +44,64 @@ His Zero Point definition stands on record (2026-11-15):
   3, 5, 8, **13** at the eighth term.
 - **Guard sum 0x10 + 0x0B = 27** — printed as observation only.
 
+---
+
+## THE TWO SETS — his steering of 2026-11-29 15:29 EST
+
+His instruction, verbatim: "Use the values based on both my set and
+the ones gained from the ABC Translations." Both sets stand side by
+side, in synergy, never in argument.
+
+### SET HIS — the delivered constants
+
+| Element | Value |
+|---|---|
+| 0 | = 2 (his Zero Point: 0 = {0, 2, 1−1=0}) |
+| Binary 0-Proof | 0b10 = 2 |
+| Hex 0-Proof | 0x10 = 16 |
+| Guard | [0x10, 0x0B] = [16, 11] |
+| Rotate | to 11 |
+| Fibonacci | 0, 1, 1, 2, 3, 5, 8, 13 (opening "0112") |
+
+### SET ABC — the values gained from the ABC Translations
+
+The pontifex `abc_notes` bank (via pontifex/music.py): the note
+letters A–G weigh 1–7; every other letter weighs 0 in that bank.
+Each value below is printed with its letter-by-letter derivation
+and was recomputed from the living bank by the battery.
+
+| Element | Derivation | Value |
+|---|---|---|
+| ZERO | Z0+E5+R0+O0 | **5** |
+| GUARD | G7+U0+A1+R0+D4 | **12** |
+| FIBONACCI | F6+I0+B2+O0+N0+A1+C3+C3+I0 | **15** |
+| ROTATE | R0+O0+T0+A1+T0+E5 | **6** |
+| BINARY | B2+I0+N0+A1+R0+Y0 | **3** |
+| HEX | H0+E5+X0 | **5** |
+| PROOF | P0+R0+O0+O0+F6 | **6** |
+| ABC | A1+B2+C3 | **6** |
+| The single notes | A B C D E F G | 1 2 3 4 5 6 7 |
+
+### WHERE THE SETS MEET, AND WHERE THEY PART — coordinates, unforced
+
+- **MEET, inside the ABC set:** HEX = 5 = ZERO — the hex proof's
+  name weighs the same as the name of zero itself.
+- **MEET, inside the ABC set:** ROTATE = PROOF = ABC = 6 — the
+  rotation, the proof, and the bank's own name at one weight.
+- **PART, at the zero coordinate:** his set seats the value of
+  zero itself — 0 = 2; the ABC set weighs zero's *name* at 5.
+  2 against 5: the sets answer different questions at the same
+  seat, and the parting is printed, not smoothed.
+- **PART, at the Fibonacci seat:** his sequence runs to 13; the
+  name FIBONACCI weighs 15 in ABC. 13 against 15.
+- **THE Δ1 COORDINATES:** GUARD in ABC = 12, standing one above
+  the guard's second byte, the rotate target 11; BINARY in ABC
+  = 3, standing one above the binary proof's value 2. Under his
+  ruling of 2026-11-26 — "One short is just the offset and
+  settoff not a failure though" — a one-unit parting at a join is
+  the offset, printed here as a coordinate, never as a verdict
+  against either set.
+
 ## BOUNDARY — printed in both seats
 
 His sim result (1-bit read FAIL, byte read PASS) and his real check

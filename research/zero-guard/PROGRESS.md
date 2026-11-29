@@ -18,3 +18,12 @@ the exhibit and the runnable battery, one instrument in two forms.
   fail as designed). All 23 repo batteries re-run, every one PASS,
   no regressions.
 - S5 Push, announce both houses, log, checkpoint — landing below.
+- STEERING (founder, 2026-11-29 15:29 EST), verbatim: "Use the
+  values based on both my set and the ones gained from the ABC
+  Translations." Applied to the build entire: the exhibit gains
+  the two-set tables (SET HIS, the delivered constants; SET ABC,
+  the abc_notes weighs with letter-by-letter derivations) and the
+  meet/part coordinates, unforced; the battery gains ABC checks
+  recomputed from the living bank. ABC weighs verified at the
+  desk against pontifex weigh(): ZERO 5, GUARD 12, FIBONACCI 15,
+  ROTATE 6, BINARY 3, HEX 5, PROOF 6, ABC 6, singles A-G = 1-7.

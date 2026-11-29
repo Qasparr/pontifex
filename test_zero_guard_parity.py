@@ -54,9 +54,26 @@
 #   (2026-11-15): 0 = {0, 2, 1-1=0} — "Zero equals Two, and Both 1
 #   and None." The battery weighs the test's arithmetic; it does
 #   not vote on the doctrine.
+#
+# DOCTRINE — THE TWO SETS (his steering, 2026-11-29 15:29 EST):
+#   "Use the values based on both my set and the ones gained from
+#   the ABC Translations." SET HIS is the delivered constants
+#   above. SET ABC is the abc_notes bank (pontifex/music.py): the
+#   note letters A-G weigh 1-7, every other letter 0 in that bank.
+#   The ABC checks below recompute each named element from the
+#   living bank by weigh() AND by an independent hand derivation
+#   from the note table, so the bank is checked against the law,
+#   never against itself. Where the two sets meet or part, the
+#   coordinate is printed; no agreement is forced.
 # ===========================================================================
 
 import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))  # the pontifex package
+
+from pontifex.engine import weigh
 
 RESULTS = []
 
@@ -187,6 +204,53 @@ for key in POINTS:
     p, t, v = guard_check(corrupted)
     check('negative control: corrupting %s fails the guard' % key,
           (p, t, v) == (3, 4, False), '%d/%d, verdict %s' % (p, t, v))
+
+# --- SET ABC: the values gained from the ABC Translations ---------------------
+# MECHANISM: each named element of the delivered text is weighed in
+# the abc_notes bank by the living engine, and independently derived
+# by hand from the note table (A-G = 1-7, all other letters 0). The
+# two computations must agree; neither is copied from the other.
+NOTE_TABLE = {'A': 1, 'B': 2, 'C': 3, 'D': 4, 'E': 5, 'F': 6, 'G': 7}
+
+
+def abc_hand(word):
+    """The ABC weight by the note table alone, letter by letter."""
+    return sum(NOTE_TABLE.get(ch, 0) for ch in word)
+
+
+check('ABC the single notes: A-G weigh 1-7 in the bank',
+      all(weigh(c, 'abc_notes')['value'] == NOTE_TABLE[c]
+          for c in 'ABCDEFG'),
+      {c: weigh(c, 'abc_notes')['value'] for c in 'ABCDEFG'})
+
+ABC_ELEMENTS = ('ZERO', 'GUARD', 'FIBONACCI', 'ROTATE', 'BINARY',
+                'HEX', 'PROOF', 'ABC')
+for word in ABC_ELEMENTS:
+    bank = weigh(word, 'abc_notes')['value']
+    check('ABC %s: bank == hand derivation' % word,
+          bank == abc_hand(word),
+          '%s = %d (%s)' % (word, bank, '+'.join(
+              '%s%d' % (ch, NOTE_TABLE.get(ch, 0)) for ch in word)))
+
+# --- Where the two sets meet, and where they part (coordinates) ---------------
+check('MEET (ABC set): HEX == ZERO == 5',
+      weigh('HEX', 'abc_notes')['value']
+      == weigh('ZERO', 'abc_notes')['value'] == 5)
+check('MEET (ABC set): ROTATE == PROOF == ABC == 6',
+      weigh('ROTATE', 'abc_notes')['value']
+      == weigh('PROOF', 'abc_notes')['value']
+      == weigh('ABC', 'abc_notes')['value'] == 6)
+check('PART at the zero coordinate: his 0 = 2 against ABC ZERO = 5 '
+      '(printed, not smoothed)',
+      point_binary() == 2 and weigh('ZERO', 'abc_notes')['value'] == 5)
+check('PART at the Fibonacci seat: his eighth term 13 against ABC '
+      'FIBONACCI = 15 (printed, not smoothed)',
+      seq8[-1] == 13 and weigh('FIBONACCI', 'abc_notes')['value'] == 15)
+check('the delta-1 coordinates: ABC GUARD = 12 stands one above the '
+      'rotate target 11; ABC BINARY = 3 one above the binary proof 2 '
+      "(his offset ruling, 2026-11-26: the offset, not a failure)",
+      weigh('GUARD', 'abc_notes')['value'] == point_rotate() + 1
+      and weigh('BINARY', 'abc_notes')['value'] == point_binary() + 1)
 
 print()
 failed = [n for n, p, _ in RESULTS if not p]
