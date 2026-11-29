@@ -67,7 +67,8 @@ body; none was invented) — the honest reading of the audit's either/or.
 ## Push
 
 Pontifex: this build's files only (`research/synergy-archetypes-rewrite/`).
-Commit hash recorded below once pushed.
+Commit `6127f13`, pushed to origin master (4906a32..6127f13). The dirty
+`__pycache__` files and all other unrelated changes were left unstaged.
 
 ## Open / not done here
 
