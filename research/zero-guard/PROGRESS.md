@@ -27,3 +27,20 @@ the exhibit and the runnable battery, one instrument in two forms.
   recomputed from the living bank. ABC weighs verified at the
   desk against pontifex weigh(): ZERO 5, GUARD 12, FIBONACCI 15,
   ROTATE 6, BINARY 3, HEX 5, PROOF 6, ABC 6, singles A-G = 1-7.
+- ORDER (founder, 2026-11-29 15:31 EST), verbatim: "Do the Battery
+  first then the Flash and Verify to the running build." Stage
+  order FIXED: STAGE 1 the battery (landed: 31/31, both sets,
+  negative controls, all 23 repo batteries pass, pontifex 06e8f15);
+  STAGE 2 the flash and verify, built on the battery's guard.
+  Announcements: profile build post + two-sets addendum fired
+  during the build (122135960955288089, 122135961141288089); the
+  Page announcement is held for the whole-build copy after
+  Stage 2 lands, per this order.
+- STAGE 2 LANDED: pontifex/zero_guard_flash.py (flash + verify,
+  both sets, documented 16-byte layout); canonical image seated
+  at research/zero-guard/guard_image.bin
+  (10 0B 02 0D 30 31 31 32 05 0C 0F 06 03 05 06 06). Verify:
+  PASS on the full match; control (a) corrupt byte FAILS named
+  at ABC GUARD 0x09; control (b) removed point FAILS; control
+  (c) 1-bit read REFUSED (his sim result encoded as constraint,
+  desk mechanics shown). Battery now 38/38.

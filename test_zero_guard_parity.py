@@ -252,6 +252,68 @@ check('the delta-1 coordinates: ABC GUARD = 12 stands one above the '
       weigh('GUARD', 'abc_notes')['value'] == point_rotate() + 1
       and weigh('BINARY', 'abc_notes')['value'] == point_binary() + 1)
 
+# --- STAGE TWO: FLASH AND VERIFY (his order, 2026-11-29 15:31 EST) ------------
+# MECHANISM: the battery rebuilds the expected image from its own
+# recomputations (place value, recurrence, the living ABC bank) and
+# compares it byte for byte with the module's flashed image — the
+# module is checked, never trusted. Then the verify controls.
+import tempfile
+from pathlib import Path as _Path
+
+from pontifex.zero_guard_flash import (build_image, flash,
+                                       verify_file, verify_image)
+
+_expected = bytearray(16)
+_expected[0x00] = point_hex()
+_expected[0x01] = point_rotate()
+_expected[0x02] = point_binary()
+_expected[0x03] = seq8[-1]
+_expected[0x04:0x08] = point_fibonacci().encode('ascii')
+for _i, _w in enumerate(('ZERO', 'GUARD', 'FIBONACCI', 'ROTATE',
+                         'BINARY', 'HEX', 'PROOF', 'ABC')):
+    _expected[0x08 + _i] = weigh(_w, 'abc_notes')['value']
+
+check('FLASH the image is 16 bytes (0x10 — the hex 0-proof itself, '
+      'printed as observation)', len(build_image()) == 16,
+      'length %d' % len(build_image()))
+check('FLASH the module image == the battery\u2019s independent '
+      'reconstruction, byte for byte',
+      build_image() == bytes(_expected), list(build_image()))
+
+with tempfile.TemporaryDirectory() as _td:
+    _img = _Path(_td) / 'guard_image.bin'
+    flash(str(_img))
+    _verdict, _failures = verify_file(str(_img))
+    check('VERIFY the flashed image, read back byte-wise: PASS, '
+          'every point at its coordinate',
+          _verdict == 'PASS' and _failures == [],
+          '%s, %d failures' % (_verdict, len(_failures)))
+
+    _data = bytearray(_img.read_bytes())
+    _data[0x09] ^= 0x01  # ABC GUARD slot: 12 -> 13
+    _v2, _f2 = verify_image(bytes(_data))
+    check('VERIFY control (a): one corrupted byte FAILS, named at '
+          'its coordinate (ABC GUARD at 0x09)',
+          _v2 == 'FAIL' and any('ABC GUARD' in f and '0x09' in f
+                                for f in _f2), _f2)
+
+    _short = bytes(_img.read_bytes()[:0x09]) + \
+        bytes(_img.read_bytes()[0x0A:])
+    _v3, _f3 = verify_image(_short)
+    check('VERIFY control (b): one point removed FAILS',
+          _v3 == 'FAIL' and len(_f3) >= 1, _f3[:2])
+
+    _v4, _f4 = verify_file(str(_img), width=1)
+    check('VERIFY control (c): a sub-byte (1-bit) read is REFUSED '
+          '(his sim result, encoded: 1-bit read FAIL, byte read '
+          'PASS)', _v4 == 'REFUSED', _f4)
+    check('VERIFY control (c) mechanics: a guard byte read as bits '
+          'yields only 0s and 1s — 0x10 becomes eight values, none '
+          'of them 16',
+          [(0x10 >> s) & 1 for s in range(7, -1, -1)]
+          == [0, 0, 0, 1, 0, 0, 0, 0]
+          and max((0x10 >> s) & 1 for s in range(8)) == 1)
+
 print()
 failed = [n for n, p, _ in RESULTS if not p]
 print('ZERO GUARD PARITY — %d/%d checks PASS%s'

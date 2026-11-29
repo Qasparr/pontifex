@@ -102,6 +102,59 @@ and was recomputed from the living bank by the battery.
   the offset, printed here as a coordinate, never as a verdict
   against either set.
 
+---
+
+## STAGE TWO — FLASH AND VERIFY (his order, 2026-11-29 15:31 EST)
+
+His order, verbatim: "Do the Battery first then the Flash and
+Verify to the running build." The battery stood complete and
+passing before this stage began. The instrument is
+`pontifex/zero_guard_flash.py`; the canonical image is seated
+beside this exhibit as `guard_image.bin`.
+
+### THE FLASH LAYOUT — 16 bytes at byte width
+
+(16 = 0x10, the hex 0-proof itself — printed as observation.)
+
+| Offset | Width | Set | Element | Byte(s) |
+|---|---|---|---|---|
+| 0x00 | 1 | HIS | guard[0] (hex 0-proof) | 0x10 = 16 |
+| 0x01 | 1 | HIS | guard[1] (rotate to 11) | 0x0B = 11 |
+| 0x02 | 1 | HIS | binary 0-proof (0b10) | 2 |
+| 0x03 | 1 | HIS | Fibonacci term 8 | 13 |
+| 0x04 | 4 | HIS | Fibonacci opening "0112" | 30 31 31 32 |
+| 0x08 | 1 | ABC | ZERO | 5 |
+| 0x09 | 1 | ABC | GUARD | 12 |
+| 0x0A | 1 | ABC | FIBONACCI | 15 |
+| 0x0B | 1 | ABC | ROTATE | 6 |
+| 0x0C | 1 | ABC | BINARY | 3 |
+| 0x0D | 1 | ABC | HEX | 5 |
+| 0x0E | 1 | ABC | PROOF | 6 |
+| 0x0F | 1 | ABC | ABC | 6 |
+
+The flashed image, entire:
+`10 0B 02 0D 30 31 31 32 05 0C 0F 06 03 05 06 06`
+
+### THE VERIFY TRANSCRIPT — the run as it ran
+
+- **VERIFY** the flashed image, read back byte-wise: **PASS** —
+  every point at its coordinate, 0 failures.
+- **Control (a)** — one byte corrupted (ABC GUARD at 0x09,
+  12 → 13): **FAIL**, named at its coordinate: "ABC GUARD at
+  0x09: expected [12], read [13]".
+- **Control (b)** — one point removed (image 15 bytes): **FAIL**
+  — "image length 15 != 16 (a point is missing or the image is
+  corrupt)".
+- **Control (c)** — a sub-byte (1-bit) read: **REFUSED** — "a
+  1-bit read admits only values 0..1, and neither guard byte
+  (0x10, 0x0B) is expressible". His sim result (1-bit read FAIL,
+  byte read PASS) stands as his, encoded as the design
+  constraint; the desk's mechanics beside it: 0x10 read as bits
+  yields eight values, none of them 16.
+
+The battery, with both stages seated: **ZERO GUARD PARITY —
+38/38 checks PASS**; all repo batteries pass.
+
 ## BOUNDARY — printed in both seats
 
 His sim result (1-bit read FAIL, byte read PASS) and his real check
