@@ -44,3 +44,13 @@ the exhibit and the runnable battery, one instrument in two forms.
   at ABC GUARD 0x09; control (b) removed point FAILS; control
   (c) 1-bit read REFUSED (his sim result encoded as constraint,
   desk mechanics shown). Battery now 38/38.
+- COMPLETE: pushed pontifex 6544253 (both seats) + 06e8f15 (the
+  two sets) + e226078 (flash and verify). Announced: profile
+  pfbid02uLPbb77mY8LFxfJovJ1zmkGMHEhtxrnoPUzWFiJX12tn6J6PHcZHYM27bTLcB5Qbl
+  (build) + pfbid0fzkHGdUUPzvdda4YQfLzPrZhnnbsxdUpigU1DisasicHfB9P8MrDw23stxMLtqDBl
+  (two-sets addendum); Page whole-build announcement
+  pfbid02wvmmiBPRu88X8uwwDZUH8akk2pBkP8HMPkCojZMzRpKJ3T3eua1LhZAKCZPw2LkBl
+  (draft 122124088581493652 published). An earlier Page draft
+  (122124087489493652, four-point copy) was deleted unpublished
+  when the two-sets steering superseded its text. Final state:
+  ZERO GUARD PARITY 38/38; all 23 repo batteries pass.
