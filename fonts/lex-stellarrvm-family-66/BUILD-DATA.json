@@ -1,0 +1,906 @@
+{
+  "build": "Lex Stellarrvm Family-66",
+  "architecture_of_record": "/home/hatch/workspace/your_files/lex-stellarrvm-family-66-CORRECTED.json",
+  "architecture_sha256": "9eae1797d3182acf00645b6068dfb4cecf5b7c0ddb69ecbf56bf7c7a780e4a24",
+  "held_family_inventory": [
+    {
+      "file": "LexStellarrvm-Arabic.ttf",
+      "bytes": 176156,
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm Arabic",
+      "glyph_count_cmap": 1122,
+      "holds_777_spellings_of": [
+        "Arabic"
+      ]
+    },
+    {
+      "file": "LexStellarrvm-Armenian.ttf",
+      "bytes": 31272,
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm Armenian",
+      "glyph_count_cmap": 104,
+      "holds_777_spellings_of": [
+        "Armenian"
+      ]
+    },
+    {
+      "file": "LexStellarrvm-Coptic.ttf",
+      "bytes": 45416,
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm Coptic",
+      "glyph_count_cmap": 188,
+      "holds_777_spellings_of": [
+        "Coptic"
+      ]
+    },
+    {
+      "file": "LexStellarrvm-Ethiopic.ttf",
+      "bytes": 343548,
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm Ethiopic",
+      "glyph_count_cmap": 505,
+      "holds_777_spellings_of": [
+        "Ge'ez"
+      ]
+    },
+    {
+      "file": "LexStellarrvm-Georgian.ttf",
+      "bytes": 53452,
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm Georgian",
+      "glyph_count_cmap": 186,
+      "holds_777_spellings_of": [
+        "Georgian"
+      ]
+    },
+    {
+      "file": "LexStellarrvm-Glagolitic.ttf",
+      "bytes": 40228,
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm Glagolitic",
+      "glyph_count_cmap": 141,
+      "holds_777_spellings_of": [
+        "Glagolitic"
+      ]
+    },
+    {
+      "file": "LexStellarrvm-Hebrew.ttf",
+      "bytes": 31536,
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm Hebrew",
+      "glyph_count_cmap": 145,
+      "holds_777_spellings_of": [
+        "Hebrew"
+      ]
+    },
+    {
+      "file": "LexStellarrvm-ImperialAramaic.ttf",
+      "bytes": 6804,
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm ImperialAramaic",
+      "glyph_count_cmap": 35,
+      "holds_777_spellings_of": []
+    },
+    {
+      "file": "LexStellarrvm-Japanese.ttf",
+      "bytes": 16468184,
+      "sfnt_version": "OTTO",
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm Japanese",
+      "glyph_count_cmap": 44810,
+      "holds_777_spellings_of": [
+        "Greek",
+        "Latin",
+        "Japanese",
+        "Korean"
+      ]
+    },
+    {
+      "file": "LexStellarrvm-Korean.ttf",
+      "bytes": 16433536,
+      "sfnt_version": "OTTO",
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm Korean",
+      "glyph_count_cmap": 44810,
+      "holds_777_spellings_of": [
+        "Greek",
+        "Latin",
+        "Japanese",
+        "Korean"
+      ]
+    },
+    {
+      "file": "LexStellarrvm-Oblique.ttf",
+      "bytes": 253636,
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm Oblique",
+      "glyph_count_cmap": 2683,
+      "holds_777_spellings_of": [
+        "Greek",
+        "Latin",
+        "Armenian",
+        "Georgian"
+      ]
+    },
+    {
+      "file": "LexStellarrvm-Sans.ttf",
+      "bytes": 759900,
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm Sans",
+      "glyph_count_cmap": 5918,
+      "holds_777_spellings_of": [
+        "Greek",
+        "Hebrew",
+        "Arabic",
+        "Latin",
+        "Armenian",
+        "Georgian",
+        "Cyrillic"
+      ]
+    },
+    {
+      "file": "LexStellarrvm-Serif.ttf",
+      "bytes": 380836,
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm Serif",
+      "glyph_count_cmap": 3447,
+      "holds_777_spellings_of": [
+        "Greek",
+        "Latin",
+        "Armenian",
+        "Georgian",
+        "Cyrillic"
+      ]
+    },
+    {
+      "file": "LexStellarrvm-SerifBold.ttf",
+      "bytes": 356856,
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm SerifBold",
+      "glyph_count_cmap": 3443,
+      "holds_777_spellings_of": [
+        "Greek",
+        "Latin",
+        "Armenian",
+        "Georgian",
+        "Cyrillic"
+      ]
+    },
+    {
+      "file": "LexStellarrvm-Signs.ttf",
+      "bytes": 513060,
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm Signs",
+      "glyph_count_cmap": 2840,
+      "holds_777_spellings_of": [
+        "Greek",
+        "Latin",
+        "Cyrillic"
+      ]
+    },
+    {
+      "file": "LexStellarrvm-Symbols.ttf",
+      "bytes": 258524,
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm Symbols",
+      "glyph_count_cmap": 840,
+      "holds_777_spellings_of": [
+        "Latin"
+      ]
+    },
+    {
+      "file": "LexStellarrvm-Syriac.ttf",
+      "bytes": 233876,
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm Syriac",
+      "glyph_count_cmap": 150,
+      "holds_777_spellings_of": []
+    }
+  ],
+  "bases": {
+    "Master": {
+      "base_face": "DejaVu Serif",
+      "license": "DejaVu Fonts License (Bitstream Vera terms; DejaVu changes in the public domain)",
+      "kind": "static",
+      "source": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+      "source_url": null
+    },
+    "Greek": {
+      "base_face": "DejaVu Serif",
+      "license": "DejaVu Fonts License (Bitstream Vera terms; DejaVu changes in the public domain)",
+      "kind": "static",
+      "source": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+      "source_url": null
+    },
+    "Hebrew": {
+      "base_face": "Noto Serif Hebrew",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)",
+      "kind": "static",
+      "source": "/usr/share/fonts/truetype/noto/NotoSerifHebrew-Regular.ttf",
+      "source_url": null
+    },
+    "Arabic": {
+      "base_face": "Noto Naskh Arabic",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)",
+      "kind": "static",
+      "source": "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Regular.ttf",
+      "source_url": null
+    },
+    "Latin": {
+      "base_face": "DejaVu Serif",
+      "license": "DejaVu Fonts License (Bitstream Vera terms; DejaVu changes in the public domain)",
+      "kind": "static",
+      "source": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+      "source_url": null
+    },
+    "Japanese": {
+      "base_face": "Noto Sans JP (variable)",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)",
+      "kind": "variable",
+      "source": "/tmp/lex66-cache/NotoSansJP-VF.ttf",
+      "source_url": "https://github.com/google/fonts/raw/main/ofl/notosansjp/NotoSansJP%5Bwght%5D.ttf"
+    },
+    "Ge'ez": {
+      "base_face": "Noto Sans Ethiopic",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)",
+      "kind": "static",
+      "source": "/usr/share/fonts/truetype/noto/NotoSansEthiopic-Regular.ttf",
+      "source_url": null
+    },
+    "Armenian": {
+      "base_face": "Noto Serif Armenian",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)",
+      "kind": "static",
+      "source": "/usr/share/fonts/truetype/noto/NotoSerifArmenian-Regular.ttf",
+      "source_url": null
+    },
+    "Coptic": {
+      "base_face": "Noto Sans Coptic",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)",
+      "kind": "static",
+      "source": "/usr/share/fonts/truetype/noto/NotoSansCoptic-Regular.ttf",
+      "source_url": null
+    },
+    "Georgian": {
+      "base_face": "Noto Sans Georgian",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)",
+      "kind": "static",
+      "source": "/usr/share/fonts/truetype/noto/NotoSansGeorgian-Regular.ttf",
+      "source_url": null
+    },
+    "Cyrillic": {
+      "base_face": "DejaVu Serif",
+      "license": "DejaVu Fonts License (Bitstream Vera terms; DejaVu changes in the public domain)",
+      "kind": "static",
+      "source": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+      "source_url": null
+    },
+    "Glagolitic": {
+      "base_face": "Noto Sans Glagolitic",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)",
+      "kind": "static",
+      "source": "/usr/share/fonts/truetype/noto/NotoSansGlagolitic-Regular.ttf",
+      "source_url": null
+    },
+    "Korean": {
+      "base_face": "Noto Sans KR (variable)",
+      "license": "SIL Open Font License 1.1 (OFL-1.1)",
+      "kind": "variable",
+      "source": "/tmp/lex66-cache/NotoSansKR-VF.ttf",
+      "source_url": "https://github.com/google/fonts/raw/main/ofl/notosanskr/NotoSansKR%5Bwght%5D.ttf"
+    }
+  },
+  "fonts": {
+    "Master": {
+      "file": "LexStellarrvm.ttf",
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "is_truetype_flavour": true,
+      "glyph_count_cmap": 3447,
+      "family_name_id1": "Lex Stellarrvm",
+      "full_name_id4": "Lex Stellarrvm Regular",
+      "postscript_name_id6": "LexStellarrvm-Regular",
+      "description_id10": "Lex Stellarrvm Family-66 house edition. Composition: renamed copy of DejaVu Serif; glyph outlines unchanged from the base face (variable bases instantiated at wght=400). Base license: DejaVu Fonts License (Bitstream Vera terms; DejaVu changes in the public domain). House architecture: Lex Stellarrvm Family-66, of record 2026-11-30.",
+      "missing": {},
+      "verdict": "PASS",
+      "bytes": 382008,
+      "sha256": "61cbed477ed3bcb1320f241d886038640587e40774862266874d73c720c105b7"
+    },
+    "Greek": {
+      "file": "LexStellarrvm-Greek.ttf",
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "is_truetype_flavour": true,
+      "glyph_count_cmap": 3447,
+      "family_name_id1": "Lex Stellarrvm Greek",
+      "full_name_id4": "Lex Stellarrvm Greek Regular",
+      "postscript_name_id6": "LexStellarrvmGreek-Regular",
+      "description_id10": "Lex Stellarrvm Family-66 house edition. Composition: renamed copy of DejaVu Serif; glyph outlines unchanged from the base face (variable bases instantiated at wght=400). Base license: DejaVu Fonts License (Bitstream Vera terms; DejaVu changes in the public domain). House architecture: Lex Stellarrvm Family-66, of record 2026-11-30.",
+      "missing": {},
+      "verdict": "PASS",
+      "bytes": 382088,
+      "sha256": "736106efcd569b018a217982a8d405cf2b74cbbacd536e51c4e362885c9e5bcc"
+    },
+    "Hebrew": {
+      "file": "LexStellarrvm-Hebrew.ttf",
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "is_truetype_flavour": true,
+      "glyph_count_cmap": 145,
+      "family_name_id1": "Lex Stellarrvm Hebrew",
+      "full_name_id4": "Lex Stellarrvm Hebrew Regular",
+      "postscript_name_id6": "LexStellarrvmHebrew-Regular",
+      "description_id10": "Lex Stellarrvm Family-66 house edition. Composition: renamed copy of Noto Serif Hebrew; glyph outlines unchanged from the base face (variable bases instantiated at wght=400). Base license: SIL Open Font License 1.1 (OFL-1.1). House architecture: Lex Stellarrvm Family-66, of record 2026-11-30.",
+      "missing": {},
+      "verdict": "PASS",
+      "bytes": 32884,
+      "sha256": "b5eb7984e1d7d6c3c5af44e5327015047c5088ec03c4b817774da638be8e0b6a"
+    },
+    "Arabic": {
+      "file": "LexStellarrvm-Arabic.ttf",
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "is_truetype_flavour": true,
+      "glyph_count_cmap": 1122,
+      "family_name_id1": "Lex Stellarrvm Arabic",
+      "full_name_id4": "Lex Stellarrvm Arabic Regular",
+      "postscript_name_id6": "LexStellarrvmArabic-Regular",
+      "description_id10": "Lex Stellarrvm Family-66 house edition. Composition: renamed copy of Noto Naskh Arabic; glyph outlines unchanged from the base face (variable bases instantiated at wght=400). Base license: SIL Open Font License 1.1 (OFL-1.1). House architecture: Lex Stellarrvm Family-66, of record 2026-11-30.",
+      "missing": {},
+      "verdict": "PASS",
+      "bytes": 177456,
+      "sha256": "3893139e959ffb7d92bc1cc8b6a5068d7954ca24a05246e0e0e5638fd7a83fef"
+    },
+    "Latin": {
+      "file": "LexStellarrvm-Latin.ttf",
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "is_truetype_flavour": true,
+      "glyph_count_cmap": 3447,
+      "family_name_id1": "Lex Stellarrvm Latin",
+      "full_name_id4": "Lex Stellarrvm Latin Regular",
+      "postscript_name_id6": "LexStellarrvmLatin-Regular",
+      "description_id10": "Lex Stellarrvm Family-66 house edition. Composition: renamed copy of DejaVu Serif; glyph outlines unchanged from the base face (variable bases instantiated at wght=400). Base license: DejaVu Fonts License (Bitstream Vera terms; DejaVu changes in the public domain). House architecture: Lex Stellarrvm Family-66, of record 2026-11-30.",
+      "missing": {},
+      "verdict": "PASS",
+      "bytes": 382092,
+      "sha256": "3d2b9cbee8c64dcec7afaf03ec675de68e71b62464076a820b32f6e5f878836c"
+    },
+    "Japanese": {
+      "file": "LexStellarrvm-Japanese.ttf",
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "is_truetype_flavour": true,
+      "glyph_count_cmap": 16732,
+      "family_name_id1": "Lex Stellarrvm Japanese",
+      "full_name_id4": "Lex Stellarrvm Japanese Regular",
+      "postscript_name_id6": "LexStellarrvmJapanese-Regular",
+      "description_id10": "Lex Stellarrvm Family-66 house edition. Composition: renamed copy of Noto Sans JP (variable); glyph outlines unchanged from the base face (variable bases instantiated at wght=400). Base license: SIL Open Font License 1.1 (OFL-1.1). House architecture: Lex Stellarrvm Family-66, of record 2026-11-30.",
+      "missing": {},
+      "verdict": "PASS",
+      "bytes": 5768564,
+      "sha256": "4deb34bbff93842aeb41f886133952e7f63661a48be029120a9d160c7e1b6077"
+    },
+    "Ge'ez": {
+      "file": "LexStellarrvm-Geez.ttf",
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "is_truetype_flavour": true,
+      "glyph_count_cmap": 505,
+      "family_name_id1": "Lex Stellarrvm Ge'ez",
+      "full_name_id4": "Lex Stellarrvm Ge'ez Regular",
+      "postscript_name_id6": "LexStellarrvmGeez-Regular",
+      "description_id10": "Lex Stellarrvm Family-66 house edition. Composition: renamed copy of Noto Sans Ethiopic; glyph outlines unchanged from the base face (variable bases instantiated at wght=400). Base license: SIL Open Font License 1.1 (OFL-1.1). House architecture: Lex Stellarrvm Family-66, of record 2026-11-30.",
+      "missing": {},
+      "verdict": "PASS",
+      "bytes": 344860,
+      "sha256": "a816f0677f51aef59516a4dd8e33e74ff334d8098b0f210d6fdafcd83094bc66"
+    },
+    "Armenian": {
+      "file": "LexStellarrvm-Armenian.ttf",
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "is_truetype_flavour": true,
+      "glyph_count_cmap": 104,
+      "family_name_id1": "Lex Stellarrvm Armenian",
+      "full_name_id4": "Lex Stellarrvm Armenian Regular",
+      "postscript_name_id6": "LexStellarrvmArmenian-Regular",
+      "description_id10": "Lex Stellarrvm Family-66 house edition. Composition: renamed copy of Noto Serif Armenian; glyph outlines unchanged from the base face (variable bases instantiated at wght=400). Base license: SIL Open Font License 1.1 (OFL-1.1). House architecture: Lex Stellarrvm Family-66, of record 2026-11-30.",
+      "missing": {},
+      "verdict": "PASS",
+      "bytes": 32928,
+      "sha256": "b7d3d439a369b5bc3fda9614b08711479d5f89e1ad0524c512f02813895acf4c"
+    },
+    "Coptic": {
+      "file": "LexStellarrvm-Coptic.ttf",
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "is_truetype_flavour": true,
+      "glyph_count_cmap": 188,
+      "family_name_id1": "Lex Stellarrvm Coptic",
+      "full_name_id4": "Lex Stellarrvm Coptic Regular",
+      "postscript_name_id6": "LexStellarrvmCoptic-Regular",
+      "description_id10": "Lex Stellarrvm Family-66 house edition. Composition: renamed copy of Noto Sans Coptic; glyph outlines unchanged from the base face (variable bases instantiated at wght=400). Base license: SIL Open Font License 1.1 (OFL-1.1). House architecture: Lex Stellarrvm Family-66, of record 2026-11-30.",
+      "missing": {},
+      "verdict": "PASS",
+      "bytes": 46756,
+      "sha256": "2e423ea5b293405ce68cc885e35d39ed9966c46c8a8052b74f8454e52c3867bc"
+    },
+    "Georgian": {
+      "file": "LexStellarrvm-Georgian.ttf",
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "is_truetype_flavour": true,
+      "glyph_count_cmap": 186,
+      "family_name_id1": "Lex Stellarrvm Georgian",
+      "full_name_id4": "Lex Stellarrvm Georgian Regular",
+      "postscript_name_id6": "LexStellarrvmGeorgian-Regular",
+      "description_id10": "Lex Stellarrvm Family-66 house edition. Composition: renamed copy of Noto Sans Georgian; glyph outlines unchanged from the base face (variable bases instantiated at wght=400). Base license: SIL Open Font License 1.1 (OFL-1.1). House architecture: Lex Stellarrvm Family-66, of record 2026-11-30.",
+      "missing": {},
+      "verdict": "PASS",
+      "bytes": 54720,
+      "sha256": "9281a3fb548eb141d350fbbbd1f38f15019d8098e9f7ba94a867e3d833b566d1"
+    },
+    "Cyrillic": {
+      "file": "LexStellarrvm-Cyrillic.ttf",
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "is_truetype_flavour": true,
+      "glyph_count_cmap": 3447,
+      "family_name_id1": "Lex Stellarrvm Cyrillic",
+      "full_name_id4": "Lex Stellarrvm Cyrillic Regular",
+      "postscript_name_id6": "LexStellarrvmCyrillic-Regular",
+      "description_id10": "Lex Stellarrvm Family-66 house edition. Composition: renamed copy of DejaVu Serif; glyph outlines unchanged from the base face (variable bases instantiated at wght=400). Base license: DejaVu Fonts License (Bitstream Vera terms; DejaVu changes in the public domain). House architecture: Lex Stellarrvm Family-66, of record 2026-11-30.",
+      "missing": {},
+      "verdict": "PASS",
+      "bytes": 382136,
+      "sha256": "df6b0f4d4cef51c3630206032f61f6f03ec7dc2157899fac1b748a10e2e7752f"
+    },
+    "Glagolitic": {
+      "file": "LexStellarrvm-Glagolitic.ttf",
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "is_truetype_flavour": true,
+      "glyph_count_cmap": 141,
+      "family_name_id1": "Lex Stellarrvm Glagolitic",
+      "full_name_id4": "Lex Stellarrvm Glagolitic Regular",
+      "postscript_name_id6": "LexStellarrvmGlagolitic-Regular",
+      "description_id10": "Lex Stellarrvm Family-66 house edition. Composition: renamed copy of Noto Sans Glagolitic; glyph outlines unchanged from the base face (variable bases instantiated at wght=400). Base license: SIL Open Font License 1.1 (OFL-1.1). House architecture: Lex Stellarrvm Family-66, of record 2026-11-30.",
+      "missing": {},
+      "verdict": "PASS",
+      "bytes": 41604,
+      "sha256": "04671c04bdb87d97f675c153936c345450b2cd8d084a74ac5c45956fe6dbe528"
+    },
+    "Korean": {
+      "file": "LexStellarrvm-Korean.ttf",
+      "sfnt_version": "\u0000\u0001\u0000\u0000",
+      "is_truetype_flavour": true,
+      "glyph_count_cmap": 23174,
+      "family_name_id1": "Lex Stellarrvm Korean",
+      "full_name_id4": "Lex Stellarrvm Korean Regular",
+      "postscript_name_id6": "LexStellarrvmKorean-Regular",
+      "description_id10": "Lex Stellarrvm Family-66 house edition. Composition: renamed copy of Noto Sans KR (variable); glyph outlines unchanged from the base face (variable bases instantiated at wght=400). Base license: SIL Open Font License 1.1 (OFL-1.1). House architecture: Lex Stellarrvm Family-66, of record 2026-11-30.",
+      "missing": {},
+      "verdict": "PASS",
+      "bytes": 6226520,
+      "sha256": "e38f2efe3ad804a8c0f1b2be4d1ed231cf093ffd1a7e0543b6ec2cf0b82a2abe"
+    }
+  },
+  "branch_manifests": [
+    {
+      "branch_id": "BR-01",
+      "file": "BR-01.json",
+      "bytes": 1085,
+      "sha256": "f56553c8da0bfad4ab05e946f836a09f1d9e9fa52c633f6c4073a0bbfb805dcb"
+    },
+    {
+      "branch_id": "BR-02",
+      "file": "BR-02.json",
+      "bytes": 1083,
+      "sha256": "dd9bee9736a1b62fc1eb7b6f97ba7eab9a43d7ffc82d208397a4a6ed8945f9fb"
+    },
+    {
+      "branch_id": "BR-03",
+      "file": "BR-03.json",
+      "bytes": 1082,
+      "sha256": "7b97485773bc1154fc540d71f7be228ee422f81c7057b63a709433b4cd7a4e91"
+    },
+    {
+      "branch_id": "BR-04",
+      "file": "BR-04.json",
+      "bytes": 1138,
+      "sha256": "8d7f2c05c10a46e03a5bc534c6476309cc5b0b209e3298b0d13768bdee6ff600"
+    },
+    {
+      "branch_id": "BR-05",
+      "file": "BR-05.json",
+      "bytes": 1122,
+      "sha256": "4c93886b07708324916be01834125352977c77231ab23620de118d0dacc7c838"
+    },
+    {
+      "branch_id": "BR-06",
+      "file": "BR-06.json",
+      "bytes": 1091,
+      "sha256": "ab9d590a70c2614625ecdcfc07386845c1dd94fd1b139419d80890d8db8d916e"
+    },
+    {
+      "branch_id": "BR-07",
+      "file": "BR-07.json",
+      "bytes": 1086,
+      "sha256": "8f255bca1de2b6a9427ff7481ec7e73e185281bb9a4046dfa4070cf58f8ad7a5"
+    },
+    {
+      "branch_id": "BR-08",
+      "file": "BR-08.json",
+      "bytes": 1094,
+      "sha256": "902ded2f6a6b2fb0e065cf3ca8ebf9bf77aad7932671debd34b08ced8b21d49f"
+    },
+    {
+      "branch_id": "BR-09",
+      "file": "BR-09.json",
+      "bytes": 1091,
+      "sha256": "1c77c773ee26a1f0679b6f0ee61bb88b0312fd4eae1175845bd128f2965da661"
+    },
+    {
+      "branch_id": "BR-10",
+      "file": "BR-10.json",
+      "bytes": 1102,
+      "sha256": "bc58db78bcbb977479cda768b5c688b68e2fd8c473f6276bfc59ba6d6dd2cc10"
+    },
+    {
+      "branch_id": "BR-11",
+      "file": "BR-11.json",
+      "bytes": 1130,
+      "sha256": "3cd4d3f93eb87c9660345a26565cb2870a7afe0fee294f48eb1e49364450ff64"
+    },
+    {
+      "branch_id": "BR-12",
+      "file": "BR-12.json",
+      "bytes": 1089,
+      "sha256": "e7a338cb61dca1fabab53d430348a45154c32f6b84a69b860af811c26ea4efec"
+    },
+    {
+      "branch_id": "BR-13",
+      "file": "BR-13.json",
+      "bytes": 1088,
+      "sha256": "d65dbd9eedac7fcf765c9d4700e91c57ce9f6c575b43f479314a72791fad0b99"
+    },
+    {
+      "branch_id": "BR-14",
+      "file": "BR-14.json",
+      "bytes": 1144,
+      "sha256": "81509aca50ce7a34bf9d5ebe2e8122f68eb7dce3580a2ae28d1d57e7a30944cb"
+    },
+    {
+      "branch_id": "BR-15",
+      "file": "BR-15.json",
+      "bytes": 1128,
+      "sha256": "59640e8abbc25599f7ec419e1a22b9031f91dad975d565c24b21a9ca7e39f53f"
+    },
+    {
+      "branch_id": "BR-16",
+      "file": "BR-16.json",
+      "bytes": 1107,
+      "sha256": "a2807f9ac01c01aa329518e522231f423363c99d79952aa2c8d1be0d17c5996c"
+    },
+    {
+      "branch_id": "BR-17",
+      "file": "BR-17.json",
+      "bytes": 1102,
+      "sha256": "181b593d33038c9523b73fabb19928dd46356cac30b036db82a7cc48bebe405c"
+    },
+    {
+      "branch_id": "BR-18",
+      "file": "BR-18.json",
+      "bytes": 1100,
+      "sha256": "482fa77167f62ad704c1d6495c8d5b7338f55924ffc3fbdc1ba12279f00ba3bd"
+    },
+    {
+      "branch_id": "BR-19",
+      "file": "BR-19.json",
+      "bytes": 1107,
+      "sha256": "52086b07dc7c1337f0026552bb53314790db7e0303a4b83b28dbfa7706db04c8"
+    },
+    {
+      "branch_id": "BR-20",
+      "file": "BR-20.json",
+      "bytes": 1118,
+      "sha256": "ecd89e59cc4874f27fe606456988593eae4abaa6f5251877eee62bef3fd1e94e"
+    },
+    {
+      "branch_id": "BR-21",
+      "file": "BR-21.json",
+      "bytes": 1136,
+      "sha256": "c3555142f0297c5ead7f80baa0f01ca3803ec15875e18c2c81e4579a639de525"
+    },
+    {
+      "branch_id": "BR-22",
+      "file": "BR-22.json",
+      "bytes": 1086,
+      "sha256": "eadbdca919dc99bc4188b25c40101a4567bd0873e3dcaaeb0866185b79919905"
+    },
+    {
+      "branch_id": "BR-23",
+      "file": "BR-23.json",
+      "bytes": 1142,
+      "sha256": "dd19f125dadfe9867742db0b38735b71b83f4a03b3edc307075b22cd71b7819a"
+    },
+    {
+      "branch_id": "BR-24",
+      "file": "BR-24.json",
+      "bytes": 1126,
+      "sha256": "4adc7cbadf52fc7a117602a1faecd15ef931653af333de72318461a33567d955"
+    },
+    {
+      "branch_id": "BR-25",
+      "file": "BR-25.json",
+      "bytes": 1105,
+      "sha256": "d0b9d4a60e31e553bd066090e7fb89c72e00d9e9fa977aa3cf649cdbd07cfa3d"
+    },
+    {
+      "branch_id": "BR-26",
+      "file": "BR-26.json",
+      "bytes": 1100,
+      "sha256": "2bc18d0337214b96763e2e91e0dbfbbd9c66dc5bda6dae3a0a8ffd41a91e00b0"
+    },
+    {
+      "branch_id": "BR-27",
+      "file": "BR-27.json",
+      "bytes": 1108,
+      "sha256": "93a3de274e819c8ae972b851c50929f566b2a0d12f6622abe6ee4749b52050ed"
+    },
+    {
+      "branch_id": "BR-28",
+      "file": "BR-28.json",
+      "bytes": 1105,
+      "sha256": "10dd72a3d5cb6ba785faaafcc8306e010c87e8a995355d68ecbe58ce091bab02"
+    },
+    {
+      "branch_id": "BR-29",
+      "file": "BR-29.json",
+      "bytes": 1116,
+      "sha256": "c6abe5e43d0aad88f4f88a94426aa8849a829885708c690597930e72eef8f507"
+    },
+    {
+      "branch_id": "BR-30",
+      "file": "BR-30.json",
+      "bytes": 1134,
+      "sha256": "25e6369c1b2424cf74909628c57af9799747e836c737e792bd92ec28853ccbdc"
+    },
+    {
+      "branch_id": "BR-31",
+      "file": "BR-31.json",
+      "bytes": 1141,
+      "sha256": "1f52d2e3d8e8315d28224bc423310e589c0bcf5e125ab0d755d074334487813a"
+    },
+    {
+      "branch_id": "BR-32",
+      "file": "BR-32.json",
+      "bytes": 1125,
+      "sha256": "32f5ea84d1ef1c4060db6c7a7353856a43b15837d825282a04bbede50a44a0b4"
+    },
+    {
+      "branch_id": "BR-33",
+      "file": "BR-33.json",
+      "bytes": 1104,
+      "sha256": "b44507da90cbc4d51d447608fffa30b659d6cced55df2b57c3ef34a0baa600e0"
+    },
+    {
+      "branch_id": "BR-34",
+      "file": "BR-34.json",
+      "bytes": 1099,
+      "sha256": "e9dfac8ac0f4c3a80bb1f9f2b0a54f0bc54054d6a5c90c0a98efd20fac9919e0"
+    },
+    {
+      "branch_id": "BR-35",
+      "file": "BR-35.json",
+      "bytes": 1107,
+      "sha256": "633812dfe95bdacc4897a050fe5f9c85b91058e4dea45508055e01f990076fa6"
+    },
+    {
+      "branch_id": "BR-36",
+      "file": "BR-36.json",
+      "bytes": 1104,
+      "sha256": "dbb2f889ce66f1db1bc94f6455c7be958715042275b5ae147becf7455b31c114"
+    },
+    {
+      "branch_id": "BR-37",
+      "file": "BR-37.json",
+      "bytes": 1115,
+      "sha256": "58fc7bc8450dabaac01600ae7c6f82d5815e771c64a148393fd9f9eb66a38bc0"
+    },
+    {
+      "branch_id": "BR-38",
+      "file": "BR-38.json",
+      "bytes": 1133,
+      "sha256": "8401d2a29f96f96eb22f58abbe4486e0e0db4542334b143c1ef4690c24878cfa"
+    },
+    {
+      "branch_id": "BR-39",
+      "file": "BR-39.json",
+      "bytes": 1143,
+      "sha256": "f0ed913125f457800cdb233ca2c3255193b89c3573da5c80ae5204b2117b08c0"
+    },
+    {
+      "branch_id": "BR-40",
+      "file": "BR-40.json",
+      "bytes": 1150,
+      "sha256": "9520d99b763e1b3cb14f4eac633044aac3f388236f4705d6a2f7b3250a637176"
+    },
+    {
+      "branch_id": "BR-41",
+      "file": "BR-41.json",
+      "bytes": 1145,
+      "sha256": "2610a3854d011f5fc2bb96c2b9c12330909a20cca0ff5a379f0e30e40207b00f"
+    },
+    {
+      "branch_id": "BR-42",
+      "file": "BR-42.json",
+      "bytes": 1153,
+      "sha256": "2b074251a19aea0bb8cb7f695a08308a79d8bbe188ce151efa7406386254d348"
+    },
+    {
+      "branch_id": "BR-43",
+      "file": "BR-43.json",
+      "bytes": 1150,
+      "sha256": "f28e26af6aba888097c09ccfe6243e4c902b3df86b78681f8ab2777e036a0ba4"
+    },
+    {
+      "branch_id": "BR-44",
+      "file": "BR-44.json",
+      "bytes": 1161,
+      "sha256": "a90da56ee8a2f81ccf62fe53fd698ecbec215e0444fa131488004f14185d1cb1"
+    },
+    {
+      "branch_id": "BR-45",
+      "file": "BR-45.json",
+      "bytes": 1151,
+      "sha256": "ee78cdfb22fa7d5110192bd1b86c12cd084ec01f4010fcf84def69eece16af90"
+    },
+    {
+      "branch_id": "BR-46",
+      "file": "BR-46.json",
+      "bytes": 1134,
+      "sha256": "2101477b94acdecfa949fc6bba6cee78997fae131f6ea7ad19344764fbd553d2"
+    },
+    {
+      "branch_id": "BR-47",
+      "file": "BR-47.json",
+      "bytes": 1129,
+      "sha256": "f37a5e971921086abaf77151f9cf573a82860dc1befc00cc856a6258682cab72"
+    },
+    {
+      "branch_id": "BR-48",
+      "file": "BR-48.json",
+      "bytes": 1137,
+      "sha256": "7b17f81459d642236c81b9f70344c04285dc5e87dc664c63046401563ad41d88"
+    },
+    {
+      "branch_id": "BR-49",
+      "file": "BR-49.json",
+      "bytes": 1134,
+      "sha256": "77d3f04ba691b0ccb7477643e3d84e0e89bc121d341444414668000e082e6061"
+    },
+    {
+      "branch_id": "BR-50",
+      "file": "BR-50.json",
+      "bytes": 1145,
+      "sha256": "ed9078f451a083cb5a94e64449ab8fc87301b2ddb6a3dd3755d98e6e94201051"
+    },
+    {
+      "branch_id": "BR-51",
+      "file": "BR-51.json",
+      "bytes": 1135,
+      "sha256": "682cc1634b5580449e56e4e13b30b26713d4ceb590479119674926fe07af97c7"
+    },
+    {
+      "branch_id": "BR-52",
+      "file": "BR-52.json",
+      "bytes": 1108,
+      "sha256": "8d876a5e3127fa3e8a4b4411b87439a5230ac3b80aa476cfe75cc9011e6be3c4"
+    },
+    {
+      "branch_id": "BR-53",
+      "file": "BR-53.json",
+      "bytes": 1116,
+      "sha256": "6f27848f08efa42f64114976a33e2fd75cfce412baa99a0a6db326bcd3623327"
+    },
+    {
+      "branch_id": "BR-54",
+      "file": "BR-54.json",
+      "bytes": 1113,
+      "sha256": "3f5261428a4935ca7cd5748b5acd6dd6948e366739c4b798805fc9c1214c8d05"
+    },
+    {
+      "branch_id": "BR-55",
+      "file": "BR-55.json",
+      "bytes": 1124,
+      "sha256": "77db389cf48a65b2ac7a25442b3a011907d2693f722f2f57cf9aac293add1920"
+    },
+    {
+      "branch_id": "BR-56",
+      "file": "BR-56.json",
+      "bytes": 1142,
+      "sha256": "676cbd4f7447399f777ca5ebc6ab03a92b3a5ac92a711c6b09e041be82421d71"
+    },
+    {
+      "branch_id": "BR-57",
+      "file": "BR-57.json",
+      "bytes": 1111,
+      "sha256": "182c8d826bf288970a08af757bf04875f7afd5d05f0da2f0f0c8ec541d6b9e8d"
+    },
+    {
+      "branch_id": "BR-58",
+      "file": "BR-58.json",
+      "bytes": 1108,
+      "sha256": "b21c74aeaaf1f0cc9aed946e2a4e66d5e3ebb82887c1ca1b0374e4b5c6034a90"
+    },
+    {
+      "branch_id": "BR-59",
+      "file": "BR-59.json",
+      "bytes": 1119,
+      "sha256": "a742bb38f9008a8093e0980826048a8a8f711a7f4af3a23cf4548a2ff109f662"
+    },
+    {
+      "branch_id": "BR-60",
+      "file": "BR-60.json",
+      "bytes": 1137,
+      "sha256": "3b27d47cf8830ac822ebe078186a9d7ef89aa95fa463bd27ba046e1f6285f2dd"
+    },
+    {
+      "branch_id": "BR-61",
+      "file": "BR-61.json",
+      "bytes": 1116,
+      "sha256": "72007f5399588f339f1843655ffc2f2864664434260ae1d8dcb5da6c949cae48"
+    },
+    {
+      "branch_id": "BR-62",
+      "file": "BR-62.json",
+      "bytes": 1127,
+      "sha256": "9499c5dfa43c0cc70bdef78a60455f0a05770522fce014bfd23eced03fde4d02"
+    },
+    {
+      "branch_id": "BR-63",
+      "file": "BR-63.json",
+      "bytes": 1145,
+      "sha256": "64d7e6956b7e4cf3da7c4352e1138ff2b3bcc7ccf6b4249e0a94ced251ca2c50"
+    },
+    {
+      "branch_id": "BR-64",
+      "file": "BR-64.json",
+      "bytes": 1124,
+      "sha256": "9b6a1382416d18d5de6e8047d09f1f92dd9003c7b8de8277f1bc7f35ebaa7cb7"
+    },
+    {
+      "branch_id": "BR-65",
+      "file": "BR-65.json",
+      "bytes": 1142,
+      "sha256": "810ea882be64f76075288deff743ddf8f7a76170a2ffdfa0daf03b6ed2dc09e1"
+    },
+    {
+      "branch_id": "BR-66",
+      "file": "BR-66.json",
+      "bytes": 1153,
+      "sha256": "aaa90c156df0fd27b12bc06e4d8bb4911ba8b4cb06ea382dbd24e08f51aea8b6"
+    }
+  ],
+  "branch_manifest_count": 66,
+  "glyph_gate": {
+    "Master": "PASS",
+    "Greek": "PASS",
+    "Hebrew": "PASS",
+    "Arabic": "PASS",
+    "Latin": "PASS",
+    "Japanese": "PASS",
+    "Ge'ez": "PASS",
+    "Armenian": "PASS",
+    "Coptic": "PASS",
+    "Georgian": "PASS",
+    "Cyrillic": "PASS",
+    "Glagolitic": "PASS",
+    "Korean": "PASS"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "lex-stellarrvm.branch-manifest/1.0",
+  "branch_id": "BR-36",
+  "family": "Lex Stellarrvm BR-36 Latin—Cyrillic",
+  "tongue_a": "Latin",
+  "tongue_b": "Cyrillic",
+  "tongue_family_a": "Lex Stellarrvm Latin",
+  "tongue_family_b": "Lex Stellarrvm Cyrillic",
+  "tongue_font_file_a": "fonts/lex-stellarrvm-family-66/LexStellarrvm-Latin.ttf",
+  "tongue_font_file_b": "fonts/lex-stellarrvm-family-66/LexStellarrvm-Cyrillic.ttf",
+  "777_spelling_a": "DCCLXXVII",
+  "777_spelling_b": "ѰОЗ",
+  "required_outputs": [
+    "offset_map",
+    "shared_values",
+    "partings",
+    "gap_applications",
+    "null_results"
+  ],
+  "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+  "glyph_duplication": false,
+  "pairing_rule": "Branch family references two tongue families; does not duplicate glyphs. Pairing is for offset_map, shared_values, partings, gap_applications, null_results.",
+  "manifest_rule": "A branch family is a pairing of two tongue families. It references the two delivered tongue TTFs and mints no glyphs of its own; no branch TTF exists."
+}

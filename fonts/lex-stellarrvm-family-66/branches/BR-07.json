@@ -1,0 +1,24 @@
+{
+  "schema": "lex-stellarrvm.branch-manifest/1.0",
+  "branch_id": "BR-07",
+  "family": "Lex Stellarrvm BR-07 Greek—Coptic",
+  "tongue_a": "Greek",
+  "tongue_b": "Coptic",
+  "tongue_family_a": "Lex Stellarrvm Greek",
+  "tongue_family_b": "Lex Stellarrvm Coptic",
+  "tongue_font_file_a": "fonts/lex-stellarrvm-family-66/LexStellarrvm-Greek.ttf",
+  "tongue_font_file_b": "fonts/lex-stellarrvm-family-66/LexStellarrvm-Coptic.ttf",
+  "777_spelling_a": "ψοζ",
+  "777_spelling_b": "ⲯⲟⲍ",
+  "required_outputs": [
+    "offset_map",
+    "shared_values",
+    "partings",
+    "gap_applications",
+    "null_results"
+  ],
+  "status": "BUILT — offset law / head proof verified in Branch-Offset Register",
+  "glyph_duplication": false,
+  "pairing_rule": "Branch family references two tongue families; does not duplicate glyphs. Pairing is for offset_map, shared_values, partings, gap_applications, null_results.",
+  "manifest_rule": "A branch family is a pairing of two tongue families. It references the two delivered tongue TTFs and mints no glyphs of its own; no branch TTF exists."
+}
