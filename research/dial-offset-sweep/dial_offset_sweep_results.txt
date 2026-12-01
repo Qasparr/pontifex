@@ -1,0 +1,163 @@
+============================================================================
+PART 0 — CALIBRATION CONTROLS (weighed first, before any seat)
+============================================================================
+  θέλημα  (greek)         = 93   (control: 93)
+  VAPOUR  (latin_ordinal) = 93   (control: 93)
+  σφίγξ   (greek)         = 773   (control: 773)
+  controls: PASS
+  numerals_checks: 9/9 PASS (the Roman instrument the candidacy seats answer to)
+  numeral statuses: VV = refused_hybrid (hybrid seat, the control) · LL = refused · DD = refused
+
+============================================================================
+PART 1 — THE EIGHT OPEN POSITIONS (the triad cycle, full turn)
+============================================================================
+  Greek prices (engine): Α 1 · Ε 5 · Η 8 · Ι 10 · Ο 70 · Υ 400 · Ω 800 · ΕΙ 15 · ΟΥ 470
+  the Nine sum: 1779 (record: 1,779)
+
+  seat | triad | presentation slot | value slot | agrees at δ
+  Α    | I     | 0                 | 0          | [0] (['0°'])
+  Ε    | I     | 1                 | 1          | [0] (['0°'])
+  Η    | I     | 2                 | 2          | [0] (['0°'])
+  Ι    | II    | 0                 | 0          | [0] (['0°'])
+  ΕΙ   | II    | 2                 | 1          | [1] (['120°'])
+  Ο    | II    | 1                 | 2          | [2] (['240°'])
+  Υ    | III   | 0                 | 0          | [0] (['0°'])
+  ΟΥ   | III   | 2                 | 1          | [1] (['120°'])
+  Ω    | III   | 1                 | 2          | [2] (['240°'])
+
+  Per-triad rotation table (the full turn: δ = 0, 1, 2 slots = 0°, 120°, 240°):
+    Triad I at δ=0 (0°): agrees ['Α', 'Ε', 'Η']; breaks []
+    Triad I at δ=1 (120°): agrees — none —; breaks ['Α', 'Ε', 'Η']
+    Triad I at δ=2 (240°): agrees — none —; breaks ['Α', 'Ε', 'Η']
+    Triad II at δ=0 (0°): agrees ['Ι']; breaks ['ΕΙ', 'Ο']
+    Triad II at δ=1 (120°): agrees ['ΕΙ']; breaks ['Ι', 'Ο']
+    Triad II at δ=2 (240°): agrees ['Ο']; breaks ['Ι', 'ΕΙ']
+    Triad III at δ=0 (0°): agrees ['Υ']; breaks ['ΟΥ', 'Ω']
+    Triad III at δ=1 (120°): agrees ['ΟΥ']; breaks ['Υ', 'Ω']
+    Triad III at δ=2 (240°): agrees ['Ω']; breaks ['Υ', 'ΟΥ']
+
+  Triad constants (one δ agreeing at ALL three seats): Triad I at δ=0 (0°)
+
+  Global rotation table (all nine seats at one δ):
+    δ=0 (0°): 5/9 agree — ['Α', 'Ε', 'Η', 'Ι', 'Υ']
+    δ=1 (120°): 2/9 agree — ['ΕΙ', 'ΟΥ']
+    δ=2 (240°): 2/9 agree — ['Ο', 'Ω']
+
+  Positive control — Α (the one fixed seat): presentation slot 0, value slot 0, agrees at δ [0] — the machinery recognises the record's one fixed position at the identity rotation.
+
+----------------------------------------------------------------------------
+PART 1b — THE WHEEL'S FULL TURN (13 rotations × 360/13° ≈ 27.69°)
+----------------------------------------------------------------------------
+  ring prices: [1, 5, 8, 10, 70, 400, 800, 15, 470, 3, 6, 20, 529]
+  nine 1779 · relations 29 · ring 1808 · οὐδέν 529 (record: 1,779 · 29 · 1,808 · 529)
+  clock {13/5} from Α: Α → Υ → MIRROR ϛʹ → Η → ΕΙ → ZERO οὐδέν → Ο → OFFSET γʹ → Ε → Ω → REFUSAL κʹ → Ι → ΟΥ
+    k= 0 (  0.00°): traversal witness agrees with presentation at 5/9 ['Α', 'Ο', 'Υ', 'Ω', 'ΟΥ']; with value at 2/9 ['Α', 'Υ']
+    k= 1 ( 27.69°): traversal witness agrees with presentation at 5/9 ['Α', 'Ο', 'Υ', 'Ω', 'ΟΥ']; with value at 2/9 ['Α', 'Υ']
+    k= 2 ( 55.38°): traversal witness agrees with presentation at 5/9 ['Α', 'Ο', 'Υ', 'Ω', 'ΟΥ']; with value at 2/9 ['Α', 'Υ']
+    k= 3 ( 83.08°): traversal witness agrees with presentation at 5/9 ['Α', 'Ο', 'Υ', 'Ω', 'ΟΥ']; with value at 2/9 ['Α', 'Υ']
+    k= 4 (110.77°): traversal witness agrees with presentation at 5/9 ['Α', 'Ο', 'Υ', 'Ω', 'ΟΥ']; with value at 2/9 ['Α', 'Υ']
+    k= 5 (138.46°): traversal witness agrees with presentation at 5/9 ['Α', 'Ο', 'Υ', 'Ω', 'ΟΥ']; with value at 2/9 ['Α', 'Υ']
+    k= 6 (166.15°): traversal witness agrees with presentation at 5/9 ['Α', 'Ο', 'Υ', 'Ω', 'ΟΥ']; with value at 2/9 ['Α', 'Υ']
+    k= 7 (193.85°): traversal witness agrees with presentation at 5/9 ['Α', 'Ο', 'Υ', 'Ω', 'ΟΥ']; with value at 2/9 ['Α', 'Υ']
+    k= 8 (221.54°): traversal witness agrees with presentation at 5/9 ['Α', 'Ο', 'Υ', 'Ω', 'ΟΥ']; with value at 2/9 ['Α', 'Υ']
+    k= 9 (249.23°): traversal witness agrees with presentation at 5/9 ['Α', 'Ο', 'Υ', 'Ω', 'ΟΥ']; with value at 2/9 ['Α', 'Υ']
+    k=10 (276.92°): traversal witness agrees with presentation at 5/9 ['Α', 'Ο', 'Υ', 'Ω', 'ΟΥ']; with value at 2/9 ['Α', 'Υ']
+    k=11 (304.62°): traversal witness agrees with presentation at 5/9 ['Α', 'Ο', 'Υ', 'Ω', 'ΟΥ']; with value at 2/9 ['Α', 'Υ']
+    k=12 (332.31°): traversal witness agrees with presentation at 5/9 ['Α', 'Ο', 'Υ', 'Ω', 'ΟΥ']; with value at 2/9 ['Α', 'Υ']
+  the agreement vector is IDENTICAL at all 13 rotations — the full turn is run entire, and rotation of the wheel neither gains nor loses one agreement: the parting is in the witnesses, not in the wheel's turning.
+
+============================================================================
+PART 2 — THE HYBRID CANDIDACY (the 44-cycle, full turn)
+============================================================================
+  Relations (from VV's seating of record): H1 ordinal = 44 (31 + 13, the poles' sum) · H2 Agrippa = 400 (UU == VV).
+  Poles re-weighed: VV ordinal 44, Agrippa 400; UU Agrippa 400 — H1/H2 targets stand as the record prints them.
+
+  VV — POSITIVE CONTROL (the seated hybrid): ordinal 44, Agrippa 400
+    H1 alone: exact δ [0] · on the 44-cycle δ [0] (['0.00°'])
+    H2 alone: exact δ [0] · on the 44-cycle δ [0] (['0.00°'])
+    JOINT (offset AND setoff land together): exact [0] · on the 44-cycle [0]
+
+  LL — candidate: ordinal 24, Agrippa 40
+    H1 alone: exact δ [20] · on the 44-cycle δ [20] (['163.64°'])
+    H2 alone: exact δ [] · on the 44-cycle δ [8] (['65.45°'])
+    JOINT (offset AND setoff land together): exact — none — · on the 44-cycle — none —
+    the parting, at its coordinate: the offset that satisfies H1 (δ=20) sets off at Agrippa to 60, not 400; the offset that satisfies H2 on the cycle (δ=8) sets off at the ordinal to 32, not 44.
+
+  DD — candidate: ordinal 8, Agrippa 8
+    H1 alone: exact δ [36] · on the 44-cycle δ [36] (['294.55°'])
+    H2 alone: exact δ [] · on the 44-cycle δ [40] (['327.27°'])
+    JOINT (offset AND setoff land together): exact — none — · on the 44-cycle — none —
+    the parting, at its coordinate: the offset that satisfies H1 (δ=36) sets off at Agrippa to 44, not 400; the offset that satisfies H2 on the cycle (δ=40) sets off at the ordinal to 48, not 44.
+
+  QQ — NEGATIVE CONTROL (never proposed): ordinal 34, Agrippa 140
+    H1 alone: exact δ [10] · on the 44-cycle δ [10] (['81.82°'])
+    H2 alone: exact δ [] · on the 44-cycle δ [40] (['327.27°'])
+    JOINT (offset AND setoff land together): exact — none — · on the 44-cycle — none —
+    the parting, at its coordinate: the offset that satisfies H1 (δ=10) sets off at Agrippa to 150, not 400; the offset that satisfies H2 on the cycle (δ=40) sets off at the ordinal to 74, not 44.
+
+============================================================================
+PART 3 — METHOD I's UPPER OCTAVE STATIONS (the octave, six full turns)
+============================================================================
+
+  AA: raw 2 Hz, lifts 6, Method I seat 128 Hz · Method II pitch 432.00 Hz
+    turn 0 (0°): station 128 Hz · Δ -304.00 Hz · -2105.9 cents
+    turn 1 (360°): station 256 Hz · Δ -176.00 Hz · -905.9 cents
+    turn 2 (720°): station 512 Hz · Δ +80.00 Hz · +294.1 cents
+    turn 3 (1080°): station 1024 Hz · Δ +592.00 Hz · +1494.1 cents
+    turn 4 (1440°): station 2048 Hz · Δ +1616.00 Hz · +2694.1 cents
+    turn 5 (1800°): station 4096 Hz · Δ +3664.00 Hz · +3894.1 cents
+
+  BB: raw 4 Hz, lifts 5, Method I seat 128 Hz · Method II pitch 484.90 Hz
+    turn 0 (0°): station 128 Hz · Δ -356.90 Hz · -2305.9 cents
+    turn 1 (360°): station 256 Hz · Δ -228.90 Hz · -1105.9 cents
+    turn 2 (720°): station 512 Hz · Δ +27.10 Hz · +94.1 cents
+    turn 3 (1080°): station 1024 Hz · Δ +539.10 Hz · +1294.1 cents
+    turn 4 (1440°): station 2048 Hz · Δ +1563.10 Hz · +2494.1 cents
+    turn 5 (1800°): station 4096 Hz · Δ +3611.10 Hz · +3694.1 cents
+
+  CC: raw 6 Hz, lifts 5, Method I seat 192 Hz · Method II pitch 256.87 Hz
+    turn 0 (0°): station 192 Hz · Δ -64.87 Hz · -503.9 cents
+    turn 1 (360°): station 384 Hz · Δ +127.13 Hz · +696.1 cents
+    turn 2 (720°): station 768 Hz · Δ +511.13 Hz · +1896.1 cents
+    turn 3 (1080°): station 1536 Hz · Δ +1279.13 Hz · +3096.1 cents
+    turn 4 (1440°): station 3072 Hz · Δ +2815.13 Hz · +4296.1 cents
+    turn 5 (1800°): station 6144 Hz · Δ +5887.13 Hz · +5496.1 cents
+
+  DD: raw 8 Hz, lifts 4, Method I seat 128 Hz · Method II pitch 288.33 Hz
+    turn 0 (0°): station 128 Hz · Δ -160.33 Hz · -1405.9 cents
+    turn 1 (360°): station 256 Hz · Δ -32.33 Hz · -205.9 cents
+    turn 2 (720°): station 512 Hz · Δ +223.67 Hz · +994.1 cents
+    turn 3 (1080°): station 1024 Hz · Δ +735.67 Hz · +2194.1 cents
+    turn 4 (1440°): station 2048 Hz · Δ +1759.67 Hz · +3394.1 cents
+    turn 5 (1800°): station 4096 Hz · Δ +3807.67 Hz · +4594.1 cents
+
+  EE: raw 10 Hz, lifts 4, Method I seat 160 Hz · Method II pitch 323.63 Hz
+    turn 0 (0°): station 160 Hz · Δ -163.63 Hz · -1219.6 cents
+    turn 1 (360°): station 320 Hz · Δ -3.63 Hz · -19.6 cents
+    turn 2 (720°): station 640 Hz · Δ +316.37 Hz · +1180.4 cents
+    turn 3 (1080°): station 1280 Hz · Δ +956.37 Hz · +2380.4 cents
+    turn 4 (1440°): station 2560 Hz · Δ +2236.37 Hz · +3580.4 cents
+    turn 5 (1800°): station 5120 Hz · Δ +4796.37 Hz · +4780.4 cents
+
+  FF: raw 12 Hz, lifts 4, Method I seat 192 Hz · Method II pitch 342.88 Hz
+    turn 0 (0°): station 192 Hz · Δ -150.88 Hz · -1003.9 cents
+    turn 1 (360°): station 384 Hz · Δ +41.12 Hz · +196.1 cents
+    turn 2 (720°): station 768 Hz · Δ +425.12 Hz · +1396.1 cents
+    turn 3 (1080°): station 1536 Hz · Δ +1193.12 Hz · +2596.1 cents
+    turn 4 (1440°): station 3072 Hz · Δ +2729.12 Hz · +3796.1 cents
+    turn 5 (1800°): station 6144 Hz · Δ +5801.12 Hz · +4996.1 cents
+
+  GG: raw 14 Hz, lifts 3, Method I seat 112 Hz · Method II pitch 384.87 Hz
+    turn 0 (0°): station 112 Hz · Δ -272.87 Hz · -2137.0 cents
+    turn 1 (360°): station 224 Hz · Δ -160.87 Hz · -937.0 cents
+    turn 2 (720°): station 448 Hz · Δ +63.13 Hz · +263.0 cents
+    turn 3 (1080°): station 896 Hz · Δ +511.13 Hz · +1463.0 cents
+    turn 4 (1440°): station 1792 Hz · Δ +1407.13 Hz · +2663.0 cents
+    turn 5 (1800°): station 3584 Hz · Δ +3199.13 Hz · +3863.0 cents
+
+  Agreements in six full turns, all seven pairs: NONE (no station coincides with its Method II pitch).
+  Nearest approach in the whole sweep: EE at turn 1 — -3.63 Hz (-19.6 cents) from its Method II pitch: the master's printed boundary (EE, 320 vs 323.63, 3.63 Hz) reproduced by the run.
+
+============================================================================
+SWEEP COMPLETE — the full turn was run for every seat; nothing above this line seats anything.
+============================================================================
