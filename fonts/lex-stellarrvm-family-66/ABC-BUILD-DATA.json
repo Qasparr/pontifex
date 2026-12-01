@@ -1,0 +1,1031 @@
+{
+  "build": "Lex Stellarrvm ABC — the Familia notation seat (v2)",
+  "family": "Lex Stellarrvm ABC",
+  "file": "LexStellarrvm-ABC.ttf",
+  "base_face": "DejaVu Serif",
+  "base_license": "DejaVu Fonts License (Bitstream Vera terms; DejaVu changes in the public domain)",
+  "base_source": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+  "abc_standard": "The abc standard v2.2 (draft), abcnotation.com/wiki/abc:standard:v2.2",
+  "charset_count": 98,
+  "charset": [
+    {
+      "char": " ",
+      "codepoint": "U+0020",
+      "function": "Separator — unspaced notes beam together; spacing is legibility, not sound",
+      "standard": "§4.7",
+      "house": "No weight; the weighing parser skips it.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "!",
+      "codepoint": "U+0021",
+      "function": "Decoration delimiter — !trill!, !fermata!, the dynamics !pppp!–!ffff!, !crescendo(! and kin",
+      "standard": "§4.14",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "\"",
+      "codepoint": "U+0022",
+      "function": "Annotation and chord-symbol quotes — \"Gm7\", \"^text\" above the staff",
+      "standard": "§4.19",
+      "house": "Skipped by the weighing (the house parser strips inline fields; quoted text is instruction, not music).",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "#",
+      "codepoint": "U+0023",
+      "function": "Sharp sign inside key and mode names and text (K:F#m, K:C#)",
+      "standard": "§3.1.14",
+      "house": "No weight of its own; the weighing's sharp is the ^ operator.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "$",
+      "codepoint": "U+0024",
+      "function": "Text and directive use — the I:linebreak $ marker",
+      "standard": "§2.2.6",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "%",
+      "codepoint": "U+0025",
+      "function": "Comment to end of line; the %abc file marker",
+      "standard": "§2.1, §2.2.5",
+      "house": "Comments are dropped before weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "&",
+      "codepoint": "U+0026",
+      "function": "Voice overlay operator — a second voice written into one staff",
+      "standard": "§7.4",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "'",
+      "codepoint": "U+0027",
+      "function": "Octave tick — raises the note one octave per tick",
+      "standard": "§4.1",
+      "house": "Octave marks are dropped by the weighing — pitch-class level, the letter not the frequency (CONSTRUCTED convention).",
+      "drawing": "DRAWN — purpose-cut at the desk for this seat (see build report §III)",
+      "present": true
+    },
+    {
+      "char": "(",
+      "codepoint": "U+0028",
+      "function": "Slur open; tuplet open — (3 is a triplet",
+      "standard": "§4.11, §4.13",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": ")",
+      "codepoint": "U+0029",
+      "function": "Slur close",
+      "standard": "§4.11",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "*",
+      "codepoint": "U+002A",
+      "function": "Lyric and symbol-line skip — one note passed with no syllable or symbol aligned",
+      "standard": "§4.15, §5",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "+",
+      "codepoint": "U+002B",
+      "function": "Field continuation prefix (+:); the complex-meter numerator, M:(2+3+2)/8; legacy +decoration+ dialect (deprecated)",
+      "standard": "§3.3, §3.1.6, §4.14",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": ",",
+      "codepoint": "U+002C",
+      "function": "Octave tick down — lowers the note one octave per comma",
+      "standard": "§4.1",
+      "house": "Dropped by the weighing, as the raised tick is.",
+      "drawing": "STOCK — the base comma's ink already sits low and tailed: a comma IS the low tick, and a redraw would only imitate it. The raised tick is drawn; the low tick's stock form is kept, with the reasoning printed here.",
+      "present": true
+    },
+    {
+      "char": "-",
+      "codepoint": "U+002D",
+      "function": "Tie — joins two notes of the same pitch",
+      "standard": "§4.11",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": ".",
+      "codepoint": "U+002E",
+      "function": "Staccato mark; dotted bar line (.|); dotted slur and dotted tie",
+      "standard": "§4.14, §4.8, §4.11",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "/",
+      "codepoint": "U+002F",
+      "function": "Note-length division — A/2, A/ (shorthand for A/2); the fractions of M:, L:, Q:",
+      "standard": "§4.3",
+      "house": "Durations are ignored by the weighing (CONSTRUCTED convention).",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "0",
+      "codepoint": "U+0030",
+      "function": "Figures — note-length multipliers (A2, A12), tuplet counts ((3), measure-rest counts (Z4), header numbers (X:1, Q:1/4=120)",
+      "standard": "§4.3, §4.13, §4.5, §3",
+      "house": "No weight — durations are ignored by the weighing (CONSTRUCTED convention).",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "1",
+      "codepoint": "U+0031",
+      "function": "Figures — note-length multipliers (A2, A12), tuplet counts ((3), measure-rest counts (Z4), header numbers (X:1, Q:1/4=120)",
+      "standard": "§4.3, §4.13, §4.5, §3",
+      "house": "No weight — durations are ignored by the weighing (CONSTRUCTED convention).",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "2",
+      "codepoint": "U+0032",
+      "function": "Figures — note-length multipliers (A2, A12), tuplet counts ((3), measure-rest counts (Z4), header numbers (X:1, Q:1/4=120)",
+      "standard": "§4.3, §4.13, §4.5, §3",
+      "house": "No weight — durations are ignored by the weighing (CONSTRUCTED convention).",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "3",
+      "codepoint": "U+0033",
+      "function": "Figures — note-length multipliers (A2, A12), tuplet counts ((3), measure-rest counts (Z4), header numbers (X:1, Q:1/4=120)",
+      "standard": "§4.3, §4.13, §4.5, §3",
+      "house": "No weight — durations are ignored by the weighing (CONSTRUCTED convention).",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "4",
+      "codepoint": "U+0034",
+      "function": "Figures — note-length multipliers (A2, A12), tuplet counts ((3), measure-rest counts (Z4), header numbers (X:1, Q:1/4=120)",
+      "standard": "§4.3, §4.13, §4.5, §3",
+      "house": "No weight — durations are ignored by the weighing (CONSTRUCTED convention).",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "5",
+      "codepoint": "U+0035",
+      "function": "Figures — note-length multipliers (A2, A12), tuplet counts ((3), measure-rest counts (Z4), header numbers (X:1, Q:1/4=120)",
+      "standard": "§4.3, §4.13, §4.5, §3",
+      "house": "No weight — durations are ignored by the weighing (CONSTRUCTED convention).",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "6",
+      "codepoint": "U+0036",
+      "function": "Figures — note-length multipliers (A2, A12), tuplet counts ((3), measure-rest counts (Z4), header numbers (X:1, Q:1/4=120)",
+      "standard": "§4.3, §4.13, §4.5, §3",
+      "house": "No weight — durations are ignored by the weighing (CONSTRUCTED convention).",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "7",
+      "codepoint": "U+0037",
+      "function": "Figures — note-length multipliers (A2, A12), tuplet counts ((3), measure-rest counts (Z4), header numbers (X:1, Q:1/4=120)",
+      "standard": "§4.3, §4.13, §4.5, §3",
+      "house": "No weight — durations are ignored by the weighing (CONSTRUCTED convention).",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "8",
+      "codepoint": "U+0038",
+      "function": "Figures — note-length multipliers (A2, A12), tuplet counts ((3), measure-rest counts (Z4), header numbers (X:1, Q:1/4=120)",
+      "standard": "§4.3, §4.13, §4.5, §3",
+      "house": "No weight — durations are ignored by the weighing (CONSTRUCTED convention).",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "9",
+      "codepoint": "U+0039",
+      "function": "Figures — note-length multipliers (A2, A12), tuplet counts ((3), measure-rest counts (Z4), header numbers (X:1, Q:1/4=120)",
+      "standard": "§4.3, §4.13, §4.5, §3",
+      "house": "No weight — durations are ignored by the weighing (CONSTRUCTED convention).",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": ":",
+      "codepoint": "U+003A",
+      "function": "The field colon — every header field is letter + colon; the repeat dots of :| |: ::",
+      "standard": "§3, §4.8",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": ";",
+      "codepoint": "U+003B",
+      "function": "Separator inside string fields (the O: origin hierarchy)",
+      "standard": "§3.1.4",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "<",
+      "codepoint": "U+003C",
+      "function": "Broken rhythm — the previous note halved, the next dotted (<< doubles the cut); the diminuendo hairpin rides !<(!, not this character",
+      "standard": "§4.4, §4.14",
+      "house": "Skipped by the weighing. Desk note: the founder's brief named > < as hairpins; in the standard they are broken-rhythm marks first, and the hairpins proper are decorations — printed here so the table teaches true.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "=",
+      "codepoint": "U+003D",
+      "function": "Natural sign — cancels a sharp or flat before the note",
+      "standard": "§4.2",
+      "house": "Accidental convention: natural +0 on the letter value (CONSTRUCTED).",
+      "drawing": "DRAWN — purpose-cut at the desk for this seat (see build report §III)",
+      "present": true
+    },
+    {
+      "char": ">",
+      "codepoint": "U+003E",
+      "function": "Broken rhythm — the previous note dotted, the next halved (>> doubles it); the crescendo hairpin rides !>(! / !crescendo(!",
+      "standard": "§4.4, §4.14",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "?",
+      "codepoint": "U+003F",
+      "function": "Text only — titles, lyrics, free text; no code role",
+      "standard": "§2.2.3",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "@",
+      "codepoint": "U+0040",
+      "function": "Text only — e.g. the e-mail addresses of the Z: field",
+      "standard": "§3.1.10",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "A",
+      "codepoint": "U+0041",
+      "function": "Note A — upper register, the ABC pitch letters C–B on the treble staff; the same letter heads the A: area (deprecated in the standard; origin rides O:) field",
+      "standard": "§4.1, §3.1",
+      "house": "House weight 1 — Latin ordinal on the letter name (ATTESTED values, pontifex/music.py NOTE_VALUES); case folds, octave dropped.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "B",
+      "codepoint": "U+0042",
+      "function": "Note B — upper register, the ABC pitch letters C–B on the treble staff; the same letter heads the B: book field",
+      "standard": "§4.1, §3.1",
+      "house": "House weight 2 — Latin ordinal on the letter name (ATTESTED values, pontifex/music.py NOTE_VALUES); case folds, octave dropped.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "C",
+      "codepoint": "U+0043",
+      "function": "Note C — upper register, the ABC pitch letters C–B on the treble staff; the same letter heads the C: composer field",
+      "standard": "§4.1, §3.1",
+      "house": "House weight 3 — Latin ordinal on the letter name (ATTESTED values, pontifex/music.py NOTE_VALUES); case folds, octave dropped.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "D",
+      "codepoint": "U+0044",
+      "function": "Note D — upper register, the ABC pitch letters C–B on the treble staff; the same letter heads the D: discography field",
+      "standard": "§4.1, §3.1",
+      "house": "House weight 4 — Latin ordinal on the letter name (ATTESTED values, pontifex/music.py NOTE_VALUES); case folds, octave dropped.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "E",
+      "codepoint": "U+0045",
+      "function": "Note E — upper register, the ABC pitch letters C–B on the treble staff",
+      "standard": "§4.1, §3.1",
+      "house": "House weight 5 — Latin ordinal on the letter name (ATTESTED values, pontifex/music.py NOTE_VALUES); case folds, octave dropped.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "F",
+      "codepoint": "U+0046",
+      "function": "Note F — upper register, the ABC pitch letters C–B on the treble staff; the same letter heads the F: file URL field",
+      "standard": "§4.1, §3.1",
+      "house": "House weight 6 — Latin ordinal on the letter name (ATTESTED values, pontifex/music.py NOTE_VALUES); case folds, octave dropped.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "G",
+      "codepoint": "U+0047",
+      "function": "Note G — upper register, the ABC pitch letters C–B on the treble staff; the same letter heads the G: group field",
+      "standard": "§4.1, §3.1",
+      "house": "House weight 7 — Latin ordinal on the letter name (ATTESTED values, pontifex/music.py NOTE_VALUES); case folds, octave dropped.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "H",
+      "codepoint": "U+0048",
+      "function": "Field letter — H: history; redefinable symbol letter, default U: H = !fermata!",
+      "standard": "§3.1, §4.16",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "I",
+      "codepoint": "U+0049",
+      "function": "Field letter — I: instruction (header, body, and inline)",
+      "standard": "§3.1, §4.16",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "J",
+      "codepoint": "U+004A",
+      "function": "Letter — heads no field in the standard's table; redefinable symbol letter (H–W assignable by U:)",
+      "standard": "§3.1, §4.16",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "K",
+      "codepoint": "U+004B",
+      "function": "Field letter — K: key — last header field; carries the clef and transposition modifiers",
+      "standard": "§3.1, §4.16",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "L",
+      "codepoint": "U+004C",
+      "function": "Field letter — L: unit note length; redefinable symbol letter, default U: L = !accent!",
+      "standard": "§3.1, §4.16",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "M",
+      "codepoint": "U+004D",
+      "function": "Field letter — M: meter; redefinable symbol letter, default U: M = !lowermordent!",
+      "standard": "§3.1, §4.16",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "N",
+      "codepoint": "U+004E",
+      "function": "Field letter — N: notes",
+      "standard": "§3.1, §4.16",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "O",
+      "codepoint": "U+004F",
+      "function": "Field letter — O: origin; redefinable symbol letter, default U: O = !coda!",
+      "standard": "§3.1, §4.16",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "P",
+      "codepoint": "U+0050",
+      "function": "Field letter — P: parts; redefinable symbol letter, default U: P = !uppermordent!",
+      "standard": "§3.1, §4.16",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "Q",
+      "codepoint": "U+0051",
+      "function": "Field letter — Q: tempo",
+      "standard": "§3.1, §4.16",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "R",
+      "codepoint": "U+0052",
+      "function": "Field letter — R: rhythm",
+      "standard": "§3.1, §4.16",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "S",
+      "codepoint": "U+0053",
+      "function": "Field letter — S: source; redefinable symbol letter, default U: S = !segno!",
+      "standard": "§3.1, §4.16",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "T",
+      "codepoint": "U+0054",
+      "function": "Field letter — T: tune title — second header field; redefinable symbol letter, default U: T = !trill!",
+      "standard": "§3.1, §4.16",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "U",
+      "codepoint": "U+0055",
+      "function": "Field letter — U: user defined — assigns the redefinable symbols",
+      "standard": "§3.1, §4.16",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "V",
+      "codepoint": "U+0056",
+      "function": "Field letter — V: voice",
+      "standard": "§3.1, §4.16",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "W",
+      "codepoint": "U+0057",
+      "function": "Field letter — W: words (printed after the tune)",
+      "standard": "§3.1, §4.16",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "X",
+      "codepoint": "U+0058",
+      "function": "Field letter — X: reference number — first header field; also the multi-measure invisible rest (X4)",
+      "standard": "§3.1",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "Y",
+      "codepoint": "U+0059",
+      "function": "Letter — heads no field in the standard's table; text role only (titles, lyrics, free text)",
+      "standard": "§3.1",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "Z",
+      "codepoint": "U+005A",
+      "function": "Field letter — Z: transcription",
+      "standard": "§3.1",
+      "house": "No pitch weight — the ABC bank weighs A–G only; every other letter weighs 0.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "[",
+      "codepoint": "U+005B",
+      "function": "Chord open; inline-field open ([K:...]); variant-ending open ([1); thick-thin bar ([|)",
+      "standard": "§4.17, §3.2, §4.9, §4.8",
+      "house": "Brackets are transparent to the weighing — chord tones are weighed in order (CONSTRUCTED convention).",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "\\",
+      "codepoint": "U+005C",
+      "function": "Continuation — suppresses the typeset line break in music code",
+      "standard": "§2.2.6",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "]",
+      "codepoint": "U+005D",
+      "function": "Chord close; the thin-thick bar |]",
+      "standard": "§4.17, §4.8",
+      "house": "Transparent to the weighing, as its open bracket is.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "^",
+      "codepoint": "U+005E",
+      "function": "Sharp sign — raises the note a semitone (^^ double sharp)",
+      "standard": "§4.2",
+      "house": "Accidental convention: sharp +1 on the letter value (CONSTRUCTED).",
+      "drawing": "DRAWN — purpose-cut at the desk for this seat (see build report §III)",
+      "present": true
+    },
+    {
+      "char": "_",
+      "codepoint": "U+005F",
+      "function": "Flat sign — lowers the note a semitone (__ double flat)",
+      "standard": "§4.2",
+      "house": "Accidental convention: flat −1 on the letter value (CONSTRUCTED).",
+      "drawing": "DRAWN — purpose-cut at the desk for this seat (see build report §III)",
+      "present": true
+    },
+    {
+      "char": "`",
+      "codepoint": "U+0060",
+      "function": "Beaming legibility mark — ignored by programs, frees the eye inside a beam",
+      "standard": "§4.7",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "a",
+      "codepoint": "U+0061",
+      "function": "Note a — lower register, one octave above the capital A",
+      "standard": "§4.1",
+      "house": "House weight 1 — the letter's value; case folds in the weighing.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "b",
+      "codepoint": "U+0062",
+      "function": "Note b — lower register, one octave above the capital B",
+      "standard": "§4.1",
+      "house": "House weight 2 — the letter's value; case folds in the weighing.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "c",
+      "codepoint": "U+0063",
+      "function": "Note c — lower register, one octave above the capital C",
+      "standard": "§4.1",
+      "house": "House weight 3 — the letter's value; case folds in the weighing.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "d",
+      "codepoint": "U+0064",
+      "function": "Note d — lower register, one octave above the capital D",
+      "standard": "§4.1",
+      "house": "House weight 4 — the letter's value; case folds in the weighing.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "e",
+      "codepoint": "U+0065",
+      "function": "Note e — lower register, one octave above the capital E",
+      "standard": "§4.1",
+      "house": "House weight 5 — the letter's value; case folds in the weighing.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "f",
+      "codepoint": "U+0066",
+      "function": "Note f — lower register, one octave above the capital F",
+      "standard": "§4.1",
+      "house": "House weight 6 — the letter's value; case folds in the weighing.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "g",
+      "codepoint": "U+0067",
+      "function": "Note g — lower register, one octave above the capital G",
+      "standard": "§4.1",
+      "house": "House weight 7 — the letter's value; case folds in the weighing.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "h",
+      "codepoint": "U+0068",
+      "function": "Redefinable symbol letter (h–w assignable by U:)",
+      "standard": "§4.16",
+      "house": "No pitch weight — weighs 0 in the ABC bank.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "i",
+      "codepoint": "U+0069",
+      "function": "Redefinable symbol letter (h–w assignable by U:)",
+      "standard": "§4.16",
+      "house": "No pitch weight — weighs 0 in the ABC bank.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "j",
+      "codepoint": "U+006A",
+      "function": "Redefinable symbol letter (h–w assignable by U:)",
+      "standard": "§4.16",
+      "house": "No pitch weight — weighs 0 in the ABC bank.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "k",
+      "codepoint": "U+006B",
+      "function": "Redefinable symbol letter (h–w assignable by U:)",
+      "standard": "§4.16",
+      "house": "No pitch weight — weighs 0 in the ABC bank.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "l",
+      "codepoint": "U+006C",
+      "function": "Redefinable symbol letter (h–w assignable by U:)",
+      "standard": "§4.16",
+      "house": "No pitch weight — weighs 0 in the ABC bank.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "m",
+      "codepoint": "U+006D",
+      "function": "Redefinable symbol letter (h–w assignable by U:); also the m: macro field letter",
+      "standard": "§4.16, §3.1",
+      "house": "No pitch weight — weighs 0 in the ABC bank.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "n",
+      "codepoint": "U+006E",
+      "function": "Redefinable symbol letter (h–w assignable by U:)",
+      "standard": "§4.16",
+      "house": "No pitch weight — weighs 0 in the ABC bank.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "o",
+      "codepoint": "U+006F",
+      "function": "Redefinable symbol letter (h–w assignable by U:)",
+      "standard": "§4.16",
+      "house": "No pitch weight — weighs 0 in the ABC bank.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "p",
+      "codepoint": "U+0070",
+      "function": "Redefinable symbol letter (h–w assignable by U:)",
+      "standard": "§4.16",
+      "house": "No pitch weight — weighs 0 in the ABC bank.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "q",
+      "codepoint": "U+0071",
+      "function": "Redefinable symbol letter (h–w assignable by U:)",
+      "standard": "§4.16",
+      "house": "No pitch weight — weighs 0 in the ABC bank.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "r",
+      "codepoint": "U+0072",
+      "function": "Redefinable symbol letter (h–w assignable by U:); also the r: remark field letter",
+      "standard": "§4.16, §3.1",
+      "house": "No pitch weight — weighs 0 in the ABC bank.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "s",
+      "codepoint": "U+0073",
+      "function": "Redefinable symbol letter (h–w assignable by U:); also the s: symbol line field letter",
+      "standard": "§4.16, §3.1",
+      "house": "No pitch weight — weighs 0 in the ABC bank.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "t",
+      "codepoint": "U+0074",
+      "function": "Redefinable symbol letter (h–w assignable by U:)",
+      "standard": "§4.16",
+      "house": "No pitch weight — weighs 0 in the ABC bank.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "u",
+      "codepoint": "U+0075",
+      "function": "Redefinable symbol letter (h–w assignable by U:); default U: u = !upbow!",
+      "standard": "§4.16",
+      "house": "No pitch weight — weighs 0 in the ABC bank.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "v",
+      "codepoint": "U+0076",
+      "function": "Redefinable symbol letter (h–w assignable by U:); default U: v = !downbow!",
+      "standard": "§4.16",
+      "house": "No pitch weight — weighs 0 in the ABC bank.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "w",
+      "codepoint": "U+0077",
+      "function": "Redefinable symbol letter (h–w assignable by U:); also the w: words (lyrics aligned to the notes) field letter",
+      "standard": "§4.16, §3.1",
+      "house": "No pitch weight — weighs 0 in the ABC bank.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "x",
+      "codepoint": "U+0078",
+      "function": "Invisible rest — silence that prints nothing",
+      "standard": "§4.5",
+      "house": "Silence — skipped, not zeroed, as every rest is in the house parser.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "y",
+      "codepoint": "U+0079",
+      "function": "Spacer — carries decorations between notes",
+      "standard": "§4.14",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "z",
+      "codepoint": "U+007A",
+      "function": "Rest — printed silence, lengthened like a note (z2, z4)",
+      "standard": "§4.5",
+      "house": "Silence — skipped, not zeroed; the standing doctrine of the house parser.",
+      "drawing": "STOCK — the master's letterform stands; this seat's work on the letters is the gate, not a redraw",
+      "present": true
+    },
+    {
+      "char": "{",
+      "codepoint": "U+007B",
+      "function": "Grace notes open — {GdGe}; {/ opens an acciaccatura",
+      "standard": "§4.12",
+      "house": "Grace letters are weighed as letters by the house parser; the braces are transparent to it.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "|",
+      "codepoint": "U+007C",
+      "function": "Bar line — and the stock of |] || [| |: :| ::",
+      "standard": "§4.8",
+      "house": "Skipped by the weighing.",
+      "drawing": "DRAWN — purpose-cut at the desk for this seat (see build report §III)",
+      "present": true
+    },
+    {
+      "char": "}",
+      "codepoint": "U+007D",
+      "function": "Grace notes close",
+      "standard": "§4.12",
+      "house": "Transparent to the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "~",
+      "codepoint": "U+007E",
+      "function": "Irish roll (default U: ~ = !roll!); lyric syllable join in w: lines",
+      "standard": "§4.14, §4.16, §5",
+      "house": "Skipped by the weighing.",
+      "drawing": "STOCK — rides the base face's outline unchanged (stated, not hidden)",
+      "present": true
+    },
+    {
+      "char": "♭",
+      "codepoint": "U+266D",
+      "function": "MUSIC FLAT SIGN — The flat sign itself, for key signatures and text (K:Eb) where the sign, not the _ operator, is wanted",
+      "standard": "§3.1.14, §4.2",
+      "house": "No weight of its own; the weighing's accidentals are the ^ _ = operators.",
+      "drawing": "DRAWN — purpose-cut at the desk for this seat (see build report §III)",
+      "present": true
+    },
+    {
+      "char": "♮",
+      "codepoint": "U+266E",
+      "function": "MUSIC NATURAL SIGN — The natural sign itself, for key signatures and text",
+      "standard": "§3.1.14, §4.2",
+      "house": "No weight of its own; the weighing's accidentals are the ^ _ = operators.",
+      "drawing": "DRAWN — purpose-cut at the desk for this seat (see build report §III)",
+      "present": true
+    },
+    {
+      "char": "♯",
+      "codepoint": "U+266F",
+      "function": "MUSIC SHARP SIGN — The sharp sign itself, for key signatures and text (K:F# written with the sign)",
+      "standard": "§3.1.14, §4.2",
+      "house": "No weight of its own; the weighing's accidentals are the ^ _ = operators.",
+      "drawing": "DRAWN — purpose-cut at the desk for this seat (see build report §III)",
+      "present": true
+    }
+  ],
+  "drawn_seats": {
+    "^": {
+      "glyph": "asciicircum",
+      "codepoint": "U+005E",
+      "advance_before": 1716,
+      "advance_after": 720,
+      "bounds": [
+        60,
+        300,
+        780,
+        1080
+      ],
+      "outline_differs_from_base": true,
+      "component_users_in_base": []
+    },
+    "_": {
+      "glyph": "underscore",
+      "codepoint": "U+005F",
+      "advance_before": 1024,
+      "advance_after": 720,
+      "bounds": [
+        60,
+        -200,
+        660,
+        -60
+      ],
+      "outline_differs_from_base": true,
+      "component_users_in_base": []
+    },
+    "=": {
+      "glyph": "equal",
+      "codepoint": "U+003D",
+      "advance_before": 1716,
+      "advance_after": 760,
+      "bounds": [
+        80,
+        300,
+        680,
+        760
+      ],
+      "outline_differs_from_base": true,
+      "component_users_in_base": []
+    },
+    "'": {
+      "glyph": "quotesingle",
+      "codepoint": "U+0027",
+      "advance_before": 563,
+      "advance_after": 563,
+      "bounds": [
+        120,
+        900,
+        470,
+        1520
+      ],
+      "outline_differs_from_base": true,
+      "component_users_in_base": []
+    },
+    "|": {
+      "glyph": "bar",
+      "codepoint": "U+007C",
+      "advance_before": 690,
+      "advance_after": 690,
+      "bounds": [
+        280,
+        -260,
+        410,
+        1560
+      ],
+      "outline_differs_from_base": true,
+      "component_users_in_base": []
+    },
+    "♭": {
+      "glyph": "uni266D",
+      "codepoint": "U+266D",
+      "advance_before": 966,
+      "advance_after": 900,
+      "bounds": [
+        90,
+        -30,
+        790,
+        1300
+      ],
+      "outline_differs_from_base": true,
+      "component_users_in_base": []
+    },
+    "♮": {
+      "glyph": "uni266E",
+      "codepoint": "U+266E",
+      "advance_before": 732,
+      "advance_after": 980,
+      "bounds": [
+        70,
+        -180,
+        840,
+        1300
+      ],
+      "outline_differs_from_base": true,
+      "component_users_in_base": []
+    },
+    "♯": {
+      "glyph": "uni266F",
+      "codepoint": "U+266F",
+      "advance_before": 991,
+      "advance_after": 1080,
+      "bounds": [
+        40,
+        -60,
+        1040,
+        1240
+      ],
+      "outline_differs_from_base": true,
+      "component_users_in_base": []
+    }
+  },
+  "flat_counter_open": true,
+  "v1_of_record": {
+    "file": "/home/hatch/workspace/templates/LexStellarrvm-ABC.ttf",
+    "bytes": 33492,
+    "sha256": "b1a5c0a147cb1e7e22acd8dadce984d7f8c76650b250d19c5988925c4f64a619",
+    "glyphs_maxp": 176,
+    "cmap_codepoints": 173,
+    "family_id1": "Lex Stellarrvm",
+    "style_id2": "ABC Notation"
+  },
+  "font": {
+    "sfnt_version": "\u0000\u0001\u0000\u0000",
+    "is_truetype_flavour": true,
+    "glyph_count_cmap": 3447,
+    "family_name_id1": "Lex Stellarrvm ABC",
+    "full_name_id4": "Lex Stellarrvm ABC Regular",
+    "postscript_name_id6": "LexStellarrvmABC-Regular",
+    "description_id10": "Lex Stellarrvm Family-66 house edition — the ABC notation seat. Composition: renamed copy of DejaVu Serif (the Familia master base) with eight purpose-drawn glyphs replacing the base outlines — U+005E circumflex (the ABC sharp operator), U+005F underscore (flat operator), U+003D equals (natural operator), U+266D MUSIC FLAT SIGN, U+266E MUSIC NATURAL SIGN, U+266F MUSIC SHARP SIGN, U+0027 apostrophe (octave tick), U+007C vertical line (barline) — drawn at the desk in the master face's serif idiom; all other outlines unchanged from the base face. Base license: DejaVu Fonts License (Bitstream Vera terms; DejaVu changes in the public domain). House architecture: Lex Stellarrvm Family-66, ABC seat struck 2026-12-01 as version 2.000 of the ABC face; the hand-drawn v1 of 2026-11-15 stands unaltered on the house font shelf (templates/).",
+    "bytes": 378668,
+    "sha256": "c5d9ee543258f72c513e6975c7e0e741c8b66769f797ed6461d3ac0e9b1e0e1d"
+  },
+  "glyph_gate": "PASS",
+  "missing": []
+}
