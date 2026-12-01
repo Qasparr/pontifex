@@ -1,0 +1,87 @@
+========================================================================
+MOBIUS BAND FRAME TRANSPORT
+========================================================================
+Centreline radius R = 2.0, half-width w = 0.5
+X(u,v) = ((R + v cos(u/2)) cos u, (R + v cos(u/2)) sin u, v sin(u/2))
+Frame at v=0:  t = Xu/|Xu| (tangent),  e = Xv/|Xv| (transverse),
+               n = t x e (surface normal)
+
+--- u = 0 ---
+  centreline point X(u,0) = [+2.0000000000 +0.0000000000 +0.0000000000]
+  tangent     t           = [-0.0000000000 +1.0000000000 +0.0000000000]
+  transverse  e           = [+1.0000000000 +0.0000000000 +0.0000000000]
+  normal      n           = [+0.0000000000 +0.0000000000 -1.0000000000]
+
+--- u = 2*pi (ONE circuit) ---
+  centreline point X(u,0) = [+2.0000000000 -0.0000000000 +0.0000000000]
+  tangent     t           = [+0.0000000000 +1.0000000000 -0.0000000000]
+  transverse  e           = [-1.0000000000 +0.0000000000 +0.0000000000]
+  normal      n           = [+0.0000000000 -0.0000000000 +1.0000000000]
+
+--- u = 4*pi (TWO circuits) ---
+  centreline point X(u,0) = [+2.0000000000 -0.0000000000 -0.0000000000]
+  tangent     t           = [+0.0000000000 +1.0000000000 +0.0000000000]
+  transverse  e           = [+1.0000000000 -0.0000000000 -0.0000000000]
+  normal      n           = [-0.0000000000 +0.0000000000 -1.0000000000]
+
+--- Comparison: one circuit vs start ---
+  e(2pi) + e(0)  = [+0.0000000000 +0.0000000000 +0.0000000000]   (zero => e negated)
+  n(2pi) + n(0)  = [+0.0000000000 -0.0000000000 +0.0000000000]   (zero => n negated)
+  t(2pi) - t(0)  = [+0.0000000000 +0.0000000000 -0.0000000000]   (zero => t unchanged)
+  |e(2pi) + e(0)| = 2.738e-16
+  |n(2pi) + n(0)| = 1.225e-16
+
+--- Comparison: two circuits vs start ---
+  e(4pi) - e(0)  = [+0.0000000000 -0.0000000000 -0.0000000000]   (zero => e restored)
+  n(4pi) - n(0)  = [-0.0000000000 +0.0000000000 +0.0000000000]   (zero => n restored)
+  t(4pi) - t(0)  = [+0.0000000000 +0.0000000000 +0.0000000000]   (zero => t restored)
+  |e(4pi) - e(0)| = 5.477e-16
+  |n(4pi) - n(0)| = 2.449e-16
+  |t(4pi) - t(0)| = 4.899e-16
+
+========================================================================
+SANITY CHECK A: orthonormality along the path, u in [0, 4*pi]
+========================================================================
+  samples checked                 = 4001
+  max |Gram - I| deviation        = 8.882e-16
+
+========================================================================
+SANITY CHECK B: non-orientability (same point, opposite normal)
+========================================================================
+  X(0,0)    = [+2.0000000000 +0.0000000000 +0.0000000000]
+  X(2pi,0)  = [+2.0000000000 -0.0000000000 +0.0000000000]
+  |X(2pi,0) - X(0,0)|   = 4.899e-16  (same point)
+  n(0)                  = [+0.0000000000 +0.0000000000 -1.0000000000]
+  n(2pi)                = [+0.0000000000 -0.0000000000 +1.0000000000]
+  |n(2pi) + n(0)|       = 1.225e-16  (n(2pi) = -n(0))
+  n(2pi) . n(0)         = -1.0000000000  (-1 => exactly opposite)
+
+========================================================================
+PART 3 (ALGEBRA, SEPARATE FROM THE BAND): spinor under rotation
+========================================================================
+Rotation about the fixed z-axis by theta acts on a two-component
+spinor as U(theta) = exp(-i theta sigma_z / 2)
+                   = diag(exp(-i theta/2), exp(+i theta/2)).
+Initial spinor psi(0) = (1/sqrt(2)) * (1, 1), chosen generic so
+that an overall sign flip is visible in both components.
+
+--- theta = 0 ---
+  exp(-i theta/2) = +1.0000000000-0.0000000000j
+  psi(theta)      = (+0.7071067812+0.0000000000j, +0.7071067812+0.0000000000j)
+  psi / psi(0)    = (+1.0000000000+0.0000000000j, +1.0000000000+0.0000000000j)   (overall factor)
+
+--- theta = 2*pi ---
+  exp(-i theta/2) = -1.0000000000-0.0000000000j
+  psi(theta)      = (-0.7071067812-0.0000000000j, -0.7071067812+0.0000000000j)
+  psi / psi(0)    = (-1.0000000000-0.0000000000j, -1.0000000000+0.0000000000j)   (overall factor)
+
+--- theta = 4*pi ---
+  exp(-i theta/2) = +1.0000000000+0.0000000000j
+  psi(theta)      = (+0.7071067812+0.0000000000j, +0.7071067812-0.0000000000j)
+  psi / psi(0)    = (+1.0000000000+0.0000000000j, +1.0000000000-0.0000000000j)   (overall factor)
+
+Reading: at theta = 2*pi the overall factor is -1 in BOTH
+components (psi = -psi(0)); at theta = 4*pi it is +1
+(psi = +psi(0)). The spinor is double-valued under rotation;
+the band frame above shows the same 2pi-flip / 4pi-restore
+pattern geometrically.
