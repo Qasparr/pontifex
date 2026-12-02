@@ -1,0 +1,772 @@
+{
+ "R1_mirror": {
+  "greek": {
+   "terms": 10,
+   "constant": 0,
+   "offsets_seen": [
+    0
+   ],
+   "rev_parted": [],
+   "movers": [],
+   "undefined": []
+  },
+  "hebrew": {
+   "terms": 18,
+   "constant": 0,
+   "offsets_seen": [
+    0
+   ],
+   "rev_parted": [],
+   "movers": [],
+   "undefined": []
+  },
+  "arabic_abjad": {
+   "terms": 6,
+   "constant": 0,
+   "offsets_seen": [
+    0
+   ],
+   "rev_parted": [],
+   "movers": [],
+   "undefined": []
+  },
+  "latin_ordinal": {
+   "terms": 31,
+   "constant": 0,
+   "offsets_seen": [
+    0
+   ],
+   "rev_parted": [],
+   "movers": [],
+   "undefined": []
+  },
+  "agrippa": {
+   "terms": 9,
+   "constant": 0,
+   "offsets_seen": [
+    0
+   ],
+   "rev_parted": [],
+   "movers": [],
+   "undefined": []
+  },
+  "geez": {
+   "terms": 4,
+   "constant": 0,
+   "offsets_seen": [
+    0
+   ],
+   "rev_parted": [],
+   "movers": [],
+   "undefined": []
+  },
+  "armenian": {
+   "terms": 6,
+   "constant": 0,
+   "offsets_seen": [
+    0
+   ],
+   "rev_parted": [],
+   "movers": [],
+   "undefined": []
+  },
+  "coptic": {
+   "terms": 6,
+   "constant": 0,
+   "offsets_seen": [
+    0
+   ],
+   "rev_parted": [],
+   "movers": [],
+   "undefined": []
+  },
+  "georgian": {
+   "terms": 6,
+   "constant": 0,
+   "offsets_seen": [
+    0
+   ],
+   "rev_parted": [],
+   "movers": [],
+   "undefined": []
+  },
+  "glagolitic": {
+   "terms": 3,
+   "constant": 0,
+   "offsets_seen": [
+    0
+   ],
+   "rev_parted": [],
+   "movers": [],
+   "undefined": []
+  },
+  "cyrillic": {
+   "terms": 3,
+   "constant": 0,
+   "offsets_seen": [
+    0
+   ],
+   "rev_parted": [],
+   "movers": [],
+   "undefined": []
+  },
+  "kana": {
+   "terms": 18,
+   "constant": null,
+   "offsets_seen": [
+    -3,
+    -1,
+    0
+   ],
+   "rev_parted": [],
+   "movers": [
+    {
+     "concept": "EULER",
+     "tongue": "Japanese",
+     "word": "オイラー",
+     "value": 47,
+     "reversed": "ーライオ",
+     "rev_value": 46,
+     "rev_silent": [],
+     "offset": -1
+    },
+    {
+     "concept": "KATA:KANKU",
+     "tongue": "Japanese",
+     "word": "カンクー",
+     "value": 65,
+     "reversed": "ークンカ",
+     "rev_value": 62,
+     "rev_silent": [],
+     "offset": -3
+    }
+   ],
+   "undefined": []
+  },
+  "hangul": {
+   "terms": 13,
+   "constant": 0,
+   "offsets_seen": [
+    0
+   ],
+   "rev_parted": [],
+   "movers": [],
+   "undefined": []
+  },
+  "roman_numerals (reader)": {
+   "terms": 1,
+   "constant": null,
+   "offsets_seen": [],
+   "rev_parted": [
+    {
+     "concept": "777",
+     "tongue": "Latin",
+     "word": "DCCLXXVII",
+     "value": 777,
+     "reversed": "IIVXXLCCD",
+     "rev_value": null,
+     "rev_silent": [
+      "<door refused>"
+     ],
+     "offset": null
+    }
+   ],
+   "movers": [],
+   "undefined": [
+    {
+     "concept": "777",
+     "tongue": "Latin",
+     "word": "DCCLXXVII",
+     "value": 777,
+     "reversed": "IIVXXLCCD",
+     "rev_value": null,
+     "rev_silent": [
+      "<door refused>"
+     ],
+     "offset": null
+    }
+   ]
+  },
+  "numeral reader": {
+   "terms": 1,
+   "constant": null,
+   "offsets_seen": [],
+   "rev_parted": [
+    {
+     "concept": "777",
+     "tongue": "Japanese",
+     "word": "七百七十七",
+     "value": 777,
+     "reversed": "七十七百七",
+     "rev_value": null,
+     "rev_silent": [
+      "<door refused>"
+     ],
+     "offset": null
+    }
+   ],
+   "movers": [],
+   "undefined": [
+    {
+     "concept": "777",
+     "tongue": "Japanese",
+     "word": "七百七十七",
+     "value": 777,
+     "reversed": "七十七百七",
+     "rev_value": null,
+     "rev_silent": [
+      "<door refused>"
+     ],
+     "offset": null
+    }
+   ]
+  },
+  "ethiopic numerals": {
+   "terms": 1,
+   "constant": null,
+   "offsets_seen": [],
+   "rev_parted": [
+    {
+     "concept": "777",
+     "tongue": "Ge'ez",
+     "word": "፯፻፸፯",
+     "value": 777,
+     "reversed": "፯፸፻፯",
+     "rev_value": null,
+     "rev_silent": [
+      "<door refused>"
+     ],
+     "offset": null
+    }
+   ],
+   "movers": [],
+   "undefined": [
+    {
+     "concept": "777",
+     "tongue": "Ge'ez",
+     "word": "፯፻፸፯",
+     "value": 777,
+     "reversed": "፯፸፻፯",
+     "rev_value": null,
+     "rev_silent": [
+      "<door refused>"
+     ],
+     "offset": null
+    }
+   ]
+  },
+  "numeral reading": {
+   "terms": 1,
+   "constant": null,
+   "offsets_seen": [],
+   "rev_parted": [
+    {
+     "concept": "777",
+     "tongue": "Korean",
+     "word": "칠백칠십칠",
+     "value": 777,
+     "reversed": "칠십칠백칠",
+     "rev_value": null,
+     "rev_silent": [
+      "<door refused>"
+     ],
+     "offset": null
+    }
+   ],
+   "movers": [],
+   "undefined": [
+    {
+     "concept": "777",
+     "tongue": "Korean",
+     "word": "칠백칠십칠",
+     "value": 777,
+     "reversed": "칠십칠백칠",
+     "rev_value": null,
+     "rev_silent": [
+      "<door refused>"
+     ],
+     "offset": null
+    }
+   ]
+  }
+ },
+ "R2_inversion": {
+  "targets": [
+   27,
+   32,
+   49,
+   58,
+   65,
+   67,
+   77,
+   85,
+   93,
+   101,
+   104,
+   108,
+   119,
+   120,
+   215,
+   777
+  ],
+  "forward_pairs": 111,
+  "reverse_pairs": 111,
+  "only_forward": [],
+  "only_reverse": []
+ },
+ "R3_founding_head": {
+  "עז": 77,
+  "ܥܙ": 77,
+  "عز": 77
+ },
+ "R3_braille": {
+  "terms": 31,
+  "law": "price(pattern) = its position in the Unicode braille block + 1 (tables.py, _braille_table); the carrier offset against the ordinal is a fixed per-letter law, printed entire",
+  "letter_law": {
+   "A": 1,
+   "B": 2,
+   "C": 7,
+   "D": 22,
+   "E": 13,
+   "F": 6,
+   "G": 21,
+   "H": 12,
+   "I": 2,
+   "J": 17,
+   "K": -5,
+   "L": -4,
+   "M": 1,
+   "N": 16,
+   "O": 7,
+   "P": 0,
+   "Q": 15,
+   "R": 6,
+   "S": -4,
+   "T": 11,
+   "U": 17,
+   "V": 18,
+   "W": 36,
+   "X": 22,
+   "Y": 37,
+   "Z": 28
+  },
+  "word_offsets_distinct": [
+   -3,
+   1,
+   5,
+   11,
+   13,
+   22,
+   26,
+   28,
+   30,
+   31,
+   33,
+   35,
+   41,
+   44,
+   45,
+   46,
+   49,
+   50,
+   53,
+   57,
+   58,
+   60,
+   68,
+   69,
+   73,
+   74,
+   75,
+   76,
+   89,
+   99
+  ],
+  "sample": [
+   {
+    "word": "CIRCVLVS",
+    "ordinal": 108,
+    "braille": 158,
+    "offset": 50
+   },
+   {
+    "word": "HELIX",
+    "ordinal": 58,
+    "braille": 103,
+    "offset": 45
+   },
+   {
+    "word": "SPIRA",
+    "ordinal": 63,
+    "braille": 68,
+    "offset": 5
+   },
+   {
+    "word": "VMBRA",
+    "ordinal": 56,
+    "braille": 84,
+    "offset": 28
+   }
+  ]
+ },
+ "R3_abc": {
+  "terms": 31,
+  "rows": [
+   {
+    "word": "CIRCVLVS",
+    "ordinal": 108,
+    "abc": 6
+   },
+   {
+    "word": "HELIX",
+    "ordinal": 58,
+    "abc": 5
+   },
+   {
+    "word": "SPIRA",
+    "ordinal": 63,
+    "abc": 1
+   },
+   {
+    "word": "VMBRA",
+    "ordinal": 56,
+    "abc": 3
+   },
+   {
+    "word": "VNDA",
+    "ordinal": 41,
+    "abc": 5
+   },
+   {
+    "word": "EVLER",
+    "ordinal": 62,
+    "abc": 10
+   },
+   {
+    "word": "CIRCLE",
+    "ordinal": 50,
+    "abc": 11
+   },
+   {
+    "word": "PHASOR",
+    "ordinal": 77,
+    "abc": 1
+   },
+   {
+    "word": "SPIRAL",
+    "ordinal": 75,
+    "abc": 1
+   },
+   {
+    "word": "SHADOW",
+    "ordinal": 70,
+    "abc": 5
+   },
+   {
+    "word": "WAVE",
+    "ordinal": 51,
+    "abc": 6
+   },
+   {
+    "word": "KANA",
+    "ordinal": 27,
+    "abc": 2
+   },
+   {
+    "word": "YUZU",
+    "ordinal": 93,
+    "abc": 0
+   },
+   {
+    "word": "SHION",
+    "ordinal": 65,
+    "abc": 0
+   },
+   {
+    "word": "VNITAS",
+    "ordinal": 85,
+    "abc": 1
+   },
+   {
+    "word": "HARMONIA",
+    "ordinal": 79,
+    "abc": 2
+   },
+   {
+    "word": "CONCORDIA",
+    "ordinal": 82,
+    "abc": 11
+   },
+   {
+    "word": "BELLVM",
+    "ordinal": 66,
+    "abc": 7
+   },
+   {
+    "word": "TRIBVS",
+    "ordinal": 90,
+    "abc": 2
+   },
+   {
+    "word": "HVMANITAS",
+    "ordinal": 107,
+    "abc": 2
+   },
+   {
+    "word": "FRATERNITAS",
+    "ordinal": 131,
+    "abc": 13
+   },
+   {
+    "word": "AXONEME",
+    "ordinal": 77,
+    "abc": 11
+   },
+   {
+    "word": "VAPOUR",
+    "ordinal": 93,
+    "abc": 1
+   },
+   {
+    "word": "BLOODS",
+    "ordinal": 67,
+    "abc": 6
+   },
+   {
+    "word": "CRIPS",
+    "ordinal": 65,
+    "abc": 3
+   },
+   {
+    "word": "WESTSIDE",
+    "ordinal": 104,
+    "abc": 14
+   },
+   {
+    "word": "SOUTHSIDE",
+    "ordinal": 120,
+    "abc": 9
+   },
+   {
+    "word": "NORTE",
+    "ordinal": 72,
+    "abc": 5
+   },
+   {
+    "word": "NETA",
+    "ordinal": 40,
+    "abc": 6
+   },
+   {
+    "word": "TRINITARIOS",
+    "ordinal": 152,
+    "abc": 1
+   },
+   {
+    "word": "MS",
+    "ordinal": 32,
+    "abc": 0
+   }
+  ],
+  "note": "abc_notes prices A-G at 1-7 and all other letters 0: the offset is per-term by construction, never a constant."
+ },
+ "R3_sign": {
+  "priced": false,
+  "note": "the sign carrier carries letter sequences and handshapes; it has no bank and no offset exists to measure."
+ },
+ "passes": [
+  {
+   "pass": "RP1",
+   "movement": 6,
+   "detail": "mirror readings struck for 137 terms in 17 banks (6 movers, 4 reversals undefined by kind); inversion diffed (0 both ways); carrier constants measured"
+  },
+  {
+   "pass": "RP2",
+   "movement": 0,
+   "detail": "constants seated and the whole reverse computation re-run: no reading moved"
+  }
+ ],
+ "residue": [
+  {
+   "item": "Arabic أويلر (EULER)",
+   "class": "PARTED SPELLING",
+   "needed_adjustment": "a seat for أ in the arabic_abjad bank"
+  },
+  {
+   "item": "Latin SHADOW (SHADOW)",
+   "class": "PARTED SPELLING",
+   "needed_adjustment": "a seat for W in the agrippa bank"
+  },
+  {
+   "item": "Latin WAVE (WAVE)",
+   "class": "PARTED SPELLING",
+   "needed_adjustment": "a seat for W in the agrippa bank"
+  },
+  {
+   "item": "Glagolitic ⱄⱑⱀⱐ (SHADOW)",
+   "class": "PARTED SPELLING",
+   "needed_adjustment": "a seat for Ⱐ in the glagolitic bank"
+  },
+  {
+   "item": "Cyrillic СПИРАЛЬ (HELIX)",
+   "class": "PARTED SPELLING",
+   "needed_adjustment": "a seat for Ь in the cyrillic bank"
+  },
+  {
+   "item": "Cyrillic ТЕНЬ (SHADOW)",
+   "class": "PARTED SPELLING",
+   "needed_adjustment": "a seat for Ь in the cyrillic bank"
+  },
+  {
+   "item": "Cyrillic ЭЙЛЕР (EULER)",
+   "class": "PARTED SPELLING",
+   "needed_adjustment": "a seat for Э Й in the cyrillic bank"
+  },
+  {
+   "item": "Arabic دائرة (CIRCLE)",
+   "class": "PARTED SPELLING",
+   "needed_adjustment": "a seat for ئ ة in the arabic_abjad bank"
+  },
+  {
+   "item": "Arabic موجة (WAVE)",
+   "class": "PARTED SPELLING",
+   "needed_adjustment": "a seat for ة in the arabic_abjad bank"
+  },
+  {
+   "item": "Coptic ⲕⲱϯ (CIRCLE)",
+   "class": "PARTED SPELLING",
+   "needed_adjustment": "a seat for ϯ in the coptic bank"
+  },
+  {
+   "item": "Latin VICE LORDS (SET:VICE LORDS)",
+   "class": "PARTED SPELLING",
+   "needed_adjustment": "a seat for   in the latin_ordinal bank"
+  },
+  {
+   "item": "Latin INSANE VICE LORDS (SET:INSANE VICE LORDS)",
+   "class": "PARTED SPELLING",
+   "needed_adjustment": "a seat for     in the latin_ordinal bank"
+  },
+  {
+   "item": "Latin LATIN KINGS (SET:LATIN KINGS)",
+   "class": "PARTED SPELLING",
+   "needed_adjustment": "a seat for   in the latin_ordinal bank"
+  },
+  {
+   "item": "Latin FOLK NATION (SET:FOLK NATION)",
+   "class": "PARTED SPELLING",
+   "needed_adjustment": "a seat for   in the latin_ordinal bank"
+  },
+  {
+   "item": "Latin GANGSTER DISCIPLES (SET:GANGSTER DISCIPLES)",
+   "class": "PARTED SPELLING",
+   "needed_adjustment": "a seat for   in the latin_ordinal bank"
+  },
+  {
+   "item": "M<->W rotation pair (Check 4 control)",
+   "class": "PARTED AT THE FONT COORDINATE",
+   "needed_adjustment": "framed IoU +0.0115 at the best cut (SerifBold 0.5885 vs the 0.60 line), or a rescaling the metric forbids"
+  },
+  {
+   "item": "7 archaic Cyrillic letters (Ѡ Ѧ Ѯ Ѹ Ѿ Ꙋ Ꙍ)",
+   "class": "NOT CARRIED",
+   "needed_adjustment": "a Familia Cyrillic face that carries them; the census counts them absent"
+  },
+  {
+   "item": "Check 4(b): matched pairs running through verified mirror pairs",
+   "class": "STABLE NULL",
+   "needed_adjustment": "none exists — the count is 0 at every seam and no adjustment is a reading"
+  },
+  {
+   "item": "the four 777 numeral seats (readings, not letter spellings)",
+   "class": "REVERSAL UNDEFINED BY KIND",
+   "needed_adjustment": "none — a place-value reading has no letter reversal; the mirror law governs letter banks"
+  },
+  {
+   "item": "Japanese ヘイアン (KATA:HEIAN)",
+   "class": "FIND (isolate of record)",
+   "needed_adjustment": "none — seated in one tongue and priced onto no seam target; the isolation is the finding"
+  },
+  {
+   "item": "Japanese テッキ (KATA:TEKKI)",
+   "class": "FIND (isolate of record)",
+   "needed_adjustment": "none — seated in one tongue and priced onto no seam target; the isolation is the finding"
+  },
+  {
+   "item": "Japanese バッサイ (KATA:BASSAI)",
+   "class": "FIND (isolate of record)",
+   "needed_adjustment": "none — seated in one tongue and priced onto no seam target; the isolation is the finding"
+  },
+  {
+   "item": "Japanese エンピ (KATA:ENPI)",
+   "class": "FIND (isolate of record)",
+   "needed_adjustment": "none — seated in one tongue and priced onto no seam target; the isolation is the finding"
+  },
+  {
+   "item": "Japanese ハンゲツ (KATA:HANGETSU)",
+   "class": "FIND (isolate of record)",
+   "needed_adjustment": "none — seated in one tongue and priced onto no seam target; the isolation is the finding"
+  },
+  {
+   "item": "Japanese ジッテ (KATA:JITTE)",
+   "class": "FIND (isolate of record)",
+   "needed_adjustment": "none — seated in one tongue and priced onto no seam target; the isolation is the finding"
+  },
+  {
+   "item": "Japanese ガンカク (KATA:GANKAKU)",
+   "class": "FIND (isolate of record)",
+   "needed_adjustment": "none — seated in one tongue and priced onto no seam target; the isolation is the finding"
+  },
+  {
+   "item": "Japanese ウンス (KATA:UNSU)",
+   "class": "FIND (isolate of record)",
+   "needed_adjustment": "none — seated in one tongue and priced onto no seam target; the isolation is the finding"
+  },
+  {
+   "item": "Korean 태극이장 (POOMSAE:TAEGEUK-I)",
+   "class": "FIND (isolate of record)",
+   "needed_adjustment": "none — seated in one tongue and priced onto no seam target; the isolation is the finding"
+  },
+  {
+   "item": "Korean 태극삼장 (POOMSAE:TAEGEUK-SAM)",
+   "class": "FIND (isolate of record)",
+   "needed_adjustment": "none — seated in one tongue and priced onto no seam target; the isolation is the finding"
+  },
+  {
+   "item": "Korean 태극사장 (POOMSAE:TAEGEUK-SA)",
+   "class": "FIND (isolate of record)",
+   "needed_adjustment": "none — seated in one tongue and priced onto no seam target; the isolation is the finding"
+  },
+  {
+   "item": "Korean 태극오장 (POOMSAE:TAEGEUK-O)",
+   "class": "FIND (isolate of record)",
+   "needed_adjustment": "none — seated in one tongue and priced onto no seam target; the isolation is the finding"
+  },
+  {
+   "item": "Korean 태극육장 (POOMSAE:TAEGEUK-YUK)",
+   "class": "FIND (isolate of record)",
+   "needed_adjustment": "none — seated in one tongue and priced onto no seam target; the isolation is the finding"
+  },
+  {
+   "item": "Korean 태극팔장 (POOMSAE:TAEGEUK-PAL)",
+   "class": "FIND (isolate of record)",
+   "needed_adjustment": "none — seated in one tongue and priced onto no seam target; the isolation is the finding"
+  },
+  {
+   "item": "Latin NORTE (SET:NORTE)",
+   "class": "FIND (isolate of record)",
+   "needed_adjustment": "none — seated in one tongue and priced onto no seam target; the isolation is the finding"
+  },
+  {
+   "item": "Latin NETA (SET:NETA)",
+   "class": "FIND (isolate of record)",
+   "needed_adjustment": "none — seated in one tongue and priced onto no seam target; the isolation is the finding"
+  },
+  {
+   "item": "Latin TRINITARIOS (SET:TRINITARIOS)",
+   "class": "FIND (isolate of record)",
+   "needed_adjustment": "none — seated in one tongue and priced onto no seam target; the isolation is the finding"
+  }
+ ],
+ "closure": "the priced field closed BY AGREEMENT at RP2 (RP1 movement 6, RP2 movement 0); the residue of 36 items stands STABLE, unmoved by a full reverse pass, printed with coordinates"
+}

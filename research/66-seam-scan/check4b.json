@@ -1,0 +1,957 @@
+{
+ "BR-01": {
+  "tongues": [
+   "Greek",
+   "Hebrew"
+  ],
+  "mirror_pairs": [],
+  "matched": 2,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 180,
+  "all_through": 0
+ },
+ "BR-02": {
+  "tongues": [
+   "Greek",
+   "Arabic"
+  ],
+  "mirror_pairs": [],
+  "matched": 2,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 60,
+  "all_through": 0
+ },
+ "BR-03": {
+  "tongues": [
+   "Greek",
+   "Latin"
+  ],
+  "mirror_pairs": [],
+  "matched": 7,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 330,
+  "all_through": 0
+ },
+ "BR-04": {
+  "tongues": [
+   "Greek",
+   "Japanese"
+  ],
+  "mirror_pairs": [],
+  "matched": 3,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 90,
+  "all_through": 0
+ },
+ "BR-05": {
+  "tongues": [
+   "Greek",
+   "Ge'ez"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 50,
+  "all_through": 0
+ },
+ "BR-06": {
+  "tongues": [
+   "Greek",
+   "Armenian"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 60,
+  "all_through": 0
+ },
+ "BR-07": {
+  "tongues": [
+   "Greek",
+   "Coptic"
+  ],
+  "mirror_pairs": [
+   [
+    "ρ",
+    "ϥ"
+   ],
+   [
+    "τ",
+    "ⲧ"
+   ],
+   [
+    "ω",
+    "ⲱ"
+   ]
+  ],
+  "matched": 3,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 60,
+  "all_through": 0
+ },
+ "BR-08": {
+  "tongues": [
+   "Greek",
+   "Georgian"
+  ],
+  "mirror_pairs": [
+   [
+    "δ",
+    "ბ"
+   ],
+   [
+    "δ",
+    "გ"
+   ],
+   [
+    "δ",
+    "მ"
+   ],
+   [
+    "δ",
+    "ნ"
+   ],
+   [
+    "ρ",
+    "მ"
+   ],
+   [
+    "ρ",
+    "ძ"
+   ],
+   [
+    "ω",
+    "ო"
+   ]
+  ],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 60,
+  "all_through": 0
+ },
+ "BR-09": {
+  "tongues": [
+   "Greek",
+   "Cyrillic"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 30,
+  "all_through": 0
+ },
+ "BR-10": {
+  "tongues": [
+   "Greek",
+   "Glagolitic"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 30,
+  "all_through": 0
+ },
+ "BR-11": {
+  "tongues": [
+   "Greek",
+   "Korean"
+  ],
+  "mirror_pairs": [],
+  "matched": 2,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 60,
+  "all_through": 0
+ },
+ "BR-12": {
+  "tongues": [
+   "Hebrew",
+   "Arabic"
+  ],
+  "mirror_pairs": [],
+  "matched": 2,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 108,
+  "all_through": 0
+ },
+ "BR-13": {
+  "tongues": [
+   "Hebrew",
+   "Latin"
+  ],
+  "mirror_pairs": [],
+  "matched": 4,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 594,
+  "all_through": 0
+ },
+ "BR-14": {
+  "tongues": [
+   "Hebrew",
+   "Japanese"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 162,
+  "all_through": 0
+ },
+ "BR-15": {
+  "tongues": [
+   "Hebrew",
+   "Ge'ez"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 90,
+  "all_through": 0
+ },
+ "BR-16": {
+  "tongues": [
+   "Hebrew",
+   "Armenian"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 108,
+  "all_through": 0
+ },
+ "BR-17": {
+  "tongues": [
+   "Hebrew",
+   "Coptic"
+  ],
+  "mirror_pairs": [
+   [
+    "ח",
+    "ⲡ"
+   ]
+  ],
+  "matched": 2,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 108,
+  "all_through": 0
+ },
+ "BR-18": {
+  "tongues": [
+   "Hebrew",
+   "Georgian"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 108,
+  "all_through": 0
+ },
+ "BR-19": {
+  "tongues": [
+   "Hebrew",
+   "Cyrillic"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 54,
+  "all_through": 0
+ },
+ "BR-20": {
+  "tongues": [
+   "Hebrew",
+   "Glagolitic"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 54,
+  "all_through": 0
+ },
+ "BR-21": {
+  "tongues": [
+   "Hebrew",
+   "Korean"
+  ],
+  "mirror_pairs": [],
+  "matched": 2,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 108,
+  "all_through": 0
+ },
+ "BR-22": {
+  "tongues": [
+   "Arabic",
+   "Latin"
+  ],
+  "mirror_pairs": [],
+  "matched": 3,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 198,
+  "all_through": 0
+ },
+ "BR-23": {
+  "tongues": [
+   "Arabic",
+   "Japanese"
+  ],
+  "mirror_pairs": [],
+  "matched": 2,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 54,
+  "all_through": 0
+ },
+ "BR-24": {
+  "tongues": [
+   "Arabic",
+   "Ge'ez"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 30,
+  "all_through": 0
+ },
+ "BR-25": {
+  "tongues": [
+   "Arabic",
+   "Armenian"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 36,
+  "all_through": 0
+ },
+ "BR-26": {
+  "tongues": [
+   "Arabic",
+   "Coptic"
+  ],
+  "mirror_pairs": [
+   [
+    "ا",
+    "ⲓ"
+   ]
+  ],
+  "matched": 2,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 36,
+  "all_through": 0
+ },
+ "BR-27": {
+  "tongues": [
+   "Arabic",
+   "Georgian"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 36,
+  "all_through": 0
+ },
+ "BR-28": {
+  "tongues": [
+   "Arabic",
+   "Cyrillic"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 18,
+  "all_through": 0
+ },
+ "BR-29": {
+  "tongues": [
+   "Arabic",
+   "Glagolitic"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 18,
+  "all_through": 0
+ },
+ "BR-30": {
+  "tongues": [
+   "Arabic",
+   "Korean"
+  ],
+  "mirror_pairs": [
+   [
+    "ا",
+    "ᅵ"
+   ]
+  ],
+  "matched": 3,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 36,
+  "all_through": 0
+ },
+ "BR-31": {
+  "tongues": [
+   "Latin",
+   "Japanese"
+  ],
+  "mirror_pairs": [],
+  "matched": 6,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 297,
+  "all_through": 0
+ },
+ "BR-32": {
+  "tongues": [
+   "Latin",
+   "Ge'ez"
+  ],
+  "mirror_pairs": [
+   [
+    "T",
+    "ፐ"
+   ]
+  ],
+  "matched": 2,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 165,
+  "all_through": 0
+ },
+ "BR-33": {
+  "tongues": [
+   "Latin",
+   "Armenian"
+  ],
+  "mirror_pairs": [
+   [
+    "S",
+    "Տ"
+   ]
+  ],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 198,
+  "all_through": 0
+ },
+ "BR-34": {
+  "tongues": [
+   "Latin",
+   "Coptic"
+  ],
+  "mirror_pairs": [],
+  "matched": 3,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 198,
+  "all_through": 0
+ },
+ "BR-35": {
+  "tongues": [
+   "Latin",
+   "Georgian"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 198,
+  "all_through": 0
+ },
+ "BR-36": {
+  "tongues": [
+   "Latin",
+   "Cyrillic"
+  ],
+  "mirror_pairs": [
+   [
+    "A",
+    "А"
+   ],
+   [
+    "H",
+    "И"
+   ],
+   [
+    "H",
+    "Н"
+   ],
+   [
+    "I",
+    "І"
+   ],
+   [
+    "M",
+    "М"
+   ],
+   [
+    "O",
+    "О"
+   ],
+   [
+    "S",
+    "Ѕ"
+   ],
+   [
+    "T",
+    "Т"
+   ],
+   [
+    "X",
+    "Х"
+   ]
+  ],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 99,
+  "all_through": 31
+ },
+ "BR-37": {
+  "tongues": [
+   "Latin",
+   "Glagolitic"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 99,
+  "all_through": 0
+ },
+ "BR-38": {
+  "tongues": [
+   "Latin",
+   "Korean"
+  ],
+  "mirror_pairs": [],
+  "matched": 3,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 198,
+  "all_through": 0
+ },
+ "BR-39": {
+  "tongues": [
+   "Japanese",
+   "Ge'ez"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 45,
+  "all_through": 0
+ },
+ "BR-40": {
+  "tongues": [
+   "Japanese",
+   "Armenian"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 54,
+  "all_through": 0
+ },
+ "BR-41": {
+  "tongues": [
+   "Japanese",
+   "Coptic"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 54,
+  "all_through": 0
+ },
+ "BR-42": {
+  "tongues": [
+   "Japanese",
+   "Georgian"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 54,
+  "all_through": 0
+ },
+ "BR-43": {
+  "tongues": [
+   "Japanese",
+   "Cyrillic"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 27,
+  "all_through": 0
+ },
+ "BR-44": {
+  "tongues": [
+   "Japanese",
+   "Glagolitic"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 27,
+  "all_through": 0
+ },
+ "BR-45": {
+  "tongues": [
+   "Japanese",
+   "Korean"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 54,
+  "all_through": 0
+ },
+ "BR-46": {
+  "tongues": [
+   "Ge'ez",
+   "Armenian"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 30,
+  "all_through": 0
+ },
+ "BR-47": {
+  "tongues": [
+   "Ge'ez",
+   "Coptic"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 30,
+  "all_through": 0
+ },
+ "BR-48": {
+  "tongues": [
+   "Ge'ez",
+   "Georgian"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 30,
+  "all_through": 0
+ },
+ "BR-49": {
+  "tongues": [
+   "Ge'ez",
+   "Cyrillic"
+  ],
+  "mirror_pairs": [
+   [
+    "ፐ",
+    "Т"
+   ]
+  ],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 15,
+  "all_through": 0
+ },
+ "BR-50": {
+  "tongues": [
+   "Ge'ez",
+   "Glagolitic"
+  ],
+  "mirror_pairs": [
+   [
+    "ሐ",
+    "Ⰰ"
+   ],
+   [
+    "ሠ",
+    "Ⱎ"
+   ],
+   [
+    "ወ",
+    "Ⱇ"
+   ]
+  ],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 15,
+  "all_through": 0
+ },
+ "BR-51": {
+  "tongues": [
+   "Ge'ez",
+   "Korean"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 30,
+  "all_through": 0
+ },
+ "BR-52": {
+  "tongues": [
+   "Armenian",
+   "Coptic"
+  ],
+  "mirror_pairs": [
+   [
+    "Փ",
+    "ⲫ"
+   ]
+  ],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 36,
+  "all_through": 0
+ },
+ "BR-53": {
+  "tongues": [
+   "Armenian",
+   "Georgian"
+  ],
+  "mirror_pairs": [
+   [
+    "Ց",
+    "ვ"
+   ]
+  ],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 36,
+  "all_through": 0
+ },
+ "BR-54": {
+  "tongues": [
+   "Armenian",
+   "Cyrillic"
+  ],
+  "mirror_pairs": [
+   [
+    "Տ",
+    "Ѕ"
+   ],
+   [
+    "Փ",
+    "Ф"
+   ]
+  ],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 18,
+  "all_through": 0
+ },
+ "BR-55": {
+  "tongues": [
+   "Armenian",
+   "Glagolitic"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 18,
+  "all_through": 0
+ },
+ "BR-56": {
+  "tongues": [
+   "Armenian",
+   "Korean"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 36,
+  "all_through": 0
+ },
+ "BR-57": {
+  "tongues": [
+   "Coptic",
+   "Georgian"
+  ],
+  "mirror_pairs": [
+   [
+    "ϥ",
+    "ს"
+   ],
+   [
+    "ϥ",
+    "წ"
+   ],
+   [
+    "ϥ",
+    "ხ"
+   ],
+   [
+    "ⲱ",
+    "ო"
+   ]
+  ],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 36,
+  "all_through": 2
+ },
+ "BR-58": {
+  "tongues": [
+   "Coptic",
+   "Cyrillic"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 18,
+  "all_through": 0
+ },
+ "BR-59": {
+  "tongues": [
+   "Coptic",
+   "Glagolitic"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 18,
+  "all_through": 0
+ },
+ "BR-60": {
+  "tongues": [
+   "Coptic",
+   "Korean"
+  ],
+  "mirror_pairs": [
+   [
+    "ⲓ",
+    "ᅵ"
+   ]
+  ],
+  "matched": 2,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 36,
+  "all_through": 0
+ },
+ "BR-61": {
+  "tongues": [
+   "Georgian",
+   "Cyrillic"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 18,
+  "all_through": 0
+ },
+ "BR-62": {
+  "tongues": [
+   "Georgian",
+   "Glagolitic"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 18,
+  "all_through": 0
+ },
+ "BR-63": {
+  "tongues": [
+   "Georgian",
+   "Korean"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 36,
+  "all_through": 0
+ },
+ "BR-64": {
+  "tongues": [
+   "Cyrillic",
+   "Glagolitic"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 9,
+  "all_through": 0
+ },
+ "BR-65": {
+  "tongues": [
+   "Cyrillic",
+   "Korean"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 18,
+  "all_through": 0
+ },
+ "BR-66": {
+  "tongues": [
+   "Glagolitic",
+   "Korean"
+  ],
+  "mirror_pairs": [],
+  "matched": 1,
+  "matched_through": 0,
+  "matched_through_detail": [],
+  "all_pairs": 18,
+  "all_through": 0
+ }
+}

@@ -1,0 +1,969 @@
+{
+ "targets": [
+  27,
+  49,
+  58,
+  65,
+  77,
+  85,
+  93,
+  101,
+  120,
+  215,
+  777
+ ],
+ "kata": [
+  {
+   "name": "HEIAN",
+   "kana": "ヘイアン",
+   "value": 80
+  },
+  {
+   "name": "TEKKI",
+   "kana": "テッキ",
+   "value": 44
+  },
+  {
+   "name": "BASSAI",
+   "kana": "バッサイ",
+   "value": 95
+  },
+  {
+   "name": "KANKU",
+   "kana": "カンクー",
+   "value": 65
+  },
+  {
+   "name": "ENPI",
+   "kana": "エンピ",
+   "value": 122
+  },
+  {
+   "name": "JION",
+   "kana": "ジオン",
+   "value": 108
+  },
+  {
+   "name": "HANGETSU",
+   "kana": "ハンゲツ",
+   "value": 144
+  },
+  {
+   "name": "JITTE",
+   "kana": "ジッテ",
+   "value": 92
+  },
+  {
+   "name": "GANKAKU",
+   "kana": "ガンカク",
+   "value": 111
+  },
+  {
+   "name": "UNSU",
+   "kana": "ウンス",
+   "value": 64
+  }
+ ],
+ "poomsae": [
+  {
+   "name": "TAEGEUK-IL",
+   "hangul": "태극일장",
+   "value": 104
+  },
+  {
+   "name": "TAEGEUK-I",
+   "hangul": "태극이장",
+   "value": 96
+  },
+  {
+   "name": "TAEGEUK-SAM",
+   "hangul": "태극삼장",
+   "value": 102
+  },
+  {
+   "name": "TAEGEUK-SA",
+   "hangul": "태극사장",
+   "value": 86
+  },
+  {
+   "name": "TAEGEUK-O",
+   "hangul": "태극오장",
+   "value": 84
+  },
+  {
+   "name": "TAEGEUK-YUK",
+   "hangul": "태극육장",
+   "value": 94
+  },
+  {
+   "name": "TAEGEUK-CHIL",
+   "hangul": "태극칠장",
+   "value": 119
+  },
+  {
+   "name": "TAEGEUK-PAL",
+   "hangul": "태극팔장",
+   "value": 102
+  }
+ ],
+ "street": [
+  {
+   "name": "BLOODS",
+   "latin_ordinal": 67,
+   "agrippa": 216
+  },
+  {
+   "name": "CRIPS",
+   "latin_ordinal": 65,
+   "agrippa": 242
+  },
+  {
+   "name": "VICE LORDS",
+   "latin_ordinal": 107,
+   "agrippa": 461
+  },
+  {
+   "name": "INSANE VICE LORDS",
+   "latin_ordinal": 169,
+   "agrippa": 646
+  },
+  {
+   "name": "LATIN KINGS",
+   "latin_ordinal": 116,
+   "agrippa": 326
+  },
+  {
+   "name": "WESTSIDE",
+   "latin_ordinal": 104,
+   "agrippa": 303
+  },
+  {
+   "name": "SOUTHSIDE",
+   "latin_ordinal": 120,
+   "agrippa": 556
+  },
+  {
+   "name": "NORTE",
+   "latin_ordinal": 72,
+   "agrippa": 275
+  },
+  {
+   "name": "NETA",
+   "latin_ordinal": 40,
+   "agrippa": 146
+  },
+  {
+   "name": "TRINITARIOS",
+   "latin_ordinal": 152,
+   "agrippa": 568
+  },
+  {
+   "name": "FOLK NATION",
+   "latin_ordinal": 117,
+   "agrippa": 326
+  },
+  {
+   "name": "GANGSTER DISCIPLES",
+   "latin_ordinal": 187,
+   "agrippa": 620
+  },
+  {
+   "name": "MS",
+   "latin_ordinal": 32,
+   "agrippa": 120
+  }
+ ],
+ "mudra": [
+  {
+   "name": "पताक",
+   "katapayadi": 161,
+   "aryabhatiya": 38
+  },
+  {
+   "name": "त्रिपताक",
+   "katapayadi": 1612,
+   "aryabhatiya": 5638
+  },
+  {
+   "name": "अर्धपताक",
+   "katapayadi": 16190,
+   "aryabhatiya": 97
+  },
+  {
+   "name": "कर्तरीमुख",
+   "katapayadi": 25261,
+   "aryabhatiya": 254059
+  },
+  {
+   "name": "मयूर",
+   "katapayadi": 215,
+   "aryabhatiya": 300065
+  },
+  {
+   "name": "अर्धचन्द्र",
+   "katapayadi": 2690,
+   "aryabhatiya": 143
+  },
+  {
+   "name": "अराल",
+   "katapayadi": 320,
+   "aryabhatiya": 90
+  },
+  {
+   "name": "शुकतुण्ड",
+   "katapayadi": 3615,
+   "aryabhatiya": 860029
+  },
+  {
+   "name": "मुष्टि",
+   "katapayadi": 15,
+   "aryabhatiya": 259100
+  },
+  {
+   "name": "शिखर",
+   "katapayadi": 225,
+   "aryabhatiya": 7042
+  },
+  {
+   "name": "कपित्थ",
+   "katapayadi": 711,
+   "aryabhatiya": 2134
+  },
+  {
+   "name": "कटकामुख",
+   "katapayadi": 25111,
+   "aryabhatiya": 250015
+  },
+  {
+   "name": "सूची",
+   "katapayadi": 67,
+   "aryabhatiya": 900600
+  },
+  {
+   "name": "चन्द्रकला",
+   "katapayadi": 3126,
+   "aryabhatiya": 135
+  },
+  {
+   "name": "पद्मकोश",
+   "katapayadi": 5151,
+   "aryabhatiya": 100000000000134
+  },
+  {
+   "name": "सर्पशीर्ष",
+   "katapayadi": 6517,
+   "aryabhatiya": 7271
+  },
+  {
+   "name": "मृगशीर्ष",
+   "katapayadi": 6535,
+   "aryabhatiya": 25007123
+  },
+  {
+   "name": "सिंहमुख",
+   "katapayadi": 2587,
+   "aryabhatiya": 259102
+  },
+  {
+   "name": "काङ्गूल",
+   "katapayadi": 331,
+   "aryabhatiya": 80051
+  },
+  {
+   "name": "अलपद्म",
+   "katapayadi": 5130,
+   "aryabhatiya": 114
+  },
+  {
+   "name": "चतुर",
+   "katapayadi": 266,
+   "aryabhatiya": 160046
+  },
+  {
+   "name": "भ्रमर",
+   "katapayadi": 252,
+   "aryabhatiya": 129
+  },
+  {
+   "name": "हंसास्य",
+   "katapayadi": 178,
+   "aryabhatiya": 310
+  },
+  {
+   "name": "हंसपक्ष",
+   "katapayadi": 6178,
+   "aryabhatiya": 292
+  },
+  {
+   "name": "सन्दंश",
+   "katapayadi": 587,
+   "aryabhatiya": 198
+  },
+  {
+   "name": "मुकुल",
+   "katapayadi": 315,
+   "aryabhatiya": 260050
+  },
+  {
+   "name": "ताम्रचूड",
+   "katapayadi": 3626,
+   "aryabhatiya": 60094
+  },
+  {
+   "name": "त्रिशूल",
+   "katapayadi": 352,
+   "aryabhatiya": 705650
+  },
+  {
+   "name": "ज्ञानमुद्रा",
+   "katapayadi": 2500,
+   "aryabhatiya": 250096
+  },
+  {
+   "name": "चिन्मुद्रा",
+   "katapayadi": 256,
+   "aryabhatiya": 450658
+  },
+  {
+   "name": "अञ्जलिमुद्रा",
+   "katapayadi": 25380,
+   "aryabhatiya": 255076
+  },
+  {
+   "name": "ध्यानमुद्रा",
+   "katapayadi": 2501,
+   "aryabhatiya": 250127
+  },
+  {
+   "name": "भूमिस्पर्शमुद्रा",
+   "katapayadi": 255154,
+   "aryabhatiya": 492779
+  },
+  {
+   "name": "अभयमुद्रा",
+   "katapayadi": 25140,
+   "aryabhatiya": 250112
+  }
+ ],
+ "matrka": [
+  {
+   "letter": "अ",
+   "katapayadi": 0,
+   "aryabhatiya": 0
+  },
+  {
+   "letter": "आ",
+   "katapayadi": 0,
+   "aryabhatiya": 0
+  },
+  {
+   "letter": "इ",
+   "katapayadi": 0,
+   "aryabhatiya": 0
+  },
+  {
+   "letter": "ई",
+   "katapayadi": 0,
+   "aryabhatiya": 0
+  },
+  {
+   "letter": "उ",
+   "katapayadi": 0,
+   "aryabhatiya": 0
+  },
+  {
+   "letter": "ऊ",
+   "katapayadi": 0,
+   "aryabhatiya": 0
+  },
+  {
+   "letter": "ऋ",
+   "katapayadi": 0,
+   "aryabhatiya": 0
+  },
+  {
+   "letter": "ॠ",
+   "katapayadi": 0,
+   "aryabhatiya": 0
+  },
+  {
+   "letter": "ऌ",
+   "katapayadi": 0,
+   "aryabhatiya": 0
+  },
+  {
+   "letter": "ॡ",
+   "katapayadi": 0,
+   "aryabhatiya": 0
+  },
+  {
+   "letter": "ए",
+   "katapayadi": 0,
+   "aryabhatiya": 0
+  },
+  {
+   "letter": "ऐ",
+   "katapayadi": 0,
+   "aryabhatiya": 0
+  },
+  {
+   "letter": "ओ",
+   "katapayadi": 0,
+   "aryabhatiya": 0
+  },
+  {
+   "letter": "औ",
+   "katapayadi": 0,
+   "aryabhatiya": 0
+  },
+  {
+   "letter": "अं",
+   "katapayadi": 0,
+   "aryabhatiya": 0
+  },
+  {
+   "letter": "अः",
+   "katapayadi": 0,
+   "aryabhatiya": 0
+  },
+  {
+   "letter": "क",
+   "katapayadi": 1,
+   "aryabhatiya": 1
+  },
+  {
+   "letter": "ख",
+   "katapayadi": 2,
+   "aryabhatiya": 2
+  },
+  {
+   "letter": "ग",
+   "katapayadi": 3,
+   "aryabhatiya": 3
+  },
+  {
+   "letter": "घ",
+   "katapayadi": 4,
+   "aryabhatiya": 4
+  },
+  {
+   "letter": "ङ",
+   "katapayadi": 5,
+   "aryabhatiya": 5
+  },
+  {
+   "letter": "च",
+   "katapayadi": 6,
+   "aryabhatiya": 6
+  },
+  {
+   "letter": "छ",
+   "katapayadi": 7,
+   "aryabhatiya": 7
+  },
+  {
+   "letter": "ज",
+   "katapayadi": 8,
+   "aryabhatiya": 8
+  },
+  {
+   "letter": "झ",
+   "katapayadi": 9,
+   "aryabhatiya": 9
+  },
+  {
+   "letter": "ञ",
+   "katapayadi": 0,
+   "aryabhatiya": 10
+  },
+  {
+   "letter": "ट",
+   "katapayadi": 1,
+   "aryabhatiya": 11
+  },
+  {
+   "letter": "ठ",
+   "katapayadi": 2,
+   "aryabhatiya": 12
+  },
+  {
+   "letter": "ड",
+   "katapayadi": 3,
+   "aryabhatiya": 13
+  },
+  {
+   "letter": "ढ",
+   "katapayadi": 4,
+   "aryabhatiya": 14
+  },
+  {
+   "letter": "ण",
+   "katapayadi": 5,
+   "aryabhatiya": 15
+  },
+  {
+   "letter": "त",
+   "katapayadi": 6,
+   "aryabhatiya": 16
+  },
+  {
+   "letter": "थ",
+   "katapayadi": 7,
+   "aryabhatiya": 17
+  },
+  {
+   "letter": "द",
+   "katapayadi": 8,
+   "aryabhatiya": 18
+  },
+  {
+   "letter": "ध",
+   "katapayadi": 9,
+   "aryabhatiya": 19
+  },
+  {
+   "letter": "न",
+   "katapayadi": 0,
+   "aryabhatiya": 20
+  },
+  {
+   "letter": "प",
+   "katapayadi": 1,
+   "aryabhatiya": 21
+  },
+  {
+   "letter": "फ",
+   "katapayadi": 2,
+   "aryabhatiya": 22
+  },
+  {
+   "letter": "ब",
+   "katapayadi": 3,
+   "aryabhatiya": 23
+  },
+  {
+   "letter": "भ",
+   "katapayadi": 4,
+   "aryabhatiya": 24
+  },
+  {
+   "letter": "म",
+   "katapayadi": 5,
+   "aryabhatiya": 25
+  },
+  {
+   "letter": "य",
+   "katapayadi": 1,
+   "aryabhatiya": 30
+  },
+  {
+   "letter": "र",
+   "katapayadi": 2,
+   "aryabhatiya": 40
+  },
+  {
+   "letter": "ल",
+   "katapayadi": 3,
+   "aryabhatiya": 50
+  },
+  {
+   "letter": "व",
+   "katapayadi": 4,
+   "aryabhatiya": 60
+  },
+  {
+   "letter": "श",
+   "katapayadi": 5,
+   "aryabhatiya": 70
+  },
+  {
+   "letter": "ष",
+   "katapayadi": 6,
+   "aryabhatiya": 80
+  },
+  {
+   "letter": "स",
+   "katapayadi": 7,
+   "aryabhatiya": 90
+  },
+  {
+   "letter": "ह",
+   "katapayadi": 8,
+   "aryabhatiya": 100
+  },
+  {
+   "letter": "क्ष",
+   "katapayadi": 6,
+   "aryabhatiya": 81
+  },
+  {
+   "letter": "ळ",
+   "katapayadi": null,
+   "aryabhatiya": null
+  }
+ ],
+ "series_e_locus_check": [
+  {
+   "locus": 1,
+   "first_letter": "क",
+   "seat": "ka-varga, thumbs",
+   "katapayadi": 1,
+   "aryabhatiya": 1,
+   "kat_match": true,
+   "ary_match": true
+  },
+  {
+   "locus": 2,
+   "first_letter": "च",
+   "seat": "ca-varga, index",
+   "katapayadi": 6,
+   "aryabhatiya": 6,
+   "kat_match": false,
+   "ary_match": false
+  },
+  {
+   "locus": 3,
+   "first_letter": "ट",
+   "seat": "ta-varga (retroflex), middle",
+   "katapayadi": 1,
+   "aryabhatiya": 11,
+   "kat_match": false,
+   "ary_match": false
+  },
+  {
+   "locus": 4,
+   "first_letter": "त",
+   "seat": "ta-varga (dental), ring",
+   "katapayadi": 6,
+   "aryabhatiya": 16,
+   "kat_match": false,
+   "ary_match": false
+  },
+  {
+   "locus": 5,
+   "first_letter": "प",
+   "seat": "pa-varga, little",
+   "katapayadi": 1,
+   "aryabhatiya": 21,
+   "kat_match": false,
+   "ary_match": false
+  },
+  {
+   "locus": 6,
+   "first_letter": "य",
+   "seat": "antahstha+usman remainder, palm/back",
+   "katapayadi": 1,
+   "aryabhatiya": 30,
+   "kat_match": false,
+   "ary_match": false
+  }
+ ],
+ "target_hits": [
+  {
+   "field": "kata/kana",
+   "name": "KANKU",
+   "value": 65
+  },
+  {
+   "field": "street/latin_ordinal",
+   "name": "CRIPS",
+   "value": 65
+  },
+  {
+   "field": "street/latin_ordinal",
+   "name": "SOUTHSIDE",
+   "value": 120
+  },
+  {
+   "field": "street/agrippa",
+   "name": "MS",
+   "value": 120
+  },
+  {
+   "field": "mudra/katapayadi",
+   "name": "मयूर",
+   "value": 215
+  }
+ ],
+ "corpus_extension": [
+  {
+   "concept": "KATA:HEIAN",
+   "tongue": "Japanese",
+   "word": "ヘイアン",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [K1][K2] (martial register, name attested)"
+  },
+  {
+   "concept": "KATA:TEKKI",
+   "tongue": "Japanese",
+   "word": "テッキ",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [K1][K2] (martial register, name attested)"
+  },
+  {
+   "concept": "KATA:BASSAI",
+   "tongue": "Japanese",
+   "word": "バッサイ",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [K1][K2] (martial register, name attested)"
+  },
+  {
+   "concept": "KATA:KANKU",
+   "tongue": "Japanese",
+   "word": "カンクー",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [K1][K2] (martial register, name attested)"
+  },
+  {
+   "concept": "KATA:ENPI",
+   "tongue": "Japanese",
+   "word": "エンピ",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [K1][K2] (martial register, name attested)"
+  },
+  {
+   "concept": "KATA:JION",
+   "tongue": "Japanese",
+   "word": "ジオン",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [K1][K2] (martial register, name attested)"
+  },
+  {
+   "concept": "KATA:HANGETSU",
+   "tongue": "Japanese",
+   "word": "ハンゲツ",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [K1][K2] (martial register, name attested)"
+  },
+  {
+   "concept": "KATA:JITTE",
+   "tongue": "Japanese",
+   "word": "ジッテ",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [K1][K2] (martial register, name attested)"
+  },
+  {
+   "concept": "KATA:GANKAKU",
+   "tongue": "Japanese",
+   "word": "ガンカク",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [K1][K2] (martial register, name attested)"
+  },
+  {
+   "concept": "KATA:UNSU",
+   "tongue": "Japanese",
+   "word": "ウンス",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [K1][K2] (martial register, name attested)"
+  },
+  {
+   "concept": "POOMSAE:TAEGEUK-IL",
+   "tongue": "Korean",
+   "word": "태극일장",
+   "bank": "hangul",
+   "door": "hangul",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [T1][T2] (martial register, name attested)"
+  },
+  {
+   "concept": "POOMSAE:TAEGEUK-I",
+   "tongue": "Korean",
+   "word": "태극이장",
+   "bank": "hangul",
+   "door": "hangul",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [T1][T2] (martial register, name attested)"
+  },
+  {
+   "concept": "POOMSAE:TAEGEUK-SAM",
+   "tongue": "Korean",
+   "word": "태극삼장",
+   "bank": "hangul",
+   "door": "hangul",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [T1][T2] (martial register, name attested)"
+  },
+  {
+   "concept": "POOMSAE:TAEGEUK-SA",
+   "tongue": "Korean",
+   "word": "태극사장",
+   "bank": "hangul",
+   "door": "hangul",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [T1][T2] (martial register, name attested)"
+  },
+  {
+   "concept": "POOMSAE:TAEGEUK-O",
+   "tongue": "Korean",
+   "word": "태극오장",
+   "bank": "hangul",
+   "door": "hangul",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [T1][T2] (martial register, name attested)"
+  },
+  {
+   "concept": "POOMSAE:TAEGEUK-YUK",
+   "tongue": "Korean",
+   "word": "태극육장",
+   "bank": "hangul",
+   "door": "hangul",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [T1][T2] (martial register, name attested)"
+  },
+  {
+   "concept": "POOMSAE:TAEGEUK-CHIL",
+   "tongue": "Korean",
+   "word": "태극칠장",
+   "bank": "hangul",
+   "door": "hangul",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [T1][T2] (martial register, name attested)"
+  },
+  {
+   "concept": "POOMSAE:TAEGEUK-PAL",
+   "tongue": "Korean",
+   "word": "태극팔장",
+   "bank": "hangul",
+   "door": "hangul",
+   "tier": "DESCRIBED",
+   "source": "check5-sources-A.md [T1][T2] (martial register, name attested)"
+  },
+  {
+   "concept": "SET:BLOODS",
+   "tongue": "Latin",
+   "word": "BLOODS",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "DESCRIBED",
+   "source": "check5-sources-B.md (street register, name as documented)"
+  },
+  {
+   "concept": "SET:CRIPS",
+   "tongue": "Latin",
+   "word": "CRIPS",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "DESCRIBED",
+   "source": "check5-sources-B.md (street register, name as documented)"
+  },
+  {
+   "concept": "SET:VICE LORDS",
+   "tongue": "Latin",
+   "word": "VICE LORDS",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "DESCRIBED",
+   "source": "check5-sources-B.md (street register, name as documented)"
+  },
+  {
+   "concept": "SET:INSANE VICE LORDS",
+   "tongue": "Latin",
+   "word": "INSANE VICE LORDS",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "DESCRIBED",
+   "source": "check5-sources-B.md (street register, name as documented)"
+  },
+  {
+   "concept": "SET:LATIN KINGS",
+   "tongue": "Latin",
+   "word": "LATIN KINGS",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "DESCRIBED",
+   "source": "check5-sources-B.md (street register, name as documented)"
+  },
+  {
+   "concept": "SET:WESTSIDE",
+   "tongue": "Latin",
+   "word": "WESTSIDE",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "DESCRIBED",
+   "source": "check5-sources-B.md (street register, name as documented)"
+  },
+  {
+   "concept": "SET:SOUTHSIDE",
+   "tongue": "Latin",
+   "word": "SOUTHSIDE",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "DESCRIBED",
+   "source": "check5-sources-B.md (street register, name as documented)"
+  },
+  {
+   "concept": "SET:NORTE",
+   "tongue": "Latin",
+   "word": "NORTE",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "DESCRIBED",
+   "source": "check5-sources-B.md (street register, name as documented)"
+  },
+  {
+   "concept": "SET:NETA",
+   "tongue": "Latin",
+   "word": "NETA",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "DESCRIBED",
+   "source": "check5-sources-B.md (street register, name as documented)"
+  },
+  {
+   "concept": "SET:TRINITARIOS",
+   "tongue": "Latin",
+   "word": "TRINITARIOS",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "DESCRIBED",
+   "source": "check5-sources-B.md (street register, name as documented)"
+  },
+  {
+   "concept": "SET:FOLK NATION",
+   "tongue": "Latin",
+   "word": "FOLK NATION",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "DESCRIBED",
+   "source": "check5-sources-B.md (street register, name as documented)"
+  },
+  {
+   "concept": "SET:GANGSTER DISCIPLES",
+   "tongue": "Latin",
+   "word": "GANGSTER DISCIPLES",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "DESCRIBED",
+   "source": "check5-sources-B.md (street register, name as documented)"
+  },
+  {
+   "concept": "SET:MS",
+   "tongue": "Latin",
+   "word": "MS",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "DESCRIBED",
+   "source": "check5-sources-B.md (street register, name as documented)"
+  }
+ ]
+}

@@ -1,0 +1,309 @@
+{
+ "carrier": "SIGN — fourth seat of the fourfold carrier (native tongue · ABC · braille · sign), founder's ruling 2026-12-01 19:37 EST",
+ "asl_iconic_letters": [
+  {
+   "letter": "C",
+   "sequence": [
+    "C"
+   ],
+   "attestation": "all sources",
+   "verified_mirror_pairs": [],
+   "source": "check5-sources-B.md Part 1 (Padden & Gunsauls 2003; Borstell 2024; teaching-source consensus as tabulated)"
+  },
+  {
+   "letter": "O",
+   "sequence": [
+    "O"
+   ],
+   "attestation": ">=2 sources",
+   "verified_mirror_pairs": [
+    {
+     "partner_bank": "Cyrillic",
+     "partner": "О",
+     "relation": "flip",
+     "score": 0.991
+    }
+   ],
+   "source": "check5-sources-B.md Part 1 (Padden & Gunsauls 2003; Borstell 2024; teaching-source consensus as tabulated)"
+  },
+  {
+   "letter": "V",
+   "sequence": [
+    "V"
+   ],
+   "attestation": ">=2 sources",
+   "verified_mirror_pairs": [],
+   "source": "check5-sources-B.md Part 1 (Padden & Gunsauls 2003; Borstell 2024; teaching-source consensus as tabulated)"
+  },
+  {
+   "letter": "W",
+   "sequence": [
+    "W"
+   ],
+   "attestation": ">=2 sources",
+   "verified_mirror_pairs": [],
+   "source": "check5-sources-B.md Part 1 (Padden & Gunsauls 2003; Borstell 2024; teaching-source consensus as tabulated)"
+  },
+  {
+   "letter": "I",
+   "sequence": [
+    "I"
+   ],
+   "attestation": ">=2 sources",
+   "verified_mirror_pairs": [
+    {
+     "partner_bank": "Cyrillic",
+     "partner": "І",
+     "relation": "flip",
+     "score": 1.0
+    }
+   ],
+   "source": "check5-sources-B.md Part 1 (Padden & Gunsauls 2003; Borstell 2024; teaching-source consensus as tabulated)"
+  },
+  {
+   "letter": "Z",
+   "sequence": [
+    "Z"
+   ],
+   "attestation": ">=2 sources",
+   "verified_mirror_pairs": [],
+   "source": "check5-sources-B.md Part 1 (Padden & Gunsauls 2003; Borstell 2024; teaching-source consensus as tabulated)"
+  },
+  {
+   "letter": "J",
+   "sequence": [
+    "J"
+   ],
+   "attestation": ">=2 sources",
+   "verified_mirror_pairs": [],
+   "source": "check5-sources-B.md Part 1 (Padden & Gunsauls 2003; Borstell 2024; teaching-source consensus as tabulated)"
+  },
+  {
+   "letter": "L",
+   "sequence": [
+    "L"
+   ],
+   "attestation": ">=2 sources",
+   "verified_mirror_pairs": [],
+   "source": "check5-sources-B.md Part 1 (Padden & Gunsauls 2003; Borstell 2024; teaching-source consensus as tabulated)"
+  },
+  {
+   "letter": "Y",
+   "sequence": [
+    "Y"
+   ],
+   "attestation": "1 source (weak)",
+   "verified_mirror_pairs": [],
+   "source": "check5-sources-B.md Part 1 (Padden & Gunsauls 2003; Borstell 2024; teaching-source consensus as tabulated)"
+  }
+ ],
+ "asl_note": "The full ASL alphabet is attested as a system; only the letters above carry sourced picturing claims. The remaining letters' handshapes are arbitrary per the scholarly sources — no sequence in this file upgrades them.",
+ "bsl_note": "BSL: two-handed alphabet, BANZSL, \"unrelated to the alphabet that ASL uses\" (BSL Corpus Project via check5-sources-B.md); vowels pointed to on fingertips.",
+ "semaphore": {
+  "system": "ATTESTED entire (1866, handheld form of Popham's optical telegraph; Wikipedia citing Alexander J. Field)",
+  "form": "letter = arm/flag position pair; sequences are the letters themselves, DESCRIBED tier for shape comparisons"
+ },
+ "street_letter_derived": [
+  {
+   "set": "Bloods",
+   "sign": "B",
+   "sequence": [
+    "B"
+   ],
+   "also_spelled": [
+    "B",
+    "L",
+    "O",
+    "O",
+    "D"
+   ],
+   "tier": "ATTESTED (source captions)",
+   "source": "NAGIA QuickGuide; NJ AG guide"
+  },
+  {
+   "set": "Crips",
+   "sign": "C",
+   "sequence": [
+    "C"
+   ],
+   "tier": "ATTESTED (source captions)",
+   "source": "NAGIA QuickGuide; NJ AG guide"
+  },
+  {
+   "set": "Vice Lords",
+   "sign": "vl",
+   "sequence": [
+    "V",
+    "L"
+   ],
+   "tier": "ATTESTED (source captions)",
+   "source": "NAGIA QuickGuide"
+  },
+  {
+   "set": "Insane Vice Lords",
+   "sign": "ivl",
+   "sequence": [
+    "I",
+    "V",
+    "L"
+   ],
+   "tier": "ATTESTED (source captions)",
+   "source": "NAGIA QuickGuide"
+  },
+  {
+   "set": "Latin Kings",
+   "sign": "K",
+   "sequence": [
+    "K"
+   ],
+   "tier": "ATTESTED (initialism)",
+   "source": "NAGIA QuickGuide"
+  },
+  {
+   "set": "Westside",
+   "sign": "W",
+   "sequence": [
+    "W"
+   ],
+   "tier": "ATTESTED (source captions; weakest cell — one training summary)",
+   "source": "Brown training deck via check5-sources-B.md"
+  },
+  {
+   "set": "Southside / Sureno",
+   "sign": "S",
+   "sequence": [
+    "S"
+   ],
+   "tier": "ATTESTED (source captions)",
+   "source": "Brown training deck"
+  },
+  {
+   "set": "Norteno",
+   "sign": "N",
+   "sequence": [
+    "N"
+   ],
+   "tier": "ATTESTED (source captions)",
+   "source": "Brown training deck"
+  }
+ ],
+ "street_shape_only": [
+  {
+   "set": "Neta",
+   "form": "crossed index/middle fingers",
+   "coincides_with": "ASL R handshape",
+   "tier": "DESCRIBED — shape coincidence; the documenting source claims NO letter derivation",
+   "source": "NAGIA QuickGuide via check5-sources-B.md"
+  }
+ ],
+ "street_emblem_no_letter": [
+  "Latin King crown",
+  "Trinitarios 3NI",
+  "Folk/GD pitchfork",
+  "MS-13 (dual in its source: inverted M and the devil's face; DOJ S.D. Tex. 3:22-cr-00018)"
+ ],
+ "nyasa_hand_sequences": [
+  {
+   "locus": "angustha",
+   "n": 1,
+   "series_e_sequence": "aṁ kaṁ khaṁ gaṁ ghaṁ ṅaṁ āṁ (ka-varga)",
+   "bija_example": "hrāṁ / vāṁ",
+   "tier": "ATTESTED (scheme and series as printed by the sources)",
+   "sources": [
+    "N1",
+    "N2",
+    "N3",
+    "N5",
+    "N7"
+   ]
+  },
+  {
+   "locus": "tarjani",
+   "n": 2,
+   "series_e_sequence": "iṁ caṁ chaṁ jaṁ jhaṁ ñaṁ īṁ (ca-varga)",
+   "bija_example": "hrīṁ / vīṁ",
+   "tier": "ATTESTED (scheme and series as printed by the sources)",
+   "sources": [
+    "N1",
+    "N2",
+    "N3",
+    "N5",
+    "N7"
+   ]
+  },
+  {
+   "locus": "madhyama",
+   "n": 3,
+   "series_e_sequence": "uṁ ṭaṁ ṭhaṁ ḍaṁ ḍhaṁ ṇaṁ ūṁ (ṭa-varga)",
+   "bija_example": "hrūṁ / vūṁ",
+   "tier": "ATTESTED (scheme and series as printed by the sources)",
+   "sources": [
+    "N1",
+    "N2",
+    "N3",
+    "N5",
+    "N7"
+   ]
+  },
+  {
+   "locus": "anamika",
+   "n": 4,
+   "series_e_sequence": "aiṁ taṁ thaṁ daṁ dhaṁ naṁ aiṁ (ta-varga)",
+   "bija_example": "hraiṁ / vaiṁ",
+   "tier": "ATTESTED (scheme and series as printed by the sources)",
+   "sources": [
+    "N1",
+    "N2",
+    "N3",
+    "N5",
+    "N7"
+   ]
+  },
+  {
+   "locus": "kanisthika",
+   "n": 5,
+   "series_e_sequence": "auṁ paṁ phaṁ baṁ bhaṁ maṁ auṁ (pa-varga)",
+   "bija_example": "hrauṁ / vauṁ",
+   "tier": "ATTESTED (scheme and series as printed by the sources)",
+   "sources": [
+    "N1",
+    "N2",
+    "N3",
+    "N5",
+    "N7"
+   ]
+  },
+  {
+   "locus": "karatala-karaprstha",
+   "n": 6,
+   "series_e_sequence": "aṁ yaṁ raṁ laṁ baṁ [as printed] śaṁ ṣaṁ saṁ haṁ ḻaṁ kṣaṁ aḥ",
+   "bija_example": "hraḥ / vaḥ",
+   "tier": "ATTESTED (scheme and series as printed by the sources)",
+   "sources": [
+    "N1",
+    "N2",
+    "N3",
+    "N5",
+    "N7"
+   ]
+  }
+ ],
+ "nyasa_series_examples": {
+  "hr-series [N2]": [
+   "hrāṁ",
+   "hrīṁ",
+   "hrūṁ",
+   "hraiṁ",
+   "hrauṁ",
+   "hraḥ"
+  ],
+  "vam-series [N5]": [
+   "vāṁ",
+   "vīṁ",
+   "vūṁ",
+   "vaiṁ",
+   "vauṁ",
+   "vaḥ"
+  ]
+ }
+}

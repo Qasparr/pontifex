@@ -1,0 +1,9795 @@
+{
+ "corpus_size": 121,
+ "corpus_hunt_entire": 111,
+ "corpus_parted_excluded": [
+  {
+   "tongue": "Arabic",
+   "concept": "EULER",
+   "word": "أويلر",
+   "bank": "arabic_abjad",
+   "value": 246,
+   "tier": "CONSTRUCTED",
+   "silent": [
+    "أ"
+   ]
+  },
+  {
+   "tongue": "Latin",
+   "concept": "SHADOW",
+   "word": "SHADOW",
+   "bank": "agrippa",
+   "value": 153,
+   "tier": "ATTESTED",
+   "silent": [
+    "W"
+   ]
+  },
+  {
+   "tongue": "Latin",
+   "concept": "WAVE",
+   "word": "WAVE",
+   "bank": "agrippa",
+   "value": 206,
+   "tier": "ATTESTED",
+   "silent": [
+    "W"
+   ]
+  },
+  {
+   "tongue": "Glagolitic",
+   "concept": "SHADOW",
+   "word": "ⱄⱑⱀⱐ",
+   "bank": "glagolitic",
+   "value": 4270,
+   "tier": "ATTESTED",
+   "silent": [
+    "Ⱐ"
+   ]
+  },
+  {
+   "tongue": "Cyrillic",
+   "concept": "HELIX",
+   "word": "СПИРАЛЬ",
+   "bank": "cyrillic",
+   "value": 419,
+   "tier": "LOAN",
+   "silent": [
+    "Ь"
+   ]
+  },
+  {
+   "tongue": "Cyrillic",
+   "concept": "SHADOW",
+   "word": "ТЕНЬ",
+   "bank": "cyrillic",
+   "value": 355,
+   "tier": "ATTESTED",
+   "silent": [
+    "Ь"
+   ]
+  },
+  {
+   "tongue": "Cyrillic",
+   "concept": "EULER",
+   "word": "ЭЙЛЕР",
+   "bank": "cyrillic",
+   "value": 135,
+   "tier": "CONSTRUCTED",
+   "silent": [
+    "Э",
+    "Й"
+   ]
+  },
+  {
+   "tongue": "Arabic",
+   "concept": "CIRCLE",
+   "word": "دائرة",
+   "bank": "arabic_abjad",
+   "value": 205,
+   "tier": "REASONING ONLY",
+   "silent": [
+    "ئ",
+    "ة"
+   ]
+  },
+  {
+   "tongue": "Arabic",
+   "concept": "WAVE",
+   "word": "موجة",
+   "bank": "arabic_abjad",
+   "value": 49,
+   "tier": "REASONING ONLY",
+   "silent": [
+    "ة"
+   ]
+  },
+  {
+   "tongue": "Coptic",
+   "concept": "CIRCLE",
+   "word": "ⲕⲱϯ",
+   "bank": "coptic",
+   "value": 820,
+   "tier": "REASONING ONLY",
+   "silent": [
+    "ϯ"
+   ]
+  }
+ ],
+ "concepts": [
+  "777",
+  "AGAPE",
+  "AXONEME",
+  "BROTHERHOOD",
+  "CIRCLE",
+  "EULER",
+  "HARMONY",
+  "HELIX",
+  "HUMANITY",
+  "KANA",
+  "OZ",
+  "PHASOR",
+  "SHADOW",
+  "SHION",
+  "SPIRAL",
+  "THELEMA",
+  "TRIBE",
+  "UNITY",
+  "VAPOUR",
+  "WAR",
+  "WAVE",
+  "YUZU"
+ ],
+ "tongue_single_concepts": [
+  "AGAPE",
+  "AXONEME",
+  "PHASOR",
+  "THELEMA",
+  "VAPOUR"
+ ],
+ "passes": [
+  {
+   "pass": 1,
+   "new_pairs": 102,
+   "new_members": 193,
+   "velocity": 193,
+   "weights_changed": true,
+   "synapse_total": 102
+  },
+  {
+   "pass": 2,
+   "new_pairs": 0,
+   "new_members": 0,
+   "velocity": 0,
+   "weights_changed": false,
+   "synapse_total": 102
+  }
+ ],
+ "closure": "closed at pass 2: velocity zero AND no synapse weight changed in the same pass",
+ "reversal_parted": [],
+ "pair_register": [
+  {
+   "branch": "BR-01",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Greek",
+    "concept": "777",
+    "word": "ψοζ",
+    "bank": "greek",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Hebrew",
+    "concept": "777",
+    "word": "תשעז",
+    "bank": "hebrew",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-01",
+   "check": "DIRECT",
+   "a": {
+    "tongue": "Greek",
+    "concept": "OZ",
+    "word": "οζ",
+    "bank": "greek",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Hebrew",
+    "concept": "OZ",
+    "word": "עז",
+    "bank": "hebrew",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "value": 77,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-02",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Greek",
+    "concept": "777",
+    "word": "ψοζ",
+    "bank": "greek",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Arabic",
+    "concept": "777",
+    "word": "ذعز",
+    "bank": "arabic_abjad",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-02",
+   "check": "DIRECT",
+   "a": {
+    "tongue": "Greek",
+    "concept": "OZ",
+    "word": "οζ",
+    "bank": "greek",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Arabic",
+    "concept": "OZ",
+    "word": "عز",
+    "bank": "arabic_abjad",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "value": 77,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-03",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Greek",
+    "concept": "777",
+    "word": "ψοζ",
+    "bank": "greek",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Latin",
+    "concept": "777",
+    "word": "DCCLXXVII",
+    "bank": "roman_numerals (reader)",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-03",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Greek",
+    "concept": "OZ",
+    "word": "οζ",
+    "bank": "greek",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Latin",
+    "concept": "PHASOR",
+    "word": "PHASOR",
+    "bank": "latin_ordinal",
+    "value": 77,
+    "tier": "CONSTRUCTED"
+   },
+   "value": 77,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-03",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Greek",
+    "concept": "OZ",
+    "word": "οζ",
+    "bank": "greek",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Latin",
+    "concept": "AXONEME",
+    "word": "AXONEME",
+    "bank": "latin_ordinal",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "value": 77,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-03",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Greek",
+    "concept": "THELEMA",
+    "word": "θέλημα",
+    "bank": "greek",
+    "value": 93,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Latin",
+    "concept": "YUZU",
+    "word": "YUZU",
+    "bank": "latin_ordinal",
+    "value": 93,
+    "tier": "DERIVED"
+   },
+   "value": 93,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-03",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Greek",
+    "concept": "THELEMA",
+    "word": "θέλημα",
+    "bank": "greek",
+    "value": 93,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Latin",
+    "concept": "VAPOUR",
+    "word": "VAPOUR",
+    "bank": "latin_ordinal",
+    "value": 93,
+    "tier": "DERIVED"
+   },
+   "value": 93,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-03",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Greek",
+    "concept": "AGAPE",
+    "word": "ἀγάπη",
+    "bank": "greek",
+    "value": 93,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Latin",
+    "concept": "YUZU",
+    "word": "YUZU",
+    "bank": "latin_ordinal",
+    "value": 93,
+    "tier": "DERIVED"
+   },
+   "value": 93,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-03",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Greek",
+    "concept": "AGAPE",
+    "word": "ἀγάπη",
+    "bank": "greek",
+    "value": 93,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Latin",
+    "concept": "VAPOUR",
+    "word": "VAPOUR",
+    "bank": "latin_ordinal",
+    "value": 93,
+    "tier": "DERIVED"
+   },
+   "value": 93,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-04",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Greek",
+    "concept": "777",
+    "word": "ψοζ",
+    "bank": "greek",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Japanese",
+    "concept": "777",
+    "word": "七百七十七",
+    "bank": "numeral reader",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-04",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Greek",
+    "concept": "THELEMA",
+    "word": "θέλημα",
+    "bank": "greek",
+    "value": 93,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Japanese",
+    "concept": "YUZU",
+    "word": "ゆず",
+    "bank": "kana",
+    "value": 93,
+    "tier": "DERIVED"
+   },
+   "value": 93,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-04",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Greek",
+    "concept": "AGAPE",
+    "word": "ἀγάπη",
+    "bank": "greek",
+    "value": 93,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Japanese",
+    "concept": "YUZU",
+    "word": "ゆず",
+    "bank": "kana",
+    "value": 93,
+    "tier": "DERIVED"
+   },
+   "value": 93,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-05",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Greek",
+    "concept": "777",
+    "word": "ψοζ",
+    "bank": "greek",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Ge'ez",
+    "concept": "777",
+    "word": "፯፻፸፯",
+    "bank": "ethiopic numerals",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-06",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Greek",
+    "concept": "777",
+    "word": "ψοζ",
+    "bank": "greek",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Armenian",
+    "concept": "777",
+    "word": "ՉՀԷ",
+    "bank": "armenian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-07",
+   "check": "DIRECT",
+   "a": {
+    "tongue": "Greek",
+    "concept": "EULER",
+    "word": "Ὄιλερ",
+    "bank": "greek",
+    "value": 215,
+    "tier": "CONSTRUCTED"
+   },
+   "b": {
+    "tongue": "Coptic",
+    "concept": "EULER",
+    "word": "ⲟⲓⲗⲉⲣ",
+    "bank": "coptic",
+    "value": 215,
+    "tier": "CONSTRUCTED"
+   },
+   "value": 215,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-07",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Greek",
+    "concept": "777",
+    "word": "ψοζ",
+    "bank": "greek",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Coptic",
+    "concept": "777",
+    "word": "ⲯⲟⲍ",
+    "bank": "coptic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-07",
+   "check": "DIRECT",
+   "a": {
+    "tongue": "Greek",
+    "concept": "OZ",
+    "word": "οζ",
+    "bank": "greek",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Coptic",
+    "concept": "OZ",
+    "word": "ⲟⲍ",
+    "bank": "coptic",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "value": 77,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-08",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Greek",
+    "concept": "777",
+    "word": "ψοζ",
+    "bank": "greek",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Georgian",
+    "concept": "777",
+    "word": "ღოზ",
+    "bank": "georgian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-09",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Greek",
+    "concept": "777",
+    "word": "ψοζ",
+    "bank": "greek",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Cyrillic",
+    "concept": "777",
+    "word": "ѰОЗ",
+    "bank": "cyrillic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-10",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Greek",
+    "concept": "777",
+    "word": "ψοζ",
+    "bank": "greek",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Glagolitic",
+    "concept": "777",
+    "word": "ⰙⰐⰆ",
+    "bank": "glagolitic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-11",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Greek",
+    "concept": "777",
+    "word": "ψοζ",
+    "bank": "greek",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "777",
+    "word": "칠백칠십칠",
+    "bank": "numeral reading",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-11",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Greek",
+    "concept": "OZ",
+    "word": "οζ",
+    "bank": "greek",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "SHADOW",
+    "word": "그림자",
+    "bank": "hangul",
+    "value": 77,
+    "tier": "ATTESTED WORD / MINT BANK"
+   },
+   "value": 77,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-12",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Hebrew",
+    "concept": "777",
+    "word": "תשעז",
+    "bank": "hebrew",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Arabic",
+    "concept": "777",
+    "word": "ذعز",
+    "bank": "arabic_abjad",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-12",
+   "check": "DIRECT",
+   "a": {
+    "tongue": "Hebrew",
+    "concept": "OZ",
+    "word": "עז",
+    "bank": "hebrew",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Arabic",
+    "concept": "OZ",
+    "word": "عز",
+    "bank": "arabic_abjad",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "value": 77,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-13",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Hebrew",
+    "concept": "SHADOW",
+    "word": "צל",
+    "bank": "hebrew",
+    "value": 120,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Latin",
+    "concept": "CIRCLE",
+    "word": "CIRCLE",
+    "bank": "agrippa",
+    "value": 120,
+    "tier": "ATTESTED"
+   },
+   "value": 120,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-13",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Hebrew",
+    "concept": "777",
+    "word": "תשעז",
+    "bank": "hebrew",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Latin",
+    "concept": "777",
+    "word": "DCCLXXVII",
+    "bank": "roman_numerals (reader)",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-13",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Hebrew",
+    "concept": "OZ",
+    "word": "עז",
+    "bank": "hebrew",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Latin",
+    "concept": "PHASOR",
+    "word": "PHASOR",
+    "bank": "latin_ordinal",
+    "value": 77,
+    "tier": "CONSTRUCTED"
+   },
+   "value": 77,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-13",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Hebrew",
+    "concept": "OZ",
+    "word": "עז",
+    "bank": "hebrew",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Latin",
+    "concept": "AXONEME",
+    "word": "AXONEME",
+    "bank": "latin_ordinal",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "value": 77,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-14",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Hebrew",
+    "concept": "777",
+    "word": "תשעז",
+    "bank": "hebrew",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Japanese",
+    "concept": "777",
+    "word": "七百七十七",
+    "bank": "numeral reader",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-15",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Hebrew",
+    "concept": "777",
+    "word": "תשעז",
+    "bank": "hebrew",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Ge'ez",
+    "concept": "777",
+    "word": "፯፻፸፯",
+    "bank": "ethiopic numerals",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-16",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Hebrew",
+    "concept": "777",
+    "word": "תשעז",
+    "bank": "hebrew",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Armenian",
+    "concept": "777",
+    "word": "ՉՀԷ",
+    "bank": "armenian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-17",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Hebrew",
+    "concept": "777",
+    "word": "תשעז",
+    "bank": "hebrew",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Coptic",
+    "concept": "777",
+    "word": "ⲯⲟⲍ",
+    "bank": "coptic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-17",
+   "check": "DIRECT",
+   "a": {
+    "tongue": "Hebrew",
+    "concept": "OZ",
+    "word": "עז",
+    "bank": "hebrew",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Coptic",
+    "concept": "OZ",
+    "word": "ⲟⲍ",
+    "bank": "coptic",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "value": 77,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-18",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Hebrew",
+    "concept": "777",
+    "word": "תשעז",
+    "bank": "hebrew",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Georgian",
+    "concept": "777",
+    "word": "ღოზ",
+    "bank": "georgian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-19",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Hebrew",
+    "concept": "777",
+    "word": "תשעז",
+    "bank": "hebrew",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Cyrillic",
+    "concept": "777",
+    "word": "ѰОЗ",
+    "bank": "cyrillic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-20",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Hebrew",
+    "concept": "777",
+    "word": "תשעז",
+    "bank": "hebrew",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Glagolitic",
+    "concept": "777",
+    "word": "ⰙⰐⰆ",
+    "bank": "glagolitic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-21",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Hebrew",
+    "concept": "777",
+    "word": "תשעז",
+    "bank": "hebrew",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "777",
+    "word": "칠백칠십칠",
+    "bank": "numeral reading",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-21",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Hebrew",
+    "concept": "OZ",
+    "word": "עז",
+    "bank": "hebrew",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "SHADOW",
+    "word": "그림자",
+    "bank": "hangul",
+    "value": 77,
+    "tier": "ATTESTED WORD / MINT BANK"
+   },
+   "value": 77,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-22",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Arabic",
+    "concept": "777",
+    "word": "ذعز",
+    "bank": "arabic_abjad",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Latin",
+    "concept": "777",
+    "word": "DCCLXXVII",
+    "bank": "roman_numerals (reader)",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-22",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Arabic",
+    "concept": "OZ",
+    "word": "عز",
+    "bank": "arabic_abjad",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Latin",
+    "concept": "PHASOR",
+    "word": "PHASOR",
+    "bank": "latin_ordinal",
+    "value": 77,
+    "tier": "CONSTRUCTED"
+   },
+   "value": 77,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-22",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Arabic",
+    "concept": "OZ",
+    "word": "عز",
+    "bank": "arabic_abjad",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Latin",
+    "concept": "AXONEME",
+    "word": "AXONEME",
+    "bank": "latin_ordinal",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "value": 77,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-23",
+   "check": "DIRECT",
+   "a": {
+    "tongue": "Arabic",
+    "concept": "HELIX",
+    "word": "حلزون",
+    "bank": "arabic_abjad",
+    "value": 101,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Japanese",
+    "concept": "HELIX",
+    "word": "らせん",
+    "bank": "kana",
+    "value": 101,
+    "tier": "ATTESTED WORD / MINT BANK"
+   },
+   "value": 101,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-23",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Arabic",
+    "concept": "777",
+    "word": "ذعز",
+    "bank": "arabic_abjad",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Japanese",
+    "concept": "777",
+    "word": "七百七十七",
+    "bank": "numeral reader",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-24",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Arabic",
+    "concept": "777",
+    "word": "ذعز",
+    "bank": "arabic_abjad",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Ge'ez",
+    "concept": "777",
+    "word": "፯፻፸፯",
+    "bank": "ethiopic numerals",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-25",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Arabic",
+    "concept": "777",
+    "word": "ذعز",
+    "bank": "arabic_abjad",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Armenian",
+    "concept": "777",
+    "word": "ՉՀԷ",
+    "bank": "armenian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-26",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Arabic",
+    "concept": "777",
+    "word": "ذعز",
+    "bank": "arabic_abjad",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Coptic",
+    "concept": "777",
+    "word": "ⲯⲟⲍ",
+    "bank": "coptic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-26",
+   "check": "DIRECT",
+   "a": {
+    "tongue": "Arabic",
+    "concept": "OZ",
+    "word": "عز",
+    "bank": "arabic_abjad",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Coptic",
+    "concept": "OZ",
+    "word": "ⲟⲍ",
+    "bank": "coptic",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "value": 77,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-27",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Arabic",
+    "concept": "777",
+    "word": "ذعز",
+    "bank": "arabic_abjad",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Georgian",
+    "concept": "777",
+    "word": "ღოზ",
+    "bank": "georgian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-28",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Arabic",
+    "concept": "777",
+    "word": "ذعز",
+    "bank": "arabic_abjad",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Cyrillic",
+    "concept": "777",
+    "word": "ѰОЗ",
+    "bank": "cyrillic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-29",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Arabic",
+    "concept": "777",
+    "word": "ذعز",
+    "bank": "arabic_abjad",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Glagolitic",
+    "concept": "777",
+    "word": "ⰙⰐⰆ",
+    "bank": "glagolitic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-30",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Arabic",
+    "concept": "WAVE",
+    "word": "موج",
+    "bank": "arabic_abjad",
+    "value": 49,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "EULER",
+    "word": "오일러",
+    "bank": "hangul",
+    "value": 49,
+    "tier": "CONSTRUCTED"
+   },
+   "value": 49,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-30",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Arabic",
+    "concept": "777",
+    "word": "ذعز",
+    "bank": "arabic_abjad",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "777",
+    "word": "칠백칠십칠",
+    "bank": "numeral reading",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-30",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Arabic",
+    "concept": "OZ",
+    "word": "عز",
+    "bank": "arabic_abjad",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "SHADOW",
+    "word": "그림자",
+    "bank": "hangul",
+    "value": 77,
+    "tier": "ATTESTED WORD / MINT BANK"
+   },
+   "value": 77,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-31",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Latin",
+    "concept": "HELIX",
+    "word": "HELIX",
+    "bank": "latin_ordinal",
+    "value": 58,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Japanese",
+    "concept": "SHADOW",
+    "word": "かげ",
+    "bank": "kana",
+    "value": 58,
+    "tier": "ATTESTED WORD / MINT BANK"
+   },
+   "value": 58,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-31",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Latin",
+    "concept": "777",
+    "word": "DCCLXXVII",
+    "bank": "roman_numerals (reader)",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Japanese",
+    "concept": "777",
+    "word": "七百七十七",
+    "bank": "numeral reader",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-31",
+   "check": "DIRECT",
+   "a": {
+    "tongue": "Latin",
+    "concept": "KANA",
+    "word": "KANA",
+    "bank": "latin_ordinal",
+    "value": 27,
+    "tier": "DERIVED"
+   },
+   "b": {
+    "tongue": "Japanese",
+    "concept": "KANA",
+    "word": "かな",
+    "bank": "kana",
+    "value": 27,
+    "tier": "DERIVED"
+   },
+   "value": 27,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-31",
+   "check": "DIRECT",
+   "a": {
+    "tongue": "Latin",
+    "concept": "YUZU",
+    "word": "YUZU",
+    "bank": "latin_ordinal",
+    "value": 93,
+    "tier": "DERIVED"
+   },
+   "b": {
+    "tongue": "Japanese",
+    "concept": "YUZU",
+    "word": "ゆず",
+    "bank": "kana",
+    "value": 93,
+    "tier": "DERIVED"
+   },
+   "value": 93,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-31",
+   "check": "DIRECT",
+   "a": {
+    "tongue": "Latin",
+    "concept": "SHION",
+    "word": "SHION",
+    "bank": "latin_ordinal",
+    "value": 65,
+    "tier": "DERIVED"
+   },
+   "b": {
+    "tongue": "Japanese",
+    "concept": "SHION",
+    "word": "しおん",
+    "bank": "kana",
+    "value": 65,
+    "tier": "DERIVED"
+   },
+   "value": 65,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-31",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Latin",
+    "concept": "VAPOUR",
+    "word": "VAPOUR",
+    "bank": "latin_ordinal",
+    "value": 93,
+    "tier": "DERIVED"
+   },
+   "b": {
+    "tongue": "Japanese",
+    "concept": "YUZU",
+    "word": "ゆず",
+    "bank": "kana",
+    "value": 93,
+    "tier": "DERIVED"
+   },
+   "value": 93,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-32",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Latin",
+    "concept": "777",
+    "word": "DCCLXXVII",
+    "bank": "roman_numerals (reader)",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Ge'ez",
+    "concept": "777",
+    "word": "፯፻፸፯",
+    "bank": "ethiopic numerals",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-32",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Latin",
+    "concept": "UNITY",
+    "word": "VNITAS",
+    "bank": "latin_ordinal",
+    "value": 85,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Ge'ez",
+    "concept": "WAVE",
+    "word": "ማዕበል",
+    "bank": "geez",
+    "value": 85,
+    "tier": "ATTESTED WORD / MINT BANK"
+   },
+   "value": 85,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-33",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Latin",
+    "concept": "777",
+    "word": "DCCLXXVII",
+    "bank": "roman_numerals (reader)",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Armenian",
+    "concept": "777",
+    "word": "ՉՀԷ",
+    "bank": "armenian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-34",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Latin",
+    "concept": "PHASOR",
+    "word": "PHASOR",
+    "bank": "latin_ordinal",
+    "value": 77,
+    "tier": "CONSTRUCTED"
+   },
+   "b": {
+    "tongue": "Coptic",
+    "concept": "OZ",
+    "word": "ⲟⲍ",
+    "bank": "coptic",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "value": 77,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-34",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Latin",
+    "concept": "777",
+    "word": "DCCLXXVII",
+    "bank": "roman_numerals (reader)",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Coptic",
+    "concept": "777",
+    "word": "ⲯⲟⲍ",
+    "bank": "coptic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-34",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Latin",
+    "concept": "AXONEME",
+    "word": "AXONEME",
+    "bank": "latin_ordinal",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Coptic",
+    "concept": "OZ",
+    "word": "ⲟⲍ",
+    "bank": "coptic",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "value": 77,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-35",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Latin",
+    "concept": "777",
+    "word": "DCCLXXVII",
+    "bank": "roman_numerals (reader)",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Georgian",
+    "concept": "777",
+    "word": "ღოზ",
+    "bank": "georgian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-36",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Latin",
+    "concept": "777",
+    "word": "DCCLXXVII",
+    "bank": "roman_numerals (reader)",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Cyrillic",
+    "concept": "777",
+    "word": "ѰОЗ",
+    "bank": "cyrillic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-37",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Latin",
+    "concept": "777",
+    "word": "DCCLXXVII",
+    "bank": "roman_numerals (reader)",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Glagolitic",
+    "concept": "777",
+    "word": "ⰙⰐⰆ",
+    "bank": "glagolitic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-38",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Latin",
+    "concept": "PHASOR",
+    "word": "PHASOR",
+    "bank": "latin_ordinal",
+    "value": 77,
+    "tier": "CONSTRUCTED"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "SHADOW",
+    "word": "그림자",
+    "bank": "hangul",
+    "value": 77,
+    "tier": "ATTESTED WORD / MINT BANK"
+   },
+   "value": 77,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-38",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Latin",
+    "concept": "777",
+    "word": "DCCLXXVII",
+    "bank": "roman_numerals (reader)",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "777",
+    "word": "칠백칠십칠",
+    "bank": "numeral reading",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-38",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Latin",
+    "concept": "AXONEME",
+    "word": "AXONEME",
+    "bank": "latin_ordinal",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "SHADOW",
+    "word": "그림자",
+    "bank": "hangul",
+    "value": 77,
+    "tier": "ATTESTED WORD / MINT BANK"
+   },
+   "value": 77,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-39",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Japanese",
+    "concept": "777",
+    "word": "七百七十七",
+    "bank": "numeral reader",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Ge'ez",
+    "concept": "777",
+    "word": "፯፻፸፯",
+    "bank": "ethiopic numerals",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-40",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Japanese",
+    "concept": "777",
+    "word": "七百七十七",
+    "bank": "numeral reader",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Armenian",
+    "concept": "777",
+    "word": "ՉՀԷ",
+    "bank": "armenian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-41",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Japanese",
+    "concept": "777",
+    "word": "七百七十七",
+    "bank": "numeral reader",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Coptic",
+    "concept": "777",
+    "word": "ⲯⲟⲍ",
+    "bank": "coptic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-42",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Japanese",
+    "concept": "777",
+    "word": "七百七十七",
+    "bank": "numeral reader",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Georgian",
+    "concept": "777",
+    "word": "ღოზ",
+    "bank": "georgian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-43",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Japanese",
+    "concept": "777",
+    "word": "七百七十七",
+    "bank": "numeral reader",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Cyrillic",
+    "concept": "777",
+    "word": "ѰОЗ",
+    "bank": "cyrillic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-44",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Japanese",
+    "concept": "777",
+    "word": "七百七十七",
+    "bank": "numeral reader",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Glagolitic",
+    "concept": "777",
+    "word": "ⰙⰐⰆ",
+    "bank": "glagolitic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-45",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Japanese",
+    "concept": "777",
+    "word": "七百七十七",
+    "bank": "numeral reader",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "777",
+    "word": "칠백칠십칠",
+    "bank": "numeral reading",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-46",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Ge'ez",
+    "concept": "777",
+    "word": "፯፻፸፯",
+    "bank": "ethiopic numerals",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Armenian",
+    "concept": "777",
+    "word": "ՉՀԷ",
+    "bank": "armenian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-47",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Ge'ez",
+    "concept": "777",
+    "word": "፯፻፸፯",
+    "bank": "ethiopic numerals",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Coptic",
+    "concept": "777",
+    "word": "ⲯⲟⲍ",
+    "bank": "coptic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-48",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Ge'ez",
+    "concept": "777",
+    "word": "፯፻፸፯",
+    "bank": "ethiopic numerals",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Georgian",
+    "concept": "777",
+    "word": "ღოზ",
+    "bank": "georgian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-49",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Ge'ez",
+    "concept": "777",
+    "word": "፯፻፸፯",
+    "bank": "ethiopic numerals",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Cyrillic",
+    "concept": "777",
+    "word": "ѰОЗ",
+    "bank": "cyrillic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-50",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Ge'ez",
+    "concept": "777",
+    "word": "፯፻፸፯",
+    "bank": "ethiopic numerals",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Glagolitic",
+    "concept": "777",
+    "word": "ⰙⰐⰆ",
+    "bank": "glagolitic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-51",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Ge'ez",
+    "concept": "777",
+    "word": "፯፻፸፯",
+    "bank": "ethiopic numerals",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "777",
+    "word": "칠백칠십칠",
+    "bank": "numeral reading",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-52",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Armenian",
+    "concept": "777",
+    "word": "ՉՀԷ",
+    "bank": "armenian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Coptic",
+    "concept": "777",
+    "word": "ⲯⲟⲍ",
+    "bank": "coptic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-53",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Armenian",
+    "concept": "777",
+    "word": "ՉՀԷ",
+    "bank": "armenian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Georgian",
+    "concept": "777",
+    "word": "ღოზ",
+    "bank": "georgian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-54",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Armenian",
+    "concept": "777",
+    "word": "ՉՀԷ",
+    "bank": "armenian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Cyrillic",
+    "concept": "777",
+    "word": "ѰОЗ",
+    "bank": "cyrillic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-55",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Armenian",
+    "concept": "777",
+    "word": "ՉՀԷ",
+    "bank": "armenian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Glagolitic",
+    "concept": "777",
+    "word": "ⰙⰐⰆ",
+    "bank": "glagolitic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-56",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Armenian",
+    "concept": "777",
+    "word": "ՉՀԷ",
+    "bank": "armenian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "777",
+    "word": "칠백칠십칠",
+    "bank": "numeral reading",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-57",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Coptic",
+    "concept": "777",
+    "word": "ⲯⲟⲍ",
+    "bank": "coptic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Georgian",
+    "concept": "777",
+    "word": "ღოზ",
+    "bank": "georgian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-58",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Coptic",
+    "concept": "777",
+    "word": "ⲯⲟⲍ",
+    "bank": "coptic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Cyrillic",
+    "concept": "777",
+    "word": "ѰОЗ",
+    "bank": "cyrillic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-59",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Coptic",
+    "concept": "777",
+    "word": "ⲯⲟⲍ",
+    "bank": "coptic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Glagolitic",
+    "concept": "777",
+    "word": "ⰙⰐⰆ",
+    "bank": "glagolitic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-60",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Coptic",
+    "concept": "777",
+    "word": "ⲯⲟⲍ",
+    "bank": "coptic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "777",
+    "word": "칠백칠십칠",
+    "bank": "numeral reading",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-60",
+   "check": "VALUE",
+   "a": {
+    "tongue": "Coptic",
+    "concept": "OZ",
+    "word": "ⲟⲍ",
+    "bank": "coptic",
+    "value": 77,
+    "tier": "ATTESTED"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "SHADOW",
+    "word": "그림자",
+    "bank": "hangul",
+    "value": 77,
+    "tier": "ATTESTED WORD / MINT BANK"
+   },
+   "value": 77,
+   "detail": "not translations; equal price (hypothesis tier by construction)"
+  },
+  {
+   "branch": "BR-61",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Georgian",
+    "concept": "777",
+    "word": "ღოზ",
+    "bank": "georgian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Cyrillic",
+    "concept": "777",
+    "word": "ѰОЗ",
+    "bank": "cyrillic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-62",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Georgian",
+    "concept": "777",
+    "word": "ღოზ",
+    "bank": "georgian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Glagolitic",
+    "concept": "777",
+    "word": "ⰙⰐⰆ",
+    "bank": "glagolitic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-63",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Georgian",
+    "concept": "777",
+    "word": "ღოზ",
+    "bank": "georgian",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "777",
+    "word": "칠백칠십칠",
+    "bank": "numeral reading",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-64",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Cyrillic",
+    "concept": "777",
+    "word": "ѰОЗ",
+    "bank": "cyrillic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Glagolitic",
+    "concept": "777",
+    "word": "ⰙⰐⰆ",
+    "bank": "glagolitic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-65",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Cyrillic",
+    "concept": "777",
+    "word": "ѰОЗ",
+    "bank": "cyrillic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "777",
+    "word": "칠백칠십칠",
+    "bank": "numeral reading",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  },
+  {
+   "branch": "BR-66",
+   "check": "DIRECT-SEATED (the 777 spine)",
+   "a": {
+    "tongue": "Glagolitic",
+    "concept": "777",
+    "word": "ⰙⰐⰆ",
+    "bank": "glagolitic",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "b": {
+    "tongue": "Korean",
+    "concept": "777",
+    "word": "칠백칠십칠",
+    "bank": "numeral reading",
+    "value": 777,
+    "tier": "SEATED — Family-66 architecture"
+   },
+   "value": 777,
+   "detail": "same concept, both tongues, equal price"
+  }
+ ],
+ "branches": {
+  "BR-01": {
+   "tongues": [
+    "Greek",
+    "Hebrew"
+   ],
+   "status": "BUILT — offset law / head proof verified in Branch-Offset Register",
+   "terms_a": 10,
+   "terms_b": 18,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "OZ",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AGAPE",
+    "BROTHERHOOD",
+    "HARMONY",
+    "HUMANITY",
+    "SPIRAL",
+    "THELEMA",
+    "TRIBE",
+    "UNITY",
+    "WAR"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-01",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Greek",
+      "concept": "777",
+      "word": "ψοζ",
+      "bank": "greek",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Hebrew",
+      "concept": "777",
+      "word": "תשעז",
+      "bank": "hebrew",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-01",
+     "check": "DIRECT",
+     "a": {
+      "tongue": "Greek",
+      "concept": "OZ",
+      "word": "οζ",
+      "bank": "greek",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Hebrew",
+      "concept": "OZ",
+      "word": "עז",
+      "bank": "hebrew",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "value": 77,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1,
+    "DIRECT": 1
+   },
+   "clusters": {
+    "777": [
+     77,
+     78
+    ],
+    "77": [
+     95,
+     97
+    ]
+   },
+   "momentum": {
+    "777": 4,
+    "77": 4
+   },
+   "synapse_weight": 2,
+   "base_rate_expected": 4.69
+  },
+  "BR-02": {
+   "tongues": [
+    "Greek",
+    "Arabic"
+   ],
+   "status": "BUILT — offset law / head proof verified in Branch-Offset Register",
+   "terms_a": 10,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "HELIX",
+    "OZ",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AGAPE",
+    "EULER",
+    "SPIRAL",
+    "THELEMA"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-02",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Greek",
+      "concept": "777",
+      "word": "ψοζ",
+      "bank": "greek",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Arabic",
+      "concept": "777",
+      "word": "ذعز",
+      "bank": "arabic_abjad",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-02",
+     "check": "DIRECT",
+     "a": {
+      "tongue": "Greek",
+      "concept": "OZ",
+      "word": "οζ",
+      "bank": "greek",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Arabic",
+      "concept": "OZ",
+      "word": "عز",
+      "bank": "arabic_abjad",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "value": 77,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1,
+    "DIRECT": 1
+   },
+   "clusters": {
+    "777": [
+     77,
+     79
+    ],
+    "77": [
+     96,
+     97
+    ]
+   },
+   "momentum": {
+    "777": 4,
+    "77": 4
+   },
+   "synapse_weight": 2,
+   "base_rate_expected": 1.563
+  },
+  "BR-03": {
+   "tongues": [
+    "Greek",
+    "Latin"
+   ],
+   "status": "BUILT — offset law / head proof verified in Branch-Offset Register",
+   "terms_a": 10,
+   "terms_b": 33,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "SPIRAL",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AGAPE",
+    "AXONEME",
+    "BROTHERHOOD",
+    "HARMONY",
+    "HUMANITY",
+    "KANA",
+    "OZ",
+    "PHASOR",
+    "SHION",
+    "THELEMA",
+    "TRIBE",
+    "UNITY",
+    "VAPOUR",
+    "WAR",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-03",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Greek",
+      "concept": "777",
+      "word": "ψοζ",
+      "bank": "greek",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Latin",
+      "concept": "777",
+      "word": "DCCLXXVII",
+      "bank": "roman_numerals (reader)",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-03",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Greek",
+      "concept": "OZ",
+      "word": "οζ",
+      "bank": "greek",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Latin",
+      "concept": "PHASOR",
+      "word": "PHASOR",
+      "bank": "latin_ordinal",
+      "value": 77,
+      "tier": "CONSTRUCTED"
+     },
+     "value": 77,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    },
+    {
+     "branch": "BR-03",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Greek",
+      "concept": "OZ",
+      "word": "οζ",
+      "bank": "greek",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Latin",
+      "concept": "AXONEME",
+      "word": "AXONEME",
+      "bank": "latin_ordinal",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "value": 77,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    },
+    {
+     "branch": "BR-03",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Greek",
+      "concept": "THELEMA",
+      "word": "θέλημα",
+      "bank": "greek",
+      "value": 93,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Latin",
+      "concept": "YUZU",
+      "word": "YUZU",
+      "bank": "latin_ordinal",
+      "value": 93,
+      "tier": "DERIVED"
+     },
+     "value": 93,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    },
+    {
+     "branch": "BR-03",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Greek",
+      "concept": "THELEMA",
+      "word": "θέλημα",
+      "bank": "greek",
+      "value": 93,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Latin",
+      "concept": "VAPOUR",
+      "word": "VAPOUR",
+      "bank": "latin_ordinal",
+      "value": 93,
+      "tier": "DERIVED"
+     },
+     "value": 93,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    },
+    {
+     "branch": "BR-03",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Greek",
+      "concept": "AGAPE",
+      "word": "ἀγάπη",
+      "bank": "greek",
+      "value": 93,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Latin",
+      "concept": "YUZU",
+      "word": "YUZU",
+      "bank": "latin_ordinal",
+      "value": 93,
+      "tier": "DERIVED"
+     },
+     "value": 93,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    },
+    {
+     "branch": "BR-03",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Greek",
+      "concept": "AGAPE",
+      "word": "ἀγάπη",
+      "bank": "greek",
+      "value": 93,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Latin",
+      "concept": "VAPOUR",
+      "word": "VAPOUR",
+      "bank": "latin_ordinal",
+      "value": 93,
+      "tier": "DERIVED"
+     },
+     "value": 93,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1,
+    "VALUE": 6
+   },
+   "clusters": {
+    "777": [
+     77,
+     80
+    ],
+    "77": [
+     30,
+     97,
+     117
+    ],
+    "93": [
+     92,
+     118,
+     119,
+     120
+    ]
+   },
+   "momentum": {
+    "777": 4,
+    "77": 6,
+    "93": 8
+   },
+   "synapse_weight": 7,
+   "base_rate_expected": 8.598
+  },
+  "BR-04": {
+   "tongues": [
+    "Greek",
+    "Japanese"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 10,
+   "terms_b": 9,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AGAPE",
+    "KANA",
+    "OZ",
+    "SHION",
+    "SPIRAL",
+    "THELEMA",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-04",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Greek",
+      "concept": "777",
+      "word": "ψοζ",
+      "bank": "greek",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Japanese",
+      "concept": "777",
+      "word": "七百七十七",
+      "bank": "numeral reader",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-04",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Greek",
+      "concept": "THELEMA",
+      "word": "θέλημα",
+      "bank": "greek",
+      "value": 93,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Japanese",
+      "concept": "YUZU",
+      "word": "ゆず",
+      "bank": "kana",
+      "value": 93,
+      "tier": "DERIVED"
+     },
+     "value": 93,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    },
+    {
+     "branch": "BR-04",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Greek",
+      "concept": "AGAPE",
+      "word": "ἀγάπη",
+      "bank": "greek",
+      "value": 93,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Japanese",
+      "concept": "YUZU",
+      "word": "ゆず",
+      "bank": "kana",
+      "value": 93,
+      "tier": "DERIVED"
+     },
+     "value": 93,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1,
+    "VALUE": 2
+   },
+   "clusters": {
+    "777": [
+     77,
+     81
+    ],
+    "93": [
+     91,
+     118,
+     119
+    ]
+   },
+   "momentum": {
+    "777": 4,
+    "93": 6
+   },
+   "synapse_weight": 3,
+   "base_rate_expected": 2.345
+  },
+  "BR-05": {
+   "tongues": [
+    "Greek",
+    "Ge'ez"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 10,
+   "terms_b": 5,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AGAPE",
+    "HELIX",
+    "OZ",
+    "SPIRAL",
+    "THELEMA"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-05",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Greek",
+      "concept": "777",
+      "word": "ψοζ",
+      "bank": "greek",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Ge'ez",
+      "concept": "777",
+      "word": "፯፻፸፯",
+      "bank": "ethiopic numerals",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     77,
+     82
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 1.303
+  },
+  "BR-06": {
+   "tongues": [
+    "Greek",
+    "Armenian"
+   ],
+   "status": "BUILT — offset law / head proof verified in Branch-Offset Register",
+   "terms_a": 10,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AGAPE",
+    "OZ",
+    "SPIRAL",
+    "THELEMA"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-06",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Greek",
+      "concept": "777",
+      "word": "ψοζ",
+      "bank": "greek",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Armenian",
+      "concept": "777",
+      "word": "ՉՀԷ",
+      "bank": "armenian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     77,
+     83
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 1.563
+  },
+  "BR-07": {
+   "tongues": [
+    "Greek",
+    "Coptic"
+   ],
+   "status": "BUILT — offset law / head proof verified in Branch-Offset Register",
+   "terms_a": 10,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "OZ",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AGAPE",
+    "HELIX",
+    "SPIRAL",
+    "THELEMA"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-07",
+     "check": "DIRECT",
+     "a": {
+      "tongue": "Greek",
+      "concept": "EULER",
+      "word": "Ὄιλερ",
+      "bank": "greek",
+      "value": 215,
+      "tier": "CONSTRUCTED"
+     },
+     "b": {
+      "tongue": "Coptic",
+      "concept": "EULER",
+      "word": "ⲟⲓⲗⲉⲣ",
+      "bank": "coptic",
+      "value": 215,
+      "tier": "CONSTRUCTED"
+     },
+     "value": 215,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-07",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Greek",
+      "concept": "777",
+      "word": "ψοζ",
+      "bank": "greek",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Coptic",
+      "concept": "777",
+      "word": "ⲯⲟⲍ",
+      "bank": "coptic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-07",
+     "check": "DIRECT",
+     "a": {
+      "tongue": "Greek",
+      "concept": "OZ",
+      "word": "οζ",
+      "bank": "greek",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Coptic",
+      "concept": "OZ",
+      "word": "ⲟⲍ",
+      "bank": "coptic",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "value": 77,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT": 2,
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "215": [
+     5,
+     50
+    ],
+    "777": [
+     77,
+     84
+    ],
+    "77": [
+     97,
+     98
+    ]
+   },
+   "momentum": {
+    "215": 4,
+    "777": 4,
+    "77": 4
+   },
+   "synapse_weight": 3,
+   "base_rate_expected": 1.563
+  },
+  "BR-08": {
+   "tongues": [
+    "Greek",
+    "Georgian"
+   ],
+   "status": "BUILT — offset law / head proof verified in Branch-Offset Register",
+   "terms_a": 10,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AGAPE",
+    "OZ",
+    "SPIRAL",
+    "THELEMA"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-08",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Greek",
+      "concept": "777",
+      "word": "ψοζ",
+      "bank": "greek",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Georgian",
+      "concept": "777",
+      "word": "ღოზ",
+      "bank": "georgian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     77,
+     85
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 1.563
+  },
+  "BR-09": {
+   "tongues": [
+    "Greek",
+    "Cyrillic"
+   ],
+   "status": "BUILT — offset law / head proof verified in Branch-Offset Register",
+   "terms_a": 10,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AGAPE",
+    "EULER",
+    "HELIX",
+    "OZ",
+    "SHADOW",
+    "SPIRAL",
+    "THELEMA"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-09",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Greek",
+      "concept": "777",
+      "word": "ψοζ",
+      "bank": "greek",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Cyrillic",
+      "concept": "777",
+      "word": "ѰОЗ",
+      "bank": "cyrillic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     77,
+     86
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.782
+  },
+  "BR-10": {
+   "tongues": [
+    "Greek",
+    "Glagolitic"
+   ],
+   "status": "BUILT — offset law / head proof verified in Branch-Offset Register",
+   "terms_a": 10,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AGAPE",
+    "EULER",
+    "HELIX",
+    "OZ",
+    "SHADOW",
+    "SPIRAL",
+    "THELEMA"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-10",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Greek",
+      "concept": "777",
+      "word": "ψοζ",
+      "bank": "greek",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Glagolitic",
+      "concept": "777",
+      "word": "ⰙⰐⰆ",
+      "bank": "glagolitic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     77,
+     87
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.782
+  },
+  "BR-11": {
+   "tongues": [
+    "Greek",
+    "Korean"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 10,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AGAPE",
+    "OZ",
+    "SPIRAL",
+    "THELEMA"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-11",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Greek",
+      "concept": "777",
+      "word": "ψοζ",
+      "bank": "greek",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "777",
+      "word": "칠백칠십칠",
+      "bank": "numeral reading",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-11",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Greek",
+      "concept": "OZ",
+      "word": "οζ",
+      "bank": "greek",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "SHADOW",
+      "word": "그림자",
+      "bank": "hangul",
+      "value": 77,
+      "tier": "ATTESTED WORD / MINT BANK"
+     },
+     "value": 77,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1,
+    "VALUE": 1
+   },
+   "clusters": {
+    "777": [
+     77,
+     88
+    ],
+    "77": [
+     71,
+     97
+    ]
+   },
+   "momentum": {
+    "777": 4,
+    "77": 4
+   },
+   "synapse_weight": 2,
+   "base_rate_expected": 1.563
+  },
+  "BR-12": {
+   "tongues": [
+    "Hebrew",
+    "Arabic"
+   ],
+   "status": "BUILT — offset law / head proof verified in Branch-Offset Register",
+   "terms_a": 18,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "HELIX",
+    "OZ",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "BROTHERHOOD",
+    "EULER",
+    "HARMONY",
+    "HUMANITY",
+    "TRIBE",
+    "UNITY",
+    "WAR"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-12",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Hebrew",
+      "concept": "777",
+      "word": "תשעז",
+      "bank": "hebrew",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Arabic",
+      "concept": "777",
+      "word": "ذعز",
+      "bank": "arabic_abjad",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-12",
+     "check": "DIRECT",
+     "a": {
+      "tongue": "Hebrew",
+      "concept": "OZ",
+      "word": "עז",
+      "bank": "hebrew",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Arabic",
+      "concept": "OZ",
+      "word": "عز",
+      "bank": "arabic_abjad",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "value": 77,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1,
+    "DIRECT": 1
+   },
+   "clusters": {
+    "777": [
+     78,
+     79
+    ],
+    "77": [
+     95,
+     96
+    ]
+   },
+   "momentum": {
+    "777": 4,
+    "77": 4
+   },
+   "synapse_weight": 2,
+   "base_rate_expected": 2.814
+  },
+  "BR-13": {
+   "tongues": [
+    "Hebrew",
+    "Latin"
+   ],
+   "status": "BUILT — offset law / head proof verified in Branch-Offset Register",
+   "terms_a": 18,
+   "terms_b": 33,
+   "shared_concepts": [
+    "777",
+    "BROTHERHOOD",
+    "CIRCLE",
+    "EULER",
+    "HARMONY",
+    "HELIX",
+    "HUMANITY",
+    "SHADOW",
+    "TRIBE",
+    "UNITY",
+    "WAR",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AXONEME",
+    "KANA",
+    "OZ",
+    "PHASOR",
+    "SHION",
+    "SPIRAL",
+    "VAPOUR",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-13",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Hebrew",
+      "concept": "SHADOW",
+      "word": "צל",
+      "bank": "hebrew",
+      "value": 120,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Latin",
+      "concept": "CIRCLE",
+      "word": "CIRCLE",
+      "bank": "agrippa",
+      "value": 120,
+      "tier": "ATTESTED"
+     },
+     "value": 120,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    },
+    {
+     "branch": "BR-13",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Hebrew",
+      "concept": "777",
+      "word": "תשעז",
+      "bank": "hebrew",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Latin",
+      "concept": "777",
+      "word": "DCCLXXVII",
+      "bank": "roman_numerals (reader)",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-13",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Hebrew",
+      "concept": "OZ",
+      "word": "עז",
+      "bank": "hebrew",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Latin",
+      "concept": "PHASOR",
+      "word": "PHASOR",
+      "bank": "latin_ordinal",
+      "value": 77,
+      "tier": "CONSTRUCTED"
+     },
+     "value": 77,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    },
+    {
+     "branch": "BR-13",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Hebrew",
+      "concept": "OZ",
+      "word": "עז",
+      "bank": "hebrew",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Latin",
+      "concept": "AXONEME",
+      "word": "AXONEME",
+      "bank": "latin_ordinal",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "value": 77,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    }
+   ],
+   "counts": {
+    "VALUE": 3,
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "120": [
+     8,
+     29
+    ],
+    "777": [
+     78,
+     80
+    ],
+    "77": [
+     30,
+     95,
+     117
+    ]
+   },
+   "momentum": {
+    "120": 4,
+    "777": 4,
+    "77": 6
+   },
+   "synapse_weight": 4,
+   "base_rate_expected": 15.476
+  },
+  "BR-14": {
+   "tongues": [
+    "Hebrew",
+    "Japanese"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 18,
+   "terms_b": 9,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "BROTHERHOOD",
+    "HARMONY",
+    "HUMANITY",
+    "KANA",
+    "OZ",
+    "SHION",
+    "TRIBE",
+    "UNITY",
+    "WAR",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-14",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Hebrew",
+      "concept": "777",
+      "word": "תשעז",
+      "bank": "hebrew",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Japanese",
+      "concept": "777",
+      "word": "七百七十七",
+      "bank": "numeral reader",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     78,
+     81
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 4.221
+  },
+  "BR-15": {
+   "tongues": [
+    "Hebrew",
+    "Ge'ez"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 18,
+   "terms_b": 5,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "BROTHERHOOD",
+    "HARMONY",
+    "HELIX",
+    "HUMANITY",
+    "OZ",
+    "TRIBE",
+    "UNITY",
+    "WAR"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-15",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Hebrew",
+      "concept": "777",
+      "word": "תשעז",
+      "bank": "hebrew",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Ge'ez",
+      "concept": "777",
+      "word": "፯፻፸፯",
+      "bank": "ethiopic numerals",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     78,
+     82
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 2.345
+  },
+  "BR-16": {
+   "tongues": [
+    "Hebrew",
+    "Armenian"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 18,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "BROTHERHOOD",
+    "HARMONY",
+    "HUMANITY",
+    "OZ",
+    "TRIBE",
+    "UNITY",
+    "WAR"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-16",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Hebrew",
+      "concept": "777",
+      "word": "תשעז",
+      "bank": "hebrew",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Armenian",
+      "concept": "777",
+      "word": "ՉՀԷ",
+      "bank": "armenian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     78,
+     83
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 2.814
+  },
+  "BR-17": {
+   "tongues": [
+    "Hebrew",
+    "Coptic"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 18,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "OZ",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "BROTHERHOOD",
+    "HARMONY",
+    "HELIX",
+    "HUMANITY",
+    "TRIBE",
+    "UNITY",
+    "WAR"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-17",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Hebrew",
+      "concept": "777",
+      "word": "תשעז",
+      "bank": "hebrew",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Coptic",
+      "concept": "777",
+      "word": "ⲯⲟⲍ",
+      "bank": "coptic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-17",
+     "check": "DIRECT",
+     "a": {
+      "tongue": "Hebrew",
+      "concept": "OZ",
+      "word": "עז",
+      "bank": "hebrew",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Coptic",
+      "concept": "OZ",
+      "word": "ⲟⲍ",
+      "bank": "coptic",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "value": 77,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1,
+    "DIRECT": 1
+   },
+   "clusters": {
+    "777": [
+     78,
+     84
+    ],
+    "77": [
+     95,
+     98
+    ]
+   },
+   "momentum": {
+    "777": 4,
+    "77": 4
+   },
+   "synapse_weight": 2,
+   "base_rate_expected": 2.814
+  },
+  "BR-18": {
+   "tongues": [
+    "Hebrew",
+    "Georgian"
+   ],
+   "status": "BUILT — offset law / head proof verified in Branch-Offset Register",
+   "terms_a": 18,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "BROTHERHOOD",
+    "HARMONY",
+    "HUMANITY",
+    "OZ",
+    "TRIBE",
+    "UNITY",
+    "WAR"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-18",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Hebrew",
+      "concept": "777",
+      "word": "תשעז",
+      "bank": "hebrew",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Georgian",
+      "concept": "777",
+      "word": "ღოზ",
+      "bank": "georgian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     78,
+     85
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 2.814
+  },
+  "BR-19": {
+   "tongues": [
+    "Hebrew",
+    "Cyrillic"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 18,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "BROTHERHOOD",
+    "EULER",
+    "HARMONY",
+    "HELIX",
+    "HUMANITY",
+    "OZ",
+    "SHADOW",
+    "TRIBE",
+    "UNITY",
+    "WAR"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-19",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Hebrew",
+      "concept": "777",
+      "word": "תשעז",
+      "bank": "hebrew",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Cyrillic",
+      "concept": "777",
+      "word": "ѰОЗ",
+      "bank": "cyrillic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     78,
+     86
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 1.407
+  },
+  "BR-20": {
+   "tongues": [
+    "Hebrew",
+    "Glagolitic"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 18,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "BROTHERHOOD",
+    "EULER",
+    "HARMONY",
+    "HELIX",
+    "HUMANITY",
+    "OZ",
+    "SHADOW",
+    "TRIBE",
+    "UNITY",
+    "WAR"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-20",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Hebrew",
+      "concept": "777",
+      "word": "תשעז",
+      "bank": "hebrew",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Glagolitic",
+      "concept": "777",
+      "word": "ⰙⰐⰆ",
+      "bank": "glagolitic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     78,
+     87
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 1.407
+  },
+  "BR-21": {
+   "tongues": [
+    "Hebrew",
+    "Korean"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 18,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "BROTHERHOOD",
+    "HARMONY",
+    "HUMANITY",
+    "OZ",
+    "TRIBE",
+    "UNITY",
+    "WAR"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-21",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Hebrew",
+      "concept": "777",
+      "word": "תשעז",
+      "bank": "hebrew",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "777",
+      "word": "칠백칠십칠",
+      "bank": "numeral reading",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-21",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Hebrew",
+      "concept": "OZ",
+      "word": "עז",
+      "bank": "hebrew",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "SHADOW",
+      "word": "그림자",
+      "bank": "hangul",
+      "value": 77,
+      "tier": "ATTESTED WORD / MINT BANK"
+     },
+     "value": 77,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1,
+    "VALUE": 1
+   },
+   "clusters": {
+    "777": [
+     78,
+     88
+    ],
+    "77": [
+     71,
+     95
+    ]
+   },
+   "momentum": {
+    "777": 4,
+    "77": 4
+   },
+   "synapse_weight": 2,
+   "base_rate_expected": 2.814
+  },
+  "BR-22": {
+   "tongues": [
+    "Arabic",
+    "Latin"
+   ],
+   "status": "BUILT — offset law / head proof verified in Branch-Offset Register",
+   "terms_a": 6,
+   "terms_b": 33,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AXONEME",
+    "BROTHERHOOD",
+    "EULER",
+    "HARMONY",
+    "HUMANITY",
+    "KANA",
+    "OZ",
+    "PHASOR",
+    "SHION",
+    "SPIRAL",
+    "TRIBE",
+    "UNITY",
+    "VAPOUR",
+    "WAR",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-22",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Arabic",
+      "concept": "777",
+      "word": "ذعز",
+      "bank": "arabic_abjad",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Latin",
+      "concept": "777",
+      "word": "DCCLXXVII",
+      "bank": "roman_numerals (reader)",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-22",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Arabic",
+      "concept": "OZ",
+      "word": "عز",
+      "bank": "arabic_abjad",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Latin",
+      "concept": "PHASOR",
+      "word": "PHASOR",
+      "bank": "latin_ordinal",
+      "value": 77,
+      "tier": "CONSTRUCTED"
+     },
+     "value": 77,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    },
+    {
+     "branch": "BR-22",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Arabic",
+      "concept": "OZ",
+      "word": "عز",
+      "bank": "arabic_abjad",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Latin",
+      "concept": "AXONEME",
+      "word": "AXONEME",
+      "bank": "latin_ordinal",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "value": 77,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1,
+    "VALUE": 2
+   },
+   "clusters": {
+    "777": [
+     79,
+     80
+    ],
+    "77": [
+     30,
+     96,
+     117
+    ]
+   },
+   "momentum": {
+    "777": 4,
+    "77": 6
+   },
+   "synapse_weight": 3,
+   "base_rate_expected": 5.159
+  },
+  "BR-23": {
+   "tongues": [
+    "Arabic",
+    "Japanese"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 6,
+   "terms_b": 9,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "KANA",
+    "OZ",
+    "SHION",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-23",
+     "check": "DIRECT",
+     "a": {
+      "tongue": "Arabic",
+      "concept": "HELIX",
+      "word": "حلزون",
+      "bank": "arabic_abjad",
+      "value": 101,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Japanese",
+      "concept": "HELIX",
+      "word": "らせん",
+      "bank": "kana",
+      "value": 101,
+      "tier": "ATTESTED WORD / MINT BANK"
+     },
+     "value": 101,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-23",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Arabic",
+      "concept": "777",
+      "word": "ذعز",
+      "bank": "arabic_abjad",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Japanese",
+      "concept": "777",
+      "word": "七百七十七",
+      "bank": "numeral reader",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT": 1,
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "101": [
+     12,
+     65
+    ],
+    "777": [
+     79,
+     81
+    ]
+   },
+   "momentum": {
+    "101": 4,
+    "777": 4
+   },
+   "synapse_weight": 2,
+   "base_rate_expected": 1.407
+  },
+  "BR-24": {
+   "tongues": [
+    "Arabic",
+    "Ge'ez"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 6,
+   "terms_b": 5,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "HELIX",
+    "OZ"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-24",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Arabic",
+      "concept": "777",
+      "word": "ذعز",
+      "bank": "arabic_abjad",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Ge'ez",
+      "concept": "777",
+      "word": "፯፻፸፯",
+      "bank": "ethiopic numerals",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     79,
+     82
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.782
+  },
+  "BR-25": {
+   "tongues": [
+    "Arabic",
+    "Armenian"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 6,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "OZ"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-25",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Arabic",
+      "concept": "777",
+      "word": "ذعز",
+      "bank": "arabic_abjad",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Armenian",
+      "concept": "777",
+      "word": "ՉՀԷ",
+      "bank": "armenian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     79,
+     83
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.938
+  },
+  "BR-26": {
+   "tongues": [
+    "Arabic",
+    "Coptic"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 6,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "OZ",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "HELIX"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-26",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Arabic",
+      "concept": "777",
+      "word": "ذعز",
+      "bank": "arabic_abjad",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Coptic",
+      "concept": "777",
+      "word": "ⲯⲟⲍ",
+      "bank": "coptic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-26",
+     "check": "DIRECT",
+     "a": {
+      "tongue": "Arabic",
+      "concept": "OZ",
+      "word": "عز",
+      "bank": "arabic_abjad",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Coptic",
+      "concept": "OZ",
+      "word": "ⲟⲍ",
+      "bank": "coptic",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "value": 77,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1,
+    "DIRECT": 1
+   },
+   "clusters": {
+    "777": [
+     79,
+     84
+    ],
+    "77": [
+     96,
+     98
+    ]
+   },
+   "momentum": {
+    "777": 4,
+    "77": 4
+   },
+   "synapse_weight": 2,
+   "base_rate_expected": 0.938
+  },
+  "BR-27": {
+   "tongues": [
+    "Arabic",
+    "Georgian"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 6,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "OZ"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-27",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Arabic",
+      "concept": "777",
+      "word": "ذعز",
+      "bank": "arabic_abjad",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Georgian",
+      "concept": "777",
+      "word": "ღოზ",
+      "bank": "georgian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     79,
+     85
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.938
+  },
+  "BR-28": {
+   "tongues": [
+    "Arabic",
+    "Cyrillic"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 6,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "HELIX",
+    "OZ",
+    "SHADOW"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-28",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Arabic",
+      "concept": "777",
+      "word": "ذعز",
+      "bank": "arabic_abjad",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Cyrillic",
+      "concept": "777",
+      "word": "ѰОЗ",
+      "bank": "cyrillic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     79,
+     86
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.469
+  },
+  "BR-29": {
+   "tongues": [
+    "Arabic",
+    "Glagolitic"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 6,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "HELIX",
+    "OZ",
+    "SHADOW"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-29",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Arabic",
+      "concept": "777",
+      "word": "ذعز",
+      "bank": "arabic_abjad",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Glagolitic",
+      "concept": "777",
+      "word": "ⰙⰐⰆ",
+      "bank": "glagolitic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     79,
+     87
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.469
+  },
+  "BR-30": {
+   "tongues": [
+    "Arabic",
+    "Korean"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 6,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "OZ"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-30",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Arabic",
+      "concept": "WAVE",
+      "word": "موج",
+      "bank": "arabic_abjad",
+      "value": 49,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "EULER",
+      "word": "오일러",
+      "bank": "hangul",
+      "value": 49,
+      "tier": "CONSTRUCTED"
+     },
+     "value": 49,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    },
+    {
+     "branch": "BR-30",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Arabic",
+      "concept": "777",
+      "word": "ذعز",
+      "bank": "arabic_abjad",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "777",
+      "word": "칠백칠십칠",
+      "bank": "numeral reading",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-30",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Arabic",
+      "concept": "OZ",
+      "word": "عز",
+      "bank": "arabic_abjad",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "SHADOW",
+      "word": "그림자",
+      "bank": "hangul",
+      "value": 77,
+      "tier": "ATTESTED WORD / MINT BANK"
+     },
+     "value": 77,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    }
+   ],
+   "counts": {
+    "VALUE": 2,
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "49": [
+     14,
+     73
+    ],
+    "777": [
+     79,
+     88
+    ],
+    "77": [
+     71,
+     96
+    ]
+   },
+   "momentum": {
+    "49": 4,
+    "777": 4,
+    "77": 4
+   },
+   "synapse_weight": 3,
+   "base_rate_expected": 0.938
+  },
+  "BR-31": {
+   "tongues": [
+    "Latin",
+    "Japanese"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 33,
+   "terms_b": 9,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "KANA",
+    "SHADOW",
+    "SHION",
+    "WAVE",
+    "YUZU"
+   ],
+   "one_side_only": [
+    "AXONEME",
+    "BROTHERHOOD",
+    "HARMONY",
+    "HUMANITY",
+    "PHASOR",
+    "SPIRAL",
+    "TRIBE",
+    "UNITY",
+    "VAPOUR",
+    "WAR"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-31",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Latin",
+      "concept": "HELIX",
+      "word": "HELIX",
+      "bank": "latin_ordinal",
+      "value": 58,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Japanese",
+      "concept": "SHADOW",
+      "word": "かげ",
+      "bank": "kana",
+      "value": 58,
+      "tier": "ATTESTED WORD / MINT BANK"
+     },
+     "value": 58,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    },
+    {
+     "branch": "BR-31",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Latin",
+      "concept": "777",
+      "word": "DCCLXXVII",
+      "bank": "roman_numerals (reader)",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Japanese",
+      "concept": "777",
+      "word": "七百七十七",
+      "bank": "numeral reader",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-31",
+     "check": "DIRECT",
+     "a": {
+      "tongue": "Latin",
+      "concept": "KANA",
+      "word": "KANA",
+      "bank": "latin_ordinal",
+      "value": 27,
+      "tier": "DERIVED"
+     },
+     "b": {
+      "tongue": "Japanese",
+      "concept": "KANA",
+      "word": "かな",
+      "bank": "kana",
+      "value": 27,
+      "tier": "DERIVED"
+     },
+     "value": 27,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-31",
+     "check": "DIRECT",
+     "a": {
+      "tongue": "Latin",
+      "concept": "YUZU",
+      "word": "YUZU",
+      "bank": "latin_ordinal",
+      "value": 93,
+      "tier": "DERIVED"
+     },
+     "b": {
+      "tongue": "Japanese",
+      "concept": "YUZU",
+      "word": "ゆず",
+      "bank": "kana",
+      "value": 93,
+      "tier": "DERIVED"
+     },
+     "value": 93,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-31",
+     "check": "DIRECT",
+     "a": {
+      "tongue": "Latin",
+      "concept": "SHION",
+      "word": "SHION",
+      "bank": "latin_ordinal",
+      "value": 65,
+      "tier": "DERIVED"
+     },
+     "b": {
+      "tongue": "Japanese",
+      "concept": "SHION",
+      "word": "しおん",
+      "bank": "kana",
+      "value": 65,
+      "tier": "DERIVED"
+     },
+     "value": 65,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-31",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Latin",
+      "concept": "VAPOUR",
+      "word": "VAPOUR",
+      "bank": "latin_ordinal",
+      "value": 93,
+      "tier": "DERIVED"
+     },
+     "b": {
+      "tongue": "Japanese",
+      "concept": "YUZU",
+      "word": "ゆず",
+      "bank": "kana",
+      "value": 93,
+      "tier": "DERIVED"
+     },
+     "value": 93,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    }
+   ],
+   "counts": {
+    "VALUE": 2,
+    "DIRECT-SEATED (the 777 spine)": 1,
+    "DIRECT": 3
+   },
+   "clusters": {
+    "58": [
+     18,
+     66
+    ],
+    "777": [
+     80,
+     81
+    ],
+    "27": [
+     89,
+     90
+    ],
+    "93": [
+     91,
+     92,
+     120
+    ],
+    "65": [
+     93,
+     94
+    ]
+   },
+   "momentum": {
+    "58": 4,
+    "777": 4,
+    "27": 4,
+    "93": 6,
+    "65": 4
+   },
+   "synapse_weight": 6,
+   "base_rate_expected": 7.738
+  },
+  "BR-32": {
+   "tongues": [
+    "Latin",
+    "Ge'ez"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 33,
+   "terms_b": 5,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AXONEME",
+    "BROTHERHOOD",
+    "HARMONY",
+    "HELIX",
+    "HUMANITY",
+    "KANA",
+    "PHASOR",
+    "SHION",
+    "SPIRAL",
+    "TRIBE",
+    "UNITY",
+    "VAPOUR",
+    "WAR",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-32",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Latin",
+      "concept": "777",
+      "word": "DCCLXXVII",
+      "bank": "roman_numerals (reader)",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Ge'ez",
+      "concept": "777",
+      "word": "፯፻፸፯",
+      "bank": "ethiopic numerals",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-32",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Latin",
+      "concept": "UNITY",
+      "word": "VNITAS",
+      "bank": "latin_ordinal",
+      "value": 85,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Ge'ez",
+      "concept": "WAVE",
+      "word": "ማዕበል",
+      "bank": "geez",
+      "value": 85,
+      "tier": "ATTESTED WORD / MINT BANK"
+     },
+     "value": 85,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1,
+    "VALUE": 1
+   },
+   "clusters": {
+    "777": [
+     80,
+     82
+    ],
+    "85": [
+     40,
+     110
+    ]
+   },
+   "momentum": {
+    "777": 4,
+    "85": 4
+   },
+   "synapse_weight": 2,
+   "base_rate_expected": 4.299
+  },
+  "BR-33": {
+   "tongues": [
+    "Latin",
+    "Armenian"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 33,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AXONEME",
+    "BROTHERHOOD",
+    "HARMONY",
+    "HUMANITY",
+    "KANA",
+    "PHASOR",
+    "SHION",
+    "SPIRAL",
+    "TRIBE",
+    "UNITY",
+    "VAPOUR",
+    "WAR",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-33",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Latin",
+      "concept": "777",
+      "word": "DCCLXXVII",
+      "bank": "roman_numerals (reader)",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Armenian",
+      "concept": "777",
+      "word": "ՉՀԷ",
+      "bank": "armenian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     80,
+     83
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 5.159
+  },
+  "BR-34": {
+   "tongues": [
+    "Latin",
+    "Coptic"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 33,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AXONEME",
+    "BROTHERHOOD",
+    "HARMONY",
+    "HELIX",
+    "HUMANITY",
+    "KANA",
+    "OZ",
+    "PHASOR",
+    "SHION",
+    "SPIRAL",
+    "TRIBE",
+    "UNITY",
+    "VAPOUR",
+    "WAR",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-34",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Latin",
+      "concept": "PHASOR",
+      "word": "PHASOR",
+      "bank": "latin_ordinal",
+      "value": 77,
+      "tier": "CONSTRUCTED"
+     },
+     "b": {
+      "tongue": "Coptic",
+      "concept": "OZ",
+      "word": "ⲟⲍ",
+      "bank": "coptic",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "value": 77,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    },
+    {
+     "branch": "BR-34",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Latin",
+      "concept": "777",
+      "word": "DCCLXXVII",
+      "bank": "roman_numerals (reader)",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Coptic",
+      "concept": "777",
+      "word": "ⲯⲟⲍ",
+      "bank": "coptic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-34",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Latin",
+      "concept": "AXONEME",
+      "word": "AXONEME",
+      "bank": "latin_ordinal",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Coptic",
+      "concept": "OZ",
+      "word": "ⲟⲍ",
+      "bank": "coptic",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "value": 77,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    }
+   ],
+   "counts": {
+    "VALUE": 2,
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "77": [
+     30,
+     98,
+     117
+    ],
+    "777": [
+     80,
+     84
+    ]
+   },
+   "momentum": {
+    "77": 6,
+    "777": 4
+   },
+   "synapse_weight": 3,
+   "base_rate_expected": 5.159
+  },
+  "BR-35": {
+   "tongues": [
+    "Latin",
+    "Georgian"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 33,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AXONEME",
+    "BROTHERHOOD",
+    "HARMONY",
+    "HUMANITY",
+    "KANA",
+    "PHASOR",
+    "SHION",
+    "SPIRAL",
+    "TRIBE",
+    "UNITY",
+    "VAPOUR",
+    "WAR",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-35",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Latin",
+      "concept": "777",
+      "word": "DCCLXXVII",
+      "bank": "roman_numerals (reader)",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Georgian",
+      "concept": "777",
+      "word": "ღოზ",
+      "bank": "georgian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     80,
+     85
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 5.159
+  },
+  "BR-36": {
+   "tongues": [
+    "Latin",
+    "Cyrillic"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 33,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AXONEME",
+    "BROTHERHOOD",
+    "EULER",
+    "HARMONY",
+    "HELIX",
+    "HUMANITY",
+    "KANA",
+    "PHASOR",
+    "SHADOW",
+    "SHION",
+    "SPIRAL",
+    "TRIBE",
+    "UNITY",
+    "VAPOUR",
+    "WAR",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-36",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Latin",
+      "concept": "777",
+      "word": "DCCLXXVII",
+      "bank": "roman_numerals (reader)",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Cyrillic",
+      "concept": "777",
+      "word": "ѰОЗ",
+      "bank": "cyrillic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     80,
+     86
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 2.579
+  },
+  "BR-37": {
+   "tongues": [
+    "Latin",
+    "Glagolitic"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 33,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AXONEME",
+    "BROTHERHOOD",
+    "EULER",
+    "HARMONY",
+    "HELIX",
+    "HUMANITY",
+    "KANA",
+    "PHASOR",
+    "SHADOW",
+    "SHION",
+    "SPIRAL",
+    "TRIBE",
+    "UNITY",
+    "VAPOUR",
+    "WAR",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-37",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Latin",
+      "concept": "777",
+      "word": "DCCLXXVII",
+      "bank": "roman_numerals (reader)",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Glagolitic",
+      "concept": "777",
+      "word": "ⰙⰐⰆ",
+      "bank": "glagolitic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     80,
+     87
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 2.579
+  },
+  "BR-38": {
+   "tongues": [
+    "Latin",
+    "Korean"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 33,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "AXONEME",
+    "BROTHERHOOD",
+    "HARMONY",
+    "HUMANITY",
+    "KANA",
+    "PHASOR",
+    "SHION",
+    "SPIRAL",
+    "TRIBE",
+    "UNITY",
+    "VAPOUR",
+    "WAR",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-38",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Latin",
+      "concept": "PHASOR",
+      "word": "PHASOR",
+      "bank": "latin_ordinal",
+      "value": 77,
+      "tier": "CONSTRUCTED"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "SHADOW",
+      "word": "그림자",
+      "bank": "hangul",
+      "value": 77,
+      "tier": "ATTESTED WORD / MINT BANK"
+     },
+     "value": 77,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    },
+    {
+     "branch": "BR-38",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Latin",
+      "concept": "777",
+      "word": "DCCLXXVII",
+      "bank": "roman_numerals (reader)",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "777",
+      "word": "칠백칠십칠",
+      "bank": "numeral reading",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-38",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Latin",
+      "concept": "AXONEME",
+      "word": "AXONEME",
+      "bank": "latin_ordinal",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "SHADOW",
+      "word": "그림자",
+      "bank": "hangul",
+      "value": 77,
+      "tier": "ATTESTED WORD / MINT BANK"
+     },
+     "value": 77,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    }
+   ],
+   "counts": {
+    "VALUE": 2,
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "77": [
+     30,
+     71,
+     117
+    ],
+    "777": [
+     80,
+     88
+    ]
+   },
+   "momentum": {
+    "77": 6,
+    "777": 4
+   },
+   "synapse_weight": 3,
+   "base_rate_expected": 5.159
+  },
+  "BR-39": {
+   "tongues": [
+    "Japanese",
+    "Ge'ez"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 9,
+   "terms_b": 5,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "HELIX",
+    "KANA",
+    "SHION",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-39",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Japanese",
+      "concept": "777",
+      "word": "七百七十七",
+      "bank": "numeral reader",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Ge'ez",
+      "concept": "777",
+      "word": "፯፻፸፯",
+      "bank": "ethiopic numerals",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     81,
+     82
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 1.172
+  },
+  "BR-40": {
+   "tongues": [
+    "Japanese",
+    "Armenian"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 9,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "KANA",
+    "SHION",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-40",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Japanese",
+      "concept": "777",
+      "word": "七百七十七",
+      "bank": "numeral reader",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Armenian",
+      "concept": "777",
+      "word": "ՉՀԷ",
+      "bank": "armenian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     81,
+     83
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 1.407
+  },
+  "BR-41": {
+   "tongues": [
+    "Japanese",
+    "Coptic"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 9,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "HELIX",
+    "KANA",
+    "OZ",
+    "SHION",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-41",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Japanese",
+      "concept": "777",
+      "word": "七百七十七",
+      "bank": "numeral reader",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Coptic",
+      "concept": "777",
+      "word": "ⲯⲟⲍ",
+      "bank": "coptic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     81,
+     84
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 1.407
+  },
+  "BR-42": {
+   "tongues": [
+    "Japanese",
+    "Georgian"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 9,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "KANA",
+    "SHION",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-42",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Japanese",
+      "concept": "777",
+      "word": "七百七十七",
+      "bank": "numeral reader",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Georgian",
+      "concept": "777",
+      "word": "ღოზ",
+      "bank": "georgian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     81,
+     85
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 1.407
+  },
+  "BR-43": {
+   "tongues": [
+    "Japanese",
+    "Cyrillic"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 9,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "HELIX",
+    "KANA",
+    "SHADOW",
+    "SHION",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-43",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Japanese",
+      "concept": "777",
+      "word": "七百七十七",
+      "bank": "numeral reader",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Cyrillic",
+      "concept": "777",
+      "word": "ѰОЗ",
+      "bank": "cyrillic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     81,
+     86
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.703
+  },
+  "BR-44": {
+   "tongues": [
+    "Japanese",
+    "Glagolitic"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 9,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "HELIX",
+    "KANA",
+    "SHADOW",
+    "SHION",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-44",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Japanese",
+      "concept": "777",
+      "word": "七百七十七",
+      "bank": "numeral reader",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Glagolitic",
+      "concept": "777",
+      "word": "ⰙⰐⰆ",
+      "bank": "glagolitic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     81,
+     87
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.703
+  },
+  "BR-45": {
+   "tongues": [
+    "Japanese",
+    "Korean"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 9,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "KANA",
+    "SHION",
+    "YUZU"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-45",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Japanese",
+      "concept": "777",
+      "word": "七百七十七",
+      "bank": "numeral reader",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "777",
+      "word": "칠백칠십칠",
+      "bank": "numeral reading",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     81,
+     88
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 1.407
+  },
+  "BR-46": {
+   "tongues": [
+    "Ge'ez",
+    "Armenian"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 5,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "HELIX"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-46",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Ge'ez",
+      "concept": "777",
+      "word": "፯፻፸፯",
+      "bank": "ethiopic numerals",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Armenian",
+      "concept": "777",
+      "word": "ՉՀԷ",
+      "bank": "armenian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     82,
+     83
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.782
+  },
+  "BR-47": {
+   "tongues": [
+    "Ge'ez",
+    "Coptic"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 5,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "OZ"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-47",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Ge'ez",
+      "concept": "777",
+      "word": "፯፻፸፯",
+      "bank": "ethiopic numerals",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Coptic",
+      "concept": "777",
+      "word": "ⲯⲟⲍ",
+      "bank": "coptic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     82,
+     84
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.782
+  },
+  "BR-48": {
+   "tongues": [
+    "Ge'ez",
+    "Georgian"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 5,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "HELIX"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-48",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Ge'ez",
+      "concept": "777",
+      "word": "፯፻፸፯",
+      "bank": "ethiopic numerals",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Georgian",
+      "concept": "777",
+      "word": "ღოზ",
+      "bank": "georgian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     82,
+     85
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.782
+  },
+  "BR-49": {
+   "tongues": [
+    "Ge'ez",
+    "Cyrillic"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 5,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "SHADOW"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-49",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Ge'ez",
+      "concept": "777",
+      "word": "፯፻፸፯",
+      "bank": "ethiopic numerals",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Cyrillic",
+      "concept": "777",
+      "word": "ѰОЗ",
+      "bank": "cyrillic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     82,
+     86
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.391
+  },
+  "BR-50": {
+   "tongues": [
+    "Ge'ez",
+    "Glagolitic"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 5,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "SHADOW"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-50",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Ge'ez",
+      "concept": "777",
+      "word": "፯፻፸፯",
+      "bank": "ethiopic numerals",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Glagolitic",
+      "concept": "777",
+      "word": "ⰙⰐⰆ",
+      "bank": "glagolitic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     82,
+     87
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.391
+  },
+  "BR-51": {
+   "tongues": [
+    "Ge'ez",
+    "Korean"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 5,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "HELIX"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-51",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Ge'ez",
+      "concept": "777",
+      "word": "፯፻፸፯",
+      "bank": "ethiopic numerals",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "777",
+      "word": "칠백칠십칠",
+      "bank": "numeral reading",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     82,
+     88
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.782
+  },
+  "BR-52": {
+   "tongues": [
+    "Armenian",
+    "Coptic"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 6,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "HELIX",
+    "OZ"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-52",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Armenian",
+      "concept": "777",
+      "word": "ՉՀԷ",
+      "bank": "armenian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Coptic",
+      "concept": "777",
+      "word": "ⲯⲟⲍ",
+      "bank": "coptic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     83,
+     84
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.938
+  },
+  "BR-53": {
+   "tongues": [
+    "Armenian",
+    "Georgian"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 6,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [],
+   "pairs": [
+    {
+     "branch": "BR-53",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Armenian",
+      "concept": "777",
+      "word": "ՉՀԷ",
+      "bank": "armenian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Georgian",
+      "concept": "777",
+      "word": "ღოზ",
+      "bank": "georgian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     83,
+     85
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.938
+  },
+  "BR-54": {
+   "tongues": [
+    "Armenian",
+    "Cyrillic"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 6,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "HELIX",
+    "SHADOW"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-54",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Armenian",
+      "concept": "777",
+      "word": "ՉՀԷ",
+      "bank": "armenian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Cyrillic",
+      "concept": "777",
+      "word": "ѰОЗ",
+      "bank": "cyrillic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     83,
+     86
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.469
+  },
+  "BR-55": {
+   "tongues": [
+    "Armenian",
+    "Glagolitic"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 6,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "HELIX",
+    "SHADOW"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-55",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Armenian",
+      "concept": "777",
+      "word": "ՉՀԷ",
+      "bank": "armenian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Glagolitic",
+      "concept": "777",
+      "word": "ⰙⰐⰆ",
+      "bank": "glagolitic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     83,
+     87
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.469
+  },
+  "BR-56": {
+   "tongues": [
+    "Armenian",
+    "Korean"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 6,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [],
+   "pairs": [
+    {
+     "branch": "BR-56",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Armenian",
+      "concept": "777",
+      "word": "ՉՀԷ",
+      "bank": "armenian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "777",
+      "word": "칠백칠십칠",
+      "bank": "numeral reading",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     83,
+     88
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.938
+  },
+  "BR-57": {
+   "tongues": [
+    "Coptic",
+    "Georgian"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 6,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "HELIX",
+    "OZ"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-57",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Coptic",
+      "concept": "777",
+      "word": "ⲯⲟⲍ",
+      "bank": "coptic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Georgian",
+      "concept": "777",
+      "word": "ღოზ",
+      "bank": "georgian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     84,
+     85
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.938
+  },
+  "BR-58": {
+   "tongues": [
+    "Coptic",
+    "Cyrillic"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 6,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "OZ",
+    "SHADOW"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-58",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Coptic",
+      "concept": "777",
+      "word": "ⲯⲟⲍ",
+      "bank": "coptic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Cyrillic",
+      "concept": "777",
+      "word": "ѰОЗ",
+      "bank": "cyrillic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     84,
+     86
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.469
+  },
+  "BR-59": {
+   "tongues": [
+    "Coptic",
+    "Glagolitic"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 6,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "OZ",
+    "SHADOW"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-59",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Coptic",
+      "concept": "777",
+      "word": "ⲯⲟⲍ",
+      "bank": "coptic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Glagolitic",
+      "concept": "777",
+      "word": "ⰙⰐⰆ",
+      "bank": "glagolitic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     84,
+     87
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.469
+  },
+  "BR-60": {
+   "tongues": [
+    "Coptic",
+    "Korean"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 6,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "HELIX",
+    "OZ"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-60",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Coptic",
+      "concept": "777",
+      "word": "ⲯⲟⲍ",
+      "bank": "coptic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "777",
+      "word": "칠백칠십칠",
+      "bank": "numeral reading",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    },
+    {
+     "branch": "BR-60",
+     "check": "VALUE",
+     "a": {
+      "tongue": "Coptic",
+      "concept": "OZ",
+      "word": "ⲟⲍ",
+      "bank": "coptic",
+      "value": 77,
+      "tier": "ATTESTED"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "SHADOW",
+      "word": "그림자",
+      "bank": "hangul",
+      "value": 77,
+      "tier": "ATTESTED WORD / MINT BANK"
+     },
+     "value": 77,
+     "detail": "not translations; equal price (hypothesis tier by construction)"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1,
+    "VALUE": 1
+   },
+   "clusters": {
+    "777": [
+     84,
+     88
+    ],
+    "77": [
+     71,
+     98
+    ]
+   },
+   "momentum": {
+    "777": 4,
+    "77": 4
+   },
+   "synapse_weight": 2,
+   "base_rate_expected": 0.938
+  },
+  "BR-61": {
+   "tongues": [
+    "Georgian",
+    "Cyrillic"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 6,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "HELIX",
+    "SHADOW"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-61",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Georgian",
+      "concept": "777",
+      "word": "ღოზ",
+      "bank": "georgian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Cyrillic",
+      "concept": "777",
+      "word": "ѰОЗ",
+      "bank": "cyrillic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     85,
+     86
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.469
+  },
+  "BR-62": {
+   "tongues": [
+    "Georgian",
+    "Glagolitic"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 6,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "HELIX",
+    "SHADOW"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-62",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Georgian",
+      "concept": "777",
+      "word": "ღოზ",
+      "bank": "georgian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Glagolitic",
+      "concept": "777",
+      "word": "ⰙⰐⰆ",
+      "bank": "glagolitic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     85,
+     87
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.469
+  },
+  "BR-63": {
+   "tongues": [
+    "Georgian",
+    "Korean"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 6,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "EULER",
+    "HELIX",
+    "SHADOW",
+    "WAVE"
+   ],
+   "one_side_only": [],
+   "pairs": [
+    {
+     "branch": "BR-63",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Georgian",
+      "concept": "777",
+      "word": "ღოზ",
+      "bank": "georgian",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "777",
+      "word": "칠백칠십칠",
+      "bank": "numeral reading",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     85,
+     88
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.938
+  },
+  "BR-64": {
+   "tongues": [
+    "Cyrillic",
+    "Glagolitic"
+   ],
+   "status": "UNBUILT — needs cell-by-cell offset check; fill shown for audit, not assumed",
+   "terms_a": 3,
+   "terms_b": 3,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [],
+   "pairs": [
+    {
+     "branch": "BR-64",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Cyrillic",
+      "concept": "777",
+      "word": "ѰОЗ",
+      "bank": "cyrillic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Glagolitic",
+      "concept": "777",
+      "word": "ⰙⰐⰆ",
+      "bank": "glagolitic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     86,
+     87
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.234
+  },
+  "BR-65": {
+   "tongues": [
+    "Cyrillic",
+    "Korean"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 3,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "HELIX",
+    "SHADOW"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-65",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Cyrillic",
+      "concept": "777",
+      "word": "ѰОЗ",
+      "bank": "cyrillic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "777",
+      "word": "칠백칠십칠",
+      "bank": "numeral reading",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     86,
+     88
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.469
+  },
+  "BR-66": {
+   "tongues": [
+    "Glagolitic",
+    "Korean"
+   ],
+   "status": "BOUNDARY — Register prints where it stops; fill by sound / digits / native numerals, no false zero claim",
+   "terms_a": 3,
+   "terms_b": 6,
+   "shared_concepts": [
+    "777",
+    "CIRCLE",
+    "WAVE"
+   ],
+   "one_side_only": [
+    "EULER",
+    "HELIX",
+    "SHADOW"
+   ],
+   "pairs": [
+    {
+     "branch": "BR-66",
+     "check": "DIRECT-SEATED (the 777 spine)",
+     "a": {
+      "tongue": "Glagolitic",
+      "concept": "777",
+      "word": "ⰙⰐⰆ",
+      "bank": "glagolitic",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "b": {
+      "tongue": "Korean",
+      "concept": "777",
+      "word": "칠백칠십칠",
+      "bank": "numeral reading",
+      "value": 777,
+      "tier": "SEATED — Family-66 architecture"
+     },
+     "value": 777,
+     "detail": "same concept, both tongues, equal price"
+    }
+   ],
+   "counts": {
+    "DIRECT-SEATED (the 777 spine)": 1
+   },
+   "clusters": {
+    "777": [
+     87,
+     88
+    ]
+   },
+   "momentum": {
+    "777": 4
+   },
+   "synapse_weight": 1,
+   "base_rate_expected": 0.469
+  }
+ },
+ "base_rate": {
+  "pool": 111,
+  "sum_p2": 0.026053080107134162,
+  "distinct_values": 82
+ },
+ "corpus": [
+  {
+   "tongue": "Greek",
+   "concept": "CIRCLE",
+   "word": "κύκλος",
+   "bank": "greek",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 740,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    20,
+    400,
+    20,
+    30,
+    70,
+    200
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Greek",
+   "concept": "HELIX",
+   "word": "ἕλιξ",
+   "bank": "greek",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 105,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    5,
+    30,
+    10,
+    60
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Greek",
+   "concept": "SPIRAL",
+   "word": "σπεῖρα",
+   "bank": "greek",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 396,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    200,
+    80,
+    5,
+    10,
+    100,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Greek",
+   "concept": "SHADOW",
+   "word": "σκιά",
+   "bank": "greek",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 231,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    200,
+    20,
+    10,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Greek",
+   "concept": "WAVE",
+   "word": "κῦμα",
+   "bank": "greek",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 461,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    20,
+    400,
+    40,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Greek",
+   "concept": "EULER",
+   "word": "Ὄιλερ",
+   "bank": "greek",
+   "door": null,
+   "tier": "CONSTRUCTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 215,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    70,
+    10,
+    30,
+    5,
+    100
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "CIRCLE",
+   "word": "עיגול",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 119,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    70,
+    10,
+    3,
+    6,
+    30
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "HELIX",
+   "word": "סליל",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 130,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    60,
+    30,
+    10,
+    30
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "SHADOW",
+   "word": "צל",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 120,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    90,
+    30
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "WAVE",
+   "word": "גל",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 33,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    3,
+    30
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "EULER",
+   "word": "אוילר",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "CONSTRUCTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 247,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    1,
+    6,
+    10,
+    30,
+    200
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Arabic",
+   "concept": "CIRCLE",
+   "word": "محيط",
+   "bank": "arabic_abjad",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 67,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    40,
+    8,
+    10,
+    9
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Arabic",
+   "concept": "HELIX",
+   "word": "حلزون",
+   "bank": "arabic_abjad",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 101,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    8,
+    30,
+    7,
+    6,
+    50
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Arabic",
+   "concept": "SHADOW",
+   "word": "ظل",
+   "bank": "arabic_abjad",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 930,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    900,
+    30
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Arabic",
+   "concept": "WAVE",
+   "word": "موج",
+   "bank": "arabic_abjad",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 49,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    40,
+    6,
+    3
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Arabic",
+   "concept": "EULER",
+   "word": "أويلر",
+   "bank": "arabic_abjad",
+   "door": null,
+   "tier": "CONSTRUCTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 246,
+   "entire": false,
+   "silent": [
+    "أ"
+   ],
+   "seq": [
+    6,
+    10,
+    30,
+    200
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "CIRCLE",
+   "word": "CIRCVLVS",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 108,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    3,
+    9,
+    18,
+    3,
+    22,
+    12,
+    22,
+    19
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "CIRCLE",
+   "word": "CIRCVLVS",
+   "bank": "agrippa",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 605,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    3,
+    9,
+    80,
+    3,
+    200,
+    20,
+    200,
+    90
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "HELIX",
+   "word": "HELIX",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 58,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    8,
+    5,
+    12,
+    9,
+    24
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "HELIX",
+   "word": "HELIX",
+   "bank": "agrippa",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 342,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    8,
+    5,
+    20,
+    9,
+    300
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "SPIRAL",
+   "word": "SPIRA",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 63,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    19,
+    16,
+    9,
+    18,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "SPIRAL",
+   "word": "SPIRA",
+   "bank": "agrippa",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 240,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    90,
+    60,
+    9,
+    80,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "SHADOW",
+   "word": "VMBRA",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 56,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    22,
+    13,
+    2,
+    18,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "SHADOW",
+   "word": "VMBRA",
+   "bank": "agrippa",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 313,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    200,
+    30,
+    2,
+    80,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "WAVE",
+   "word": "VNDA",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 41,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    22,
+    14,
+    4,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "WAVE",
+   "word": "VNDA",
+   "bank": "agrippa",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 245,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    200,
+    40,
+    4,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "EULER",
+   "word": "EVLER",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "CONSTRUCTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 62,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    5,
+    22,
+    12,
+    5,
+    18
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "EULER",
+   "word": "EVLER",
+   "bank": "agrippa",
+   "door": null,
+   "tier": "CONSTRUCTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 310,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    5,
+    200,
+    20,
+    5,
+    80
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "CIRCLE",
+   "word": "CIRCLE",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 50,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    3,
+    9,
+    18,
+    3,
+    12,
+    5
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "CIRCLE",
+   "word": "CIRCLE",
+   "bank": "agrippa",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 120,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    3,
+    9,
+    80,
+    3,
+    20,
+    5
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "PHASOR",
+   "word": "PHASOR",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "CONSTRUCTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 77,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    16,
+    8,
+    1,
+    19,
+    15,
+    18
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "PHASOR",
+   "word": "PHASOR",
+   "bank": "agrippa",
+   "door": null,
+   "tier": "CONSTRUCTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 289,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    60,
+    8,
+    1,
+    90,
+    50,
+    80
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "SPIRAL",
+   "word": "SPIRAL",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 75,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    19,
+    16,
+    9,
+    18,
+    1,
+    12
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "SPIRAL",
+   "word": "SPIRAL",
+   "bank": "agrippa",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 260,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    90,
+    60,
+    9,
+    80,
+    1,
+    20
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "SHADOW",
+   "word": "SHADOW",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 70,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    19,
+    8,
+    1,
+    4,
+    15,
+    23
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "SHADOW",
+   "word": "SHADOW",
+   "bank": "agrippa",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 153,
+   "entire": false,
+   "silent": [
+    "W"
+   ],
+   "seq": [
+    90,
+    8,
+    1,
+    4,
+    50
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "WAVE",
+   "word": "WAVE",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 51,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    23,
+    1,
+    22,
+    5
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "WAVE",
+   "word": "WAVE",
+   "bank": "agrippa",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 206,
+   "entire": false,
+   "silent": [
+    "W"
+   ],
+   "seq": [
+    1,
+    200,
+    5
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Ge'ez",
+   "concept": "CIRCLE",
+   "word": "ክብ",
+   "bank": "geez",
+   "door": "geez",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 59,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    50,
+    9
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Ge'ez",
+   "concept": "SHADOW",
+   "word": "ጽላሎት",
+   "bank": "geez",
+   "door": "geez",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 514,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    500,
+    2,
+    2,
+    10
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Ge'ez",
+   "concept": "WAVE",
+   "word": "ማዕበል",
+   "bank": "geez",
+   "door": "geez",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 85,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    4,
+    70,
+    9,
+    2
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Ge'ez",
+   "concept": "EULER",
+   "word": "ኦይለር",
+   "bank": "geez",
+   "door": "geez",
+   "tier": "CONSTRUCTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 138,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    40,
+    90,
+    2,
+    6
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Armenian",
+   "concept": "CIRCLE",
+   "word": "շրջան",
+   "bank": "armenian",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 6801,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    500,
+    5000,
+    900,
+    1,
+    400
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Armenian",
+   "concept": "HELIX",
+   "word": "պարույր",
+   "bank": "armenian",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 18701,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    800,
+    1,
+    5000,
+    600,
+    7000,
+    300,
+    5000
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Armenian",
+   "concept": "SHADOW",
+   "word": "ստվեր",
+   "bank": "armenian",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 14005,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    2000,
+    4000,
+    3000,
+    5,
+    5000
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Armenian",
+   "concept": "WAVE",
+   "word": "ալիք",
+   "bank": "armenian",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 9051,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    1,
+    30,
+    20,
+    9000
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Armenian",
+   "concept": "EULER",
+   "word": "Էյլեր",
+   "bank": "armenian",
+   "door": null,
+   "tier": "CONSTRUCTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 5342,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    7,
+    300,
+    30,
+    5,
+    5000
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Coptic",
+   "concept": "CIRCLE",
+   "word": "ⲕⲱⲧⲉ",
+   "bank": "coptic",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 1125,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    20,
+    800,
+    300,
+    5
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Coptic",
+   "concept": "SHADOW",
+   "word": "ⲏⲁⲓⲃⲉⲥ",
+   "bank": "coptic",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 226,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    8,
+    1,
+    10,
+    2,
+    5,
+    200
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Coptic",
+   "concept": "WAVE",
+   "word": "ⲏⲟⲉⲓⲙ",
+   "bank": "coptic",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 133,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    8,
+    70,
+    5,
+    10,
+    40
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Coptic",
+   "concept": "EULER",
+   "word": "ⲟⲓⲗⲉⲣ",
+   "bank": "coptic",
+   "door": null,
+   "tier": "CONSTRUCTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 215,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    70,
+    10,
+    30,
+    5,
+    100
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Georgian",
+   "concept": "CIRCLE",
+   "word": "წრე",
+   "bank": "georgian",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 4105,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    4000,
+    100,
+    5
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Georgian",
+   "concept": "HELIX",
+   "word": "სპირალი",
+   "bank": "georgian",
+   "door": null,
+   "tier": "LOAN",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 431,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    200,
+    80,
+    10,
+    100,
+    1,
+    30,
+    10
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Georgian",
+   "concept": "SHADOW",
+   "word": "ჩრდილი",
+   "bank": "georgian",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 1154,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    1000,
+    100,
+    4,
+    10,
+    30,
+    10
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Georgian",
+   "concept": "WAVE",
+   "word": "ტალღა",
+   "bank": "georgian",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 1032,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    300,
+    1,
+    30,
+    700,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Georgian",
+   "concept": "EULER",
+   "word": "ოილერი",
+   "bank": "georgian",
+   "door": null,
+   "tier": "CONSTRUCTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 225,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    70,
+    10,
+    30,
+    5,
+    100,
+    10
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Glagolitic",
+   "concept": "CIRCLE",
+   "word": "ⰽⱁⰾⱁ",
+   "bank": "glagolitic",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 250,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    40,
+    80,
+    50,
+    80
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Glagolitic",
+   "concept": "SHADOW",
+   "word": "ⱄⱑⱀⱐ",
+   "bank": "glagolitic",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 4270,
+   "entire": false,
+   "silent": [
+    "Ⱐ"
+   ],
+   "seq": [
+    200,
+    4000,
+    70
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Glagolitic",
+   "concept": "WAVE",
+   "word": "ⰲⰾⱏⱀⰰ",
+   "bank": "glagolitic",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 3124,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    3,
+    50,
+    3000,
+    70,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Cyrillic",
+   "concept": "CIRCLE",
+   "word": "КРУГ",
+   "bank": "cyrillic",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 523,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    20,
+    100,
+    400,
+    3
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Cyrillic",
+   "concept": "HELIX",
+   "word": "СПИРАЛЬ",
+   "bank": "cyrillic",
+   "door": null,
+   "tier": "LOAN",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 419,
+   "entire": false,
+   "silent": [
+    "Ь"
+   ],
+   "seq": [
+    200,
+    80,
+    8,
+    100,
+    1,
+    30
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Cyrillic",
+   "concept": "SHADOW",
+   "word": "ТЕНЬ",
+   "bank": "cyrillic",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 355,
+   "entire": false,
+   "silent": [
+    "Ь"
+   ],
+   "seq": [
+    300,
+    5,
+    50
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Cyrillic",
+   "concept": "WAVE",
+   "word": "ВОЛНА",
+   "bank": "cyrillic",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 153,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    2,
+    70,
+    30,
+    50,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Cyrillic",
+   "concept": "EULER",
+   "word": "ЭЙЛЕР",
+   "bank": "cyrillic",
+   "door": null,
+   "tier": "CONSTRUCTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 135,
+   "entire": false,
+   "silent": [
+    "Э",
+    "Й"
+   ],
+   "seq": [
+    30,
+    5,
+    100
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Japanese",
+   "concept": "CIRCLE",
+   "word": "えん",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 52,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    4,
+    48
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Japanese",
+   "concept": "HELIX",
+   "word": "らせん",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 101,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    39,
+    14,
+    48
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Japanese",
+   "concept": "SHADOW",
+   "word": "かげ",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 58,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    6,
+    52
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Japanese",
+   "concept": "WAVE",
+   "word": "なみ",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 53,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    21,
+    32
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Japanese",
+   "concept": "EULER",
+   "word": "オイラー",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "CONSTRUCTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 47,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    5,
+    2,
+    39,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Korean",
+   "concept": "CIRCLE",
+   "word": "원",
+   "bank": "hangul",
+   "door": "hangul",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 19,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    0,
+    15,
+    4
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Korean",
+   "concept": "HELIX",
+   "word": "나선",
+   "bank": "hangul",
+   "door": "hangul",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 23,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    3,
+    1,
+    10,
+    5,
+    4
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Korean",
+   "concept": "SHADOW",
+   "word": "그림자",
+   "bank": "hangul",
+   "door": "hangul",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 77,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    1,
+    19,
+    6,
+    21,
+    16,
+    13,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Korean",
+   "concept": "WAVE",
+   "word": "파도",
+   "bank": "hangul",
+   "door": "hangul",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 32,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    18,
+    1,
+    4,
+    9
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Korean",
+   "concept": "EULER",
+   "word": "오일러",
+   "bank": "hangul",
+   "door": "hangul",
+   "tier": "CONSTRUCTED",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 49,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    0,
+    9,
+    0,
+    21,
+    8,
+    6,
+    5
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Arabic",
+   "concept": "CIRCLE",
+   "word": "دائرة",
+   "bank": "arabic_abjad",
+   "door": null,
+   "tier": "REASONING ONLY",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 205,
+   "entire": false,
+   "silent": [
+    "ئ",
+    "ة"
+   ],
+   "seq": [
+    4,
+    1,
+    200
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Arabic",
+   "concept": "WAVE",
+   "word": "موجة",
+   "bank": "arabic_abjad",
+   "door": null,
+   "tier": "REASONING ONLY",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 49,
+   "entire": false,
+   "silent": [
+    "ة"
+   ],
+   "seq": [
+    40,
+    6,
+    3
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Coptic",
+   "concept": "CIRCLE",
+   "word": "ⲕⲱϯ",
+   "bank": "coptic",
+   "door": null,
+   "tier": "REASONING ONLY",
+   "source": "Euler–Helix Annex (2026-12-01)",
+   "value": 820,
+   "entire": false,
+   "silent": [
+    "ϯ"
+   ],
+   "seq": [
+    20,
+    800
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Greek",
+   "concept": "777",
+   "word": "ψοζ",
+   "bank": "greek",
+   "door": null,
+   "tier": "SEATED — Family-66 architecture",
+   "source": "Family-66 files",
+   "value": 777,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    700,
+    70,
+    7
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "777",
+   "word": "תשעז",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "SEATED — Family-66 architecture",
+   "source": "Family-66 files",
+   "value": 777,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    400,
+    300,
+    70,
+    7
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Arabic",
+   "concept": "777",
+   "word": "ذعز",
+   "bank": "arabic_abjad",
+   "door": null,
+   "tier": "SEATED — Family-66 architecture",
+   "source": "Family-66 files",
+   "value": 777,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    700,
+    70,
+    7
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "777",
+   "word": "DCCLXXVII",
+   "bank": "roman_numerals (reader)",
+   "door": null,
+   "tier": "SEATED — Family-66 architecture",
+   "source": "Family-66 files",
+   "value": 777,
+   "entire": true,
+   "silent": [],
+   "seq": [],
+   "basis": "native numeral reading, as seated"
+  },
+  {
+   "tongue": "Japanese",
+   "concept": "777",
+   "word": "七百七十七",
+   "bank": "numeral reader",
+   "door": null,
+   "tier": "SEATED — Family-66 architecture",
+   "source": "Family-66 files",
+   "value": 777,
+   "entire": true,
+   "silent": [],
+   "seq": [],
+   "basis": "native numeral reading, as seated (the reader seat reads the kanji form)"
+  },
+  {
+   "tongue": "Ge'ez",
+   "concept": "777",
+   "word": "፯፻፸፯",
+   "bank": "ethiopic numerals",
+   "door": null,
+   "tier": "SEATED — Family-66 architecture",
+   "source": "Family-66 files",
+   "value": 777,
+   "entire": true,
+   "silent": [],
+   "seq": [],
+   "basis": "Ethiopic numeral reading, as filed (no house door prices the numerals)"
+  },
+  {
+   "tongue": "Armenian",
+   "concept": "777",
+   "word": "ՉՀԷ",
+   "bank": "armenian",
+   "door": null,
+   "tier": "SEATED — Family-66 architecture",
+   "source": "Family-66 files",
+   "value": 777,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    700,
+    70,
+    7
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Coptic",
+   "concept": "777",
+   "word": "ⲯⲟⲍ",
+   "bank": "coptic",
+   "door": null,
+   "tier": "SEATED — Family-66 architecture",
+   "source": "Family-66 files",
+   "value": 777,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    700,
+    70,
+    7
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Georgian",
+   "concept": "777",
+   "word": "ღოზ",
+   "bank": "georgian",
+   "door": null,
+   "tier": "SEATED — Family-66 architecture",
+   "source": "Family-66 files",
+   "value": 777,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    700,
+    70,
+    7
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Cyrillic",
+   "concept": "777",
+   "word": "ѰОЗ",
+   "bank": "cyrillic",
+   "door": null,
+   "tier": "SEATED — Family-66 architecture",
+   "source": "Family-66 files",
+   "value": 777,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    700,
+    70,
+    7
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Glagolitic",
+   "concept": "777",
+   "word": "ⰙⰐⰆ",
+   "bank": "glagolitic",
+   "door": null,
+   "tier": "SEATED — Family-66 architecture",
+   "source": "Family-66 files",
+   "value": 777,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    700,
+    70,
+    7
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Korean",
+   "concept": "777",
+   "word": "칠백칠십칠",
+   "bank": "numeral reading",
+   "door": null,
+   "tier": "SEATED — Family-66 architecture",
+   "source": "Family-66 files",
+   "value": 777,
+   "entire": true,
+   "silent": [],
+   "seq": [],
+   "basis": "native numeral reading, as seated; the hangul door prices the syllables 191, printed beside, not used"
+  },
+  {
+   "tongue": "Japanese",
+   "concept": "KANA",
+   "word": "かな",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "DERIVED",
+   "source": "Japanese bridge register (2026-11-13)",
+   "value": 27,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    6,
+    21
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "KANA",
+   "word": "KANA",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "DERIVED",
+   "source": "Japanese bridge register (2026-11-13)",
+   "value": 27,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    11,
+    1,
+    14,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Japanese",
+   "concept": "YUZU",
+   "word": "ゆず",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "DERIVED",
+   "source": "Japanese bridge register (2026-11-13)",
+   "value": 93,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    37,
+    56
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "YUZU",
+   "word": "YUZU",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "DERIVED",
+   "source": "Japanese bridge register (2026-11-13)",
+   "value": 93,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    25,
+    21,
+    26,
+    21
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Japanese",
+   "concept": "SHION",
+   "word": "しおん",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "DERIVED",
+   "source": "Japanese bridge register (2026-11-13)",
+   "value": 65,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    12,
+    5,
+    48
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "SHION",
+   "word": "SHION",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "DERIVED",
+   "source": "Japanese bridge register (2026-11-13)",
+   "value": 65,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    19,
+    8,
+    9,
+    15,
+    14
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "OZ",
+   "word": "עז",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "COMMON-LINK / Branch-Offset Register (founding head)",
+   "value": 77,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    70,
+    7
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Arabic",
+   "concept": "OZ",
+   "word": "عز",
+   "bank": "arabic_abjad",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "COMMON-LINK / Branch-Offset Register (founding head)",
+   "value": 77,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    70,
+    7
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Greek",
+   "concept": "OZ",
+   "word": "οζ",
+   "bank": "greek",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "COMMON-LINK / Branch-Offset Register (founding head)",
+   "value": 77,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    70,
+    7
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Coptic",
+   "concept": "OZ",
+   "word": "ⲟⲍ",
+   "bank": "coptic",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "COMMON-LINK / Branch-Offset Register (founding head)",
+   "value": 77,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    70,
+    7
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "UNITY",
+   "word": "אחדות",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 419,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    1,
+    8,
+    4,
+    6,
+    400
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "UNITY",
+   "word": "איחוד",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 29,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    1,
+    10,
+    8,
+    6,
+    4
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "HARMONY",
+   "word": "הרמוניה",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 316,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    5,
+    200,
+    40,
+    6,
+    50,
+    10,
+    5
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "HARMONY",
+   "word": "התאמה",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 451,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    5,
+    400,
+    1,
+    40,
+    5
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "WAR",
+   "word": "מלחמה",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 123,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    40,
+    30,
+    8,
+    40,
+    5
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "WAR",
+   "word": "קרב",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 302,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    100,
+    200,
+    2
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "TRIBE",
+   "word": "שבט",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 311,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    300,
+    2,
+    9
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "TRIBE",
+   "word": "מטה",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 54,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    40,
+    9,
+    5
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "HUMANITY",
+   "word": "אנושות",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 763,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    1,
+    50,
+    6,
+    300,
+    6,
+    400
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "HUMANITY",
+   "word": "אנושיות",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 773,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    1,
+    50,
+    6,
+    300,
+    10,
+    6,
+    400
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Hebrew",
+   "concept": "BROTHERHOOD",
+   "word": "אחווה",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 26,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    1,
+    8,
+    6,
+    6,
+    5
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "UNITY",
+   "word": "VNITAS",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 85,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    22,
+    14,
+    9,
+    20,
+    1,
+    19
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "HARMONY",
+   "word": "HARMONIA",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 79,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    8,
+    1,
+    18,
+    13,
+    15,
+    14,
+    9,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "HARMONY",
+   "word": "CONCORDIA",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 82,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    3,
+    15,
+    14,
+    3,
+    15,
+    18,
+    4,
+    9,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "WAR",
+   "word": "BELLVM",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 66,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    2,
+    5,
+    12,
+    12,
+    22,
+    13
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "TRIBE",
+   "word": "TRIBVS",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 90,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    20,
+    18,
+    9,
+    2,
+    22,
+    19
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "HUMANITY",
+   "word": "HVMANITAS",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 107,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    8,
+    22,
+    13,
+    1,
+    14,
+    9,
+    20,
+    1,
+    19
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "BROTHERHOOD",
+   "word": "FRATERNITAS",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "Unity/War Terms ledger (2026-10-11, corr. 2026-10-27)",
+   "value": 131,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    6,
+    18,
+    1,
+    20,
+    5,
+    18,
+    14,
+    9,
+    20,
+    1,
+    19
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "AXONEME",
+   "word": "AXONEME",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "the bridge doctrine's canonical word",
+   "value": 77,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    1,
+    24,
+    15,
+    14,
+    5,
+    13,
+    5
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Greek",
+   "concept": "THELEMA",
+   "word": "θέλημα",
+   "bank": "greek",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "the Greek register ( θέλημα 93 )",
+   "value": 93,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    9,
+    5,
+    30,
+    8,
+    40,
+    1
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Greek",
+   "concept": "AGAPE",
+   "word": "ἀγάπη",
+   "bank": "greek",
+   "door": null,
+   "tier": "ATTESTED",
+   "source": "COMMON-LINK (THELEMA=AGAPE=93, one bank)",
+   "value": 93,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    1,
+    3,
+    1,
+    80,
+    8
+   ],
+   "basis": null
+  },
+  {
+   "tongue": "Latin",
+   "concept": "VAPOUR",
+   "word": "VAPOUR",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "DERIVED",
+   "source": "Resonantia Greek Register (VAPOUR 93 = θέλημα 93)",
+   "value": 93,
+   "entire": true,
+   "silent": [],
+   "seq": [
+    22,
+    1,
+    16,
+    15,
+    21,
+    18
+   ],
+   "basis": null
+  }
+ ]
+}

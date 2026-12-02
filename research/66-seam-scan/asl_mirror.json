@@ -1,0 +1,187 @@
+[
+ {
+  "letter": "C",
+  "attestation": "all sources",
+  "verified_mirror_pairs": [],
+  "best_flip": [
+   0.5026,
+   [
+    "Latin",
+    "O"
+   ]
+  ],
+  "best_rotate": [
+   0.5026,
+   [
+    "Latin",
+    "O"
+   ]
+  ]
+ },
+ {
+  "letter": "O",
+  "attestation": ">=2 sources",
+  "verified_mirror_pairs": [
+   {
+    "partner_bank": "Cyrillic",
+    "partner": "О",
+    "relation": "flip",
+    "score": 0.991
+   }
+  ],
+  "best_flip": [
+   0.991,
+   [
+    "Cyrillic",
+    "О"
+   ]
+  ],
+  "best_rotate": [
+   0.991,
+   [
+    "Cyrillic",
+    "О"
+   ]
+  ]
+ },
+ {
+  "letter": "V",
+  "attestation": ">=2 sources",
+  "verified_mirror_pairs": [],
+  "best_flip": [
+   0.5262,
+   [
+    "Cyrillic",
+    "Ѵ"
+   ]
+  ],
+  "best_rotate": [
+   0.8773,
+   [
+    "Latin",
+    "A"
+   ]
+  ]
+ },
+ {
+  "letter": "W",
+  "attestation": ">=2 sources",
+  "verified_mirror_pairs": [],
+  "best_flip": [
+   0.3496,
+   [
+    "Ge'ez",
+    "ማ"
+   ]
+  ],
+  "best_rotate": [
+   0.4048,
+   [
+    "Latin",
+    "M"
+   ]
+  ]
+ },
+ {
+  "letter": "I",
+  "attestation": ">=2 sources",
+  "verified_mirror_pairs": [
+   {
+    "partner_bank": "Cyrillic",
+    "partner": "І",
+    "relation": "flip",
+    "score": 1.0
+   }
+  ],
+  "best_flip": [
+   1.0,
+   [
+    "Cyrillic",
+    "І"
+   ]
+  ],
+  "best_rotate": [
+   1.0,
+   [
+    "Cyrillic",
+    "І"
+   ]
+  ]
+ },
+ {
+  "letter": "Z",
+  "attestation": ">=2 sources",
+  "verified_mirror_pairs": [],
+  "best_flip": [
+   0.5696,
+   [
+    "Latin",
+    "X"
+   ]
+  ],
+  "best_rotate": [
+   0.4914,
+   [
+    "Greek",
+    "χ"
+   ]
+  ]
+ },
+ {
+  "letter": "J",
+  "attestation": ">=2 sources",
+  "verified_mirror_pairs": [],
+  "best_flip": [
+   0.349,
+   [
+    "Greek",
+    "ξ"
+   ]
+  ],
+  "best_rotate": [
+   0.2842,
+   [
+    "Korean",
+    "ᅡ"
+   ]
+  ]
+ },
+ {
+  "letter": "L",
+  "attestation": ">=2 sources",
+  "verified_mirror_pairs": [],
+  "best_flip": [
+   0.4294,
+   [
+    "Armenian",
+    "Մ"
+   ]
+  ],
+  "best_rotate": [
+   0.4716,
+   [
+    "Hebrew",
+    "ך"
+   ]
+  ]
+ },
+ {
+  "letter": "Y",
+  "attestation": "1 source (weak)",
+  "verified_mirror_pairs": [],
+  "best_flip": [
+   0.5681,
+   [
+    "Coptic",
+    "ⲩ"
+   ]
+  ],
+  "best_rotate": [
+   0.4682,
+   [
+    "Cyrillic",
+    "Х"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,821 @@
+[
+ {
+  "a": [
+   "Cyrillic",
+   "І"
+  ],
+  "b": [
+   "Latin",
+   "I"
+  ],
+  "transform": "flip",
+  "score": 1.0,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Cyrillic",
+   "О"
+  ],
+  "b": [
+   "Latin",
+   "O"
+  ],
+  "transform": "flip",
+  "score": 0.991,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Cyrillic",
+   "Н"
+  ],
+  "b": [
+   "Latin",
+   "H"
+  ],
+  "transform": "flip",
+  "score": 0.9694,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Cyrillic",
+   "Т"
+  ],
+  "b": [
+   "Latin",
+   "T"
+  ],
+  "transform": "flip",
+  "score": 0.953,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Cyrillic",
+   "А"
+  ],
+  "b": [
+   "Latin",
+   "V"
+  ],
+  "transform": "rotate",
+  "score": 0.886,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "ძ"
+  ],
+  "b": [
+   "Greek",
+   "ρ"
+  ],
+  "transform": "rotate",
+  "score": 0.8641,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Greek",
+   "ο"
+  ],
+  "b": [
+   "Coptic",
+   "ⲟ"
+  ],
+  "transform": "flip",
+  "score": 0.8479,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Coptic",
+   "ⲓ"
+  ],
+  "b": [
+   "Korean",
+   "ᅵ"
+  ],
+  "transform": "flip",
+  "score": 0.839,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Cyrillic",
+   "Ѳ"
+  ],
+  "b": [
+   "Latin",
+   "O"
+  ],
+  "transform": "flip",
+  "score": 0.8358,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Cyrillic",
+   "Ѕ"
+  ],
+  "b": [
+   "Latin",
+   "S"
+  ],
+  "transform": "rotate",
+  "score": 0.8165,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Cyrillic",
+   "П"
+  ],
+  "b": [
+   "Latin",
+   "H"
+  ],
+  "transform": "flip",
+  "score": 0.8065,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Cyrillic",
+   "И"
+  ],
+  "b": [
+   "Latin",
+   "H"
+  ],
+  "transform": "rotate",
+  "score": 0.7761,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Greek",
+   "ω"
+  ],
+  "b": [
+   "Georgian",
+   "ო"
+  ],
+  "transform": "rotate",
+  "score": 0.7737,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Coptic",
+   "ⲱ"
+  ],
+  "b": [
+   "Georgian",
+   "ო"
+  ],
+  "transform": "rotate",
+  "score": 0.7617,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Cyrillic",
+   "Х"
+  ],
+  "b": [
+   "Latin",
+   "X"
+  ],
+  "transform": "rotate",
+  "score": 0.7584,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Coptic",
+   "ⲱ"
+  ],
+  "b": [
+   "Greek",
+   "ω"
+  ],
+  "transform": "flip",
+  "score": 0.7467,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⰿ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ሠ"
+  ],
+  "transform": "rotate",
+  "score": 0.7404,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Greek",
+   "ο"
+  ],
+  "b": [
+   "Coptic",
+   "ⲑ"
+  ],
+  "transform": "flip",
+  "score": 0.7309,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Greek",
+   "δ"
+  ],
+  "b": [
+   "Georgian",
+   "გ"
+  ],
+  "transform": "flip",
+  "score": 0.7177,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ፀ"
+  ],
+  "b": [
+   "Greek",
+   "θ"
+  ],
+  "transform": "rotate",
+  "score": 0.713,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Coptic",
+   "ⲯ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ሕ"
+  ],
+  "transform": "rotate",
+  "score": 0.7119,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሠ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⱎ"
+  ],
+  "transform": "flip",
+  "score": 0.7091,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "ხ"
+  ],
+  "b": [
+   "Coptic",
+   "ϥ"
+  ],
+  "transform": "rotate",
+  "score": 0.7052,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Greek",
+   "ο"
+  ],
+  "b": [
+   "Georgian",
+   "ი"
+  ],
+  "transform": "rotate",
+  "score": 0.7039,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ዘ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⰻ"
+  ],
+  "transform": "flip",
+  "score": 0.6968,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Coptic",
+   "ⲯ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ሐ"
+  ],
+  "transform": "rotate",
+  "score": 0.6926,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Greek",
+   "δ"
+  ],
+  "b": [
+   "Georgian",
+   "მ"
+  ],
+  "transform": "flip",
+  "score": 0.6904,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Coptic",
+   "ϥ"
+  ],
+  "b": [
+   "Georgian",
+   "ს"
+  ],
+  "transform": "rotate",
+  "score": 0.6814,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Coptic",
+   "ⲟ"
+  ],
+  "b": [
+   "Georgian",
+   "ი"
+  ],
+  "transform": "rotate",
+  "score": 0.6798,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Coptic",
+   "ⲧ"
+  ],
+  "b": [
+   "Greek",
+   "τ"
+  ],
+  "transform": "flip",
+  "score": 0.6774,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "ნ"
+  ],
+  "b": [
+   "Greek",
+   "δ"
+  ],
+  "transform": "flip",
+  "score": 0.67,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Cyrillic",
+   "М"
+  ],
+  "b": [
+   "Latin",
+   "M"
+  ],
+  "transform": "flip",
+  "score": 0.668,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Hebrew",
+   "ח"
+  ],
+  "b": [
+   "Coptic",
+   "ⲡ"
+  ],
+  "transform": "flip",
+  "score": 0.6654,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Coptic",
+   "ⲡ"
+  ],
+  "b": [
+   "Georgian",
+   "ი"
+  ],
+  "transform": "flip",
+  "score": 0.6622,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ዐ"
+  ],
+  "b": [
+   "Greek",
+   "θ"
+  ],
+  "transform": "flip",
+  "score": 0.6597,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Cyrillic",
+   "П"
+  ],
+  "b": [
+   "Latin",
+   "U"
+  ],
+  "transform": "rotate",
+  "score": 0.6556,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሐ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⰰ"
+  ],
+  "transform": "flip",
+  "score": 0.6552,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Armenian",
+   "Փ"
+  ],
+  "b": [
+   "Cyrillic",
+   "Ф"
+  ],
+  "transform": "flip",
+  "score": 0.6507,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Latin",
+   "A"
+  ],
+  "b": [
+   "Cyrillic",
+   "А"
+  ],
+  "transform": "flip",
+  "score": 0.6457,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ባ"
+  ],
+  "b": [
+   "Greek",
+   "ρ"
+  ],
+  "transform": "flip",
+  "score": 0.6404,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "მ"
+  ],
+  "b": [
+   "Greek",
+   "ρ"
+  ],
+  "transform": "rotate",
+  "score": 0.6362,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Arabic",
+   "ا"
+  ],
+  "b": [
+   "Korean",
+   "ᅵ"
+  ],
+  "transform": "flip",
+  "score": 0.6315,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Armenian",
+   "Փ"
+  ],
+  "b": [
+   "Coptic",
+   "ⲫ"
+  ],
+  "transform": "rotate",
+  "score": 0.6277,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Coptic",
+   "ϥ"
+  ],
+  "b": [
+   "Greek",
+   "ρ"
+  ],
+  "transform": "flip",
+  "score": 0.6242,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Arabic",
+   "ا"
+  ],
+  "b": [
+   "Coptic",
+   "ⲓ"
+  ],
+  "transform": "flip",
+  "score": 0.6197,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⱈ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ሤ"
+  ],
+  "transform": "rotate",
+  "score": 0.618,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Armenian",
+   "Ր"
+  ],
+  "b": [
+   "Georgian",
+   "ძ"
+  ],
+  "transform": "rotate",
+  "score": 0.6174,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ዛ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⰻ"
+  ],
+  "transform": "flip",
+  "score": 0.6164,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⰻ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ዞ"
+  ],
+  "transform": "flip",
+  "score": 0.6164,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Coptic",
+   "ϥ"
+  ],
+  "b": [
+   "Georgian",
+   "წ"
+  ],
+  "transform": "rotate",
+  "score": 0.6157,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "უ"
+  ],
+  "b": [
+   "Armenian",
+   "Ը"
+  ],
+  "transform": "rotate",
+  "score": 0.6144,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⱇ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ወ"
+  ],
+  "transform": "flip",
+  "score": 0.6138,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Cyrillic",
+   "Т"
+  ],
+  "b": [
+   "Ge'ez",
+   "ፐ"
+  ],
+  "transform": "flip",
+  "score": 0.6133,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ፐ"
+  ],
+  "b": [
+   "Latin",
+   "T"
+  ],
+  "transform": "flip",
+  "score": 0.6133,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Coptic",
+   "ⲯ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⰰ"
+  ],
+  "transform": "rotate",
+  "score": 0.6119,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "ვ"
+  ],
+  "b": [
+   "Armenian",
+   "Ց"
+  ],
+  "transform": "flip",
+  "score": 0.6114,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Greek",
+   "ψ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ሐ"
+  ],
+  "transform": "rotate",
+  "score": 0.6113,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Greek",
+   "δ"
+  ],
+  "b": [
+   "Georgian",
+   "ბ"
+  ],
+  "transform": "flip",
+  "score": 0.6096,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Greek",
+   "θ"
+  ],
+  "b": [
+   "Georgian",
+   "ე"
+  ],
+  "transform": "flip",
+  "score": 0.6035,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Armenian",
+   "Տ"
+  ],
+  "b": [
+   "Cyrillic",
+   "Ѕ"
+  ],
+  "transform": "rotate",
+  "score": 0.6013,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Armenian",
+   "Տ"
+  ],
+  "b": [
+   "Latin",
+   "S"
+  ],
+  "transform": "rotate",
+  "score": 0.6013,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ዕ"
+  ],
+  "b": [
+   "Georgian",
+   "ბ"
+  ],
+  "transform": "flip",
+  "score": 0.6003,
+  "class": "cross-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ዘ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⱁ"
+  ],
+  "transform": "flip",
+  "score": 0.6001,
+  "class": "cross-bank"
+ }
+]

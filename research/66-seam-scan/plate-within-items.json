@@ -1,0 +1,2472 @@
+[
+ {
+  "a": [
+   "Ge'ez",
+   "ባ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቦ"
+  ],
+  "transform": "flip",
+  "score": 1.0,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ዛ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ዞ"
+  ],
+  "transform": "flip",
+  "score": 1.0,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "ძ"
+  ],
+  "b": [
+   "Georgian",
+   "ხ"
+  ],
+  "transform": "flip",
+  "score": 0.9993,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᅩ"
+  ],
+  "b": [
+   "Korean",
+   "ᅮ"
+  ],
+  "transform": "rotate",
+  "score": 0.9992,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "შ"
+  ],
+  "b": [
+   "Georgian",
+   "წ"
+  ],
+  "transform": "flip",
+  "score": 0.9961,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⰲ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⱅ"
+  ],
+  "transform": "rotate",
+  "score": 0.995,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Armenian",
+   "Ս"
+  ],
+  "b": [
+   "Armenian",
+   "Ո"
+  ],
+  "transform": "rotate",
+  "score": 0.9836,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᅭ"
+  ],
+  "b": [
+   "Korean",
+   "ᅲ"
+  ],
+  "transform": "rotate",
+  "score": 0.9713,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሓ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ሖ"
+  ],
+  "transform": "flip",
+  "score": 0.9711,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሳ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ሶ"
+  ],
+  "transform": "flip",
+  "score": 0.9538,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሀ"
+  ],
+  "b": [
+   "Ge'ez",
+   "በ"
+  ],
+  "transform": "rotate",
+  "score": 0.9536,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቡ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ብ"
+  ],
+  "transform": "flip",
+  "score": 0.9309,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ጻ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ጾ"
+  ],
+  "transform": "flip",
+  "score": 0.9137,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ጳ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ጶ"
+  ],
+  "transform": "flip",
+  "score": 0.9,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ዘ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ዛ"
+  ],
+  "transform": "flip",
+  "score": 0.8874,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ዘ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ዞ"
+  ],
+  "transform": "flip",
+  "score": 0.8874,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Latin",
+   "A"
+  ],
+  "b": [
+   "Latin",
+   "V"
+  ],
+  "transform": "rotate",
+  "score": 0.8773,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሰ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ስ"
+  ],
+  "transform": "flip",
+  "score": 0.8763,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ዐ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ፀ"
+  ],
+  "transform": "flip",
+  "score": 0.8583,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ዕ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ፅ"
+  ],
+  "transform": "flip",
+  "score": 0.8554,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᄅ"
+  ],
+  "b": [
+   "Korean",
+   "ᄐ"
+  ],
+  "transform": "flip",
+  "score": 0.8547,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ብ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ሁ"
+  ],
+  "transform": "rotate",
+  "score": 0.8458,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሀ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ባ"
+  ],
+  "transform": "rotate",
+  "score": 0.8388,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᄂ"
+  ],
+  "b": [
+   "Korean",
+   "ᄀ"
+  ],
+  "transform": "rotate",
+  "score": 0.8381,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ጸ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ጾ"
+  ],
+  "transform": "flip",
+  "score": 0.838,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Cyrillic",
+   "О"
+  ],
+  "b": [
+   "Cyrillic",
+   "Ѳ"
+  ],
+  "transform": "flip",
+  "score": 0.8358,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "በ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ባ"
+  ],
+  "transform": "flip",
+  "score": 0.8286,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ጰ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ጶ"
+  ],
+  "transform": "flip",
+  "score": 0.8184,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "მ"
+  ],
+  "b": [
+   "Georgian",
+   "ნ"
+  ],
+  "transform": "flip",
+  "score": 0.817,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "ნ"
+  ],
+  "b": [
+   "Georgian",
+   "ძ"
+  ],
+  "transform": "flip",
+  "score": 0.8161,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ጣ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ጦ"
+  ],
+  "transform": "flip",
+  "score": 0.8155,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Coptic",
+   "ⲑ"
+  ],
+  "b": [
+   "Coptic",
+   "ⲟ"
+  ],
+  "transform": "rotate",
+  "score": 0.8133,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆫ"
+  ],
+  "b": [
+   "Korean",
+   "ᆨ"
+  ],
+  "transform": "rotate",
+  "score": 0.8129,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "በ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቦ"
+  ],
+  "transform": "flip",
+  "score": 0.8111,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቃ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቂ"
+  ],
+  "transform": "flip",
+  "score": 0.8107,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ጸ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ጻ"
+  ],
+  "transform": "flip",
+  "score": 0.8083,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Cyrillic",
+   "Н"
+  ],
+  "b": [
+   "Cyrillic",
+   "П"
+  ],
+  "transform": "flip",
+  "score": 0.8065,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ተ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቱ"
+  ],
+  "transform": "flip",
+  "score": 0.8065,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ፐ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ፑ"
+  ],
+  "transform": "flip",
+  "score": 0.8055,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ጰ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ጳ"
+  ],
+  "transform": "flip",
+  "score": 0.8049,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᄃ"
+  ],
+  "b": [
+   "Korean",
+   "ᄆ"
+  ],
+  "transform": "rotate",
+  "score": 0.8029,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᅢ"
+  ],
+  "b": [
+   "Korean",
+   "ᅤ"
+  ],
+  "transform": "flip",
+  "score": 0.8026,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሀ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቦ"
+  ],
+  "transform": "rotate",
+  "score": 0.8018,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሰ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ሶ"
+  ],
+  "transform": "flip",
+  "score": 0.7995,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሰ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ሳ"
+  ],
+  "transform": "flip",
+  "score": 0.799,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "ს"
+  ],
+  "b": [
+   "Georgian",
+   "ძ"
+  ],
+  "transform": "flip",
+  "score": 0.7982,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⰿ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⱎ"
+  ],
+  "transform": "rotate",
+  "score": 0.798,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Cyrillic",
+   "И"
+  ],
+  "b": [
+   "Cyrillic",
+   "Н"
+  ],
+  "transform": "rotate",
+  "score": 0.7761,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⰹ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⰺ"
+  ],
+  "transform": "flip",
+  "score": 0.7658,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ፒ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ፗ"
+  ],
+  "transform": "flip",
+  "score": 0.7653,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሐ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ሖ"
+  ],
+  "transform": "flip",
+  "score": 0.765,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Cyrillic",
+   "И"
+  ],
+  "b": [
+   "Cyrillic",
+   "П"
+  ],
+  "transform": "flip",
+  "score": 0.7642,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሐ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ሓ"
+  ],
+  "transform": "flip",
+  "score": 0.762,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆮ"
+  ],
+  "b": [
+   "Korean",
+   "ᆷ"
+  ],
+  "transform": "flip",
+  "score": 0.7559,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቲ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቷ"
+  ],
+  "transform": "flip",
+  "score": 0.7514,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⱁ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⰻ"
+  ],
+  "transform": "flip",
+  "score": 0.7484,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ተ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቴ"
+  ],
+  "transform": "flip",
+  "score": 0.7449,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ፐ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ፔ"
+  ],
+  "transform": "flip",
+  "score": 0.7448,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሳ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ስ"
+  ],
+  "transform": "flip",
+  "score": 0.7323,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆴ"
+  ],
+  "b": [
+   "Korean",
+   "ᆱ"
+  ],
+  "transform": "flip",
+  "score": 0.7312,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ፒ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ፓ"
+  ],
+  "transform": "flip",
+  "score": 0.7272,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ታ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቲ"
+  ],
+  "transform": "flip",
+  "score": 0.7269,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⰾ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⰺ"
+  ],
+  "transform": "rotate",
+  "score": 0.7261,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቀ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቅ"
+  ],
+  "transform": "rotate",
+  "score": 0.7234,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᅩ"
+  ],
+  "b": [
+   "Korean",
+   "ᅲ"
+  ],
+  "transform": "rotate",
+  "score": 0.723,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᅮ"
+  ],
+  "b": [
+   "Korean",
+   "ᅲ"
+  ],
+  "transform": "flip",
+  "score": 0.723,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ስ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ሶ"
+  ],
+  "transform": "flip",
+  "score": 0.7222,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ዚ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ዝ"
+  ],
+  "transform": "rotate",
+  "score": 0.7218,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᅭ"
+  ],
+  "b": [
+   "Korean",
+   "ᅮ"
+  ],
+  "transform": "rotate",
+  "score": 0.7195,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ታ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቷ"
+  ],
+  "transform": "flip",
+  "score": 0.7183,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ዙ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ዝ"
+  ],
+  "transform": "flip",
+  "score": 0.7165,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆯ"
+  ],
+  "b": [
+   "Korean",
+   "ᇀ"
+  ],
+  "transform": "flip",
+  "score": 0.7154,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "უ"
+  ],
+  "b": [
+   "Georgian",
+   "წ"
+  ],
+  "transform": "flip",
+  "score": 0.7149,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቃ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቁ"
+  ],
+  "transform": "flip",
+  "score": 0.7141,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "შ"
+  ],
+  "b": [
+   "Georgian",
+   "ნ"
+  ],
+  "transform": "flip",
+  "score": 0.7123,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᅣ"
+  ],
+  "b": [
+   "Korean",
+   "ᅧ"
+  ],
+  "transform": "flip",
+  "score": 0.7108,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ፓ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ፗ"
+  ],
+  "transform": "flip",
+  "score": 0.7088,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "მ"
+  ],
+  "b": [
+   "Georgian",
+   "წ"
+  ],
+  "transform": "flip",
+  "score": 0.7059,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "მ"
+  ],
+  "b": [
+   "Georgian",
+   "ხ"
+  ],
+  "transform": "flip",
+  "score": 0.7027,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Coptic",
+   "ⲃ"
+  ],
+  "b": [
+   "Coptic",
+   "ⲑ"
+  ],
+  "transform": "flip",
+  "score": 0.7023,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ዝ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ዜ"
+  ],
+  "transform": "rotate",
+  "score": 0.7023,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆸ"
+  ],
+  "b": [
+   "Korean",
+   "ᆿ"
+  ],
+  "transform": "rotate",
+  "score": 0.7017,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⱁ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⱃ"
+  ],
+  "transform": "flip",
+  "score": 0.6994,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⰷ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⱆ"
+  ],
+  "transform": "flip",
+  "score": 0.6964,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆵ"
+  ],
+  "b": [
+   "Korean",
+   "ᆴ"
+  ],
+  "transform": "flip",
+  "score": 0.6958,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⱀ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⱁ"
+  ],
+  "transform": "rotate",
+  "score": 0.6952,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᄏ"
+  ],
+  "b": [
+   "Korean",
+   "ᄇ"
+  ],
+  "transform": "rotate",
+  "score": 0.6916,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆴ"
+  ],
+  "b": [
+   "Korean",
+   "ᆲ"
+  ],
+  "transform": "flip",
+  "score": 0.6897,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Coptic",
+   "ⲏ"
+  ],
+  "b": [
+   "Coptic",
+   "ⲛ"
+  ],
+  "transform": "flip",
+  "score": 0.6894,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቁ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቂ"
+  ],
+  "transform": "flip",
+  "score": 0.6871,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "በ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ዐ"
+  ],
+  "transform": "flip",
+  "score": 0.6871,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Hebrew",
+   "ס"
+  ],
+  "b": [
+   "Hebrew",
+   "ם"
+  ],
+  "transform": "flip",
+  "score": 0.6863,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⰱ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⱎ"
+  ],
+  "transform": "flip",
+  "score": 0.685,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሀ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ዐ"
+  ],
+  "transform": "rotate",
+  "score": 0.6844,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᄍ"
+  ],
+  "b": [
+   "Korean",
+   "ᄊ"
+  ],
+  "transform": "flip",
+  "score": 0.6805,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "გ"
+  ],
+  "b": [
+   "Georgian",
+   "მ"
+  ],
+  "transform": "flip",
+  "score": 0.6788,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⰲ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⰴ"
+  ],
+  "transform": "rotate",
+  "score": 0.6737,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⰴ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⱅ"
+  ],
+  "transform": "flip",
+  "score": 0.6735,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Hebrew",
+   "כ"
+  ],
+  "b": [
+   "Hebrew",
+   "ם"
+  ],
+  "transform": "flip",
+  "score": 0.6734,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᅡ"
+  ],
+  "b": [
+   "Korean",
+   "ᅥ"
+  ],
+  "transform": "flip",
+  "score": 0.6701,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⰾ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⰴ"
+  ],
+  "transform": "flip",
+  "score": 0.6698,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆷ"
+  ],
+  "b": [
+   "Korean",
+   "ᇀ"
+  ],
+  "transform": "flip",
+  "score": 0.6687,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᄇ"
+  ],
+  "b": [
+   "Korean",
+   "ᄈ"
+  ],
+  "transform": "flip",
+  "score": 0.6666,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆱ"
+  ],
+  "b": [
+   "Korean",
+   "ᇀ"
+  ],
+  "transform": "flip",
+  "score": 0.6662,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⰷ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⱎ"
+  ],
+  "transform": "flip",
+  "score": 0.663,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᇀ"
+  ],
+  "b": [
+   "Korean",
+   "ᆴ"
+  ],
+  "transform": "flip",
+  "score": 0.6626,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሰ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ዕ"
+  ],
+  "transform": "flip",
+  "score": 0.6607,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቁ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቋ"
+  ],
+  "transform": "flip",
+  "score": 0.6606,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Japanese",
+   "コ"
+  ],
+  "b": [
+   "Japanese",
+   "ロ"
+  ],
+  "transform": "flip",
+  "score": 0.6581,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ዶ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ዳ"
+  ],
+  "transform": "flip",
+  "score": 0.6556,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቃ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቋ"
+  ],
+  "transform": "flip",
+  "score": 0.6553,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሐ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ሕ"
+  ],
+  "transform": "flip",
+  "score": 0.6548,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቂ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቋ"
+  ],
+  "transform": "flip",
+  "score": 0.6526,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆱ"
+  ],
+  "b": [
+   "Korean",
+   "ᆵ"
+  ],
+  "transform": "rotate",
+  "score": 0.6521,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⱎ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⱓ"
+  ],
+  "transform": "rotate",
+  "score": 0.6514,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Hebrew",
+   "פ"
+  ],
+  "b": [
+   "Hebrew",
+   "ם"
+  ],
+  "transform": "flip",
+  "score": 0.6476,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆴ"
+  ],
+  "b": [
+   "Korean",
+   "ᆯ"
+  ],
+  "transform": "rotate",
+  "score": 0.6472,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᅩ"
+  ],
+  "b": [
+   "Korean",
+   "ᅭ"
+  ],
+  "transform": "flip",
+  "score": 0.6467,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Armenian",
+   "Ո"
+  ],
+  "b": [
+   "Armenian",
+   "Ե"
+  ],
+  "transform": "rotate",
+  "score": 0.6455,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቄ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቋ"
+  ],
+  "transform": "flip",
+  "score": 0.6446,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "ბ"
+  ],
+  "b": [
+   "Georgian",
+   "ხ"
+  ],
+  "transform": "flip",
+  "score": 0.643,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "ბ"
+  ],
+  "b": [
+   "Georgian",
+   "ძ"
+  ],
+  "transform": "flip",
+  "score": 0.6427,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቆ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቶ"
+  ],
+  "transform": "flip",
+  "score": 0.6416,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᄆ"
+  ],
+  "b": [
+   "Korean",
+   "ᄐ"
+  ],
+  "transform": "flip",
+  "score": 0.6415,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆱ"
+  ],
+  "b": [
+   "Korean",
+   "ᆷ"
+  ],
+  "transform": "flip",
+  "score": 0.6415,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Hebrew",
+   "ה"
+  ],
+  "b": [
+   "Hebrew",
+   "ח"
+  ],
+  "transform": "flip",
+  "score": 0.6404,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᄀ"
+  ],
+  "b": [
+   "Korean",
+   "ᄃ"
+  ],
+  "transform": "rotate",
+  "score": 0.6397,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⱋ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⱍ"
+  ],
+  "transform": "flip",
+  "score": 0.639,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᄆ"
+  ],
+  "b": [
+   "Korean",
+   "ᄅ"
+  ],
+  "transform": "flip",
+  "score": 0.639,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "ბ"
+  ],
+  "b": [
+   "Georgian",
+   "ნ"
+  ],
+  "transform": "flip",
+  "score": 0.6376,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ፃ"
+  ],
+  "b": [
+   "Ge'ez",
+   "የ"
+  ],
+  "transform": "flip",
+  "score": 0.6373,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆵ"
+  ],
+  "b": [
+   "Korean",
+   "ᇀ"
+  ],
+  "transform": "flip",
+  "score": 0.6371,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᄄ"
+  ],
+  "b": [
+   "Korean",
+   "ᄁ"
+  ],
+  "transform": "rotate",
+  "score": 0.6368,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⱆ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⱎ"
+  ],
+  "transform": "flip",
+  "score": 0.6364,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቀ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ተ"
+  ],
+  "transform": "flip",
+  "score": 0.6361,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቱ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቴ"
+  ],
+  "transform": "flip",
+  "score": 0.6335,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ፑ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ፔ"
+  ],
+  "transform": "flip",
+  "score": 0.6325,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቃ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቄ"
+  ],
+  "transform": "flip",
+  "score": 0.6323,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆶ"
+  ],
+  "b": [
+   "Korean",
+   "ᆴ"
+  ],
+  "transform": "rotate",
+  "score": 0.632,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⱇ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⱉ"
+  ],
+  "transform": "rotate",
+  "score": 0.6315,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ፀ"
+  ],
+  "b": [
+   "Ge'ez",
+   "በ"
+  ],
+  "transform": "rotate",
+  "score": 0.6306,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ባ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ዐ"
+  ],
+  "transform": "flip",
+  "score": 0.6279,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆴ"
+  ],
+  "b": [
+   "Korean",
+   "ᆰ"
+  ],
+  "transform": "flip",
+  "score": 0.6279,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆫ"
+  ],
+  "b": [
+   "Korean",
+   "ᆩ"
+  ],
+  "transform": "rotate",
+  "score": 0.6274,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "ჟ"
+  ],
+  "b": [
+   "Georgian",
+   "წ"
+  ],
+  "transform": "flip",
+  "score": 0.6267,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሀ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ፀ"
+  ],
+  "transform": "rotate",
+  "score": 0.6264,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ዑ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ብ"
+  ],
+  "transform": "flip",
+  "score": 0.6259,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቦ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ዐ"
+  ],
+  "transform": "flip",
+  "score": 0.6249,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ጠ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ጣ"
+  ],
+  "transform": "flip",
+  "score": 0.6242,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ጠ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ጦ"
+  ],
+  "transform": "flip",
+  "score": 0.6242,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆲ"
+  ],
+  "b": [
+   "Korean",
+   "ᇀ"
+  ],
+  "transform": "flip",
+  "score": 0.6239,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᄉ"
+  ],
+  "b": [
+   "Korean",
+   "ᆺ"
+  ],
+  "transform": "flip",
+  "score": 0.6228,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆱ"
+  ],
+  "b": [
+   "Korean",
+   "ᆲ"
+  ],
+  "transform": "flip",
+  "score": 0.622,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "შ"
+  ],
+  "b": [
+   "Georgian",
+   "ხ"
+  ],
+  "transform": "flip",
+  "score": 0.6219,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "ძ"
+  ],
+  "b": [
+   "Georgian",
+   "წ"
+  ],
+  "transform": "flip",
+  "score": 0.6215,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "ვ"
+  ],
+  "b": [
+   "Georgian",
+   "ე"
+  ],
+  "transform": "flip",
+  "score": 0.6211,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆰ"
+  ],
+  "b": [
+   "Korean",
+   "ᆷ"
+  ],
+  "transform": "flip",
+  "score": 0.6197,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Coptic",
+   "ⲏ"
+  ],
+  "b": [
+   "Coptic",
+   "ⲡ"
+  ],
+  "transform": "flip",
+  "score": 0.6196,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ፇ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ፊ"
+  ],
+  "transform": "rotate",
+  "score": 0.6183,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "მ"
+  ],
+  "b": [
+   "Georgian",
+   "ს"
+  ],
+  "transform": "flip",
+  "score": 0.6181,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᄇ"
+  ],
+  "b": [
+   "Korean",
+   "ᆸ"
+  ],
+  "transform": "flip",
+  "score": 0.6172,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሶ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ኅ"
+  ],
+  "transform": "flip",
+  "score": 0.6169,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆨ"
+  ],
+  "b": [
+   "Korean",
+   "ᆮ"
+  ],
+  "transform": "flip",
+  "score": 0.6167,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ጋ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ር"
+  ],
+  "transform": "flip",
+  "score": 0.6154,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⰺ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⰼ"
+  ],
+  "transform": "flip",
+  "score": 0.6149,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⱆ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⰱ"
+  ],
+  "transform": "rotate",
+  "score": 0.6141,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ያ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ሂ"
+  ],
+  "transform": "flip",
+  "score": 0.6135,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቤ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ብ"
+  ],
+  "transform": "flip",
+  "score": 0.6133,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቀ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቁ"
+  ],
+  "transform": "flip",
+  "score": 0.611,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Georgian",
+   "შ"
+  ],
+  "b": [
+   "Georgian",
+   "ს"
+  ],
+  "transform": "flip",
+  "score": 0.6092,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆲ"
+  ],
+  "b": [
+   "Korean",
+   "ᆵ"
+  ],
+  "transform": "flip",
+  "score": 0.6086,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⰱ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⱋ"
+  ],
+  "transform": "flip",
+  "score": 0.6083,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Armenian",
+   "Չ"
+  ],
+  "b": [
+   "Armenian",
+   "Շ"
+  ],
+  "transform": "rotate",
+  "score": 0.607,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Hebrew",
+   "כ"
+  ],
+  "b": [
+   "Hebrew",
+   "ס"
+  ],
+  "transform": "flip",
+  "score": 0.6051,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆱ"
+  ],
+  "b": [
+   "Korean",
+   "ᆯ"
+  ],
+  "transform": "rotate",
+  "score": 0.6048,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ሰ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ፅ"
+  ],
+  "transform": "flip",
+  "score": 0.6046,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቁ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቄ"
+  ],
+  "transform": "flip",
+  "score": 0.6044,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ጎ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ሶ"
+  ],
+  "transform": "flip",
+  "score": 0.604,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ስ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ዕ"
+  ],
+  "transform": "flip",
+  "score": 0.6035,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆰ"
+  ],
+  "b": [
+   "Korean",
+   "ᇀ"
+  ],
+  "transform": "flip",
+  "score": 0.6035,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ቂ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቄ"
+  ],
+  "transform": "flip",
+  "score": 0.6031,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Ge'ez",
+   "ብ"
+  ],
+  "b": [
+   "Ge'ez",
+   "ቢ"
+  ],
+  "transform": "flip",
+  "score": 0.6029,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⰰ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⱋ"
+  ],
+  "transform": "rotate",
+  "score": 0.6027,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⰲ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⰾ"
+  ],
+  "transform": "rotate",
+  "score": 0.6026,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⱅ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⰾ"
+  ],
+  "transform": "flip",
+  "score": 0.6025,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᅤ"
+  ],
+  "b": [
+   "Korean",
+   "ᅣ"
+  ],
+  "transform": "rotate",
+  "score": 0.6019,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Glagolitic",
+   "Ⰼ"
+  ],
+  "b": [
+   "Glagolitic",
+   "Ⰾ"
+  ],
+  "transform": "rotate",
+  "score": 0.6016,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆺ"
+  ],
+  "b": [
+   "Korean",
+   "ᆽ"
+  ],
+  "transform": "flip",
+  "score": 0.6016,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Japanese",
+   "エ"
+  ],
+  "b": [
+   "Japanese",
+   "ヱ"
+  ],
+  "transform": "flip",
+  "score": 0.6006,
+  "class": "within-bank"
+ },
+ {
+  "a": [
+   "Korean",
+   "ᆰ"
+  ],
+  "b": [
+   "Korean",
+   "ᆭ"
+  ],
+  "transform": "rotate",
+  "score": 0.6002,
+  "class": "within-bank"
+ }
+]
