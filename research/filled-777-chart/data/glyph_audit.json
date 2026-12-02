@@ -1,0 +1,1406 @@
+{
+ "distinct_codepoints": 233,
+ "carried_by_routed_face": 224,
+ "carried_by_family_fallback": 9,
+ "tokens": {},
+ "detail": {
+  "U+00B7": {
+   "char": "·",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+00D7": {
+   "char": "×",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+0305": {
+   "char": "̅",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+033F": {
+   "char": "̿",
+   "routed": "Coptic",
+   "face": "Coptic",
+   "within_family_fallback": false
+  },
+  "U+0375": {
+   "char": "͵",
+   "routed": "Coptic",
+   "face": "Coptic",
+   "within_family_fallback": false
+  },
+  "U+0394": {
+   "char": "Δ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+0397": {
+   "char": "Η",
+   "routed": "Ethiopic",
+   "face": "Serif",
+   "within_family_fallback": true
+  },
+  "U+03A9": {
+   "char": "Ω",
+   "routed": "Ethiopic",
+   "face": "Serif",
+   "within_family_fallback": true
+  },
+  "U+03AC": {
+   "char": "ά",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03B1": {
+   "char": "α",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03B5": {
+   "char": "ε",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03B6": {
+   "char": "ζ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03B9": {
+   "char": "ι",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03BA": {
+   "char": "κ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03BB": {
+   "char": "λ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03BC": {
+   "char": "μ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03BE": {
+   "char": "ξ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03BF": {
+   "char": "ο",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03C0": {
+   "char": "π",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03C1": {
+   "char": "ρ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03C2": {
+   "char": "ς",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03C3": {
+   "char": "σ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03C4": {
+   "char": "τ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03C8": {
+   "char": "ψ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03C9": {
+   "char": "ω",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03CD": {
+   "char": "ύ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03DB": {
+   "char": "ϛ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03DF": {
+   "char": "ϟ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+03E1": {
+   "char": "ϡ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+0410": {
+   "char": "А",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+0412": {
+   "char": "В",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+0413": {
+   "char": "Г",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+0415": {
+   "char": "Е",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+0417": {
+   "char": "З",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+0418": {
+   "char": "И",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+0419": {
+   "char": "Й",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+041A": {
+   "char": "К",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+041B": {
+   "char": "Л",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+041D": {
+   "char": "Н",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+041E": {
+   "char": "О",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+041F": {
+   "char": "П",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+0420": {
+   "char": "Р",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+0421": {
+   "char": "С",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+0422": {
+   "char": "Т",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+0423": {
+   "char": "У",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+042C": {
+   "char": "Ь",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+042D": {
+   "char": "Э",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+0470": {
+   "char": "Ѱ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+0531": {
+   "char": "Ա",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+0537": {
+   "char": "Է",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+0540": {
+   "char": "Հ",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+0549": {
+   "char": "Չ",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+0561": {
+   "char": "ա",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+0565": {
+   "char": "ե",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+056B": {
+   "char": "ի",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+056C": {
+   "char": "լ",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+0575": {
+   "char": "յ",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+0576": {
+   "char": "ն",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+0577": {
+   "char": "շ",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+0578": {
+   "char": "ո",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+057A": {
+   "char": "պ",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+057B": {
+   "char": "ջ",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+057D": {
+   "char": "ս",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+057E": {
+   "char": "վ",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+057F": {
+   "char": "տ",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+0580": {
+   "char": "ր",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+0582": {
+   "char": "ւ",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+0584": {
+   "char": "ք",
+   "routed": "Armenian",
+   "face": "Armenian",
+   "within_family_fallback": false
+  },
+  "U+05D0": {
+   "char": "א",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05D1": {
+   "char": "ב",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05D2": {
+   "char": "ג",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05D3": {
+   "char": "ד",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05D4": {
+   "char": "ה",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05D5": {
+   "char": "ו",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05D6": {
+   "char": "ז",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05D7": {
+   "char": "ח",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05D8": {
+   "char": "ט",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05D9": {
+   "char": "י",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05DC": {
+   "char": "ל",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05DE": {
+   "char": "מ",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05E0": {
+   "char": "נ",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05E1": {
+   "char": "ס",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05E2": {
+   "char": "ע",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05E6": {
+   "char": "צ",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05E8": {
+   "char": "ר",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05E9": {
+   "char": "ש",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+05EA": {
+   "char": "ת",
+   "routed": "Hebrew",
+   "face": "Hebrew",
+   "within_family_fallback": false
+  },
+  "U+0623": {
+   "char": "أ",
+   "routed": "Serif",
+   "face": "Arabic",
+   "within_family_fallback": true
+  },
+  "U+062C": {
+   "char": "ج",
+   "routed": "Arabic",
+   "face": "Arabic",
+   "within_family_fallback": false
+  },
+  "U+062D": {
+   "char": "ح",
+   "routed": "Arabic",
+   "face": "Arabic",
+   "within_family_fallback": false
+  },
+  "U+0630": {
+   "char": "ذ",
+   "routed": "Arabic",
+   "face": "Arabic",
+   "within_family_fallback": false
+  },
+  "U+0631": {
+   "char": "ر",
+   "routed": "Serif",
+   "face": "Arabic",
+   "within_family_fallback": true
+  },
+  "U+0632": {
+   "char": "ز",
+   "routed": "Arabic",
+   "face": "Arabic",
+   "within_family_fallback": false
+  },
+  "U+0637": {
+   "char": "ط",
+   "routed": "Arabic",
+   "face": "Arabic",
+   "within_family_fallback": false
+  },
+  "U+0638": {
+   "char": "ظ",
+   "routed": "Arabic",
+   "face": "Arabic",
+   "within_family_fallback": false
+  },
+  "U+0639": {
+   "char": "ع",
+   "routed": "Arabic",
+   "face": "Arabic",
+   "within_family_fallback": false
+  },
+  "U+0644": {
+   "char": "ل",
+   "routed": "Arabic",
+   "face": "Arabic",
+   "within_family_fallback": false
+  },
+  "U+0645": {
+   "char": "م",
+   "routed": "Arabic",
+   "face": "Arabic",
+   "within_family_fallback": false
+  },
+  "U+0646": {
+   "char": "ن",
+   "routed": "Arabic",
+   "face": "Arabic",
+   "within_family_fallback": false
+  },
+  "U+0648": {
+   "char": "و",
+   "routed": "Arabic",
+   "face": "Arabic",
+   "within_family_fallback": false
+  },
+  "U+064A": {
+   "char": "ي",
+   "routed": "Arabic",
+   "face": "Arabic",
+   "within_family_fallback": false
+  },
+  "U+10D0": {
+   "char": "ა",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10D3": {
+   "char": "დ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10D4": {
+   "char": "ე",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10D5": {
+   "char": "ვ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10D6": {
+   "char": "ზ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10D7": {
+   "char": "თ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10D8": {
+   "char": "ი",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10DA": {
+   "char": "ლ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10DD": {
+   "char": "ო",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10DE": {
+   "char": "პ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10E0": {
+   "char": "რ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10E1": {
+   "char": "ს",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10E2": {
+   "char": "ტ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10E3": {
+   "char": "უ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10E5": {
+   "char": "ქ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10E6": {
+   "char": "ღ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10E9": {
+   "char": "ჩ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10EC": {
+   "char": "წ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10F1": {
+   "char": "ჱ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10F2": {
+   "char": "ჲ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10F3": {
+   "char": "ჳ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10F4": {
+   "char": "ჴ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+10F5": {
+   "char": "ჵ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+1208": {
+   "char": "ለ",
+   "routed": "Ethiopic",
+   "face": "Ethiopic",
+   "within_family_fallback": false
+  },
+  "U+120B": {
+   "char": "ላ",
+   "routed": "Ethiopic",
+   "face": "Ethiopic",
+   "within_family_fallback": false
+  },
+  "U+120D": {
+   "char": "ል",
+   "routed": "Ethiopic",
+   "face": "Ethiopic",
+   "within_family_fallback": false
+  },
+  "U+120E": {
+   "char": "ሎ",
+   "routed": "Ethiopic",
+   "face": "Ethiopic",
+   "within_family_fallback": false
+  },
+  "U+121B": {
+   "char": "ማ",
+   "routed": "Ethiopic",
+   "face": "Ethiopic",
+   "within_family_fallback": false
+  },
+  "U+122D": {
+   "char": "ር",
+   "routed": "Ethiopic",
+   "face": "Ethiopic",
+   "within_family_fallback": false
+  },
+  "U+1260": {
+   "char": "በ",
+   "routed": "Ethiopic",
+   "face": "Ethiopic",
+   "within_family_fallback": false
+  },
+  "U+1265": {
+   "char": "ብ",
+   "routed": "Ethiopic",
+   "face": "Ethiopic",
+   "within_family_fallback": false
+  },
+  "U+1275": {
+   "char": "ት",
+   "routed": "Ethiopic",
+   "face": "Ethiopic",
+   "within_family_fallback": false
+  },
+  "U+12A6": {
+   "char": "ኦ",
+   "routed": "Ethiopic",
+   "face": "Ethiopic",
+   "within_family_fallback": false
+  },
+  "U+12AD": {
+   "char": "ክ",
+   "routed": "Ethiopic",
+   "face": "Ethiopic",
+   "within_family_fallback": false
+  },
+  "U+12D5": {
+   "char": "ዕ",
+   "routed": "Ethiopic",
+   "face": "Ethiopic",
+   "within_family_fallback": false
+  },
+  "U+12ED": {
+   "char": "ይ",
+   "routed": "Ethiopic",
+   "face": "Ethiopic",
+   "within_family_fallback": false
+  },
+  "U+133D": {
+   "char": "ጽ",
+   "routed": "Ethiopic",
+   "face": "Ethiopic",
+   "within_family_fallback": false
+  },
+  "U+136F": {
+   "char": "፯",
+   "routed": "Ethiopic",
+   "face": "Ethiopic",
+   "within_family_fallback": false
+  },
+  "U+1378": {
+   "char": "፸",
+   "routed": "Ethiopic",
+   "face": "Ethiopic",
+   "within_family_fallback": false
+  },
+  "U+137B": {
+   "char": "፻",
+   "routed": "Ethiopic",
+   "face": "Ethiopic",
+   "within_family_fallback": false
+  },
+  "U+1C90": {
+   "char": "Ა",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+1C94": {
+   "char": "Ე",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+1C95": {
+   "char": "Ვ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+1C97": {
+   "char": "Თ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+1C9A": {
+   "char": "Ლ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+1C9D": {
+   "char": "Ო",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+1CA0": {
+   "char": "Რ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+1CA1": {
+   "char": "Ს",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+1CA5": {
+   "char": "Ქ",
+   "routed": "Georgian",
+   "face": "Georgian",
+   "within_family_fallback": false
+  },
+  "U+1F15": {
+   "char": "ἕ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+1F4C": {
+   "char": "Ὄ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+1FD6": {
+   "char": "ῖ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+1FE6": {
+   "char": "ῦ",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+2013": {
+   "char": "–",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+2014": {
+   "char": "—",
+   "routed": "Serif",
+   "face": "Serif",
+   "within_family_fallback": false
+  },
+  "U+2C06": {
+   "char": "Ⰶ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C09": {
+   "char": "Ⰹ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C0A": {
+   "char": "Ⰺ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C10": {
+   "char": "Ⱀ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C19": {
+   "char": "Ⱉ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C1D": {
+   "char": "Ⱍ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C1E": {
+   "char": "Ⱎ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C1F": {
+   "char": "Ⱏ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C20": {
+   "char": "Ⱐ",
+   "routed": "Serif",
+   "face": "Glagolitic",
+   "within_family_fallback": true
+  },
+  "U+2C21": {
+   "char": "Ⱑ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C23": {
+   "char": "Ⱓ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C24": {
+   "char": "Ⱔ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C30": {
+   "char": "ⰰ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C32": {
+   "char": "ⰲ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C3D": {
+   "char": "ⰽ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C3E": {
+   "char": "ⰾ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C40": {
+   "char": "ⱀ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C41": {
+   "char": "ⱁ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C44": {
+   "char": "ⱄ",
+   "routed": "Serif",
+   "face": "Glagolitic",
+   "within_family_fallback": true
+  },
+  "U+2C4F": {
+   "char": "ⱏ",
+   "routed": "Glagolitic",
+   "face": "Glagolitic",
+   "within_family_fallback": false
+  },
+  "U+2C50": {
+   "char": "ⱐ",
+   "routed": "Serif",
+   "face": "Glagolitic",
+   "within_family_fallback": true
+  },
+  "U+2C51": {
+   "char": "ⱑ",
+   "routed": "Serif",
+   "face": "Glagolitic",
+   "within_family_fallback": true
+  },
+  "U+2C81": {
+   "char": "ⲁ",
+   "routed": "Coptic",
+   "face": "Coptic",
+   "within_family_fallback": false
+  },
+  "U+2C83": {
+   "char": "ⲃ",
+   "routed": "Coptic",
+   "face": "Coptic",
+   "within_family_fallback": false
+  },
+  "U+2C89": {
+   "char": "ⲉ",
+   "routed": "Coptic",
+   "face": "Coptic",
+   "within_family_fallback": false
+  },
+  "U+2C8D": {
+   "char": "ⲍ",
+   "routed": "Coptic",
+   "face": "Coptic",
+   "within_family_fallback": false
+  },
+  "U+2C8F": {
+   "char": "ⲏ",
+   "routed": "Coptic",
+   "face": "Coptic",
+   "within_family_fallback": false
+  },
+  "U+2C93": {
+   "char": "ⲓ",
+   "routed": "Coptic",
+   "face": "Coptic",
+   "within_family_fallback": false
+  },
+  "U+2C95": {
+   "char": "ⲕ",
+   "routed": "Coptic",
+   "face": "Coptic",
+   "within_family_fallback": false
+  },
+  "U+2C97": {
+   "char": "ⲗ",
+   "routed": "Coptic",
+   "face": "Coptic",
+   "within_family_fallback": false
+  },
+  "U+2C99": {
+   "char": "ⲙ",
+   "routed": "Coptic",
+   "face": "Coptic",
+   "within_family_fallback": false
+  },
+  "U+2C9F": {
+   "char": "ⲟ",
+   "routed": "Coptic",
+   "face": "Coptic",
+   "within_family_fallback": false
+  },
+  "U+2CA1": {
+   "char": "ⲡ",
+   "routed": "Serif",
+   "face": "Coptic",
+   "within_family_fallback": true
+  },
+  "U+2CA3": {
+   "char": "ⲣ",
+   "routed": "Coptic",
+   "face": "Coptic",
+   "within_family_fallback": false
+  },
+  "U+2CA5": {
+   "char": "ⲥ",
+   "routed": "Coptic",
+   "face": "Coptic",
+   "within_family_fallback": false
+  },
+  "U+2CA7": {
+   "char": "ⲧ",
+   "routed": "Coptic",
+   "face": "Coptic",
+   "within_family_fallback": false
+  },
+  "U+2CAF": {
+   "char": "ⲯ",
+   "routed": "Coptic",
+   "face": "Coptic",
+   "within_family_fallback": false
+  },
+  "U+2CB1": {
+   "char": "ⲱ",
+   "routed": "Coptic",
+   "face": "Coptic",
+   "within_family_fallback": false
+  },
+  "U+3048": {
+   "char": "え",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+304A": {
+   "char": "お",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+304B": {
+   "char": "か",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+3052": {
+   "char": "げ",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+3057": {
+   "char": "し",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+305A": {
+   "char": "ず",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+305B": {
+   "char": "せ",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+306A": {
+   "char": "な",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+307F": {
+   "char": "み",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+3086": {
+   "char": "ゆ",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+3089": {
+   "char": "ら",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+3090": {
+   "char": "ゐ",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+3091": {
+   "char": "ゑ",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+3093": {
+   "char": "ん",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+30A4": {
+   "char": "イ",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+30AA": {
+   "char": "オ",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+30E9": {
+   "char": "ラ",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+30F0": {
+   "char": "ヰ",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+30F1": {
+   "char": "ヱ",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+30F5": {
+   "char": "ヵ",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+30F6": {
+   "char": "ヶ",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+30FC": {
+   "char": "ー",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+4E03": {
+   "char": "七",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+5341": {
+   "char": "十",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+767E": {
+   "char": "百",
+   "routed": "Japanese",
+   "face": "Japanese",
+   "within_family_fallback": false
+  },
+  "U+ADF8": {
+   "char": "그",
+   "routed": "Korean",
+   "face": "Korean",
+   "within_family_fallback": false
+  },
+  "U+B098": {
+   "char": "나",
+   "routed": "Korean",
+   "face": "Korean",
+   "within_family_fallback": false
+  },
+  "U+B3C4": {
+   "char": "도",
+   "routed": "Korean",
+   "face": "Korean",
+   "within_family_fallback": false
+  },
+  "U+B7EC": {
+   "char": "러",
+   "routed": "Korean",
+   "face": "Korean",
+   "within_family_fallback": false
+  },
+  "U+B9BC": {
+   "char": "림",
+   "routed": "Korean",
+   "face": "Korean",
+   "within_family_fallback": false
+  },
+  "U+BC31": {
+   "char": "백",
+   "routed": "Korean",
+   "face": "Korean",
+   "within_family_fallback": false
+  },
+  "U+C120": {
+   "char": "선",
+   "routed": "Korean",
+   "face": "Korean",
+   "within_family_fallback": false
+  },
+  "U+C2ED": {
+   "char": "십",
+   "routed": "Korean",
+   "face": "Korean",
+   "within_family_fallback": false
+  },
+  "U+C624": {
+   "char": "오",
+   "routed": "Korean",
+   "face": "Korean",
+   "within_family_fallback": false
+  },
+  "U+C6D0": {
+   "char": "원",
+   "routed": "Korean",
+   "face": "Korean",
+   "within_family_fallback": false
+  },
+  "U+C77C": {
+   "char": "일",
+   "routed": "Korean",
+   "face": "Korean",
+   "within_family_fallback": false
+  },
+  "U+C790": {
+   "char": "자",
+   "routed": "Korean",
+   "face": "Korean",
+   "within_family_fallback": false
+  },
+  "U+CE60": {
+   "char": "칠",
+   "routed": "Korean",
+   "face": "Korean",
+   "within_family_fallback": false
+  },
+  "U+D30C": {
+   "char": "파",
+   "routed": "Korean",
+   "face": "Korean",
+   "within_family_fallback": false
+  }
+ }
+}

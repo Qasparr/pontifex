@@ -1,0 +1,992 @@
+[
+ {
+  "sheet": 1,
+  "roman": "I",
+  "kind": "MASTER",
+  "branch_id": "BR-01",
+  "tongues": [
+   "Greek",
+   "Hebrew"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-I-MASTER.pdf",
+  "bytes": 410205,
+  "sha256": "78ee6018994645124a48ecdecdf70e39e296305a2f2b19e462b522c7387b79ca",
+  "content_end_mm": 261.3
+ },
+ {
+  "sheet": 2,
+  "roman": "II",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-02",
+  "tongues": [
+   "Greek",
+   "Arabic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-II-BR-02.pdf",
+  "bytes": 379263,
+  "sha256": "7e31356dc4e509835dfe6a6bbd2b858c8c7c1dc6b766958ac3f50037c5f0b222",
+  "content_end_mm": 148.0
+ },
+ {
+  "sheet": 3,
+  "roman": "III",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-03",
+  "tongues": [
+   "Greek",
+   "Latin"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-III-BR-03.pdf",
+  "bytes": 378232,
+  "sha256": "7b7aaa0960a923efe94a606d72e9ce8bec0481e75ef1edd2322a790aae278328",
+  "content_end_mm": 169.2
+ },
+ {
+  "sheet": 4,
+  "roman": "IV",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-04",
+  "tongues": [
+   "Greek",
+   "Japanese"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-IV-BR-04.pdf",
+  "bytes": 383580,
+  "sha256": "c4dbec18793ec158dfa2e3f4b622476ec52e23f868b725bc00d7346289e2e31b",
+  "content_end_mm": 162.0
+ },
+ {
+  "sheet": 5,
+  "roman": "V",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-05",
+  "tongues": [
+   "Greek",
+   "Ge'ez"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-V-BR-05.pdf",
+  "bytes": 380508,
+  "sha256": "6206d9053ba5d74640dc7f5e6badf9a0e931305e7e9114edf227aa31bd8576c6",
+  "content_end_mm": 152.4
+ },
+ {
+  "sheet": 6,
+  "roman": "VI",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-06",
+  "tongues": [
+   "Greek",
+   "Armenian"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-VI-BR-06.pdf",
+  "bytes": 379475,
+  "sha256": "ab55111294f0a37bc233aaceaf2f18969a92f12c00104cc09fe82c7fedb40fe3",
+  "content_end_mm": 151.8
+ },
+ {
+  "sheet": 7,
+  "roman": "VII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-07",
+  "tongues": [
+   "Greek",
+   "Coptic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-VII-BR-07.pdf",
+  "bytes": 378440,
+  "sha256": "fa796666827fff628962bd16fb430b8f691ee3e7bf146d2c8159a50e4a839857",
+  "content_end_mm": 147.0
+ },
+ {
+  "sheet": 8,
+  "roman": "VIII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-08",
+  "tongues": [
+   "Greek",
+   "Georgian"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-VIII-BR-08.pdf",
+  "bytes": 380607,
+  "sha256": "cc3044bd76a5e1e910694b05118f5b5180c6c082c6ae414b40a9458a84b43db1",
+  "content_end_mm": 159.4
+ },
+ {
+  "sheet": 9,
+  "roman": "IX",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-09",
+  "tongues": [
+   "Greek",
+   "Cyrillic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-IX-BR-09.pdf",
+  "bytes": 378728,
+  "sha256": "e6bb556d163887ddb80d23d7ee710392aa800e90f6fca55184c4f5ce1c67751c",
+  "content_end_mm": 152.8
+ },
+ {
+  "sheet": 10,
+  "roman": "X",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-10",
+  "tongues": [
+   "Greek",
+   "Glagolitic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-X-BR-10.pdf",
+  "bytes": 380082,
+  "sha256": "03b422aeaf641849ce242b73a6aa7906901a923a1fc6ec05c45e1fa19bdb41f6",
+  "content_end_mm": 163.4
+ },
+ {
+  "sheet": 11,
+  "roman": "XI",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-11",
+  "tongues": [
+   "Greek",
+   "Korean"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XI-BR-11.pdf",
+  "bytes": 378884,
+  "sha256": "4ac9abefe706aabaf9de566a4b9ffe4f2a9dec9e439a306756bc8e3130f9ad40",
+  "content_end_mm": 151.2
+ },
+ {
+  "sheet": 12,
+  "roman": "XII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-12",
+  "tongues": [
+   "Hebrew",
+   "Arabic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XII-BR-12.pdf",
+  "bytes": 378581,
+  "sha256": "d1f255dfa220f7c8bfafa7de9e81e8117ea0c58be9afb7d3c47aa419e1734d05",
+  "content_end_mm": 130.0
+ },
+ {
+  "sheet": 13,
+  "roman": "XIII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-13",
+  "tongues": [
+   "Hebrew",
+   "Latin"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XIII-BR-13.pdf",
+  "bytes": 378003,
+  "sha256": "93ce0133bfaf35412d980c78670ac889967be1f288a26b25294ae2f63c7eb8d1",
+  "content_end_mm": 187.4
+ },
+ {
+  "sheet": 14,
+  "roman": "XIV",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-14",
+  "tongues": [
+   "Hebrew",
+   "Japanese"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XIV-BR-14.pdf",
+  "bytes": 379379,
+  "sha256": "f1625b07f617bedf4b6f2f620a966d9bbe19f1b725ef27322e8cf09b62accf1d",
+  "content_end_mm": 147.4
+ },
+ {
+  "sheet": 15,
+  "roman": "XV",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-15",
+  "tongues": [
+   "Hebrew",
+   "Ge'ez"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XV-BR-15.pdf",
+  "bytes": 378903,
+  "sha256": "5c1cc794d3a5acd26139def47620b4e51e0fcc6a149fc6f547c06f77376d0ec4",
+  "content_end_mm": 141.0
+ },
+ {
+  "sheet": 16,
+  "roman": "XVI",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-16",
+  "tongues": [
+   "Hebrew",
+   "Armenian"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XVI-BR-16.pdf",
+  "bytes": 378702,
+  "sha256": "b3fae765dc9a14d1cd87a9ef999680b491c26a5fcf6964ca0e77738d73a4e496",
+  "content_end_mm": 141.0
+ },
+ {
+  "sheet": 17,
+  "roman": "XVII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-17",
+  "tongues": [
+   "Hebrew",
+   "Coptic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XVII-BR-17.pdf",
+  "bytes": 376894,
+  "sha256": "409fa0a9f7da13dd597e843ee35375b723f5cfb304f1c4381fc72e020f5135e9",
+  "content_end_mm": 141.0
+ },
+ {
+  "sheet": 18,
+  "roman": "XVIII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-18",
+  "tongues": [
+   "Hebrew",
+   "Georgian"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XVIII-BR-18.pdf",
+  "bytes": 378253,
+  "sha256": "7031ae29c28ed3f351845e561f1f47a9c6dcb93ae05cce52f01d726c4ae35390",
+  "content_end_mm": 148.0
+ },
+ {
+  "sheet": 19,
+  "roman": "XIX",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-19",
+  "tongues": [
+   "Hebrew",
+   "Cyrillic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XIX-BR-19.pdf",
+  "bytes": 377249,
+  "sha256": "7a62a7ae5f045e86b486298c598ab8486ced32fcde036f2fa70234193ab1a419",
+  "content_end_mm": 136.4
+ },
+ {
+  "sheet": 20,
+  "roman": "XX",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-20",
+  "tongues": [
+   "Hebrew",
+   "Glagolitic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XX-BR-20.pdf",
+  "bytes": 378675,
+  "sha256": "43c3d6e800983aaca67e1a2b1c2a32c9a02522a53a70114a138ad8437c9e79d1",
+  "content_end_mm": 151.2
+ },
+ {
+  "sheet": 21,
+  "roman": "XXI",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-21",
+  "tongues": [
+   "Hebrew",
+   "Korean"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXI-BR-21.pdf",
+  "bytes": 378256,
+  "sha256": "ebd6a786cd0e913a06421a256a58cfda7b4d32cecd8aee2eecd2001fe440cb80",
+  "content_end_mm": 133.2
+ },
+ {
+  "sheet": 22,
+  "roman": "XXII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-22",
+  "tongues": [
+   "Arabic",
+   "Latin"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXII-BR-22.pdf",
+  "bytes": 377126,
+  "sha256": "cf635ddc42c80f6d381638b617286f96fa7249749e7544326790a7c2ef12e7c8",
+  "content_end_mm": 150.6
+ },
+ {
+  "sheet": 23,
+  "roman": "XXIII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-23",
+  "tongues": [
+   "Arabic",
+   "Japanese"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXIII-BR-23.pdf",
+  "bytes": 380193,
+  "sha256": "41f485f0a07d057f3ab0e227dd27b584cba8b9140ccf38727191a3ba74efcc08",
+  "content_end_mm": 147.4
+ },
+ {
+  "sheet": 24,
+  "roman": "XXIV",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-24",
+  "tongues": [
+   "Arabic",
+   "Ge'ez"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXIV-BR-24.pdf",
+  "bytes": 379015,
+  "sha256": "102d1a843bd6db38197dc855ca70387a8131c3e4c7aab02b1102e1341ae513fc",
+  "content_end_mm": 141.0
+ },
+ {
+  "sheet": 25,
+  "roman": "XXV",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-25",
+  "tongues": [
+   "Arabic",
+   "Armenian"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXV-BR-25.pdf",
+  "bytes": 379590,
+  "sha256": "b4295351a96c2b938747002e11da59cbef263b3cf412167d1f6a917e1f793bce",
+  "content_end_mm": 141.0
+ },
+ {
+  "sheet": 26,
+  "roman": "XXVI",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-26",
+  "tongues": [
+   "Arabic",
+   "Coptic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXVI-BR-26.pdf",
+  "bytes": 378029,
+  "sha256": "aaeb578aff1b52f80388bece8c1bbb4abd82d579a95769a334275f2f09037cc5",
+  "content_end_mm": 141.0
+ },
+ {
+  "sheet": 27,
+  "roman": "XXVII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-27",
+  "tongues": [
+   "Arabic",
+   "Georgian"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXVII-BR-27.pdf",
+  "bytes": 378705,
+  "sha256": "ac128dee22d94728196aadd4661199f8f04fa58c785311064b1bf997d0c3ac70",
+  "content_end_mm": 148.0
+ },
+ {
+  "sheet": 28,
+  "roman": "XXVIII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-28",
+  "tongues": [
+   "Arabic",
+   "Cyrillic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXVIII-BR-28.pdf",
+  "bytes": 377493,
+  "sha256": "d3c9d88668e98ae77726430ab8de312d17bc3328883557fdbfd0577b8205ab72",
+  "content_end_mm": 143.6
+ },
+ {
+  "sheet": 29,
+  "roman": "XXIX",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-29",
+  "tongues": [
+   "Arabic",
+   "Glagolitic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXIX-BR-29.pdf",
+  "bytes": 379045,
+  "sha256": "2f68e46ef3fe610d7c705f0f2f12ed0af68d88d8720bd27b06e5fac7238d0429",
+  "content_end_mm": 158.4
+ },
+ {
+  "sheet": 30,
+  "roman": "XXX",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-30",
+  "tongues": [
+   "Arabic",
+   "Korean"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXX-BR-30.pdf",
+  "bytes": 378913,
+  "sha256": "4ab2afee628ee1e9ceb37d25c332f595e058c801e9456e8bd986310208cc7048",
+  "content_end_mm": 133.2
+ },
+ {
+  "sheet": 31,
+  "roman": "XXXI",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-31",
+  "tongues": [
+   "Latin",
+   "Japanese"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXXI-BR-31.pdf",
+  "bytes": 379053,
+  "sha256": "b41fe3cfb9ecadd7fc3650a81ac55d5f750430162c9d91ffcb8efe4dd1403cfe",
+  "content_end_mm": 189.6
+ },
+ {
+  "sheet": 32,
+  "roman": "XXXII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-32",
+  "tongues": [
+   "Latin",
+   "Ge'ez"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXXII-BR-32.pdf",
+  "bytes": 377359,
+  "sha256": "b90850ea38129143162d0fc4aeffb208d2751cf33c400a12bbfd6a8f04fcf989",
+  "content_end_mm": 161.6
+ },
+ {
+  "sheet": 33,
+  "roman": "XXXIII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-33",
+  "tongues": [
+   "Latin",
+   "Armenian"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXXIII-BR-33.pdf",
+  "bytes": 376974,
+  "sha256": "218673a7f47f585d6c427ea28b34fa4aa39e82833c2845713d8952d4102d0598",
+  "content_end_mm": 161.6
+ },
+ {
+  "sheet": 34,
+  "roman": "XXXIV",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-34",
+  "tongues": [
+   "Latin",
+   "Coptic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXXIV-BR-34.pdf",
+  "bytes": 375651,
+  "sha256": "2f7f359376478fdd7ff6a1cd4c9e809e6d0edbd83c09c73263e517861afd5086",
+  "content_end_mm": 154.4
+ },
+ {
+  "sheet": 35,
+  "roman": "XXXV",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-35",
+  "tongues": [
+   "Latin",
+   "Georgian"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXXV-BR-35.pdf",
+  "bytes": 376353,
+  "sha256": "c558683ac255b326b8041fc9026d08606e8b32c8224bd4e91e7aa978a5158932",
+  "content_end_mm": 168.6
+ },
+ {
+  "sheet": 36,
+  "roman": "XXXVI",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-36",
+  "tongues": [
+   "Latin",
+   "Cyrillic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXXVI-BR-36.pdf",
+  "bytes": 376786,
+  "sha256": "f00019b9e4571f48a61e7706547ca526375a7b2143fb6305d53d8f0ffa6fc4b6",
+  "content_end_mm": 164.2
+ },
+ {
+  "sheet": 37,
+  "roman": "XXXVII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-37",
+  "tongues": [
+   "Latin",
+   "Glagolitic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXXVII-BR-37.pdf",
+  "bytes": 377307,
+  "sha256": "40ba66989fa48f01da5fcac928c8139af492731dbdd98c49445deab91f371720",
+  "content_end_mm": 171.8
+ },
+ {
+  "sheet": 38,
+  "roman": "XXXVIII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-38",
+  "tongues": [
+   "Latin",
+   "Korean"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXXVIII-BR-38.pdf",
+  "bytes": 376548,
+  "sha256": "38809a2f0bd0fff9828ba91deb96da3746e26c6d13e0666473ea73cc1251b2bc",
+  "content_end_mm": 164.2
+ },
+ {
+  "sheet": 39,
+  "roman": "XXXIX",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-39",
+  "tongues": [
+   "Japanese",
+   "Ge'ez"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XXXIX-BR-39.pdf",
+  "bytes": 380047,
+  "sha256": "3c334e92f113bdcfb9d58ae70c4b911bc365559dc15116307f69150fe251d922",
+  "content_end_mm": 158.4
+ },
+ {
+  "sheet": 40,
+  "roman": "XL",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-40",
+  "tongues": [
+   "Japanese",
+   "Armenian"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XL-BR-40.pdf",
+  "bytes": 380462,
+  "sha256": "9db13fea1147199a30b6c62fbdced702bfe58a6ceaf10a2a4cea872d5878f4d9",
+  "content_end_mm": 158.4
+ },
+ {
+  "sheet": 41,
+  "roman": "XLI",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-41",
+  "tongues": [
+   "Japanese",
+   "Coptic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XLI-BR-41.pdf",
+  "bytes": 378239,
+  "sha256": "beb9e7a9997f4f6635cd7678f99cff7329895cb07cb9405e4a81f255c11f4f14",
+  "content_end_mm": 151.2
+ },
+ {
+  "sheet": 42,
+  "roman": "XLII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-42",
+  "tongues": [
+   "Japanese",
+   "Georgian"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XLII-BR-42.pdf",
+  "bytes": 379866,
+  "sha256": "43988cd0260fab2d00fde4324e35423a78b5f739b1f7f812c6e553c4d93103c5",
+  "content_end_mm": 165.4
+ },
+ {
+  "sheet": 43,
+  "roman": "XLIII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-43",
+  "tongues": [
+   "Japanese",
+   "Cyrillic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XLIII-BR-43.pdf",
+  "bytes": 378003,
+  "sha256": "bcc01421ed89e36546352f3e1de8bc896bd153678aa89814aecb6115d82277da",
+  "content_end_mm": 164.2
+ },
+ {
+  "sheet": 44,
+  "roman": "XLIV",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-44",
+  "tongues": [
+   "Japanese",
+   "Glagolitic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XLIV-BR-44.pdf",
+  "bytes": 378827,
+  "sha256": "18a9531c8b405ef639e0277ecad82991203e638827d1034a9884b1ae192c4a82",
+  "content_end_mm": 171.8
+ },
+ {
+  "sheet": 45,
+  "roman": "XLV",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-45",
+  "tongues": [
+   "Japanese",
+   "Korean"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XLV-BR-45.pdf",
+  "bytes": 379811,
+  "sha256": "327fcd2453c5268e12985cae67fed4e053e0636330e8a4b7df2b282b0799cf81",
+  "content_end_mm": 157.8
+ },
+ {
+  "sheet": 46,
+  "roman": "XLVI",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-46",
+  "tongues": [
+   "Ge'ez",
+   "Armenian"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XLVI-BR-46.pdf",
+  "bytes": 379188,
+  "sha256": "954bd2d48e1bfd90197f2eb480f08e3dd3e323bd9bb9286979bd90738df5ac64",
+  "content_end_mm": 152.0
+ },
+ {
+  "sheet": 47,
+  "roman": "XLVII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-47",
+  "tongues": [
+   "Ge'ez",
+   "Coptic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XLVII-BR-47.pdf",
+  "bytes": 378144,
+  "sha256": "8137a6855393b1b33deda54e752b4193c2fb9f4a77851e67c25cb1df0da8333d",
+  "content_end_mm": 152.0
+ },
+ {
+  "sheet": 48,
+  "roman": "XLVIII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-48",
+  "tongues": [
+   "Ge'ez",
+   "Georgian"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XLVIII-BR-48.pdf",
+  "bytes": 378285,
+  "sha256": "4c7b6f0fed0ee7201b6412509b6b10a6e61401fc926ac00746f95a087fcd63fe",
+  "content_end_mm": 159.0
+ },
+ {
+  "sheet": 49,
+  "roman": "XLIX",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-49",
+  "tongues": [
+   "Ge'ez",
+   "Cyrillic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-XLIX-BR-49.pdf",
+  "bytes": 377802,
+  "sha256": "957b146d658e381c71db1b8ccae93b2e038f687dc4d368b1b9284751946bfac5",
+  "content_end_mm": 161.8
+ },
+ {
+  "sheet": 50,
+  "roman": "L",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-50",
+  "tongues": [
+   "Ge'ez",
+   "Glagolitic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-L-BR-50.pdf",
+  "bytes": 378929,
+  "sha256": "12a74da9492c721c500bd5644701d6f57955de7a9623c3b2eee5f5103df26df1",
+  "content_end_mm": 169.4
+ },
+ {
+  "sheet": 51,
+  "roman": "LI",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-51",
+  "tongues": [
+   "Ge'ez",
+   "Korean"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-LI-BR-51.pdf",
+  "bytes": 379146,
+  "sha256": "d2e93abfb921b896a63a696527d41f967282503653a2b81c01f64f14974ac278",
+  "content_end_mm": 151.4
+ },
+ {
+  "sheet": 52,
+  "roman": "LII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-52",
+  "tongues": [
+   "Armenian",
+   "Coptic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-LII-BR-52.pdf",
+  "bytes": 379024,
+  "sha256": "7323410027069d28220b366ba83b84d5ff26b31a21419ca72c7ba6347aa73328",
+  "content_end_mm": 143.0
+ },
+ {
+  "sheet": 53,
+  "roman": "LIII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-53",
+  "tongues": [
+   "Armenian",
+   "Georgian"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-LIII-BR-53.pdf",
+  "bytes": 377835,
+  "sha256": "8f7d8935800da79212b3cff1da754950f529d92c84c3984e688063c5c199e98b",
+  "content_end_mm": 143.0
+ },
+ {
+  "sheet": 54,
+  "roman": "LIV",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-54",
+  "tongues": [
+   "Armenian",
+   "Cyrillic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-LIV-BR-54.pdf",
+  "bytes": 377902,
+  "sha256": "616d12f4d3856a884fbf6f562759b8a1d2d4b65af4b25bbe431ca30eaf8464e6",
+  "content_end_mm": 154.6
+ },
+ {
+  "sheet": 55,
+  "roman": "LV",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-55",
+  "tongues": [
+   "Armenian",
+   "Glagolitic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-LV-BR-55.pdf",
+  "bytes": 378331,
+  "sha256": "8140253cdbf57f5c52c184869cfd0392755a3a95411d8adcc6d409ed5c41909d",
+  "content_end_mm": 162.2
+ },
+ {
+  "sheet": 56,
+  "roman": "LVI",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-56",
+  "tongues": [
+   "Armenian",
+   "Korean"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-LVI-BR-56.pdf",
+  "bytes": 379199,
+  "sha256": "63ef630688d91787e230740fb4fcbd64c42922b65eca43a04202d794c46ace88",
+  "content_end_mm": 151.4
+ },
+ {
+  "sheet": 57,
+  "roman": "LVII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-57",
+  "tongues": [
+   "Coptic",
+   "Georgian"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-LVII-BR-57.pdf",
+  "bytes": 376424,
+  "sha256": "1377b66d86c458a9fdbf7bd3b608b4363231132333a2483705be92eedb547f3f",
+  "content_end_mm": 151.8
+ },
+ {
+  "sheet": 58,
+  "roman": "LVIII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-58",
+  "tongues": [
+   "Coptic",
+   "Cyrillic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-LVIII-BR-58.pdf",
+  "bytes": 378356,
+  "sha256": "e1b2473ce78887972cb472e70862619691e6c59f6933ab0c2742212bf8956a64",
+  "content_end_mm": 155.2
+ },
+ {
+  "sheet": 59,
+  "roman": "LIX",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-59",
+  "tongues": [
+   "Coptic",
+   "Glagolitic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-LIX-BR-59.pdf",
+  "bytes": 377881,
+  "sha256": "eb3a870a8e1ba77f241a33d99098a1fe64376dd65e3df430f0a2d28d12d748fc",
+  "content_end_mm": 162.2
+ },
+ {
+  "sheet": 60,
+  "roman": "LX",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-60",
+  "tongues": [
+   "Coptic",
+   "Korean"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-LX-BR-60.pdf",
+  "bytes": 377343,
+  "sha256": "127032f9a0356997cb4c455b7059eb99aedb74f17d6ee107922750635a07d281",
+  "content_end_mm": 144.2
+ },
+ {
+  "sheet": 61,
+  "roman": "LXI",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-61",
+  "tongues": [
+   "Georgian",
+   "Cyrillic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-LXI-BR-61.pdf",
+  "bytes": 377609,
+  "sha256": "e9789d209d8cf87770564acd827f8480e38d5556fb19de5f2b4dd05a0c7eac73",
+  "content_end_mm": 161.6
+ },
+ {
+  "sheet": 62,
+  "roman": "LXII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-62",
+  "tongues": [
+   "Georgian",
+   "Glagolitic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-LXII-BR-62.pdf",
+  "bytes": 378299,
+  "sha256": "85028d5c6c0cc54485aaf8767f7b743b96547ab2ca8cc2704006f6f5e0512eb0",
+  "content_end_mm": 169.2
+ },
+ {
+  "sheet": 63,
+  "roman": "LXIII",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-63",
+  "tongues": [
+   "Georgian",
+   "Korean"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-LXIII-BR-63.pdf",
+  "bytes": 378453,
+  "sha256": "008c96b2bcace761cf89140854e99c593bb7a098c32b7780ee02781b48964d96",
+  "content_end_mm": 158.4
+ },
+ {
+  "sheet": 64,
+  "roman": "LXIV",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-64",
+  "tongues": [
+   "Cyrillic",
+   "Glagolitic"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-LXIV-BR-64.pdf",
+  "bytes": 379264,
+  "sha256": "7c98c477a385787d1da30a71c3804e7bbd27fbd1cf7f2ae8aabc294d9195caf0",
+  "content_end_mm": 183.4
+ },
+ {
+  "sheet": 65,
+  "roman": "LXV",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-65",
+  "tongues": [
+   "Cyrillic",
+   "Korean"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-LXV-BR-65.pdf",
+  "bytes": 377298,
+  "sha256": "f71f9d9f83cff545153afb17d429d7abe429e0e9c6bfa56bc988de74a21c55b4",
+  "content_end_mm": 146.8
+ },
+ {
+  "sheet": 66,
+  "roman": "LXVI",
+  "kind": "TRANSLATION",
+  "branch_id": "BR-66",
+  "tongues": [
+   "Glagolitic",
+   "Korean"
+  ],
+  "verdict": "PARTS",
+  "file": "sheets/SHEET-LXVI-BR-66.pdf",
+  "bytes": 378398,
+  "sha256": "b8f989e69415c2ed99a7896babf6cf419483eb23ffee254e13bd17a8050fb80b",
+  "content_end_mm": 161.6
+ }
+]
