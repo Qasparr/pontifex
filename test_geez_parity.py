@@ -47,6 +47,22 @@
 #   boundary — the mint reading the Zero where the folk grid
 #   prints ×6, the printed grid standing unaltered in the witness
 #   (S4). The deltas are coordinates, exhibited at full size.
+#
+# MINT (appended 2026-12-02, the founder's commission of the
+#   same day: "Commission the construction as my mint"; GAP-11):
+#   the Greek letters Η and Ω — unseated by design at this seat's
+#   founding (M6) and hunted entire as a sourced construction,
+#   NOT FOUND (THE GE'EZ CONSTRUCTION HUNT — GAP-11) — now stand
+#   in the annex tables.GEEZ_MINT_SEATS (Η = 8, Ω = 800,
+#   CONSTRUCTED, by descent and analogy) and weigh only at the
+#   engine's geez_mint() door. The checks below were extended to
+#   prove the mint AND to prove every prior exhibit stands
+#   exactly as it stood — the banks, the calibration, the
+#   boundary, and the audit battery are unchanged (the bank-
+#   identity checks above still pin GEEZ at the audit's 227
+#   glyphs, key for key: the annex is in no bank). The founding
+#   unseating stands in the Phase I audit and in M6 as the law
+#   as first seated — marked, not vanished.
 # ============================================================================
 
 import csv
@@ -59,11 +75,12 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))  # the pontifex package
 
 from pontifex.engine import (
-    weigh, geez, halehame, SYSTEMS,
+    weigh, geez, geez_mint, halehame, SYSTEMS,
     engine_checks, greek_checks, kana_checks, geez_checks, halehame_checks,
 )
 from pontifex.tables import (
     GEEZ, GEEZ_FIRST, GEEZ_BASE, HALEHAME, HALEHAME_FIRST,
+    GEEZ_MINT_SEATS,
 )
 from pontifex.doubles import doubles_checks
 from pontifex.cubes import cubes_checks
@@ -264,6 +281,56 @@ check('coverage — ኌ (labiovelar, order 5) prices 100 in the mint, '
       'and ኌ not at all',
       GEEZ['ኌ'] == 100 and HALEHAME['ኄ'] == 100 and 'ኌ' not in HALEHAME,
       (GEEZ['ኌ'], HALEHAME['ኄ'], 'ኌ' in HALEHAME))
+
+# --- The founder's mint (appended 2026-12-02; GAP-11) ------------------------------
+check('the annex seats as commissioned: GEEZ_MINT_SEATS == '
+      '{Η: 8, η: 8, Ω: 800, ω: 800} — both cases, the ARMENIAN_LATE '
+      'shape', GEEZ_MINT_SEATS == {'Η': 8, 'η': 8, 'Ω': 800, 'ω': 800},
+      GEEZ_MINT_SEATS)
+check('the annex is in NO bank: none of its four glyphs is a key of '
+      'GEEZ, HALEHAME, GEEZ_FIRST, or HALEHAME_FIRST (the banks stand '
+      'at 227 / 182 as the identity checks above pin them)',
+      all(g not in GEEZ and g not in HALEHAME and g not in GEEZ_FIRST
+          and g not in HALEHAME_FIRST for g in GEEZ_MINT_SEATS),
+      [g for g in GEEZ_MINT_SEATS if g in GEEZ or g in HALEHAME])
+check('the mint door prices the seats: Η 8, η 8, Ω 800, ω 800 — and '
+      'agrees with the Greek bank’s own prices for the same letters '
+      '(a coordinate of descent, printed, not a bridge claimed)',
+      (geez_mint('Η')['value'], geez_mint('η')['value'],
+       geez_mint('Ω')['value'], geez_mint('ω')['value'])
+      == (weigh('η', 'greek')['value'], weigh('η', 'greek')['value'],
+          weigh('ω', 'greek')['value'], weigh('ω', 'greek')['value'])
+      == (8, 8, 800, 800),
+      (geez_mint('Η')['value'], geez_mint('Ω')['value']))
+check('the mint door keeps the calibration: ክርስቶስ 80 and ሰላም 13, '
+      'identical to geez(); the mixed exhibit ሰላምΩ reads 813 there '
+      'against 13 at geez() — the parting is the annex letter entire, '
+      'exhibited in mint_letters',
+      (geez_mint('ክርስቶስ')['value'], geez_mint('ሰላም')['value'],
+       geez_mint('ሰላምΩ')['value'], geez('ሰላምΩ')['value'],
+       geez_mint('ሰላምΩ')['mint_letters'])
+      == (80, 13, 813, 13, [('Ω', 800)]),
+      (geez_mint('ሰላምΩ')['value'], geez('ሰላምΩ')['value']))
+check('the mint fires nowhere else: at weigh(…, \'geez\'), geez(), '
+      'and halehame() the letters still weigh 0, and the raw bank '
+      'door reads a Greek-bearing word exactly as before the mint',
+      (weigh('Η', 'geez')['value'], weigh('Ω', 'geez')['value'],
+       geez('ΗΩ')['value'], halehame('ΗΩ')['value'],
+       weigh('ሰላም', 'geez')['value']) == (0, 0, 0, 0, 15),
+      (weigh('Ω', 'geez')['value'], geez('ΗΩ')['value']))
+mp = geez_mint('')['provenance']
+check('the mint’s fence rides its door: provenance declares '
+      'CONSTRUCTED, the founder’s mint of 2026-12-02, NOT attested, '
+      'with the 800 refusal (፰፻) printed',
+      mp.startswith('CONSTRUCTED') and '2026-12-02' in mp
+      and 'NOT attested' in mp and '፰፻' in mp, mp)
+print('COORD — THE MINT: Η and Ω stand at 8 and 800 at ONE door, '
+      'the founder’s, and at no other. The address Plate VI named — '
+      'the grid’s eighth slot, where five tongues seat a vowel at 8 '
+      'and Ge’ez stood the only negative — now has a tenant by the '
+      'founder’s act, at the tier the act carries: CONSTRUCTED. '
+      'The hundreds seat at 800 is legislated beside the system’s '
+      'own refusal (፰፻), not over it.')
 
 # --- The fences -------------------------------------------------------------------
 p = SYSTEMS['geez']['provenance']

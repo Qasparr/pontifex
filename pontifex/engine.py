@@ -59,6 +59,7 @@ from .tables import (
     HEBREW, GREEK, LATIN_ORDINAL, AGRIPPA, ARABIC_ABJAD, BRAILLE,
     KANA, KANA_VOWEL, KANA_BASE,
     HALEHAME, HALEHAME_FIRST, GEEZ, GEEZ_FIRST, GEEZ_BASE,
+    GEEZ_MINT_SEATS,
     ARMENIAN,
     COPTIC, ARMENIAN_LATE,
     GEORGIAN,
@@ -839,6 +840,77 @@ def halehame(word):
         'value': total,
         'provenance': SYSTEMS['halehame']['provenance'],
         'breakdown': breakdown,
+    }
+
+
+# DOCTRINE: the fence of the founder's mint door, carried in the
+# result of every weighing it performs — the tier is declared on
+# the face of the weighing, never only in the instrument.
+_GEEZ_MINT_PROVENANCE = (
+    'CONSTRUCTED — THE FOUNDER\'S MINT OF 2026-12-02: Η = 8 and '
+    'Ω = 800 seated in the Ethiopic grid by the founder\'s '
+    'commission ("Commission the construction as my mint", '
+    '2026-12-02), built by descent (origin) and analogy (Coptic) '
+    'per THE GE\'EZ CONSTRUCTION HUNT — GAP-11; NOT attested in '
+    'Ethiopic service, and the Ethiopic system\'s own refusal at '
+    '800 (no sign; ፰፻) stands printed beside the seat')
+
+
+def geez_mint(word):
+    """Weigh a word at the GE'EZ MINT's door, the founder's annex open.
+
+    MECHANISM: the mint's first-form reading — the geez() door's
+    own law, sign by sign over GEEZ_FIRST — with one addition:
+    the Greek letters Η and Ω (either case, the annex being keyed
+    in both) are priced from tables.GEEZ_MINT_SEATS at 8 and 800
+    wherever they stand in the word. Every other character the
+    calibration door passes in silence passes here in silence
+    too. The result carries the geez() shape plus the mint made
+    auditable: 'mint_letters' — [(letter as written, value)] for
+    every annex letter priced, in order — and 'founder_mint'
+    (True: this door IS the mint's door). The breakdown shows
+    each sign with the value it contributed, annex letters
+    included, so its entries sum to the value.
+
+    DOCTRINE: this door is the ONLY road to the annex. weigh(
+    word, 'geez') never sees GEEZ_MINT_SEATS; geez() does not
+    read it; halehame() does not read it — at every other door
+    Η and Ω weigh nothing, exactly as they did before 2026-12-02,
+    so the mint can never fire by accident and no frozen total
+    moves. The seats are the founder's mint (M8 in tables.py):
+    CONSTRUCTED, by descent and analogy, commissioned by the
+    founder himself under the reservation the Phase I audit
+    printed ("any future seating of Η or Ω is a mint's
+    invention, not a finding") and the Delegated Answers' tag
+    (extending the founder's mints is the founder's act). The
+    calibration identity is untouched: on text with no Greek
+    letters this door and geez() agree exactly, by construction;
+    where they part, they part by exactly the annex letters'
+    prices, and the parting prints in 'mint_letters'.
+    """
+    total = 0
+    breakdown = []
+    mint_letters = []
+    for ch in word:
+        if ch in GEEZ_MINT_SEATS:
+            v = GEEZ_MINT_SEATS[ch]
+            breakdown.append((ch, v))
+            mint_letters.append((ch, v))
+            total += v
+        elif ch in GEEZ_FIRST:
+            v = GEEZ_FIRST[ch]
+            breakdown.append((ch, v))
+            total += v
+        # else: silence, not false weight — the calibration
+        # door's own law, unchanged.
+    return {
+        'word': word,
+        'system': 'geez_mint',
+        'value': total,
+        'provenance': _GEEZ_MINT_PROVENANCE,
+        'breakdown': breakdown,
+        'mint_letters': mint_letters,
+        'founder_mint': True,
     }
 
 
@@ -1711,6 +1783,50 @@ def geez_checks():
                    'minted 2026-11-24, NOT attested)',
                    p.startswith('CONSTRUCTED') and '2026-11-24' in p
                    and 'NOT attested' in p, p))
+    # --- THE FOUNDER'S MINT (appended 2026-12-02; checks 1–11
+    #     above stand untouched as the no-collateral witness) ---
+    # 12. The annex seats, at the mint door only: Η/η at 8,
+    #     Ω/ω at 800 — the annex keyed in both cases, so no case
+    #     preparation decides anything (the ARMENIAN_LATE shape).
+    mv = (geez_mint('Η')['value'], geez_mint('η')['value'],
+          geez_mint('Ω')['value'], geez_mint('ω')['value'])
+    checks.append(('the founder\'s mint (M8): Η/η == 8, Ω/ω == 800 '
+                   'at the geez_mint() door, both cases',
+                   mv == (8, 8, 800, 800), mv))
+    # 13. The calibration identity survives the annex: on text
+    #     with no Greek letters the mint door IS the geez() door;
+    #     where they part, they part by exactly the annex price,
+    #     and the parting is exhibited in mint_letters.
+    heads = (geez_mint('ክርስቶስ')['value'], geez_mint('ሰላም')['value'],
+             geez_mint('ሰላምΩ')['value'], geez('ሰላምΩ')['value'],
+             geez_mint('ሰላምΩ')['mint_letters'])
+    checks.append(('mint door on the heads: ክርስቶስ 80, ሰላም 13 '
+                   '(== geez()); ሰላምΩ 813 against geez() 13 — the '
+                   'parting is exactly the annex letter, exhibited',
+                   heads == (80, 13, 813, 13, [('Ω', 800)]), heads))
+    # 14. The banks stand untouched: the annex letters are keys
+    #     of NO bank or first-form map, the mint still holds 227
+    #     seats, and at the raw doors the letters weigh nothing —
+    #     the mint never fires by accident.
+    raw = (weigh('Η', 'geez')['value'], weigh('Ω', 'geez')['value'],
+           geez('Ω')['value'], halehame('Η')['value'])
+    checks.append(('the annex fires nowhere else: Η/Ω in no bank '
+                   '(GEEZ still 227), weigh/geez/halehame read '
+                   'them at 0',
+                   all(g not in GEEZ and g not in HALEHAME
+                       and g not in GEEZ_FIRST
+                       and g not in HALEHAME_FIRST
+                       for g in GEEZ_MINT_SEATS)
+                   and len(GEEZ) == 227 and raw == (0, 0, 0, 0),
+                   raw))
+    # 15. The mint's fence rides with every mint weighing.
+    mp = geez_mint('')['provenance']
+    checks.append(('mint provenance carries the fence (CONSTRUCTED, '
+                   'the founder\'s mint of 2026-12-02, NOT attested, '
+                   'the 800 refusal printed)',
+                   mp.startswith('CONSTRUCTED')
+                   and "FOUNDER'S MINT OF 2026-12-02" in mp
+                   and 'NOT attested' in mp and '፰፻' in mp, mp))
     return checks
 
 

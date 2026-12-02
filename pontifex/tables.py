@@ -391,6 +391,33 @@ KANA, KANA_VOWEL, KANA_BASE = _build_kana()
 #      dict, so a dual value is not merely ruled out, it is
 #      unrepresentable in the instrument (the kana gate's
 #      form, carried over).
+#   M8 THE FOUNDER'S MINT OF 2026-12-02 (appended this date;
+#      M6 above stands as the law as first seated, unamended):
+#      the founder, on the hunt's sworn negative (THE GE'EZ
+#      CONSTRUCTION HUNT — GAP-11: the sourced construction
+#      hunted entire and NOT FOUND in the house record or the
+#      open record), commissioned the construction as his own
+#      act — "Commission the construction as my mint" — the
+#      act the Phase I audit reserved to him ("any future
+#      seating of Η or Ω is a mint's invention, not a
+#      finding") and the Delegated Answers tagged UNCHARTED
+#      ("extending the founder's mints is the founder's
+#      act"). Η seats at 8 and Ω at 800 in the Ethiopic grid,
+#      CONSTRUCTED, built from the hunt's two findings: ORIGIN
+#      (the Ethiopic numeral signs descend from the Greek
+#      Milesian set via Coptic uncials — ATTESTED as a
+#      finding) and ANALOGY (Coptic operatively prices
+#      Ⲏ = 8, Ⲱ = 800, the Epact numbers included). The seats
+#      stand in the ANNEX below (GEEZ_MINT_SEATS), NOT in this
+#      bank: the bank's 227 keys stand key for key as seated,
+#      and the annex weighs only at the engine's geez_mint()
+#      door, marked as the founder's mint wherever it prints.
+#      Two legislations print in the open: at Ω the mint
+#      legislates a hundreds seat the Ethiopic system refused
+#      for itself (its hundreds stop at ፻ = 100; 800 is
+#      written ፰፻) — the seat stands beside that fact, not
+#      over it; and the mint is PROSPECTIVE — the frozen
+#      attestation corpus is not recomputed under it.
 #
 # MECHANISM: ONE builder seats both banks from one base list,
 # so the seam between them is mechanical, not editorial: the
@@ -496,6 +523,58 @@ HALEHAME, HALEHAME_FIRST, GEEZ, GEEZ_FIRST, GEEZ_BASE = _build_geez_banks()
 # no values to fidäl letters (Phase I audit, both derivation
 # parties agreeing on the operative point). A weighing that meets
 # one skips it: silence, not false weight.
+
+# -- THE FOUNDER'S MINT ANNEX (2026-12-02): Η AND Ω IN THE GRID --------
+# ---------------------------------------------------------------------------
+# PROVENANCE — THE ANNEX, stated against its bank so the tiers are
+# never blurred. The two Greek letters Η (eta) and Ω (omega) took
+# NO seat in either bank above, by design at the seat's founding
+# (M6): the fidäl marks no vowel length, their territories fold
+# into orders 5 and 7, and "any future seating of Η or Ω is a
+# mint's invention, not a finding" (Phase I). The Gate Attestation
+# of 2026-12-02 carried the seat as GAP-11, UNRESOLVED; the
+# construction hunt commissioned the same day (THE GE'EZ
+# CONSTRUCTION HUNT — GAP-11) searched the house record and the
+# open record entire and found NO sourced construction pricing
+# Greek letters in Ethiopic service — a sworn negative, with its
+# falsifiability printed. The founder then commissioned the
+# construction as his own act: "Commission the construction as
+# my mint" (2026-12-02 09:07 EST) — the reserved act, performed
+# by the founder himself, in the open, under his Flagpole.
+#
+# THE SEATS: Η = 8, Ω = 800 — the Milesian prices, carried into
+# the Ethiopic grid by the hunt's two findings: ORIGIN (the
+# Ethiopic numeral signs descend from the Greek Milesian set via
+# Coptic uncials; the slot-8 row of every comparison table reads
+# Greek Η · Coptic Ⲏ · Ethiopic ፰) and ANALOGY (Coptic prices
+# Ⲏ = 8 and Ⲱ = 800 operatively, its Epact numbers included —
+# Satzinger; Pandey, Unicode L2/11-062). Tier: CONSTRUCTED —
+# declared here and at every print of the door; a construction
+# by descent and analogy, never attested in Ethiopic service,
+# and never to be cited as such.
+#
+# THE Ω LEGISLATION, PRINTED BESIDE THE SEAT IT REFUSED: the
+# Ethiopic system has no 800 sign — its hundreds stop at
+# ፻ = 100 and 800 is written compositionally, ፰፻ (8 × 100).
+# This annex legislates the hundreds seat the system refused
+# for itself; the refusal stands in the record entire, and the
+# seat stands beside it as the founder's act, not over it.
+#
+# MECHANISM: the ARMENIAN_LATE shape — an annex of a different
+# tier seated beside its bank, never blended into it. Keyed in
+# BOTH cases, the annex being entered letter by letter at the
+# door, so no case preparation decides anything. This dict is
+# the table of NO system in the registry: weigh(word, 'geez')
+# never sees it, and the geez() calibration door does not read
+# it. It weighs only through engine.geez_mint() — the explicit
+# mint door. At every other door Η and Ω still weigh nothing:
+# the mint must never fire by accident, and the frozen corpus
+# (which contains no Greek letter in any Ge'ez-priced word) is
+# untouched by its existence.
+GEEZ_MINT_SEATS = {
+    'Η': 8, 'η': 8,
+    'Ω': 800, 'ω': 800,
+}
 
 # -- Armenian: THE CLASSICAL TABLE (ATTESTED, complete) ----------------------
 # ---------------------------------------------------------------------------
