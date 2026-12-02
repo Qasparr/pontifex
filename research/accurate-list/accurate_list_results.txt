@@ -1,0 +1,42 @@
+============================================================================
+THE ACCURATE LIST — SIMULATION (computation of record)
+============================================================================
+corpus source: the 66-seam scan's scan_results.json, snapshotted as corpus_source_scan_results.json
+snapshot SHA-256: 33ce812432ecb64a467042d7f9bc869f2ad5248a0f701fa2e16308a55b108d1b
+entire entries consumed: 137 (corpus total 152, parted excluded 15 by the scan's own fence)
+re-strike verification through the annex road: 133/137 agree by engine; 4 verified by native numeral reading (the reader seats); disagreements: 0
+tongues (12): ['Arabic', 'Armenian', 'Coptic', 'Cyrillic', "Ge'ez", 'Georgian', 'Glagolitic', 'Greek', 'Hebrew', 'Japanese', 'Korean', 'Latin']
+
+PRICE TRANSPORT: 1320 loop instances over 220 triangles; closed 224, defected 1096
+  price loops on 777: 220 instances, closed 220
+  price loops on CIRCLE: 385 instances, closed 0
+  price loops on EULER: 112 instances, closed 0
+  price loops on HELIX: 77 instances, closed 0
+  price loops on OZ: 4 instances, closed 4
+  price loops on SHADOW: 192 instances, closed 0
+  price loops on WAVE: 330 instances, closed 0
+RANK TRANSPORT: 1485 completed loop instances (both orientations) over 220 triangles; closed 1106, defected 379; FRAME EXITS 363 (refused at the named leg, counted apart)
+REVERSE PRICE CHECK: worst-defect vectors recomputed from prices in reverse leg order at 220 triangle coordinates; the reversed vector is the component-reversed negation at 220/220 — a defect that flips cleanly under reversal is a true antisymmetric parting, and every worst defect here does
+RANK ORIENTATIONS: paired term-loops 636 (completed in both orientations; 213 completed instances stand unpaired — their other orientation exited its frame, in the exit register); both close 553; forward only 0; reverse only 0; neither 83; reverse defect exactly negates forward at 630/636 — where it does not, the loop's holonomy is not a clean antisymmetry, and those coordinates are the finding
+
+THE DIAL'S OPPOSITE TURN:
+  Α: REPRODUCES
+  Ε: REPRODUCES
+  Η: REPRODUCES
+  Ι: REPRODUCES
+  Ο: PARTS (clock agrees at [2], counter at [1])
+  Υ: REPRODUCES
+  Ω: PARTS (clock agrees at [2], counter at [1])
+  ΕΙ: PARTS (clock agrees at [1], counter at [2])
+  ΟΥ: PARTS (clock agrees at [1], counter at [2])
+  triad constants: clock {'I': 0} · counter {'I': 0}
+  wheel clock (['Α', 'Ο', 'Υ', 'Ω', 'ΟΥ'], ['Α', 'Υ']) identical at all 13 rotations: True
+  wheel counter (−5) (['Α', 'Ε', 'Η', 'Ι', 'Ο', 'Ω', 'ΕΙ'], ['Α', 'Ε', 'Η', 'Ι']) identical at all 13: True; equals clock vector: False
+  wheel counter (reversed ring, +5) (['Α', 'Ε', 'Η', 'Ι', 'Ο', 'Ω', 'ΕΙ'], ['Α', 'Ε', 'Η', 'Ι']) identical at all 13: True; equals clock vector: False
+  float line at 18: classification turn-invariant; line crossings clock 8 · counter 8 (the crossing ORDER reverses with the turn; the classification does not)
+
+THE ACCURATE LIST — FINAL TALLY: {'PARTS': 66}
+CARRIER OFFSET — abc: 0 samples; constant: NONE — drift (range None; samples by word: {})
+CARRIER OFFSET — braille: 11 samples; constant: -569 (range [-569, -569]; samples by word: {'DCCLXXVII': 11})
+FAR-SIDE SEAM CHECK: agreement sets identical from both sides at 66 branches; parting at 0 (equality is symmetric — the far-side run verifies the symmetry in code rather than assuming it)
+ITERATION: R0 tally {'PARTS': 66}; R2 concurrence — concurring 0, no carrier seat 55, residue 11; R4 movement 0 — residue STABLE
