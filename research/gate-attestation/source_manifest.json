@@ -1,0 +1,61 @@
+{
+ "manifest": "THE GATE ATTESTATION — source manifest, frozen at the sitting 2026-12-02 (Doctrine date at the instrument's head)",
+ "doctrine_date_instant_utc": "2026-12-02T13:35:58Z",
+ "sources": {
+  "gap_register": {
+   "path": "Qasparr/pontifex/research/twelve-tables/gap_register.json",
+   "bytes": 16197,
+   "sha256": "d501e36ea75f8bb0a9cbe1a59582b0539777b161b3fdf85d79b8a5798a4613d8"
+  },
+  "engine": {
+   "path": "Qasparr/pontifex/pontifex/engine.py",
+   "bytes": 145357,
+   "sha256": "1df171b6754f5b0d1623de22806ce38a47f441df014ee4694907a850032f930c"
+  },
+  "tabvla_verified_register": {
+   "path": "Qasparr/pontifex/research/777-gap-filling/777-verification-verified.csv",
+   "bytes": 148628,
+   "sha256": "da59dcfb6c6510e21ccaf24cf49199903a23733fda31d7ec7bf96b39713982b7"
+  },
+  "corpus_snapshot": {
+   "path": "Qasparr/pontifex/research/accurate-list/corpus_source_scan_results.json",
+   "bytes": 217849,
+   "sha256": "33ce812432ecb64a467042d7f9bc869f2ad5248a0f701fa2e16308a55b108d1b"
+  },
+  "seam_scan_source": {
+   "path": "Qasparr/pontifex/research/66-seam-scan/scan_results.json",
+   "bytes": 217849,
+   "sha256": "33ce812432ecb64a467042d7f9bc869f2ad5248a0f701fa2e16308a55b108d1b"
+  },
+  "accurate_list_results": {
+   "path": "Qasparr/pontifex/research/accurate-list/accurate_list_results.json",
+   "bytes": 591753,
+   "sha256": "b80d503e3ba6987bd28eea5e96b8a837f8feede3f0f19386ced2a6ac00fd0664"
+  },
+  "branch_offsets_summary": {
+   "path": "Qasparr/pontifex/research/branch-offsets/branch_offsets_summary.json",
+   "bytes": 7334,
+   "sha256": "fa740d279eb24576d89a6e485ae686607756e95e883caf48ad0e2ae1977c6452"
+  },
+  "gap_records": {
+   "path": "Qasparr/pontifex/research/gate-attestation/gap_records.jsonl",
+   "bytes": 89467,
+   "sha256": "d5d0aa2b15f82d321a2059fa69427621110edaa5518d1e22910cf6bc769ef96a"
+  },
+  "branch_attestation": {
+   "path": "Qasparr/pontifex/research/gate-attestation/branch_attestation.json",
+   "bytes": 212186,
+   "sha256": "a8b1082fc5ccc072225ee90efecd5be44bc765aa79e2551ea5a854a6559fab4d"
+  },
+  "gemini_handoff": {
+   "path": "goals/cross-gematria-777-gap-filling/files/gemini-handoff-777-66-branch-1611-bible-magvs.json",
+   "bytes": 48267,
+   "sha256": "2d6418905613cb6baf59c015aea9fc26f5f3fd4059bef19ac6b3020c2f5d7dbf"
+  },
+  "magvs_builder": {
+   "path": "Qasparr/pontifex/research/gate-attestation/build_gate_attestation_pdf.py",
+   "bytes": 13532,
+   "sha256": "f49c976982d8ad645b57f1613cc4a512387367da602dd0409976f0a7a7316d07"
+  }
+ }
+}
