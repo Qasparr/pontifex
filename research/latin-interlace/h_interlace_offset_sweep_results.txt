@@ -1,0 +1,91 @@
+========================================================================
+THE H-INTERLACE OFFSET SWEEP — FULL RUN OUTPUT
+Construction of record (2026-11-26, eleventh stroke): H is 2 Us,
+one upright one inverted, interlaced; the H is from the joint
+or union of them. Founder's Δ1 ruling (2026-11-26): "One short
+is just the offset and settoff not a failure though."
+========================================================================
+
+CALIBRATION CONTROLS
+  ΘΕΛΗΜΑ   greek          = 93    expected 93    OK
+  VAPOUR   latin_ordinal  = 93    expected 93    OK
+  ΣΦΙΓΞ    greek          = 773   expected 773   OK
+
+COORDINATES OF RECORD (re-weighed at the run)
+  latin_ordinal  H=8 I=9 J=10 U=21 L=12 V=22 T=20 X=24 M=13
+  agrippa        H=8 I=9 J=9 U=200 L=20 V=200 T=100 X=300 M=30
+
+------------------------------------------------------------------------
+BANK: latin_ordinal
+------------------------------------------------------------------------
+
+T1 DIRECT: 2U = 42 ; H = 8 ; parting 2U-H = +34 ; roots 6 vs 8
+
+T2 JOINT SWEEP: union(o) = 2U - o = 42 - o ; target H = 8
+  o = 0 (no joint — the plain sum) 0     union = 42    residual H-union = -34 
+  o = 1 (the Δ1 itself)            1     union = 41    residual H-union = -33 
+  o = H                            8     union = 34    residual H-union = -26 
+  o = I                            9     union = 33    residual H-union = -25 
+  o = J                            10    union = 32    residual H-union = -24 
+  o = L                            12    union = 30    residual H-union = -22 
+  o = T                            20    union = 22    residual H-union = -14 
+  o = U                            21    union = 21    residual H-union = -13 
+  o = V                            22    union = 20    residual H-union = -12 
+  o = 2J                           20    union = 22    residual H-union = -14 
+  o = 2L                           24    union = 18    residual H-union = -10 
+  o = 2U (full coincidence)        42    union = 0     residual H-union = +8 
+
+REQUIRED OFFSET o* = 2U - H = 34 (root 7)
+  o* as a single letter's weight in this bank: NONE
+  o* as a lawful double of a single letter:   2Q=34
+  o* as a named constant of record:           NONE
+  => o* is SEATED in latin_ordinal
+
+T3 JOINT-ALONE: H = 8 ; I = 9 (Δ -1) ; J = 10 (Δ -2)
+  U via J, of record the same day: 2J = 20 ; U = 21 ; Δ +1
+
+T4 H vs I: H = 8 ; I = 9 ; Δ = -1 (root H 8, root I 9)
+
+CONTROL + : VV = 44 ; X = 24 ; VV-X = +20 ; seated as: T, 2J (lawful double)
+CONTROL - : 2M = 26 ; o*(2M vs H) = 18 ; seated as: R, 2I
+
+------------------------------------------------------------------------
+BANK: agrippa
+------------------------------------------------------------------------
+
+T1 DIRECT: 2U = 400 ; H = 8 ; parting 2U-H = +392 ; roots 4 vs 8
+
+T2 JOINT SWEEP: union(o) = 2U - o = 400 - o ; target H = 8
+  o = 0 (no joint — the plain sum) 0     union = 400   residual H-union = -392 
+  o = 1 (the Δ1 itself)            1     union = 399   residual H-union = -391 
+  o = H                            8     union = 392   residual H-union = -384 
+  o = I                            9     union = 391   residual H-union = -383 
+  o = J                            9     union = 391   residual H-union = -383 
+  o = L                            20    union = 380   residual H-union = -372 
+  o = T                            100   union = 300   residual H-union = -292 
+  o = U                            200   union = 200   residual H-union = -192 
+  o = V                            200   union = 200   residual H-union = -192 
+  o = 2J                           18    union = 382   residual H-union = -374 
+  o = 2L                           40    union = 360   residual H-union = -352 
+  o = 2U (full coincidence)        400   union = 0     residual H-union = +8 
+
+REQUIRED OFFSET o* = 2U - H = 392 (root 5)
+  o* as a single letter's weight in this bank: NONE
+  o* as a lawful double of a single letter:   NONE
+  o* as a named constant of record:           NONE
+  => o* is UNSEATED in agrippa
+
+T3 JOINT-ALONE: H = 8 ; I = 9 (Δ -1) ; J = 9 (Δ -1)
+  U via J, of record the same day: 2J = 18 ; U = 200 ; Δ +182
+
+T4 H vs I: H = 8 ; I = 9 ; Δ = -1 (root H 8, root I 9)
+
+CONTROL + : VV = 400 ; X = 300 ; VV-X = +100 ; seated as: T, 2O (lawful double)
+CONTROL - : 2M = 60 ; o*(2M vs H) = 52 ; seated as: NONE
+
+========================================================================
+T5 CROSS-BANK CONSTANTS
+  Δ(H,I) = H-I     ordinal -1 ; agrippa -1 ; constant across banks: YES
+  Δ(U,2J) = U-2J   ordinal +1 ; agrippa +182 ; constant across banks: NO
+  o* = 2U-H        ordinal +34 ; agrippa +392 ; constant across banks: NO
+========================================================================
