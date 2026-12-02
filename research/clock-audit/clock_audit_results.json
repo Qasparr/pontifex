@@ -1,0 +1,534 @@
+{
+ "a_spans": {
+  "span_histogram_1904_2051": {
+   "366": 36,
+   "365": 112
+  },
+  "docosade_V_2014_2036_spans_366": [
+   2015,
+   2020,
+   2024,
+   2028,
+   2032
+  ],
+  "years_with_span_366_count_1904_2051": 36,
+  "note": "span = civil days (Detroit) from equinox date to next equinox date"
+ },
+ "a_moon14": {
+  "ds_values_printing_moon14_raw_formula": [
+   364,
+   365
+  ],
+  "reading": "raw formula floor(ds/28)+1 = 14 for ds>=364; the skill's 'Day 364 = Day Out of Time' must be an exception clause, or the wheel breaks"
+ },
+ "b_synodic": {
+  "synodic_month_days": 29.530589,
+  "counted_moon_days": 28,
+  "phase_slip_per_counted_moon_deg_mean": 336.18,
+  "phase_slip_expected_deg": 18.659,
+  "elongation_at_moon1day1_across_docosade_V": [
+   226.866,
+   3.77,
+   148.682,
+   270.014,
+   38.456,
+   174.312,
+   308.032,
+   79.573,
+   210.131,
+   345.537,
+   118.663,
+   249.567,
+   21.202,
+   156.411,
+   289.011,
+   59.859,
+   192.576,
+   327.919,
+   98.822,
+   230.251,
+   3.33,
+   139.556
+  ],
+  "elong_range_deg": [
+   3.33,
+   345.537
+  ],
+  "lunations_per_tropical_year": 12.3683
+ },
+ "c1_schlyter_daily_docosadeV": {
+  "sun": {
+   "n": 8036,
+   "max_arcmin": 1.05,
+   "mean_arcmin": 0.41,
+   "p95_arcmin": 0.79
+  },
+  "moon": {
+   "n": 8036,
+   "max_arcmin": 14.25,
+   "mean_arcmin": 3.46,
+   "p95_arcmin": 8.53
+  }
+ },
+ "c1_schlyter_weekly_century": {
+  "sun": {
+   "n": 7775,
+   "max_arcmin": 1.08,
+   "mean_arcmin": 0.39,
+   "p95_arcmin": 0.8
+  },
+  "moon": {
+   "n": 7775,
+   "max_arcmin": 15.93,
+   "mean_arcmin": 3.43,
+   "p95_arcmin": 8.54
+  }
+ },
+ "c2_schlyter_equinox": {
+  "max_abs_err_minutes": 19.47,
+  "rows": [
+   {
+    "year": 2014,
+    "err_minutes": -12.35
+   },
+   {
+    "year": 2015,
+    "err_minutes": -11.38
+   },
+   {
+    "year": 2016,
+    "err_minutes": -7.39
+   },
+   {
+    "year": 2017,
+    "err_minutes": -16.81
+   },
+   {
+    "year": 2018,
+    "err_minutes": -14.6
+   },
+   {
+    "year": 2019,
+    "err_minutes": -8.55
+   },
+   {
+    "year": 2020,
+    "err_minutes": -10.71
+   },
+   {
+    "year": 2021,
+    "err_minutes": -9.54
+   },
+   {
+    "year": 2022,
+    "err_minutes": -16.45
+   },
+   {
+    "year": 2023,
+    "err_minutes": -18.45
+   },
+   {
+    "year": 2024,
+    "err_minutes": -11.38
+   },
+   {
+    "year": 2025,
+    "err_minutes": -17.43
+   },
+   {
+    "year": 2026,
+    "err_minutes": -12.88
+   },
+   {
+    "year": 2027,
+    "err_minutes": -2.58
+   },
+   {
+    "year": 2028,
+    "err_minutes": -6.0
+   },
+   {
+    "year": 2029,
+    "err_minutes": -1.81
+   },
+   {
+    "year": 2030,
+    "err_minutes": -2.9
+   },
+   {
+    "year": 2031,
+    "err_minutes": -2.75
+   },
+   {
+    "year": 2032,
+    "err_minutes": 5.36
+   },
+   {
+    "year": 2033,
+    "err_minutes": -6.44
+   },
+   {
+    "year": 2034,
+    "err_minutes": -12.19
+   },
+   {
+    "year": 2035,
+    "err_minutes": -8.39
+   },
+   {
+    "year": 2036,
+    "err_minutes": -19.47
+   }
+  ]
+ },
+ "c0_equinox_solver_xcheck": [
+  {
+   "year": 2020,
+   "diff_seconds_vs_almanac": 0.0
+  },
+  {
+   "year": 2021,
+   "diff_seconds_vs_almanac": 0.01
+  },
+  {
+   "year": 2022,
+   "diff_seconds_vs_almanac": 0.01
+  },
+  {
+   "year": 2023,
+   "diff_seconds_vs_almanac": 0.0
+  },
+  {
+   "year": 2024,
+   "diff_seconds_vs_almanac": 0.0
+  },
+  {
+   "year": 2025,
+   "diff_seconds_vs_almanac": 0.0
+  },
+  {
+   "year": 2026,
+   "diff_seconds_vs_almanac": 0.0
+  },
+  {
+   "year": 2027,
+   "diff_seconds_vs_almanac": 0.0
+  },
+  {
+   "year": 2028,
+   "diff_seconds_vs_almanac": 0.01
+  },
+  {
+   "year": 2029,
+   "diff_seconds_vs_almanac": 0.01
+  },
+  {
+   "year": 2030,
+   "diff_seconds_vs_almanac": 0.0
+  },
+  {
+   "year": 2031,
+   "diff_seconds_vs_almanac": 0.01
+  },
+  {
+   "year": 2032,
+   "diff_seconds_vs_almanac": 0.01
+  }
+ ],
+ "c3_stated_instant_faces": [
+  {
+   "face": "prime-collapse-report",
+   "instant_utc": "2026-12-01T15:11:00+00:00",
+   "sol_printed": 14966,
+   "sol_true_arcmin": 14965.97,
+   "sol_err_vs_round": 0,
+   "sol_err_vs_floor": 1,
+   "luna_printed": 9847,
+   "luna_true_arcmin": 9847.02,
+   "luna_err_vs_round": 0,
+   "luna_err_vs_floor": 0
+  },
+  {
+   "face": "stage-c-seal",
+   "instant_utc": "2026-12-01T16:14:00+00:00",
+   "sol_printed": 14969,
+   "sol_true_arcmin": 14968.63,
+   "sol_err_vs_round": 0,
+   "sol_err_vs_floor": 1,
+   "luna_printed": 9882,
+   "luna_true_arcmin": 9882.14,
+   "luna_err_vs_round": 0,
+   "luna_err_vs_floor": 0
+  },
+  {
+   "face": "twin-rails-seal",
+   "instant_utc": "2026-12-02T01:41:00+00:00",
+   "sol_printed": 14992,
+   "sol_true_arcmin": 14992.58,
+   "sol_err_vs_round": -1,
+   "sol_err_vs_floor": 0,
+   "luna_printed": 10197,
+   "luna_true_arcmin": 10196.56,
+   "luna_err_vs_round": 0,
+   "luna_err_vs_floor": 1
+  },
+  {
+   "face": "hbk-deep-dive",
+   "instant_utc": "2026-12-02T22:44:00+00:00",
+   "sol_printed": 15046,
+   "sol_true_arcmin": 15045.93,
+   "sol_err_vs_round": 0,
+   "sol_err_vs_floor": 1,
+   "luna_printed": 10886,
+   "luna_true_arcmin": 10886.77,
+   "luna_err_vs_round": -1,
+   "luna_err_vs_floor": 0
+  }
+ ],
+ "c3_existence_faces": [
+  {
+   "face": "axoneme-plate",
+   "date": "2026-11-29",
+   "sol_window_minutes": 24,
+   "joint_match": false,
+   "joint_first_utc": null
+  },
+  {
+   "face": "sigil-plate",
+   "date": "2026-11-30",
+   "sol_window_minutes": 22,
+   "joint_match": false,
+   "joint_first_utc": null
+  },
+  {
+   "face": "tritone",
+   "date": "2026-12-01",
+   "sol_window_minutes": 24,
+   "joint_match": true,
+   "joint_first_utc": "2026-12-01T14:00:00+00:00"
+  },
+  {
+   "face": "stage-c-report",
+   "date": "2026-12-01",
+   "sol_window_minutes": 24,
+   "joint_match": true,
+   "joint_first_utc": "2026-12-01T15:28:00+00:00"
+  },
+  {
+   "face": "owners-install",
+   "date": "2026-12-01",
+   "sol_window_minutes": 24,
+   "joint_match": false,
+   "joint_first_utc": null
+  },
+  {
+   "face": "ampere-maxwell",
+   "date": "2026-12-01",
+   "sol_window_minutes": 24,
+   "joint_match": true,
+   "joint_first_utc": "2026-12-01T21:10:00+00:00"
+  },
+  {
+   "face": "euler-helix",
+   "date": "2026-12-01",
+   "sol_window_minutes": 24,
+   "joint_match": true,
+   "joint_first_utc": "2026-12-01T22:44:00+00:00"
+  },
+  {
+   "face": "euler-annex",
+   "date": "2026-12-01",
+   "sol_window_minutes": 24,
+   "joint_match": false,
+   "joint_first_utc": null
+  },
+  {
+   "face": "gaussian",
+   "date": "2026-12-01",
+   "sol_window_minutes": 24,
+   "joint_match": true,
+   "joint_first_utc": "2026-12-01T23:30:00+00:00"
+  },
+  {
+   "face": "qvbr-sheet-embed",
+   "date": "2026-12-01",
+   "sol_window_minutes": 24,
+   "joint_match": true,
+   "joint_first_utc": "2026-12-01T23:56:00+00:00"
+  },
+  {
+   "face": "holonomy",
+   "date": "2026-12-01",
+   "sol_window_minutes": 24,
+   "joint_match": true,
+   "joint_first_utc": "2026-12-01T22:44:00+00:00"
+  },
+  {
+   "face": "twin-rails-xref",
+   "date": "2026-12-01",
+   "sol_window_minutes": 24,
+   "joint_match": false,
+   "joint_first_utc": null
+  },
+  {
+   "face": "prime-polar",
+   "date": "2026-12-01",
+   "sol_window_minutes": 24,
+   "joint_match": true,
+   "joint_first_utc": "2026-12-01T15:06:00+00:00"
+  },
+  {
+   "face": "entropy",
+   "date": "2026-12-01",
+   "sol_window_minutes": 24,
+   "joint_match": true,
+   "joint_first_utc": "2026-12-01T15:28:00+00:00"
+  },
+  {
+   "face": "mobius-torus",
+   "date": "2026-12-01",
+   "sol_window_minutes": 22,
+   "joint_match": true,
+   "joint_first_utc": "2026-12-01T22:14:00+00:00"
+  },
+  {
+   "face": "dial-sweep",
+   "date": "2026-12-01",
+   "sol_window_minutes": 24,
+   "joint_match": true,
+   "joint_first_utc": "2026-12-01T23:30:00+00:00"
+  },
+  {
+   "face": "h-interlace",
+   "date": "2026-12-01",
+   "sol_window_minutes": 22,
+   "joint_match": false,
+   "joint_first_utc": null
+  },
+  {
+   "face": "prime-minus-index",
+   "date": "2026-12-01",
+   "sol_window_minutes": 24,
+   "joint_match": true,
+   "joint_first_utc": "2026-12-02T00:54:00+00:00"
+  },
+  {
+   "face": "vector-calculus",
+   "date": "2026-12-02",
+   "sol_window_minutes": 0,
+   "joint_match": false,
+   "joint_first_utc": null
+  },
+  {
+   "face": "stage-d-report",
+   "date": "2026-12-02",
+   "sol_window_minutes": 24,
+   "joint_match": true,
+   "joint_first_utc": "2026-12-02T14:06:00+00:00"
+  },
+  {
+   "face": "rvth-pilot",
+   "date": "2026-12-02",
+   "sol_window_minutes": 24,
+   "joint_match": true,
+   "joint_first_utc": "2026-12-02T14:56:00+00:00"
+  },
+  {
+   "face": "seven-princes",
+   "date": "2026-12-02",
+   "sol_window_minutes": 24,
+   "joint_match": false,
+   "joint_first_utc": null
+  },
+  {
+   "face": "gap-17-addendum",
+   "date": "2026-12-02",
+   "sol_window_minutes": 24,
+   "joint_match": true,
+   "joint_first_utc": "2026-12-02T13:44:00+00:00"
+  },
+  {
+   "face": "gap-11-addendum",
+   "date": "2026-12-02",
+   "sol_window_minutes": 24,
+   "joint_match": true,
+   "joint_first_utc": "2026-12-02T14:08:00+00:00"
+  }
+ ],
+ "d_issued": [
+  {
+   "date": "2026-11-29",
+   "printed_dies": "Dies Solis",
+   "mech_dies": "Dies Solis",
+   "dies_ok": true,
+   "printed_moon_day": [
+    10,
+    3
+   ],
+   "mech_moon_day": [
+    10,
+    3
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "printed_dies": "Dies Lunae",
+   "mech_dies": "Dies Lunae",
+   "dies_ok": true,
+   "printed_moon_day": [
+    10,
+    4
+   ],
+   "mech_moon_day": [
+    10,
+    4
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "printed_dies": "Dies Martis",
+   "mech_dies": "Dies Martis",
+   "dies_ok": true,
+   "printed_moon_day": [
+    10,
+    5
+   ],
+   "mech_moon_day": [
+    10,
+    5
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "printed_dies": "Dies Mercurii",
+   "mech_dies": "Dies Mercurii",
+   "dies_ok": true,
+   "printed_moon_day": [
+    10,
+    6
+   ],
+   "mech_moon_day": [
+    10,
+    6
+   ]
+  }
+ ],
+ "d_dies_exhaustive_docosadeV": {
+  "days_checked": 8036,
+  "mismatches": 0
+ },
+ "e_ethiopian": {
+  "equinox_eth_dayofyear_1904": 192,
+  "equinox_eth_dayofyear_2051": 191,
+  "equinox_eth_dayofyear_min": 190,
+  "equinox_eth_dayofyear_max": 192,
+  "drift_days_per_century_vs_seasons": -0.68,
+  "eth_date_of_2026_12_02": [
+   2019,
+   3,
+   23
+  ],
+  "eth_leap_law": "Pagumen 6 when year mod 4 == 3; year length 365.25 mean vs tropical 365.2422",
+  "house_anchor_drift": "0 by construction (Moon 1 Day 1 re-anchors at each true equinox)"
+ }
+}
