@@ -1,0 +1,2462 @@
+{
+ "laws": {
+  "I": {
+   "title": "LAW I — THE CLASS LAW (S1)",
+   "statement": "every letter-table prices its letters on the decimal class grid: value = digit x 10^class. Core concept: CLASS (rank/grade/order-class)."
+  },
+  "II": {
+   "title": "LAW II — ORDER-PRICING (S2)",
+   "statement": "a system prices by its own alphabet's ORDER. Core concept: ORDER (sequence/rank)."
+  },
+  "III": {
+   "title": "LAW III — INHERITANCE (S3)",
+   "statement": "a derived bank receives the parent's VALUES entire, changing holders/devices/extent, never a shared value. Core concept: INHERITANCE (heritage/what is received from a parent)."
+  }
+ },
+ "rows": [
+  {
+   "law": "I",
+   "tongue": "Greek",
+   "word": "βαθμός",
+   "translit": "bathmós",
+   "bank": "greek",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "βαθμός is Greek's own word for a step, a grade, a rank — the class a thing stands in by its step. Chosen over τάξις, which this corpus seats at ORDER, so the two Laws do not share one Greek word.",
+   "value": 322,
+   "breakdown": [
+    [
+     "β",
+     2
+    ],
+    [
+     "α",
+     1
+    ],
+    [
+     "θ",
+     9
+    ],
+    [
+     "μ",
+     40
+    ],
+    [
+     "ο",
+     70
+    ],
+    [
+     "ς",
+     200
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Greek",
+   "word": "ἀξίωμα",
+   "translit": "axíōma",
+   "bank": "greek",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "ALTERNATE",
+   "reasoning": "ἀξίωμα — rank, dignity, office: the second native grade-word, printed for the record; the first choice governs the agreement table.",
+   "value": 912,
+   "breakdown": [
+    [
+     "α",
+     1
+    ],
+    [
+     "ξ",
+     60
+    ],
+    [
+     "ι",
+     10
+    ],
+    [
+     "ω",
+     800
+    ],
+    [
+     "μ",
+     40
+    ],
+    [
+     "α",
+     1
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Hebrew",
+   "word": "מעלה",
+   "translit": "maʿalah",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "maʿalah — a step up, a degree (the Psalms' 'songs of degrees', shir hammaʿalot): rank as ascent, the native Hebrew grade-word.",
+   "value": 145,
+   "breakdown": [
+    [
+     "מ",
+     40
+    ],
+    [
+     "ע",
+     70
+    ],
+    [
+     "ל",
+     30
+    ],
+    [
+     "ה",
+     5
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Hebrew",
+   "word": "דרגה",
+   "translit": "dargah",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "LOAN (Aramaic, marked)",
+   "role": "ALTERNATE",
+   "reasoning": "dargah — grade, rank; an Aramaic loan in Hebrew, marked as a loan; printed for the record.",
+   "value": 212,
+   "breakdown": [
+    [
+     "ד",
+     4
+    ],
+    [
+     "ר",
+     200
+    ],
+    [
+     "ג",
+     3
+    ],
+    [
+     "ה",
+     5
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Arabic",
+   "word": "صنف",
+   "translit": "ṣinf",
+   "bank": "arabic_abjad",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "ṣinf — class, kind, category: the grammarians' and logicians' own class-word, and entire at the abjad door.",
+   "value": 220,
+   "breakdown": [
+    [
+     "ص",
+     90
+    ],
+    [
+     "ن",
+     50
+    ],
+    [
+     "ف",
+     80
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Arabic",
+   "word": "طبقة",
+   "translit": "ṭabaqa",
+   "bank": "arabic_abjad",
+   "door": null,
+   "tier": "ATTESTED (PARTED)",
+   "role": "ALTERNATE",
+   "reasoning": "ṭabaqa — layer, stratum, social class: the commoner class-word, PARTED at ة (tāʾ marbūṭa carries no abjad seat), so its printed value is the seated letters' sum and it never hunts.",
+   "value": 111,
+   "breakdown": [
+    [
+     "ط",
+     9
+    ],
+    [
+     "ب",
+     2
+    ],
+    [
+     "ق",
+     100
+    ]
+   ],
+   "silent": [
+    "ة"
+   ],
+   "entire": false,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Latin",
+   "word": "CLASSIS",
+   "translit": "classis",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "classis — the Roman division of the people into property classes; the word 'class' itself descends from it. Weighed entire on both Latin banks (ordinal governs the hunt; Agrippa rides the Trinity check). The word carries no U, so the epigraphic V-for-U rule moves nothing here.",
+   "value": 82,
+   "breakdown": [
+    [
+     "C",
+     3
+    ],
+    [
+     "L",
+     12
+    ],
+    [
+     "A",
+     1
+    ],
+    [
+     "S",
+     19
+    ],
+    [
+     "S",
+     19
+    ],
+    [
+     "I",
+     9
+    ],
+    [
+     "S",
+     19
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Ge'ez",
+   "word": null,
+   "translit": "—",
+   "bank": "geez",
+   "door": "geez",
+   "tier": "NOT-SEATED",
+   "role": "FIRST",
+   "reasoning": "NOT-SEATED — the gap named: no native Ge'ez word for class/grade could be sourced that the mint's first-form door can carry entire. The native candidate ሹመት (šumät, office/rank) is PARTED at ሹ (U+1239), which is not a key of GEEZ_FIRST and so weighs silence at the door; the entire candidate ሥልጣን (śəlṭan, 337) is an Arabic loan naming authority/dominion, not class — a concept parting, refused as a seat and printed below for the record. The cell stands empty rather than fluent.",
+   "value": null,
+   "breakdown": [],
+   "silent": [],
+   "entire": false,
+   "not_seated": true
+  },
+  {
+   "law": "I",
+   "tongue": "Ge'ez",
+   "word": "ሹመት",
+   "translit": "šumät",
+   "bank": "geez",
+   "door": "geez",
+   "tier": "ATTESTED WORD (PARTED)",
+   "role": "CANDIDATE",
+   "reasoning": "The native office/rank word; PARTED at ሹ (U+1239) — the door seats no sign for it, so the printed 14 is a partial sum (መ 4 + ት 10) and is NOT the cell's value.",
+   "value": 14,
+   "breakdown": [
+    [
+     "መ",
+     4
+    ],
+    [
+     "ት",
+     10
+    ]
+   ],
+   "silent": [
+    "ሹ"
+   ],
+   "entire": false,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Ge'ez",
+   "word": "ሥልጣን",
+   "translit": "śəlṭan",
+   "bank": "geez",
+   "door": "geez",
+   "tier": "LOAN (Arabic, marked)",
+   "role": "CANDIDATE",
+   "reasoning": "Entire at the door (337), but a loan naming authority/dominion — the rank a man holds, not the class he stands in. Refused as this cell's seat; printed so the refusal shows its work.",
+   "value": 337,
+   "breakdown": [
+    [
+     "ሥ",
+     5
+    ],
+    [
+     "ል",
+     2
+    ],
+    [
+     "ጣ",
+     300
+    ],
+    [
+     "ን",
+     30
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Armenian",
+   "word": "դաս",
+   "translit": "das",
+   "bank": "armenian",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "das — class (also a school class/lesson): the ordinary Armenian class-word, entire at the designed table.",
+   "value": 2005,
+   "breakdown": [
+    [
+     "Դ",
+     4
+    ],
+    [
+     "Ա",
+     1
+    ],
+    [
+     "Ս",
+     2000
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Armenian",
+   "word": "աստիճան",
+   "translit": "astichan",
+   "bank": "armenian",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "ALTERNATE",
+   "reasoning": "astichan — degree, grade, step: the second native grade-word, printed for the record.",
+   "value": 6522,
+   "breakdown": [
+    [
+     "Ա",
+     1
+    ],
+    [
+     "Ս",
+     2000
+    ],
+    [
+     "Տ",
+     4000
+    ],
+    [
+     "Ի",
+     20
+    ],
+    [
+     "Ճ",
+     100
+    ],
+    [
+     "Ա",
+     1
+    ],
+    [
+     "Ն",
+     400
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Coptic",
+   "word": "ⲅⲉⲛⲟⲥ",
+   "translit": "genos",
+   "bank": "coptic",
+   "door": null,
+   "tier": "LOAN (Greek, marked)",
+   "role": "FIRST",
+   "reasoning": "genos — kind, class, race: a Greek loan, as Coptic's learned vocabulary largely is, marked as a loan. The bank itself is DERIVED (Greek values received entire), so a Greek loanword in it is the inheritance law working twice — printed as such, not smoothed.",
+   "value": 328,
+   "breakdown": [
+    [
+     "ⲅ",
+     3
+    ],
+    [
+     "ⲉ",
+     5
+    ],
+    [
+     "ⲛ",
+     50
+    ],
+    [
+     "ⲟ",
+     70
+    ],
+    [
+     "ⲥ",
+     200
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Coptic",
+   "word": "ⲙⲉⲣⲟⲥ",
+   "translit": "meros",
+   "bank": "coptic",
+   "door": null,
+   "tier": "LOAN (Greek, marked)",
+   "role": "ALTERNATE",
+   "reasoning": "meros — part, division, share: the second Greek loan candidate, printed for the record.",
+   "value": 415,
+   "breakdown": [
+    [
+     "ⲙ",
+     40
+    ],
+    [
+     "ⲉ",
+     5
+    ],
+    [
+     "ⲣ",
+     100
+    ],
+    [
+     "ⲟ",
+     70
+    ],
+    [
+     "ⲥ",
+     200
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Georgian",
+   "word": "წოდება",
+   "translit": "tsodeba",
+   "bank": "georgian",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "tsodeba — rank, title, estate: the native Georgian word for the class a person holds, chosen over the loan კლასი.",
+   "value": 4082,
+   "breakdown": [
+    [
+     "წ",
+     4000
+    ],
+    [
+     "ო",
+     70
+    ],
+    [
+     "დ",
+     4
+    ],
+    [
+     "ე",
+     5
+    ],
+    [
+     "ბ",
+     2
+    ],
+    [
+     "ა",
+     1
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Georgian",
+   "word": "კლასი",
+   "translit": "klasi",
+   "bank": "georgian",
+   "door": null,
+   "tier": "LOAN (marked)",
+   "role": "ALTERNATE",
+   "reasoning": "klasi — class: the modern European loan, entire at the designed table, marked as a loan and printed for the record.",
+   "value": 261,
+   "breakdown": [
+    [
+     "კ",
+     20
+    ],
+    [
+     "ლ",
+     30
+    ],
+    [
+     "ა",
+     1
+    ],
+    [
+     "ს",
+     200
+    ],
+    [
+     "ი",
+     10
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Glagolitic",
+   "word": "ⱍⰻⱀⱏ",
+   "translit": "činŭ",
+   "bank": "glagolitic",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "činŭ — rank, order, estate in Old Church Slavonic, written in the Glagolitic dress. Its final ⱏ (ŭ) seats at 3000, inside the bank's questioned range (values >999 uncertain in the chief witness): the fence's warning rides on this value.",
+   "value": 4090,
+   "breakdown": [
+    [
+     "Ⱍ",
+     1000
+    ],
+    [
+     "Ⰻ",
+     20
+    ],
+    [
+     "Ⱀ",
+     70
+    ],
+    [
+     "Ⱏ",
+     3000
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Cyrillic",
+   "word": "ЧИН",
+   "translit": "čin",
+   "bank": "cyrillic",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "čin — rank: the Table-of-Ranks word, native Slavonic, entire at the derived bank (Ч seats at 90 only, per the bank's fence, and is priced at that seat here).",
+   "value": 148,
+   "breakdown": [
+    [
+     "Ч",
+     90
+    ],
+    [
+     "И",
+     8
+    ],
+    [
+     "Н",
+     50
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Cyrillic",
+   "word": "РАЗРЯД",
+   "translit": "razryad",
+   "bank": "cyrillic",
+   "door": null,
+   "tier": "ATTESTED (PARTED)",
+   "role": "ALTERNATE",
+   "reasoning": "razryad — category, grade, discharge: PARTED at Я, which carries no seat in the canonical bank; the printed value is the seated letters' sum.",
+   "value": 212,
+   "breakdown": [
+    [
+     "Р",
+     100
+    ],
+    [
+     "А",
+     1
+    ],
+    [
+     "З",
+     7
+    ],
+    [
+     "Р",
+     100
+    ],
+    [
+     "Д",
+     4
+    ]
+   ],
+   "silent": [
+    "Я"
+   ],
+   "entire": false,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Cyrillic",
+   "word": "КЛАСС",
+   "translit": "klass",
+   "bank": "cyrillic",
+   "door": null,
+   "tier": "LOAN (marked)",
+   "role": "ALTERNATE",
+   "reasoning": "klass — class: the European loan, entire at the bank, marked as a loan.",
+   "value": 451,
+   "breakdown": [
+    [
+     "К",
+     20
+    ],
+    [
+     "Л",
+     30
+    ],
+    [
+     "А",
+     1
+    ],
+    [
+     "С",
+     200
+    ],
+    [
+     "С",
+     200
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Japanese",
+   "word": "かいきゅう",
+   "translit": "kaikyū (階級)",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "role": "FIRST",
+   "reasoning": "kaikyū — class, rank: a Sino-Japanese compound in native use, the tongue's own word for class; the bank is the house GOJŪON MINT, read at its door (the small ゅ seats in the mint, so the weighing is entire).",
+   "value": 55,
+   "breakdown": [
+    [
+     "か",
+     6
+    ],
+    [
+     "い",
+     2
+    ],
+    [
+     "き",
+     7
+    ],
+    [
+     "ゅ",
+     37
+    ],
+    [
+     "う",
+     3
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "I",
+   "tongue": "Korean",
+   "word": "계급",
+   "translit": "gyegeup (階級)",
+   "bank": "hangul",
+   "door": "hangul",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "role": "FIRST",
+   "reasoning": "gyegeup — class: a Sino-Korean compound in native use, at the HANGUL MINT's door (unseated 0, entire).",
+   "value": 46,
+   "breakdown": [
+    [
+     "ㄱ",
+     1
+    ],
+    [
+     "ㅖ",
+     8
+    ],
+    [
+     "ㄱ",
+     1
+    ],
+    [
+     "ㅡ",
+     19
+    ],
+    [
+     "ㅂ",
+     17
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "II",
+   "tongue": "Greek",
+   "word": "τάξις",
+   "translit": "táxis",
+   "bank": "greek",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "táxis — arrangement, order, the drawing-up in ranks: Greek's own order-word, the root of 'taxonomy'.",
+   "value": 571,
+   "breakdown": [
+    [
+     "τ",
+     300
+    ],
+    [
+     "α",
+     1
+    ],
+    [
+     "ξ",
+     60
+    ],
+    [
+     "ι",
+     10
+    ],
+    [
+     "ς",
+     200
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "II",
+   "tongue": "Greek",
+   "word": "σειρά",
+   "translit": "seirá",
+   "bank": "greek",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "ALTERNATE",
+   "reasoning": "seirá — row, series, sequence: the second native order-word, printed for the record.",
+   "value": 316,
+   "breakdown": [
+    [
+     "σ",
+     200
+    ],
+    [
+     "ε",
+     5
+    ],
+    [
+     "ι",
+     10
+    ],
+    [
+     "ρ",
+     100
+    ],
+    [
+     "α",
+     1
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "II",
+   "tongue": "Hebrew",
+   "word": "סדר",
+   "translit": "sēder",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "sēder — order, arrangement: the word of the Passover Seder and of every ordered series.",
+   "value": 264,
+   "breakdown": [
+    [
+     "ס",
+     60
+    ],
+    [
+     "ד",
+     4
+    ],
+    [
+     "ר",
+     200
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "II",
+   "tongue": "Arabic",
+   "word": "ترتيب",
+   "translit": "tartīb",
+   "bank": "arabic_abjad",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "tartīb — ordering, arrangement: the verbal noun of 'to put in order', entire at the abjad door.",
+   "value": 1012,
+   "breakdown": [
+    [
+     "ت",
+     400
+    ],
+    [
+     "ر",
+     200
+    ],
+    [
+     "ت",
+     400
+    ],
+    [
+     "ي",
+     10
+    ],
+    [
+     "ب",
+     2
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "II",
+   "tongue": "Arabic",
+   "word": "نظام",
+   "translit": "niẓām",
+   "bank": "arabic_abjad",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "ALTERNATE",
+   "reasoning": "niẓām — order, system: the second native order-word, printed for the record.",
+   "value": 991,
+   "breakdown": [
+    [
+     "ن",
+     50
+    ],
+    [
+     "ظ",
+     900
+    ],
+    [
+     "ا",
+     1
+    ],
+    [
+     "م",
+     40
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "II",
+   "tongue": "Latin",
+   "word": "ORDO",
+   "translit": "ordō",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "ordō — row, order, rank, in epigraphic dress ORDO. Weighed entire on both Latin banks (ordinal governs the hunt; Agrippa rides the Trinity).",
+   "value": 52,
+   "breakdown": [
+    [
+     "O",
+     15
+    ],
+    [
+     "R",
+     18
+    ],
+    [
+     "D",
+     4
+    ],
+    [
+     "O",
+     15
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "II",
+   "tongue": "Ge'ez",
+   "word": "ሥርዓት",
+   "translit": "śərʿat",
+   "bank": "geez",
+   "door": "geez",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "role": "FIRST",
+   "reasoning": "śərʿat — order, arrangement, ordinance, rite: the classical Ge'ez order-word, entire at the mint's first-form door.",
+   "value": 91,
+   "breakdown": [
+    [
+     "ሥ",
+     5
+    ],
+    [
+     "ር",
+     6
+    ],
+    [
+     "ዓ",
+     70
+    ],
+    [
+     "ት",
+     10
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "II",
+   "tongue": "Armenian",
+   "word": "կարգ",
+   "translit": "karg",
+   "bank": "armenian",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "karg — order, arrangement, rank: Armenian's own order-word, entire at the designed table.",
+   "value": 5064,
+   "breakdown": [
+    [
+     "Կ",
+     60
+    ],
+    [
+     "Ա",
+     1
+    ],
+    [
+     "Ր",
+     5000
+    ],
+    [
+     "Գ",
+     3
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "II",
+   "tongue": "Coptic",
+   "word": "ⲧⲁⲝⲓⲥ",
+   "translit": "taksis",
+   "bank": "coptic",
+   "door": null,
+   "tier": "LOAN (Greek, marked)",
+   "role": "FIRST",
+   "reasoning": "taksis — order: τάξις in Coptic dress, a Greek loan, marked as a loan. It weighs 571, exactly its Greek parent's τάξις — the inheritance law (S3) exhibited in a single cell: the holder changed (script and word both received), the value entire. Printed as a descent identity, not an independent bridge.",
+   "value": 571,
+   "breakdown": [
+    [
+     "ⲧ",
+     300
+    ],
+    [
+     "ⲁ",
+     1
+    ],
+    [
+     "ⲝ",
+     60
+    ],
+    [
+     "ⲓ",
+     10
+    ],
+    [
+     "ⲥ",
+     200
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "II",
+   "tongue": "Georgian",
+   "word": "რიგი",
+   "translit": "rigi",
+   "bank": "georgian",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "rigi — row, turn, order: the native Georgian sequence-word, entire at the designed table.",
+   "value": 123,
+   "breakdown": [
+    [
+     "რ",
+     100
+    ],
+    [
+     "ი",
+     10
+    ],
+    [
+     "გ",
+     3
+    ],
+    [
+     "ი",
+     10
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "II",
+   "tongue": "Georgian",
+   "word": "წესრიგი",
+   "translit": "tsesrigi",
+   "bank": "georgian",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "ALTERNATE",
+   "reasoning": "tsesrigi — order, orderliness, discipline: the second native order-word, printed for the record.",
+   "value": 4328,
+   "breakdown": [
+    [
+     "წ",
+     4000
+    ],
+    [
+     "ე",
+     5
+    ],
+    [
+     "ს",
+     200
+    ],
+    [
+     "რ",
+     100
+    ],
+    [
+     "ი",
+     10
+    ],
+    [
+     "გ",
+     3
+    ],
+    [
+     "ი",
+     10
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "II",
+   "tongue": "Glagolitic",
+   "word": "ⱃⰵⰴⱏ",
+   "translit": "redŭ",
+   "bank": "glagolitic",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "redŭ — row, order, turn in Old Church Slavonic, Glagolitic dress: the order-law's own tongue prices its order-word by its alphabet's order. Its final ⱏ seats at 3000, inside the bank's questioned range (>999) — the fence's warning rides on this value.",
+   "value": 3111,
+   "breakdown": [
+    [
+     "Ⱃ",
+     100
+    ],
+    [
+     "Ⰵ",
+     6
+    ],
+    [
+     "Ⰴ",
+     5
+    ],
+    [
+     "Ⱏ",
+     3000
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "II",
+   "tongue": "Cyrillic",
+   "word": "ПОРЯДОК",
+   "translit": "poryadok",
+   "bank": "cyrillic",
+   "door": null,
+   "tier": "ATTESTED (PARTED)",
+   "role": "FIRST",
+   "reasoning": "poryadok — order: the ordinary Russian order-word, PARTED at Я — the canonical bank seats no Я, so the printed 344 is the seated letters' sum; by the annex law this cell prints in the table but never hunts bridges.",
+   "value": 344,
+   "breakdown": [
+    [
+     "П",
+     80
+    ],
+    [
+     "О",
+     70
+    ],
+    [
+     "Р",
+     100
+    ],
+    [
+     "Д",
+     4
+    ],
+    [
+     "О",
+     70
+    ],
+    [
+     "К",
+     20
+    ]
+   ],
+   "silent": [
+    "Я"
+   ],
+   "entire": false,
+   "not_seated": false
+  },
+  {
+   "law": "II",
+   "tongue": "Cyrillic",
+   "word": "СИСТЕМА",
+   "translit": "sistema",
+   "bank": "cyrillic",
+   "door": null,
+   "tier": "LOAN (Greek, marked)",
+   "role": "ALTERNATE",
+   "reasoning": "sistema — system, order: the Greek loan, entire at the bank, printed because the first choice parts; it does not govern the agreement table.",
+   "value": 754,
+   "breakdown": [
+    [
+     "С",
+     200
+    ],
+    [
+     "И",
+     8
+    ],
+    [
+     "С",
+     200
+    ],
+    [
+     "Т",
+     300
+    ],
+    [
+     "Е",
+     5
+    ],
+    [
+     "М",
+     40
+    ],
+    [
+     "А",
+     1
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "II",
+   "tongue": "Japanese",
+   "word": "じゅんじょ",
+   "translit": "junjo (順序)",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "role": "FIRST",
+   "reasoning": "junjo — order, sequence: a Sino-Japanese compound in native use, at the GOJŪON MINT's door, entire (the small ゅ and ょ seat in the mint).",
+   "value": 233,
+   "breakdown": [
+    [
+     "じ",
+     55
+    ],
+    [
+     "ゅ",
+     37
+    ],
+    [
+     "ん",
+     48
+    ],
+    [
+     "じ",
+     55
+    ],
+    [
+     "ょ",
+     38
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "II",
+   "tongue": "Japanese",
+   "word": "じゅんばん",
+   "translit": "junban (順番)",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "role": "ALTERNATE",
+   "reasoning": "junban — order, turn, number in a queue: the second sequence-word, printed for the record.",
+   "value": 252,
+   "breakdown": [
+    [
+     "じ",
+     55
+    ],
+    [
+     "ゅ",
+     37
+    ],
+    [
+     "ん",
+     48
+    ],
+    [
+     "ば",
+     64
+    ],
+    [
+     "ん",
+     48
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "II",
+   "tongue": "Korean",
+   "word": "순서",
+   "translit": "sunseo (順序)",
+   "bank": "hangul",
+   "door": "hangul",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "role": "FIRST",
+   "reasoning": "sunseo — order, sequence: a Sino-Korean compound in native use, at the HANGUL MINT's door (unseated 0, entire).",
+   "value": 43,
+   "breakdown": [
+    [
+     "ㅅ",
+     10
+    ],
+    [
+     "ㅜ",
+     14
+    ],
+    [
+     "ㄴ",
+     4
+    ],
+    [
+     "ㅅ",
+     10
+    ],
+    [
+     "ㅓ",
+     5
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "III",
+   "tongue": "Greek",
+   "word": "κληρονομία",
+   "translit": "klēronomía",
+   "bank": "greek",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "klēronomía — inheritance, the lot received from a father: Greek's own inheritance-word.",
+   "value": 399,
+   "breakdown": [
+    [
+     "κ",
+     20
+    ],
+    [
+     "λ",
+     30
+    ],
+    [
+     "η",
+     8
+    ],
+    [
+     "ρ",
+     100
+    ],
+    [
+     "ο",
+     70
+    ],
+    [
+     "ν",
+     50
+    ],
+    [
+     "ο",
+     70
+    ],
+    [
+     "μ",
+     40
+    ],
+    [
+     "ι",
+     10
+    ],
+    [
+     "α",
+     1
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "III",
+   "tongue": "Hebrew",
+   "word": "ירושה",
+   "translit": "yərushah",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "yərushah — inheritance, the possession received: the native Hebrew inheritance-word.",
+   "value": 521,
+   "breakdown": [
+    [
+     "י",
+     10
+    ],
+    [
+     "ר",
+     200
+    ],
+    [
+     "ו",
+     6
+    ],
+    [
+     "ש",
+     300
+    ],
+    [
+     "ה",
+     5
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "III",
+   "tongue": "Hebrew",
+   "word": "נחלה",
+   "translit": "naḥalah",
+   "bank": "hebrew",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "ALTERNATE",
+   "reasoning": "naḥalah — heritage, the tribal portion received: the second native inheritance-word. It weighs 93, the house's Will-seat — printed as an alternate's landing, governing nothing in the agreement table (the first choice governs).",
+   "value": 93,
+   "breakdown": [
+    [
+     "נ",
+     50
+    ],
+    [
+     "ח",
+     8
+    ],
+    [
+     "ל",
+     30
+    ],
+    [
+     "ה",
+     5
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "III",
+   "tongue": "Arabic",
+   "word": "ميراث",
+   "translit": "mīrāth",
+   "bank": "arabic_abjad",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "mīrāth — inheritance: the legal and Qur'anic word, entire at the abjad door.",
+   "value": 751,
+   "breakdown": [
+    [
+     "م",
+     40
+    ],
+    [
+     "ي",
+     10
+    ],
+    [
+     "ر",
+     200
+    ],
+    [
+     "ا",
+     1
+    ],
+    [
+     "ث",
+     500
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "III",
+   "tongue": "Arabic",
+   "word": "إرث",
+   "translit": "ʾirth",
+   "bank": "arabic_abjad",
+   "door": null,
+   "tier": "ATTESTED (PARTED)",
+   "role": "ALTERNATE",
+   "reasoning": "ʾirth — inheritance: PARTED at إ (the hamza carrier carries no abjad seat); the printed 700 is the seated letters' sum (ر 200 + ث 500).",
+   "value": 700,
+   "breakdown": [
+    [
+     "ر",
+     200
+    ],
+    [
+     "ث",
+     500
+    ]
+   ],
+   "silent": [
+    "إ"
+   ],
+   "entire": false,
+   "not_seated": false
+  },
+  {
+   "law": "III",
+   "tongue": "Latin",
+   "word": "HEREDITAS",
+   "translit": "hērēditās",
+   "bank": "latin_ordinal",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "hērēditās — inheritance, in epigraphic dress HEREDITAS (no U in the word; the V-for-U rule moves nothing). Weighed entire on both Latin banks (ordinal governs; Agrippa rides the Trinity).",
+   "value": 89,
+   "breakdown": [
+    [
+     "H",
+     8
+    ],
+    [
+     "E",
+     5
+    ],
+    [
+     "R",
+     18
+    ],
+    [
+     "E",
+     5
+    ],
+    [
+     "D",
+     4
+    ],
+    [
+     "I",
+     9
+    ],
+    [
+     "T",
+     20
+    ],
+    [
+     "A",
+     1
+    ],
+    [
+     "S",
+     19
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "III",
+   "tongue": "Ge'ez",
+   "word": "ርስት",
+   "translit": "rəst",
+   "bank": "geez",
+   "door": "geez",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "role": "FIRST",
+   "reasoning": "rəst — inheritance, patrimony: the classical Ge'ez heritage-word, entire at the mint's first-form door.",
+   "value": 23,
+   "breakdown": [
+    [
+     "ር",
+     6
+    ],
+    [
+     "ስ",
+     7
+    ],
+    [
+     "ት",
+     10
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "III",
+   "tongue": "Armenian",
+   "word": "ժառանգություն",
+   "translit": "zharangutʿyun",
+   "bank": "armenian",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "zharangutʿyun — inheritance: the full abstract noun, entire at the designed table (the digraph ու is weighed as its two letters ո+ւ, as the bank keys them — the breakdown shows both).",
+   "value": 17324,
+   "breakdown": [
+    [
+     "Ժ",
+     10
+    ],
+    [
+     "Ա",
+     1
+    ],
+    [
+     "Ռ",
+     1000
+    ],
+    [
+     "Ա",
+     1
+    ],
+    [
+     "Ն",
+     400
+    ],
+    [
+     "Գ",
+     3
+    ],
+    [
+     "Ո",
+     600
+    ],
+    [
+     "Ւ",
+     7000
+    ],
+    [
+     "Թ",
+     9
+    ],
+    [
+     "Յ",
+     300
+    ],
+    [
+     "Ո",
+     600
+    ],
+    [
+     "Ւ",
+     7000
+    ],
+    [
+     "Ն",
+     400
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "III",
+   "tongue": "Coptic",
+   "word": "ⲕⲗⲏⲣⲟⲛⲟⲙⲓⲁ",
+   "translit": "kleronomia",
+   "bank": "coptic",
+   "door": null,
+   "tier": "LOAN (Greek, marked)",
+   "role": "FIRST",
+   "reasoning": "kleronomia — inheritance: κληρονομία in Coptic dress, a Greek loan, marked as a loan. It weighs 399, exactly its Greek parent — S3 again: the derived bank AND the loaned word both receive entire; only the holder changed. Printed as a descent identity, not an independent bridge.",
+   "value": 399,
+   "breakdown": [
+    [
+     "ⲕ",
+     20
+    ],
+    [
+     "ⲗ",
+     30
+    ],
+    [
+     "ⲏ",
+     8
+    ],
+    [
+     "ⲣ",
+     100
+    ],
+    [
+     "ⲟ",
+     70
+    ],
+    [
+     "ⲛ",
+     50
+    ],
+    [
+     "ⲟ",
+     70
+    ],
+    [
+     "ⲙ",
+     40
+    ],
+    [
+     "ⲓ",
+     10
+    ],
+    [
+     "ⲁ",
+     1
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "III",
+   "tongue": "Georgian",
+   "word": "მემკვიდრეობა",
+   "translit": "memkvidreoba",
+   "bank": "georgian",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "memkvidreoba — inheritance: the native abstract noun, entire at the designed table.",
+   "value": 303,
+   "breakdown": [
+    [
+     "მ",
+     40
+    ],
+    [
+     "ე",
+     5
+    ],
+    [
+     "მ",
+     40
+    ],
+    [
+     "კ",
+     20
+    ],
+    [
+     "ვ",
+     6
+    ],
+    [
+     "ი",
+     10
+    ],
+    [
+     "დ",
+     4
+    ],
+    [
+     "რ",
+     100
+    ],
+    [
+     "ე",
+     5
+    ],
+    [
+     "ო",
+     70
+    ],
+    [
+     "ბ",
+     2
+    ],
+    [
+     "ა",
+     1
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "III",
+   "tongue": "Glagolitic",
+   "word": "ⱀⰰⱄⰾⱑⰴⰻⰵ",
+   "translit": "naslědije",
+   "bank": "glagolitic",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "naslědije — inheritance in Old Church Slavonic, Glagolitic dress. Its ѣ (ⱑ) seats at 4000, inside the bank's questioned range (>999): the fence's warning rides on this value. The variant i-spelling weighs 4342 and is printed below.",
+   "value": 4352,
+   "breakdown": [
+    [
+     "Ⱀ",
+     70
+    ],
+    [
+     "Ⰰ",
+     1
+    ],
+    [
+     "Ⱄ",
+     200
+    ],
+    [
+     "Ⰾ",
+     50
+    ],
+    [
+     "Ⱑ",
+     4000
+    ],
+    [
+     "Ⰴ",
+     5
+    ],
+    [
+     "Ⰻ",
+     20
+    ],
+    [
+     "Ⰵ",
+     6
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "III",
+   "tongue": "Glagolitic",
+   "word": "ⱀⰰⱄⰾⱑⰴⰹⰵ",
+   "translit": "naslědije (variant i)",
+   "bank": "glagolitic",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "ALTERNATE",
+   "reasoning": "The same word with the other seated i-letter (ⰹ, 10 in place of ⰻ, 20): a dress variant of one word, printed so the seat choice is auditable; the first spelling governs.",
+   "value": 4342,
+   "breakdown": [
+    [
+     "Ⱀ",
+     70
+    ],
+    [
+     "Ⰰ",
+     1
+    ],
+    [
+     "Ⱄ",
+     200
+    ],
+    [
+     "Ⰾ",
+     50
+    ],
+    [
+     "Ⱑ",
+     4000
+    ],
+    [
+     "Ⰴ",
+     5
+    ],
+    [
+     "Ⰹ",
+     10
+    ],
+    [
+     "Ⰵ",
+     6
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "III",
+   "tongue": "Cyrillic",
+   "word": "НАСЛЕДСТВО",
+   "translit": "nasledstvo",
+   "bank": "cyrillic",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "FIRST",
+   "reasoning": "nasledstvo — inheritance: the native word, entire at the derived bank.",
+   "value": 862,
+   "breakdown": [
+    [
+     "Н",
+     50
+    ],
+    [
+     "А",
+     1
+    ],
+    [
+     "С",
+     200
+    ],
+    [
+     "Л",
+     30
+    ],
+    [
+     "Е",
+     5
+    ],
+    [
+     "Д",
+     4
+    ],
+    [
+     "С",
+     200
+    ],
+    [
+     "Т",
+     300
+    ],
+    [
+     "В",
+     2
+    ],
+    [
+     "О",
+     70
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "III",
+   "tongue": "Cyrillic",
+   "word": "НАСЛЕДИЕ",
+   "translit": "nasledie",
+   "bank": "cyrillic",
+   "door": null,
+   "tier": "ATTESTED",
+   "role": "ALTERNATE",
+   "reasoning": "nasledie — heritage: the second native word. Its 303 coincides with Georgian's first-choice 303 at this Law — an alternate-level coincidence, printed here and NOT seated as a bridge (the frame runs over first choices only).",
+   "value": 303,
+   "breakdown": [
+    [
+     "Н",
+     50
+    ],
+    [
+     "А",
+     1
+    ],
+    [
+     "С",
+     200
+    ],
+    [
+     "Л",
+     30
+    ],
+    [
+     "Е",
+     5
+    ],
+    [
+     "Д",
+     4
+    ],
+    [
+     "И",
+     8
+    ],
+    [
+     "Е",
+     5
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "III",
+   "tongue": "Japanese",
+   "word": "そうぞく",
+   "translit": "sōzoku (相続)",
+   "bank": "kana",
+   "door": "kana",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "role": "FIRST",
+   "reasoning": "sōzoku — inheritance, succession: a Sino-Japanese compound in native use, at the GOJŪON MINT's door, entire.",
+   "value": 84,
+   "breakdown": [
+    [
+     "そ",
+     15
+    ],
+    [
+     "う",
+     3
+    ],
+    [
+     "ぞ",
+     58
+    ],
+    [
+     "く",
+     8
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  },
+  {
+   "law": "III",
+   "tongue": "Korean",
+   "word": "상속",
+   "translit": "sangsok (相續)",
+   "bank": "hangul",
+   "door": "hangul",
+   "tier": "ATTESTED WORD / MINT BANK",
+   "role": "FIRST",
+   "reasoning": "sangsok — inheritance: a Sino-Korean compound in native use, at the HANGUL MINT's door (unseated 0, entire).",
+   "value": 52,
+   "breakdown": [
+    [
+     "ㅅ",
+     10
+    ],
+    [
+     "ㅏ",
+     1
+    ],
+    [
+     "ㅇ",
+     21
+    ],
+    [
+     "ㅅ",
+     10
+    ],
+    [
+     "ㅗ",
+     9
+    ],
+    [
+     "ㄱ",
+     1
+    ]
+   ],
+   "silent": [],
+   "entire": true,
+   "not_seated": false
+  }
+ ],
+ "trinity": [
+  {
+   "form": "CLASSIS",
+   "face": "Latin",
+   "latin_ordinal": 82,
+   "agrippa": 303
+  },
+  {
+   "form": "ORDO",
+   "face": "Latin",
+   "latin_ordinal": 52,
+   "agrippa": 184
+  },
+  {
+   "form": "HEREDITAS",
+   "face": "Latin",
+   "latin_ordinal": 89,
+   "agrippa": 302
+  },
+  {
+   "form": "CLASS",
+   "face": "English (Law I)",
+   "latin_ordinal": 54,
+   "agrippa": 204
+  },
+  {
+   "form": "ORDER",
+   "face": "English (Law II)",
+   "latin_ordinal": 60,
+   "agrippa": 219
+  },
+  {
+   "form": "INHERITANCE",
+   "face": "English (Law III)",
+   "latin_ordinal": 106,
+   "agrippa": 300
+  }
+ ],
+ "cube": {
+  "seats": {
+   "77": {
+    "base": 77,
+    "square": 5929,
+    "cube": 456533,
+    "factorization": {
+     "7": 3,
+     "11": 3
+    },
+    "threefold": 1369599
+   },
+   "93": {
+    "base": 93,
+    "square": 8649,
+    "cube": 804357,
+    "factorization": {
+     "3": 3,
+     "31": 3
+    },
+    "threefold": 2413071
+   }
+  },
+  "declared_equation": {
+   "inscription": "31^3 = 93",
+   "by_multiplication": 29791,
+   "by_threefold_sum": 93
+  },
+  "first_choice_hits": [],
+  "any_row_hits": [
+   {
+    "law": "III",
+    "tongue": "Hebrew",
+    "word": "נחלה",
+    "role": "ALTERNATE",
+    "value": 93
+   }
+  ],
+  "value_29791_present": false
+ },
+ "analysis": {
+  "I": {
+   "frame_count": 11,
+   "cross_pairs": 55,
+   "span": [
+    46,
+    4090
+   ],
+   "slots": 4045,
+   "base_rate_expectation": 0.013597033374536464,
+   "bridges": [],
+   "partings": [
+    {
+     "value": 46,
+     "tongue": "Korean"
+    },
+    {
+     "value": 55,
+     "tongue": "Japanese"
+    },
+    {
+     "value": 82,
+     "tongue": "Latin"
+    },
+    {
+     "value": 145,
+     "tongue": "Hebrew"
+    },
+    {
+     "value": 148,
+     "tongue": "Cyrillic"
+    },
+    {
+     "value": 220,
+     "tongue": "Arabic"
+    },
+    {
+     "value": 322,
+     "tongue": "Greek"
+    },
+    {
+     "value": 328,
+     "tongue": "Coptic"
+    },
+    {
+     "value": 2005,
+     "tongue": "Armenian"
+    },
+    {
+     "value": 4082,
+     "tongue": "Georgian"
+    },
+    {
+     "value": 4090,
+     "tongue": "Glagolitic"
+    }
+   ],
+   "parted_first_choices": [],
+   "not_seated": [
+    "Ge'ez"
+   ]
+  },
+  "II": {
+   "frame_count": 11,
+   "cross_pairs": 55,
+   "span": [
+    43,
+    5064
+   ],
+   "slots": 5022,
+   "base_rate_expectation": 0.010951812027080845,
+   "bridges": [
+    {
+     "value": 571,
+     "tongues": [
+      {
+       "tongue": "Greek",
+       "word": "τάξις",
+       "tier": "ATTESTED"
+      },
+      {
+       "tongue": "Coptic",
+       "word": "ⲧⲁⲝⲓⲥ",
+       "tier": "LOAN (Greek, marked)"
+      }
+     ]
+    }
+   ],
+   "partings": [
+    {
+     "value": 43,
+     "tongue": "Korean"
+    },
+    {
+     "value": 52,
+     "tongue": "Latin"
+    },
+    {
+     "value": 91,
+     "tongue": "Ge'ez"
+    },
+    {
+     "value": 123,
+     "tongue": "Georgian"
+    },
+    {
+     "value": 233,
+     "tongue": "Japanese"
+    },
+    {
+     "value": 264,
+     "tongue": "Hebrew"
+    },
+    {
+     "value": 1012,
+     "tongue": "Arabic"
+    },
+    {
+     "value": 3111,
+     "tongue": "Glagolitic"
+    },
+    {
+     "value": 5064,
+     "tongue": "Armenian"
+    }
+   ],
+   "parted_first_choices": [
+    {
+     "tongue": "Cyrillic",
+     "word": "ПОРЯДОК",
+     "value": 344,
+     "silent": [
+      "Я"
+     ]
+    }
+   ],
+   "not_seated": []
+  },
+  "III": {
+   "frame_count": 12,
+   "cross_pairs": 66,
+   "span": [
+    23,
+    17324
+   ],
+   "slots": 17302,
+   "base_rate_expectation": 0.0038145879089122644,
+   "bridges": [
+    {
+     "value": 399,
+     "tongues": [
+      {
+       "tongue": "Greek",
+       "word": "κληρονομία",
+       "tier": "ATTESTED"
+      },
+      {
+       "tongue": "Coptic",
+       "word": "ⲕⲗⲏⲣⲟⲛⲟⲙⲓⲁ",
+       "tier": "LOAN (Greek, marked)"
+      }
+     ]
+    }
+   ],
+   "partings": [
+    {
+     "value": 23,
+     "tongue": "Ge'ez"
+    },
+    {
+     "value": 52,
+     "tongue": "Korean"
+    },
+    {
+     "value": 84,
+     "tongue": "Japanese"
+    },
+    {
+     "value": 89,
+     "tongue": "Latin"
+    },
+    {
+     "value": 303,
+     "tongue": "Georgian"
+    },
+    {
+     "value": 521,
+     "tongue": "Hebrew"
+    },
+    {
+     "value": 751,
+     "tongue": "Arabic"
+    },
+    {
+     "value": 862,
+     "tongue": "Cyrillic"
+    },
+    {
+     "value": 4352,
+     "tongue": "Glagolitic"
+    },
+    {
+     "value": 17324,
+     "tongue": "Armenian"
+    }
+   ],
+   "parted_first_choices": [],
+   "not_seated": []
+  }
+ },
+ "law_number_tests": {
+  "I": {
+   "essay_numbers": [
+    10,
+    100,
+    1000,
+    10000
+   ],
+   "source": "S1: the decimal class grid's own seats",
+   "hits": []
+  },
+  "II": {
+   "essay_numbers": [
+    33,
+    34,
+    29005
+   ],
+   "source": "S2/§II: Glagolitic extent — 34 letters, 33 values, table sum 29,005",
+   "hits": []
+  },
+  "III": {
+   "essay_numbers": [
+    27
+   ],
+   "source": "S3: both derived banks agree on 27/27 shared seats",
+   "hits": []
+  }
+ }
+}
