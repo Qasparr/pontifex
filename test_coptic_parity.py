@@ -49,6 +49,20 @@
 #   coordinates — it is NOT corroboration: the Coptic values are
 #   the Greek values received, single-sourced by descent, and no
 #   bridge is claimed on the agreement.
+#
+# AMENDMENT (appended 2026-12-02, the founder's ruling of the
+#   same day: "Amend it — Coptic thousands weigh 1000", given
+#   with "Do both in Synergy not Argument"; GAP-17): the
+#   engine's coptic() door now prices the thousands devices —
+#   U+033F (the double overline) and U+0375 (the numeral sign) —
+#   at x1000 on the letter each rides on; the plain overline
+#   (U+0305) remains an unpriced marker. The checks below were
+#   extended to prove the amendment AND to prove every other
+#   exhibit stands exactly as it stood — the bank, the descent,
+#   the raw weigh() door, and the audit battery are unchanged.
+#   The former door check (ⲁ̿ and ⲁ͵ at face 1, "prices NONE")
+#   stands in the Gate Attestation of 2026-12-02 as the record
+#   of the frozen law — marked, not vanished.
 # ============================================================================
 
 import csv
@@ -217,13 +231,29 @@ check('case at the seat: ⲀⲂⲄ == ⲁⲃⲅ == 6 (the seam casefolds '
 d = coptic('ⲧ' + '\u0305' + 'ⲝ' + '\u0305' + 'ⲉ' + '\u0305')
 t1 = coptic('ⲁ' + '\u033f')
 t2 = coptic('ⲁ' + '\u0375')
-check('the manuscript door: coptic() counts the marks (3 '
-      'overlines; 1 double overline; 1 numeral sign) and prices '
-      'NONE — overlined ⲧⲝⲉ weighs 365 at face, ⲁ̿ and ⲁ͵ weigh 1',
+check('the manuscript door, as amended (founder\'s ruling, '
+      '2026-12-02): coptic() counts the marks (3 overlines; 1 '
+      'double overline; 1 numeral sign), the plain overline '
+      'unpriced and the thousands devices priced at x1000 — '
+      'overlined ⲧⲝⲉ weighs 365 at face, ⲁ̿ and ⲁ͵ weigh 1000 '
+      '(as first seated they weighed 1 at face, the devices '
+      'counted and priced none — the law as first seated)',
       d['value'] == 365 and d['overline_marks'] == 3
-      and t1['value'] == 1 and t1['double_overline_marks'] == 1
-      and t2['value'] == 1 and t2['numeral_sign_marks'] == 1,
+      and t1['value'] == 1000 and t1['double_overline_marks'] == 1
+      and t2['value'] == 1000 and t2['numeral_sign_marks'] == 1,
       (d['value'], d['overline_marks'], t1['value'], t2['value']))
+entire = coptic('ⲁ' + '\u0375' + 'ⲱ' + '\u0305' + 'ⲡ' + '\u0305'
+                + 'ⲏ' + '\u0305')
+check('the witnesses’ entire example at the door, as amended: '
+      'ⲁ͵ⲱ̅ⲡ̅ⲏ̅ == 1888 (Wikipedia’s 1,888 entire at the door '
+      'under the amended law — the letter part 888 + the device '
+      'priced at x1000 on ⲁ; 889 under the frozen law, the '
+      'letter part 888 + ⲁ at face 1 with the device unpriced), '
+      'numeral_sign_marks == 1, overline_marks == 3',
+      entire['value'] == 1888 and entire['numeral_sign_marks'] == 1
+      and entire['overline_marks'] == 3,
+      (entire['value'], entire['numeral_sign_marks'],
+       entire['overline_marks']))
 
 # --- The fences ---------------------------------------------------------------------
 p = SYSTEMS['coptic']['provenance']

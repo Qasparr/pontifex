@@ -375,9 +375,16 @@ SYSTEMS = {
                                     '§VIII D1). Thousands are '
                                     'written by marks (the ͵ sign; '
                                     'the double overline), never by '
-                                    'letter values; the coptic() '
-                                    'door counts the marks and '
-                                    'prices none'},
+                                    'letter values; as first seated '
+                                    'the coptic() door counted the '
+                                    'marks and priced none — amended '
+                                    'by the founder\'s ruling of '
+                                    '2026-12-02 the door now prices '
+                                    'the thousands devices at x1000 '
+                                    '(GAP-17, filled by amendment; '
+                                    'the refusal stands in the '
+                                    'record as the law as first '
+                                    'seated)'},
     # DOCTRINE: the ARAMAIC bank is the map's last seat — the
     # abjad bank entire in Aramaic's own scripts, audited
     # 2026-11-24 as an IDENTITY to be sourced, not assumed: the
@@ -1018,48 +1025,99 @@ def coptic(word):
     """Weigh a Coptic word in the inherited Milesian table, manuscript dress.
 
     MECHANISM: the bank's reading door for text as manuscripts
-    write it. It strips the two combining overlines — U+0305, the
-    continuous line that marks numeral use, and U+033F, the double
-    overline — COUNTS each kind, counts the numeral signs (U+0375)
-    standing in the text, and weighs the bare letters in the
-    inherited table (case folded at weigh()'s seam). The result is
-    weigh()'s result on the bare word, with 'word' restored to the
-    input as given and the three counts carried as
-    'overline_marks', 'double_overline_marks', and
-    'numeral_sign_marks', so every mark's presence is auditable,
-    never silent.
+    write it, on the armenian() door's shape. It walks the word
+    grouping each character with the marks that FOLLOW it. The
+    marks are U+0305 (the overline — counted in 'overline_marks',
+    priced NEVER), U+033F (counted in 'double_overline_marks'),
+    and U+0375 (counted in 'numeral_sign_marks'). Each U+033F or
+    U+0375 riding on a letter multiplies that letter's price:
+    priced = face x 1000^(devices on that letter). A mark with
+    no letter before it is counted and prices nothing; a device
+    on an unseated letter prices nothing (no face to multiply).
+    Letters are folded per letter by casefold and looked up in
+    COPTIC; unseated letters contribute nothing and no breakdown
+    entry. Any other character (e.g. the jinkim U+0300) begins
+    its own group, seats nothing, and is neither stripped nor
+    counted. The result is built directly: word (as given),
+    system 'coptic', value, provenance, breakdown [(folded
+    letter, priced contribution)] summing to value, plus
+    'overline_marks', 'double_overline_marks',
+    'numeral_sign_marks', and 'thousands_factor' (1000), so
+    every mark's presence is auditable, never silent.
 
-    DOCTRINE: no mark is priced at this door, and the refusal is
-    the sources' own shape, not a disputed factor. In every
-    witness read, the plain overline is a MARKER — "sometimes
-    numerical use is distinguished from text with a continuous
-    overline above the letters" (Wikipedia) — never a multiplier:
-    descent kept the Greek mark a mark. (The Armenian line, by
-    contrast, is a multiplier in its sources, its factor settled
-    by the founder's ruling at x10,000; no Coptic source gives
-    its line a factor at all.) The double overline and the ͵ sign
-    are the record's thousands DEVICES (the Unicode Standard
-    §7.3, as Wikipedia reports it: ⲁ̿ and ⲁ͵ each write 1,000) —
-    devices of notation, not letter values, and Satzinger prints
-    yet a third (a stauros sign at 1000). This door reports the
-    devices it sees and prices none of them: a thousands reading
-    law is an open coordinate for the founder's pen (Phase I
-    audit §VII Q1), and weigh(word, 'coptic') is the raw bank
-    door, which passes all three marks in silence. The jinkim
-    (U+0300, the Bohairic syllable mark) is not a numeral mark
-    and is neither stripped nor counted — it passes as it passes
-    at the raw door, in silence.
+    DOCTRINE: in every witness read, the plain overline is a
+    MARKER — "sometimes numerical use is distinguished from text
+    with a continuous overline above the letters" (Wikipedia) —
+    never a multiplier: descent kept the Greek mark a mark. (The
+    Armenian line, by contrast, is a multiplier in its sources,
+    its factor settled by the founder's ruling at x10,000; no
+    Coptic source gives its plain line a factor at all.) The
+    double overline and the ͵ sign are the record's thousands
+    DEVICES (the Unicode Standard §7.3, as Wikipedia reports it:
+    ⲁ̿ and ⲁ͵ each write 1,000) — devices of notation, not letter
+    values, and Satzinger prints yet a third (a stauros sign at
+    1000). The jinkim (U+0300, the Bohairic syllable mark) is not
+    a numeral mark and is neither stripped nor counted — it
+    passes as it passes at the raw door, in silence.
+
+    DOCTRINE — THE THOUSANDS DEVICES, RESOLVED BY THE FOUNDER'S
+    AMENDMENT (2026-12-02): as first seated this door priced
+    none of the devices, the refusal standing as the seat's
+    doctrine with the reading law left open for the founder's
+    pen (Phase I audit §VII Q1). The Gate Attestation of
+    2026-12-02 priced the candidate both ways (1 against 1000,
+    Δ999 at exactly U+033F and U+0375) and refused the fill —
+    PARTED from the frozen battery — naming the founder's pen
+    amending the battery as a closing road, on the R2 precedent.
+    His ruling of 2026-12-02 (selecting "Amend it — Coptic
+    thousands weigh 1000", with "Do both in Synergy not
+    Argument") is that amendment: the devices now price at
+    x1000 at this door. The former refusal stands in the Phase I
+    audit and the Gate Attestation as the law as first seated —
+    marked, not vanished. The difference from R2 is stated
+    honestly: no internal uniqueness proof was needed or offered
+    here — the ruling itself is the seat; the witnesses beneath
+    it (Unicode §7.3 as W1 reports it; the Cyrillic door's priced
+    ҂) stand printed in the addendum to the attestation.
+    weigh(word, 'coptic') is untouched: the raw bank door still
+    passes all marks in silence.
     """
     overlines = word.count('\u0305')       # the numeral-use marker
     doubles = word.count('\u033f')         # the thousands device
     signs = word.count('\u0375')           # the other thousands device
-    bare = word.replace('\u0305', '').replace('\u033f', '')
-    result = weigh(bare, 'coptic')
-    result['word'] = word
-    result['overline_marks'] = overlines
-    result['double_overline_marks'] = doubles
-    result['numeral_sign_marks'] = signs
-    return result
+    # MECHANISM: first pass — group each character with the marks
+    # that ride on it. A mark with no letter before it is counted
+    # in the totals above and prices nothing. The plain overline
+    # is grouped with its letter and priced never; only the two
+    # thousands devices are tallied per letter, as 'devices'.
+    letters = []
+    for ch in word:
+        if ch in ('\u0305', '\u033f', '\u0375'):
+            if letters and ch != '\u0305':
+                letters[-1][1] += 1
+            continue
+        letters.append([ch, 0])
+    total = 0
+    breakdown = []
+    for ch, devices in letters:
+        folded = ch.casefold()
+        if folded not in COPTIC:
+            continue  # silence, not false weight — no face to multiply
+        face = COPTIC[folded]
+        priced = face * (1000 ** devices) if devices else face
+        breakdown.append((folded, priced))
+        total += priced
+    return {
+        'word': word,
+        'system': 'coptic',
+        'value': total,
+        'provenance': SYSTEMS['coptic']['provenance'],
+        'breakdown': breakdown,
+        'overline_marks': overlines,
+        'double_overline_marks': doubles,
+        'numeral_sign_marks': signs,
+        'thousands_factor': 1000,
+    }
 
 
 def aramaic(word):
@@ -2278,9 +2336,11 @@ def coptic_checks():
     recomputed from position, the witnesses' worked examples, the
     descent exhibited against the living Greek bank, the boundary
     at the unseated Demotic letters (with fai's seat as the
-    anti-boundary), and the manuscript door's refusal to price a
-    mark. Sign-for-sign parity against the audit's frozen
-    transcription (research/twelve-tongues/coptic-table.csv) is a
+    anti-boundary), and the manuscript door's marks: the plain
+    overline unpriced, the thousands devices priced under the
+    founder's amendment of 2026-12-02. Sign-for-sign parity
+    against the audit's frozen transcription
+    (research/twelve-tongues/coptic-table.csv) is a
     relation between two seats and lives in test_coptic_parity.py
     at the repository root; this battery holds the seat to the
     doctrine itself. Kept beside armenian_checks() rather than
@@ -2328,7 +2388,9 @@ def coptic_checks():
                    (r['value'], r['breakdown'])))
     # 4. The letter part of Wikipedia's thousands example:
     #    ⲱⲡⲏ = 888 of ⲁ͵ⲱ̅ⲡ̅ⲏ̅ = 1,888 — the device reported at
-    #    the door (check 9), never priced into the letters.
+    #    the door (check 9); the letter part is still 888 at
+    #    weigh(), and the door now prices the device entire
+    #    (check 9 as amended).
     checks.append(('ⲱⲡⲏ == 888 (the letter part of the 1,888 '
                    'example)', weigh('ⲱⲡⲏ', 'coptic')['value'] == 888,
                    weigh('ⲱⲡⲏ', 'coptic')['value']))
@@ -2373,33 +2435,53 @@ def coptic_checks():
                    and weigh('ϥ', 'coptic')['value'] == 90,
                    (weigh('ϣϩϯ', 'coptic')['value'],
                     weigh('ϥ', 'coptic')['value'])))
-    # 9. The manuscript door: marks counted, NONE priced — an
-    #    overlined ⲧⲝⲉ weighs its face 365 under three marks;
-    #    the thousands devices are reported, and ⲁ̿ and ⲁ͵ each
-    #    still weigh the letter's face 1, where a priced device
-    #    would read 1000.
+    # 9. The manuscript door, AS AMENDED by the founder's ruling
+    #    of 2026-12-02 ("Amend it — Coptic thousands weigh 1000";
+    #    "Do both in Synergy not Argument"): the plain overline
+    #    remains unpriced — an overlined ⲧⲝⲉ still weighs its
+    #    face 365 under three marks — and the thousands devices
+    #    now price at x1000: ⲁ̿ == 1000 and ⲁ͵ == 1000, and the
+    #    witnesses' entire example weighs 1888 at the door. The
+    #    former text of this check — "counts the marks and
+    #    prices none", ⲁ̿ and ⲁ͵ at face 1 — is the law as first
+    #    seated, standing in the Gate Attestation; marked, not
+    #    vanished.
     d = coptic('ⲧ' + '\u0305' + 'ⲝ' + '\u0305' + 'ⲉ' + '\u0305')
     t1 = coptic('ⲁ' + '\u033f')
     t2 = coptic('ⲁ' + '\u0375')
-    checks.append(('coptic() counts the marks and prices none: '
-                   'overlined ⲧⲝⲉ == 365 at face, 3 marks; ⲁ̿ and '
-                   'ⲁ͵ == 1 at face, devices counted',
+    entire = coptic('ⲁ' + '\u0375' + 'ⲱ' + '\u0305' + 'ⲡ'
+                    + '\u0305' + 'ⲏ' + '\u0305')
+    checks.append(('coptic() counts the marks, the plain '
+                   'overline unpriced, the thousands devices '
+                   'priced at x1000 (founder\'s amendment, '
+                   '2026-12-02): overlined ⲧⲝⲉ == 365 at face, '
+                   '3 marks; ⲁ̿ and ⲁ͵ == 1000, devices counted; '
+                   'the entire 1,888 example == 1888',
                    d['value'] == 365 and d['overline_marks'] == 3
-                   and t1['value'] == 1
+                   and t1['value'] == 1000
                    and t1['double_overline_marks'] == 1
-                   and t2['value'] == 1
-                   and t2['numeral_sign_marks'] == 1,
+                   and t2['value'] == 1000
+                   and t2['numeral_sign_marks'] == 1
+                   and entire['value'] == 1888,
                    (d['value'], d['overline_marks'], t1['value'],
-                    t2['value'])))
+                    t2['value'], entire['value'])))
     # 10. The fence: derived, the descent and its partings named,
-    #     the boundary and the unpriced marks on its face.
+    #     the boundary and the marks on its face — as first
+    #     seated priced none; as amended (2026-12-02) the
+    #     thousands devices priced at x1000, the refusal standing
+    #     in the provenance as the law as first seated.
     p = SYSTEMS['coptic']['provenance']
     checks.append(('coptic provenance carries the fence '
                    '(DERIVED, 27 seats, fai\'s lineage parting, '
-                   'NO value boundary, marks unpriced)',
+                   'NO value boundary, ATTESTED named, marks as '
+                   'first seated priced none, devices now priced '
+                   'at x1000 by the founder\'s amendment)',
                    p.startswith('DERIVED') and '27' in p
                    and 'fai' in p and 'NO value' in p
-                   and 'prices none' in p, p))
+                   and 'ATTESTED' in p
+                   and 'priced none' in p
+                   and 'prices the thousands devices at x1000' in p,
+                   p))
     return checks
 
 

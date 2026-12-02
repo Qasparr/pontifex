@@ -669,6 +669,16 @@ ARMENIAN = {
 # (U+0305) is in every source a MARKER of numeral use, never a
 # multiplier — descent kept the Greek mark a mark, where the
 # Armenian road found its line grown into a factor.
+#
+# AMENDMENT (2026-12-02, the founder's ruling): his words —
+# "Amend it — Coptic thousands weigh 1000", given with "Do both
+# in Synergy not Argument". The engine's coptic() door now
+# prices the two devices at x1000: each U+033F and each U+0375
+# riding on a letter multiplies that letter's price by 1000.
+# The bank above is untouched — bare letters price exactly as
+# they priced — and the plain overline (U+0305) remains a
+# marker, priced never. The paragraph above stands as the law
+# as first seated — marked, not vanished.
 COPTIC = {
     'ⲁ': 1, 'ⲃ': 2, 'ⲅ': 3, 'ⲇ': 4, 'ⲉ': 5, 'ⲋ': 6, 'ⲍ': 7,
     'ⲏ': 8, 'ⲑ': 9, 'ⲓ': 10, 'ⲕ': 20, 'ⲗ': 30, 'ⲙ': 40, 'ⲛ': 50,
