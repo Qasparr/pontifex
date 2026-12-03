@@ -60,6 +60,7 @@ from .tables import (
     KANA, KANA_VOWEL, KANA_BASE,
     HALEHAME, HALEHAME_FIRST, GEEZ, GEEZ_FIRST, GEEZ_BASE,
     GEEZ_MINT_SEATS,
+    UNIVERSAL_MINT_SEATS, UNIVERSAL_MINT_UNSEATED, UNIVERSAL_MINT_CONCEPTS,
     ARMENIAN,
     COPTIC, ARMENIAN_LATE,
     GEORGIAN,
@@ -912,6 +913,171 @@ def geez_mint(word):
         'mint_letters': mint_letters,
         'founder_mint': True,
     }
+
+
+# DOCTRINE: the fences of the Universal List door, carried in the
+# result of every answer it gives — the state and the tier are
+# declared on the face of the answer, never only in the instrument.
+_UNIVERSAL_MINT_PROVENANCE = {
+    'AGREEMENT-ATTESTED': (
+        'AGREEMENT-ATTESTED — THE UNIVERSAL LIST (2026-12-02): the '
+        'tongue\'s own bank prices this word at the shared value; '
+        'no mint was needed and none was struck — founder_mint '
+        'False, the agreement is the bank\'s own'),
+    'MINTED': (
+        'CONSTRUCTED — THE FOUNDER\'S MINT OF THE UNIVERSAL LIST '
+        '(2026-12-02): this word is seated at the shared value by '
+        'the founder\'s mint under the Universal List instrument; '
+        'its native price stands unaltered at its own bank, where '
+        'every ordinary door still returns it — this seat weighs '
+        'ONLY at the universal_mint() door'),
+    'NOT-SEATED': (
+        'NOT-SEATED — THE UNIVERSAL LIST (2026-12-02): the '
+        'grounding records no seat for this tongue at this '
+        'concept; the door invents no price'),
+    'PARTED-FROM-THE-LAW': (
+        'PARTED-FROM-THE-LAW — THE UNIVERSAL LIST (2026-12-02): '
+        'this tongue\'s word stands at its native price against '
+        'the shared value, and no mint was struck over the '
+        'parting; the door prints the parting and returns no '
+        'shared price'),
+    'NOT-RECORDED': (
+        'NOT-RECORDED — THE UNIVERSAL LIST (2026-12-02): this '
+        '(concept, tongue) pair stands in neither register of the '
+        'annex; the door invents no price'),
+}
+
+
+def universal_mint(concept, tongue):
+    """Answer one cell of the Universal List at the founder's-mint door.
+
+    MECHANISM: a cell door, not a word weigher — the annex is keyed
+    (concept, tongue), and this door looks the pair up in the two
+    registers the generator seated in tables.py. A seated cell
+    (UNIVERSAL_MINT_SEATS) returns the shared value: for
+    AGREEMENT-ATTESTED that value is the tongue bank's own price of
+    the word (the generator refuses to seat an agreement whose
+    native price differs); for MINTED it is the founder's seat,
+    with the word's native price carried beside it in
+    'native_price'. An unseated cell (UNIVERSAL_MINT_UNSEATED —
+    NOT-SEATED or PARTED-FROM-THE-LAW) returns value None with the
+    state printed: the door answers for the gap honestly and never
+    invents a price, and it never raises. A pair in neither
+    register returns state NOT-RECORDED, value None. The result
+    carries the geez_mint() shape (word / system / value /
+    breakdown / provenance) plus the cell made auditable: 'state',
+    'native_price', 'shared_value', 'founder_mint' (True exactly
+    when the state is MINTED), and 'concept' / 'tongue'. The
+    breakdown of a seated cell is the single entry (word, shared
+    value), so its entries sum to the value.
+
+    DOCTRINE: this door is the ONLY road to the annex, on the
+    geez_mint() precedent. weigh(word, bank) never sees
+    UNIVERSAL_MINT_SEATS; no bank was altered by the annex's
+    seating; a minted word weighs its native price at every
+    ordinary door, exactly as it did before the annex existed, so
+    the mint can never fire by accident and no frozen total moves.
+    The minted seats are the founder's mint: CONSTRUCTED, declared
+    in the provenance of every minted answer.
+    """
+    key = (concept, tongue)
+    concept_row = UNIVERSAL_MINT_CONCEPTS.get(concept) or {}
+    shared = concept_row.get('shared_value')
+    seat = UNIVERSAL_MINT_SEATS.get(key)
+    if seat is not None:
+        state = seat['state']
+        return {
+            'word': seat['word'],
+            'system': 'universal_mint',
+            'value': seat['shared_value'],
+            'provenance': _UNIVERSAL_MINT_PROVENANCE[state],
+            'breakdown': [(seat['word'], seat['shared_value'])],
+            'concept': concept,
+            'tongue': tongue,
+            'state': state,
+            'native_price': seat['native_price'],
+            'shared_value': seat['shared_value'],
+            'founder_mint': state == 'MINTED',
+        }
+    seat = UNIVERSAL_MINT_UNSEATED.get(key)
+    if seat is not None:
+        state = seat['state']
+        return {
+            'word': seat['word'],
+            'system': 'universal_mint',
+            'value': None,
+            'provenance': _UNIVERSAL_MINT_PROVENANCE[state],
+            'breakdown': [],
+            'concept': concept,
+            'tongue': tongue,
+            'state': state,
+            'native_price': seat['native_price'],
+            'shared_value': seat['shared_value'],
+            'founder_mint': False,
+        }
+    return {
+        'word': None,
+        'system': 'universal_mint',
+        'value': None,
+        'provenance': _UNIVERSAL_MINT_PROVENANCE['NOT-RECORDED'],
+        'breakdown': [],
+        'concept': concept,
+        'tongue': tongue,
+        'state': 'NOT-RECORDED',
+        'native_price': None,
+        'shared_value': shared,
+        'founder_mint': False,
+    }
+
+
+def universal_mint_checks():
+    """Self-checks for the UNIVERSAL LIST annex and its door.
+
+    [(name, passed, got)]. MECHANISM: structural checks only — the
+    cell-for-cell parity against the grounding lives in
+    test_universal_mint_parity.py. These pin the door's shape, its
+    honesty at the unseated states, and the geez_mint fence it was
+    built beside (the precedent must stand untouched).
+    """
+    checks = []
+    # 1. The door's shape on a seated cell, if any stand: the
+    #    geez_mint keys plus the cell keys, breakdown summing.
+    if UNIVERSAL_MINT_SEATS:
+        (ck, seat) = next(iter(UNIVERSAL_MINT_SEATS.items()))
+        r = universal_mint(*ck)
+        checks.append(('door shape on a seated cell: keys carry '
+                       'word/system/value/breakdown/provenance + '
+                       'state/native_price/shared_value/founder_mint; '
+                       'breakdown sums to the value',
+                       r['value'] == seat['shared_value']
+                       and sum(v for _, v in r['breakdown']) == r['value']
+                       and r['founder_mint'] == (seat['state'] == 'MINTED')
+                       and r['native_price'] == seat['native_price'],
+                       (ck, r['value'], r['state'])))
+    # 2. The door never raises and never invents: an unrecorded
+    #    pair answers NOT-RECORDED at value None.
+    r = universal_mint('__no_such_concept__', '__no_such_tongue__')
+    checks.append(('unrecorded pair: value None, state NOT-RECORDED, '
+                   'founder_mint False — no raise, no invented price',
+                   r['value'] is None and r['state'] == 'NOT-RECORDED'
+                   and r['founder_mint'] is False, r['state']))
+    # 3. Every unseated register entry answers at value None with
+    #    its state printed.
+    bad = [(k, universal_mint(*k)) for k in UNIVERSAL_MINT_UNSEATED
+           if universal_mint(*k)['value'] is not None
+           or universal_mint(*k)['state']
+           not in ('NOT-SEATED', 'PARTED-FROM-THE-LAW')]
+    checks.append(('every unseated cell answers value None with its '
+                   'state printed (%d registered)' % len(UNIVERSAL_MINT_UNSEATED),
+                   not bad, bad[:1] or 'all unseated answer honestly'))
+    # 4. The precedent stands untouched beside the new door: the
+    #    Ge'ez annex still seats Η 8 / Ω 800 at its own door only.
+    fence = (geez_mint('Η')['value'], geez_mint('Ω')['value'],
+             weigh('Η', 'geez')['value'], weigh('Ω', 'geez')['value'])
+    checks.append(('the geez_mint precedent untouched: Η 8 / Ω 800 at '
+                   'the geez_mint() door, 0 at weigh(…, \'geez\')',
+                   fence == (8, 800, 0, 0), fence))
+    return checks
 
 
 def armenian(word, late=False):

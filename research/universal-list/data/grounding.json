@@ -1,0 +1,1904 @@
+{
+ "concepts": [
+  {
+   "concept": "777",
+   "group": "CHART",
+   "shared_value": 777,
+   "determination": {
+    "rule": "i",
+    "reasoning": "Rule (i): the parent bank is Greek — the canonical words descend from the Greek list and the Greek seat is the eldest bank in the tongue order; Greek ψοζ prices 777 in branch_attestation.json / sheet_claims.json sheet 1, so the descent (parent-bank) value is 777 (the GAP-11 pattern). All twelve tongues also price 777 unanimously (header.spine_verification), so rules (ii)/(iii) would land on the same value; rule (i) governs."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": "ψοζ",
+     "native_price": 777,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 777 == shared value 777; attested at Greek bank, branch_attestation.json canonical (Greek, 777)."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": "תשעז",
+     "native_price": 777,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 777 == shared value 777; attested at Hebrew bank, branch_attestation.json canonical (Hebrew, 777)."
+    },
+    {
+     "tongue": "Arabic",
+     "word": "ذعز",
+     "native_price": 777,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 777 == shared value 777; attested at Arabic bank, branch_attestation.json canonical (Arabic, 777)."
+    },
+    {
+     "tongue": "Latin",
+     "word": "DCCLXXVII",
+     "native_price": 777,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 777 == shared value 777; attested at Latin bank, branch_attestation.json canonical (Latin, 777). Priced via the roman_numerals reader seat (native numeral reading, per branch_attestation method — not latin_ordinal, which sums DCCLXXVII to 110)."
+    },
+    {
+     "tongue": "Japanese",
+     "word": "七百七十七",
+     "native_price": 777,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 777 == shared value 777; attested at Japanese bank, branch_attestation.json canonical (Japanese, 777). Priced via the native kanji numeral reader seat (per branch_attestation method)."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": "፯፻፸፯",
+     "native_price": 777,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 777 == shared value 777; attested at Ge'ez bank, branch_attestation.json canonical (Ge'ez, 777). Priced via the ethiopic numeral reader seat (per branch_attestation method)."
+    },
+    {
+     "tongue": "Armenian",
+     "word": "ՉՀԷ",
+     "native_price": 777,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 777 == shared value 777; attested at Armenian bank, branch_attestation.json canonical (Armenian, 777)."
+    },
+    {
+     "tongue": "Coptic",
+     "word": "ⲯⲟⲍ",
+     "native_price": 777,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 777 == shared value 777; attested at Coptic bank, branch_attestation.json canonical (Coptic, 777)."
+    },
+    {
+     "tongue": "Georgian",
+     "word": "ღოზ",
+     "native_price": 777,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 777 == shared value 777; attested at Georgian bank, branch_attestation.json canonical (Georgian, 777)."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": "ѰОЗ",
+     "native_price": 777,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 777 == shared value 777; attested at Cyrillic bank, branch_attestation.json canonical (Cyrillic, 777)."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": "ⰙⰐⰆ",
+     "native_price": 777,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 777 == shared value 777; attested at Glagolitic bank, branch_attestation.json canonical (Glagolitic, 777)."
+    },
+    {
+     "tongue": "Korean",
+     "word": "칠백칠십칠",
+     "native_price": 777,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 777 == shared value 777; attested at Korean bank, branch_attestation.json canonical (Korean, 777). Priced via the native hangul numeral reading (per branch_attestation method)."
+    }
+   ]
+  },
+  {
+   "concept": "CIRCLE",
+   "group": "CHART",
+   "shared_value": 740,
+   "determination": {
+    "rule": "i",
+    "reasoning": "Rule (i): the parent bank is Greek — the canonical words descend from the Greek list and the Greek seat is the eldest bank in the tongue order; Greek κύκλος prices 740 in branch_attestation.json / sheet_claims.json sheet 1, so the descent (parent-bank) value is 740 (the GAP-11 pattern)."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": "κύκλος",
+     "native_price": 740,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 740 == shared value 740; attested at Greek bank, branch_attestation.json canonical (Greek, CIRCLE)."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": "עיגול",
+     "native_price": 119,
+     "state": "MINTED",
+     "note": "Word of record עיגול; native price 119 printed beside untouched; the mint seats the word at the shared value 740, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Arabic",
+     "word": "محيط",
+     "native_price": 67,
+     "state": "MINTED",
+     "note": "Word of record محيط; native price 67 printed beside untouched; the mint seats the word at the shared value 740, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Latin",
+     "word": "CIRCVLVS",
+     "native_price": 108,
+     "state": "MINTED",
+     "note": "Word of record CIRCVLVS; native price 108 printed beside untouched; the mint seats the word at the shared value 740, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Japanese",
+     "word": "えん",
+     "native_price": 52,
+     "state": "MINTED",
+     "note": "Word of record えん; native price 52 printed beside untouched; the mint seats the word at the shared value 740, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": "ክብ",
+     "native_price": 59,
+     "state": "MINTED",
+     "note": "Word of record ክብ; native price 59 printed beside untouched; the mint seats the word at the shared value 740, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Armenian",
+     "word": "շրջան",
+     "native_price": 6801,
+     "state": "MINTED",
+     "note": "Word of record շրջան; native price 6801 printed beside untouched; the mint seats the word at the shared value 740, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Coptic",
+     "word": "ⲕⲱⲧⲉ",
+     "native_price": 1125,
+     "state": "MINTED",
+     "note": "Word of record ⲕⲱⲧⲉ; native price 1125 printed beside untouched; the mint seats the word at the shared value 740, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Georgian",
+     "word": "წრე",
+     "native_price": 4105,
+     "state": "MINTED",
+     "note": "Word of record წრე; native price 4105 printed beside untouched; the mint seats the word at the shared value 740, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": "КРУГ",
+     "native_price": 523,
+     "state": "MINTED",
+     "note": "Word of record КРУГ; native price 523 printed beside untouched; the mint seats the word at the shared value 740, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": "ⰽⱁⰾⱁ",
+     "native_price": 250,
+     "state": "MINTED",
+     "note": "Word of record ⰽⱁⰾⱁ; native price 250 printed beside untouched; the mint seats the word at the shared value 740, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Korean",
+     "word": "원",
+     "native_price": 19,
+     "state": "MINTED",
+     "note": "Word of record 원; native price 19 printed beside untouched; the mint seats the word at the shared value 740, tier CONSTRUCTED/founder_mint."
+    }
+   ]
+  },
+  {
+   "concept": "EULER",
+   "group": "CHART",
+   "shared_value": 215,
+   "determination": {
+    "rule": "i",
+    "reasoning": "Rule (i): the parent bank is Greek — the canonical words descend from the Greek list and the Greek seat is the eldest bank in the tongue order; Greek Ὄιλερ prices 215 in branch_attestation.json / sheet_claims.json sheet 1, so the descent (parent-bank) value is 215 (the GAP-11 pattern). Coptic ⲟⲓⲗⲉⲣ also prices 215 — a descent identity from the Greek parent, printed as such."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": "Ὄιλερ",
+     "native_price": 215,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 215 == shared value 215; attested at Greek bank, branch_attestation.json canonical (Greek, EULER)."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": "אוילר",
+     "native_price": 247,
+     "state": "MINTED",
+     "note": "Word of record אוילר; native price 247 printed beside untouched; the mint seats the word at the shared value 215, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Arabic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in sheet_claims.json sheet 1: no entire (seated) corpus entry for Arabic/EULER; scan-fence excluded parted entry: أويلر bank=arabic_abjad corpus_value=246 silent=['أ'] tier=CONSTRUCTED; no word invented."
+    },
+    {
+     "tongue": "Latin",
+     "word": "EVLER",
+     "native_price": 62,
+     "state": "MINTED",
+     "note": "Word of record EVLER; native price 62 printed beside untouched; the mint seats the word at the shared value 215, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Japanese",
+     "word": "オイラー",
+     "native_price": 47,
+     "state": "MINTED",
+     "note": "Word of record オイラー; native price 47 printed beside untouched; the mint seats the word at the shared value 215, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": "ኦይለር",
+     "native_price": 138,
+     "state": "MINTED",
+     "note": "Word of record ኦይለር; native price 138 printed beside untouched; the mint seats the word at the shared value 215, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Armenian",
+     "word": "Էյլեր",
+     "native_price": 5342,
+     "state": "MINTED",
+     "note": "Word of record Էյլեր; native price 5342 printed beside untouched; the mint seats the word at the shared value 215, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Coptic",
+     "word": "ⲟⲓⲗⲉⲣ",
+     "native_price": 215,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 215 == shared value 215; attested at Coptic bank, branch_attestation.json canonical (Coptic, EULER)."
+    },
+    {
+     "tongue": "Georgian",
+     "word": "ოილერი",
+     "native_price": 225,
+     "state": "MINTED",
+     "note": "Word of record ოილერი; native price 225 printed beside untouched; the mint seats the word at the shared value 215, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in sheet_claims.json sheet 1: no entire (seated) corpus entry for Cyrillic/EULER; scan-fence excluded parted entry: ЭЙЛЕР bank=cyrillic corpus_value=135 silent=['Э', 'Й'] tier=CONSTRUCTED; no word invented."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in sheet_claims.json sheet 1: no entire (seated) corpus entry for Glagolitic/EULER; no word invented."
+    },
+    {
+     "tongue": "Korean",
+     "word": "오일러",
+     "native_price": 49,
+     "state": "MINTED",
+     "note": "Word of record 오일러; native price 49 printed beside untouched; the mint seats the word at the shared value 215, tier CONSTRUCTED/founder_mint."
+    }
+   ]
+  },
+  {
+   "concept": "HELIX",
+   "group": "CHART",
+   "shared_value": 105,
+   "determination": {
+    "rule": "i",
+    "reasoning": "Rule (i): the parent bank is Greek — the canonical words descend from the Greek list and the Greek seat is the eldest bank in the tongue order; Greek ἕλιξ prices 105 in branch_attestation.json / sheet_claims.json sheet 1, so the descent (parent-bank) value is 105 (the GAP-11 pattern)."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": "ἕλιξ",
+     "native_price": 105,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 105 == shared value 105; attested at Greek bank, branch_attestation.json canonical (Greek, HELIX)."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": "סליל",
+     "native_price": 130,
+     "state": "MINTED",
+     "note": "Word of record סליל; native price 130 printed beside untouched; the mint seats the word at the shared value 105, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Arabic",
+     "word": "حلزون",
+     "native_price": 101,
+     "state": "MINTED",
+     "note": "Word of record حلزون; native price 101 printed beside untouched; the mint seats the word at the shared value 105, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Latin",
+     "word": "HELIX",
+     "native_price": 58,
+     "state": "MINTED",
+     "note": "Word of record HELIX; native price 58 printed beside untouched; the mint seats the word at the shared value 105, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Japanese",
+     "word": "らせん",
+     "native_price": 101,
+     "state": "MINTED",
+     "note": "Word of record らせん; native price 101 printed beside untouched; the mint seats the word at the shared value 105, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in sheet_claims.json sheet 1: no entire (seated) corpus entry for Ge'ez/HELIX; no word invented."
+    },
+    {
+     "tongue": "Armenian",
+     "word": "պարույր",
+     "native_price": 18701,
+     "state": "MINTED",
+     "note": "Word of record պարույր; native price 18701 printed beside untouched; the mint seats the word at the shared value 105, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Coptic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in sheet_claims.json sheet 1: no entire (seated) corpus entry for Coptic/HELIX; no word invented."
+    },
+    {
+     "tongue": "Georgian",
+     "word": "სპირალი",
+     "native_price": 431,
+     "state": "MINTED",
+     "note": "Word of record სპირალი; native price 431 printed beside untouched; the mint seats the word at the shared value 105, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in sheet_claims.json sheet 1: no entire (seated) corpus entry for Cyrillic/HELIX; scan-fence excluded parted entry: СПИРАЛЬ bank=cyrillic corpus_value=419 silent=['Ь'] tier=LOAN; no word invented."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in sheet_claims.json sheet 1: no entire (seated) corpus entry for Glagolitic/HELIX; no word invented."
+    },
+    {
+     "tongue": "Korean",
+     "word": "나선",
+     "native_price": 23,
+     "state": "MINTED",
+     "note": "Word of record 나선; native price 23 printed beside untouched; the mint seats the word at the shared value 105, tier CONSTRUCTED/founder_mint."
+    }
+   ]
+  },
+  {
+   "concept": "OZ",
+   "group": "CHART",
+   "shared_value": 77,
+   "determination": {
+    "rule": "i",
+    "reasoning": "Rule (i): the parent bank is Greek — the canonical words descend from the Greek list and the Greek seat is the eldest bank in the tongue order; Greek οζ prices 77 in branch_attestation.json / sheet_claims.json sheet 1, so the descent (parent-bank) value is 77 (the GAP-11 pattern). Hebrew עז, Arabic عز and Coptic ⲟⲍ also price 77, agreeing with the parent bank."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": "οζ",
+     "native_price": 77,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 77 == shared value 77; attested at Greek bank, branch_attestation.json canonical (Greek, OZ)."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": "עז",
+     "native_price": 77,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 77 == shared value 77; attested at Hebrew bank, branch_attestation.json canonical (Hebrew, OZ)."
+    },
+    {
+     "tongue": "Arabic",
+     "word": "عز",
+     "native_price": 77,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 77 == shared value 77; attested at Arabic bank, branch_attestation.json canonical (Arabic, OZ)."
+    },
+    {
+     "tongue": "Latin",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in sheet_claims.json sheet 1: no entire (seated) corpus entry for Latin/OZ; no word invented."
+    },
+    {
+     "tongue": "Japanese",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in sheet_claims.json sheet 1: no entire (seated) corpus entry for Japanese/OZ; no word invented."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in sheet_claims.json sheet 1: no entire (seated) corpus entry for Ge'ez/OZ; no word invented."
+    },
+    {
+     "tongue": "Armenian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in sheet_claims.json sheet 1: no entire (seated) corpus entry for Armenian/OZ; no word invented."
+    },
+    {
+     "tongue": "Coptic",
+     "word": "ⲟⲍ",
+     "native_price": 77,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 77 == shared value 77; attested at Coptic bank, branch_attestation.json canonical (Coptic, OZ)."
+    },
+    {
+     "tongue": "Georgian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in sheet_claims.json sheet 1: no entire (seated) corpus entry for Georgian/OZ; no word invented."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in sheet_claims.json sheet 1: no entire (seated) corpus entry for Cyrillic/OZ; no word invented."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in sheet_claims.json sheet 1: no entire (seated) corpus entry for Glagolitic/OZ; no word invented."
+    },
+    {
+     "tongue": "Korean",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in sheet_claims.json sheet 1: no entire (seated) corpus entry for Korean/OZ; no word invented."
+    }
+   ]
+  },
+  {
+   "concept": "SHADOW",
+   "group": "CHART",
+   "shared_value": 231,
+   "determination": {
+    "rule": "i",
+    "reasoning": "Rule (i): the parent bank is Greek — the canonical words descend from the Greek list and the Greek seat is the eldest bank in the tongue order; Greek σκιά prices 231 in branch_attestation.json / sheet_claims.json sheet 1, so the descent (parent-bank) value is 231 (the GAP-11 pattern)."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": "σκιά",
+     "native_price": 231,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 231 == shared value 231; attested at Greek bank, branch_attestation.json canonical (Greek, SHADOW)."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": "צל",
+     "native_price": 120,
+     "state": "MINTED",
+     "note": "Word of record צל; native price 120 printed beside untouched; the mint seats the word at the shared value 231, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Arabic",
+     "word": "ظل",
+     "native_price": 930,
+     "state": "MINTED",
+     "note": "Word of record ظل; native price 930 printed beside untouched; the mint seats the word at the shared value 231, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Latin",
+     "word": "VMBRA",
+     "native_price": 56,
+     "state": "MINTED",
+     "note": "Word of record VMBRA; native price 56 printed beside untouched; the mint seats the word at the shared value 231, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Japanese",
+     "word": "かげ",
+     "native_price": 58,
+     "state": "MINTED",
+     "note": "Word of record かげ; native price 58 printed beside untouched; the mint seats the word at the shared value 231, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": "ጽላሎት",
+     "native_price": 514,
+     "state": "MINTED",
+     "note": "Word of record ጽላሎት; native price 514 printed beside untouched; the mint seats the word at the shared value 231, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Armenian",
+     "word": "ստվեր",
+     "native_price": 14005,
+     "state": "MINTED",
+     "note": "Word of record ստվեր; native price 14005 printed beside untouched; the mint seats the word at the shared value 231, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Coptic",
+     "word": "ⲏⲁⲓⲃⲉⲥ",
+     "native_price": 226,
+     "state": "MINTED",
+     "note": "Word of record ⲏⲁⲓⲃⲉⲥ; native price 226 printed beside untouched; the mint seats the word at the shared value 231, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Georgian",
+     "word": "ჩრდილი",
+     "native_price": 1154,
+     "state": "MINTED",
+     "note": "Word of record ჩრდილი; native price 1154 printed beside untouched; the mint seats the word at the shared value 231, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in sheet_claims.json sheet 1: no entire (seated) corpus entry for Cyrillic/SHADOW; scan-fence excluded parted entry: ТЕНЬ bank=cyrillic corpus_value=355 silent=['Ь'] tier=ATTESTED; no word invented."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in sheet_claims.json sheet 1: no entire (seated) corpus entry for Glagolitic/SHADOW; scan-fence excluded parted entry: ⱄⱑⱀⱐ bank=glagolitic corpus_value=4270 silent=['Ⱐ'] tier=ATTESTED; no word invented."
+    },
+    {
+     "tongue": "Korean",
+     "word": "그림자",
+     "native_price": 77,
+     "state": "MINTED",
+     "note": "Word of record 그림자; native price 77 printed beside untouched; the mint seats the word at the shared value 231, tier CONSTRUCTED/founder_mint."
+    }
+   ]
+  },
+  {
+   "concept": "WAVE",
+   "group": "CHART",
+   "shared_value": 461,
+   "determination": {
+    "rule": "i",
+    "reasoning": "Rule (i): the parent bank is Greek — the canonical words descend from the Greek list and the Greek seat is the eldest bank in the tongue order; Greek κῦμα prices 461 in branch_attestation.json / sheet_claims.json sheet 1, so the descent (parent-bank) value is 461 (the GAP-11 pattern)."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": "κῦμα",
+     "native_price": 461,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 461 == shared value 461; attested at Greek bank, branch_attestation.json canonical (Greek, WAVE)."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": "גל",
+     "native_price": 33,
+     "state": "MINTED",
+     "note": "Word of record גל; native price 33 printed beside untouched; the mint seats the word at the shared value 461, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Arabic",
+     "word": "موج",
+     "native_price": 49,
+     "state": "MINTED",
+     "note": "Word of record موج; native price 49 printed beside untouched; the mint seats the word at the shared value 461, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Latin",
+     "word": "VNDA",
+     "native_price": 41,
+     "state": "MINTED",
+     "note": "Word of record VNDA; native price 41 printed beside untouched; the mint seats the word at the shared value 461, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Japanese",
+     "word": "なみ",
+     "native_price": 53,
+     "state": "MINTED",
+     "note": "Word of record なみ; native price 53 printed beside untouched; the mint seats the word at the shared value 461, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": "ማዕበል",
+     "native_price": 85,
+     "state": "MINTED",
+     "note": "Word of record ማዕበል; native price 85 printed beside untouched; the mint seats the word at the shared value 461, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Armenian",
+     "word": "ալիք",
+     "native_price": 9051,
+     "state": "MINTED",
+     "note": "Word of record ալիք; native price 9051 printed beside untouched; the mint seats the word at the shared value 461, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Coptic",
+     "word": "ⲏⲟⲉⲓⲙ",
+     "native_price": 133,
+     "state": "MINTED",
+     "note": "Word of record ⲏⲟⲉⲓⲙ; native price 133 printed beside untouched; the mint seats the word at the shared value 461, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Georgian",
+     "word": "ტალღა",
+     "native_price": 1032,
+     "state": "MINTED",
+     "note": "Word of record ტალღა; native price 1032 printed beside untouched; the mint seats the word at the shared value 461, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": "ВОЛНА",
+     "native_price": 153,
+     "state": "MINTED",
+     "note": "Word of record ВОЛНА; native price 153 printed beside untouched; the mint seats the word at the shared value 461, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": "ⰲⰾⱏⱀⰰ",
+     "native_price": 3124,
+     "state": "MINTED",
+     "note": "Word of record ⰲⰾⱏⱀⰰ; native price 3124 printed beside untouched; the mint seats the word at the shared value 461, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Korean",
+     "word": "파도",
+     "native_price": 32,
+     "state": "MINTED",
+     "note": "Word of record 파도; native price 32 printed beside untouched; the mint seats the word at the shared value 461, tier CONSTRUCTED/founder_mint."
+    }
+   ]
+  },
+  {
+   "concept": "CLASS",
+   "group": "LAW",
+   "shared_value": 322,
+   "determination": {
+    "rule": "i",
+    "reasoning": "Rule (i): the parent bank is Greek — the Laws' FIRST renderings descend from the Greek list; Greek FIRST rendering βαθμός prices 322 in renderings-weighings.json, so the descent (parent-bank) value is 322 (the GAP-11 pattern)."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": "βαθμός",
+     "native_price": 322,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 322 == shared value 322; attested at Greek bank (greek), renderings-weighings.json FIRST, tier ATTESTED."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": "מעלה",
+     "native_price": 145,
+     "state": "MINTED",
+     "note": "Word of record מעלה; native price 145 printed beside untouched; the mint seats the word at the shared value 322, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Arabic",
+     "word": "صنف",
+     "native_price": 220,
+     "state": "MINTED",
+     "note": "Word of record صنف; native price 220 printed beside untouched; the mint seats the word at the shared value 322, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Latin",
+     "word": "CLASSIS",
+     "native_price": 82,
+     "state": "MINTED",
+     "note": "Word of record CLASSIS; native price 82 printed beside untouched; the mint seats the word at the shared value 322, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Japanese",
+     "word": "かいきゅう",
+     "native_price": 55,
+     "state": "MINTED",
+     "note": "Word of record かいきゅう; native price 55 printed beside untouched; the mint seats the word at the shared value 322, tier CONSTRUCTED/founder_mint. Source tier ATTESTED WORD / MINT BANK (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "NOT-SEATED in renderings-weighings.json (FIRST): NOT-SEATED — the gap named: no native Ge'ez word for class/grade could be sourced that the mint's first-form door can carry entire. The native candidate ሹመት (šumät, office/rank) is PARTED at ሹ (U+1239), which is not a key of GEEZ_FIRST and so weighs silence at the door; the entire candidate ሥልጣን (śəlṭan, 337) is an Arabic loan naming authority/dominion, not class — a concept parting, refused as a seat and printed below for the record. The cell stands empty rather than fluent. No word invented."
+    },
+    {
+     "tongue": "Armenian",
+     "word": "դաս",
+     "native_price": 2005,
+     "state": "MINTED",
+     "note": "Word of record դաս; native price 2005 printed beside untouched; the mint seats the word at the shared value 322, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Coptic",
+     "word": "ⲅⲉⲛⲟⲥ",
+     "native_price": 328,
+     "state": "MINTED",
+     "note": "Word of record ⲅⲉⲛⲟⲥ; native price 328 printed beside untouched; the mint seats the word at the shared value 322, tier CONSTRUCTED/founder_mint. Source tier LOAN (Greek, marked) (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Georgian",
+     "word": "წოდება",
+     "native_price": 4082,
+     "state": "MINTED",
+     "note": "Word of record წოდება; native price 4082 printed beside untouched; the mint seats the word at the shared value 322, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": "ЧИН",
+     "native_price": 148,
+     "state": "MINTED",
+     "note": "Word of record ЧИН; native price 148 printed beside untouched; the mint seats the word at the shared value 322, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": "ⱍⰻⱀⱏ",
+     "native_price": 4090,
+     "state": "MINTED",
+     "note": "Word of record ⱍⰻⱀⱏ; native price 4090 printed beside untouched; the mint seats the word at the shared value 322, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern). Fence warning from the source rides on this value: a letter seats in the bank's questioned range (>999)."
+    },
+    {
+     "tongue": "Korean",
+     "word": "계급",
+     "native_price": 46,
+     "state": "MINTED",
+     "note": "Word of record 계급; native price 46 printed beside untouched; the mint seats the word at the shared value 322, tier CONSTRUCTED/founder_mint. Source tier ATTESTED WORD / MINT BANK (FIRST choice; alternates in the source do not govern)."
+    }
+   ]
+  },
+  {
+   "concept": "ORDER",
+   "group": "LAW",
+   "shared_value": 571,
+   "determination": {
+    "rule": "i",
+    "reasoning": "Rule (i): the parent bank is Greek — the Laws' FIRST renderings descend from the Greek list; Greek FIRST rendering τάξις prices 571 in renderings-weighings.json, so the descent (parent-bank) value is 571 (the GAP-11 pattern). Coptic FIRST ⲧⲁⲝⲓⲥ also prices 571 — the Greek loan received entire in the derived bank, a descent identity."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": "τάξις",
+     "native_price": 571,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 571 == shared value 571; attested at Greek bank (greek), renderings-weighings.json FIRST, tier ATTESTED."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": "סדר",
+     "native_price": 264,
+     "state": "MINTED",
+     "note": "Word of record סדר; native price 264 printed beside untouched; the mint seats the word at the shared value 571, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Arabic",
+     "word": "ترتيب",
+     "native_price": 1012,
+     "state": "MINTED",
+     "note": "Word of record ترتيب; native price 1012 printed beside untouched; the mint seats the word at the shared value 571, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Latin",
+     "word": "ORDO",
+     "native_price": 52,
+     "state": "MINTED",
+     "note": "Word of record ORDO; native price 52 printed beside untouched; the mint seats the word at the shared value 571, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Japanese",
+     "word": "じゅんじょ",
+     "native_price": 233,
+     "state": "MINTED",
+     "note": "Word of record じゅんじょ; native price 233 printed beside untouched; the mint seats the word at the shared value 571, tier CONSTRUCTED/founder_mint. Source tier ATTESTED WORD / MINT BANK (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": "ሥርዓት",
+     "native_price": 91,
+     "state": "MINTED",
+     "note": "Word of record ሥርዓት; native price 91 printed beside untouched; the mint seats the word at the shared value 571, tier CONSTRUCTED/founder_mint. Source tier ATTESTED WORD / MINT BANK (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Armenian",
+     "word": "կարգ",
+     "native_price": 5064,
+     "state": "MINTED",
+     "note": "Word of record կարգ; native price 5064 printed beside untouched; the mint seats the word at the shared value 571, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Coptic",
+     "word": "ⲧⲁⲝⲓⲥ",
+     "native_price": 571,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 571 == shared value 571; attested at Coptic bank (coptic), renderings-weighings.json FIRST, tier LOAN (Greek, marked)."
+    },
+    {
+     "tongue": "Georgian",
+     "word": "რიგი",
+     "native_price": 123,
+     "state": "MINTED",
+     "note": "Word of record რიგი; native price 123 printed beside untouched; the mint seats the word at the shared value 571, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": "ПОРЯДОК",
+     "native_price": 344,
+     "state": "PARTED-FROM-THE-LAW",
+     "note": "PARTED in the source (renderings-weighings.json, parted_first_choices): ПОРЯДОК is not entire — Я carries no seat in the canonical Cyrillic bank (silent=['Я']), so the printed 344 is the seated letters' sum only, not the word's entire native price. Seating this word at the shared value 571 would need a special rule for Я; not forced."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": "ⱃⰵⰴⱏ",
+     "native_price": 3111,
+     "state": "MINTED",
+     "note": "Word of record ⱃⰵⰴⱏ; native price 3111 printed beside untouched; the mint seats the word at the shared value 571, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern). Fence warning from the source rides on this value: a letter seats in the bank's questioned range (>999)."
+    },
+    {
+     "tongue": "Korean",
+     "word": "순서",
+     "native_price": 43,
+     "state": "MINTED",
+     "note": "Word of record 순서; native price 43 printed beside untouched; the mint seats the word at the shared value 571, tier CONSTRUCTED/founder_mint. Source tier ATTESTED WORD / MINT BANK (FIRST choice; alternates in the source do not govern)."
+    }
+   ]
+  },
+  {
+   "concept": "INHERITANCE",
+   "group": "LAW",
+   "shared_value": 399,
+   "determination": {
+    "rule": "i",
+    "reasoning": "Rule (i): the parent bank is Greek — the Laws' FIRST renderings descend from the Greek list; Greek FIRST rendering κληρονομία prices 399 in renderings-weighings.json, so the descent (parent-bank) value is 399 (the GAP-11 pattern). Coptic FIRST ⲕⲗⲏⲣⲟⲛⲟⲙⲓⲁ also prices 399 — the Greek loan received entire in the derived bank, a descent identity."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": "κληρονομία",
+     "native_price": 399,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 399 == shared value 399; attested at Greek bank (greek), renderings-weighings.json FIRST, tier ATTESTED."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": "ירושה",
+     "native_price": 521,
+     "state": "MINTED",
+     "note": "Word of record ירושה; native price 521 printed beside untouched; the mint seats the word at the shared value 399, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Arabic",
+     "word": "ميراث",
+     "native_price": 751,
+     "state": "MINTED",
+     "note": "Word of record ميراث; native price 751 printed beside untouched; the mint seats the word at the shared value 399, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Latin",
+     "word": "HEREDITAS",
+     "native_price": 89,
+     "state": "MINTED",
+     "note": "Word of record HEREDITAS; native price 89 printed beside untouched; the mint seats the word at the shared value 399, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Japanese",
+     "word": "そうぞく",
+     "native_price": 84,
+     "state": "MINTED",
+     "note": "Word of record そうぞく; native price 84 printed beside untouched; the mint seats the word at the shared value 399, tier CONSTRUCTED/founder_mint. Source tier ATTESTED WORD / MINT BANK (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": "ርስት",
+     "native_price": 23,
+     "state": "MINTED",
+     "note": "Word of record ርስት; native price 23 printed beside untouched; the mint seats the word at the shared value 399, tier CONSTRUCTED/founder_mint. Source tier ATTESTED WORD / MINT BANK (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Armenian",
+     "word": "ժառանգություն",
+     "native_price": 17324,
+     "state": "MINTED",
+     "note": "Word of record ժառանգություն; native price 17324 printed beside untouched; the mint seats the word at the shared value 399, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Coptic",
+     "word": "ⲕⲗⲏⲣⲟⲛⲟⲙⲓⲁ",
+     "native_price": 399,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 399 == shared value 399; attested at Coptic bank (coptic), renderings-weighings.json FIRST, tier LOAN (Greek, marked)."
+    },
+    {
+     "tongue": "Georgian",
+     "word": "მემკვიდრეობა",
+     "native_price": 303,
+     "state": "MINTED",
+     "note": "Word of record მემკვიდრეობა; native price 303 printed beside untouched; the mint seats the word at the shared value 399, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": "НАСЛЕДСТВО",
+     "native_price": 862,
+     "state": "MINTED",
+     "note": "Word of record НАСЛЕДСТВО; native price 862 printed beside untouched; the mint seats the word at the shared value 399, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern)."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": "ⱀⰰⱄⰾⱑⰴⰻⰵ",
+     "native_price": 4352,
+     "state": "MINTED",
+     "note": "Word of record ⱀⰰⱄⰾⱑⰴⰻⰵ; native price 4352 printed beside untouched; the mint seats the word at the shared value 399, tier CONSTRUCTED/founder_mint. Source tier ATTESTED (FIRST choice; alternates in the source do not govern). Fence warning from the source rides on this value: a letter seats in the bank's questioned range (>999)."
+    },
+    {
+     "tongue": "Korean",
+     "word": "상속",
+     "native_price": 52,
+     "state": "MINTED",
+     "note": "Word of record 상속; native price 52 printed beside untouched; the mint seats the word at the shared value 399, tier CONSTRUCTED/founder_mint. Source tier ATTESTED WORD / MINT BANK (FIRST choice; alternates in the source do not govern)."
+    }
+   ]
+  },
+  {
+   "concept": "BROTHERHOOD",
+   "group": "SPINE",
+   "shared_value": 26,
+   "determination": {
+    "rule": "iii",
+    "reasoning": "Rule (iii): descent is NOT Greek-parented — Greek carries no seat for BROTHERHOOD in the canonical fold, so rule (i) falls through; no spine value of record is seated for BROTHERHOOD (header.spine_verification covers only 777), so rule (ii) falls through. Plurality: Hebrew אחווה at 26 and Latin FRATERNITAS at 131 are each carried by exactly one of the twelve tongues — a tie, broken by the eldest bank among the tied: Hebrew (2nd in the tongue order) precedes Latin (4th), so the shared value is 26."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Greek, BROTHERHOOD) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": "אחווה",
+     "native_price": 26,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 26 == shared value 26; attested at Hebrew bank, branch_attestation.json canonical fold (Hebrew, BROTHERHOOD)."
+    },
+    {
+     "tongue": "Arabic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Arabic, BROTHERHOOD) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Latin",
+     "word": "FRATERNITAS",
+     "native_price": 131,
+     "state": "MINTED",
+     "note": "Word of record FRATERNITAS; native price 131 printed beside untouched; the mint seats the word at the shared value 26, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Japanese",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Japanese, BROTHERHOOD) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Ge'ez, BROTHERHOOD) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Armenian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Armenian, BROTHERHOOD) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Coptic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Coptic, BROTHERHOOD) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Georgian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Georgian, BROTHERHOOD) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Cyrillic, BROTHERHOOD) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Glagolitic, BROTHERHOOD) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Korean",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Korean, BROTHERHOOD) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    }
+   ]
+  },
+  {
+   "concept": "HARMONY",
+   "group": "SPINE",
+   "shared_value": 316,
+   "determination": {
+    "rule": "iii",
+    "reasoning": "Rule (iii): descent is NOT Greek-parented — Greek carries no seat for HARMONY in the canonical fold, so rule (i) falls through; no spine value of record is seated for HARMONY (header.spine_verification covers only 777), so rule (ii) falls through. Plurality: Hebrew הרמוניה at 316 and Latin HARMONIA at 79 are each carried by exactly one of the twelve tongues — a tie, broken by the eldest bank among the tied: Hebrew (2nd in the tongue order) precedes Latin (4th), so the shared value is 316."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Greek, HARMONY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": "הרמוניה",
+     "native_price": 316,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 316 == shared value 316; attested at Hebrew bank, branch_attestation.json canonical fold (Hebrew, HARMONY)."
+    },
+    {
+     "tongue": "Arabic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Arabic, HARMONY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Latin",
+     "word": "HARMONIA",
+     "native_price": 79,
+     "state": "MINTED",
+     "note": "Word of record HARMONIA; native price 79 printed beside untouched; the mint seats the word at the shared value 316, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Japanese",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Japanese, HARMONY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Ge'ez, HARMONY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Armenian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Armenian, HARMONY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Coptic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Coptic, HARMONY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Georgian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Georgian, HARMONY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Cyrillic, HARMONY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Glagolitic, HARMONY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Korean",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Korean, HARMONY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    }
+   ]
+  },
+  {
+   "concept": "HUMANITY",
+   "group": "SPINE",
+   "shared_value": 763,
+   "determination": {
+    "rule": "iii",
+    "reasoning": "Rule (iii): descent is NOT Greek-parented — Greek carries no seat for HUMANITY in the canonical fold, so rule (i) falls through; no spine value of record is seated for HUMANITY (header.spine_verification covers only 777), so rule (ii) falls through. Plurality: Hebrew אנושות at 763 and Latin HVMANITAS at 107 are each carried by exactly one of the twelve tongues — a tie, broken by the eldest bank among the tied: Hebrew (2nd in the tongue order) precedes Latin (4th), so the shared value is 763."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Greek, HUMANITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": "אנושות",
+     "native_price": 763,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 763 == shared value 763; attested at Hebrew bank, branch_attestation.json canonical fold (Hebrew, HUMANITY)."
+    },
+    {
+     "tongue": "Arabic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Arabic, HUMANITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Latin",
+     "word": "HVMANITAS",
+     "native_price": 107,
+     "state": "MINTED",
+     "note": "Word of record HVMANITAS; native price 107 printed beside untouched; the mint seats the word at the shared value 763, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Japanese",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Japanese, HUMANITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Ge'ez, HUMANITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Armenian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Armenian, HUMANITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Coptic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Coptic, HUMANITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Georgian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Georgian, HUMANITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Cyrillic, HUMANITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Glagolitic, HUMANITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Korean",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Korean, HUMANITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    }
+   ]
+  },
+  {
+   "concept": "KANA",
+   "group": "SPINE",
+   "shared_value": 27,
+   "determination": {
+    "rule": "ii",
+    "reasoning": "Rule (ii): descent is NOT Greek-parented — KANA is a Japanese spine term (BR-31, Latin x Japanese); Greek carries no seat for it, so rule (i) falls through. The house record seats a spine value of record: the BR-31 canonical fold prices the home Japanese word かな at 27 and its Latin transliteration KANA at 27 in agreement — that agreed price is the concept's spine value of record, so the shared value is 27."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Greek, KANA) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Hebrew, KANA) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Arabic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Arabic, KANA) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Latin",
+     "word": "KANA",
+     "native_price": 27,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 27 == shared value 27; attested at Latin bank, branch_attestation.json canonical fold (Latin, KANA)."
+    },
+    {
+     "tongue": "Japanese",
+     "word": "かな",
+     "native_price": 27,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 27 == shared value 27; attested at Japanese bank, branch_attestation.json canonical fold (Japanese, KANA)."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Ge'ez, KANA) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Armenian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Armenian, KANA) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Coptic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Coptic, KANA) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Georgian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Georgian, KANA) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Cyrillic, KANA) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Glagolitic, KANA) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Korean",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Korean, KANA) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    }
+   ]
+  },
+  {
+   "concept": "SHION",
+   "group": "SPINE",
+   "shared_value": 65,
+   "determination": {
+    "rule": "ii",
+    "reasoning": "Rule (ii): descent is NOT Greek-parented — SHION is a Japanese spine term (BR-31, Latin x Japanese); Greek carries no seat for it, so rule (i) falls through. The house record seats a spine value of record: the BR-31 canonical fold prices the home Japanese word しおん at 65 and its Latin transliteration SHION at 65 in agreement — that agreed price is the concept's spine value of record, so the shared value is 65."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Greek, SHION) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Hebrew, SHION) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Arabic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Arabic, SHION) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Latin",
+     "word": "SHION",
+     "native_price": 65,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 65 == shared value 65; attested at Latin bank, branch_attestation.json canonical fold (Latin, SHION)."
+    },
+    {
+     "tongue": "Japanese",
+     "word": "しおん",
+     "native_price": 65,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 65 == shared value 65; attested at Japanese bank, branch_attestation.json canonical fold (Japanese, SHION)."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Ge'ez, SHION) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Armenian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Armenian, SHION) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Coptic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Coptic, SHION) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Georgian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Georgian, SHION) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Cyrillic, SHION) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Glagolitic, SHION) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Korean",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Korean, SHION) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    }
+   ]
+  },
+  {
+   "concept": "SPIRAL",
+   "group": "SPINE",
+   "shared_value": 396,
+   "determination": {
+    "rule": "i",
+    "reasoning": "Rule (i): the parent bank is Greek — Latin SPIRA descends from Greek σπεῖρα; Greek σπεῖρα prices 396 in the canonical fold (BR-03), so the descent (parent-bank) value is 396 (the GAP-11 pattern)."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": "σπεῖρα",
+     "native_price": 396,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 396 == shared value 396; attested at Greek bank, branch_attestation.json canonical fold (Greek, SPIRAL)."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Hebrew, SPIRAL) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Arabic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Arabic, SPIRAL) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Latin",
+     "word": "SPIRA",
+     "native_price": 63,
+     "state": "MINTED",
+     "note": "Word of record SPIRA; native price 63 printed beside untouched; the mint seats the word at the shared value 396, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Japanese",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Japanese, SPIRAL) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Ge'ez, SPIRAL) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Armenian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Armenian, SPIRAL) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Coptic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Coptic, SPIRAL) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Georgian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Georgian, SPIRAL) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Cyrillic, SPIRAL) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Glagolitic, SPIRAL) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Korean",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Korean, SPIRAL) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    }
+   ]
+  },
+  {
+   "concept": "TRIBE",
+   "group": "SPINE",
+   "shared_value": 311,
+   "determination": {
+    "rule": "iii",
+    "reasoning": "Rule (iii): descent is NOT Greek-parented — Greek carries no seat for TRIBE in the canonical fold, so rule (i) falls through; no spine value of record is seated for TRIBE (header.spine_verification covers only 777), so rule (ii) falls through. Plurality: Hebrew שבט at 311 and Latin TRIBVS at 90 are each carried by exactly one of the twelve tongues — a tie, broken by the eldest bank among the tied: Hebrew (2nd in the tongue order) precedes Latin (4th), so the shared value is 311."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Greek, TRIBE) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": "שבט",
+     "native_price": 311,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 311 == shared value 311; attested at Hebrew bank, branch_attestation.json canonical fold (Hebrew, TRIBE)."
+    },
+    {
+     "tongue": "Arabic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Arabic, TRIBE) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Latin",
+     "word": "TRIBVS",
+     "native_price": 90,
+     "state": "MINTED",
+     "note": "Word of record TRIBVS; native price 90 printed beside untouched; the mint seats the word at the shared value 311, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Japanese",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Japanese, TRIBE) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Ge'ez, TRIBE) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Armenian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Armenian, TRIBE) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Coptic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Coptic, TRIBE) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Georgian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Georgian, TRIBE) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Cyrillic, TRIBE) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Glagolitic, TRIBE) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Korean",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Korean, TRIBE) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    }
+   ]
+  },
+  {
+   "concept": "UNITY",
+   "group": "SPINE",
+   "shared_value": 419,
+   "determination": {
+    "rule": "iii",
+    "reasoning": "Rule (iii): descent is NOT Greek-parented — Greek carries no seat for UNITY in the canonical fold, so rule (i) falls through; no spine value of record is seated for UNITY (header.spine_verification covers only 777), so rule (ii) falls through. Plurality: Hebrew אחדות at 419 and Latin VNITAS at 85 are each carried by exactly one of the twelve tongues — a tie, broken by the eldest bank among the tied: Hebrew (2nd in the tongue order) precedes Latin (4th), so the shared value is 419."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Greek, UNITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": "אחדות",
+     "native_price": 419,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 419 == shared value 419; attested at Hebrew bank, branch_attestation.json canonical fold (Hebrew, UNITY)."
+    },
+    {
+     "tongue": "Arabic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Arabic, UNITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Latin",
+     "word": "VNITAS",
+     "native_price": 85,
+     "state": "MINTED",
+     "note": "Word of record VNITAS; native price 85 printed beside untouched; the mint seats the word at the shared value 419, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Japanese",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Japanese, UNITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Ge'ez, UNITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Armenian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Armenian, UNITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Coptic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Coptic, UNITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Georgian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Georgian, UNITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Cyrillic, UNITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Glagolitic, UNITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Korean",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Korean, UNITY) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    }
+   ]
+  },
+  {
+   "concept": "WAR",
+   "group": "SPINE",
+   "shared_value": 123,
+   "determination": {
+    "rule": "iii",
+    "reasoning": "Rule (iii): descent is NOT Greek-parented — Greek carries no seat for WAR in the canonical fold, so rule (i) falls through; no spine value of record is seated for WAR (header.spine_verification covers only 777), so rule (ii) falls through. Plurality: Hebrew מלחמה at 123 and Latin BELLVM at 66 are each carried by exactly one of the twelve tongues — a tie, broken by the eldest bank among the tied: Hebrew (2nd in the tongue order) precedes Latin (4th), so the shared value is 123."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Greek, WAR) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": "מלחמה",
+     "native_price": 123,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 123 == shared value 123; attested at Hebrew bank, branch_attestation.json canonical fold (Hebrew, WAR)."
+    },
+    {
+     "tongue": "Arabic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Arabic, WAR) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Latin",
+     "word": "BELLVM",
+     "native_price": 66,
+     "state": "MINTED",
+     "note": "Word of record BELLVM; native price 66 printed beside untouched; the mint seats the word at the shared value 123, tier CONSTRUCTED/founder_mint."
+    },
+    {
+     "tongue": "Japanese",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Japanese, WAR) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Ge'ez, WAR) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Armenian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Armenian, WAR) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Coptic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Coptic, WAR) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Georgian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Georgian, WAR) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Cyrillic, WAR) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Glagolitic, WAR) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Korean",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Korean, WAR) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    }
+   ]
+  },
+  {
+   "concept": "YUZU",
+   "group": "SPINE",
+   "shared_value": 93,
+   "determination": {
+    "rule": "ii",
+    "reasoning": "Rule (ii): descent is NOT Greek-parented — YUZU is a Japanese spine term (BR-31, Latin x Japanese); Greek carries no seat for it, so rule (i) falls through. The house record seats a spine value of record: the BR-31 canonical fold prices the home Japanese word ゆず at 93 and its Latin transliteration YUZU at 93 in agreement — that agreed price is the concept's spine value of record, so the shared value is 93."
+   },
+   "cells": [
+    {
+     "tongue": "Greek",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Greek, YUZU) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Hebrew",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Hebrew, YUZU) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Arabic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Arabic, YUZU) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Latin",
+     "word": "YUZU",
+     "native_price": 93,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 93 == shared value 93; attested at Latin bank, branch_attestation.json canonical fold (Latin, YUZU)."
+    },
+    {
+     "tongue": "Japanese",
+     "word": "ゆず",
+     "native_price": 93,
+     "state": "AGREEMENT-ATTESTED",
+     "note": "Native price 93 == shared value 93; attested at Japanese bank, branch_attestation.json canonical fold (Japanese, YUZU)."
+    },
+    {
+     "tongue": "Ge'ez",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Ge'ez, YUZU) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Armenian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Armenian, YUZU) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Coptic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Coptic, YUZU) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Georgian",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Georgian, YUZU) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Cyrillic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Cyrillic, YUZU) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Glagolitic",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Glagolitic, YUZU) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    },
+    {
+     "tongue": "Korean",
+     "word": null,
+     "native_price": null,
+     "state": "NOT-SEATED",
+     "note": "No priced entry for (Korean, YUZU) in the canonical fold (the 87 priced entries of branch_attestation.json); no word of record in the sources; no word invented."
+    }
+   ]
+  }
+ ]
+}
