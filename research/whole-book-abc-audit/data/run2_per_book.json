@@ -1,0 +1,7207 @@
+{
+ "amendment": "run 2 \u2014 tests amended after calibration against the sheets' verified samples; run 1 preserved at data/run1_per_book.json",
+ "books": {
+  "Genesis": {
+   "book": "Genesis",
+   "volume": "I",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 4.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0822
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 35.0,
+    "segments": 50,
+    "segment_agreement_pct": 88.0,
+    "finalis_agreement_pct": 42.0
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 9355,
+    "prose_identical_core": 588,
+    "prose_formula_coverage": 541,
+    "control_tested": 2510,
+    "survivors": [
+     {
+      "phrase": "EADEEAADEAD",
+      "length": 11,
+      "occurrences": 6,
+      "letter_control_max": 4,
+      "word_control_max": 4,
+      "first_source": {
+       "at": "22:7",
+       "words": "he said Here am And he said"
+      }
+     },
+     {
+      "phrase": "EADEEAADEA",
+      "length": 10,
+      "occurrences": 9,
+      "letter_control_max": 7,
+      "word_control_max": 7,
+      "first_source": {
+       "at": "3:11",
+       "words": "thee that shouldest eat And the man"
+      }
+     },
+     {
+      "phrase": "EADEEAADE",
+      "length": 9,
+      "occurrences": 14,
+      "letter_control_max": 11,
+      "word_control_max": 13,
+      "first_source": {
+       "at": "1:1",
+       "words": "heaven and the earth And the"
+      }
+     },
+     {
+      "phrase": "ADEEAADEAD",
+      "length": 10,
+      "occurrences": 9,
+      "letter_control_max": 7,
+      "word_control_max": 7,
+      "first_source": {
+       "at": "3:9",
+       "words": "said Where art And he said"
+      }
+     },
+     {
+      "phrase": "ADEEAADEA",
+      "length": 9,
+      "occurrences": 14,
+      "letter_control_max": 11,
+      "word_control_max": 13,
+      "first_source": {
+       "at": "3:9",
+       "words": "said Where art And he said"
+      }
+     },
+     {
+      "phrase": "FEEAADEEFFEAADEE",
+      "length": 16,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "1:26",
+       "words": "of the sea and over the fowl of the air and over the"
+      }
+     },
+     {
+      "phrase": "FEEAADEEFFEAA",
+      "length": 13,
+      "occurrences": 4,
+      "letter_control_max": 2,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "1:26",
+       "words": "of the sea and over the fowl of the air and"
+      }
+     },
+     {
+      "phrase": "EEAEADFEGADA",
+      "length": 12,
+      "occurrences": 4,
+      "letter_control_max": 3,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "41:41",
+       "words": "thee over all the land of Egypt And Pharaoh"
+      }
+     },
+     {
+      "phrase": "EEAEADFEGAD",
+      "length": 11,
+      "occurrences": 5,
+      "letter_control_max": 4,
+      "word_control_max": 4,
+      "first_source": {
+       "at": "41:41",
+       "words": "thee over all the land of Egypt And"
+      }
+     },
+     {
+      "phrase": "ADEEEAADBEGAA",
+      "length": 13,
+      "occurrences": 5,
+      "letter_control_max": 2,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "5:7",
+       "words": "and seven years and begat and"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "D",
+     "deviation_pp": 4.07
+    },
+    {
+     "letter": "A",
+     "deviation_pp": 3.81
+    }
+   ],
+   "distribution": {
+    "notes": 55156,
+    "counts": {
+     "A": 15477,
+     "B": 2663,
+     "C": 2605,
+     "D": 9200,
+     "E": 19278,
+     "F": 3618,
+     "G": 2315
+    },
+    "pct": {
+     "A": 28.1,
+     "B": 4.8,
+     "C": 4.7,
+     "D": 16.7,
+     "E": 35.0,
+     "F": 6.6,
+     "G": 4.2
+    },
+    "E_pct": 35.0,
+    "A_pct": 28.1,
+    "EA_pct": 63.1,
+    "chi2": 2310.0,
+    "chi2_p": 0.0,
+    "tvd": 0.0822,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Exodus": {
+   "book": "Exodus",
+   "volume": "I",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 1.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0537
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 36.8,
+    "segments": 40,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 57.5
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 6561,
+    "prose_identical_core": 511,
+    "prose_formula_coverage": 647,
+    "control_tested": 1603,
+    "survivors": [
+     {
+      "phrase": "EFECDEFAEADEE",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "1:12",
+       "words": "because of the children of Israel And the Egyptians"
+      }
+     },
+     {
+      "phrase": "EADEEEADEEADEEBE",
+      "length": 16,
+      "occurrences": 3,
+      "letter_control_max": 0,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "3:8",
+       "words": "Amorites and the Perizzites and the Hivites and the Jebusites"
+      }
+     },
+     {
+      "phrase": "EADEADCAE",
+      "length": 9,
+      "occurrences": 21,
+      "letter_control_max": 9,
+      "word_control_max": 17,
+      "first_source": {
+       "at": "2:8",
+       "words": "the maid went and called"
+      }
+     },
+     {
+      "phrase": "GDFFAEEGDFABAA",
+      "length": 14,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "3:6",
+       "words": "God of father the God of Abraham"
+      }
+     },
+     {
+      "phrase": "ECAAAEADEEADE",
+      "length": 13,
+      "occurrences": 4,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "3:8",
+       "words": "the Canaanites and the Hittites and the"
+      }
+     },
+     {
+      "phrase": "EEADEDADEEEAE",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "6:16",
+       "words": "were an hundred and seven years The"
+      }
+     },
+     {
+      "phrase": "EEEEEFECGEGAADE",
+      "length": 15,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "40:7",
+       "words": "between the tent of the congregation and the"
+      }
+     },
+     {
+      "phrase": "AEDCADEDEADEADEE",
+      "length": 16,
+      "occurrences": 5,
+      "letter_control_max": 0,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "39:1",
+       "words": "as the LORD commanded Moses And he made the"
+      }
+     },
+     {
+      "phrase": "AEDCADEDEADEADE",
+      "length": 15,
+      "occurrences": 6,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "39:1",
+       "words": "as the LORD commanded Moses And he made"
+      }
+     },
+     {
+      "phrase": "AEDCADEDE",
+      "length": 9,
+      "occurrences": 19,
+      "letter_control_max": 9,
+      "word_control_max": 17,
+      "first_source": {
+       "at": "7:6",
+       "words": "as the LORD commanded them"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.36
+    },
+    {
+     "letter": "D",
+     "deviation_pp": 2.37
+    }
+   ],
+   "distribution": {
+    "notes": 44375,
+    "counts": {
+     "A": 11441,
+     "B": 1993,
+     "C": 2181,
+     "D": 6677,
+     "E": 16351,
+     "F": 3562,
+     "G": 2170
+    },
+    "pct": {
+     "A": 25.8,
+     "B": 4.5,
+     "C": 4.9,
+     "D": 15.0,
+     "E": 36.8,
+     "F": 8.0,
+     "G": 4.9
+    },
+    "E_pct": 36.8,
+    "A_pct": 25.8,
+    "EA_pct": 62.6,
+    "chi2": 1080.34,
+    "chi2_p": 3.7479368491336014e-230,
+    "tvd": 0.0537,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Leviticus": {
+   "book": "Leviticus",
+   "volume": "I",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 19.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0666
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 36.9,
+    "segments": 27,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 44.4
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 4152,
+    "prose_identical_core": 587,
+    "prose_formula_coverage": 712,
+    "control_tested": 813,
+    "survivors": [
+     {
+      "phrase": "ABEACEFE",
+      "length": 8,
+      "occurrences": 46,
+      "letter_control_max": 20,
+      "word_control_max": 21,
+      "first_source": {
+       "at": "1:1",
+       "words": "tabernacle of the"
+      }
+     },
+     {
+      "phrase": "FEACFCEFEEACEFFEGAD",
+      "length": 19,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "4:35",
+       "words": "from the sacrifice of the peace offerings and"
+      }
+     },
+     {
+      "phrase": "FEACFCEFEEACEFFEGA",
+      "length": 18,
+      "occurrences": 4,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "3:3",
+       "words": "of the sacrifice of the peace offering an"
+      }
+     },
+     {
+      "phrase": "FEACFCEFEEACEFFEG",
+      "length": 17,
+      "occurrences": 5,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "3:3",
+       "words": "of the sacrifice of the peace offering"
+      }
+     },
+     {
+      "phrase": "BEFEEDADEEAAE",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "4:4",
+       "words": "before the LORD And the priest that anointed"
+      }
+     },
+     {
+      "phrase": "BEFEEDADEEAA",
+      "length": 12,
+      "occurrences": 5,
+      "letter_control_max": 4,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "1:5",
+       "words": "before the LORD and the priests Aaron"
+      }
+     },
+     {
+      "phrase": "FEEDADEEAA",
+      "length": 10,
+      "occurrences": 6,
+      "letter_control_max": 5,
+      "word_control_max": 5,
+      "first_source": {
+       "at": "1:5",
+       "words": "before the LORD and the priests Aaron"
+      }
+     },
+     {
+      "phrase": "AFFEGADEBFEEDADEEBE",
+      "length": 19,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "8:28",
+       "words": "an offering made by fire the LORD And Moses the breast"
+      }
+     },
+     {
+      "phrase": "EAFFEGADEEAAE",
+      "length": 13,
+      "occurrences": 4,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "14:13",
+       "words": "trespass offering And the priest shall take"
+      }
+     },
+     {
+      "phrase": "EAFFEGADEEA",
+      "length": 11,
+      "occurrences": 8,
+      "letter_control_max": 4,
+      "word_control_max": 4,
+      "first_source": {
+       "at": "2:15",
+       "words": "meat offering And the priest shall"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "F",
+     "deviation_pp": 4.07
+    },
+    {
+     "letter": "C",
+     "deviation_pp": -3.16
+    }
+   ],
+   "distribution": {
+    "notes": 33081,
+    "counts": {
+     "A": 8472,
+     "B": 1872,
+     "C": 1676,
+     "D": 3734,
+     "E": 12201,
+     "F": 3550,
+     "G": 1576
+    },
+    "pct": {
+     "A": 25.6,
+     "B": 5.7,
+     "C": 5.1,
+     "D": 11.3,
+     "E": 36.9,
+     "F": 10.7,
+     "G": 4.8
+    },
+    "E_pct": 36.9,
+    "A_pct": 25.6,
+    "EA_pct": 62.5,
+    "chi2": 1524.76,
+    "chi2_p": 0.0,
+    "tvd": 0.0666,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Numbers": {
+   "book": "Numbers",
+   "volume": "I",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 5.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0487
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 37.4,
+    "segments": 36,
+    "segment_agreement_pct": 97.2,
+    "finalis_agreement_pct": 61.1
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 7119,
+    "prose_identical_core": 876,
+    "prose_formula_coverage": 991,
+    "control_tested": 1874,
+    "survivors": [
+     {
+      "phrase": "EEABEACEFECGEGAEEEA",
+      "length": 19,
+      "occurrences": 4,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "4:39",
+       "words": "the the tabernacle of the congregation Even those that"
+      }
+     },
+     {
+      "phrase": "EEFAECGEGAFECDEFAEA",
+      "length": 19,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "1:2",
+       "words": "ye the of all the congregation of the children of Israel after"
+      }
+     },
+     {
+      "phrase": "AFECDEFAEA",
+      "length": 10,
+      "occurrences": 10,
+      "letter_control_max": 6,
+      "word_control_max": 9,
+      "first_source": {
+       "at": "1:2",
+       "words": "congregation of the children of Israel after"
+      }
+     },
+     {
+      "phrase": "AFECDEFAE",
+      "length": 9,
+      "occurrences": 21,
+      "letter_control_max": 14,
+      "word_control_max": 16,
+      "first_source": {
+       "at": "1:2",
+       "words": "congregation of the children of Israel"
+      }
+     },
+     {
+      "phrase": "FECDEFAEADEAGE",
+      "length": 14,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "3:38",
+       "words": "of the children of Israel and the stranger"
+      }
+     },
+     {
+      "phrase": "FECDEFAEADEADE",
+      "length": 14,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "25:8",
+       "words": "from the children of Israel And those that died"
+      }
+     },
+     {
+      "phrase": "FECDEFAEADEA",
+      "length": 12,
+      "occurrences": 6,
+      "letter_control_max": 3,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "3:38",
+       "words": "of the children of Israel and the stranger"
+      }
+     },
+     {
+      "phrase": "FECDEFAEA",
+      "length": 9,
+      "occurrences": 37,
+      "letter_control_max": 14,
+      "word_control_max": 16,
+      "first_source": {
+       "at": "1:2",
+       "words": "of the children of Israel after"
+      }
+     },
+     {
+      "phrase": "FECDEFAE",
+      "length": 8,
+      "occurrences": 73,
+      "letter_control_max": 31,
+      "word_control_max": 31,
+      "first_source": {
+       "at": "1:2",
+       "words": "of the children of Israel"
+      }
+     },
+     {
+      "phrase": "ECDEFAEADEEE",
+      "length": 12,
+      "occurrences": 6,
+      "letter_control_max": 3,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "1:53",
+       "words": "the children of Israel and the Levites"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "F",
+     "deviation_pp": 3.87
+    },
+    {
+     "letter": "C",
+     "deviation_pp": -3.06
+    }
+   ],
+   "distribution": {
+    "notes": 48303,
+    "counts": {
+     "A": 11826,
+     "B": 2262,
+     "C": 2507,
+     "D": 6379,
+     "E": 18071,
+     "F": 5061,
+     "G": 2197
+    },
+    "pct": {
+     "A": 24.5,
+     "B": 4.7,
+     "C": 5.2,
+     "D": 13.2,
+     "E": 37.4,
+     "F": 10.5,
+     "G": 4.5
+    },
+    "E_pct": 37.4,
+    "A_pct": 24.5,
+    "EA_pct": 61.9,
+    "chi2": 1823.95,
+    "chi2_p": 0.0,
+    "tvd": 0.0487,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Deuteronomy": {
+   "book": "Deuteronomy",
+   "volume": "I",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 11.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0396
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 38.2,
+    "segments": 34,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 50.0
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 4860,
+    "prose_identical_core": 351,
+    "prose_formula_coverage": 416,
+    "control_tested": 1017,
+    "survivors": [
+     {
+      "phrase": "DEEADCEDAEFAEA",
+      "length": 14,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "1:8",
+       "words": "and possess the land which the LORD sware fathers Abraham"
+      }
+     },
+     {
+      "phrase": "EEADCEDAEFAE",
+      "length": 12,
+      "occurrences": 5,
+      "letter_control_max": 3,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "1:8",
+       "words": "possess the land which the LORD sware fathers"
+      }
+     },
+     {
+      "phrase": "EADCEDAEFAEGEE",
+      "length": 14,
+      "occurrences": 4,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "11:9",
+       "words": "the land which the LORD sware fathers give them"
+      }
+     },
+     {
+      "phrase": "EAADADEAADEEEAGAE",
+      "length": 17,
+      "occurrences": 3,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "12:12",
+       "words": "menservants and maidservants and the Levite that gates"
+      }
+     },
+     {
+      "phrase": "EAADADEAADEEE",
+      "length": 13,
+      "occurrences": 4,
+      "letter_control_max": 3,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "12:12",
+       "words": "menservants and maidservants and the Levite"
+      }
+     },
+     {
+      "phrase": "ECADEFEDGDAD",
+      "length": 12,
+      "occurrences": 4,
+      "letter_control_max": 3,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "1:26",
+       "words": "the commandment of the LORD God And"
+      }
+     },
+     {
+      "phrase": "ECADEFEDGDA",
+      "length": 11,
+      "occurrences": 5,
+      "letter_control_max": 4,
+      "word_control_max": 4,
+      "first_source": {
+       "at": "1:26",
+       "words": "the commandment of the LORD God And"
+      }
+     },
+     {
+      "phrase": "ECADEFEDGD",
+      "length": 10,
+      "occurrences": 9,
+      "letter_control_max": 6,
+      "word_control_max": 6,
+      "first_source": {
+       "at": "1:26",
+       "words": "the commandment of the LORD God"
+      }
+     },
+     {
+      "phrase": "EEABFDCEEADGEEADADEDE",
+      "length": 21,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "24:1",
+       "words": "write her a bill of divorcement and give her hand and send her"
+      }
+     },
+     {
+      "phrase": "ECDEFEACDEEADEABE",
+      "length": 17,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "2:4",
+       "words": "the children of Esau which dwell Seir and they shall be"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.36
+    },
+    {
+     "letter": "D",
+     "deviation_pp": 2.37
+    }
+   ],
+   "distribution": {
+    "notes": 36578,
+    "counts": {
+     "A": 9157,
+     "B": 1531,
+     "C": 1799,
+     "D": 5493,
+     "E": 13984,
+     "F": 2554,
+     "G": 2060
+    },
+    "pct": {
+     "A": 25.0,
+     "B": 4.2,
+     "C": 4.9,
+     "D": 15.0,
+     "E": 38.2,
+     "F": 7.0,
+     "G": 5.6
+    },
+    "E_pct": 38.2,
+    "A_pct": 25.0,
+    "EA_pct": 63.2,
+    "chi2": 690.83,
+    "chi2_p": 5.833376941038764e-146,
+    "tvd": 0.0396,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Joshua": {
+   "book": "Joshua",
+   "volume": "I",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 3.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0527
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 36.6,
+    "segments": 24,
+    "segment_agreement_pct": 95.8,
+    "finalis_agreement_pct": 37.5
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 3267,
+    "prose_identical_core": 306,
+    "prose_formula_coverage": 359,
+    "control_tested": 690,
+    "survivors": [
+     {
+      "phrase": "ECDEFAEEE",
+      "length": 9,
+      "occurrences": 16,
+      "letter_control_max": 7,
+      "word_control_max": 9,
+      "first_source": {
+       "at": "1:2",
+       "words": "the children of Israel Every"
+      }
+     },
+     {
+      "phrase": "BEEADEGADEA",
+      "length": 11,
+      "occurrences": 5,
+      "letter_control_max": 3,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "1:12",
+       "words": "Reubenites and the Gadites and"
+      }
+     },
+     {
+      "phrase": "FECDEFAEA",
+      "length": 9,
+      "occurrences": 12,
+      "letter_control_max": 7,
+      "word_control_max": 9,
+      "first_source": {
+       "at": "4:5",
+       "words": "of the children of Israel That"
+      }
+     },
+     {
+      "phrase": "ECAAAEEEEEEADEEBEE",
+      "length": 18,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "9:1",
+       "words": "the Canaanite the Perizzite the Hivite and the Jebusite heard"
+      }
+     },
+     {
+      "phrase": "AADECDEFAE",
+      "length": 10,
+      "occurrences": 7,
+      "letter_control_max": 4,
+      "word_control_max": 5,
+      "first_source": {
+       "at": "3:9",
+       "words": "Joshua said the children of Israel"
+      }
+     },
+     {
+      "phrase": "ADECDEFAE",
+      "length": 9,
+      "occurrences": 17,
+      "letter_control_max": 7,
+      "word_control_max": 9,
+      "first_source": {
+       "at": "3:9",
+       "words": "said the children of Israel"
+      }
+     },
+     {
+      "phrase": "ADECDEFA",
+      "length": 8,
+      "occurrences": 20,
+      "letter_control_max": 15,
+      "word_control_max": 17,
+      "first_source": {
+       "at": "3:9",
+       "words": "said the children of Israel"
+      }
+     },
+     {
+      "phrase": "EFEBEFECDEFAEA",
+      "length": 14,
+      "occurrences": 5,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "4:5",
+       "words": "number of the tribes of the children of Israel That"
+      }
+     },
+     {
+      "phrase": "EFEBEFECDEFAE",
+      "length": 13,
+      "occurrences": 7,
+      "letter_control_max": 3,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "4:5",
+       "words": "number of the tribes of the children of Israel"
+      }
+     },
+     {
+      "phrase": "EFEBEFECDEFA",
+      "length": 12,
+      "occurrences": 9,
+      "letter_control_max": 3,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "4:5",
+       "words": "number of the tribes of the children of Israel"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -2.76
+    },
+    {
+     "letter": "D",
+     "deviation_pp": 2.67
+    }
+   ],
+   "distribution": {
+    "notes": 26981,
+    "counts": {
+     "A": 6925,
+     "B": 1243,
+     "C": 1483,
+     "D": 4116,
+     "E": 9881,
+     "F": 2084,
+     "G": 1249
+    },
+    "pct": {
+     "A": 25.7,
+     "B": 4.6,
+     "C": 5.5,
+     "D": 15.3,
+     "E": 36.6,
+     "F": 7.7,
+     "G": 4.6
+    },
+    "E_pct": 36.6,
+    "A_pct": 25.7,
+    "EA_pct": 62.3,
+    "chi2": 562.84,
+    "chi2_p": 2.4063208801301805e-118,
+    "tvd": 0.0527,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Judges": {
+   "book": "Judges",
+   "volume": "I",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0541
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 37.7,
+    "segments": 21,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 28.6
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 3370,
+    "prose_identical_core": 228,
+    "prose_formula_coverage": 236,
+    "control_tested": 760,
+    "survivors": [
+     {
+      "phrase": "ECDEFAEADE",
+      "length": 10,
+      "occurrences": 9,
+      "letter_control_max": 4,
+      "word_control_max": 6,
+      "first_source": {
+       "at": "4:23",
+       "words": "the children of Israel And the"
+      }
+     },
+     {
+      "phrase": "ECDEFAEAD",
+      "length": 9,
+      "occurrences": 11,
+      "letter_control_max": 9,
+      "word_control_max": 10,
+      "first_source": {
+       "at": "4:3",
+       "words": "the children of Israel And"
+      }
+     },
+     {
+      "phrase": "AGAECAAAEADEE",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "1:3",
+       "words": "against the Canaanites and likewise"
+      }
+     },
+     {
+      "phrase": "EEAEADEDADGDEEEEAAE",
+      "length": 19,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "7:1",
+       "words": "Moreh the valley And the LORD said Gideon The people that are"
+      }
+     },
+     {
+      "phrase": "FEDADEEDBAAADAAADE",
+      "length": 18,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "2:13",
+       "words": "forsook the LORD and served Baal and Ashtaroth And the"
+      }
+     },
+     {
+      "phrase": "FEDADEEDBAAAD",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "2:11",
+       "words": "of the LORD and served Baalim And"
+      }
+     },
+     {
+      "phrase": "EDEAGECAAAEEA",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "1:32",
+       "words": "Asherites dwelt among the Canaanites the inhabitants"
+      }
+     },
+     {
+      "phrase": "ADECDEFAEE",
+      "length": 10,
+      "occurrences": 9,
+      "letter_control_max": 4,
+      "word_control_max": 6,
+      "first_source": {
+       "at": "3:8",
+       "words": "and the children of Israel served"
+      }
+     },
+     {
+      "phrase": "ADAAADEAGEFEDA",
+      "length": 14,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "2:13",
+       "words": "and Ashtaroth And the anger of the LORD was"
+      }
+     },
+     {
+      "phrase": "ADEAGEFEDA",
+      "length": 10,
+      "occurrences": 10,
+      "letter_control_max": 4,
+      "word_control_max": 6,
+      "first_source": {
+       "at": "2:14",
+       "words": "And the anger of the LORD was"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "D",
+     "deviation_pp": 3.97
+    },
+    {
+     "letter": "C",
+     "deviation_pp": -3.76
+    }
+   ],
+   "distribution": {
+    "notes": 26691,
+    "counts": {
+     "A": 6836,
+     "B": 1123,
+     "C": 1207,
+     "D": 4426,
+     "E": 10075,
+     "F": 1807,
+     "G": 1217
+    },
+    "pct": {
+     "A": 25.6,
+     "B": 4.2,
+     "C": 4.5,
+     "D": 16.6,
+     "E": 37.7,
+     "F": 6.8,
+     "G": 4.6
+    },
+    "E_pct": 37.7,
+    "A_pct": 25.6,
+    "EA_pct": 63.3,
+    "chi2": 897.51,
+    "chi2_p": 1.296713364531842e-190,
+    "tvd": 0.0541,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Ruth": {
+   "book": "Ruth",
+   "volume": "I",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 4.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0668
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 37.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 25.0
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 117,
+    "prose_identical_core": 8,
+    "prose_formula_coverage": 9,
+    "control_tested": 13,
+    "survivors": [
+     {
+      "phrase": "AADEDAGEA",
+      "length": 9,
+      "occurrences": 5,
+      "letter_control_max": 3,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "1:7",
+       "words": "was and her daughters law"
+      }
+     },
+     {
+      "phrase": "ADAADEDAGEA",
+      "length": 11,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "1:8",
+       "words": "And Naomi said her daughters law"
+      }
+     },
+     {
+      "phrase": "BEGAAADABEGAAADAB",
+      "length": 17,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "4:19",
+       "words": "begat Ram and Ram begat Amminadab"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -4.86
+    },
+    {
+     "letter": "D",
+     "deviation_pp": 3.27
+    }
+   ],
+   "distribution": {
+    "notes": 3403,
+    "counts": {
+     "A": 928,
+     "B": 160,
+     "C": 115,
+     "D": 540,
+     "E": 1266,
+     "F": 232,
+     "G": 162
+    },
+    "pct": {
+     "A": 27.3,
+     "B": 4.7,
+     "C": 3.4,
+     "D": 15.9,
+     "E": 37.2,
+     "F": 6.8,
+     "G": 4.8
+    },
+    "E_pct": 37.2,
+    "A_pct": 27.3,
+    "EA_pct": 64.5,
+    "chi2": 148.7,
+    "chi2_p": 1.4547584104435743e-29,
+    "tvd": 0.0668,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "1 Samuel": {
+   "book": "1 Samuel",
+   "volume": "I",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0809
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 36.6,
+    "segments": 31,
+    "segment_agreement_pct": 93.5,
+    "finalis_agreement_pct": 38.7
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 5069,
+    "prose_identical_core": 182,
+    "prose_formula_coverage": 189,
+    "control_tested": 1180,
+    "survivors": [
+     {
+      "phrase": "ADFEDADECAEDA",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "19:10",
+       "words": "David fled and escaped that"
+      }
+     },
+     {
+      "phrase": "GAEEDEEEGEEAD",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "8:4",
+       "words": "gathered themselves together and"
+      }
+     },
+     {
+      "phrase": "DEEEAEEEEABDEDEADAA",
+      "length": 19,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "13:15",
+       "words": "numbered the people that were present about hundred men And Saul and"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "D",
+     "deviation_pp": 4.87
+    },
+    {
+     "letter": "C",
+     "deviation_pp": -4.36
+    }
+   ],
+   "distribution": {
+    "notes": 34350,
+    "counts": {
+     "A": 9439,
+     "B": 1268,
+     "C": 1351,
+     "D": 6022,
+     "E": 12561,
+     "F": 2229,
+     "G": 1480
+    },
+    "pct": {
+     "A": 27.5,
+     "B": 3.7,
+     "C": 3.9,
+     "D": 17.5,
+     "E": 36.6,
+     "F": 6.5,
+     "G": 4.3
+    },
+    "E_pct": 36.6,
+    "A_pct": 27.5,
+    "EA_pct": 64.1,
+    "chi2": 1796.53,
+    "chi2_p": 0.0,
+    "tvd": 0.0809,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "2 Samuel": {
+   "book": "2 Samuel",
+   "volume": "I",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 6.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0839
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 35.1,
+    "segments": 24,
+    "segment_agreement_pct": 95.8,
+    "finalis_agreement_pct": 50.0
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 3296,
+    "prose_identical_core": 162,
+    "prose_formula_coverage": 136,
+    "control_tested": 568,
+    "survivors": [
+     {
+      "phrase": "ADCAEAAFEFEAAABAADE",
+      "length": 19,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "13:23",
+       "words": "And came pass after full years that Absalom had sheepshearers"
+      }
+     },
+     {
+      "phrase": "EEEFDAEEBEEEBAEEAD",
+      "length": 18,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "24:7",
+       "words": "they went the of Judah even Beersheba when they had"
+      }
+     },
+     {
+      "phrase": "EEFEEGAEADAEGAEAD",
+      "length": 17,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "13:30",
+       "words": "them left Then the king arose and tare garments and"
+      }
+     },
+     {
+      "phrase": "EEFDAEEBEEEBA",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "17:11",
+       "words": "thee from Dan even Beersheba"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -4.56
+    },
+    {
+     "letter": "D",
+     "deviation_pp": 4.47
+    }
+   ],
+   "distribution": {
+    "notes": 28651,
+    "counts": {
+     "A": 7919,
+     "B": 1445,
+     "C": 1063,
+     "D": 4888,
+     "E": 10067,
+     "F": 1882,
+     "G": 1387
+    },
+    "pct": {
+     "A": 27.6,
+     "B": 5.0,
+     "C": 3.7,
+     "D": 17.1,
+     "E": 35.1,
+     "F": 6.6,
+     "G": 4.8
+    },
+    "E_pct": 35.1,
+    "A_pct": 27.6,
+    "EA_pct": 62.7,
+    "chi2": 1437.09,
+    "chi2_p": 2.2545676133450083e-307,
+    "tvd": 0.0839,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "1 Kings": {
+   "book": "1 Kings",
+   "volume": "I",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 2.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0672
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 35.6,
+    "segments": 22,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 40.9
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 4092,
+    "prose_identical_core": 300,
+    "prose_formula_coverage": 283,
+    "control_tested": 809,
+    "survivors": [
+     {
+      "phrase": "FEBAEFEBAADE",
+      "length": 12,
+      "occurrences": 4,
+      "letter_control_max": 3,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "16:3",
+       "words": "of Jeroboam the of Nebat that dieth"
+      }
+     },
+     {
+      "phrase": "AAGFDAADEGEDEA",
+      "length": 14,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "15:25",
+       "words": "Asa king of Judah and reigned over Israel"
+      }
+     },
+     {
+      "phrase": "ADEGFAEADEA",
+      "length": 11,
+      "occurrences": 5,
+      "letter_control_max": 3,
+      "word_control_max": 4,
+      "first_source": {
+       "at": "22:3",
+       "words": "And the king of Israel said servants"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "D",
+     "deviation_pp": 3.47
+    },
+    {
+     "letter": "C",
+     "deviation_pp": -3.46
+    }
+   ],
+   "distribution": {
+    "notes": 33587,
+    "counts": {
+     "A": 9005,
+     "B": 1544,
+     "C": 1599,
+     "D": 5405,
+     "E": 11943,
+     "F": 2418,
+     "G": 1673
+    },
+    "pct": {
+     "A": 26.8,
+     "B": 4.6,
+     "C": 4.8,
+     "D": 16.1,
+     "E": 35.6,
+     "F": 7.2,
+     "G": 5.0
+    },
+    "E_pct": 35.6,
+    "A_pct": 26.8,
+    "EA_pct": 62.4,
+    "chi2": 1025.01,
+    "chi2_p": 3.485462604160488e-218,
+    "tvd": 0.0672,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "2 Kings": {
+   "book": "2 Kings",
+   "volume": "I",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0708
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 36.0,
+    "segments": 25,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 28.0
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 4310,
+    "prose_identical_core": 312,
+    "prose_formula_coverage": 336,
+    "control_tested": 1002,
+    "survivors": [
+     {
+      "phrase": "ADEEFEACFAA",
+      "length": 11,
+      "occurrences": 7,
+      "letter_control_max": 5,
+      "word_control_max": 5,
+      "first_source": {
+       "at": "1:17",
+       "words": "had the rest of the acts of Ahaziah"
+      }
+     },
+     {
+      "phrase": "ADEEFEACFA",
+      "length": 10,
+      "occurrences": 9,
+      "letter_control_max": 5,
+      "word_control_max": 6,
+      "first_source": {
+       "at": "1:17",
+       "words": "had the rest of the acts of Ahaziah"
+      }
+     },
+     {
+      "phrase": "ADEEFEACFEAADAAEDD",
+      "length": 18,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "15:31",
+       "words": "And the rest of the acts of Pekah and all that he did"
+      }
+     },
+     {
+      "phrase": "ADEEFEACF",
+      "length": 9,
+      "occurrences": 14,
+      "letter_control_max": 8,
+      "word_control_max": 10,
+      "first_source": {
+       "at": "1:17",
+       "words": "had the rest of the acts of"
+      }
+     },
+     {
+      "phrase": "DEEFEACFAA",
+      "length": 10,
+      "occurrences": 9,
+      "letter_control_max": 5,
+      "word_control_max": 6,
+      "first_source": {
+       "at": "1:17",
+       "words": "had the rest of the acts of Ahaziah"
+      }
+     },
+     {
+      "phrase": "DEEFEACFA",
+      "length": 9,
+      "occurrences": 11,
+      "letter_control_max": 8,
+      "word_control_max": 10,
+      "first_source": {
+       "at": "1:17",
+       "words": "had the rest of the acts of Ahaziah"
+      }
+     },
+     {
+      "phrase": "EEFEACFAA",
+      "length": 9,
+      "occurrences": 11,
+      "letter_control_max": 8,
+      "word_control_max": 10,
+      "first_source": {
+       "at": "1:18",
+       "words": "the rest of the acts of Ahaziah"
+      }
+     },
+     {
+      "phrase": "EAEAEADEAE",
+      "length": 10,
+      "occurrences": 10,
+      "letter_control_max": 5,
+      "word_control_max": 6,
+      "first_source": {
+       "at": "8:17",
+       "words": "years Jerusalem And he walked"
+      }
+     },
+     {
+      "phrase": "EAEAEADEA",
+      "length": 9,
+      "occurrences": 11,
+      "letter_control_max": 8,
+      "word_control_max": 10,
+      "first_source": {
+       "at": "2:16",
+       "words": "some mountain some valley And he said"
+      }
+     },
+     {
+      "phrase": "AEGEAEAAAADEGEDEEE",
+      "length": 18,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "13:1",
+       "words": "began reign over Israel Samaria and reigned seventeen"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.66
+    },
+    {
+     "letter": "A",
+     "deviation_pp": 3.11
+    }
+   ],
+   "distribution": {
+    "notes": 32368,
+    "counts": {
+     "A": 8867,
+     "B": 1194,
+     "C": 1492,
+     "D": 5093,
+     "E": 11663,
+     "F": 2429,
+     "G": 1630
+    },
+    "pct": {
+     "A": 27.4,
+     "B": 3.7,
+     "C": 4.6,
+     "D": 15.7,
+     "E": 36.0,
+     "F": 7.5,
+     "G": 5.0
+    },
+    "E_pct": 36.0,
+    "A_pct": 27.4,
+    "EA_pct": 63.4,
+    "chi2": 1051.62,
+    "chi2_p": 6.11995303348431e-224,
+    "tvd": 0.0708,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "1 Chronicles": {
+   "book": "1 Chronicles",
+   "volume": "I",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 8.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0894
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 35.2,
+    "segments": 29,
+    "segment_agreement_pct": 82.8,
+    "finalis_agreement_pct": 44.8
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 4140,
+    "prose_identical_core": 221,
+    "prose_formula_coverage": 206,
+    "control_tested": 1097,
+    "survivors": [
+     {
+      "phrase": "AADABEGAAAADA",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "2:10",
+       "words": "Judah And Nahshon begat Salma and Salma"
+      }
+     },
+     {
+      "phrase": "BEGAAADABEGAAAA",
+      "length": 15,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "6:13",
+       "words": "begat Hilkiah and Hilkiah begat Azariah"
+      }
+     },
+     {
+      "phrase": "BEGAAADABEGAAA",
+      "length": 14,
+      "occurrences": 4,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "6:12",
+       "words": "begat Shallum And Shallum begat Hilkiah and"
+      }
+     },
+     {
+      "phrase": "BEGAEAAADEAABEGAEA",
+      "length": 18,
+      "occurrences": 3,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "2:41",
+       "words": "begat Jekamiah and Jekamiah begat Elishama"
+      }
+     },
+     {
+      "phrase": "AABEGAAAADAABEGAAA",
+      "length": 18,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "2:40",
+       "words": "Eleasah begat Sisamai and Sisamai begat Shallum And"
+      }
+     },
+     {
+      "phrase": "AABEGAAAADAABEGAA",
+      "length": 17,
+      "occurrences": 4,
+      "letter_control_max": 0,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "2:36",
+       "words": "Attai begat Nathan and Nathan begat Zabad"
+      }
+     },
+     {
+      "phrase": "AABEGAAAADAA",
+      "length": 12,
+      "occurrences": 5,
+      "letter_control_max": 3,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "2:36",
+       "words": "Attai begat Nathan and Nathan"
+      }
+     },
+     {
+      "phrase": "ADAAABEGAAAAADAAABEGAA",
+      "length": 22,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "6:9",
+       "words": "And Ahimaaz begat Azariah and Azariah begat Johanan"
+      }
+     },
+     {
+      "phrase": "BEGAAAAADAAABEGAAAA",
+      "length": 19,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "6:8",
+       "words": "begat Ahimaaz And Ahimaaz begat Azariah"
+      }
+     },
+     {
+      "phrase": "BEGAAAAADAAABEGAA",
+      "length": 17,
+      "occurrences": 4,
+      "letter_control_max": 0,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "6:7",
+       "words": "begat Amariah and Amariah begat Ahitub"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -4.46
+    },
+    {
+     "letter": "A",
+     "deviation_pp": 3.81
+    }
+   ],
+   "distribution": {
+    "notes": 30950,
+    "counts": {
+     "A": 8699,
+     "B": 1620,
+     "C": 1179,
+     "D": 4685,
+     "E": 10906,
+     "F": 2613,
+     "G": 1248
+    },
+    "pct": {
+     "A": 28.1,
+     "B": 5.2,
+     "C": 3.8,
+     "D": 15.1,
+     "E": 35.2,
+     "F": 8.4,
+     "G": 4.0
+    },
+    "E_pct": 35.2,
+    "A_pct": 28.1,
+    "EA_pct": 63.3,
+    "chi2": 1533.93,
+    "chi2_p": 0.0,
+    "tvd": 0.0894,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "2 Chronicles": {
+   "book": "2 Chronicles",
+   "volume": "I",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0559
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 36.7,
+    "segments": 36,
+    "segment_agreement_pct": 97.2,
+    "finalis_agreement_pct": 16.7
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 4957,
+    "prose_identical_core": 355,
+    "prose_formula_coverage": 364,
+    "control_tested": 957,
+    "survivors": [
+     {
+      "phrase": "EEAADEEADADDEDEEEE",
+      "length": 18,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "2:2",
+       "words": "hew the mountain and three thousand and hundred oversee them"
+      }
+     },
+     {
+      "phrase": "EEADEEBEGA",
+      "length": 10,
+      "occurrences": 12,
+      "letter_control_max": 4,
+      "word_control_max": 5,
+      "first_source": {
+       "at": "20:21",
+       "words": "ever And when they began"
+      }
+     },
+     {
+      "phrase": "EAEEEFEAFEAEEDBEAD",
+      "length": 18,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "8:13",
+       "words": "year even the feast of unleavened bread"
+      }
+     },
+     {
+      "phrase": "EEEFEAFEAEEDBEADEE",
+      "length": 18,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "30:13",
+       "words": "keep the feast of unleavened bread the second"
+      }
+     },
+     {
+      "phrase": "FEEFEDADE",
+      "length": 9,
+      "occurrences": 12,
+      "letter_control_max": 8,
+      "word_control_max": 11,
+      "first_source": {
+       "at": "12:9",
+       "words": "of the house of the LORD and the"
+      }
+     },
+     {
+      "phrase": "EADEEBEGA",
+      "length": 9,
+      "occurrences": 17,
+      "letter_control_max": 8,
+      "word_control_max": 11,
+      "first_source": {
+       "at": "12:13",
+       "words": "years old when he began"
+      }
+     },
+     {
+      "phrase": "EGACEEEAEAAFAEEEE",
+      "length": 17,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "15:17",
+       "words": "the high places were taken away of Israel nevertheless"
+      }
+     },
+     {
+      "phrase": "DEABAFEAE",
+      "length": 9,
+      "occurrences": 14,
+      "letter_control_max": 8,
+      "word_control_max": 11,
+      "first_source": {
+       "at": "20:15",
+       "words": "and ye inhabitants of Jerusalem"
+      }
+     },
+     {
+      "phrase": "FEEADEEBEGA",
+      "length": 11,
+      "occurrences": 5,
+      "letter_control_max": 3,
+      "word_control_max": 4,
+      "first_source": {
+       "at": "20:21",
+       "words": "for ever And when they began"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.46
+    },
+    {
+     "letter": "D",
+     "deviation_pp": 3.17
+    }
+   ],
+   "distribution": {
+    "notes": 37604,
+    "counts": {
+     "A": 9556,
+     "B": 1480,
+     "C": 1805,
+     "D": 5941,
+     "E": 13804,
+     "F": 2981,
+     "G": 2037
+    },
+    "pct": {
+     "A": 25.4,
+     "B": 3.9,
+     "C": 4.8,
+     "D": 15.8,
+     "E": 36.7,
+     "F": 7.9,
+     "G": 5.4
+    },
+    "E_pct": 36.7,
+    "A_pct": 25.4,
+    "EA_pct": 62.1,
+    "chi2": 1012.57,
+    "chi2_p": 1.7049566346757216e-215,
+    "tvd": 0.0559,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Ezra": {
+   "book": "Ezra",
+   "volume": "I",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0523
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 37.5,
+    "segments": 10,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 60.0
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 839,
+    "prose_identical_core": 94,
+    "prose_formula_coverage": 113,
+    "control_tested": 140,
+    "survivors": [
+     {
+      "phrase": "ECDEFAAECDEFA",
+      "length": 13,
+      "occurrences": 4,
+      "letter_control_max": 3,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "2:43",
+       "words": "the children of Hasupha the children of Tabbaoth"
+      }
+     },
+     {
+      "phrase": "AECDEFEAECDEFAAECDEFEAECDEFA",
+      "length": 28,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "2:53",
+       "words": "Barkos the children of Sisera the children of Thamah The children of Neziah the children of Hatipha"
+      }
+     },
+     {
+      "phrase": "EAECDEFAAECDEFE",
+      "length": 15,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "2:49",
+       "words": "Besai The children of Asnah the children of Mehunim"
+      }
+     },
+     {
+      "phrase": "ABECDEFAAECDEF",
+      "length": 14,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "2:42",
+       "words": "Akkub the children of Hatita the children of"
+      }
+     },
+     {
+      "phrase": "AECDEFBAECDEFEDA",
+      "length": 16,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "2:51",
+       "words": "Harhur The children of Bazluth the children of Mehida"
+      }
+     },
+     {
+      "phrase": "AECDEFBAECDEFE",
+      "length": 14,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "2:51",
+       "words": "Harhur The children of Bazluth the children of Mehida"
+      }
+     },
+     {
+      "phrase": "AECDEFAAECDEF",
+      "length": 13,
+      "occurrences": 6,
+      "letter_control_max": 3,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "2:43",
+       "words": "Ziha the children of Hasupha the children of"
+      }
+     },
+     {
+      "phrase": "AECDEFEAECDEFA",
+      "length": 14,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "2:53",
+       "words": "Barkos the children of Sisera the children of Thamah"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "F",
+     "deviation_pp": 2.87
+    },
+    {
+     "letter": "C",
+     "deviation_pp": -2.86
+    }
+   ],
+   "distribution": {
+    "notes": 11060,
+    "counts": {
+     "A": 2618,
+     "B": 453,
+     "C": 593,
+     "D": 1658,
+     "E": 4151,
+     "F": 1051,
+     "G": 536
+    },
+    "pct": {
+     "A": 23.7,
+     "B": 4.1,
+     "C": 5.4,
+     "D": 15.0,
+     "E": 37.5,
+     "F": 9.5,
+     "G": 4.8
+    },
+    "E_pct": 37.5,
+    "A_pct": 23.7,
+    "EA_pct": 61.2,
+    "chi2": 328.52,
+    "chi2_p": 6.281789609764771e-68,
+    "tvd": 0.0523,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Nehemiah": {
+   "book": "Nehemiah",
+   "volume": "I",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 9.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0511
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 38.2,
+    "segments": 13,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 38.5
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 1403,
+    "prose_identical_core": 100,
+    "prose_formula_coverage": 102,
+    "control_tested": 285,
+    "survivors": [
+     {
+      "phrase": "AECDEFEAECDEFAAECDEFEAECDEFA",
+      "length": 28,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "7:55",
+       "words": "Barkos the children of Sisera the children of Tamah The children of Neziah the children of Hatipha"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.76
+    },
+    {
+     "letter": "D",
+     "deviation_pp": 1.97
+    }
+   ],
+   "distribution": {
+    "notes": 15531,
+    "counts": {
+     "A": 3946,
+     "B": 675,
+     "C": 698,
+     "D": 2274,
+     "E": 5940,
+     "F": 1260,
+     "G": 738
+    },
+    "pct": {
+     "A": 25.4,
+     "B": 4.3,
+     "C": 4.5,
+     "D": 14.6,
+     "E": 38.2,
+     "F": 8.1,
+     "G": 4.8
+    },
+    "E_pct": 38.2,
+    "A_pct": 25.4,
+    "EA_pct": 63.6,
+    "chi2": 418.1,
+    "chi2_p": 3.584019963533266e-87,
+    "tvd": 0.0511,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Esther": {
+   "book": "Esther",
+   "volume": "I",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 28.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0463
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 39.1,
+    "segments": 10,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 30.0
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 565,
+    "prose_identical_core": 55,
+    "prose_formula_coverage": 52,
+    "control_tested": 68,
+    "survivors": [
+     {
+      "phrase": "DEADEDECEEAGEA",
+      "length": 14,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "3:15",
+       "words": "commandment and the decree was given Shushan"
+      }
+     },
+     {
+      "phrase": "ADBGEBACGEEEFECADCA",
+      "length": 19,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "6:9",
+       "words": "and bring horseback through the street of the city and proclaim"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -2.46
+    },
+    {
+     "letter": "D",
+     "deviation_pp": 1.87
+    }
+   ],
+   "distribution": {
+    "notes": 8177,
+    "counts": {
+     "A": 2036,
+     "B": 238,
+     "C": 475,
+     "D": 1184,
+     "E": 3195,
+     "F": 488,
+     "G": 561
+    },
+    "pct": {
+     "A": 24.9,
+     "B": 2.9,
+     "C": 5.8,
+     "D": 14.5,
+     "E": 39.1,
+     "F": 6.0,
+     "G": 6.9
+    },
+    "E_pct": 39.1,
+    "A_pct": 24.9,
+    "EA_pct": 64.0,
+    "chi2": 144.67,
+    "chi2_p": 1.0340107909936548e-28,
+    "tvd": 0.0463,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Job": {
+   "book": "Job",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 47.6,
+    "stability_criteria_met": true,
+    "tvd": 0.038
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 39.6,
+    "segments": 42,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 38.1
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 1940,
+    "prose_identical_core": 54,
+    "prose_formula_coverage": 49,
+    "control_tested": 278,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -2.66
+    },
+    {
+     "letter": "E",
+     "deviation_pp": 1.85
+    }
+   ],
+   "distribution": {
+    "notes": 23577,
+    "counts": {
+     "A": 5715,
+     "B": 983,
+     "C": 1310,
+     "D": 3290,
+     "E": 9335,
+     "F": 1713,
+     "G": 1231
+    },
+    "pct": {
+     "A": 24.2,
+     "B": 4.2,
+     "C": 5.6,
+     "D": 14.0,
+     "E": 39.6,
+     "F": 7.3,
+     "G": 5.2
+    },
+    "E_pct": 39.6,
+    "A_pct": 24.2,
+    "EA_pct": 63.8,
+    "chi2": 305.02,
+    "chi2_p": 6.884866613148968e-63,
+    "tvd": 0.038,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Psalms": {
+   "book": "Psalms",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "KEY HOLDS",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 61.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0565
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 41.2,
+    "segments": 150,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 44.7
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 8246,
+    "prose_identical_core": 231,
+    "prose_formula_coverage": 256,
+    "control_tested": 1828,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "E",
+     "deviation_pp": 3.45
+    },
+    {
+     "letter": "C",
+     "deviation_pp": -3.16
+    }
+   ],
+   "distribution": {
+    "notes": 56244,
+    "counts": {
+     "A": 12627,
+     "B": 2110,
+     "C": 2882,
+     "D": 7676,
+     "E": 23190,
+     "F": 4308,
+     "G": 3451
+    },
+    "pct": {
+     "A": 22.5,
+     "B": 3.8,
+     "C": 5.1,
+     "D": 13.6,
+     "E": 41.2,
+     "F": 7.7,
+     "G": 6.1
+    },
+    "E_pct": 41.2,
+    "A_pct": 22.5,
+    "EA_pct": 63.7,
+    "chi2": 1125.11,
+    "chi2_p": 7.697200862076607e-240,
+    "tvd": 0.0565,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Proverbs": {
+   "book": "Proverbs",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "KEY HOLDS",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 63.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0509
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 40.5,
+    "segments": 31,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 48.4
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 1422,
+    "prose_identical_core": 64,
+    "prose_formula_coverage": 56,
+    "control_tested": 149,
+    "survivors": [
+     {
+      "phrase": "EFAAGEADAEAE",
+      "length": 12,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "5:10",
+       "words": "house of a stranger And at the last when"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.06
+    },
+    {
+     "letter": "E",
+     "deviation_pp": 2.75
+    }
+   ],
+   "distribution": {
+    "notes": 19812,
+    "counts": {
+     "A": 4619,
+     "B": 977,
+     "C": 1025,
+     "D": 2361,
+     "E": 8017,
+     "F": 1684,
+     "G": 1129
+    },
+    "pct": {
+     "A": 23.3,
+     "B": 4.9,
+     "C": 5.2,
+     "D": 11.9,
+     "E": 40.5,
+     "F": 8.5,
+     "G": 5.7
+    },
+    "E_pct": 40.5,
+    "A_pct": 23.3,
+    "EA_pct": 63.8,
+    "chi2": 402.32,
+    "chi2_p": 8.850006252726209e-84,
+    "tvd": 0.0509,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Ecclesiastes": {
+   "book": "Ecclesiastes",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 43.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0421
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 39.4,
+    "segments": 12,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 50.0
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 280,
+    "prose_identical_core": 16,
+    "prose_formula_coverage": 11,
+    "control_tested": 18,
+    "survivors": [
+     {
+      "phrase": "GAGAAEDEDEEAEE",
+      "length": 14,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "1:13",
+       "words": "concerning all things that are done under heaven sore"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.56
+    },
+    {
+     "letter": "E",
+     "deviation_pp": 1.65
+    }
+   ],
+   "distribution": {
+    "notes": 7007,
+    "counts": {
+     "A": 1818,
+     "B": 321,
+     "C": 331,
+     "D": 878,
+     "E": 2760,
+     "F": 518,
+     "G": 381
+    },
+    "pct": {
+     "A": 25.9,
+     "B": 4.6,
+     "C": 4.7,
+     "D": 12.5,
+     "E": 39.4,
+     "F": 7.4,
+     "G": 5.4
+    },
+    "E_pct": 39.4,
+    "A_pct": 25.9,
+    "EA_pct": 65.3,
+    "chi2": 129.52,
+    "chi2_p": 1.6247511982250747e-25,
+    "tvd": 0.0421,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Song of Solomon": {
+   "book": "Song of Solomon",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "KEY HOLDS",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 71.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0692
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 41.6,
+    "segments": 8,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 50.0
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 81,
+    "prose_identical_core": 12,
+    "prose_formula_coverage": 10,
+    "control_tested": 7,
+    "survivors": [
+     {
+      "phrase": "EADEEEEEEFE",
+      "length": 11,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "1:6",
+       "words": "they made me the keeper of the"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "E",
+     "deviation_pp": 3.85
+    },
+    {
+     "letter": "C",
+     "deviation_pp": -2.96
+    }
+   ],
+   "distribution": {
+    "notes": 3359,
+    "counts": {
+     "A": 758,
+     "B": 183,
+     "C": 177,
+     "D": 384,
+     "E": 1399,
+     "F": 290,
+     "G": 168
+    },
+    "pct": {
+     "A": 22.6,
+     "B": 5.4,
+     "C": 5.3,
+     "D": 11.4,
+     "E": 41.6,
+     "F": 8.6,
+     "G": 5.0
+    },
+    "E_pct": 41.6,
+    "A_pct": 22.6,
+    "EA_pct": 64.2,
+    "chi2": 91.75,
+    "chi2_p": 1.3093419911709132e-17,
+    "tvd": 0.0692,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Isaiah": {
+   "book": "Isaiah",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 17.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0459
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 38.5,
+    "segments": 66,
+    "segment_agreement_pct": 98.5,
+    "finalis_agreement_pct": 45.5
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 6753,
+    "prose_identical_core": 133,
+    "prose_formula_coverage": 164,
+    "control_tested": 1367,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.66
+    },
+    {
+     "letter": "A",
+     "deviation_pp": 1.61
+    }
+   ],
+   "distribution": {
+    "notes": 49645,
+    "counts": {
+     "A": 12851,
+     "B": 2223,
+     "C": 2276,
+     "D": 6716,
+     "E": 19138,
+     "F": 3914,
+     "G": 2527
+    },
+    "pct": {
+     "A": 25.9,
+     "B": 4.5,
+     "C": 4.6,
+     "D": 13.5,
+     "E": 38.5,
+     "F": 7.9,
+     "G": 5.1
+    },
+    "E_pct": 38.5,
+    "A_pct": 25.9,
+    "EA_pct": 64.4,
+    "chi2": 1092.72,
+    "chi2_p": 7.8358520748052455e-233,
+    "tvd": 0.0459,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Jeremiah": {
+   "book": "Jeremiah",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 16.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0436
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 38.2,
+    "segments": 52,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 50.0
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 9126,
+    "prose_identical_core": 516,
+    "prose_formula_coverage": 680,
+    "control_tested": 2271,
+    "survivors": [
+     {
+      "phrase": "EEDFEDCAEEEAEE",
+      "length": 14,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "28:12",
+       "words": "Then the word of the LORD came Jeremiah the prophet"
+      }
+     },
+     {
+      "phrase": "EEEDFEDCAEE",
+      "length": 11,
+      "occurrences": 7,
+      "letter_control_max": 6,
+      "word_control_max": 4,
+      "first_source": {
+       "at": "1:11",
+       "words": "Moreover the word of the LORD came me"
+      }
+     },
+     {
+      "phrase": "EEEFEEAEEEGEAE",
+      "length": 14,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "8:10",
+       "words": "every one from the least even the greatest"
+      }
+     },
+     {
+      "phrase": "EEDECEFECAEBAC",
+      "length": 14,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "32:11",
+       "words": "the evidence of the purchase both that which"
+      }
+     },
+     {
+      "phrase": "ADGAFEEGDEEEADEADEEA",
+      "length": 20,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "25:6",
+       "words": "And go after other gods serve them and them and provoke me anger"
+      }
+     },
+     {
+      "phrase": "EEAEBAADAECAAFEGADA",
+      "length": 19,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "39:11",
+       "words": "Jeremiah Nebuzaradan the captain of the guard saying"
+      }
+     },
+     {
+      "phrase": "EDACAEEEAFEDAGEAEED",
+      "length": 19,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "11:1",
+       "words": "The word that came Jeremiah from the LORD saying Hear ye the words"
+      }
+     },
+     {
+      "phrase": "EAEDFEGDFAEBE",
+      "length": 13,
+      "occurrences": 7,
+      "letter_control_max": 3,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "9:15",
+       "words": "Therefore saith the LORD of the God of Israel Behold"
+      }
+     },
+     {
+      "phrase": "AEFAEGEEAADFGADEAD",
+      "length": 18,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "11:5",
+       "words": "have fathers give them a land flowing and honey as day"
+      }
+     },
+     {
+      "phrase": "ECAEDAACAE",
+      "length": 10,
+      "occurrences": 13,
+      "letter_control_max": 12,
+      "word_control_max": 7,
+      "first_source": {
+       "at": "13:19",
+       "words": "be carried away captive"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.06
+    },
+    {
+     "letter": "A",
+     "deviation_pp": 1.51
+    }
+   ],
+   "distribution": {
+    "notes": 57244,
+    "counts": {
+     "A": 14751,
+     "B": 2669,
+     "C": 2973,
+     "D": 7884,
+     "E": 21867,
+     "F": 4403,
+     "G": 2697
+    },
+    "pct": {
+     "A": 25.8,
+     "B": 4.7,
+     "C": 5.2,
+     "D": 13.8,
+     "E": 38.2,
+     "F": 7.7,
+     "G": 4.7
+    },
+    "E_pct": 38.2,
+    "A_pct": 25.8,
+    "EA_pct": 64.0,
+    "chi2": 1030.61,
+    "chi2_p": 2.146106109709851e-219,
+    "tvd": 0.0436,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Lamentations": {
+   "book": "Lamentations",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "KEY HOLDS",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 63.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0589
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 41.5,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 20.0
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 170,
+    "prose_identical_core": 13,
+    "prose_formula_coverage": 10,
+    "control_tested": 17,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "E",
+     "deviation_pp": 3.75
+    },
+    {
+     "letter": "C",
+     "deviation_pp": -2.66
+    }
+   ],
+   "distribution": {
+    "notes": 4677,
+    "counts": {
+     "A": 1084,
+     "B": 159,
+     "C": 263,
+     "D": 654,
+     "E": 1941,
+     "F": 347,
+     "G": 229
+    },
+    "pct": {
+     "A": 23.2,
+     "B": 3.4,
+     "C": 5.6,
+     "D": 14.0,
+     "E": 41.5,
+     "F": 7.4,
+     "G": 4.9
+    },
+    "E_pct": 41.5,
+    "A_pct": 23.2,
+    "EA_pct": 64.7,
+    "chi2": 91.15,
+    "chi2_p": 1.7445024414803876e-17,
+    "tvd": 0.0589,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Ezekiel": {
+   "book": "Ezekiel",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 29.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0497
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 38.9,
+    "segments": 48,
+    "segment_agreement_pct": 97.9,
+    "finalis_agreement_pct": 43.8
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 8727,
+    "prose_identical_core": 499,
+    "prose_formula_coverage": 628,
+    "control_tested": 2298,
+    "survivors": [
+     {
+      "phrase": "EEAEAEDGDEADEEEEDAGEEAB",
+      "length": 23,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "14:16",
+       "words": "were as live saith the Lord GOD they shall deliver neither daughters they shall be"
+      }
+     },
+     {
+      "phrase": "EDFEEADEAAAEDA",
+      "length": 14,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "7:4",
+       "words": "the midst of thee and ye shall that am the LORD saith"
+      }
+     },
+     {
+      "phrase": "EDFEEADEAAAED",
+      "length": 13,
+      "occurrences": 4,
+      "letter_control_max": 2,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "7:4",
+       "words": "the midst of thee and ye shall that am the LORD"
+      }
+     },
+     {
+      "phrase": "EEAEADEEEEDADEA",
+      "length": 15,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "37:2",
+       "words": "the open valley and they were very dry And he said"
+      }
+     },
+     {
+      "phrase": "EEFEAEAEDGDE",
+      "length": 12,
+      "occurrences": 5,
+      "letter_control_max": 4,
+      "word_control_max": 4,
+      "first_source": {
+       "at": "5:11",
+       "words": "Wherefore as live saith the Lord GOD Surely"
+      }
+     },
+     {
+      "phrase": "EEEFEAEDGDBECAEEAEA",
+      "length": 19,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "21:23",
+       "words": "taken Therefore saith the Lord GOD Because ye have made"
+      }
+     },
+     {
+      "phrase": "AEEEFEAEDGDBEDAAGAEE",
+      "length": 20,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "13:19",
+       "words": "hear lies Wherefore saith the Lord GOD Behold am against wherewith"
+      }
+     },
+     {
+      "phrase": "EEEFEAEDGDBE",
+      "length": 12,
+      "occurrences": 7,
+      "letter_control_max": 4,
+      "word_control_max": 4,
+      "first_source": {
+       "at": "5:6",
+       "words": "them Therefore saith the Lord GOD Because"
+      }
+     },
+     {
+      "phrase": "EEEFEAEDGDB",
+      "length": 11,
+      "occurrences": 8,
+      "letter_control_max": 7,
+      "word_control_max": 6,
+      "first_source": {
+       "at": "5:6",
+       "words": "them Therefore saith the Lord GOD Because"
+      }
+     },
+     {
+      "phrase": "EEFEAEDGDBECAEEA",
+      "length": 16,
+      "occurrences": 4,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "13:8",
+       "words": "Therefore saith the Lord GOD Because ye have"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.56
+    },
+    {
+     "letter": "D",
+     "deviation_pp": 1.57
+    }
+   ],
+   "distribution": {
+    "notes": 52650,
+    "counts": {
+     "A": 13269,
+     "B": 2505,
+     "C": 2498,
+     "D": 7468,
+     "E": 20468,
+     "F": 4046,
+     "G": 2396
+    },
+    "pct": {
+     "A": 25.2,
+     "B": 4.8,
+     "C": 4.7,
+     "D": 14.2,
+     "E": 38.9,
+     "F": 7.7,
+     "G": 4.6
+    },
+    "E_pct": 38.9,
+    "A_pct": 25.2,
+    "EA_pct": 64.1,
+    "chi2": 1211.79,
+    "chi2_p": 1.3426021951187451e-258,
+    "tvd": 0.0497,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Daniel": {
+   "book": "Daniel",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0367
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 37.2,
+    "segments": 12,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 33.3
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 1287,
+    "prose_identical_core": 135,
+    "prose_formula_coverage": 138,
+    "control_tested": 154,
+    "survivors": [
+     {
+      "phrase": "DEEDAEAAAAEADAAAEE",
+      "length": 18,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "1:11",
+       "words": "had set over Daniel Hananiah Mishael and Azariah Prove servants"
+      }
+     },
+     {
+      "phrase": "EBCADEAEGADE",
+      "length": 12,
+      "occurrences": 4,
+      "letter_control_max": 2,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "3:1",
+       "words": "Nebuchadnezzar the king made"
+      }
+     },
+     {
+      "phrase": "EEAEDEAADEEEEEA",
+      "length": 15,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "2:4",
+       "words": "tell servants the dream and we shew the interpretation"
+      }
+     },
+     {
+      "phrase": "EEEDEAADEEEAEEFEAE",
+      "length": 18,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "2:6",
+       "words": "ye shew the dream and the interpretation thereof ye shall receive"
+      }
+     },
+     {
+      "phrase": "DEEEAEEFEEE",
+      "length": 11,
+      "occurrences": 4,
+      "letter_control_max": 2,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "2:45",
+       "words": "and the interpretation thereof sure Then the"
+      }
+     },
+     {
+      "phrase": "AEEEADEEEAEEF",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "2:26",
+       "words": "have seen and the interpretation thereof"
+      }
+     },
+     {
+      "phrase": "ADEEADACEACADABEDEG",
+      "length": 19,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "2:49",
+       "words": "and he set Shadrach Meshach and Abednego"
+      }
+     },
+     {
+      "phrase": "ADACEACADABEDEGEEAF",
+      "length": 19,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "2:49",
+       "words": "Shadrach Meshach and Abednego over the affairs"
+      }
+     },
+     {
+      "phrase": "EEAADAGAGE",
+      "length": 10,
+      "occurrences": 6,
+      "letter_control_max": 4,
+      "word_control_max": 5,
+      "first_source": {
+       "at": "3:4",
+       "words": "people nations and languages"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -2.96
+    },
+    {
+     "letter": "D",
+     "deviation_pp": 2.67
+    }
+   ],
+   "distribution": {
+    "notes": 16710,
+    "counts": {
+     "A": 4166,
+     "B": 705,
+     "C": 890,
+     "D": 2557,
+     "E": 6222,
+     "F": 1130,
+     "G": 1040
+    },
+    "pct": {
+     "A": 24.9,
+     "B": 4.2,
+     "C": 5.3,
+     "D": 15.3,
+     "E": 37.2,
+     "F": 6.8,
+     "G": 6.2
+    },
+    "E_pct": 37.2,
+    "A_pct": 24.9,
+    "EA_pct": 62.1,
+    "chi2": 276.19,
+    "chi2_p": 1.0259050046182684e-56,
+    "tvd": 0.0367,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Hosea": {
+   "book": "Hosea",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 42.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0463
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 39.7,
+    "segments": 14,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 35.7
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 261,
+    "prose_identical_core": 8,
+    "prose_formula_coverage": 12,
+    "control_tested": 12,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.46
+    },
+    {
+     "letter": "E",
+     "deviation_pp": 1.95
+    }
+   ],
+   "distribution": {
+    "notes": 6908,
+    "counts": {
+     "A": 1758,
+     "B": 305,
+     "C": 335,
+     "D": 916,
+     "E": 2742,
+     "F": 520,
+     "G": 332
+    },
+    "pct": {
+     "A": 25.4,
+     "B": 4.4,
+     "C": 4.8,
+     "D": 13.3,
+     "E": 39.7,
+     "F": 7.5,
+     "G": 4.8
+    },
+    "E_pct": 39.7,
+    "A_pct": 25.4,
+    "EA_pct": 65.1,
+    "chi2": 135.28,
+    "chi2_p": 9.911149773675582e-27,
+    "tvd": 0.0463,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Joel": {
+   "book": "Joel",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 23.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0613
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 39.2,
+    "segments": 3,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 66.7
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 81,
+    "prose_identical_core": 11,
+    "prose_formula_coverage": 6,
+    "control_tested": 8,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.56
+    },
+    {
+     "letter": "D",
+     "deviation_pp": 1.87
+    }
+   ],
+   "distribution": {
+    "notes": 2816,
+    "counts": {
+     "A": 723,
+     "B": 103,
+     "C": 133,
+     "D": 408,
+     "E": 1105,
+     "F": 226,
+     "G": 118
+    },
+    "pct": {
+     "A": 25.7,
+     "B": 3.7,
+     "C": 4.7,
+     "D": 14.5,
+     "E": 39.2,
+     "F": 8.0,
+     "G": 4.2
+    },
+    "E_pct": 39.2,
+    "A_pct": 25.7,
+    "EA_pct": 64.9,
+    "chi2": 81.79,
+    "chi2_p": 1.5261537398306253e-15,
+    "tvd": 0.0613,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Amos": {
+   "book": "Amos",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0559
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 37.3,
+    "segments": 9,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 22.2
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 195,
+    "prose_identical_core": 34,
+    "prose_formula_coverage": 25,
+    "control_tested": 9,
+    "survivors": [
+     {
+      "phrase": "ACEEAEEEEDEAEDA",
+      "length": 15,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "4:6",
+       "words": "places yet have ye returned me saith the LORD And"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.76
+    },
+    {
+     "letter": "A",
+     "deviation_pp": 2.11
+    }
+   ],
+   "distribution": {
+    "notes": 5460,
+    "counts": {
+     "A": 1441,
+     "B": 228,
+     "C": 247,
+     "D": 775,
+     "E": 2036,
+     "F": 467,
+     "G": 266
+    },
+    "pct": {
+     "A": 26.4,
+     "B": 4.2,
+     "C": 4.5,
+     "D": 14.2,
+     "E": 37.3,
+     "F": 8.6,
+     "G": 4.9
+    },
+    "E_pct": 37.3,
+    "A_pct": 26.4,
+    "EA_pct": 63.7,
+    "chi2": 156.18,
+    "chi2_p": 3.8160066565996227e-31,
+    "tvd": 0.0559,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Obadiah": {
+   "book": "Obadiah",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 30.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0564
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 39.5,
+    "segments": 2,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 50.0
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 16,
+    "prose_identical_core": 2,
+    "prose_formula_coverage": 3,
+    "control_tested": 1,
+    "survivors": [
+     {
+      "phrase": "DECEEDEEADE",
+      "length": 11,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "1:3",
+       "words": "deceived thee that dwellest"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.36
+    },
+    {
+     "letter": "D",
+     "deviation_pp": 1.97
+    }
+   ],
+   "distribution": {
+    "notes": 934,
+    "counts": {
+     "A": 237,
+     "B": 37,
+     "C": 46,
+     "D": 136,
+     "E": 369,
+     "F": 70,
+     "G": 39
+    },
+    "pct": {
+     "A": 25.4,
+     "B": 4.0,
+     "C": 4.9,
+     "D": 14.6,
+     "E": 39.5,
+     "F": 7.5,
+     "G": 4.2
+    },
+    "E_pct": 39.5,
+    "A_pct": 25.4,
+    "EA_pct": 64.9,
+    "chi2": 23.28,
+    "chi2_p": 0.0007065472907074837,
+    "tvd": 0.0564,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Jonah": {
+   "book": "Jonah",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 1.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0442
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 37.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 25.0
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 32,
+    "prose_identical_core": 8,
+    "prose_formula_coverage": 5,
+    "control_tested": 1,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "D",
+     "deviation_pp": 4.17
+    },
+    {
+     "letter": "C",
+     "deviation_pp": -2.26
+    }
+   ],
+   "distribution": {
+    "notes": 1714,
+    "counts": {
+     "A": 413,
+     "B": 60,
+     "C": 103,
+     "D": 288,
+     "E": 648,
+     "F": 117,
+     "G": 85
+    },
+    "pct": {
+     "A": 24.1,
+     "B": 3.5,
+     "C": 6.0,
+     "D": 16.8,
+     "E": 37.8,
+     "F": 6.8,
+     "G": 5.0
+    },
+    "E_pct": 37.8,
+    "A_pct": 24.1,
+    "EA_pct": 61.9,
+    "chi2": 40.71,
+    "chi2_p": 3.304135882733652e-07,
+    "tvd": 0.0442,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Micah": {
+   "book": "Micah",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 21.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0526
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 38.9,
+    "segments": 7,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 57.1
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 99,
+    "prose_identical_core": 5,
+    "prose_formula_coverage": 5,
+    "control_tested": 9,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.76
+    },
+    {
+     "letter": "F",
+     "deviation_pp": 2.77
+    }
+   ],
+   "distribution": {
+    "notes": 4093,
+    "counts": {
+     "A": 1047,
+     "B": 171,
+     "C": 183,
+     "D": 507,
+     "E": 1593,
+     "F": 386,
+     "G": 206
+    },
+    "pct": {
+     "A": 25.6,
+     "B": 4.2,
+     "C": 4.5,
+     "D": 12.4,
+     "E": 38.9,
+     "F": 9.4,
+     "G": 5.0
+    },
+    "E_pct": 38.9,
+    "A_pct": 25.6,
+    "EA_pct": 64.5,
+    "chi2": 131.24,
+    "chi2_p": 7.059759225937642e-26,
+    "tvd": 0.0526,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Nahum": {
+   "book": "Nahum",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 71.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0412
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 40.6,
+    "segments": 3,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 0.0
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 18,
+    "prose_identical_core": 1,
+    "prose_formula_coverage": 1,
+    "control_tested": 1,
+    "survivors": [
+     {
+      "phrase": "ECAEAEEFAAECAE",
+      "length": 14,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "3:15",
+       "words": "the cankerworm make thyself many as the cankerworm"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "E",
+     "deviation_pp": 2.85
+    },
+    {
+     "letter": "C",
+     "deviation_pp": -2.66
+    }
+   ],
+   "distribution": {
+    "notes": 1776,
+    "counts": {
+     "A": 429,
+     "B": 80,
+     "C": 100,
+     "D": 218,
+     "E": 721,
+     "F": 139,
+     "G": 89
+    },
+    "pct": {
+     "A": 24.2,
+     "B": 4.5,
+     "C": 5.6,
+     "D": 12.3,
+     "E": 40.6,
+     "F": 7.8,
+     "G": 5.0
+    },
+    "E_pct": 40.6,
+    "A_pct": 24.2,
+    "EA_pct": 64.8,
+    "chi2": 25.69,
+    "chi2_p": 0.00025467466289349084,
+    "tvd": 0.0412,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Habakkuk": {
+   "book": "Habakkuk",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 50.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0388
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 39.7,
+    "segments": 3,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 66.7
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 22,
+    "prose_identical_core": 1,
+    "prose_formula_coverage": 0,
+    "control_tested": 1,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -2.86
+    },
+    {
+     "letter": "E",
+     "deviation_pp": 1.95
+    }
+   ],
+   "distribution": {
+    "notes": 1977,
+    "counts": {
+     "A": 494,
+     "B": 85,
+     "C": 106,
+     "D": 269,
+     "E": 784,
+     "F": 137,
+     "G": 102
+    },
+    "pct": {
+     "A": 25.0,
+     "B": 4.3,
+     "C": 5.4,
+     "D": 13.6,
+     "E": 39.7,
+     "F": 6.9,
+     "G": 5.2
+    },
+    "E_pct": 39.7,
+    "A_pct": 25.0,
+    "EA_pct": 64.7,
+    "chi2": 26.63,
+    "chi2_p": 0.00017005611722898737,
+    "tvd": 0.0388,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Zephaniah": {
+   "book": "Zephaniah",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 31.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0492
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 39.3,
+    "segments": 3,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 0.0
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 35,
+    "prose_identical_core": 3,
+    "prose_formula_coverage": 4,
+    "control_tested": 4,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.16
+    },
+    {
+     "letter": "E",
+     "deviation_pp": 1.55
+    }
+   ],
+   "distribution": {
+    "notes": 2178,
+    "counts": {
+     "A": 558,
+     "B": 89,
+     "C": 110,
+     "D": 295,
+     "E": 855,
+     "F": 170,
+     "G": 101
+    },
+    "pct": {
+     "A": 25.6,
+     "B": 4.1,
+     "C": 5.1,
+     "D": 13.5,
+     "E": 39.3,
+     "F": 7.8,
+     "G": 4.6
+    },
+    "E_pct": 39.3,
+    "A_pct": 25.6,
+    "EA_pct": 64.9,
+    "chi2": 43.45,
+    "chi2_p": 9.496412762024063e-08,
+    "tvd": 0.0492,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Haggai": {
+   "book": "Haggai",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 9.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0537
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 38.1,
+    "segments": 2,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 0.0
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 40,
+    "prose_identical_core": 17,
+    "prose_formula_coverage": 10,
+    "control_tested": 1,
+    "survivors": [
+     {
+      "phrase": "DFEFADEEDAFEEE",
+      "length": 14,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "2:9",
+       "words": "LORD of the four and twentieth day of the the second"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -4.26
+    },
+    {
+     "letter": "D",
+     "deviation_pp": 3.07
+    }
+   ],
+   "distribution": {
+    "notes": 1392,
+    "counts": {
+     "A": 325,
+     "B": 64,
+     "C": 55,
+     "D": 218,
+     "E": 531,
+     "F": 117,
+     "G": 82
+    },
+    "pct": {
+     "A": 23.3,
+     "B": 4.6,
+     "C": 4.0,
+     "D": 15.7,
+     "E": 38.1,
+     "F": 8.4,
+     "G": 5.9
+    },
+    "E_pct": 38.1,
+    "A_pct": 23.3,
+    "EA_pct": 61.4,
+    "chi2": 48.73,
+    "chi2_p": 8.429105953490653e-09,
+    "tvd": 0.0537,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Zechariah": {
+   "book": "Zechariah",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0633
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 37.7,
+    "segments": 14,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 28.6
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 486,
+    "prose_identical_core": 61,
+    "prose_formula_coverage": 54,
+    "control_tested": 52,
+    "survivors": [
+     {
+      "phrase": "EAEEDADADEEAEE",
+      "length": 14,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "1:10",
+       "words": "trees answered and said These are they"
+      }
+     },
+     {
+      "phrase": "EEADEAGEAAEDE",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "1:9",
+       "words": "these And the angel that talked me"
+      }
+     },
+     {
+      "phrase": "ADEAGEAAEDEA",
+      "length": 12,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "1:9",
+       "words": "And the angel that talked me said"
+      }
+     },
+     {
+      "phrase": "EEEAEAEABECFFA",
+      "length": 14,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "5:3",
+       "words": "every one that stealeth shall be cut off as"
+      }
+     },
+     {
+      "phrase": "EEADACEAADAAEE",
+      "length": 14,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "12:8",
+       "words": "before them And shall come pass that day that seek"
+      }
+     },
+     {
+      "phrase": "EEADACEAADAAE",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "12:8",
+       "words": "before them And shall come pass that day that seek"
+      }
+     },
+     {
+      "phrase": "EADACEAADAAE",
+      "length": 12,
+      "occurrences": 4,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "12:8",
+       "words": "them And shall come pass that day that seek"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -4.46
+    },
+    {
+     "letter": "D",
+     "deviation_pp": 2.37
+    }
+   ],
+   "distribution": {
+    "notes": 8376,
+    "counts": {
+     "A": 2222,
+     "B": 357,
+     "C": 316,
+     "D": 1256,
+     "E": 3155,
+     "F": 700,
+     "G": 370
+    },
+    "pct": {
+     "A": 26.5,
+     "B": 4.3,
+     "C": 3.8,
+     "D": 15.0,
+     "E": 37.7,
+     "F": 8.4,
+     "G": 4.4
+    },
+    "E_pct": 37.7,
+    "A_pct": 26.5,
+    "EA_pct": 64.2,
+    "chi2": 332.18,
+    "chi2_p": 1.029328110642941e-68,
+    "tvd": 0.0633,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Malachi": {
+   "book": "Malachi",
+   "volume": "II",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 25.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0564
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 39.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 100.0
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 65,
+    "prose_identical_core": 5,
+    "prose_formula_coverage": 4,
+    "control_tested": 3,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.86
+    },
+    {
+     "letter": "F",
+     "deviation_pp": 2.07
+    }
+   ],
+   "distribution": {
+    "notes": 2413,
+    "counts": {
+     "A": 604,
+     "B": 102,
+     "C": 105,
+     "D": 338,
+     "E": 947,
+     "F": 209,
+     "G": 108
+    },
+    "pct": {
+     "A": 25.0,
+     "B": 4.2,
+     "C": 4.4,
+     "D": 14.0,
+     "E": 39.2,
+     "F": 8.7,
+     "G": 4.5
+    },
+    "E_pct": 39.2,
+    "A_pct": 25.0,
+    "EA_pct": 64.2,
+    "chi2": 74.93,
+    "chi2_p": 3.966622596964806e-14,
+    "tvd": 0.0564,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Matthew": {
+   "book": "Matthew",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 48.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0436
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 39.6,
+    "segments": 28,
+    "segment_agreement_pct": 96.4,
+    "finalis_agreement_pct": 46.4
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 3927,
+    "prose_identical_core": 173,
+    "prose_formula_coverage": 186,
+    "control_tested": 789,
+    "survivors": [
+     {
+      "phrase": "BEGAAAADAABEGAAADABEGA",
+      "length": 22,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "1:4",
+       "words": "begat Naasson and Naasson begat Salmon And Salmon begat"
+      }
+     },
+     {
+      "phrase": "BEGAAAADAABEGAAADAB",
+      "length": 19,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "1:3",
+       "words": "begat Aram And Aram begat Aminadab"
+      }
+     },
+     {
+      "phrase": "BEGAAAADAABEGAAA",
+      "length": 16,
+      "occurrences": 4,
+      "letter_control_max": 2,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "1:3",
+       "words": "begat Aram And Aram begat Aminadab"
+      }
+     },
+     {
+      "phrase": "BEGAAAADAABEGAA",
+      "length": 15,
+      "occurrences": 6,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "1:3",
+       "words": "begat Aram And Aram begat Aminadab"
+      }
+     },
+     {
+      "phrase": "ABEGAAADABEGAA",
+      "length": 14,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "1:8",
+       "words": "Josaphat begat Joram and Joram begat Ozias"
+      }
+     },
+     {
+      "phrase": "ABEGAAADABEGA",
+      "length": 13,
+      "occurrences": 5,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "1:4",
+       "words": "Naasson begat Salmon And Salmon begat"
+      }
+     },
+     {
+      "phrase": "BEGAAADABEGAAA",
+      "length": 14,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "1:8",
+       "words": "begat Joram and Joram begat Ozias And"
+      }
+     },
+     {
+      "phrase": "BEGAAADABEGAA",
+      "length": 13,
+      "occurrences": 4,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "1:8",
+       "words": "begat Joram and Joram begat Ozias"
+      }
+     },
+     {
+      "phrase": "ABEGAAAADAABEGAA",
+      "length": 16,
+      "occurrences": 4,
+      "letter_control_max": 2,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "1:7",
+       "words": "Abia begat Asa And Asa begat Josaphat"
+      }
+     },
+     {
+      "phrase": "ADEAEEDADADEA",
+      "length": 13,
+      "occurrences": 5,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "8:10",
+       "words": "heard he marvelled and said them that"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.26
+    },
+    {
+     "letter": "D",
+     "deviation_pp": 1.87
+    }
+   ],
+   "distribution": {
+    "notes": 32291,
+    "counts": {
+     "A": 7986,
+     "B": 1510,
+     "C": 1625,
+     "D": 4675,
+     "E": 12779,
+     "F": 2111,
+     "G": 1605
+    },
+    "pct": {
+     "A": 24.7,
+     "B": 4.7,
+     "C": 5.0,
+     "D": 14.5,
+     "E": 39.6,
+     "F": 6.5,
+     "G": 5.0
+    },
+    "E_pct": 39.6,
+    "A_pct": 24.7,
+    "EA_pct": 64.3,
+    "chi2": 588.38,
+    "chi2_p": 7.4933340792089666e-124,
+    "tvd": 0.0436,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Mark": {
+   "book": "Mark",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 4.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0555
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 38.0,
+    "segments": 16,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 50.0
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 2235,
+    "prose_identical_core": 82,
+    "prose_formula_coverage": 79,
+    "control_tested": 447,
+    "survivors": [
+     {
+      "phrase": "ADEAEEDADADEE",
+      "length": 13,
+      "occurrences": 4,
+      "letter_control_max": 2,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "7:5",
+       "words": "hands He answered and said them Well"
+      }
+     },
+     {
+      "phrase": "AEEDADADE",
+      "length": 9,
+      "occurrences": 13,
+      "letter_control_max": 12,
+      "word_control_max": 10,
+      "first_source": {
+       "at": "3:1",
+       "words": "a withered hand And they"
+      }
+     },
+     {
+      "phrase": "EADEAEEDADAD",
+      "length": 12,
+      "occurrences": 6,
+      "letter_control_max": 3,
+      "word_control_max": 4,
+      "first_source": {
+       "at": "7:5",
+       "words": "unwashen hands He answered and said"
+      }
+     },
+     {
+      "phrase": "EADEAEEDADA",
+      "length": 11,
+      "occurrences": 7,
+      "letter_control_max": 5,
+      "word_control_max": 5,
+      "first_source": {
+       "at": "7:5",
+       "words": "unwashen hands He answered and said"
+      }
+     },
+     {
+      "phrase": "ADEAEEDADADEA",
+      "length": 13,
+      "occurrences": 4,
+      "letter_control_max": 2,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "10:3",
+       "words": "And he answered and said them What"
+      }
+     },
+     {
+      "phrase": "ADEAEEDADADE",
+      "length": 12,
+      "occurrences": 10,
+      "letter_control_max": 3,
+      "word_control_max": 4,
+      "first_source": {
+       "at": "7:5",
+       "words": "hands He answered and said them"
+      }
+     },
+     {
+      "phrase": "ADEAEEDADAD",
+      "length": 11,
+      "occurrences": 13,
+      "letter_control_max": 5,
+      "word_control_max": 5,
+      "first_source": {
+       "at": "7:5",
+       "words": "hands He answered and said"
+      }
+     },
+     {
+      "phrase": "ADEAEEDADA",
+      "length": 10,
+      "occurrences": 14,
+      "letter_control_max": 8,
+      "word_control_max": 6,
+      "first_source": {
+       "at": "7:5",
+       "words": "hands He answered and said"
+      }
+     },
+     {
+      "phrase": "ADEAEEDAD",
+      "length": 9,
+      "occurrences": 15,
+      "letter_control_max": 12,
+      "word_control_max": 10,
+      "first_source": {
+       "at": "7:5",
+       "words": "hands He answered and"
+      }
+     },
+     {
+      "phrase": "DEAEEDADA",
+      "length": 9,
+      "occurrences": 15,
+      "letter_control_max": 12,
+      "word_control_max": 10,
+      "first_source": {
+       "at": "7:5",
+       "words": "hands He answered and said"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "D",
+     "deviation_pp": 3.37
+    },
+    {
+     "letter": "C",
+     "deviation_pp": -3.36
+    }
+   ],
+   "distribution": {
+    "notes": 20806,
+    "counts": {
+     "A": 5454,
+     "B": 856,
+     "C": 1028,
+     "D": 3331,
+     "E": 7906,
+     "F": 1200,
+     "G": 1031
+    },
+    "pct": {
+     "A": 26.2,
+     "B": 4.1,
+     "C": 4.9,
+     "D": 16.0,
+     "E": 38.0,
+     "F": 5.8,
+     "G": 5.0
+    },
+    "E_pct": 38.0,
+    "A_pct": 26.2,
+    "EA_pct": 64.2,
+    "chi2": 563.99,
+    "chi2_p": 1.3614816056333912e-118,
+    "tvd": 0.0555,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Luke": {
+   "book": "Luke",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 5.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0454
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 38.0,
+    "segments": 24,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 45.8
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 4528,
+    "prose_identical_core": 125,
+    "prose_formula_coverage": 129,
+    "control_tested": 1028,
+    "survivors": [
+     {
+      "phrase": "EADEAEEDADADE",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "8:20",
+       "words": "thee And he answered and said them"
+      }
+     },
+     {
+      "phrase": "EADEAEEDADAD",
+      "length": 12,
+      "occurrences": 7,
+      "letter_control_max": 3,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "1:59",
+       "words": "father And mother answered and said"
+      }
+     },
+     {
+      "phrase": "ADEAEEDADADEE",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "8:21",
+       "words": "And he answered and said them mother"
+      }
+     },
+     {
+      "phrase": "EFECAEFECAEFA",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "3:23",
+       "words": "the of Joseph which was the of Heli Which was the of Matthat"
+      }
+     },
+     {
+      "phrase": "CAEFECAEFEC",
+      "length": 11,
+      "occurrences": 6,
+      "letter_control_max": 4,
+      "word_control_max": 4,
+      "first_source": {
+       "at": "3:24",
+       "words": "which was the of Levi which was the of Melchi"
+      }
+     },
+     {
+      "phrase": "CAEFAACAEFE",
+      "length": 11,
+      "occurrences": 5,
+      "letter_control_max": 4,
+      "word_control_max": 4,
+      "first_source": {
+       "at": "3:24",
+       "words": "Which was the of Matthat which was the of Levi"
+      }
+     },
+     {
+      "phrase": "AACAEFECAEFEC",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "3:24",
+       "words": "Matthat which was the of Levi which was the of Melchi"
+      }
+     },
+     {
+      "phrase": "AACAEFECAEF",
+      "length": 11,
+      "occurrences": 5,
+      "letter_control_max": 4,
+      "word_control_max": 4,
+      "first_source": {
+       "at": "3:24",
+       "words": "Matthat which was the of Levi which was the of"
+      }
+     },
+     {
+      "phrase": "ACAEFECAEFEC",
+      "length": 12,
+      "occurrences": 4,
+      "letter_control_max": 3,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "3:24",
+       "words": "Matthat which was the of Levi which was the of Melchi"
+      }
+     },
+     {
+      "phrase": "EEADEAEEDADAD",
+      "length": 13,
+      "occurrences": 4,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "4:7",
+       "words": "be thine And Jesus answered and said"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -2.96
+    },
+    {
+     "letter": "D",
+     "deviation_pp": 2.67
+    }
+   ],
+   "distribution": {
+    "notes": 35180,
+    "counts": {
+     "A": 9119,
+     "B": 1425,
+     "C": 1855,
+     "D": 5390,
+     "E": 13357,
+     "F": 2212,
+     "G": 1822
+    },
+    "pct": {
+     "A": 25.9,
+     "B": 4.1,
+     "C": 5.3,
+     "D": 15.3,
+     "E": 38.0,
+     "F": 6.3,
+     "G": 5.2
+    },
+    "E_pct": 38.0,
+    "A_pct": 25.9,
+    "EA_pct": 63.9,
+    "chi2": 678.61,
+    "chi2_p": 2.5361353936693366e-143,
+    "tvd": 0.0454,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "John": {
+   "book": "John",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "KEY HOLDS",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 72.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0535
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 41.7,
+    "segments": 21,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 61.9
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 2970,
+    "prose_identical_core": 68,
+    "prose_formula_coverage": 100,
+    "control_tested": 734,
+    "survivors": [
+     {
+      "phrase": "EAEEDADADAA",
+      "length": 11,
+      "occurrences": 6,
+      "letter_control_max": 4,
+      "word_control_max": 5,
+      "first_source": {
+       "at": "3:10",
+       "words": "Jesus answered and said Art a"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "E",
+     "deviation_pp": 3.95
+    },
+    {
+     "letter": "C",
+     "deviation_pp": -3.46
+    }
+   ],
+   "distribution": {
+    "notes": 24319,
+    "counts": {
+     "A": 6092,
+     "B": 1029,
+     "C": 1166,
+     "D": 3227,
+     "E": 10143,
+     "F": 1596,
+     "G": 1066
+    },
+    "pct": {
+     "A": 25.1,
+     "B": 4.2,
+     "C": 4.8,
+     "D": 13.3,
+     "E": 41.7,
+     "F": 6.6,
+     "G": 4.4
+    },
+    "E_pct": 41.7,
+    "A_pct": 25.1,
+    "EA_pct": 66.8,
+    "chi2": 577.39,
+    "chi2_p": 1.7553992629152897e-121,
+    "tvd": 0.0535,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Acts": {
+   "book": "Acts",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 1.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0398
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 37.8,
+    "segments": 28,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 39.3
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 4174,
+    "prose_identical_core": 131,
+    "prose_formula_coverage": 133,
+    "control_tested": 810,
+    "survivors": [
+     {
+      "phrase": "DEFAEAEAEDGDAEFBEEEEAEEA",
+      "length": 24,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "3:22",
+       "words": "said the fathers A prophet shall the Lord God raise of brethren like me shall ye hear"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "D",
+     "deviation_pp": 3.07
+    },
+    {
+     "letter": "C",
+     "deviation_pp": -2.06
+    }
+   ],
+   "distribution": {
+    "notes": 35211,
+    "counts": {
+     "A": 8831,
+     "B": 1310,
+     "C": 2168,
+     "D": 5537,
+     "E": 13325,
+     "F": 2134,
+     "G": 1906
+    },
+    "pct": {
+     "A": 25.1,
+     "B": 3.7,
+     "C": 6.2,
+     "D": 15.7,
+     "E": 37.8,
+     "F": 6.1,
+     "G": 5.4
+    },
+    "E_pct": 37.8,
+    "A_pct": 25.1,
+    "EA_pct": 62.9,
+    "chi2": 542.32,
+    "chi2_p": 6.396365596154512e-114,
+    "tvd": 0.0398,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Romans": {
+   "book": "Romans",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 43.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0548
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 38.7,
+    "segments": 16,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 31.2
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 492,
+    "prose_identical_core": 22,
+    "prose_formula_coverage": 29,
+    "control_tested": 38,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "A",
+     "deviation_pp": -3.09
+    },
+    {
+     "letter": "F",
+     "deviation_pp": 2.57
+    }
+   ],
+   "distribution": {
+    "notes": 12692,
+    "counts": {
+     "A": 2693,
+     "B": 746,
+     "C": 868,
+     "D": 1478,
+     "E": 4907,
+     "F": 1165,
+     "G": 835
+    },
+    "pct": {
+     "A": 21.2,
+     "B": 5.9,
+     "C": 6.8,
+     "D": 11.6,
+     "E": 38.7,
+     "F": 9.2,
+     "G": 6.6
+    },
+    "E_pct": 38.7,
+    "A_pct": 21.2,
+    "EA_pct": 59.9,
+    "chi2": 284.58,
+    "chi2_p": 1.644472391305917e-58,
+    "tvd": 0.0548,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "1 Corinthians": {
+   "book": "1 Corinthians",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 65.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0433
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 39.0,
+    "segments": 16,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 31.2
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 551,
+    "prose_identical_core": 27,
+    "prose_formula_coverage": 31,
+    "control_tested": 45,
+    "survivors": [
+     {
+      "phrase": "EAAEDCAEFEG",
+      "length": 11,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "7:32",
+       "words": "He that unmarried careth for the things"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -2.06
+    },
+    {
+     "letter": "B",
+     "deviation_pp": 1.57
+    }
+   ],
+   "distribution": {
+    "notes": 12179,
+    "counts": {
+     "A": 2845,
+     "B": 734,
+     "C": 760,
+     "D": 1426,
+     "E": 4747,
+     "F": 991,
+     "G": 676
+    },
+    "pct": {
+     "A": 23.4,
+     "B": 6.0,
+     "C": 6.2,
+     "D": 11.7,
+     "E": 39.0,
+     "F": 8.1,
+     "G": 5.6
+    },
+    "E_pct": 39.0,
+    "A_pct": 23.4,
+    "EA_pct": 62.4,
+    "chi2": 193.88,
+    "chi2_p": 3.8013469202610437e-39,
+    "tvd": 0.0433,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "2 Corinthians": {
+   "book": "2 Corinthians",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 31.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0515
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 37.4,
+    "segments": 13,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 15.4
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 177,
+    "prose_identical_core": 14,
+    "prose_formula_coverage": 7,
+    "control_tested": 11,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "F",
+     "deviation_pp": 2.57
+    },
+    {
+     "letter": "A",
+     "deviation_pp": -2.49
+    }
+   ],
+   "distribution": {
+    "notes": 8082,
+    "counts": {
+     "A": 1759,
+     "B": 487,
+     "C": 586,
+     "D": 919,
+     "E": 3023,
+     "F": 747,
+     "G": 561
+    },
+    "pct": {
+     "A": 21.8,
+     "B": 6.0,
+     "C": 7.3,
+     "D": 11.4,
+     "E": 37.4,
+     "F": 9.2,
+     "G": 6.9
+    },
+    "E_pct": 37.4,
+    "A_pct": 21.8,
+    "EA_pct": 59.2,
+    "chi2": 183.28,
+    "chi2_p": 6.833009823636197e-37,
+    "tvd": 0.0515,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Galatians": {
+   "book": "Galatians",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "KEY HOLDS",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 58.6,
+    "stability_criteria_met": true,
+    "tvd": 0.068
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 39.6,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 83.3
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 74,
+    "prose_identical_core": 6,
+    "prose_formula_coverage": 3,
+    "control_tested": 4,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "A",
+     "deviation_pp": -2.89
+    },
+    {
+     "letter": "F",
+     "deviation_pp": 2.77
+    }
+   ],
+   "distribution": {
+    "notes": 4197,
+    "counts": {
+     "A": 898,
+     "B": 274,
+     "C": 329,
+     "D": 421,
+     "E": 1664,
+     "F": 396,
+     "G": 215
+    },
+    "pct": {
+     "A": 21.4,
+     "B": 6.5,
+     "C": 7.8,
+     "D": 10.0,
+     "E": 39.6,
+     "F": 9.4,
+     "G": 5.1
+    },
+    "E_pct": 39.6,
+    "A_pct": 21.4,
+    "EA_pct": 61.0,
+    "chi2": 138.91,
+    "chi2_p": 1.705695235052171e-27,
+    "tvd": 0.068,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Ephesians": {
+   "book": "Ephesians",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 9.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0423
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 37.6,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 66.7
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 58,
+    "prose_identical_core": 6,
+    "prose_formula_coverage": 4,
+    "control_tested": 5,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "A",
+     "deviation_pp": -2.59
+    },
+    {
+     "letter": "F",
+     "deviation_pp": 2.47
+    }
+   ],
+   "distribution": {
+    "notes": 4129,
+    "counts": {
+     "A": 894,
+     "B": 200,
+     "C": 318,
+     "D": 486,
+     "E": 1552,
+     "F": 377,
+     "G": 302
+    },
+    "pct": {
+     "A": 21.7,
+     "B": 4.8,
+     "C": 7.7,
+     "D": 11.8,
+     "E": 37.6,
+     "F": 9.1,
+     "G": 7.3
+    },
+    "E_pct": 37.6,
+    "A_pct": 21.7,
+    "EA_pct": 59.3,
+    "chi2": 68.22,
+    "chi2_p": 9.487874177932131e-13,
+    "tvd": 0.0423,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Philippians": {
+   "book": "Philippians",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 33.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0494
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 36.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 75.0
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 26,
+    "prose_identical_core": 1,
+    "prose_formula_coverage": 5,
+    "control_tested": 1,
+    "survivors": [
+     {
+      "phrase": "EEAEEGAE",
+      "length": 8,
+      "occurrences": 5,
+      "letter_control_max": 3,
+      "word_control_max": 3,
+      "first_source": {
+       "at": "4:8",
+       "words": "brethren whatsoever things are"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "F",
+     "deviation_pp": 2.77
+    },
+    {
+     "letter": "A",
+     "deviation_pp": -2.59
+    }
+   ],
+   "distribution": {
+    "notes": 2904,
+    "counts": {
+     "A": 631,
+     "B": 176,
+     "C": 234,
+     "D": 331,
+     "E": 1069,
+     "F": 273,
+     "G": 190
+    },
+    "pct": {
+     "A": 21.7,
+     "B": 6.1,
+     "C": 8.1,
+     "D": 11.4,
+     "E": 36.8,
+     "F": 9.4,
+     "G": 6.5
+    },
+    "E_pct": 36.8,
+    "A_pct": 21.7,
+    "EA_pct": 58.5,
+    "chi2": 64.67,
+    "chi2_p": 5.038887591419894e-12,
+    "tvd": 0.0494,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Colossians": {
+   "book": "Colossians",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0406
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 35.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 75.0
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 25,
+    "prose_identical_core": 2,
+    "prose_formula_coverage": 1,
+    "control_tested": 0,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "F",
+     "deviation_pp": 2.67
+    },
+    {
+     "letter": "E",
+     "deviation_pp": -2.55
+    }
+   ],
+   "distribution": {
+    "notes": 2679,
+    "counts": {
+     "A": 613,
+     "B": 115,
+     "C": 229,
+     "D": 344,
+     "E": 944,
+     "F": 248,
+     "G": 186
+    },
+    "pct": {
+     "A": 22.9,
+     "B": 4.3,
+     "C": 8.5,
+     "D": 12.8,
+     "E": 35.2,
+     "F": 9.3,
+     "G": 6.9
+    },
+    "E_pct": 35.2,
+    "A_pct": 22.9,
+    "EA_pct": 58.1,
+    "chi2": 38.97,
+    "chi2_p": 7.241634158071502e-07,
+    "tvd": 0.0406,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "1 Thessalonians": {
+   "book": "1 Thessalonians",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 42.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0356
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 38.3,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 40.0
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 34,
+    "prose_identical_core": 5,
+    "prose_formula_coverage": 5,
+    "control_tested": 1,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "A",
+     "deviation_pp": -2.19
+    },
+    {
+     "letter": "F",
+     "deviation_pp": 1.87
+    }
+   ],
+   "distribution": {
+    "notes": 2452,
+    "counts": {
+     "A": 542,
+     "B": 132,
+     "C": 169,
+     "D": 314,
+     "E": 940,
+     "F": 208,
+     "G": 147
+    },
+    "pct": {
+     "A": 22.1,
+     "B": 5.4,
+     "C": 6.9,
+     "D": 12.8,
+     "E": 38.3,
+     "F": 8.5,
+     "G": 6.0
+    },
+    "E_pct": 38.3,
+    "A_pct": 22.1,
+    "EA_pct": 60.4,
+    "chi2": 28.42,
+    "chi2_p": 7.828331183355051e-05,
+    "tvd": 0.0356,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "2 Thessalonians": {
+   "book": "2 Thessalonians",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 39.0,
+    "stability_criteria_met": true,
+    "tvd": 0.054
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 36.1,
+    "segments": 3,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 33.3
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 9,
+    "prose_identical_core": 1,
+    "prose_formula_coverage": 3,
+    "control_tested": 0,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "B",
+     "deviation_pp": 2.07
+    },
+    {
+     "letter": "A",
+     "deviation_pp": -1.89
+    }
+   ],
+   "distribution": {
+    "notes": 1359,
+    "counts": {
+     "A": 305,
+     "B": 89,
+     "C": 87,
+     "D": 188,
+     "E": 490,
+     "F": 106,
+     "G": 94
+    },
+    "pct": {
+     "A": 22.4,
+     "B": 6.5,
+     "C": 6.4,
+     "D": 13.8,
+     "E": 36.1,
+     "F": 7.8,
+     "G": 6.9
+    },
+    "E_pct": 36.1,
+    "A_pct": 22.4,
+    "EA_pct": 58.5,
+    "chi2": 28.67,
+    "chi2_p": 7.027551870321204e-05,
+    "tvd": 0.054,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "1 Timothy": {
+   "book": "1 Timothy",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 14.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0461
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 37.0,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 66.7
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 31,
+    "prose_identical_core": 4,
+    "prose_formula_coverage": 5,
+    "control_tested": 3,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "A",
+     "deviation_pp": -2.89
+    },
+    {
+     "letter": "F",
+     "deviation_pp": 2.47
+    }
+   ],
+   "distribution": {
+    "notes": 3308,
+    "counts": {
+     "A": 709,
+     "B": 170,
+     "C": 246,
+     "D": 413,
+     "E": 1223,
+     "F": 302,
+     "G": 245
+    },
+    "pct": {
+     "A": 21.4,
+     "B": 5.1,
+     "C": 7.4,
+     "D": 12.5,
+     "E": 37.0,
+     "F": 9.1,
+     "G": 7.4
+    },
+    "E_pct": 37.0,
+    "A_pct": 21.4,
+    "EA_pct": 58.4,
+    "chi2": 60.21,
+    "chi2_p": 4.083543188180535e-11,
+    "tvd": 0.0461,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "2 Timothy": {
+   "book": "2 Timothy",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 2.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0352
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 36.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 50.0
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 14,
+    "prose_identical_core": 1,
+    "prose_formula_coverage": 3,
+    "control_tested": 1,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "F",
+     "deviation_pp": 3.07
+    },
+    {
+     "letter": "A",
+     "deviation_pp": -1.49
+    }
+   ],
+   "distribution": {
+    "notes": 2330,
+    "counts": {
+     "A": 531,
+     "B": 106,
+     "C": 169,
+     "D": 295,
+     "E": 856,
+     "F": 225,
+     "G": 148
+    },
+    "pct": {
+     "A": 22.8,
+     "B": 4.5,
+     "C": 7.3,
+     "D": 12.7,
+     "E": 36.7,
+     "F": 9.7,
+     "G": 6.4
+    },
+    "E_pct": 36.7,
+    "A_pct": 22.8,
+    "EA_pct": 59.5,
+    "chi2": 38.43,
+    "chi2_p": 9.258383128784407e-07,
+    "tvd": 0.0352,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Titus": {
+   "book": "Titus",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 38.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0533
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 36.4,
+    "segments": 3,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 100.0
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 7,
+    "prose_identical_core": 0,
+    "prose_formula_coverage": 1,
+    "control_tested": 0,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "G",
+     "deviation_pp": 2.7
+    },
+    {
+     "letter": "A",
+     "deviation_pp": -2.69
+    }
+   ],
+   "distribution": {
+    "notes": 1340,
+    "counts": {
+     "A": 290,
+     "B": 87,
+     "C": 96,
+     "D": 166,
+     "E": 488,
+     "F": 96,
+     "G": 117
+    },
+    "pct": {
+     "A": 21.6,
+     "B": 6.5,
+     "C": 7.2,
+     "D": 12.4,
+     "E": 36.4,
+     "F": 7.2,
+     "G": 8.7
+    },
+    "E_pct": 36.4,
+    "A_pct": 21.6,
+    "EA_pct": 58.0,
+    "chi2": 36.57,
+    "chi2_p": 2.139939355306663e-06,
+    "tvd": 0.0533,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "Philemon": {
+   "book": "Philemon",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "NO 8+ REPEATS",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "KEY HOLDS",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 85.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0686
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 40.8,
+    "segments": 2,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 100.0
+   },
+   "test2_phrase": "NO 8+ REPEATS",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 0,
+    "prose_identical_core": 0,
+    "prose_formula_coverage": 0,
+    "control_tested": 0,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "E",
+     "deviation_pp": 3.05
+    },
+    {
+     "letter": "B",
+     "deviation_pp": 2.87
+    }
+   ],
+   "distribution": {
+    "notes": 564,
+    "counts": {
+     "A": 122,
+     "B": 41,
+     "C": 44,
+     "D": 55,
+     "E": 230,
+     "F": 43,
+     "G": 29
+    },
+    "pct": {
+     "A": 21.6,
+     "B": 7.3,
+     "C": 7.8,
+     "D": 9.8,
+     "E": 40.8,
+     "F": 7.6,
+     "G": 5.1
+    },
+    "E_pct": 40.8,
+    "A_pct": 21.6,
+    "EA_pct": 62.4,
+    "chi2": 18.67,
+    "chi2_p": 0.004749765908033913,
+    "tvd": 0.0686,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Hebrews": {
+   "book": "Hebrews",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 24.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0461
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 38.5,
+    "segments": 13,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 38.5
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 325,
+    "prose_identical_core": 26,
+    "prose_formula_coverage": 22,
+    "control_tested": 26,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "F",
+     "deviation_pp": 3.37
+    },
+    {
+     "letter": "A",
+     "deviation_pp": -2.19
+    }
+   ],
+   "distribution": {
+    "notes": 9942,
+    "counts": {
+     "A": 2195,
+     "B": 482,
+     "C": 665,
+     "D": 1187,
+     "E": 3830,
+     "F": 999,
+     "G": 584
+    },
+    "pct": {
+     "A": 22.1,
+     "B": 4.8,
+     "C": 6.7,
+     "D": 11.9,
+     "E": 38.5,
+     "F": 10.0,
+     "G": 5.9
+    },
+    "E_pct": 38.5,
+    "A_pct": 22.1,
+    "EA_pct": 60.6,
+    "chi2": 234.74,
+    "chi2_p": 7.445944931676152e-48,
+    "tvd": 0.0461,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "James": {
+   "book": "James",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 43.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0466
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 38.5,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 40.0
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 33,
+    "prose_identical_core": 2,
+    "prose_formula_coverage": 3,
+    "control_tested": 6,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.46
+    },
+    {
+     "letter": "F",
+     "deviation_pp": 2.47
+    }
+   ],
+   "distribution": {
+    "notes": 3133,
+    "counts": {
+     "A": 742,
+     "B": 178,
+     "C": 151,
+     "D": 401,
+     "E": 1206,
+     "F": 286,
+     "G": 169
+    },
+    "pct": {
+     "A": 23.7,
+     "B": 5.7,
+     "C": 4.8,
+     "D": 12.8,
+     "E": 38.5,
+     "F": 9.1,
+     "G": 5.4
+    },
+    "E_pct": 38.5,
+    "A_pct": 23.7,
+    "EA_pct": 62.2,
+    "chi2": 88.53,
+    "chi2_p": 6.106671088353875e-17,
+    "tvd": 0.0466,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "1 Peter": {
+   "book": "1 Peter",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 23.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0666
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 37.4,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 20.0
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 43,
+    "prose_identical_core": 7,
+    "prose_formula_coverage": 2,
+    "control_tested": 5,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "F",
+     "deviation_pp": 3.27
+    },
+    {
+     "letter": "A",
+     "deviation_pp": -3.19
+    }
+   ],
+   "distribution": {
+    "notes": 3511,
+    "counts": {
+     "A": 741,
+     "B": 212,
+     "C": 234,
+     "D": 391,
+     "E": 1312,
+     "F": 347,
+     "G": 274
+    },
+    "pct": {
+     "A": 21.1,
+     "B": 6.0,
+     "C": 6.7,
+     "D": 11.1,
+     "E": 37.4,
+     "F": 9.9,
+     "G": 7.8
+    },
+    "E_pct": 37.4,
+    "A_pct": 21.1,
+    "EA_pct": 58.5,
+    "chi2": 127.4,
+    "chi2_p": 4.524637670850604e-25,
+    "tvd": 0.0666,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "2 Peter": {
+   "book": "2 Peter",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "KEY HOLDS",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 50.5,
+    "stability_criteria_met": true,
+    "tvd": 0.055
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 40.0,
+    "segments": 3,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 66.7
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 19,
+    "prose_identical_core": 0,
+    "prose_formula_coverage": 3,
+    "control_tested": 2,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "A",
+     "deviation_pp": -2.89
+    },
+    {
+     "letter": "C",
+     "deviation_pp": -2.36
+    }
+   ],
+   "distribution": {
+    "notes": 2250,
+    "counts": {
+     "A": 481,
+     "B": 112,
+     "C": 132,
+     "D": 280,
+     "E": 900,
+     "F": 170,
+     "G": 175
+    },
+    "pct": {
+     "A": 21.4,
+     "B": 5.0,
+     "C": 5.9,
+     "D": 12.4,
+     "E": 40.0,
+     "F": 7.6,
+     "G": 7.8
+    },
+    "E_pct": 40.0,
+    "A_pct": 21.4,
+    "EA_pct": 61.4,
+    "chi2": 42.78,
+    "chi2_p": 1.288661667520518e-07,
+    "tvd": 0.055,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "1 John": {
+   "book": "1 John",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "KEY HOLDS",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 85.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0629
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 42.6,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 40.0
+   },
+   "test2_phrase": "MUSICAL PHRASE",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 135,
+    "prose_identical_core": 10,
+    "prose_formula_coverage": 16,
+    "control_tested": 13,
+    "survivors": [
+     {
+      "phrase": "EFAEAEEFAEBECAEEAEAFEBEGG",
+      "length": 25,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "2:12",
+       "words": "forgiven for name sake write fathers because ye have that from the beginning"
+      }
+     },
+     {
+      "phrase": "EAEEADFEBEGGAE",
+      "length": 14,
+      "occurrences": 2,
+      "letter_control_max": 0,
+      "word_control_max": 0,
+      "first_source": {
+       "at": "2:24",
+       "words": "ye have heard from the beginning shall remain"
+      }
+     },
+     {
+      "phrase": "EAEEADFEBEGGA",
+      "length": 13,
+      "occurrences": 3,
+      "letter_control_max": 2,
+      "word_control_max": 2,
+      "first_source": {
+       "at": "2:7",
+       "words": "ye have heard from the beginning Again"
+      }
+     }
+    ]
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "E",
+     "deviation_pp": 4.85
+    },
+    {
+     "letter": "C",
+     "deviation_pp": -3.26
+    }
+   ],
+   "distribution": {
+    "notes": 3102,
+    "counts": {
+     "A": 687,
+     "B": 152,
+     "C": 154,
+     "D": 396,
+     "E": 1323,
+     "F": 230,
+     "G": 160
+    },
+    "pct": {
+     "A": 22.1,
+     "B": 4.9,
+     "C": 5.0,
+     "D": 12.8,
+     "E": 42.6,
+     "F": 7.4,
+     "G": 5.2
+    },
+    "E_pct": 42.6,
+    "A_pct": 22.1,
+    "EA_pct": 64.7,
+    "chi2": 74.6,
+    "chi2_p": 4.632758827362454e-14,
+    "tvd": 0.0629,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "2 John": {
+   "book": "2 John",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 42.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0472
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 39.7,
+    "segments": 2,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 50.0
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 3,
+    "prose_identical_core": 1,
+    "prose_formula_coverage": 0,
+    "control_tested": 0,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "A",
+     "deviation_pp": -3.29
+    },
+    {
+     "letter": "E",
+     "deviation_pp": 1.95
+    }
+   ],
+   "distribution": {
+    "notes": 390,
+    "counts": {
+     "A": 82,
+     "B": 16,
+     "C": 36,
+     "D": 54,
+     "E": 155,
+     "F": 28,
+     "G": 19
+    },
+    "pct": {
+     "A": 21.0,
+     "B": 4.1,
+     "C": 9.2,
+     "D": 13.8,
+     "E": 39.7,
+     "F": 7.2,
+     "G": 4.9
+    },
+    "E_pct": 39.7,
+    "A_pct": 21.0,
+    "EA_pct": 60.7,
+    "chi2": 4.12,
+    "chi2_p": 0.6607349251821152,
+    "tvd": 0.0472,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "3 John": {
+   "book": "3 John",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "NO 8+ REPEATS",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "KEY HOLDS",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 93.5,
+    "stability_criteria_met": true,
+    "tvd": 0.088
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 44.4,
+    "segments": 2,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 100.0
+   },
+   "test2_phrase": "NO 8+ REPEATS",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 0,
+    "prose_identical_core": 0,
+    "prose_formula_coverage": 0,
+    "control_tested": 0,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "E",
+     "deviation_pp": 6.65
+    },
+    {
+     "letter": "A",
+     "deviation_pp": -6.09
+    }
+   ],
+   "distribution": {
+    "notes": 401,
+    "counts": {
+     "A": 73,
+     "B": 24,
+     "C": 29,
+     "D": 46,
+     "E": 178,
+     "F": 29,
+     "G": 22
+    },
+    "pct": {
+     "A": 18.2,
+     "B": 6.0,
+     "C": 7.2,
+     "D": 11.5,
+     "E": 44.4,
+     "F": 7.2,
+     "G": 5.5
+    },
+    "E_pct": 44.4,
+    "A_pct": 18.2,
+    "EA_pct": 62.6,
+    "chi2": 14.32,
+    "chi2_p": 0.02623681735598565,
+    "tvd": 0.088,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Jude": {
+   "book": "Jude",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 42.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0635
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 40.4,
+    "segments": 2,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 100.0
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 2,
+    "prose_identical_core": 0,
+    "prose_formula_coverage": 1,
+    "control_tested": 0,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "A",
+     "deviation_pp": -4.09
+    },
+    {
+     "letter": "E",
+     "deviation_pp": 2.65
+    }
+   ],
+   "distribution": {
+    "notes": 937,
+    "counts": {
+     "A": 189,
+     "B": 39,
+     "C": 59,
+     "D": 120,
+     "E": 379,
+     "F": 81,
+     "G": 70
+    },
+    "pct": {
+     "A": 20.2,
+     "B": 4.2,
+     "C": 6.3,
+     "D": 12.8,
+     "E": 40.4,
+     "F": 8.6,
+     "G": 7.5
+    },
+    "E_pct": 40.4,
+    "A_pct": 20.2,
+    "EA_pct": 60.6,
+    "chi2": 22.0,
+    "chi2_p": 0.001213008492107883,
+    "tvd": 0.0635,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "Revelation": {
+   "book": "Revelation",
+   "volume": "III",
+   "run1": {
+    "test1": "KEY HOLDS",
+    "test2": "MUSICAL PHRASE",
+    "test3": "NOT ENGLISH FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail_v2": {
+    "modal_note": "E",
+    "fifth": "B",
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0533
+   },
+   "key_detail": {
+    "modal_note": "E",
+    "modal_share_pct": 37.5,
+    "segments": 22,
+    "segment_agreement_pct": 100.0,
+    "finalis_agreement_pct": 40.9
+   },
+   "test2_phrase": "PROSE REPEATS ONLY",
+   "phrase_detail_v2": {
+    "distinct_maximal_repeats": 1630,
+    "prose_identical_core": 148,
+    "prose_formula_coverage": 141,
+    "control_tested": 282,
+    "survivors": []
+   },
+   "test3_distribution": "ENGLISH FREQUENCY",
+   "driver_letters": [
+    {
+     "letter": "C",
+     "deviation_pp": -3.26
+    },
+    {
+     "letter": "D",
+     "deviation_pp": 2.77
+    }
+   ],
+   "distribution": {
+    "notes": 16871,
+    "counts": {
+     "A": 4435,
+     "B": 585,
+     "C": 840,
+     "D": 2592,
+     "E": 6322,
+     "F": 1220,
+     "G": 877
+    },
+    "pct": {
+     "A": 26.3,
+     "B": 3.5,
+     "C": 5.0,
+     "D": 15.4,
+     "E": 37.5,
+     "F": 7.2,
+     "G": 5.2
+    },
+    "E_pct": 37.5,
+    "A_pct": 26.3,
+    "EA_pct": 63.8,
+    "chi2": 410.73,
+    "chi2_p": 1.3774198395464173e-85,
+    "tvd": 0.0533,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  }
+ },
+ "psalms_register": {
+  "selah_in_psalms": 71,
+  "selah_in_habakkuk": 3,
+  "psalms_with_superscription": 117,
+  "psalms_without_superscription": 33,
+  "instruments_named_in_psalms_text": {
+   "trumpet": 4,
+   "psaltery": 8,
+   "harp": 14,
+   "timbrel": 4,
+   "stringed": 1,
+   "organ": 1,
+   "cymbal": 2,
+   "cornet": 1
+  },
+  "psalm_150_text": "Praise ye the LORD. Praise God in his sanctuary: praise him in the firmament of his power. Praise him for his mighty acts: praise him according to his excellent greatness. Praise him with the sound of the trumpet: praise him with the psaltery and harp. Praise him with the timbrel and dance: praise him with stringed instruments and organs. Praise him upon the loud cymbals: praise him upon the high sounding cymbals. Let every thing that hath breath praise the LORD. Praise ye the LORD."
+ },
+ "gate": [
+  {
+   "sample": "Genesis 1",
+   "want": {
+    "notes": 1248,
+    "E_pct": 36.1,
+    "A_pct": 24.0,
+    "EA_pct": 60.1
+   },
+   "got": {
+    "notes": 1248,
+    "E_pct": 36.1,
+    "A_pct": 24.0,
+    "EA_pct": 60.1
+   },
+   "match": true
+  },
+  {
+   "sample": "Exodus 1-3",
+   "want": {
+    "notes": 2640,
+    "E_pct": 36.1,
+    "A_pct": 25.6,
+    "EA_pct": 61.7
+   },
+   "got": {
+    "notes": 2640,
+    "E_pct": 36.1,
+    "A_pct": 25.6,
+    "EA_pct": 61.7
+   },
+   "match": true
+  },
+  {
+   "sample": "Psalm 23 (heading layer inside)",
+   "want": {
+    "notes": 150,
+    "E_pct": 46.7,
+    "A_pct": 21.3,
+    "EA_pct": 68.0
+   },
+   "got": {
+    "notes": 150,
+    "E_pct": 46.7,
+    "A_pct": 21.3,
+    "EA_pct": 68.0
+   },
+   "match": true
+  }
+ ],
+ "secondary_samples": [
+  {
+   "sample": "Matthew 1-2",
+   "want": {
+    "notes": 1762,
+    "E_pct": 32.5,
+    "A_pct": 28.0,
+    "EA_pct": 60.5
+   },
+   "got": {
+    "notes": 1762,
+    "E_pct": 32.5,
+    "A_pct": 28.0,
+    "EA_pct": 60.5
+   },
+   "match": true
+  },
+  {
+   "sample": "Isaiah 1-2",
+   "want": {
+    "notes": 1799,
+    "E_pct": 37.5,
+    "A_pct": 25.4,
+    "EA_pct": 62.9
+   },
+   "got": {
+    "notes": 1799,
+    "E_pct": 37.5,
+    "A_pct": 25.4,
+    "EA_pct": 62.9
+   },
+   "match": true
+  },
+  {
+   "sample": "Revelation 1-2 + 22",
+   "want": {
+    "notes": 2578,
+    "E_pct": 37.0,
+    "A_pct": 26.1,
+    "EA_pct": 63.1
+   },
+   "got": {
+    "notes": 2580,
+    "E_pct": 37.0,
+    "A_pct": 26.1,
+    "EA_pct": 63.1
+   },
+   "match": false
+  }
+ ],
+ "corpus": {
+  "text": "Project Gutenberg #10, The King James Version of the Bible (house seat, work-kjv)",
+  "sha256": "0204adaed1f25700aa854218cae63c7172228c41088f335e99167a071eed83c0",
+  "verses": 31102,
+  "books": 66,
+  "headings_layer": "Psalms superscriptions (117 of 150) from the KJV tradition as transcribed at Wikisource; PG #10 prints none"
+ },
+ "volumes": {
+  "I": {
+   "name": "Law and History",
+   "distribution": {
+    "notes": 506846,
+    "counts": {
+     "A": 133147,
+     "B": 22764,
+     "C": 23828,
+     "D": 77715,
+     "E": 185337,
+     "F": 39819,
+     "G": 24236
+    },
+    "pct": {
+     "A": 26.3,
+     "B": 4.5,
+     "C": 4.7,
+     "D": 15.3,
+     "E": 36.6,
+     "F": 7.9,
+     "G": 4.8
+    },
+    "E_pct": 36.6,
+    "A_pct": 26.3,
+    "EA_pct": 62.9,
+    "chi2": 14136.12,
+    "chi2_p": 0.0,
+    "tvd": 0.0597,
+    "test3": "NOT ENGLISH FREQUENCY"
+   }
+  },
+  "II": {
+   "name": "Wisdom and Prophets",
+   "distribution": {
+    "notes": 330962,
+    "counts": {
+     "A": 81909,
+     "B": 14516,
+     "C": 16464,
+     "D": 45492,
+     "E": 129823,
+     "F": 25611,
+     "G": 17147
+    },
+    "pct": {
+     "A": 24.7,
+     "B": 4.4,
+     "C": 5.0,
+     "D": 13.7,
+     "E": 39.2,
+     "F": 7.7,
+     "G": 5.2
+    },
+    "E_pct": 39.2,
+    "A_pct": 24.7,
+    "EA_pct": 63.9,
+    "chi2": 5866.25,
+    "chi2_p": 0.0,
+    "tvd": 0.0416,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  },
+  "III": {
+   "name": "New Testament",
+   "distribution": {
+    "notes": 246559,
+    "counts": {
+     "A": 59939,
+     "B": 11287,
+     "C": 14277,
+     "D": 34463,
+     "E": 95248,
+     "F": 17820,
+     "G": 13525
+    },
+    "pct": {
+     "A": 24.3,
+     "B": 4.6,
+     "C": 5.8,
+     "D": 14.0,
+     "E": 38.6,
+     "F": 7.2,
+     "G": 5.5
+    },
+    "E_pct": 38.6,
+    "A_pct": 24.3,
+    "EA_pct": 62.9,
+    "chi2": 2484.41,
+    "chi2_p": 0.0,
+    "tvd": 0.0299,
+    "test3": "ENGLISH FREQUENCY"
+   }
+  }
+ },
+ "bible": {
+  "notes": 1084367,
+  "counts": {
+   "A": 274995,
+   "B": 48567,
+   "C": 54569,
+   "D": 157670,
+   "E": 410408,
+   "F": 83250,
+   "G": 54908
+  },
+  "pct": {
+   "A": 25.4,
+   "B": 4.5,
+   "C": 5.0,
+   "D": 14.5,
+   "E": 37.8,
+   "F": 7.7,
+   "G": 5.1
+  },
+  "E_pct": 37.8,
+  "A_pct": 25.4,
+  "EA_pct": 63.2,
+  "chi2": 20743.45,
+  "chi2_p": 0.0,
+  "tvd": 0.0417,
+  "test3": "ENGLISH FREQUENCY"
+ }
+}
