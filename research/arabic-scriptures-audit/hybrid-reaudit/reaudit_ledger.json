@@ -1,0 +1,140 @@
+{
+ "items": [
+  {
+   "id": "HR-1",
+   "seat": "Quran — Surah 91 (abjad-cyclic generation)",
+   "specimen": "GAAEAFAEAF",
+   "L": 10,
+   "occ": 2,
+   "verbatim_occ": 0,
+   "frame_notes": 7,
+   "chance_notes": 3,
+   "chance_print": "rhyme-held permutation control manufactures a boundary collision of this length in 14.4% of 10,000 shuffles; 46.0 colliding pairs expected corpus-wide at L=10; P(>=2) = 1.3e-9 under letter independence (the wrong model for a rhymed text, printed as such in its DD)",
+   "residue": 0,
+   "seated": "COLLISION (promotion to composition FAILS, DD-7)"
+  },
+  {
+   "id": "HR-2",
+   "seat": "Quran — Surah 18 (abjad-cyclic generation)",
+   "specimen": "EACFAEAE",
+   "L": 8,
+   "occ": 5,
+   "verbatim_occ": 4,
+   "frame_notes": null,
+   "chance_notes": null,
+   "chance_print": "the 1 stray (18:77): P(>=1) ~= 1.8% in-surah alone; 22.5 colliding pairs expected in-surah at L=8 and 1,442.5 corpus-wide — economy weather",
+   "residue": 0,
+   "seated": "COLLISION"
+  },
+  {
+   "id": "HR-3",
+   "seat": "Quran — Surah 55 (boundary candidate)",
+   "specimen": "AAAAGCBAAAEAFBDFAADDBAG",
+   "L": 23,
+   "occ": 3,
+   "verbatim_occ": 3,
+   "frame_notes": null,
+   "chance_notes": null,
+   "chance_print": "NOT PRICED as a catch — refused at sieve (iv) before any composition pricing; shared-vocabulary coverages [0.783, 0.957, 0.957]",
+   "residue": 0,
+   "seated": "PROSE (refrain) — the boundary marker"
+  },
+  {
+   "id": "HR-4",
+   "seat": "Nag Hammadi — Coptic Gospel of Thomas (Latin filter)",
+   "specimen": "EEEEEEEE",
+   "L": 8,
+   "occ": 37,
+   "verbatim_occ": 0,
+   "frame_notes": null,
+   "chance_notes": null,
+   "chance_print": "37 windows = 17 maximal runs; independence expectation 25.13 windows at the text's own E-share (51.92%); E-specific letter-shuffle reaches >=37 in 9.0% of 200 trials; word-shuffle 1.5% (the excess lives in word order: dialogue frame 26.4% of 296 slots, parable frame 17.6%; 10 of 17 runs cross logion seams)",
+   "residue": 0,
+   "seated": "PROJECTION ARTIFACT (DD-8; composition FAILS, scribal NOT-SEATED)"
+  },
+  {
+   "id": "HR-5",
+   "seat": "Quran — Surah 56 (native ARM 2, VALUE)",
+   "specimen": "FAEAAAFAAE",
+   "L": 10,
+   "occ": 3,
+   "verbatim_occ": 2,
+   "frame_notes": null,
+   "chance_notes": null,
+   "chance_print": "the 56:87 sibling conditional is a value-class collision; word-shuffle re-deals the survivor in 8/200 trials; 118.8 colliding pairs expected corpus-wide at L=10 under ARM 2; letter-shuffle 0/200; fasila-preserving control 1/200 (rhyme refused)",
+   "residue": 0,
+   "seated": "BUILT in the native instrument (untouched); finding COLLISION-shaped; promotion FAILS (DD-9)"
+  },
+  {
+   "id": "HR-6",
+   "seat": "1611 precedent — Song of Solomon",
+   "specimen": "EADEEEEEEFE",
+   "L": 11,
+   "occ": 3,
+   "verbatim_occ": 0,
+   "frame_notes": null,
+   "chance_notes": null,
+   "chance_print": "single-kind: the English projection's E/A-dense core, the precedent's own accounting; no shared wording, no shared frame",
+   "residue": 0,
+   "seated": "COLLISION"
+  },
+  {
+   "id": "HR-7",
+   "seat": "1611 precedent — Ezekiel",
+   "specimen": "EEAEADEEEEDADEA",
+   "L": 15,
+   "occ": 3,
+   "verbatim_occ": 0,
+   "frame_notes": null,
+   "chance_notes": null,
+   "chance_print": "single-kind: dense-core projection collision, the precedent's accounting table (37:2 first source)",
+   "residue": 0,
+   "seated": "COLLISION"
+  }
+ ],
+ "no_survivor": [
+  {
+   "id": "HR-8",
+   "seat": "Arabic Bible (Van Dyck entire)",
+   "seated": "COLLISION 0; UNBUILT",
+   "reach": "114 residual candidates all accounted NAME/FORMULA/VERBATIM; the collision register is empty — no survivor exists to decompose"
+  },
+  {
+   "id": "HR-9",
+   "seat": "Hadith (Bukhari seat)",
+   "seated": "UNBUILT",
+   "reach": "the seat's loudest object, AAAAAAAA x210 in kitab 80, stands INSIDE verbatim texts (the du'a' family) — single-kind verbatim with collision-density projection, already so printed; 725 unaccounted residuals carry no verdict (OPEN in the audit)"
+  },
+  {
+   "id": "HR-10",
+   "seat": "Gospel of Barnabas (reached text)",
+   "seated": "UNBUILT; PROSE REPEATS ONLY",
+   "reach": "the dense-core COLLISION family is single-kind by construction (unrelated texts, verbatim share 0, residue 0); the oath/Messenger/because/dialogue families are single-kind prose"
+  },
+  {
+   "id": "HR-11",
+   "seat": "Picatrix (both portions)",
+   "seated": "UNBUILT",
+   "reach": "survivors among the control-tested: 0 in both portions"
+  },
+  {
+   "id": "HR-12",
+   "seat": "Shams al-Ma'arif",
+   "seated": "NOT-SEATED for scope",
+   "reach": "no test ran; no survivor exists for the rule to reach"
+  },
+  {
+   "id": "HR-13",
+   "seat": "Suhuf",
+   "seated": "NO CORPUS; micro-corpus UNBUILT",
+   "reach": "the micro-corpus's one repeat (CAAEDACAEAFEAA x2) is the attestation phrase itself repeated verbatim — single-kind, refused at sieve (ii)"
+  },
+  {
+   "id": "HR-14",
+   "seat": "Native-tongue arms — remaining seats",
+   "seated": "UNBUILT (Arabic Bible both arms; Barnabas; Nag Hammadi both arms; Quran ARM 1 + ARM 2's other 61; Suhuf both arms)",
+   "reach": "every accounted survivor is single-kind FORMULA/NAME/COLLOCATION/VERBATIM; no COLLISION of unrelated texts in any arm; the Hadith/Picatrix/Shams native runs hold pre-accounting battery labels only — no verdict seated, NOT-SEATED for this reaudit at those seats"
+  }
+ ],
+ "changes": 0
+}
