@@ -1,0 +1,63 @@
+SELF-TESTS
+  [PASS] dr(9): got 9, want 9
+  [PASS] dr(10): got 1, want 1
+  [PASS] dr(18): got 9, want 9
+  [PASS] dr(123456789) vs digit sum: got 9, want 9
+  [PASS] 2^6 mod 9: got 1, want 1
+  [PASS] 2^3 mod 9 (order does not divide 3): got 8, want 8
+  [PASS] 2^2 mod 9 (order does not divide 2): got 4, want 4
+  [PASS] gcd(4, 9): got 1, want 1
+  [PASS] gcd(3, 9): got 3, want 3
+  [PASS] gcd(5, 12) (the winding's closure): got 1, want 1
+
+1. THE FORMULA (C1) — dr(n) = 1 + (n - 1) mod 9 against the iterated digit sum
+  range 1..100000: disagreements = 0
+  edge n=0: digit-sum convention 0; formula convention 9 — one class, two spellings
+
+2. THE GRID (C2) — G(i, j) = dr(i + 4j), i = 1..9, j = 0..8
+       j=0  1  2  3  4  5  6  7  8
+  i=1:  1  5  9  4  8  3  7  2  6
+  i=2:  2  6  1  5  9  4  8  3  7
+  i=3:  3  7  2  6  1  5  9  4  8
+  i=4:  4  8  3  7  2  6  1  5  9
+  i=5:  5  9  4  8  3  7  2  6  1
+  i=6:  6  1  5  9  4  8  3  7  2
+  i=7:  7  2  6  1  5  9  4  8  3
+  i=8:  8  3  7  2  6  1  5  9  4
+  i=9:  9  4  8  3  7  2  6  1  5
+  cell census over 81 cells: {1: 9, 2: 9, 3: 9, 4: 9, 5: 9, 6: 9, 7: 9, 8: 9, 9: 9} — each root exactly 9 times: True
+  wrap check: shift i by 9 leaves every cell: True; shift j by 9 leaves every cell: True
+
+3. THE COUNTING TRAVERSAL (C3) — fixed j, i runs 1..9
+  every row a cyclic rotation of 1..9: True; the j=0 row in exact order: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+4. THE STEP-BY-4 TRAVERSAL (C4) — fixed i, j runs 0..8
+  column i=4: [4, 8, 3, 7, 2, 6, 1, 5, 9]
+  the caption's sequence 4 8 3 7 2 6 1 5 9, verbatim: True
+  every column steps by +4 in root space: True; every column a permutation of 1..9: True (forced: gcd(4, 9) = 1, so +4 generates Z/9)
+
+5. THE DOUBLING ORBITS (C5, C6, C7) — multiplication by 2 in root space
+  powers of 2 mod 9, k = 0..6: [1, 2, 4, 8, 7, 5, 1] — the order of 2 in U(9) is 6, and U(9) = {1, 2, 4, 5, 7, 8} has phi(9) = 6 elements: 2 generates the whole unit group
+  orbit of 1 under x2: [1, 2, 4, 8, 7, 5]
+  orbit of 3 under x2: [3, 6]
+  orbit of 9 under x2: [9]
+  the partition that forces it: multiplication by a unit preserves gcd(n, 9), so Z/9 splits by gcd class —
+    gcd(n, 9) = 1: [1, 2, 4, 5, 7, 8]
+    gcd(n, 9) = 3: [3, 6]
+    gcd(n, 9) = 9: [9]
+
+6. THE x4 ORBITS (synergy computation) — the triangles of the Masters Of The Current weighing, priced
+  orbit of 1 under x4: [1, 4, 7]
+  orbit of 2 under x4: [2, 8, 5]
+  orbit of 3 under x4: [3]
+  orbit of 6 under x4: [6]
+  orbit of 9 under x4: [9]
+
+7. THE BASE COORDINATE — the same construction in bases 8 and 12
+  base 8: roots mod 7; doubling orbits [[1, 2, 4], [3, 6, 5], [7]]
+  base 12: roots mod 11; doubling orbits [[1, 2, 4, 8, 5, 10, 9, 7, 3, 6], [11]]
+
+8. THE WINDING'S ONE NUMBER (the scope court) — Rodin & Volk's 12-by-5 traverse
+  gcd(5, 12) = 1: the traverse visits all 12 positions before closing — a star polygon, closed by the same coprimality that drives C4
+
+BATTERY COMPLETE — all figures above are the audit's to spend.
