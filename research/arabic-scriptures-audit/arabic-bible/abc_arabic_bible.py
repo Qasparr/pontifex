@@ -79,9 +79,11 @@
 #   at least five times. Four sieves: (i) the identical-core rule —
 #   one identical source-word sequence covering at least 80% of a
 #   candidate's occurrences classes it prose; (ii) the formula
-#   sieve — one word-frame, by longest common subsequence across
-#   the occurrences, covering at least 80% of the candidate's
-#   notes classes it a formula at shifting offsets; (iii) the
+#   sieve — one word-frame common to all occurrences, computed by
+#   iterated common-subsequence shrink (conservative: never larger
+#   than the true longest-common-subsequence frame), covering at
+#   least 80% of the candidate's notes classes it a formula at
+#   shifting offsets; (iii) the
 #   shuffle controls — a candidate is musical only if its count
 #   beats the maximum same-length repeat count in each of ten
 #   letter-shuffles and ten word-shuffles of its own book
@@ -230,19 +232,29 @@ def occurrences(stream, cand):
     return starts
 
 
-def word_span(words, note_pos, cand_len):
-    """The source words covering a note occurrence: walk the word
-    list accumulating note lengths until the occurrence's span is
-    covered. Returns (word list, note coverage per word)."""
+def build_spans(words):
+    """One pass over the book's words: (start, end, word, notelen)
+    per word, in stream order — built once per book, because a
+    span lookup per occurrence must never rebuild it."""
     spans, acc = [], 0
     for w in words:
-        wn = notes_of(w)
-        spans.append((acc, acc + len(wn), w, len(wn)))
-        acc += len(wn)
+        wn = len(notes_of(w))
+        spans.append((acc, acc + wn, w, wn))
+        acc += wn
+    return spans
+
+
+def word_span(spans, starts, note_pos, cand_len):
+    """The source words covering a note occurrence, by bisection
+    over the precomputed span starts."""
+    import bisect
+    i = bisect.bisect_right(starts, note_pos) - 1
     out = []
-    for a, b, w, ln in spans:
-        if b > note_pos and a < note_pos + cand_len:
+    while i < len(spans) and spans[i][0] < note_pos + cand_len:
+        a, b, w, ln = spans[i]
+        if b > note_pos:
             out.append((w, ln))
+        i += 1
     return out
 
 
@@ -264,12 +276,16 @@ def sieve_book(stream, words, cand_map):
     """Run sieves (i)–(iv). Returns (survivors, tally per sieve)."""
     rng = random.Random(777)
     notes = list(stream)
+    spans_all = build_spans(words)
+    span_starts = [s[0] for s in spans_all]
+    word_notes = [notes_of(w) for w in words]
     shuffle_max = {}
     survivors = []
     tally = Counter()
     for cand, n in sorted(cand_map.items(), key=lambda kv: -kv[1]):
         occ = occurrences(stream, cand)
-        spans = [word_span(words, p, len(cand)) for p in occ]
+        spans = [word_span(spans_all, span_starts, p, len(cand))
+                 for p in occ]
         seqs = [tuple(w for w, _ in sp) for sp in spans]
         # (i) identical core.
         top_seq, top_n = Counter(seqs).most_common(1)[0]
@@ -303,7 +319,6 @@ def sieve_book(stream, words, cand_map):
                 sh = notes[:]
                 rng.shuffle(sh)
                 mx = max(mx, max_repeat("".join(sh), L))
-            word_notes = [notes_of(w) for w in words]
             for _ in range(10):
                 order = list(range(len(words)))
                 rng.shuffle(order)

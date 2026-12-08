@@ -1,0 +1,5582 @@
+{
+ "reference_pct": {
+  "A": 17.83,
+  "B": 4.67,
+  "C": 1.23,
+  "D": 2.67,
+  "E": 6.5,
+  "F": 5.89,
+  "G": 0.52
+ },
+ "results": [
+  {
+   "code": "GEN",
+   "chapters": 50,
+   "verses": 1533,
+   "notes": 35206,
+   "counts": {
+    "A": 16563,
+    "B": 3778,
+    "C": 1254,
+    "D": 2106,
+    "E": 4892,
+    "F": 6315,
+    "G": 298
+   },
+   "pct": {
+    "A": 47.0,
+    "B": 10.7,
+    "C": 3.6,
+    "D": 6.0,
+    "E": 13.9,
+    "F": 17.9,
+    "G": 0.8
+   },
+   "tvd": 0.05075279353371017,
+   "chi2": 530.1396059886868,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 50,
+    "n_chapters": 50,
+    "concentration": 0.33269945195860695,
+    "tvd": 0.05075279353371017,
+    "drivers": [
+     "F",
+     "A"
+    ]
+   },
+   "test2_candidates": 2245,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 2119,
+    "i_identical_core": 35,
+    "ii_formula_frame": 91
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "EXO",
+   "chapters": 40,
+   "verses": 1213,
+   "notes": 28529,
+   "counts": {
+    "A": 12886,
+    "B": 3213,
+    "C": 1091,
+    "D": 1714,
+    "E": 3962,
+    "F": 5385,
+    "G": 278
+   },
+   "pct": {
+    "A": 45.2,
+    "B": 11.3,
+    "C": 3.8,
+    "D": 6.0,
+    "E": 13.9,
+    "F": 18.9,
+    "G": 1.0
+   },
+   "tvd": 0.04587269485162573,
+   "chi2": 514.832401657988,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 40,
+    "n_chapters": 40,
+    "concentration": 0.0,
+    "tvd": 0.04587269485162573,
+    "drivers": [
+     "F",
+     "C"
+    ]
+   },
+   "test2_candidates": 2123,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 1255,
+    "survivors": 12,
+    "i_identical_core": 376,
+    "ii_formula_frame": 480
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "AACFFACFAF",
+     "len": 10,
+     "occ": 17,
+     "first_sources": [
+      "واسمانجوني وارجوان وقرمز",
+      "واسمانجوني وارجوان وقرمز",
+      "اسمانجوني وارجوان وقرمز"
+     ],
+     "book": "EXO"
+    },
+    {
+     "phrase": "ACFFACFAFG",
+     "len": 10,
+     "occ": 17,
+     "first_sources": [
+      "واسمانجوني وارجوان وقرمز",
+      "واسمانجوني وارجوان وقرمز",
+      "اسمانجوني وارجوان وقرمز"
+     ],
+     "book": "EXO"
+    },
+    {
+     "phrase": "AACFFACFAFGFBF",
+     "len": 14,
+     "occ": 12,
+     "first_sources": [
+      "واسمانجوني وارجوان وقرمز وبوص",
+      "اسمانجوني وارجوان وقرمز وبوص",
+      "اسمانجوني وارجوان وقرمز وبوص"
+     ],
+     "book": "EXO"
+    },
+    {
+     "phrase": "AACFFACFAFGFBFBF",
+     "len": 16,
+     "occ": 10,
+     "first_sources": [
+      "اسمانجوني وارجوان وقرمز وبوص مبروم",
+      "اسمانجوني وارجوان وقرمز وبوص مبروم",
+      "اسمانجوني وارجوان وقرمز وبوص مبروم"
+     ],
+     "book": "EXO"
+    },
+    {
+     "phrase": "ACFFACFAFGFBFBFE",
+     "len": 16,
+     "occ": 7,
+     "first_sources": [
+      "اسمانجوني وارجوان وقرمز وبوص مبروم صنعه",
+      "اسمانجوني وارجوان وقرمز وبوص مبروم صنعه",
+      "اسمانجوني وارجوان وقرمز وبوص مبروم صنعه"
+     ],
+     "book": "EXO"
+    },
+    {
+     "phrase": "CFFACFAFGFBFBFEA",
+     "len": 16,
+     "occ": 7,
+     "first_sources": [
+      "اسمانجوني وارجوان وقرمز وبوص مبروم صنعه حايك",
+      "اسمانجوني وارجوان وقرمز وبوص مبروم صنعه الطراز",
+      "اسمانجوني وارجوان وقرمز وبوص مبروم صنعه الطراز"
+     ],
+     "book": "EXO"
+    },
+    {
+     "phrase": "AAACFFAACFAFAGFA",
+     "len": 16,
+     "occ": 6,
+     "first_sources": [
+      "والاسمانجوني والارجوان والقرمز والبوص",
+      "بالاسمانجوني والارجوان والقرمز والبوص",
+      "الاسمانجوني والارجوان والقرمز والبوص"
+     ],
+     "book": "EXO"
+    },
+    {
+     "phrase": "AGGAADEFBAEAEFAACEEA",
+     "len": 20,
+     "occ": 4,
+     "first_sources": [
+      "نحاس رزز الاعمده وقضبانها من فضه وكذلك الا جهه الشمال",
+      "نحاس رزز الاعمده وقضبانها من فضه والا جهه الشمال",
+      "نحاس رزز الاعمده وقضبانها من فضه والا جهه الغرب"
+     ],
+     "book": "EXO"
+    },
+    {
+     "phrase": "AAACFFAACFAFAGFABFFA",
+     "len": 20,
+     "occ": 3,
+     "first_sources": [
+      "والاسمانجوني والارجوان والقرمز والبوص فيصنعون الرداء",
+      "بالاسمانجوني والارجوان والقرمز والبوص وكل النساء",
+      "الاسمانجوني والارجوان والقرمز والبوص وكل عمل النساج"
+     ],
+     "book": "EXO"
+    },
+    {
+     "phrase": "FAAACFFAACFAFAGF",
+     "len": 16,
+     "occ": 3,
+     "first_sources": [
+      "والاسمانجوني والارجوان والقرمز والبوص",
+      "ومن الاسمانجوني والارجوان والقرمز صنعوا",
+      "وسط الاسمانجوني والارجوان والقرمز والبوص"
+     ],
+     "book": "EXO"
+    },
+    {
+     "phrase": "AAFFABFAAEAFAFAAFAAAAAFA",
+     "len": 24,
+     "occ": 2,
+     "first_sources": [
+      "المسكن في الموخر نحو الغرب والعارضه الوسطا في وسط الالواح تنفذ من الطرف الا الطرف وتغشي الالواح",
+      "المسكن في الموخر نحو الغرب وصنع العارضه الوسطا لتنفذ في وسط الالواح من الطرف الا الطرف وغشا"
+     ],
+     "book": "EXO"
+    },
+    {
+     "phrase": "AACFFAACFAFAGFABFFAA",
+     "len": 20,
+     "occ": 2,
+     "first_sources": [
+      "بالاسمانجوني والارجوان والقرمز والبوص وكل النساء",
+      "الاسمانجوني والارجوان والقرمز والبوص وكل عمل النساج"
+     ],
+     "book": "EXO"
+    }
+   ]
+  },
+  {
+   "code": "LEV",
+   "chapters": 27,
+   "verses": 859,
+   "notes": 19966,
+   "counts": {
+    "A": 9021,
+    "B": 2276,
+    "C": 754,
+    "D": 1208,
+    "E": 3304,
+    "F": 3153,
+    "G": 250
+   },
+   "pct": {
+    "A": 45.2,
+    "B": 11.4,
+    "C": 3.8,
+    "D": 6.1,
+    "E": 16.5,
+    "F": 15.8,
+    "G": 1.3
+   },
+   "tvd": 0.014687255283868092,
+   "chi2": 56.40807830045287,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 27,
+    "n_chapters": 27,
+    "concentration": 0.008782484304908173,
+    "tvd": 0.014687255283868092,
+    "drivers": [
+     "F",
+     "C"
+    ]
+   },
+   "test2_candidates": 1049,
+   "test2_sieve_tally": {
+    "i_identical_core": 141,
+    "iii_shuffle_controls": 691,
+    "ii_formula_frame": 213,
+    "survivors": 4
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "AAAAFGADEABD",
+     "len": 12,
+     "occ": 7,
+     "first_sources": [
+      "الذي علا الخاصرتين وزياده الكبد",
+      "الذي علا الخاصرتين وزياده الكبد",
+      "الذي علا الخاصرتين وزياده الكبد"
+     ],
+     "book": "LEV"
+    },
+    {
+     "phrase": "AABABEAACAAA",
+     "len": 12,
+     "occ": 6,
+     "first_sources": [
+      "الا باب خيمه الاجتماع امام",
+      "الا باب خيمه الاجتماع الا",
+      "الا باب خيمه الاجتماع امام"
+     ],
+     "book": "LEV"
+    },
+    {
+     "phrase": "AEAAAAAFGADEABDAGEAFFDEA",
+     "len": 24,
+     "occ": 4,
+     "first_sources": [
+      "الذي عليهما الذي علا الخاصرتين وزياده الكبد مع الكليتين ينزعها ويوقدها",
+      "الذي عليهما الذي علا الخاصرتين وزياده الكبد مع الكليتين ينزعها ويوقدها",
+      "الذي عليهما الذي علا الخاصرتين وزياده الكبد مع الكليتين ينزعها ويوقدهن الكاهن"
+     ],
+     "book": "LEV"
+    },
+    {
+     "phrase": "ADAAFAEAFAACDA",
+     "len": 14,
+     "occ": 3,
+     "first_sources": [
+      "السدا او اللحمه او في متاع ما من جلد فانها",
+      "السدا او اللحمه او في متاع الجلد يامر",
+      "السدا او اللحمه او متاع الجلد الذي"
+     ],
+     "book": "LEV"
+    }
+   ]
+  },
+  {
+   "code": "NUM",
+   "chapters": 36,
+   "verses": 1288,
+   "notes": 29033,
+   "counts": {
+    "A": 12756,
+    "B": 3514,
+    "C": 941,
+    "D": 1801,
+    "E": 4063,
+    "F": 5607,
+    "G": 351
+   },
+   "pct": {
+    "A": 43.9,
+    "B": 12.1,
+    "C": 3.2,
+    "D": 6.2,
+    "E": 14.0,
+    "F": 19.3,
+    "G": 1.2
+   },
+   "tvd": 0.04664745964081277,
+   "chi2": 509.4674098309916,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 36,
+    "n_chapters": 36,
+    "concentration": 0.0,
+    "tvd": 0.04664745964081277,
+    "drivers": [
+     "F",
+     "B"
+    ]
+   },
+   "test2_candidates": 1820,
+   "test2_sieve_tally": {
+    "i_identical_core": 345,
+    "iii_shuffle_controls": 1145,
+    "ii_formula_frame": 316,
+    "survivors": 14
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "DAAAABEADAAC",
+     "len": 12,
+     "occ": 13,
+     "first_sources": [
+      "بعدد الاسماء من ابن عشرين سنه فصاعدا كل خارج",
+      "بعدد الاسماء من ابن عشرين سنه فصاعدا كل خارج",
+      "بعدد الاسماء من ابن عشرين سنه فصاعدا كل خارج"
+     ],
+     "book": "NUM"
+    },
+    {
+     "phrase": "ABFAAABAAFEA",
+     "len": 12,
+     "occ": 7,
+     "first_sources": [
+      "الرب موسا قايلا كلم بني اسراييل وقل لهم اذا",
+      "الرب موسا قايلا كلم بني اسراييل وقل لهم اذا",
+      "الرب موسا قايلا كلم بني اسراييل وقل لهم متا"
+     ],
+     "book": "NUM"
+    },
+    {
+     "phrase": "FAFADAAGBEEA",
+     "len": 12,
+     "occ": 6,
+     "first_sources": [
+      "وتيسا واحدا من المعز ذبيحه خطيه فيكفر الكاهن",
+      "وتيسا واحدا من المعز ذبيحه خطيه للتكفير عنكم فضلا",
+      "وتيسا واحدا من المعز ذبيحه خطيه فضلا"
+     ],
+     "book": "NUM"
+    },
+    {
+     "phrase": "EFAFADAAGBEE",
+     "len": 12,
+     "occ": 5,
+     "first_sources": [
+      "لمحرقه وتيسا واحدا من المعز لذبيحه خطيه",
+      "كالعاده وتيسا واحدا من المعز ذبيحه خطيه",
+      "السنه وتيسا واحدا من المعز ذبيحه خطيه"
+     ],
+     "book": "NUM"
+    },
+    {
+     "phrase": "ADFDFEEFABFAAF",
+     "len": 14,
+     "occ": 4,
+     "first_sources": [
+      "المعدودون منه سته واربعون الفا وخمس",
+      "المعدودون منهم خمسه واربعون الفا وست",
+      "والمعدودون منهم خمسه واربعون الفا وست"
+     ],
+     "book": "NUM"
+    },
+    {
+     "phrase": "FABFAAABAAFEAA",
+     "len": 14,
+     "occ": 4,
+     "first_sources": [
+      "وكلم الرب موسا قايلا كلم بني اسراييل وقل لهم اذا",
+      "وكلم الرب موسا قايلا كلم بني اسراييل وقل لهم اذا",
+      "وكلم الرب موسا قايلا كلم بني اسراييل وخذ منهم عصا عصا"
+     ],
+     "book": "NUM"
+    },
+    {
+     "phrase": "FAFADAAGBEEAAE",
+     "len": 14,
+     "occ": 4,
+     "first_sources": [
+      "وتيسا واحدا من المعز ذبيحه خطيه فيكفر الكاهن",
+      "وتيسا واحدا من المعز ذبيحه خطيه فضلا عن المحرقه",
+      "وتيسا واحدا من المعز ذبيحه خطيه فضلا عن المحرقه"
+     ],
+     "book": "NUM"
+    },
+    {
+     "phrase": "FEAFFAGEAAAGEABE",
+     "len": 16,
+     "occ": 3,
+     "first_sources": [
+      "نذورها وكل لوازمها التي الزمت نفسها بها",
+      "نذورها ولوازمها التي الزمت نفسها بها",
+      "نذورها ولوازمها التي الزمت نفسها بها"
+     ],
+     "book": "NUM"
+    },
+    {
+     "phrase": "EAFFAGEAAAGEABEA",
+     "len": 16,
+     "occ": 3,
+     "first_sources": [
+      "نذورها وكل لوازمها التي الزمت نفسها بها",
+      "نذورها ولوازمها التي الزمت نفسها بها",
+      "نذورها ولوازمها التي الزمت نفسها بها"
+     ],
+     "book": "NUM"
+    },
+    {
+     "phrase": "FFCDEADFDFEEFA",
+     "len": 14,
+     "occ": 3,
+     "first_sources": [
+      "شدييور وجنده المعدودون منه سته واربعون",
+      "رعوييل وجنده المعدودون منهم خمسه واربعون",
+      "جدعوني وجنده المعدودون منهم خمسه وثلاثون"
+     ],
+     "book": "NUM"
+    },
+    {
+     "phrase": "DFDFEEFABFAAFE",
+     "len": 14,
+     "occ": 3,
+     "first_sources": [
+      "المعدودون منه سته واربعون الفا وخمس ميه",
+      "المعدودون منهم خمسه واربعون الفا وست ميه",
+      "والمعدودون منهم خمسه واربعون الفا وست ميه"
+     ],
+     "book": "NUM"
+    },
+    {
+     "phrase": "AFABFAAABAAFEA",
+     "len": 14,
+     "occ": 3,
+     "first_sources": [
+      "ذنبها وكلم الرب موسا قايلا كلم بني اسراييل وقل لهم اذا",
+      "موسا وكلم الرب موسا قايلا كلم بني اسراييل وقل لهم ان",
+      "امتنع وكلم الرب موسا قايلا كلم بني اسراييل وخذ منهم عصا"
+     ],
+     "book": "NUM"
+    },
+    {
+     "phrase": "BFEAFFAGEAAAGEABEABFAEAE",
+     "len": 24,
+     "occ": 2,
+     "first_sources": [
+      "ثبتت كل نذورها وكل لوازمها التي الزمت نفسها بها تثبت وان نهاها",
+      "ثبتت نذورها ولوازمها التي الزمت نفسها بها تثبت وان نهاها"
+     ],
+     "book": "NUM"
+    },
+    {
+     "phrase": "FEAFFAGEAAAGEABEABFAEAEA",
+     "len": 24,
+     "occ": 2,
+     "first_sources": [
+      "نذورها وكل لوازمها التي الزمت نفسها بها تثبت وان نهاها",
+      "نذورها ولوازمها التي الزمت نفسها بها تثبت وان نهاها"
+     ],
+     "book": "NUM"
+    }
+   ]
+  },
+  {
+   "code": "DEU",
+   "chapters": 34,
+   "verses": 959,
+   "notes": 23708,
+   "counts": {
+    "A": 11259,
+    "B": 2870,
+    "C": 859,
+    "D": 1220,
+    "E": 3234,
+    "F": 4081,
+    "G": 185
+   },
+   "pct": {
+    "A": 47.5,
+    "B": 12.1,
+    "C": 3.6,
+    "D": 5.1,
+    "E": 13.6,
+    "F": 17.2,
+    "G": 0.8
+   },
+   "tvd": 0.0508298154125426,
+   "chi2": 389.4444798261512,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 34,
+    "n_chapters": 34,
+    "concentration": 0.4196126230514893,
+    "tvd": 0.0508298154125426,
+    "drivers": [
+     "F",
+     "A"
+    ]
+   },
+   "test2_candidates": 1517,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 1346,
+    "survivors": 8,
+    "i_identical_core": 53,
+    "ii_formula_frame": 109,
+    "iv_word_carried": 1
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "AEAAAAFBEAAF",
+     "len": 12,
+     "occ": 12,
+     "first_sources": [
+      "ووصاياه التي انا اوصيك بها اليوم",
+      "ووصاياه التي انا اوصيك بها انت وابنك",
+      "وفرايضه التي انا اوصيك بها اليوم"
+     ],
+     "book": "DEU"
+    },
+    {
+     "phrase": "AFAAABAEAAAAFBEA",
+     "len": 16,
+     "occ": 3,
+     "first_sources": [
+      "تحفظوا وصايا الرب الهكم التي انا اوصيكم بها",
+      "اذا سمعتم لوصايا الرب الهكم التي انا اوصيكم بها",
+      "اذا سمعت لوصايا الرب الهك التي انا اوصيك بها"
+     ],
+     "book": "DEU"
+    },
+    {
+     "phrase": "FAAABAEAAAAFBEAA",
+     "len": 16,
+     "occ": 3,
+     "first_sources": [
+      "وصايا الرب الهكم التي انا اوصيكم بها اعينكم",
+      "لوصايا الرب الهكم التي انا اوصيكم بها اليوم",
+      "لوصايا الرب الهك التي انا اوصيك بها اليوم"
+     ],
+     "book": "DEU"
+    },
+    {
+     "phrase": "AAAAAABABAABAEFAAFFB",
+     "len": 20,
+     "occ": 2,
+     "first_sources": [
+      "وتملكوا الارض التي اقسم الرب لابايكم ابراهيم واسحاق ويعقوب",
+      "ايامك لكي تسكن علا الارض التي حلف الرب لابايك ابراهيم واسحاق ويعقوب"
+     ],
+     "book": "DEU"
+    },
+    {
+     "phrase": "AAABABAABAEFAAFFBAEA",
+     "len": 20,
+     "occ": 2,
+     "first_sources": [
+      "التي اقسم الرب لابايكم ابراهيم واسحاق ويعقوب ان يعطيها",
+      "الارض التي حلف الرب لابايك ابراهيم واسحاق ويعقوب ان يعطيهم اياها"
+     ],
+     "book": "DEU"
+    },
+    {
+     "phrase": "AAFAAABAEAAAAFBEAAFF",
+     "len": 20,
+     "occ": 2,
+     "first_sources": [
+      "اذا سمعتم لوصايا الرب الهكم التي انا اوصيكم بها اليوم واللعنه",
+      "اذا سمعت لوصايا الرب الهك التي انا اوصيك بها اليوم لتحفظ وتعمل"
+     ],
+     "book": "DEU"
+    },
+    {
+     "phrase": "FAFAEBFAFCFEEAABAEAA",
+     "len": 20,
+     "occ": 2,
+     "first_sources": [
+      "ترتعدوا ولا ترهبوا وجوههم لان الرب الهكم ساير معكم لكي يحارب",
+      "تخافوا ولا ترهبوا وجوههم لان الرب الهك ساير معك لا"
+     ],
+     "book": "DEU"
+    },
+    {
+     "phrase": "AAAAAAABFAADAEAFEAFA",
+     "len": 20,
+     "occ": 2,
+     "first_sources": [
+      "فيها علا الارض التي انتم عابرون الاردن اليها لكي تمتلكوها وقال",
+      "الايام علا الارض التي انتم عابرون الاردن اليها لتمتلكوها وكلم الرب"
+     ],
+     "book": "DEU"
+    }
+   ]
+  },
+  {
+   "code": "JOS",
+   "chapters": 24,
+   "verses": 658,
+   "notes": 17941,
+   "counts": {
+    "A": 7846,
+    "B": 2244,
+    "C": 715,
+    "D": 1141,
+    "E": 2236,
+    "F": 3629,
+    "G": 130
+   },
+   "pct": {
+    "A": 43.7,
+    "B": 12.5,
+    "C": 4.0,
+    "D": 6.4,
+    "E": 12.5,
+    "F": 20.2,
+    "G": 0.7
+   },
+   "tvd": 0.06727992829772128,
+   "chi2": 621.1103274786552,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 24,
+    "n_chapters": 24,
+    "concentration": 0.0,
+    "tvd": 0.06727992829772128,
+    "drivers": [
+     "F",
+     "C"
+    ]
+   },
+   "test2_candidates": 460,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 353,
+    "i_identical_core": 33,
+    "ii_formula_frame": 74
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "JDG",
+   "chapters": 21,
+   "verses": 618,
+   "notes": 17395,
+   "counts": {
+    "A": 8060,
+    "B": 2038,
+    "C": 751,
+    "D": 1100,
+    "E": 2208,
+    "F": 3066,
+    "G": 172
+   },
+   "pct": {
+    "A": 46.3,
+    "B": 11.7,
+    "C": 4.3,
+    "D": 6.3,
+    "E": 12.7,
+    "F": 17.6,
+    "G": 1.0
+   },
+   "tvd": 0.04808385875086255,
+   "chi2": 339.19461576656636,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 21,
+    "n_chapters": 21,
+    "concentration": 0.2033402454164614,
+    "tvd": 0.04808385875086255,
+    "drivers": [
+     "F",
+     "C"
+    ]
+   },
+   "test2_candidates": 507,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 447,
+    "i_identical_core": 16,
+    "ii_formula_frame": 43,
+    "survivors": 1
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "AAACAAAACAEAAFAAAEAAEAAA",
+     "len": 24,
+     "occ": 2,
+     "first_sources": [
+      "علا الاشجار ثم قالت الاشجار للتينه تعالي انت واملكي علينا فقالت لها التينه ااترك حلاوتي",
+      "علا الاشجار فقالت الاشجار للكرمه تعالي انت واملكي علينا فقالت لها الكرمه ااترك مسطاري"
+     ],
+     "book": "JDG"
+    }
+   ]
+  },
+  {
+   "code": "RUT",
+   "chapters": 4,
+   "verses": 85,
+   "notes": 2187,
+   "counts": {
+    "A": 1045,
+    "B": 245,
+    "C": 95,
+    "D": 143,
+    "E": 281,
+    "F": 346,
+    "G": 32
+   },
+   "pct": {
+    "A": 47.8,
+    "B": 11.2,
+    "C": 4.3,
+    "D": 6.5,
+    "E": 12.8,
+    "F": 15.8,
+    "G": 1.5
+   },
+   "tvd": 0.0461747727168834,
+   "chi2": 33.52767173096341,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 4,
+    "n_chapters": 4,
+    "concentration": 0.5251644334948075,
+    "tvd": 0.0461747727168834,
+    "drivers": [
+     "A",
+     "C"
+    ]
+   },
+   "test2_candidates": 6,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 5,
+    "i_identical_core": 1
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "1SA",
+   "chapters": 31,
+   "verses": 810,
+   "notes": 23594,
+   "counts": {
+    "A": 11204,
+    "B": 2457,
+    "C": 949,
+    "D": 1875,
+    "E": 2610,
+    "F": 4325,
+    "G": 174
+   },
+   "pct": {
+    "A": 47.5,
+    "B": 10.4,
+    "C": 4.0,
+    "D": 7.9,
+    "E": 11.1,
+    "F": 18.3,
+    "G": 0.7
+   },
+   "tvd": 0.07524705596391529,
+   "chi2": 837.7507157731113,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 31,
+    "n_chapters": 31,
+    "concentration": 0.2829657193744389,
+    "tvd": 0.07524705596391529,
+    "drivers": [
+     "F",
+     "A"
+    ]
+   },
+   "test2_candidates": 1222,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 1163,
+    "i_identical_core": 23,
+    "ii_formula_frame": 36
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "2SA",
+   "chapters": 24,
+   "verses": 695,
+   "notes": 19768,
+   "counts": {
+    "A": 9167,
+    "B": 2434,
+    "C": 801,
+    "D": 1688,
+    "E": 1972,
+    "F": 3551,
+    "G": 155
+   },
+   "pct": {
+    "A": 46.4,
+    "B": 12.3,
+    "C": 4.1,
+    "D": 8.5,
+    "E": 10.0,
+    "F": 18.0,
+    "G": 0.8
+   },
+   "tvd": 0.07098237545865287,
+   "chi2": 825.1716296607574,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 24,
+    "n_chapters": 24,
+    "concentration": 0.14306516489877738,
+    "tvd": 0.07098237545865287,
+    "drivers": [
+     "F",
+     "D"
+    ]
+   },
+   "test2_candidates": 872,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 832,
+    "i_identical_core": 11,
+    "ii_formula_frame": 29
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "1KI",
+   "chapters": 22,
+   "verses": 816,
+   "notes": 22833,
+   "counts": {
+    "A": 10895,
+    "B": 2872,
+    "C": 811,
+    "D": 1418,
+    "E": 2840,
+    "F": 3777,
+    "G": 220
+   },
+   "pct": {
+    "A": 47.7,
+    "B": 12.6,
+    "C": 3.6,
+    "D": 6.2,
+    "E": 12.4,
+    "F": 16.5,
+    "G": 1.0
+   },
+   "tvd": 0.0503825109178973,
+   "chi2": 352.8969075342976,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 22,
+    "n_chapters": 22,
+    "concentration": 0.4681405496799206,
+    "tvd": 0.0503825109178973,
+    "drivers": [
+     "A",
+     "F"
+    ]
+   },
+   "test2_candidates": 1161,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 998,
+    "i_identical_core": 64,
+    "survivors": 4,
+    "ii_formula_frame": 95
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "AAAEFBEABAAAAF",
+     "len": 14,
+     "occ": 8,
+     "first_sources": [
+      "ما فعل اما هي مكتوبه في سفر اخبار الايام لملوك",
+      "ما عمل اما هي مكتوبه في سفر اخبار الايام لملوك",
+      "بناها اما هي مكتوبه في سفر اخبار الايام لملوك"
+     ],
+     "book": "1KI"
+    },
+    {
+     "phrase": "AAAEFBEABAAAAFAA",
+     "len": 16,
+     "occ": 5,
+     "first_sources": [
+      "ما عمل اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل",
+      "ما فعل اماهي مكتوبه في سفر اخبار الايام لملوك اسراييل",
+      "فتنها اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل"
+     ],
+     "book": "1KI"
+    },
+    {
+     "phrase": "AAEFBEABAAAAFAAA",
+     "len": 16,
+     "occ": 3,
+     "first_sources": [
+      "اماهي مكتوبه في سفر اخبار الايام لملوك اسراييل في السنه",
+      "اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل حينيذ انقسم",
+      "اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل فاضطجع"
+     ],
+     "book": "1KI"
+    },
+    {
+     "phrase": "ADFAAEFBAAEFBEFADAFA",
+     "len": 20,
+     "occ": 2,
+     "first_sources": [
+      "صادوق الكاهن وبناياهو بن يهوياداع وناثان",
+      "وصادوق الكاهن وبناياهو بن يهوياداع وسليمان"
+     ],
+     "book": "1KI"
+    }
+   ]
+  },
+  {
+   "code": "2KI",
+   "chapters": 25,
+   "verses": 719,
+   "notes": 21519,
+   "counts": {
+    "A": 10176,
+    "B": 2382,
+    "C": 739,
+    "D": 1199,
+    "E": 3040,
+    "F": 3665,
+    "G": 318
+   },
+   "pct": {
+    "A": 47.3,
+    "B": 11.1,
+    "C": 3.4,
+    "D": 5.6,
+    "E": 14.1,
+    "F": 17.0,
+    "G": 1.5
+   },
+   "tvd": 0.0443916800838442,
+   "chi2": 222.79842208809288,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 25,
+    "n_chapters": 25,
+    "concentration": 0.4349975833156912,
+    "tvd": 0.0443916800838442,
+    "drivers": [
+     "F",
+     "A"
+    ]
+   },
+   "test2_candidates": 1020,
+   "test2_sieve_tally": {
+    "ii_formula_frame": 132,
+    "iii_shuffle_controls": 811,
+    "i_identical_core": 68,
+    "survivors": 9
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "AAAEFBEABAAAAF",
+     "len": 14,
+     "occ": 15,
+     "first_sources": [
+      "التي عمل اما هي مكتوبه في سفر اخبار الايام لملوك",
+      "ما صنع اما هي مكتوبه في سفر اخبار الايام لملوك",
+      "ما عمل اما هي مكتوبه في سفر اخبار الايام لملوك"
+     ],
+     "book": "2KI"
+    },
+    {
+     "phrase": "FAAAEFBEABAAAA",
+     "len": 14,
+     "occ": 11,
+     "first_sources": [
+      "وكل ما صنع اما هي مكتوبه في سفر اخبار الايام",
+      "وكل ما عمل اما هي مكتوبه في سفر اخبار الايام",
+      "يهوذا اما هي مكتوبه في سفر اخبار الايام"
+     ],
+     "book": "2KI"
+    },
+    {
+     "phrase": "AAAEFBEABAAAAFAA",
+     "len": 16,
+     "occ": 5,
+     "first_sources": [
+      "التي عمل اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل",
+      "يهوذا اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل",
+      "يهوذا اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل"
+     ],
+     "book": "2KI"
+    },
+    {
+     "phrase": "FAAAEFBEABAAAAFA",
+     "len": 16,
+     "occ": 4,
+     "first_sources": [
+      "يهوذا اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل",
+      "يهوذا اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل",
+      "ليهوذا اماهي مكتوبه في سفر اخبار الايام لملوك اسراييل"
+     ],
+     "book": "2KI"
+    },
+    {
+     "phrase": "AEFAAAEFBEABAAAAFAAA",
+     "len": 20,
+     "occ": 3,
+     "first_sources": [
+      "امصيا ملك يهوذا اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل ثم اضطجع",
+      "امصيا ملك يهوذا اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل ثم اضطجع",
+      "التي ليهوذا اماهي مكتوبه في سفر اخبار الايام لملوك اسراييل ثم اضطجع"
+     ],
+     "book": "2KI"
+    },
+    {
+     "phrase": "EFAAAEFBEABAAAAFAAAC",
+     "len": 20,
+     "occ": 3,
+     "first_sources": [
+      "يهوذا اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل ثم اضطجع",
+      "يهوذا اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل ثم اضطجع",
+      "ليهوذا اماهي مكتوبه في سفر اخبار الايام لملوك اسراييل ثم اضطجع"
+     ],
+     "book": "2KI"
+    },
+    {
+     "phrase": "AAAABFBEAABFFA",
+     "len": 14,
+     "occ": 3,
+     "first_sources": [
+      "حلقيا الذي علا البيت وشبنه الكاتب ويواخ",
+      "حلقيا الذي علا البيت وشبنه الكاتب ويواخ",
+      "الياقيم الذي علا البيت وشبنه الكاتب وشيوخ الكهنه"
+     ],
+     "book": "2KI"
+    },
+    {
+     "phrase": "FAFCBFEAAEFBEABAAAAF",
+     "len": 20,
+     "occ": 2,
+     "first_sources": [
+      "وكل ما عمل وكل جبروته اما هي مكتوبه في سفر اخبار الايام لملوك",
+      "وكل ما عمل وجبروته اما هي مكتوبه في سفر اخبار الايام لملوك"
+     ],
+     "book": "2KI"
+    },
+    {
+     "phrase": "FCBFEAAEFBEABAAAAFAA",
+     "len": 20,
+     "occ": 2,
+     "first_sources": [
+      "وكل جبروته اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل",
+      "وجبروته اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل"
+     ],
+     "book": "2KI"
+    }
+   ]
+  },
+  {
+   "code": "1CH",
+   "chapters": 29,
+   "verses": 942,
+   "notes": 21785,
+   "counts": {
+    "A": 8893,
+    "B": 2840,
+    "C": 553,
+    "D": 1552,
+    "E": 2429,
+    "F": 5157,
+    "G": 361
+   },
+   "pct": {
+    "A": 40.8,
+    "B": 13.0,
+    "C": 2.5,
+    "D": 7.1,
+    "E": 11.1,
+    "F": 23.7,
+    "G": 1.7
+   },
+   "tvd": 0.10511639062793482,
+   "chi2": 1649.3075228003756,
+   "test3": "NOT ARABIC",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 28,
+    "n_chapters": 29,
+    "concentration": 0.0,
+    "tvd": 0.10511639062793482,
+    "drivers": [
+     "F",
+     "B"
+    ]
+   },
+   "test2_candidates": 693,
+   "test2_sieve_tally": {
+    "i_identical_core": 55,
+    "iii_shuffle_controls": 556,
+    "ii_formula_frame": 64,
+    "survivors": 18
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "BFEFAFEAAAAE",
+     "len": 12,
+     "occ": 10,
+     "first_sources": [
+      "بنوه واخوته اثنا عشر الخامسه",
+      "بنوه واخوته اثنا عشر الثامنه",
+      "بنوه واخوته اثنا عشر التاسعه"
+     ],
+     "book": "1CH"
+    },
+    {
+     "phrase": "ABFEFAFEAAAA",
+     "len": 12,
+     "occ": 9,
+     "first_sources": [
+      "لنثنيا بنوه واخوته اثنا عشر السادسه",
+      "لبقيا بنوه واخوته اثنا عشر السابعه",
+      "ليشعيا بنوه واخوته اثنا عشر التاسعه"
+     ],
+     "book": "1CH"
+    },
+    {
+     "phrase": "EABFEFAFEAAA",
+     "len": 12,
+     "occ": 6,
+     "first_sources": [
+      "الخامسه لنثنيا بنوه واخوته اثنا عشر السادسه",
+      "الثامنه ليشعيا بنوه واخوته اثنا عشر التاسعه",
+      "التاسعه لمتنيا بنوه واخوته اثنا عشر العاشره"
+     ],
+     "book": "1CH"
+    },
+    {
+     "phrase": "AFEABEFFAAAA",
+     "len": 12,
+     "occ": 6,
+     "first_sources": [
+      "اليزراحي وفي فرقته اربعه وعشرون الفا السادس",
+      "افرايم وفي فرقته اربعه وعشرون الفا الثامن",
+      "الزارحيين وفي فرقته اربعه وعشرون الفا التاسع"
+     ],
+     "book": "1CH"
+    },
+    {
+     "phrase": "FEABEFFAAAAEAA",
+     "len": 14,
+     "occ": 5,
+     "first_sources": [
+      "وفي فرقته اربعه وعشرون الفا الخامس للشهر الخامس",
+      "وفي فرقته اربعه وعشرون الفا الثامن للشهر الثامن",
+      "وفي فرقته اربعه وعشرون الفا التاسع للشهر التاسع"
+     ],
+     "book": "1CH"
+    },
+    {
+     "phrase": "BFEFAFEAAAAB",
+     "len": 12,
+     "occ": 5,
+     "first_sources": [
+      "بنوه واخوته اثنا عشر الرابعه",
+      "بنوه واخوته اثنا عشر السابعه",
+      "بنوه واخوته اثنا عشر الرابعه"
+     ],
+     "book": "1CH"
+    },
+    {
+     "phrase": "FEFAFEAAAABE",
+     "len": 12,
+     "occ": 5,
+     "first_sources": [
+      "بنوه واخوته اثنا عشر الرابعه",
+      "بنوه واخوته اثنا عشر السابعه",
+      "بنوه واخوته اثنا عشر الرابعه"
+     ],
+     "book": "1CH"
+    },
+    {
+     "phrase": "EBFEFAFEAAAA",
+     "len": 12,
+     "occ": 5,
+     "first_sources": [
+      "الرابعه ليصري بنوه واخوته اثنا عشر الخامسه",
+      "ليشرييله بنوه واخوته اثنا عشر الثامنه",
+      "العاشره لشمعي بنوه واخوته اثنا عشر الحاديه"
+     ],
+     "book": "1CH"
+    },
+    {
+     "phrase": "FBFEFAFEAAAA",
+     "len": 12,
+     "occ": 4,
+     "first_sources": [
+      "لزكور بنوه واخوته اثنا عشر الرابعه",
+      "ليريموث بنوه واخوته اثنا عشر السادسه",
+      "لهوثير بنوه واخوته اثنا عشر الثانيه"
+     ],
+     "book": "1CH"
+    },
+    {
+     "phrase": "BFEFAFEAAAAD",
+     "len": 12,
+     "occ": 4,
+     "first_sources": [
+      "بنوه واخوته اثنا عشر السادسه",
+      "بنوه واخوته اثنا عشر الحاديه",
+      "بنوه واخوته اثنا عشر السادسه"
+     ],
+     "book": "1CH"
+    },
+    {
+     "phrase": "FEFAFEAAAADE",
+     "len": 12,
+     "occ": 4,
+     "first_sources": [
+      "بنوه واخوته اثنا عشر السادسه",
+      "بنوه واخوته اثنا عشر الحاديه",
+      "بنوه واخوته اثنا عشر السادسه"
+     ],
+     "book": "1CH"
+    },
+    {
+     "phrase": "BFEFAFEAAAAEABFEFAFEAAAA",
+     "len": 24,
+     "occ": 3,
+     "first_sources": [
+      "بنوه واخوته اثنا عشر الخامسه لنثنيا بنوه واخوته اثنا عشر السادسه",
+      "بنوه واخوته اثنا عشر الثامنه ليشعيا بنوه واخوته اثنا عشر التاسعه",
+      "بنوه واخوته اثنا عشر التاسعه لمتنيا بنوه واخوته اثنا عشر العاشره"
+     ],
+     "book": "1CH"
+    },
+    {
+     "phrase": "ABFEFAFEAAAAEEFB",
+     "len": 16,
+     "occ": 3,
+     "first_sources": [
+      "لحشبيا بنوه واخوته اثنا عشر الثالثه عشره لشوباييل",
+      "لمتثيا بنوه واخوته اثنا عشر الخامسه عشره ليريموث بنوه",
+      "لحناني بنوه واخوته اثنا عشر التاسعه عشره لملوثي بنوه"
+     ],
+     "book": "1CH"
+    },
+    {
+     "phrase": "EBFEFAFEAAAAEABFEFAFEAAA",
+     "len": 24,
+     "occ": 2,
+     "first_sources": [
+      "الرابعه ليصري بنوه واخوته اثنا عشر الخامسه لنثنيا بنوه واخوته اثنا عشر السادسه",
+      "ليشرييله بنوه واخوته اثنا عشر الثامنه ليشعيا بنوه واخوته اثنا عشر التاسعه"
+     ],
+     "book": "1CH"
+    },
+    {
+     "phrase": "EEABFEFAFEAAAAEEFBFEFAFE",
+     "len": 24,
+     "occ": 2,
+     "first_sources": [
+      "الرابعه عشره لمتثيا بنوه واخوته اثنا عشر الخامسه عشره ليريموث بنوه واخوته",
+      "الثامنه عشره لحناني بنوه واخوته اثنا عشر التاسعه عشره لملوثي بنوه واخوته"
+     ],
+     "book": "1CH"
+    },
+    {
+     "phrase": "ABFEFAFEAAAAEEFBFEFAFEAA",
+     "len": 24,
+     "occ": 2,
+     "first_sources": [
+      "لمتثيا بنوه واخوته اثنا عشر الخامسه عشره ليريموث بنوه واخوته اثنا",
+      "لحناني بنوه واخوته اثنا عشر التاسعه عشره لملوثي بنوه واخوته اثنا"
+     ],
+     "book": "1CH"
+    },
+    {
+     "phrase": "BFEFAFEAAAAEEFBFEFAFEAAA",
+     "len": 24,
+     "occ": 2,
+     "first_sources": [
+      "بنوه واخوته اثنا عشر الخامسه عشره ليريموث بنوه واخوته اثنا عشر السادسه",
+      "بنوه واخوته اثنا عشر التاسعه عشره لملوثي بنوه واخوته اثنا عشر العشرون"
+     ],
+     "book": "1CH"
+    },
+    {
+     "phrase": "AAFBAAFEABEFFAAAAEAA",
+     "len": 20,
+     "occ": 2,
+     "first_sources": [
+      "حالص الفلوني من بني افرايم وفي فرقته اربعه وعشرون الفا الثامن للشهر الثامن",
+      "بنايا الفرعتوني من بني افرايم وفي فرقته اربعه وعشرون الفا الثاني عشر للشهر الثاني"
+     ],
+     "book": "1CH"
+    }
+   ]
+  },
+  {
+   "code": "2CH",
+   "chapters": 36,
+   "verses": 822,
+   "notes": 25339,
+   "counts": {
+    "A": 11533,
+    "B": 2958,
+    "C": 807,
+    "D": 1399,
+    "E": 3448,
+    "F": 4937,
+    "G": 257
+   },
+   "pct": {
+    "A": 45.5,
+    "B": 11.7,
+    "C": 3.2,
+    "D": 5.5,
+    "E": 13.6,
+    "F": 19.5,
+    "G": 1.0
+   },
+   "tvd": 0.04713577654494246,
+   "chi2": 553.6661763539452,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 36,
+    "n_chapters": 36,
+    "concentration": 0.03339366596792089,
+    "tvd": 0.04713577654494246,
+    "drivers": [
+     "F",
+     "A"
+    ]
+   },
+   "test2_candidates": 1120,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 1029,
+    "i_identical_core": 24,
+    "ii_formula_frame": 66,
+    "survivors": 1
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "AAFAFAAEEAEFBE",
+     "len": 14,
+     "occ": 4,
+     "first_sources": [
+      "الاولا والاخيره هاهي مكتوبه",
+      "الاولا والاخيره ها هي مكتوبه",
+      "الاولا والاخيره ها هي مكتوبه"
+     ],
+     "book": "2CH"
+    }
+   ]
+  },
+  {
+   "code": "EZR",
+   "chapters": 10,
+   "verses": 280,
+   "notes": 7395,
+   "counts": {
+    "A": 3171,
+    "B": 949,
+    "C": 182,
+    "D": 338,
+    "E": 1001,
+    "F": 1642,
+    "G": 112
+   },
+   "pct": {
+    "A": 42.9,
+    "B": 12.8,
+    "C": 2.5,
+    "D": 4.6,
+    "E": 13.5,
+    "F": 22.2,
+    "G": 1.5
+   },
+   "tvd": 0.08365511978175247,
+   "chi2": 379.53913316107327,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 9,
+    "n_chapters": 10,
+    "concentration": 0.0,
+    "tvd": 0.08365511978175247,
+    "drivers": [
+     "F",
+     "B"
+    ]
+   },
+   "test2_candidates": 130,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 102,
+    "ii_formula_frame": 20,
+    "i_identical_core": 7,
+    "survivors": 1
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "AAFABAEFBFGAFA",
+     "len": 14,
+     "occ": 3,
+     "first_sources": [
+      "ارسلها تتناي والي عبر النهر وشتربوزناي ورفقاوهما",
+      "يا تتناي والي عبر النهر وشتربوزناي ورفقاءكما",
+      "عاجلا حينيذ تتناي والي عبر النهر وشتربوزناي ورفقاوهما"
+     ],
+     "book": "EZR"
+    }
+   ]
+  },
+  {
+   "code": "NEH",
+   "chapters": 13,
+   "verses": 406,
+   "notes": 10679,
+   "counts": {
+    "A": 4566,
+    "B": 1327,
+    "C": 266,
+    "D": 514,
+    "E": 1238,
+    "F": 2640,
+    "G": 128
+   },
+   "pct": {
+    "A": 42.8,
+    "B": 12.4,
+    "C": 2.5,
+    "D": 4.8,
+    "E": 11.6,
+    "F": 24.7,
+    "G": 1.2
+   },
+   "tvd": 0.10284279464550367,
+   "chi2": 928.9372943916159,
+   "test3": "NOT ARABIC",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 13,
+    "n_chapters": 13,
+    "concentration": 0.0,
+    "tvd": 0.10284279464550367,
+    "drivers": [
+     "F",
+     "B"
+    ]
+   },
+   "test2_candidates": 229,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 203,
+    "i_identical_core": 6,
+    "ii_formula_frame": 20
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "EST",
+   "chapters": 10,
+   "verses": 167,
+   "notes": 5512,
+   "counts": {
+    "A": 2630,
+    "B": 535,
+    "C": 176,
+    "D": 405,
+    "E": 794,
+    "F": 934,
+    "G": 38
+   },
+   "pct": {
+    "A": 47.7,
+    "B": 9.7,
+    "C": 3.2,
+    "D": 7.3,
+    "E": 14.4,
+    "F": 16.9,
+    "G": 0.7
+   },
+   "tvd": 0.04937544744077721,
+   "chi2": 77.24865660007292,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 10,
+    "n_chapters": 10,
+    "concentration": 0.4772945017577216,
+    "tvd": 0.04937544744077721,
+    "drivers": [
+     "A",
+     "F"
+    ]
+   },
+   "test2_candidates": 94,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 65,
+    "i_identical_core": 9,
+    "ii_formula_frame": 18,
+    "survivors": 2
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "AAFFAAFABFAEAAAA",
+     "len": 16,
+     "occ": 2,
+     "first_sources": [
+      "الملك احشويروش ان ياتوا بوشتي الملكه الا امام",
+      "الملك احشويروش امر ان يوتا بوشتي الملكه الا امامه"
+     ],
+     "book": "EST"
+    },
+    {
+     "phrase": "AEBBAAAFFFBAAFAA",
+     "len": 16,
+     "occ": 2,
+     "first_sources": [
+      "كلسانه كتب باسم الملك احشويروش وختم بخاتم الملك وارسلت الكتابات",
+      "ولسانهم فكتب باسم الملك احشويروش وختم بخاتم الملك وارسل رسايل"
+     ],
+     "book": "EST"
+    }
+   ]
+  },
+  {
+   "code": "JOB",
+   "chapters": 42,
+   "verses": 1070,
+   "notes": 14545,
+   "counts": {
+    "A": 6745,
+    "B": 1517,
+    "C": 626,
+    "D": 880,
+    "E": 2133,
+    "F": 2437,
+    "G": 207
+   },
+   "pct": {
+    "A": 46.4,
+    "B": 10.4,
+    "C": 4.3,
+    "D": 6.1,
+    "E": 14.7,
+    "F": 16.8,
+    "G": 1.4
+   },
+   "tvd": 0.04062603107453696,
+   "chi2": 167.35878019825498,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 42,
+    "n_chapters": 42,
+    "concentration": 0.2500634995802569,
+    "tvd": 0.04062603107453696,
+    "drivers": [
+     "F",
+     "C"
+    ]
+   },
+   "test2_candidates": 428,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 343,
+    "i_identical_core": 55,
+    "ii_formula_frame": 30
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "PSA",
+   "chapters": 150,
+   "verses": 2461,
+   "notes": 34357,
+   "counts": {
+    "A": 16534,
+    "B": 4328,
+    "C": 1340,
+    "D": 2363,
+    "E": 4501,
+    "F": 4912,
+    "G": 379
+   },
+   "pct": {
+    "A": 48.1,
+    "B": 12.6,
+    "C": 3.9,
+    "D": 6.9,
+    "E": 13.1,
+    "F": 14.3,
+    "G": 1.1
+   },
+   "tvd": 0.043407739468221705,
+   "chi2": 406.98666291978725,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 149,
+    "n_chapters": 150,
+    "concentration": 0.6373732523558501,
+    "tvd": 0.043407739468221705,
+    "drivers": [
+     "A",
+     "C"
+    ]
+   },
+   "test2_candidates": 2137,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 1940,
+    "i_identical_core": 112,
+    "ii_formula_frame": 83,
+    "survivors": 2
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "AABABFAFDAAAAADBAFBA",
+     "len": 20,
+     "occ": 2,
+     "first_sources": [
+      "استيقظي يارباب ويا عود انا استيقظ سحرا احمدك بين الشعوب يارب",
+      "ايتها الرباب والعود انا استيقظ سحرا احمدك بين الشعوب يارب"
+     ],
+     "book": "PSA"
+    },
+    {
+     "phrase": "ABABFAFDAAAAADBAFBAB",
+     "len": 20,
+     "occ": 2,
+     "first_sources": [
+      "يارباب ويا عود انا استيقظ سحرا احمدك بين الشعوب يارب",
+      "الرباب والعود انا استيقظ سحرا احمدك بين الشعوب يارب"
+     ],
+     "book": "PSA"
+    }
+   ]
+  },
+  {
+   "code": "PRO",
+   "chapters": 31,
+   "verses": 915,
+   "notes": 12380,
+   "counts": {
+    "A": 5885,
+    "B": 1460,
+    "C": 507,
+    "D": 726,
+    "E": 1939,
+    "F": 1677,
+    "G": 186
+   },
+   "pct": {
+    "A": 47.5,
+    "B": 11.8,
+    "C": 4.1,
+    "D": 5.9,
+    "E": 15.7,
+    "F": 13.5,
+    "G": 1.5
+   },
+   "tvd": 0.03324878384770576,
+   "chi2": 91.47132365423406,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 31,
+    "n_chapters": 31,
+    "concentration": 0.655342325895291,
+    "tvd": 0.03324878384770576,
+    "drivers": [
+     "A",
+     "C"
+    ]
+   },
+   "test2_candidates": 237,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 208,
+    "ii_formula_frame": 20,
+    "i_identical_core": 9
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "ECC",
+   "chapters": 12,
+   "verses": 222,
+   "notes": 4699,
+   "counts": {
+    "A": 2327,
+    "B": 449,
+    "C": 164,
+    "D": 258,
+    "E": 766,
+    "F": 691,
+    "G": 44
+   },
+   "pct": {
+    "A": 49.5,
+    "B": 9.6,
+    "C": 3.5,
+    "D": 5.5,
+    "E": 16.3,
+    "F": 14.7,
+    "G": 0.9
+   },
+   "tvd": 0.04524888764037709,
+   "chi2": 58.72001559291618,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 12,
+    "n_chapters": 12,
+    "concentration": 0.9201904221806667,
+    "tvd": 0.04524888764037709,
+    "drivers": [
+     "A",
+     "C"
+    ]
+   },
+   "test2_candidates": 106,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 103,
+    "i_identical_core": 2,
+    "ii_formula_frame": 1
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "SNG",
+   "chapters": 8,
+   "verses": 117,
+   "notes": 2141,
+   "counts": {
+    "A": 950,
+    "B": 340,
+    "C": 116,
+    "D": 124,
+    "E": 301,
+    "F": 281,
+    "G": 29
+   },
+   "pct": {
+    "A": 44.4,
+    "B": 15.9,
+    "C": 5.4,
+    "D": 5.8,
+    "E": 14.1,
+    "F": 13.1,
+    "G": 1.4
+   },
+   "tvd": 0.06321243695693737,
+   "chi2": 81.20273332945213,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 8,
+    "n_chapters": 8,
+    "concentration": 0.0,
+    "tvd": 0.06321243695693737,
+    "drivers": [
+     "B",
+     "C"
+    ]
+   },
+   "test2_candidates": 23,
+   "test2_sieve_tally": {
+    "ii_formula_frame": 6,
+    "i_identical_core": 9,
+    "survivors": 2,
+    "iii_shuffle_controls": 6
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "ADEAAFAFADEFEAEA",
+     "len": 16,
+     "occ": 2,
+     "first_sources": [
+      "الصادره من الغسل اللواتي كل واحده متيم وليس فيهن عقيم شفتاك كسلكه من القرمز",
+      "صادره من الغسل اللواتي كل واحده متيم وليس فيها عقيم كفلقه رمانه"
+     ],
+     "book": "SNG"
+    },
+    {
+     "phrase": "AAFAAFABEABBAA",
+     "len": 14,
+     "occ": 2,
+     "first_sources": [
+      "وبايايل الحقول الا تيقظن ولا تنبهن الحبيب حتا يشاء",
+      "بنات اورشليم الا تيقظن ولا تنبهن الحبيب حتا يشاء"
+     ],
+     "book": "SNG"
+    }
+   ]
+  },
+  {
+   "code": "ISA",
+   "chapters": 66,
+   "verses": 1292,
+   "notes": 30728,
+   "counts": {
+    "A": 13955,
+    "B": 3530,
+    "C": 1183,
+    "D": 2019,
+    "E": 3970,
+    "F": 5621,
+    "G": 450
+   },
+   "pct": {
+    "A": 45.4,
+    "B": 11.5,
+    "C": 3.8,
+    "D": 6.6,
+    "E": 12.9,
+    "F": 18.3,
+    "G": 1.5
+   },
+   "tvd": 0.042290655104907496,
+   "chi2": 529.4207460158013,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 66,
+    "n_chapters": 66,
+    "concentration": 0.013523118854318325,
+    "tvd": 0.042290655104907496,
+    "drivers": [
+     "F",
+     "C"
+    ]
+   },
+   "test2_candidates": 1257,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 1217,
+    "i_identical_core": 18,
+    "ii_formula_frame": 22
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "JER",
+   "chapters": 52,
+   "verses": 1364,
+   "notes": 38085,
+   "counts": {
+    "A": 18148,
+    "B": 4658,
+    "C": 1265,
+    "D": 2132,
+    "E": 4926,
+    "F": 6676,
+    "G": 280
+   },
+   "pct": {
+    "A": 47.7,
+    "B": 12.2,
+    "C": 3.3,
+    "D": 5.6,
+    "E": 12.9,
+    "F": 17.5,
+    "G": 0.7
+   },
+   "tvd": 0.053827881086593296,
+   "chi2": 695.4092767861873,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 52,
+    "n_chapters": 52,
+    "concentration": 0.42615292044473296,
+    "tvd": 0.053827881086593296,
+    "drivers": [
+     "F",
+     "A"
+    ]
+   },
+   "test2_candidates": 3254,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 2802,
+    "i_identical_core": 176,
+    "ii_formula_frame": 268,
+    "survivors": 8
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "ABACFDAEAAEAAA",
+     "len": 14,
+     "occ": 6,
+     "first_sources": [
+      "قال رب الجنود اله اسراييل هانذا اطعم",
+      "قال رب الجنود اله اسراييل خذ هذين الصكين صك الشراء",
+      "قال رب الجنود اله اسراييل هانذا ارسل"
+     ],
+     "book": "JER"
+    },
+    {
+     "phrase": "EAABACFDAEAAEAAA",
+     "len": 16,
+     "occ": 5,
+     "first_sources": [
+      "هكذا قال رب الجنود اله اسراييل هانذا اطعم",
+      "هكذا قال رب الجنود اله اسراييل خذ هذين الصكين صك الشراء",
+      "هكذا قال رب الجنود اله اسراييل هانذا ارسل"
+     ],
+     "book": "JER"
+    },
+    {
+     "phrase": "AEEAABACFDAEAAAA",
+     "len": 16,
+     "occ": 4,
+     "first_sources": [
+      "انه هكذا قال رب الجنود اله اسراييل عن الانيه",
+      "لانه هكذا قال رب الجنود اله اسراييل لا تغشكم انبياوكم",
+      "لانه هكذا قال رب الجنود اله اسراييل كما انسكب"
+     ],
+     "book": "JER"
+    },
+    {
+     "phrase": "DFFFEFCAFAEAFABAEAAAFABE",
+     "len": 24,
+     "occ": 2,
+     "first_sources": [
+      "سدوم وعموره ومجاوراتهما يقول الرب لا يسكن هناك انسان ولا يتغرب فيها",
+      "سدوم وعموره ومجاوراتها يقول الرب لا يسكن هناك انسان ولا يتغرب فيها"
+     ],
+     "book": "JER"
+    },
+    {
+     "phrase": "FFFEFCAFAEAFABAEAAAFABEA",
+     "len": 24,
+     "occ": 2,
+     "first_sources": [
+      "سدوم وعموره ومجاوراتهما يقول الرب لا يسكن هناك انسان ولا يتغرب فيها",
+      "سدوم وعموره ومجاوراتها يقول الرب لا يسكن هناك انسان ولا يتغرب فيها"
+     ],
+     "book": "JER"
+    },
+    {
+     "phrase": "FFEFCAFAEAFABAEAAAFABEAA",
+     "len": 24,
+     "occ": 2,
+     "first_sources": [
+      "وعموره ومجاوراتهما يقول الرب لا يسكن هناك انسان ولا يتغرب فيها ابن",
+      "وعموره ومجاوراتها يقول الرب لا يسكن هناك انسان ولا يتغرب فيها ابن"
+     ],
+     "book": "JER"
+    },
+    {
+     "phrase": "FEFCAFAEAFABAEAAAFABEAAB",
+     "len": 24,
+     "occ": 2,
+     "first_sources": [
+      "وعموره ومجاوراتهما يقول الرب لا يسكن هناك انسان ولا يتغرب فيها ابن",
+      "وعموره ومجاوراتها يقول الرب لا يسكن هناك انسان ولا يتغرب فيها ابن"
+     ],
+     "book": "JER"
+    },
+    {
+     "phrase": "FCAFAEAFABAEAAAFABEAABAD",
+     "len": 24,
+     "occ": 2,
+     "first_sources": [
+      "ومجاوراتهما يقول الرب لا يسكن هناك انسان ولا يتغرب فيها ابن ادم",
+      "ومجاوراتها يقول الرب لا يسكن هناك انسان ولا يتغرب فيها ابن ادم"
+     ],
+     "book": "JER"
+    }
+   ]
+  },
+  {
+   "code": "LAM",
+   "chapters": 5,
+   "verses": 154,
+   "notes": 2844,
+   "counts": {
+    "A": 1342,
+    "B": 324,
+    "C": 108,
+    "D": 229,
+    "E": 370,
+    "F": 438,
+    "G": 33
+   },
+   "pct": {
+    "A": 47.2,
+    "B": 11.4,
+    "C": 3.8,
+    "D": 8.1,
+    "E": 13.0,
+    "F": 15.4,
+    "G": 1.2
+   },
+   "tvd": 0.04175392253360625,
+   "chi2": 35.65064743576131,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 5,
+    "n_chapters": 5,
+    "concentration": 0.43819716837439654,
+    "tvd": 0.04175392253360625,
+    "drivers": [
+     "A",
+     "D"
+    ]
+   },
+   "test2_candidates": 13,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 12,
+    "ii_formula_frame": 1
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "EZK",
+   "chapters": 48,
+   "verses": 1273,
+   "notes": 33646,
+   "counts": {
+    "A": 15559,
+    "B": 3901,
+    "C": 1459,
+    "D": 2016,
+    "E": 4481,
+    "F": 5909,
+    "G": 321
+   },
+   "pct": {
+    "A": 46.2,
+    "B": 11.6,
+    "C": 4.3,
+    "D": 6.0,
+    "E": 13.3,
+    "F": 17.6,
+    "G": 1.0
+   },
+   "tvd": 0.04671974639267544,
+   "chi2": 591.138164724415,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 48,
+    "n_chapters": 48,
+    "concentration": 0.18960355653834063,
+    "tvd": 0.04671974639267544,
+    "drivers": [
+     "F",
+     "C"
+    ]
+   },
+   "test2_candidates": 2108,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 1672,
+    "survivors": 21,
+    "i_identical_core": 134,
+    "ii_formula_frame": 280,
+    "iv_word_carried": 1
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "AAAABAAAAB",
+     "len": 10,
+     "occ": 34,
+     "first_sources": [
+      "وكان الي كلام الرب قايلا يا ابن",
+      "وكان الي كلام الرب قايلا يا ابن",
+      "وكان الي كلام الرب قايلا يا ابن"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "EAAADABEAA",
+     "len": 10,
+     "occ": 27,
+     "first_sources": [
+      "هكذا قال السيد الرب ها اني",
+      "هكذا قال السيد الرب هذا الوحي",
+      "هكذا قال السيد الرب ها انا"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "AAADABEAAA",
+     "len": 10,
+     "occ": 25,
+     "first_sources": [
+      "هكذا قال السيد الرب ها اني انا",
+      "هكذا قال السيد الرب ها انا",
+      "هكذا قال السيد الرب في هذا ايضا"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "AAABAAAABADA",
+     "len": 12,
+     "occ": 17,
+     "first_sources": [
+      "الي كلام الرب قايلا يا ابن ادم اجعل",
+      "الي كلام الرب قايلا يا ابن ادم اخوتك",
+      "الي كلام الرب قايلا يا ابن ادم انت"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "FAAAABAAAABADA",
+     "len": 14,
+     "occ": 15,
+     "first_sources": [
+      "وكان الي كلام الرب قايلا يا ابن ادم اجعل",
+      "وكان الي كلام الرب قايلا يا ابن ادم اخوتك",
+      "وكان الي كلام الرب قايلا يا ابن ادم انت"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "ABFAAAABAAAABADA",
+     "len": 16,
+     "occ": 10,
+     "first_sources": [
+      "الرب تكلمت وكان الي كلام الرب قايلا يا ابن ادم اجعل",
+      "الرب وكان الي كلام الرب قايلا يا ابن ادم ما",
+      "الرب وكان الي كلام الرب قايلا يا ابن ادم ماذا"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "AAAABAAAABADAC",
+     "len": 14,
+     "occ": 9,
+     "first_sources": [
+      "وكان الي كلام الرب قايلا يا ابن ادم اجعل",
+      "وكان الي كلام الرب قايلا يا ابن ادم حاج",
+      "وكان الي كلام الرب قايلا يا ابن ادم اجعل"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "AAAABAAAABADAA",
+     "len": 14,
+     "occ": 5,
+     "first_sources": [
+      "وكان الي كلام الرب قايلا يا ابن ادم انت ساكن",
+      "وكان الي كلام الرب قايلا يا ابن ادم ماذا",
+      "وكان الي كلام الرب قايلا ياابن ادم كان امراتان"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "AABEAAADABEAAA",
+     "len": 14,
+     "occ": 4,
+     "first_sources": [
+      "السامعين للكذب لذلك هكذا قال السيد الرب ها انا",
+      "كلام الرب هكذا قال السيد الرب هانذا اضرم",
+      "امتلي اذ خربت لذلك هكذا قال السيد الرب هانذا عليك ياصور"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "ACABAAACABABAF",
+     "len": 14,
+     "occ": 4,
+     "first_sources": [
+      "دان من جانب المشرق الا جانب البحر لاشير قسم واحد",
+      "اشير من جانب الشرق الا جانب البحر لنفتالي قسم واحد",
+      "نفتالي من جانب الشرق الا جانب البحر لمنسا قسم واحد"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "AACABAAACABABA",
+     "len": 14,
+     "occ": 4,
+     "first_sources": [
+      "وعلا تخم اشير من جانب الشرق الا جانب البحر لنفتالي",
+      "وعلا تخم نفتالي من جانب الشرق الا جانب البحر لمنسا",
+      "وعلا تخم منسا من جانب الشرق الا جانب البحر لافرايم"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "FADABFAAAABAAAABADAA",
+     "len": 20,
+     "occ": 3,
+     "first_sources": [
+      "يقول السيد الرب وكان الي كلام الرب قايلا يا ابن ادم ماذا",
+      "يقول السيد الرب وكان الي كلام الرب قايلا ياابن ادم كان امراتان",
+      "يقول السيد الرب وكان الي كلام الرب قايلا يا ابن ادم ارفع مرثاه"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "AFAAABADEAAADA",
+     "len": 14,
+     "occ": 3,
+     "first_sources": [
+      "قايلا وانت يا ابن ادم فهكذا قال السيد الرب",
+      "الارض وانت يا ابن ادم فهكذا قال السيد الرب",
+      "المشرق وقال لي يا ابن ادم هكذا قال السيد الرب"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "FAAABADEAAADAB",
+     "len": 14,
+     "occ": 3,
+     "first_sources": [
+      "وانت يا ابن ادم فهكذا قال السيد الرب",
+      "وانت يا ابن ادم فهكذا قال السيد الرب",
+      "وقال لي يا ابن ادم هكذا قال السيد الرب"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "FAAAABFAAEAADE",
+     "len": 14,
+     "occ": 3,
+     "first_sources": [
+      "فيعلمون اني انا الرب وكان في السنه السادسه",
+      "فيعلمون اني انا الرب وكان في السنه الحاديه",
+      "فيعلمون اني انا الرب وكان في السنه الحاديه"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "AAABEAAADABACA",
+     "len": 14,
+     "occ": 3,
+     "first_sources": [
+      "اسمعي كلام الرب هكذا قال السيد الرب من اجل انه",
+      "انا الرب هكذا قال السيد الرب من اجل ان",
+      "انا الرب هكذا قال السيد الرب من اجل ان"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "FEEAAADABEAAAC",
+     "len": 14,
+     "occ": 3,
+     "first_sources": [
+      "وقل لهم هكذا قال السيد الرب في هذا ايضا جدف",
+      "متونهم لذلك هكذا قال السيد الرب هانذا اجلب",
+      "وقل له هكذا قال السيد الرب هانذا عليك يا جبل"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "AAABEAAADABEAA",
+     "len": 14,
+     "occ": 3,
+     "first_sources": [
+      "اسمع كلام الرب هكذا قال السيد الرب هانذا",
+      "الي امتلي اذ خربت لذلك هكذا قال السيد الرب هانذا",
+      "اسمعوا كلام الرب هكذا قال السيد الرب هانذا"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "EEAAADABEAAACB",
+     "len": 14,
+     "occ": 3,
+     "first_sources": [
+      "لانه هكذا قال السيد الرب هانذا اجلب",
+      "متونهم لذلك هكذا قال السيد الرب هانذا اجلب",
+      "له هكذا قال السيد الرب هانذا عليك يا جبل"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "ADEFBBEEEAAEFE",
+     "len": 14,
+     "occ": 3,
+     "first_sources": [
+      "عضايده ومقببه كهذه الاقيسه وفيه",
+      "وعضايده ومقببه كهذه الاقيسه وفيه",
+      "وعضايده ومقببه كهذه الاقيسه وفيه"
+     ],
+     "book": "EZK"
+    },
+    {
+     "phrase": "DEFBBEEEAAEFEF",
+     "len": 14,
+     "occ": 3,
+     "first_sources": [
+      "عضايده ومقببه كهذه الاقيسه وفيه كوا",
+      "وعضايده ومقببه كهذه الاقيسه وفيه وفي",
+      "وعضايده ومقببه كهذه الاقيسه وفيه وفي"
+     ],
+     "book": "EZK"
+    }
+   ]
+  },
+  {
+   "code": "DAN",
+   "chapters": 12,
+   "verses": 357,
+   "notes": 10705,
+   "counts": {
+    "A": 5017,
+    "B": 1055,
+    "C": 400,
+    "D": 710,
+    "E": 1392,
+    "F": 2023,
+    "G": 108
+   },
+   "pct": {
+    "A": 46.9,
+    "B": 9.9,
+    "C": 3.7,
+    "D": 6.6,
+    "E": 13.0,
+    "F": 18.9,
+    "G": 1.0
+   },
+   "tvd": 0.06030378537002908,
+   "chi2": 253.54632572576068,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 12,
+    "n_chapters": 12,
+    "concentration": 0.2501559504505127,
+    "tvd": 0.06030378537002908,
+    "drivers": [
+     "F",
+     "A"
+    ]
+   },
+   "test2_candidates": 331,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 254,
+    "i_identical_core": 29,
+    "ii_formula_frame": 47,
+    "iv_word_carried": 1
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "HOS",
+   "chapters": 14,
+   "verses": 197,
+   "notes": 4454,
+   "counts": {
+    "A": 2044,
+    "B": 510,
+    "C": 154,
+    "D": 236,
+    "E": 633,
+    "F": 789,
+    "G": 88
+   },
+   "pct": {
+    "A": 45.9,
+    "B": 11.5,
+    "C": 3.5,
+    "D": 5.3,
+    "E": 14.2,
+    "F": 17.7,
+    "G": 2.0
+   },
+   "tvd": 0.04246392388138588,
+   "chi2": 68.20052424625882,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 14,
+    "n_chapters": 14,
+    "concentration": 0.12573454545943671,
+    "tvd": 0.04246392388138588,
+    "drivers": [
+     "F",
+     "G"
+    ]
+   },
+   "test2_candidates": 34,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 29,
+    "ii_formula_frame": 4,
+    "i_identical_core": 1
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "JOL",
+   "chapters": 3,
+   "verses": 73,
+   "notes": 1858,
+   "counts": {
+    "A": 844,
+    "B": 222,
+    "C": 83,
+    "D": 113,
+    "E": 214,
+    "F": 360,
+    "G": 22
+   },
+   "pct": {
+    "A": 45.4,
+    "B": 11.9,
+    "C": 4.5,
+    "D": 6.1,
+    "E": 11.5,
+    "F": 19.4,
+    "G": 1.2
+   },
+   "tvd": 0.058665779091919036,
+   "chi2": 64.50388759229642,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 3,
+    "n_chapters": 3,
+    "concentration": 0.011552383641825158,
+    "tvd": 0.058665779091919036,
+    "drivers": [
+     "F",
+     "C"
+    ]
+   },
+   "test2_candidates": 17,
+   "test2_sieve_tally": {
+    "i_identical_core": 3,
+    "ii_formula_frame": 7,
+    "iii_shuffle_controls": 7
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "AMO",
+   "chapters": 9,
+   "verses": 146,
+   "notes": 3722,
+   "counts": {
+    "A": 1805,
+    "B": 457,
+    "C": 127,
+    "D": 207,
+    "E": 436,
+    "F": 650,
+    "G": 40
+   },
+   "pct": {
+    "A": 48.5,
+    "B": 12.3,
+    "C": 3.4,
+    "D": 5.6,
+    "E": 11.7,
+    "F": 17.5,
+    "G": 1.1
+   },
+   "tvd": 0.06299866955383372,
+   "chi2": 87.163202148525,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 9,
+    "n_chapters": 9,
+    "concentration": 0.49810847902619504,
+    "tvd": 0.06299866955383372,
+    "drivers": [
+     "A",
+     "F"
+    ]
+   },
+   "test2_candidates": 70,
+   "test2_sieve_tally": {
+    "i_identical_core": 18,
+    "ii_formula_frame": 20,
+    "iii_shuffle_controls": 32
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "OBA",
+   "chapters": 1,
+   "verses": 21,
+   "notes": 488,
+   "counts": {
+    "A": 196,
+    "B": 72,
+    "C": 22,
+    "D": 35,
+    "E": 50,
+    "F": 111,
+    "G": 2
+   },
+   "pct": {
+    "A": 40.2,
+    "B": 14.8,
+    "C": 4.5,
+    "D": 7.2,
+    "E": 10.2,
+    "F": 22.7,
+    "G": 0.4
+   },
+   "tvd": 0.1239579467119283,
+   "chi2": 43.739515503321606,
+   "test3": "NOT ARABIC",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 1,
+    "n_chapters": 1,
+    "concentration": 0.0,
+    "tvd": 0.1239579467119283,
+    "drivers": [
+     "F",
+     "B"
+    ]
+   },
+   "test2_candidates": 0,
+   "test2_sieve_tally": {},
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "JON",
+   "chapters": 4,
+   "verses": 48,
+   "notes": 1163,
+   "counts": {
+    "A": 567,
+    "B": 130,
+    "C": 39,
+    "D": 71,
+    "E": 166,
+    "F": 183,
+    "G": 7
+   },
+   "pct": {
+    "A": 48.8,
+    "B": 11.2,
+    "C": 3.4,
+    "D": 6.1,
+    "E": 14.3,
+    "F": 15.7,
+    "G": 0.6
+   },
+   "tvd": 0.0437193347934589,
+   "chi2": 13.041250238670521,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 4,
+    "n_chapters": 4,
+    "concentration": 0.7767293394838753,
+    "tvd": 0.0437193347934589,
+    "drivers": [
+     "A",
+     "F"
+    ]
+   },
+   "test2_candidates": 7,
+   "test2_sieve_tally": {
+    "ii_formula_frame": 2,
+    "i_identical_core": 1,
+    "iii_shuffle_controls": 4
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "MIC",
+   "chapters": 7,
+   "verses": 105,
+   "notes": 2612,
+   "counts": {
+    "A": 1169,
+    "B": 329,
+    "C": 108,
+    "D": 141,
+    "E": 344,
+    "F": 490,
+    "G": 31
+   },
+   "pct": {
+    "A": 44.8,
+    "B": 12.6,
+    "C": 4.1,
+    "D": 5.4,
+    "E": 13.2,
+    "F": 18.8,
+    "G": 1.2
+   },
+   "tvd": 0.05497677587698675,
+   "chi2": 60.36476714196112,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 7,
+    "n_chapters": 7,
+    "concentration": 0.0,
+    "tvd": 0.05497677587698675,
+    "drivers": [
+     "F",
+     "C"
+    ]
+   },
+   "test2_candidates": 6,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 6
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "NAM",
+   "chapters": 3,
+   "verses": 47,
+   "notes": 1064,
+   "counts": {
+    "A": 483,
+    "B": 118,
+    "C": 51,
+    "D": 49,
+    "E": 142,
+    "F": 205,
+    "G": 16
+   },
+   "pct": {
+    "A": 45.4,
+    "B": 11.1,
+    "C": 4.8,
+    "D": 4.6,
+    "E": 13.3,
+    "F": 19.3,
+    "G": 1.5
+   },
+   "tvd": 0.0616597299659732,
+   "chi2": 37.30724298797268,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 3,
+    "n_chapters": 3,
+    "concentration": 0.006052804026414015,
+    "tvd": 0.0616597299659732,
+    "drivers": [
+     "F",
+     "C"
+    ]
+   },
+   "test2_candidates": 2,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 1,
+    "ii_formula_frame": 1
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "HAB",
+   "chapters": 3,
+   "verses": 56,
+   "notes": 1189,
+   "counts": {
+    "A": 563,
+    "B": 134,
+    "C": 53,
+    "D": 62,
+    "E": 176,
+    "F": 187,
+    "G": 14
+   },
+   "pct": {
+    "A": 47.4,
+    "B": 11.3,
+    "C": 4.5,
+    "D": 5.2,
+    "E": 14.8,
+    "F": 15.7,
+    "G": 1.2
+   },
+   "tvd": 0.040658893242324134,
+   "chi2": 15.266874966812262,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 3,
+    "n_chapters": 3,
+    "concentration": 0.4902493185573418,
+    "tvd": 0.040658893242324134,
+    "drivers": [
+     "A",
+     "C"
+    ]
+   },
+   "test2_candidates": 2,
+   "test2_sieve_tally": {
+    "ii_formula_frame": 2
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "ZEP",
+   "chapters": 3,
+   "verses": 53,
+   "notes": 1344,
+   "counts": {
+    "A": 601,
+    "B": 190,
+    "C": 41,
+    "D": 77,
+    "E": 165,
+    "F": 250,
+    "G": 20
+   },
+   "pct": {
+    "A": 44.7,
+    "B": 14.1,
+    "C": 3.1,
+    "D": 5.7,
+    "E": 12.3,
+    "F": 18.6,
+    "G": 1.5
+   },
+   "tvd": 0.06039978316434689,
+   "chi2": 34.90367950871674,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 3,
+    "n_chapters": 3,
+    "concentration": 0.0,
+    "tvd": 0.06039978316434689,
+    "drivers": [
+     "F",
+     "B"
+    ]
+   },
+   "test2_candidates": 6,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 3,
+    "survivors": 2,
+    "ii_formula_frame": 1
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "AAFAAFAAFA",
+     "len": 10,
+     "occ": 3,
+     "first_sources": [
+      "القطعان كل طوايف الحيوان القوق ايضا",
+      "طوايف الحيوان القوق ايضا والقنفذ",
+      "الحيوان القوق ايضا والقنفذ ياويان"
+     ],
+     "book": "ZEP"
+    },
+    {
+     "phrase": "AFAAFAAFAA",
+     "len": 10,
+     "occ": 3,
+     "first_sources": [
+      "القطعان كل طوايف الحيوان القوق ايضا",
+      "الحيوان القوق ايضا والقنفذ ياويان",
+      "القوق ايضا والقنفذ ياويان الا"
+     ],
+     "book": "ZEP"
+    }
+   ]
+  },
+  {
+   "code": "HAG",
+   "chapters": 2,
+   "verses": 38,
+   "notes": 1119,
+   "counts": {
+    "A": 510,
+    "B": 148,
+    "C": 55,
+    "D": 64,
+    "E": 130,
+    "F": 194,
+    "G": 18
+   },
+   "pct": {
+    "A": 45.6,
+    "B": 13.2,
+    "C": 4.9,
+    "D": 5.7,
+    "E": 11.6,
+    "F": 17.3,
+    "G": 1.6
+   },
+   "tvd": 0.059904896552210166,
+   "chi2": 36.217253604617554,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 2,
+    "n_chapters": 2,
+    "concentration": 0.036556626149391924,
+    "tvd": 0.059904896552210166,
+    "drivers": [
+     "F",
+     "C"
+    ]
+   },
+   "test2_candidates": 31,
+   "test2_sieve_tally": {
+    "ii_formula_frame": 15,
+    "i_identical_core": 3,
+    "iii_shuffle_controls": 10,
+    "survivors": 3
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "EFBEFADAAEAF",
+     "len": 12,
+     "occ": 4,
+     "first_sources": [
+      "ويهوشع بن يهوصادق الكاهن العظيم وكل",
+      "يهوشع بن يهوصادق الكاهن العظيم وروح",
+      "ويهوشع بن يهوصادق الكاهن العظيم وبقيه"
+     ],
+     "book": "HAG"
+    },
+    {
+     "phrase": "FEFBEFADAAEA",
+     "len": 12,
+     "occ": 3,
+     "first_sources": [
+      "ويهوشع بن يهوصادق الكاهن العظيم",
+      "وروح يهوشع بن يهوصادق الكاهن العظيم",
+      "ويهوشع بن يهوصادق الكاهن العظيم"
+     ],
+     "book": "HAG"
+    },
+    {
+     "phrase": "AFEFBEFADAAEAFBE",
+     "len": 16,
+     "occ": 2,
+     "first_sources": [
+      "شالتيييل ويهوشع بن يهوصادق الكاهن العظيم وكل بقيه",
+      "يهوذا ويهوشع بن يهوصادق الكاهن العظيم وبقيه"
+     ],
+     "book": "HAG"
+    }
+   ]
+  },
+  {
+   "code": "ZEC",
+   "chapters": 14,
+   "verses": 211,
+   "notes": 5652,
+   "counts": {
+    "A": 2605,
+    "B": 658,
+    "C": 245,
+    "D": 310,
+    "E": 722,
+    "F": 1058,
+    "G": 54
+   },
+   "pct": {
+    "A": 46.1,
+    "B": 11.6,
+    "C": 4.3,
+    "D": 5.5,
+    "E": 12.8,
+    "F": 18.7,
+    "G": 1.0
+   },
+   "tvd": 0.056738109602245256,
+   "chi2": 148.17977495723036,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 14,
+    "n_chapters": 14,
+    "concentration": 0.1290956427374732,
+    "tvd": 0.056738109602245256,
+    "drivers": [
+     "F",
+     "C"
+    ]
+   },
+   "test2_candidates": 101,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 63,
+    "i_identical_core": 13,
+    "ii_formula_frame": 24,
+    "iv_word_carried": 1
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "MAL",
+   "chapters": 4,
+   "verses": 55,
+   "notes": 1519,
+   "counts": {
+    "A": 668,
+    "B": 202,
+    "C": 67,
+    "D": 112,
+    "E": 182,
+    "F": 279,
+    "G": 9
+   },
+   "pct": {
+    "A": 44.0,
+    "B": 13.3,
+    "C": 4.4,
+    "D": 7.4,
+    "E": 12.0,
+    "F": 18.4,
+    "G": 0.6
+   },
+   "tvd": 0.06665104722024376,
+   "chi2": 48.724650862735146,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 4,
+    "n_chapters": 4,
+    "concentration": 0.0,
+    "tvd": 0.06665104722024376,
+    "drivers": [
+     "F",
+     "B"
+    ]
+   },
+   "test2_candidates": 19,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 16,
+    "ii_formula_frame": 3
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "MAT",
+   "chapters": 28,
+   "verses": 1071,
+   "notes": 22663,
+   "counts": {
+    "A": 11170,
+    "B": 1859,
+    "C": 909,
+    "D": 1294,
+    "E": 2900,
+    "F": 4253,
+    "G": 278
+   },
+   "pct": {
+    "A": 49.3,
+    "B": 8.2,
+    "C": 4.0,
+    "D": 5.7,
+    "E": 12.8,
+    "F": 18.8,
+    "G": 1.2
+   },
+   "tvd": 0.08594743686353352,
+   "chi2": 840.1815339153134,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 28,
+    "n_chapters": 28,
+    "concentration": 0.45725264783808955,
+    "tvd": 0.08594743686353352,
+    "drivers": [
+     "A",
+     "F"
+    ]
+   },
+   "test2_candidates": 1415,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 1311,
+    "ii_formula_frame": 77,
+    "i_identical_core": 25,
+    "survivors": 2
+   },
+   "test2": "SURVIVORS PRINTED FOR ACCOUNTING",
+   "survivors": [
+    {
+     "phrase": "AABEAFEAAEDEAAEAABDA",
+     "len": 20,
+     "occ": 2,
+     "first_sources": [
+      "وزنات اخر ربحتها فوقها فقال له سيده نعما ايها العبد الصالح",
+      "اخريان ربحتهما فوقهما قال له سيده نعما ايها العبد الصالح"
+     ],
+     "book": "MAT"
+    },
+    {
+     "phrase": "ABEAFEAAEDEAAEAABDAA",
+     "len": 20,
+     "occ": 2,
+     "first_sources": [
+      "اخر ربحتها فوقها فقال له سيده نعما ايها العبد الصالح",
+      "اخريان ربحتهما فوقهما قال له سيده نعما ايها العبد الصالح"
+     ],
+     "book": "MAT"
+    }
+   ]
+  },
+  {
+   "code": "MRK",
+   "chapters": 16,
+   "verses": 678,
+   "notes": 14236,
+   "counts": {
+    "A": 6708,
+    "B": 1174,
+    "C": 615,
+    "D": 787,
+    "E": 2042,
+    "F": 2763,
+    "G": 147
+   },
+   "pct": {
+    "A": 47.1,
+    "B": 8.2,
+    "C": 4.3,
+    "D": 5.5,
+    "E": 14.3,
+    "F": 19.4,
+    "G": 1.0
+   },
+   "tvd": 0.0737869796558776,
+   "chi2": 502.41117890704396,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 16,
+    "n_chapters": 16,
+    "concentration": 0.23887169715730194,
+    "tvd": 0.0737869796558776,
+    "drivers": [
+     "F",
+     "A"
+    ]
+   },
+   "test2_candidates": 422,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 402,
+    "ii_formula_frame": 15,
+    "i_identical_core": 5
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "LUK",
+   "chapters": 24,
+   "verses": 1151,
+   "notes": 23841,
+   "counts": {
+    "A": 11480,
+    "B": 2107,
+    "C": 943,
+    "D": 1336,
+    "E": 3308,
+    "F": 4425,
+    "G": 242
+   },
+   "pct": {
+    "A": 48.2,
+    "B": 8.8,
+    "C": 4.0,
+    "D": 5.6,
+    "E": 13.9,
+    "F": 18.6,
+    "G": 1.0
+   },
+   "tvd": 0.07198321671713619,
+   "chi2": 651.0725981826865,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 24,
+    "n_chapters": 24,
+    "concentration": 0.3882748388609695,
+    "tvd": 0.07198321671713619,
+    "drivers": [
+     "F",
+     "A"
+    ]
+   },
+   "test2_candidates": 1204,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 1173,
+    "i_identical_core": 9,
+    "ii_formula_frame": 22
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "JHN",
+   "chapters": 21,
+   "verses": 879,
+   "notes": 18258,
+   "counts": {
+    "A": 9294,
+    "B": 1573,
+    "C": 540,
+    "D": 1055,
+    "E": 2565,
+    "F": 3120,
+    "G": 111
+   },
+   "pct": {
+    "A": 50.9,
+    "B": 8.6,
+    "C": 3.0,
+    "D": 5.8,
+    "E": 14.0,
+    "F": 17.1,
+    "G": 0.6
+   },
+   "tvd": 0.07651232863176355,
+   "chi2": 509.75770035199963,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "KEY HOLDS",
+    "modal": "A",
+    "modal_chapters": 21,
+    "n_chapters": 21,
+    "concentration": 0.7248894555872052,
+    "tvd": 0.07651232863176355,
+    "drivers": [
+     "A",
+     "F"
+    ]
+   },
+   "test2_candidates": 1210,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 1165,
+    "i_identical_core": 18,
+    "ii_formula_frame": 27
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "ACT",
+   "chapters": 28,
+   "verses": 1007,
+   "notes": 25586,
+   "counts": {
+    "A": 12374,
+    "B": 2298,
+    "C": 981,
+    "D": 1512,
+    "E": 3489,
+    "F": 4727,
+    "G": 205
+   },
+   "pct": {
+    "A": 48.4,
+    "B": 9.0,
+    "C": 3.8,
+    "D": 5.9,
+    "E": 13.6,
+    "F": 18.5,
+    "G": 0.8
+   },
+   "tvd": 0.07201605956481823,
+   "chi2": 692.7021933699676,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 28,
+    "n_chapters": 28,
+    "concentration": 0.417263910564176,
+    "tvd": 0.07201605956481823,
+    "drivers": [
+     "F",
+     "A"
+    ]
+   },
+   "test2_candidates": 1387,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 1342,
+    "i_identical_core": 9,
+    "ii_formula_frame": 36
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "ROM",
+   "chapters": 16,
+   "verses": 433,
+   "notes": 9281,
+   "counts": {
+    "A": 4727,
+    "B": 978,
+    "C": 285,
+    "D": 533,
+    "E": 1284,
+    "F": 1404,
+    "G": 70
+   },
+   "pct": {
+    "A": 50.9,
+    "B": 10.5,
+    "C": 3.1,
+    "D": 5.7,
+    "E": 13.8,
+    "F": 15.1,
+    "G": 0.8
+   },
+   "tvd": 0.057188116603918385,
+   "chi2": 156.5517251900194,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "KEY HOLDS",
+    "modal": "A",
+    "modal_chapters": 16,
+    "n_chapters": 16,
+    "concentration": 0.974782271527093,
+    "tvd": 0.057188116603918385,
+    "drivers": [
+     "A",
+     "F"
+    ]
+   },
+   "test2_candidates": 282,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 270,
+    "ii_formula_frame": 11,
+    "i_identical_core": 1
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "1CO",
+   "chapters": 16,
+   "verses": 437,
+   "notes": 8899,
+   "counts": {
+    "A": 4576,
+    "B": 756,
+    "C": 357,
+    "D": 509,
+    "E": 1119,
+    "F": 1493,
+    "G": 89
+   },
+   "pct": {
+    "A": 51.4,
+    "B": 8.5,
+    "C": 4.0,
+    "D": 5.7,
+    "E": 12.6,
+    "F": 16.8,
+    "G": 1.0
+   },
+   "tvd": 0.08740505715958985,
+   "chi2": 305.73090316041856,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "KEY HOLDS",
+    "modal": "A",
+    "modal_chapters": 16,
+    "n_chapters": 16,
+    "concentration": 0.6937919630455381,
+    "tvd": 0.08740505715958985,
+    "drivers": [
+     "A",
+     "F"
+    ]
+   },
+   "test2_candidates": 315,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 305,
+    "ii_formula_frame": 9,
+    "i_identical_core": 1
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "2CO",
+   "chapters": 13,
+   "verses": 257,
+   "notes": 5497,
+   "counts": {
+    "A": 2848,
+    "B": 521,
+    "C": 228,
+    "D": 319,
+    "E": 731,
+    "F": 766,
+    "G": 84
+   },
+   "pct": {
+    "A": 51.8,
+    "B": 9.5,
+    "C": 4.1,
+    "D": 5.8,
+    "E": 13.3,
+    "F": 13.9,
+    "G": 1.5
+   },
+   "tvd": 0.0767669254805482,
+   "chi2": 143.92766704327815,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "KEY HOLDS",
+    "modal": "A",
+    "modal_chapters": 13,
+    "n_chapters": 13,
+    "concentration": 0.8405524603426262,
+    "tvd": 0.0767669254805482,
+    "drivers": [
+     "A",
+     "C"
+    ]
+   },
+   "test2_candidates": 167,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 163,
+    "ii_formula_frame": 4
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "GAL",
+   "chapters": 6,
+   "verses": 149,
+   "notes": 3063,
+   "counts": {
+    "A": 1598,
+    "B": 342,
+    "C": 84,
+    "D": 208,
+    "E": 362,
+    "F": 448,
+    "G": 21
+   },
+   "pct": {
+    "A": 52.2,
+    "B": 11.2,
+    "C": 2.7,
+    "D": 6.8,
+    "E": 11.8,
+    "F": 14.6,
+    "G": 0.7
+   },
+   "tvd": 0.06813658694424636,
+   "chi2": 85.00520974558304,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "KEY HOLDS",
+    "modal": "A",
+    "modal_chapters": 6,
+    "n_chapters": 6,
+    "concentration": 1.0,
+    "tvd": 0.06813658694424636,
+    "drivers": [
+     "A",
+     "B"
+    ]
+   },
+   "test2_candidates": 52,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 48,
+    "ii_formula_frame": 4
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "EPH",
+   "chapters": 6,
+   "verses": 155,
+   "notes": 2921,
+   "counts": {
+    "A": 1409,
+    "B": 351,
+    "C": 105,
+    "D": 197,
+    "E": 392,
+    "F": 451,
+    "G": 16
+   },
+   "pct": {
+    "A": 48.2,
+    "B": 12.0,
+    "C": 3.6,
+    "D": 6.7,
+    "E": 13.4,
+    "F": 15.4,
+    "G": 0.5
+   },
+   "tvd": 0.03938131327536255,
+   "chi2": 38.23380430482468,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 6,
+    "n_chapters": 6,
+    "concentration": 0.731181749426132,
+    "tvd": 0.03938131327536255,
+    "drivers": [
+     "A",
+     "C"
+    ]
+   },
+   "test2_candidates": 16,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 14,
+    "ii_formula_frame": 2
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "PHP",
+   "chapters": 4,
+   "verses": 104,
+   "notes": 2102,
+   "counts": {
+    "A": 1081,
+    "B": 188,
+    "C": 88,
+    "D": 116,
+    "E": 264,
+    "F": 350,
+    "G": 15
+   },
+   "pct": {
+    "A": 51.4,
+    "B": 8.9,
+    "C": 4.2,
+    "D": 5.5,
+    "E": 12.6,
+    "F": 16.7,
+    "G": 0.7
+   },
+   "tvd": 0.08794654991757192,
+   "chi2": 74.75095843710059,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "KEY HOLDS",
+    "modal": "A",
+    "modal_chapters": 4,
+    "n_chapters": 4,
+    "concentration": 0.6901688319372947,
+    "tvd": 0.08794654991757192,
+    "drivers": [
+     "A",
+     "F"
+    ]
+   },
+   "test2_candidates": 12,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 12
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "COL",
+   "chapters": 4,
+   "verses": 95,
+   "notes": 1881,
+   "counts": {
+    "A": 948,
+    "B": 200,
+    "C": 75,
+    "D": 112,
+    "E": 253,
+    "F": 284,
+    "G": 9
+   },
+   "pct": {
+    "A": 50.4,
+    "B": 10.6,
+    "C": 4.0,
+    "D": 6.0,
+    "E": 13.5,
+    "F": 15.1,
+    "G": 0.5
+   },
+   "tvd": 0.06014461854009848,
+   "chi2": 40.35561318465631,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "KEY HOLDS",
+    "modal": "A",
+    "modal_chapters": 4,
+    "n_chapters": 4,
+    "concentration": 0.8381977954767253,
+    "tvd": 0.06014461854009848,
+    "drivers": [
+     "A",
+     "C"
+    ]
+   },
+   "test2_candidates": 12,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 10,
+    "i_identical_core": 1,
+    "ii_formula_frame": 1
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "1TH",
+   "chapters": 5,
+   "verses": 89,
+   "notes": 1854,
+   "counts": {
+    "A": 962,
+    "B": 184,
+    "C": 72,
+    "D": 89,
+    "E": 232,
+    "F": 300,
+    "G": 15
+   },
+   "pct": {
+    "A": 51.9,
+    "B": 9.9,
+    "C": 3.9,
+    "D": 4.8,
+    "E": 12.5,
+    "F": 16.2,
+    "G": 0.8
+   },
+   "tvd": 0.08482680060603116,
+   "chi2": 61.210781484592836,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "KEY HOLDS",
+    "modal": "A",
+    "modal_chapters": 5,
+    "n_chapters": 5,
+    "concentration": 0.7698504102073038,
+    "tvd": 0.08482680060603116,
+    "drivers": [
+     "A",
+     "F"
+    ]
+   },
+   "test2_candidates": 27,
+   "test2_sieve_tally": {
+    "ii_formula_frame": 3,
+    "iii_shuffle_controls": 24
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "2TH",
+   "chapters": 3,
+   "verses": 47,
+   "notes": 991,
+   "counts": {
+    "A": 484,
+    "B": 111,
+    "C": 43,
+    "D": 53,
+    "E": 129,
+    "F": 161,
+    "G": 10
+   },
+   "pct": {
+    "A": 48.8,
+    "B": 11.2,
+    "C": 4.3,
+    "D": 5.3,
+    "E": 13.0,
+    "F": 16.2,
+    "G": 1.0
+   },
+   "tvd": 0.05954968411968209,
+   "chi2": 19.923821405850017,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "KEY HOLDS",
+    "modal": "A",
+    "modal_chapters": 3,
+    "n_chapters": 3,
+    "concentration": 0.5847454339326591,
+    "tvd": 0.05954968411968209,
+    "drivers": [
+     "A",
+     "F"
+    ]
+   },
+   "test2_candidates": 6,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 5,
+    "i_identical_core": 1
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "1TI",
+   "chapters": 6,
+   "verses": 114,
+   "notes": 2541,
+   "counts": {
+    "A": 1290,
+    "B": 225,
+    "C": 68,
+    "D": 155,
+    "E": 358,
+    "F": 428,
+    "G": 17
+   },
+   "pct": {
+    "A": 50.8,
+    "B": 8.9,
+    "C": 2.7,
+    "D": 6.1,
+    "E": 14.1,
+    "F": 16.8,
+    "G": 0.7
+   },
+   "tvd": 0.07270296518926295,
+   "chi2": 62.704555443694595,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "KEY HOLDS",
+    "modal": "A",
+    "modal_chapters": 6,
+    "n_chapters": 6,
+    "concentration": 0.744123568243722,
+    "tvd": 0.07270296518926295,
+    "drivers": [
+     "A",
+     "F"
+    ]
+   },
+   "test2_candidates": 37,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 36,
+    "ii_formula_frame": 1
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "2TI",
+   "chapters": 4,
+   "verses": 83,
+   "notes": 1646,
+   "counts": {
+    "A": 823,
+    "B": 161,
+    "C": 54,
+    "D": 113,
+    "E": 222,
+    "F": 260,
+    "G": 13
+   },
+   "pct": {
+    "A": 50.0,
+    "B": 9.8,
+    "C": 3.3,
+    "D": 6.9,
+    "E": 13.5,
+    "F": 15.8,
+    "G": 0.8
+   },
+   "tvd": 0.05679656949944254,
+   "chi2": 27.566259998538577,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "KEY HOLDS",
+    "modal": "A",
+    "modal_chapters": 4,
+    "n_chapters": 4,
+    "concentration": 0.8174058090112059,
+    "tvd": 0.05679656949944254,
+    "drivers": [
+     "A",
+     "F"
+    ]
+   },
+   "test2_candidates": 12,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 12
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "TIT",
+   "chapters": 3,
+   "verses": 46,
+   "notes": 1023,
+   "counts": {
+    "A": 489,
+    "B": 109,
+    "C": 33,
+    "D": 58,
+    "E": 151,
+    "F": 169,
+    "G": 14
+   },
+   "pct": {
+    "A": 47.8,
+    "B": 10.7,
+    "C": 3.2,
+    "D": 5.7,
+    "E": 14.8,
+    "F": 16.5,
+    "G": 1.4
+   },
+   "tvd": 0.041222823917861716,
+   "chi2": 8.14390334358754,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 3,
+    "n_chapters": 3,
+    "concentration": 0.5926743638930116,
+    "tvd": 0.041222823917861716,
+    "drivers": [
+     "A",
+     "F"
+    ]
+   },
+   "test2_candidates": 4,
+   "test2_sieve_tally": {
+    "i_identical_core": 1,
+    "ii_formula_frame": 1,
+    "iii_shuffle_controls": 2
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "PHM",
+   "chapters": 1,
+   "verses": 25,
+   "notes": 409,
+   "counts": {
+    "A": 220,
+    "B": 59,
+    "C": 10,
+    "D": 25,
+    "E": 31,
+    "F": 62,
+    "G": 2
+   },
+   "pct": {
+    "A": 53.8,
+    "B": 14.4,
+    "C": 2.4,
+    "D": 6.1,
+    "E": 7.6,
+    "F": 15.2,
+    "G": 0.5
+   },
+   "tvd": 0.11153274175119841,
+   "chi2": 31.529146581160624,
+   "test3": "NOT ARABIC",
+   "test1": {
+    "verdict": "KEY HOLDS",
+    "modal": "A",
+    "modal_chapters": 1,
+    "n_chapters": 1,
+    "concentration": 0.7560394824894047,
+    "tvd": 0.11153274175119841,
+    "drivers": [
+     "A",
+     "B"
+    ]
+   },
+   "test2_candidates": 1,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 1
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "HEB",
+   "chapters": 13,
+   "verses": 303,
+   "notes": 6901,
+   "counts": {
+    "A": 3377,
+    "B": 694,
+    "C": 194,
+    "D": 534,
+    "E": 1054,
+    "F": 990,
+    "G": 58
+   },
+   "pct": {
+    "A": 48.9,
+    "B": 10.1,
+    "C": 2.8,
+    "D": 7.7,
+    "E": 15.3,
+    "F": 14.3,
+    "G": 0.8
+   },
+   "tvd": 0.04523365690386381,
+   "chi2": 70.76268162156683,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 13,
+    "n_chapters": 13,
+    "concentration": 0.7908981485480703,
+    "tvd": 0.04523365690386381,
+    "drivers": [
+     "A",
+     "D"
+    ]
+   },
+   "test2_candidates": 98,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 87,
+    "ii_formula_frame": 6,
+    "i_identical_core": 5
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "JAS",
+   "chapters": 5,
+   "verses": 108,
+   "notes": 2234,
+   "counts": {
+    "A": 1133,
+    "B": 219,
+    "C": 49,
+    "D": 131,
+    "E": 304,
+    "F": 377,
+    "G": 21
+   },
+   "pct": {
+    "A": 50.7,
+    "B": 9.8,
+    "C": 2.2,
+    "D": 5.9,
+    "E": 13.6,
+    "F": 16.9,
+    "G": 0.9
+   },
+   "tvd": 0.07250883469481505,
+   "chi2": 50.7291557117235,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "KEY HOLDS",
+    "modal": "A",
+    "modal_chapters": 5,
+    "n_chapters": 5,
+    "concentration": 0.7390532098335015,
+    "tvd": 0.07250883469481505,
+    "drivers": [
+     "A",
+     "F"
+    ]
+   },
+   "test2_candidates": 28,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 26,
+    "ii_formula_frame": 2
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "1PE",
+   "chapters": 5,
+   "verses": 105,
+   "notes": 2468,
+   "counts": {
+    "A": 1225,
+    "B": 261,
+    "C": 85,
+    "D": 155,
+    "E": 349,
+    "F": 369,
+    "G": 24
+   },
+   "pct": {
+    "A": 49.6,
+    "B": 10.6,
+    "C": 3.4,
+    "D": 6.3,
+    "E": 14.1,
+    "F": 15.0,
+    "G": 1.0
+   },
+   "tvd": 0.04593026300111283,
+   "chi2": 26.076177966121254,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 5,
+    "n_chapters": 5,
+    "concentration": 0.9313939344976011,
+    "tvd": 0.04593026300111283,
+    "drivers": [
+     "A",
+     "C"
+    ]
+   },
+   "test2_candidates": 13,
+   "test2_sieve_tally": {
+    "i_identical_core": 2,
+    "iii_shuffle_controls": 11
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "2PE",
+   "chapters": 3,
+   "verses": 61,
+   "notes": 1671,
+   "counts": {
+    "A": 790,
+    "B": 186,
+    "C": 43,
+    "D": 106,
+    "E": 274,
+    "F": 266,
+    "G": 6
+   },
+   "pct": {
+    "A": 47.3,
+    "B": 11.1,
+    "C": 2.6,
+    "D": 6.3,
+    "E": 16.4,
+    "F": 15.9,
+    "G": 0.4
+   },
+   "tvd": 0.02854811019713031,
+   "chi2": 17.017999912060613,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 3,
+    "n_chapters": 3,
+    "concentration": 0.672431262131781,
+    "tvd": 0.02854811019713031,
+    "drivers": [
+     "A",
+     "F"
+    ]
+   },
+   "test2_candidates": 4,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 4
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "1JN",
+   "chapters": 5,
+   "verses": 105,
+   "notes": 2483,
+   "counts": {
+    "A": 1195,
+    "B": 266,
+    "C": 30,
+    "D": 140,
+    "E": 506,
+    "F": 345,
+    "G": 1
+   },
+   "pct": {
+    "A": 48.1,
+    "B": 10.7,
+    "C": 1.2,
+    "D": 5.6,
+    "E": 20.4,
+    "F": 13.9,
+    "G": 0.0
+   },
+   "tvd": 0.06613191528903797,
+   "chi2": 96.21259769233328,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "KEY HOLDS",
+    "modal": "A",
+    "modal_chapters": 5,
+    "n_chapters": 5,
+    "concentration": 1.0,
+    "tvd": 0.06613191528903797,
+    "drivers": [
+     "E",
+     "A"
+    ]
+   },
+   "test2_candidates": 42,
+   "test2_sieve_tally": {
+    "i_identical_core": 4,
+    "iii_shuffle_controls": 31,
+    "ii_formula_frame": 7
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "2JN",
+   "chapters": 1,
+   "verses": 13,
+   "notes": 298,
+   "counts": {
+    "A": 153,
+    "B": 36,
+    "C": 10,
+    "D": 19,
+    "E": 37,
+    "F": 43,
+    "G": 0
+   },
+   "pct": {
+    "A": 51.3,
+    "B": 12.1,
+    "C": 3.4,
+    "D": 6.4,
+    "E": 12.4,
+    "F": 14.4,
+    "G": 0.0
+   },
+   "tvd": 0.06412204487134616,
+   "chi2": 9.549272238684598,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "KEY HOLDS",
+    "modal": "A",
+    "modal_chapters": 1,
+    "n_chapters": 1,
+    "concentration": 0.9333555215336485,
+    "tvd": 0.06412204487134616,
+    "drivers": [
+     "A",
+     "C"
+    ]
+   },
+   "test2_candidates": 0,
+   "test2_sieve_tally": {},
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "3JN",
+   "chapters": 1,
+   "verses": 15,
+   "notes": 300,
+   "counts": {
+    "A": 152,
+    "B": 41,
+    "C": 9,
+    "D": 13,
+    "E": 46,
+    "F": 39,
+    "G": 0
+   },
+   "pct": {
+    "A": 50.7,
+    "B": 13.7,
+    "C": 3.0,
+    "D": 4.3,
+    "E": 15.3,
+    "F": 13.0,
+    "G": 0.0
+   },
+   "tvd": 0.07095989146103626,
+   "chi2": 10.375128642636465,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "KEY HOLDS",
+    "modal": "A",
+    "modal_chapters": 1,
+    "n_chapters": 1,
+    "concentration": 0.748204533776275,
+    "tvd": 0.07095989146103626,
+    "drivers": [
+     "A",
+     "B"
+    ]
+   },
+   "test2_candidates": 1,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 1
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "JUD",
+   "chapters": 1,
+   "verses": 25,
+   "notes": 717,
+   "counts": {
+    "A": 326,
+    "B": 67,
+    "C": 35,
+    "D": 48,
+    "E": 104,
+    "F": 130,
+    "G": 7
+   },
+   "pct": {
+    "A": 45.5,
+    "B": 9.3,
+    "C": 4.9,
+    "D": 6.7,
+    "E": 14.5,
+    "F": 18.1,
+    "G": 1.0
+   },
+   "tvd": 0.05009921849249629,
+   "chi2": 18.108786436201875,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 1,
+    "n_chapters": 1,
+    "concentration": 0.021918332082206535,
+    "tvd": 0.05009921849249629,
+    "drivers": [
+     "F",
+     "C"
+    ]
+   },
+   "test2_candidates": 4,
+   "test2_sieve_tally": {
+    "iv_word_carried": 1,
+    "ii_formula_frame": 2,
+    "iii_shuffle_controls": 1
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  },
+  {
+   "code": "REV",
+   "chapters": 22,
+   "verses": 404,
+   "notes": 11745,
+   "counts": {
+    "A": 5581,
+    "B": 1055,
+    "C": 400,
+    "D": 693,
+    "E": 1656,
+    "F": 2244,
+    "G": 116
+   },
+   "pct": {
+    "A": 47.5,
+    "B": 9.0,
+    "C": 3.4,
+    "D": 5.9,
+    "E": 14.1,
+    "F": 19.1,
+    "G": 1.0
+   },
+   "tvd": 0.06559944916129327,
+   "chi2": 297.0408856249047,
+   "test3": "ARABIC FREQUENCY",
+   "test1": {
+    "verdict": "NO KEY",
+    "modal": "A",
+    "modal_chapters": 22,
+    "n_chapters": 22,
+    "concentration": 0.3293743190147586,
+    "tvd": 0.06559944916129327,
+    "drivers": [
+     "F",
+     "A"
+    ]
+   },
+   "test2_candidates": 529,
+   "test2_sieve_tally": {
+    "iii_shuffle_controls": 440,
+    "i_identical_core": 25,
+    "ii_formula_frame": 64
+   },
+   "test2": "PROSE REPEATS ONLY",
+   "survivors": []
+  }
+ ],
+ "survivors": [
+  {
+   "phrase": "AACFFACFAF",
+   "len": 10,
+   "occ": 17,
+   "first_sources": [
+    "واسمانجوني وارجوان وقرمز",
+    "واسمانجوني وارجوان وقرمز",
+    "اسمانجوني وارجوان وقرمز"
+   ],
+   "book": "EXO"
+  },
+  {
+   "phrase": "ACFFACFAFG",
+   "len": 10,
+   "occ": 17,
+   "first_sources": [
+    "واسمانجوني وارجوان وقرمز",
+    "واسمانجوني وارجوان وقرمز",
+    "اسمانجوني وارجوان وقرمز"
+   ],
+   "book": "EXO"
+  },
+  {
+   "phrase": "AACFFACFAFGFBF",
+   "len": 14,
+   "occ": 12,
+   "first_sources": [
+    "واسمانجوني وارجوان وقرمز وبوص",
+    "اسمانجوني وارجوان وقرمز وبوص",
+    "اسمانجوني وارجوان وقرمز وبوص"
+   ],
+   "book": "EXO"
+  },
+  {
+   "phrase": "AACFFACFAFGFBFBF",
+   "len": 16,
+   "occ": 10,
+   "first_sources": [
+    "اسمانجوني وارجوان وقرمز وبوص مبروم",
+    "اسمانجوني وارجوان وقرمز وبوص مبروم",
+    "اسمانجوني وارجوان وقرمز وبوص مبروم"
+   ],
+   "book": "EXO"
+  },
+  {
+   "phrase": "ACFFACFAFGFBFBFE",
+   "len": 16,
+   "occ": 7,
+   "first_sources": [
+    "اسمانجوني وارجوان وقرمز وبوص مبروم صنعه",
+    "اسمانجوني وارجوان وقرمز وبوص مبروم صنعه",
+    "اسمانجوني وارجوان وقرمز وبوص مبروم صنعه"
+   ],
+   "book": "EXO"
+  },
+  {
+   "phrase": "CFFACFAFGFBFBFEA",
+   "len": 16,
+   "occ": 7,
+   "first_sources": [
+    "اسمانجوني وارجوان وقرمز وبوص مبروم صنعه حايك",
+    "اسمانجوني وارجوان وقرمز وبوص مبروم صنعه الطراز",
+    "اسمانجوني وارجوان وقرمز وبوص مبروم صنعه الطراز"
+   ],
+   "book": "EXO"
+  },
+  {
+   "phrase": "AAACFFAACFAFAGFA",
+   "len": 16,
+   "occ": 6,
+   "first_sources": [
+    "والاسمانجوني والارجوان والقرمز والبوص",
+    "بالاسمانجوني والارجوان والقرمز والبوص",
+    "الاسمانجوني والارجوان والقرمز والبوص"
+   ],
+   "book": "EXO"
+  },
+  {
+   "phrase": "AGGAADEFBAEAEFAACEEA",
+   "len": 20,
+   "occ": 4,
+   "first_sources": [
+    "نحاس رزز الاعمده وقضبانها من فضه وكذلك الا جهه الشمال",
+    "نحاس رزز الاعمده وقضبانها من فضه والا جهه الشمال",
+    "نحاس رزز الاعمده وقضبانها من فضه والا جهه الغرب"
+   ],
+   "book": "EXO"
+  },
+  {
+   "phrase": "AAACFFAACFAFAGFABFFA",
+   "len": 20,
+   "occ": 3,
+   "first_sources": [
+    "والاسمانجوني والارجوان والقرمز والبوص فيصنعون الرداء",
+    "بالاسمانجوني والارجوان والقرمز والبوص وكل النساء",
+    "الاسمانجوني والارجوان والقرمز والبوص وكل عمل النساج"
+   ],
+   "book": "EXO"
+  },
+  {
+   "phrase": "FAAACFFAACFAFAGF",
+   "len": 16,
+   "occ": 3,
+   "first_sources": [
+    "والاسمانجوني والارجوان والقرمز والبوص",
+    "ومن الاسمانجوني والارجوان والقرمز صنعوا",
+    "وسط الاسمانجوني والارجوان والقرمز والبوص"
+   ],
+   "book": "EXO"
+  },
+  {
+   "phrase": "AAFFABFAAEAFAFAAFAAAAAFA",
+   "len": 24,
+   "occ": 2,
+   "first_sources": [
+    "المسكن في الموخر نحو الغرب والعارضه الوسطا في وسط الالواح تنفذ من الطرف الا الطرف وتغشي الالواح",
+    "المسكن في الموخر نحو الغرب وصنع العارضه الوسطا لتنفذ في وسط الالواح من الطرف الا الطرف وغشا"
+   ],
+   "book": "EXO"
+  },
+  {
+   "phrase": "AACFFAACFAFAGFABFFAA",
+   "len": 20,
+   "occ": 2,
+   "first_sources": [
+    "بالاسمانجوني والارجوان والقرمز والبوص وكل النساء",
+    "الاسمانجوني والارجوان والقرمز والبوص وكل عمل النساج"
+   ],
+   "book": "EXO"
+  },
+  {
+   "phrase": "AAAAFGADEABD",
+   "len": 12,
+   "occ": 7,
+   "first_sources": [
+    "الذي علا الخاصرتين وزياده الكبد",
+    "الذي علا الخاصرتين وزياده الكبد",
+    "الذي علا الخاصرتين وزياده الكبد"
+   ],
+   "book": "LEV"
+  },
+  {
+   "phrase": "AABABEAACAAA",
+   "len": 12,
+   "occ": 6,
+   "first_sources": [
+    "الا باب خيمه الاجتماع امام",
+    "الا باب خيمه الاجتماع الا",
+    "الا باب خيمه الاجتماع امام"
+   ],
+   "book": "LEV"
+  },
+  {
+   "phrase": "AEAAAAAFGADEABDAGEAFFDEA",
+   "len": 24,
+   "occ": 4,
+   "first_sources": [
+    "الذي عليهما الذي علا الخاصرتين وزياده الكبد مع الكليتين ينزعها ويوقدها",
+    "الذي عليهما الذي علا الخاصرتين وزياده الكبد مع الكليتين ينزعها ويوقدها",
+    "الذي عليهما الذي علا الخاصرتين وزياده الكبد مع الكليتين ينزعها ويوقدهن الكاهن"
+   ],
+   "book": "LEV"
+  },
+  {
+   "phrase": "ADAAFAEAFAACDA",
+   "len": 14,
+   "occ": 3,
+   "first_sources": [
+    "السدا او اللحمه او في متاع ما من جلد فانها",
+    "السدا او اللحمه او في متاع الجلد يامر",
+    "السدا او اللحمه او متاع الجلد الذي"
+   ],
+   "book": "LEV"
+  },
+  {
+   "phrase": "DAAAABEADAAC",
+   "len": 12,
+   "occ": 13,
+   "first_sources": [
+    "بعدد الاسماء من ابن عشرين سنه فصاعدا كل خارج",
+    "بعدد الاسماء من ابن عشرين سنه فصاعدا كل خارج",
+    "بعدد الاسماء من ابن عشرين سنه فصاعدا كل خارج"
+   ],
+   "book": "NUM"
+  },
+  {
+   "phrase": "ABFAAABAAFEA",
+   "len": 12,
+   "occ": 7,
+   "first_sources": [
+    "الرب موسا قايلا كلم بني اسراييل وقل لهم اذا",
+    "الرب موسا قايلا كلم بني اسراييل وقل لهم اذا",
+    "الرب موسا قايلا كلم بني اسراييل وقل لهم متا"
+   ],
+   "book": "NUM"
+  },
+  {
+   "phrase": "FAFADAAGBEEA",
+   "len": 12,
+   "occ": 6,
+   "first_sources": [
+    "وتيسا واحدا من المعز ذبيحه خطيه فيكفر الكاهن",
+    "وتيسا واحدا من المعز ذبيحه خطيه للتكفير عنكم فضلا",
+    "وتيسا واحدا من المعز ذبيحه خطيه فضلا"
+   ],
+   "book": "NUM"
+  },
+  {
+   "phrase": "EFAFADAAGBEE",
+   "len": 12,
+   "occ": 5,
+   "first_sources": [
+    "لمحرقه وتيسا واحدا من المعز لذبيحه خطيه",
+    "كالعاده وتيسا واحدا من المعز ذبيحه خطيه",
+    "السنه وتيسا واحدا من المعز ذبيحه خطيه"
+   ],
+   "book": "NUM"
+  },
+  {
+   "phrase": "ADFDFEEFABFAAF",
+   "len": 14,
+   "occ": 4,
+   "first_sources": [
+    "المعدودون منه سته واربعون الفا وخمس",
+    "المعدودون منهم خمسه واربعون الفا وست",
+    "والمعدودون منهم خمسه واربعون الفا وست"
+   ],
+   "book": "NUM"
+  },
+  {
+   "phrase": "FABFAAABAAFEAA",
+   "len": 14,
+   "occ": 4,
+   "first_sources": [
+    "وكلم الرب موسا قايلا كلم بني اسراييل وقل لهم اذا",
+    "وكلم الرب موسا قايلا كلم بني اسراييل وقل لهم اذا",
+    "وكلم الرب موسا قايلا كلم بني اسراييل وخذ منهم عصا عصا"
+   ],
+   "book": "NUM"
+  },
+  {
+   "phrase": "FAFADAAGBEEAAE",
+   "len": 14,
+   "occ": 4,
+   "first_sources": [
+    "وتيسا واحدا من المعز ذبيحه خطيه فيكفر الكاهن",
+    "وتيسا واحدا من المعز ذبيحه خطيه فضلا عن المحرقه",
+    "وتيسا واحدا من المعز ذبيحه خطيه فضلا عن المحرقه"
+   ],
+   "book": "NUM"
+  },
+  {
+   "phrase": "FEAFFAGEAAAGEABE",
+   "len": 16,
+   "occ": 3,
+   "first_sources": [
+    "نذورها وكل لوازمها التي الزمت نفسها بها",
+    "نذورها ولوازمها التي الزمت نفسها بها",
+    "نذورها ولوازمها التي الزمت نفسها بها"
+   ],
+   "book": "NUM"
+  },
+  {
+   "phrase": "EAFFAGEAAAGEABEA",
+   "len": 16,
+   "occ": 3,
+   "first_sources": [
+    "نذورها وكل لوازمها التي الزمت نفسها بها",
+    "نذورها ولوازمها التي الزمت نفسها بها",
+    "نذورها ولوازمها التي الزمت نفسها بها"
+   ],
+   "book": "NUM"
+  },
+  {
+   "phrase": "FFCDEADFDFEEFA",
+   "len": 14,
+   "occ": 3,
+   "first_sources": [
+    "شدييور وجنده المعدودون منه سته واربعون",
+    "رعوييل وجنده المعدودون منهم خمسه واربعون",
+    "جدعوني وجنده المعدودون منهم خمسه وثلاثون"
+   ],
+   "book": "NUM"
+  },
+  {
+   "phrase": "DFDFEEFABFAAFE",
+   "len": 14,
+   "occ": 3,
+   "first_sources": [
+    "المعدودون منه سته واربعون الفا وخمس ميه",
+    "المعدودون منهم خمسه واربعون الفا وست ميه",
+    "والمعدودون منهم خمسه واربعون الفا وست ميه"
+   ],
+   "book": "NUM"
+  },
+  {
+   "phrase": "AFABFAAABAAFEA",
+   "len": 14,
+   "occ": 3,
+   "first_sources": [
+    "ذنبها وكلم الرب موسا قايلا كلم بني اسراييل وقل لهم اذا",
+    "موسا وكلم الرب موسا قايلا كلم بني اسراييل وقل لهم ان",
+    "امتنع وكلم الرب موسا قايلا كلم بني اسراييل وخذ منهم عصا"
+   ],
+   "book": "NUM"
+  },
+  {
+   "phrase": "BFEAFFAGEAAAGEABEABFAEAE",
+   "len": 24,
+   "occ": 2,
+   "first_sources": [
+    "ثبتت كل نذورها وكل لوازمها التي الزمت نفسها بها تثبت وان نهاها",
+    "ثبتت نذورها ولوازمها التي الزمت نفسها بها تثبت وان نهاها"
+   ],
+   "book": "NUM"
+  },
+  {
+   "phrase": "FEAFFAGEAAAGEABEABFAEAEA",
+   "len": 24,
+   "occ": 2,
+   "first_sources": [
+    "نذورها وكل لوازمها التي الزمت نفسها بها تثبت وان نهاها",
+    "نذورها ولوازمها التي الزمت نفسها بها تثبت وان نهاها"
+   ],
+   "book": "NUM"
+  },
+  {
+   "phrase": "AEAAAAFBEAAF",
+   "len": 12,
+   "occ": 12,
+   "first_sources": [
+    "ووصاياه التي انا اوصيك بها اليوم",
+    "ووصاياه التي انا اوصيك بها انت وابنك",
+    "وفرايضه التي انا اوصيك بها اليوم"
+   ],
+   "book": "DEU"
+  },
+  {
+   "phrase": "AFAAABAEAAAAFBEA",
+   "len": 16,
+   "occ": 3,
+   "first_sources": [
+    "تحفظوا وصايا الرب الهكم التي انا اوصيكم بها",
+    "اذا سمعتم لوصايا الرب الهكم التي انا اوصيكم بها",
+    "اذا سمعت لوصايا الرب الهك التي انا اوصيك بها"
+   ],
+   "book": "DEU"
+  },
+  {
+   "phrase": "FAAABAEAAAAFBEAA",
+   "len": 16,
+   "occ": 3,
+   "first_sources": [
+    "وصايا الرب الهكم التي انا اوصيكم بها اعينكم",
+    "لوصايا الرب الهكم التي انا اوصيكم بها اليوم",
+    "لوصايا الرب الهك التي انا اوصيك بها اليوم"
+   ],
+   "book": "DEU"
+  },
+  {
+   "phrase": "AAAAAABABAABAEFAAFFB",
+   "len": 20,
+   "occ": 2,
+   "first_sources": [
+    "وتملكوا الارض التي اقسم الرب لابايكم ابراهيم واسحاق ويعقوب",
+    "ايامك لكي تسكن علا الارض التي حلف الرب لابايك ابراهيم واسحاق ويعقوب"
+   ],
+   "book": "DEU"
+  },
+  {
+   "phrase": "AAABABAABAEFAAFFBAEA",
+   "len": 20,
+   "occ": 2,
+   "first_sources": [
+    "التي اقسم الرب لابايكم ابراهيم واسحاق ويعقوب ان يعطيها",
+    "الارض التي حلف الرب لابايك ابراهيم واسحاق ويعقوب ان يعطيهم اياها"
+   ],
+   "book": "DEU"
+  },
+  {
+   "phrase": "AAFAAABAEAAAAFBEAAFF",
+   "len": 20,
+   "occ": 2,
+   "first_sources": [
+    "اذا سمعتم لوصايا الرب الهكم التي انا اوصيكم بها اليوم واللعنه",
+    "اذا سمعت لوصايا الرب الهك التي انا اوصيك بها اليوم لتحفظ وتعمل"
+   ],
+   "book": "DEU"
+  },
+  {
+   "phrase": "FAFAEBFAFCFEEAABAEAA",
+   "len": 20,
+   "occ": 2,
+   "first_sources": [
+    "ترتعدوا ولا ترهبوا وجوههم لان الرب الهكم ساير معكم لكي يحارب",
+    "تخافوا ولا ترهبوا وجوههم لان الرب الهك ساير معك لا"
+   ],
+   "book": "DEU"
+  },
+  {
+   "phrase": "AAAAAAABFAADAEAFEAFA",
+   "len": 20,
+   "occ": 2,
+   "first_sources": [
+    "فيها علا الارض التي انتم عابرون الاردن اليها لكي تمتلكوها وقال",
+    "الايام علا الارض التي انتم عابرون الاردن اليها لتمتلكوها وكلم الرب"
+   ],
+   "book": "DEU"
+  },
+  {
+   "phrase": "AAACAAAACAEAAFAAAEAAEAAA",
+   "len": 24,
+   "occ": 2,
+   "first_sources": [
+    "علا الاشجار ثم قالت الاشجار للتينه تعالي انت واملكي علينا فقالت لها التينه ااترك حلاوتي",
+    "علا الاشجار فقالت الاشجار للكرمه تعالي انت واملكي علينا فقالت لها الكرمه ااترك مسطاري"
+   ],
+   "book": "JDG"
+  },
+  {
+   "phrase": "AAAEFBEABAAAAF",
+   "len": 14,
+   "occ": 8,
+   "first_sources": [
+    "ما فعل اما هي مكتوبه في سفر اخبار الايام لملوك",
+    "ما عمل اما هي مكتوبه في سفر اخبار الايام لملوك",
+    "بناها اما هي مكتوبه في سفر اخبار الايام لملوك"
+   ],
+   "book": "1KI"
+  },
+  {
+   "phrase": "AAAEFBEABAAAAFAA",
+   "len": 16,
+   "occ": 5,
+   "first_sources": [
+    "ما عمل اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل",
+    "ما فعل اماهي مكتوبه في سفر اخبار الايام لملوك اسراييل",
+    "فتنها اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل"
+   ],
+   "book": "1KI"
+  },
+  {
+   "phrase": "AAEFBEABAAAAFAAA",
+   "len": 16,
+   "occ": 3,
+   "first_sources": [
+    "اماهي مكتوبه في سفر اخبار الايام لملوك اسراييل في السنه",
+    "اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل حينيذ انقسم",
+    "اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل فاضطجع"
+   ],
+   "book": "1KI"
+  },
+  {
+   "phrase": "ADFAAEFBAAEFBEFADAFA",
+   "len": 20,
+   "occ": 2,
+   "first_sources": [
+    "صادوق الكاهن وبناياهو بن يهوياداع وناثان",
+    "وصادوق الكاهن وبناياهو بن يهوياداع وسليمان"
+   ],
+   "book": "1KI"
+  },
+  {
+   "phrase": "AAAEFBEABAAAAF",
+   "len": 14,
+   "occ": 15,
+   "first_sources": [
+    "التي عمل اما هي مكتوبه في سفر اخبار الايام لملوك",
+    "ما صنع اما هي مكتوبه في سفر اخبار الايام لملوك",
+    "ما عمل اما هي مكتوبه في سفر اخبار الايام لملوك"
+   ],
+   "book": "2KI"
+  },
+  {
+   "phrase": "FAAAEFBEABAAAA",
+   "len": 14,
+   "occ": 11,
+   "first_sources": [
+    "وكل ما صنع اما هي مكتوبه في سفر اخبار الايام",
+    "وكل ما عمل اما هي مكتوبه في سفر اخبار الايام",
+    "يهوذا اما هي مكتوبه في سفر اخبار الايام"
+   ],
+   "book": "2KI"
+  },
+  {
+   "phrase": "AAAEFBEABAAAAFAA",
+   "len": 16,
+   "occ": 5,
+   "first_sources": [
+    "التي عمل اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل",
+    "يهوذا اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل",
+    "يهوذا اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل"
+   ],
+   "book": "2KI"
+  },
+  {
+   "phrase": "FAAAEFBEABAAAAFA",
+   "len": 16,
+   "occ": 4,
+   "first_sources": [
+    "يهوذا اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل",
+    "يهوذا اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل",
+    "ليهوذا اماهي مكتوبه في سفر اخبار الايام لملوك اسراييل"
+   ],
+   "book": "2KI"
+  },
+  {
+   "phrase": "AEFAAAEFBEABAAAAFAAA",
+   "len": 20,
+   "occ": 3,
+   "first_sources": [
+    "امصيا ملك يهوذا اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل ثم اضطجع",
+    "امصيا ملك يهوذا اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل ثم اضطجع",
+    "التي ليهوذا اماهي مكتوبه في سفر اخبار الايام لملوك اسراييل ثم اضطجع"
+   ],
+   "book": "2KI"
+  },
+  {
+   "phrase": "EFAAAEFBEABAAAAFAAAC",
+   "len": 20,
+   "occ": 3,
+   "first_sources": [
+    "يهوذا اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل ثم اضطجع",
+    "يهوذا اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل ثم اضطجع",
+    "ليهوذا اماهي مكتوبه في سفر اخبار الايام لملوك اسراييل ثم اضطجع"
+   ],
+   "book": "2KI"
+  },
+  {
+   "phrase": "AAAABFBEAABFFA",
+   "len": 14,
+   "occ": 3,
+   "first_sources": [
+    "حلقيا الذي علا البيت وشبنه الكاتب ويواخ",
+    "حلقيا الذي علا البيت وشبنه الكاتب ويواخ",
+    "الياقيم الذي علا البيت وشبنه الكاتب وشيوخ الكهنه"
+   ],
+   "book": "2KI"
+  },
+  {
+   "phrase": "FAFCBFEAAEFBEABAAAAF",
+   "len": 20,
+   "occ": 2,
+   "first_sources": [
+    "وكل ما عمل وكل جبروته اما هي مكتوبه في سفر اخبار الايام لملوك",
+    "وكل ما عمل وجبروته اما هي مكتوبه في سفر اخبار الايام لملوك"
+   ],
+   "book": "2KI"
+  },
+  {
+   "phrase": "FCBFEAAEFBEABAAAAFAA",
+   "len": 20,
+   "occ": 2,
+   "first_sources": [
+    "وكل جبروته اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل",
+    "وجبروته اما هي مكتوبه في سفر اخبار الايام لملوك اسراييل"
+   ],
+   "book": "2KI"
+  },
+  {
+   "phrase": "BFEFAFEAAAAE",
+   "len": 12,
+   "occ": 10,
+   "first_sources": [
+    "بنوه واخوته اثنا عشر الخامسه",
+    "بنوه واخوته اثنا عشر الثامنه",
+    "بنوه واخوته اثنا عشر التاسعه"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "ABFEFAFEAAAA",
+   "len": 12,
+   "occ": 9,
+   "first_sources": [
+    "لنثنيا بنوه واخوته اثنا عشر السادسه",
+    "لبقيا بنوه واخوته اثنا عشر السابعه",
+    "ليشعيا بنوه واخوته اثنا عشر التاسعه"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "EABFEFAFEAAA",
+   "len": 12,
+   "occ": 6,
+   "first_sources": [
+    "الخامسه لنثنيا بنوه واخوته اثنا عشر السادسه",
+    "الثامنه ليشعيا بنوه واخوته اثنا عشر التاسعه",
+    "التاسعه لمتنيا بنوه واخوته اثنا عشر العاشره"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "AFEABEFFAAAA",
+   "len": 12,
+   "occ": 6,
+   "first_sources": [
+    "اليزراحي وفي فرقته اربعه وعشرون الفا السادس",
+    "افرايم وفي فرقته اربعه وعشرون الفا الثامن",
+    "الزارحيين وفي فرقته اربعه وعشرون الفا التاسع"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "FEABEFFAAAAEAA",
+   "len": 14,
+   "occ": 5,
+   "first_sources": [
+    "وفي فرقته اربعه وعشرون الفا الخامس للشهر الخامس",
+    "وفي فرقته اربعه وعشرون الفا الثامن للشهر الثامن",
+    "وفي فرقته اربعه وعشرون الفا التاسع للشهر التاسع"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "BFEFAFEAAAAB",
+   "len": 12,
+   "occ": 5,
+   "first_sources": [
+    "بنوه واخوته اثنا عشر الرابعه",
+    "بنوه واخوته اثنا عشر السابعه",
+    "بنوه واخوته اثنا عشر الرابعه"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "FEFAFEAAAABE",
+   "len": 12,
+   "occ": 5,
+   "first_sources": [
+    "بنوه واخوته اثنا عشر الرابعه",
+    "بنوه واخوته اثنا عشر السابعه",
+    "بنوه واخوته اثنا عشر الرابعه"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "EBFEFAFEAAAA",
+   "len": 12,
+   "occ": 5,
+   "first_sources": [
+    "الرابعه ليصري بنوه واخوته اثنا عشر الخامسه",
+    "ليشرييله بنوه واخوته اثنا عشر الثامنه",
+    "العاشره لشمعي بنوه واخوته اثنا عشر الحاديه"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "FBFEFAFEAAAA",
+   "len": 12,
+   "occ": 4,
+   "first_sources": [
+    "لزكور بنوه واخوته اثنا عشر الرابعه",
+    "ليريموث بنوه واخوته اثنا عشر السادسه",
+    "لهوثير بنوه واخوته اثنا عشر الثانيه"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "BFEFAFEAAAAD",
+   "len": 12,
+   "occ": 4,
+   "first_sources": [
+    "بنوه واخوته اثنا عشر السادسه",
+    "بنوه واخوته اثنا عشر الحاديه",
+    "بنوه واخوته اثنا عشر السادسه"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "FEFAFEAAAADE",
+   "len": 12,
+   "occ": 4,
+   "first_sources": [
+    "بنوه واخوته اثنا عشر السادسه",
+    "بنوه واخوته اثنا عشر الحاديه",
+    "بنوه واخوته اثنا عشر السادسه"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "BFEFAFEAAAAEABFEFAFEAAAA",
+   "len": 24,
+   "occ": 3,
+   "first_sources": [
+    "بنوه واخوته اثنا عشر الخامسه لنثنيا بنوه واخوته اثنا عشر السادسه",
+    "بنوه واخوته اثنا عشر الثامنه ليشعيا بنوه واخوته اثنا عشر التاسعه",
+    "بنوه واخوته اثنا عشر التاسعه لمتنيا بنوه واخوته اثنا عشر العاشره"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "ABFEFAFEAAAAEEFB",
+   "len": 16,
+   "occ": 3,
+   "first_sources": [
+    "لحشبيا بنوه واخوته اثنا عشر الثالثه عشره لشوباييل",
+    "لمتثيا بنوه واخوته اثنا عشر الخامسه عشره ليريموث بنوه",
+    "لحناني بنوه واخوته اثنا عشر التاسعه عشره لملوثي بنوه"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "EBFEFAFEAAAAEABFEFAFEAAA",
+   "len": 24,
+   "occ": 2,
+   "first_sources": [
+    "الرابعه ليصري بنوه واخوته اثنا عشر الخامسه لنثنيا بنوه واخوته اثنا عشر السادسه",
+    "ليشرييله بنوه واخوته اثنا عشر الثامنه ليشعيا بنوه واخوته اثنا عشر التاسعه"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "EEABFEFAFEAAAAEEFBFEFAFE",
+   "len": 24,
+   "occ": 2,
+   "first_sources": [
+    "الرابعه عشره لمتثيا بنوه واخوته اثنا عشر الخامسه عشره ليريموث بنوه واخوته",
+    "الثامنه عشره لحناني بنوه واخوته اثنا عشر التاسعه عشره لملوثي بنوه واخوته"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "ABFEFAFEAAAAEEFBFEFAFEAA",
+   "len": 24,
+   "occ": 2,
+   "first_sources": [
+    "لمتثيا بنوه واخوته اثنا عشر الخامسه عشره ليريموث بنوه واخوته اثنا",
+    "لحناني بنوه واخوته اثنا عشر التاسعه عشره لملوثي بنوه واخوته اثنا"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "BFEFAFEAAAAEEFBFEFAFEAAA",
+   "len": 24,
+   "occ": 2,
+   "first_sources": [
+    "بنوه واخوته اثنا عشر الخامسه عشره ليريموث بنوه واخوته اثنا عشر السادسه",
+    "بنوه واخوته اثنا عشر التاسعه عشره لملوثي بنوه واخوته اثنا عشر العشرون"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "AAFBAAFEABEFFAAAAEAA",
+   "len": 20,
+   "occ": 2,
+   "first_sources": [
+    "حالص الفلوني من بني افرايم وفي فرقته اربعه وعشرون الفا الثامن للشهر الثامن",
+    "بنايا الفرعتوني من بني افرايم وفي فرقته اربعه وعشرون الفا الثاني عشر للشهر الثاني"
+   ],
+   "book": "1CH"
+  },
+  {
+   "phrase": "AAFAFAAEEAEFBE",
+   "len": 14,
+   "occ": 4,
+   "first_sources": [
+    "الاولا والاخيره هاهي مكتوبه",
+    "الاولا والاخيره ها هي مكتوبه",
+    "الاولا والاخيره ها هي مكتوبه"
+   ],
+   "book": "2CH"
+  },
+  {
+   "phrase": "AAFABAEFBFGAFA",
+   "len": 14,
+   "occ": 3,
+   "first_sources": [
+    "ارسلها تتناي والي عبر النهر وشتربوزناي ورفقاوهما",
+    "يا تتناي والي عبر النهر وشتربوزناي ورفقاءكما",
+    "عاجلا حينيذ تتناي والي عبر النهر وشتربوزناي ورفقاوهما"
+   ],
+   "book": "EZR"
+  },
+  {
+   "phrase": "AAFFAAFABFAEAAAA",
+   "len": 16,
+   "occ": 2,
+   "first_sources": [
+    "الملك احشويروش ان ياتوا بوشتي الملكه الا امام",
+    "الملك احشويروش امر ان يوتا بوشتي الملكه الا امامه"
+   ],
+   "book": "EST"
+  },
+  {
+   "phrase": "AEBBAAAFFFBAAFAA",
+   "len": 16,
+   "occ": 2,
+   "first_sources": [
+    "كلسانه كتب باسم الملك احشويروش وختم بخاتم الملك وارسلت الكتابات",
+    "ولسانهم فكتب باسم الملك احشويروش وختم بخاتم الملك وارسل رسايل"
+   ],
+   "book": "EST"
+  },
+  {
+   "phrase": "AABABFAFDAAAAADBAFBA",
+   "len": 20,
+   "occ": 2,
+   "first_sources": [
+    "استيقظي يارباب ويا عود انا استيقظ سحرا احمدك بين الشعوب يارب",
+    "ايتها الرباب والعود انا استيقظ سحرا احمدك بين الشعوب يارب"
+   ],
+   "book": "PSA"
+  },
+  {
+   "phrase": "ABABFAFDAAAAADBAFBAB",
+   "len": 20,
+   "occ": 2,
+   "first_sources": [
+    "يارباب ويا عود انا استيقظ سحرا احمدك بين الشعوب يارب",
+    "الرباب والعود انا استيقظ سحرا احمدك بين الشعوب يارب"
+   ],
+   "book": "PSA"
+  },
+  {
+   "phrase": "ADEAAFAFADEFEAEA",
+   "len": 16,
+   "occ": 2,
+   "first_sources": [
+    "الصادره من الغسل اللواتي كل واحده متيم وليس فيهن عقيم شفتاك كسلكه من القرمز",
+    "صادره من الغسل اللواتي كل واحده متيم وليس فيها عقيم كفلقه رمانه"
+   ],
+   "book": "SNG"
+  },
+  {
+   "phrase": "AAFAAFABEABBAA",
+   "len": 14,
+   "occ": 2,
+   "first_sources": [
+    "وبايايل الحقول الا تيقظن ولا تنبهن الحبيب حتا يشاء",
+    "بنات اورشليم الا تيقظن ولا تنبهن الحبيب حتا يشاء"
+   ],
+   "book": "SNG"
+  },
+  {
+   "phrase": "ABACFDAEAAEAAA",
+   "len": 14,
+   "occ": 6,
+   "first_sources": [
+    "قال رب الجنود اله اسراييل هانذا اطعم",
+    "قال رب الجنود اله اسراييل خذ هذين الصكين صك الشراء",
+    "قال رب الجنود اله اسراييل هانذا ارسل"
+   ],
+   "book": "JER"
+  },
+  {
+   "phrase": "EAABACFDAEAAEAAA",
+   "len": 16,
+   "occ": 5,
+   "first_sources": [
+    "هكذا قال رب الجنود اله اسراييل هانذا اطعم",
+    "هكذا قال رب الجنود اله اسراييل خذ هذين الصكين صك الشراء",
+    "هكذا قال رب الجنود اله اسراييل هانذا ارسل"
+   ],
+   "book": "JER"
+  },
+  {
+   "phrase": "AEEAABACFDAEAAAA",
+   "len": 16,
+   "occ": 4,
+   "first_sources": [
+    "انه هكذا قال رب الجنود اله اسراييل عن الانيه",
+    "لانه هكذا قال رب الجنود اله اسراييل لا تغشكم انبياوكم",
+    "لانه هكذا قال رب الجنود اله اسراييل كما انسكب"
+   ],
+   "book": "JER"
+  },
+  {
+   "phrase": "DFFFEFCAFAEAFABAEAAAFABE",
+   "len": 24,
+   "occ": 2,
+   "first_sources": [
+    "سدوم وعموره ومجاوراتهما يقول الرب لا يسكن هناك انسان ولا يتغرب فيها",
+    "سدوم وعموره ومجاوراتها يقول الرب لا يسكن هناك انسان ولا يتغرب فيها"
+   ],
+   "book": "JER"
+  },
+  {
+   "phrase": "FFFEFCAFAEAFABAEAAAFABEA",
+   "len": 24,
+   "occ": 2,
+   "first_sources": [
+    "سدوم وعموره ومجاوراتهما يقول الرب لا يسكن هناك انسان ولا يتغرب فيها",
+    "سدوم وعموره ومجاوراتها يقول الرب لا يسكن هناك انسان ولا يتغرب فيها"
+   ],
+   "book": "JER"
+  },
+  {
+   "phrase": "FFEFCAFAEAFABAEAAAFABEAA",
+   "len": 24,
+   "occ": 2,
+   "first_sources": [
+    "وعموره ومجاوراتهما يقول الرب لا يسكن هناك انسان ولا يتغرب فيها ابن",
+    "وعموره ومجاوراتها يقول الرب لا يسكن هناك انسان ولا يتغرب فيها ابن"
+   ],
+   "book": "JER"
+  },
+  {
+   "phrase": "FEFCAFAEAFABAEAAAFABEAAB",
+   "len": 24,
+   "occ": 2,
+   "first_sources": [
+    "وعموره ومجاوراتهما يقول الرب لا يسكن هناك انسان ولا يتغرب فيها ابن",
+    "وعموره ومجاوراتها يقول الرب لا يسكن هناك انسان ولا يتغرب فيها ابن"
+   ],
+   "book": "JER"
+  },
+  {
+   "phrase": "FCAFAEAFABAEAAAFABEAABAD",
+   "len": 24,
+   "occ": 2,
+   "first_sources": [
+    "ومجاوراتهما يقول الرب لا يسكن هناك انسان ولا يتغرب فيها ابن ادم",
+    "ومجاوراتها يقول الرب لا يسكن هناك انسان ولا يتغرب فيها ابن ادم"
+   ],
+   "book": "JER"
+  },
+  {
+   "phrase": "AAAABAAAAB",
+   "len": 10,
+   "occ": 34,
+   "first_sources": [
+    "وكان الي كلام الرب قايلا يا ابن",
+    "وكان الي كلام الرب قايلا يا ابن",
+    "وكان الي كلام الرب قايلا يا ابن"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "EAAADABEAA",
+   "len": 10,
+   "occ": 27,
+   "first_sources": [
+    "هكذا قال السيد الرب ها اني",
+    "هكذا قال السيد الرب هذا الوحي",
+    "هكذا قال السيد الرب ها انا"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "AAADABEAAA",
+   "len": 10,
+   "occ": 25,
+   "first_sources": [
+    "هكذا قال السيد الرب ها اني انا",
+    "هكذا قال السيد الرب ها انا",
+    "هكذا قال السيد الرب في هذا ايضا"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "AAABAAAABADA",
+   "len": 12,
+   "occ": 17,
+   "first_sources": [
+    "الي كلام الرب قايلا يا ابن ادم اجعل",
+    "الي كلام الرب قايلا يا ابن ادم اخوتك",
+    "الي كلام الرب قايلا يا ابن ادم انت"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "FAAAABAAAABADA",
+   "len": 14,
+   "occ": 15,
+   "first_sources": [
+    "وكان الي كلام الرب قايلا يا ابن ادم اجعل",
+    "وكان الي كلام الرب قايلا يا ابن ادم اخوتك",
+    "وكان الي كلام الرب قايلا يا ابن ادم انت"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "ABFAAAABAAAABADA",
+   "len": 16,
+   "occ": 10,
+   "first_sources": [
+    "الرب تكلمت وكان الي كلام الرب قايلا يا ابن ادم اجعل",
+    "الرب وكان الي كلام الرب قايلا يا ابن ادم ما",
+    "الرب وكان الي كلام الرب قايلا يا ابن ادم ماذا"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "AAAABAAAABADAC",
+   "len": 14,
+   "occ": 9,
+   "first_sources": [
+    "وكان الي كلام الرب قايلا يا ابن ادم اجعل",
+    "وكان الي كلام الرب قايلا يا ابن ادم حاج",
+    "وكان الي كلام الرب قايلا يا ابن ادم اجعل"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "AAAABAAAABADAA",
+   "len": 14,
+   "occ": 5,
+   "first_sources": [
+    "وكان الي كلام الرب قايلا يا ابن ادم انت ساكن",
+    "وكان الي كلام الرب قايلا يا ابن ادم ماذا",
+    "وكان الي كلام الرب قايلا ياابن ادم كان امراتان"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "AABEAAADABEAAA",
+   "len": 14,
+   "occ": 4,
+   "first_sources": [
+    "السامعين للكذب لذلك هكذا قال السيد الرب ها انا",
+    "كلام الرب هكذا قال السيد الرب هانذا اضرم",
+    "امتلي اذ خربت لذلك هكذا قال السيد الرب هانذا عليك ياصور"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "ACABAAACABABAF",
+   "len": 14,
+   "occ": 4,
+   "first_sources": [
+    "دان من جانب المشرق الا جانب البحر لاشير قسم واحد",
+    "اشير من جانب الشرق الا جانب البحر لنفتالي قسم واحد",
+    "نفتالي من جانب الشرق الا جانب البحر لمنسا قسم واحد"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "AACABAAACABABA",
+   "len": 14,
+   "occ": 4,
+   "first_sources": [
+    "وعلا تخم اشير من جانب الشرق الا جانب البحر لنفتالي",
+    "وعلا تخم نفتالي من جانب الشرق الا جانب البحر لمنسا",
+    "وعلا تخم منسا من جانب الشرق الا جانب البحر لافرايم"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "FADABFAAAABAAAABADAA",
+   "len": 20,
+   "occ": 3,
+   "first_sources": [
+    "يقول السيد الرب وكان الي كلام الرب قايلا يا ابن ادم ماذا",
+    "يقول السيد الرب وكان الي كلام الرب قايلا ياابن ادم كان امراتان",
+    "يقول السيد الرب وكان الي كلام الرب قايلا يا ابن ادم ارفع مرثاه"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "AFAAABADEAAADA",
+   "len": 14,
+   "occ": 3,
+   "first_sources": [
+    "قايلا وانت يا ابن ادم فهكذا قال السيد الرب",
+    "الارض وانت يا ابن ادم فهكذا قال السيد الرب",
+    "المشرق وقال لي يا ابن ادم هكذا قال السيد الرب"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "FAAABADEAAADAB",
+   "len": 14,
+   "occ": 3,
+   "first_sources": [
+    "وانت يا ابن ادم فهكذا قال السيد الرب",
+    "وانت يا ابن ادم فهكذا قال السيد الرب",
+    "وقال لي يا ابن ادم هكذا قال السيد الرب"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "FAAAABFAAEAADE",
+   "len": 14,
+   "occ": 3,
+   "first_sources": [
+    "فيعلمون اني انا الرب وكان في السنه السادسه",
+    "فيعلمون اني انا الرب وكان في السنه الحاديه",
+    "فيعلمون اني انا الرب وكان في السنه الحاديه"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "AAABEAAADABACA",
+   "len": 14,
+   "occ": 3,
+   "first_sources": [
+    "اسمعي كلام الرب هكذا قال السيد الرب من اجل انه",
+    "انا الرب هكذا قال السيد الرب من اجل ان",
+    "انا الرب هكذا قال السيد الرب من اجل ان"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "FEEAAADABEAAAC",
+   "len": 14,
+   "occ": 3,
+   "first_sources": [
+    "وقل لهم هكذا قال السيد الرب في هذا ايضا جدف",
+    "متونهم لذلك هكذا قال السيد الرب هانذا اجلب",
+    "وقل له هكذا قال السيد الرب هانذا عليك يا جبل"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "AAABEAAADABEAA",
+   "len": 14,
+   "occ": 3,
+   "first_sources": [
+    "اسمع كلام الرب هكذا قال السيد الرب هانذا",
+    "الي امتلي اذ خربت لذلك هكذا قال السيد الرب هانذا",
+    "اسمعوا كلام الرب هكذا قال السيد الرب هانذا"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "EEAAADABEAAACB",
+   "len": 14,
+   "occ": 3,
+   "first_sources": [
+    "لانه هكذا قال السيد الرب هانذا اجلب",
+    "متونهم لذلك هكذا قال السيد الرب هانذا اجلب",
+    "له هكذا قال السيد الرب هانذا عليك يا جبل"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "ADEFBBEEEAAEFE",
+   "len": 14,
+   "occ": 3,
+   "first_sources": [
+    "عضايده ومقببه كهذه الاقيسه وفيه",
+    "وعضايده ومقببه كهذه الاقيسه وفيه",
+    "وعضايده ومقببه كهذه الاقيسه وفيه"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "DEFBBEEEAAEFEF",
+   "len": 14,
+   "occ": 3,
+   "first_sources": [
+    "عضايده ومقببه كهذه الاقيسه وفيه كوا",
+    "وعضايده ومقببه كهذه الاقيسه وفيه وفي",
+    "وعضايده ومقببه كهذه الاقيسه وفيه وفي"
+   ],
+   "book": "EZK"
+  },
+  {
+   "phrase": "AAFAAFAAFA",
+   "len": 10,
+   "occ": 3,
+   "first_sources": [
+    "القطعان كل طوايف الحيوان القوق ايضا",
+    "طوايف الحيوان القوق ايضا والقنفذ",
+    "الحيوان القوق ايضا والقنفذ ياويان"
+   ],
+   "book": "ZEP"
+  },
+  {
+   "phrase": "AFAAFAAFAA",
+   "len": 10,
+   "occ": 3,
+   "first_sources": [
+    "القطعان كل طوايف الحيوان القوق ايضا",
+    "الحيوان القوق ايضا والقنفذ ياويان",
+    "القوق ايضا والقنفذ ياويان الا"
+   ],
+   "book": "ZEP"
+  },
+  {
+   "phrase": "EFBEFADAAEAF",
+   "len": 12,
+   "occ": 4,
+   "first_sources": [
+    "ويهوشع بن يهوصادق الكاهن العظيم وكل",
+    "يهوشع بن يهوصادق الكاهن العظيم وروح",
+    "ويهوشع بن يهوصادق الكاهن العظيم وبقيه"
+   ],
+   "book": "HAG"
+  },
+  {
+   "phrase": "FEFBEFADAAEA",
+   "len": 12,
+   "occ": 3,
+   "first_sources": [
+    "ويهوشع بن يهوصادق الكاهن العظيم",
+    "وروح يهوشع بن يهوصادق الكاهن العظيم",
+    "ويهوشع بن يهوصادق الكاهن العظيم"
+   ],
+   "book": "HAG"
+  },
+  {
+   "phrase": "AFEFBEFADAAEAFBE",
+   "len": 16,
+   "occ": 2,
+   "first_sources": [
+    "شالتيييل ويهوشع بن يهوصادق الكاهن العظيم وكل بقيه",
+    "يهوذا ويهوشع بن يهوصادق الكاهن العظيم وبقيه"
+   ],
+   "book": "HAG"
+  },
+  {
+   "phrase": "AABEAFEAAEDEAAEAABDA",
+   "len": 20,
+   "occ": 2,
+   "first_sources": [
+    "وزنات اخر ربحتها فوقها فقال له سيده نعما ايها العبد الصالح",
+    "اخريان ربحتهما فوقهما قال له سيده نعما ايها العبد الصالح"
+   ],
+   "book": "MAT"
+  },
+  {
+   "phrase": "ABEAFEAAEDEAAEAABDAA",
+   "len": 20,
+   "occ": 2,
+   "first_sources": [
+    "اخر ربحتها فوقها فقال له سيده نعما ايها العبد الصالح",
+    "اخريان ربحتهما فوقهما قال له سيده نعما ايها العبد الصالح"
+   ],
+   "book": "MAT"
+  }
+ ],
+ "joint_pass": [],
+ "gate": {
+  "GEN": {
+   "exact": true,
+   "notes": 35206
+  },
+  "PSA": {
+   "exact": true,
+   "notes": 34357
+  },
+  "JHN": {
+   "exact": true,
+   "notes": 18258
+  }
+ },
+ "corpus_notes": 718212
+}
