@@ -1,0 +1,609 @@
+{
+  "title": "THE VOWEL CIRCLES — ladder of vowel systems 6–13 around the Cleopatra 5",
+  "commissioned": "2026-12-08 18:37 EST (founder's order); Layer Law 18:38 EST",
+  "heart": {
+    "mothers": [
+      "A",
+      "E",
+      "I",
+      "O",
+      "U"
+    ],
+    "name": "The Cleopatra 5",
+    "law": "The 5 never move; each circle seats its extensions around them."
+  },
+  "rungs": [
+    {
+      "n": 6,
+      "carrier": "Arabic",
+      "tier": "ATTESTED",
+      "verdict": "VERIFIED",
+      "verdict_note": "House record, Familia Coverage Deep Dive claim P4: Arabic 3 qualities / 6 with length — VERIFIED.",
+      "order_ground": "The traditional recitation order of the Arabic vowel system: quality by quality (a, i, u), the short (ḥarakah) before its long (madd) — the system's own order.",
+      "seats": [
+        {
+          "seat": 1,
+          "glyph": "a",
+          "class": "MOTHER",
+          "note": "short fatḥah seat; mother A in her short dress"
+        },
+        {
+          "seat": 2,
+          "glyph": "ā",
+          "class": "LENGTH",
+          "note": "the long of A — alif as mater"
+        },
+        {
+          "seat": 3,
+          "glyph": "i",
+          "class": "MOTHER",
+          "note": "short kasrah seat; mother I"
+        },
+        {
+          "seat": 4,
+          "glyph": "ī",
+          "class": "LENGTH",
+          "note": "the long of I — yā' as mater"
+        },
+        {
+          "seat": 5,
+          "glyph": "u",
+          "class": "MOTHER",
+          "note": "short ḍammah seat; mother U"
+        },
+        {
+          "seat": 6,
+          "glyph": "ū",
+          "class": "LENGTH",
+          "note": "the long of U — wāw as mater"
+        }
+      ],
+      "mothers_unseated": "E and O hold no seat in this ring; the two mothers stand at the heart in their own dress, unvoiced by the carrier — printed, not smoothed.",
+      "extensions_summary": "3 extensions, all LENGTH: ā ī ū — the carrier's one extension kind is duration; the ring doubles each seated mother in time.",
+      "weight": {
+        "status": "NOT-SEATED",
+        "text": "The abjad bank seats consonantal letters; the three short vowels are ḥarakāt, diacritics outside the letter bank, and the long-vowel letters carry their abjad values as consonants/matres — a vowel-only sum would weigh the mater in the wrong office. No honest vowel-only Arabic bank attests; the seat prints NOT-SEATED."
+      },
+      "census": "Familia 66-tongue distribution (VERIFIED, claims A1/A4): 6 of the 66 tongues hold 6 vowel qualities."
+    },
+    {
+      "n": 7,
+      "carrier": "Greek",
+      "tier": "ATTESTED",
+      "verdict": "VERIFIED",
+      "verdict_note": "The house's vowel canon of record (Familia claim P7: Greek 7 VERIFIED at the classical seat).",
+      "order_ground": "The Greek canon order of record: Α Ε Η Ι Ο Υ Ω.",
+      "seats": [
+        {
+          "seat": 1,
+          "glyph": "Α",
+          "class": "MOTHER",
+          "note": "1 — mother A"
+        },
+        {
+          "seat": 2,
+          "glyph": "Ε",
+          "class": "MOTHER",
+          "note": "5 — mother E, short"
+        },
+        {
+          "seat": 3,
+          "glyph": "Η",
+          "class": "EXTENSION",
+          "note": "8 — the lengthened seat of E raised to a letter (ē)"
+        },
+        {
+          "seat": 4,
+          "glyph": "Ι",
+          "class": "MOTHER",
+          "note": "10 — mother I"
+        },
+        {
+          "seat": 5,
+          "glyph": "Ο",
+          "class": "MOTHER",
+          "note": "70 — mother O, short"
+        },
+        {
+          "seat": 6,
+          "glyph": "Υ",
+          "class": "MOTHER",
+          "note": "400 — mother U in her Greek dress"
+        },
+        {
+          "seat": 7,
+          "glyph": "Ω",
+          "class": "EXTENSION",
+          "note": "800 — the lengthened seat of O raised to a letter (ō)"
+        }
+      ],
+      "mothers_unseated": "None — all five mothers hold seats in this ring.",
+      "extensions_summary": "2 extensions: Η and Ω — Greek's extension kind is the long counterpart of a short mother raised to its own letter seat.",
+      "weight": {
+        "status": "SEATED",
+        "text": "Greek isopsephy, ALREADY SEATED of record: 1+5+8+10+70+400+800 = 1,294 — which reduces 1294 → 16 → 7: the canon seals in its own count."
+      },
+      "census": "Familia distribution: 25 of the 66 tongues hold 7 — the ladder's most populated rung. Second witness of record: the Tiberian Hebrew seven (Familia claim P8, VERIFIED at the Tiberian seat) — printed as witness, never merged into the Greek ring."
+    },
+    {
+      "n": 8,
+      "carrier": "Turkish",
+      "tier": "ATTESTED",
+      "verdict": "VERIFIED",
+      "verdict_note": "Standard phonology of record: the Turkish eight are the textbook inventory (a e ı i o ö u ü). Coordinate printed: the Familia census counts 11 tongues at 8, but its per-tongue cells are NOT-SEATED (claim A9) — Turkish is named here from standard references, not from the census cells.",
+      "order_ground": "The Turkish alphabet order: a e ı i o ö u ü — itself a harmony grid (back/front × unrounded/rounded), the carrier's own arrangement (grid reading DESCRIBED).",
+      "seats": [
+        {
+          "seat": 1,
+          "glyph": "a",
+          "class": "MOTHER",
+          "note": "back unrounded low; mother A"
+        },
+        {
+          "seat": 2,
+          "glyph": "e",
+          "class": "MOTHER",
+          "note": "front unrounded low-mid; mother E"
+        },
+        {
+          "seat": 3,
+          "glyph": "ı",
+          "class": "EXTENSION",
+          "note": "back unrounded high — the dotless seat; no mother holds it"
+        },
+        {
+          "seat": 4,
+          "glyph": "i",
+          "class": "MOTHER",
+          "note": "front unrounded high; mother I"
+        },
+        {
+          "seat": 5,
+          "glyph": "o",
+          "class": "MOTHER",
+          "note": "back rounded low-mid; mother O"
+        },
+        {
+          "seat": 6,
+          "glyph": "ö",
+          "class": "EXTENSION",
+          "note": "front rounded low-mid — O's fronted twin"
+        },
+        {
+          "seat": 7,
+          "glyph": "u",
+          "class": "MOTHER",
+          "note": "back rounded high; mother U"
+        },
+        {
+          "seat": 8,
+          "glyph": "ü",
+          "class": "EXTENSION",
+          "note": "front rounded high — U's fronted twin"
+        }
+      ],
+      "mothers_unseated": "None — all five mothers hold seats in this ring.",
+      "extensions_summary": "3 extensions, all QUALITY: ı, ö, ü — the fronted and dotless seats the harmony grid opens beside the mothers.",
+      "weight": {
+        "status": "NOT-SEATED",
+        "text": "No attested Turkish letter-value bank exists in the record; the seat prints NOT-SEATED rather than borrow a foreign bank."
+      },
+      "census": "Familia distribution: 11 of the 66 tongues hold 8 qualities (cells NOT-SEATED, claim A9)."
+    },
+    {
+      "n": 9,
+      "carrier": "The Divine Nine (Greek dress, founder's ruling)",
+      "tier": "ATTESTED seven + two founder-seated HYBRID seats",
+      "verdict": "VERIFIED",
+      "verdict_note": "The founder's ruling of 2026-11-09 (THE DIVINE NINE VOWEL RULING): the Greek seven ATTESTED; ΕΙ and ΟΥ seated by his ruling as 'fluid hybrid vowels, both masculine and feminine at once.'",
+      "order_ground": "The ruling's own presentation: the seven in canon order, then the hybrids in the ruling's sequence — ΕΙ seat VIII, ΟΥ seat IX.",
+      "seats": [
+        {
+          "seat": 1,
+          "glyph": "Α",
+          "class": "MOTHER",
+          "note": "1"
+        },
+        {
+          "seat": 2,
+          "glyph": "Ε",
+          "class": "MOTHER",
+          "note": "5"
+        },
+        {
+          "seat": 3,
+          "glyph": "Η",
+          "class": "EXTENSION",
+          "note": "8 — carried from the Seven"
+        },
+        {
+          "seat": 4,
+          "glyph": "Ι",
+          "class": "MOTHER",
+          "note": "10"
+        },
+        {
+          "seat": 5,
+          "glyph": "Ο",
+          "class": "MOTHER",
+          "note": "70"
+        },
+        {
+          "seat": 6,
+          "glyph": "Υ",
+          "class": "MOTHER",
+          "note": "400"
+        },
+        {
+          "seat": 7,
+          "glyph": "Ω",
+          "class": "EXTENSION",
+          "note": "800 — carried from the Seven"
+        },
+        {
+          "seat": 8,
+          "glyph": "ΕΙ",
+          "class": "HYBRID",
+          "note": "15 — fluid hybrid, founder-seated"
+        },
+        {
+          "seat": 9,
+          "glyph": "ΟΥ",
+          "class": "HYBRID",
+          "note": "470 — fluid hybrid, founder-seated"
+        }
+      ],
+      "mothers_unseated": "None.",
+      "extensions_summary": "Beyond the Seven's two letter-extensions, this ring's own extension kind is the HYBRID: two letters, one vowel seat — ΕΙ and ΟΥ, the grammarians' improper diphthongs seated as vowels.",
+      "weight": {
+        "status": "SEATED",
+        "text": "Greek isopsephy, ALREADY SEATED of record: 1,294 + 15 + 470 = 1,779. The Δ3 against 1776 is classified OFFSET of record, closed by MIRROR (1779 → 1776 by the final 9 inverted to 6); the nine's own reduction lands on 6 (1779 → 24 → 6)."
+      },
+      "census": "Familia distribution: 6 of the 66 tongues hold 9 qualities (cells NOT-SEATED, claim A9) — the Divine Nine is this ladder's seat of record for the rung, not a census claim."
+    },
+    {
+      "n": 10,
+      "carrier": "Latin (Classical seat)",
+      "tier": "ATTESTED",
+      "verdict": "VERIFIED",
+      "verdict_note": "House record, Familia claim P3: Latin 5 qualities / 10 long-short — VERIFIED at the Classical seat. Second witness: Japanese 5 / 10 with length (claim P2, VERIFIED) — printed as witness, never merged.",
+      "order_ground": "The grammarians' order: quality by quality (a e i o u), short before long.",
+      "seats": [
+        {
+          "seat": 1,
+          "glyph": "a",
+          "class": "MOTHER",
+          "note": "short; mother A"
+        },
+        {
+          "seat": 2,
+          "glyph": "ā",
+          "class": "LENGTH",
+          "note": "the long of A"
+        },
+        {
+          "seat": 3,
+          "glyph": "e",
+          "class": "MOTHER",
+          "note": "short; mother E"
+        },
+        {
+          "seat": 4,
+          "glyph": "ē",
+          "class": "LENGTH",
+          "note": "the long of E"
+        },
+        {
+          "seat": 5,
+          "glyph": "i",
+          "class": "MOTHER",
+          "note": "short; mother I"
+        },
+        {
+          "seat": 6,
+          "glyph": "ī",
+          "class": "LENGTH",
+          "note": "the long of I"
+        },
+        {
+          "seat": 7,
+          "glyph": "o",
+          "class": "MOTHER",
+          "note": "short; mother O"
+        },
+        {
+          "seat": 8,
+          "glyph": "ō",
+          "class": "LENGTH",
+          "note": "the long of O"
+        },
+        {
+          "seat": 9,
+          "glyph": "u",
+          "class": "MOTHER",
+          "note": "short; mother U in her Latin dress (V in the stone)"
+        },
+        {
+          "seat": 10,
+          "glyph": "ū",
+          "class": "LENGTH",
+          "note": "the long of U"
+        }
+      ],
+      "mothers_unseated": "None — all five mothers hold seats, each doubled.",
+      "extensions_summary": "5 extensions, all LENGTH: the whole ring is the Five doubled in time — the purest circling on the ladder, no new quality admitted.",
+      "weight": {
+        "status": "NOT-SEATED",
+        "text": "As a ten-seat bank: length is no letter in either Latin bank (ordinal or Agrippa), so the ten cannot be weighed as ten. Cross-reference only, from The Divine Nine Abroad I: the pure five weigh 52 ordinal / 265 Agrippa — printed as that essay's seat, not as this circle's weight."
+      },
+      "census": "Familia distribution: 3 of the 66 tongues hold 10 — the top of the spoken distribution of record."
+    },
+    {
+      "n": 11,
+      "carrier": "French",
+      "tier": "ATTESTED",
+      "verdict": "VERIFIED",
+      "verdict_note": "House record, Familia claim P9: French 11 oral qualities, nasals kept separate — VERIFIED; published analyses range 10–12 oral, and 11 stands inside them.",
+      "order_ground": "The standard descriptive chart order of the French oral inventory (high to low), under the plate's own convention: oral seats only, the nasal set held in the penumbra, not in the ring.",
+      "seats": [
+        {
+          "seat": 1,
+          "glyph": "i",
+          "class": "MOTHER",
+          "note": "high front unrounded; mother I"
+        },
+        {
+          "seat": 2,
+          "glyph": "y",
+          "class": "EXTENSION",
+          "note": "high front rounded — I's rounded twin; no mother holds it"
+        },
+        {
+          "seat": 3,
+          "glyph": "u",
+          "class": "MOTHER",
+          "note": "high back rounded; mother U"
+        },
+        {
+          "seat": 4,
+          "glyph": "e",
+          "class": "MOTHER",
+          "note": "close-mid front; mother E in her close dress"
+        },
+        {
+          "seat": 5,
+          "glyph": "ø",
+          "class": "EXTENSION",
+          "note": "close-mid front rounded — E's rounded twin"
+        },
+        {
+          "seat": 6,
+          "glyph": "o",
+          "class": "MOTHER",
+          "note": "close-mid back; mother O in her close dress"
+        },
+        {
+          "seat": 7,
+          "glyph": "ɛ",
+          "class": "EXTENSION",
+          "note": "open-mid front — E's opened seat"
+        },
+        {
+          "seat": 8,
+          "glyph": "œ",
+          "class": "EXTENSION",
+          "note": "open-mid front rounded — the opened twin of ø"
+        },
+        {
+          "seat": 9,
+          "glyph": "ɔ",
+          "class": "EXTENSION",
+          "note": "open-mid back — O's opened seat"
+        },
+        {
+          "seat": 10,
+          "glyph": "a",
+          "class": "MOTHER",
+          "note": "open; mother A"
+        },
+        {
+          "seat": 11,
+          "glyph": "ə",
+          "class": "CENTRAL",
+          "note": "the reduction seat (schwa) — the ring's centre-echo"
+        }
+      ],
+      "mothers_unseated": "None — all five mothers hold seats (mother-mapping by nearest quality, DESCRIBED, as throughout the phonemic rings).",
+      "extensions_summary": "6 extensions: the front-rounded series (y ø œ), the opened pair (ɛ ɔ), and the central reduction seat (ə) — QUALITY extensions, French's own kind. The nasals (ɛ̃, ɑ̃, ɔ̃; œ̃ merged in most modern speech) stand in the penumbra by the plate's convention — named, not seated.",
+      "weight": {
+        "status": "NOT-SEATED",
+        "text": "No French letter-value bank of record weighs a phonemic ring; the Latin banks weigh letters, not this inventory. The seat prints NOT-SEATED."
+      },
+      "census": "Beyond the Familia spoken distribution, which tops at 10 — rungs 11–13 stand outside the 66's census and are carried by named single tongues."
+    },
+    {
+      "n": 12,
+      "carrier": "English (Received Pronunciation)",
+      "tier": "PARTED",
+      "verdict": "PARTED",
+      "verdict_note": "The RP twelve monophthongs are the standard textbook count — but English counts part by dialect and by the diphthong and schwa questions (12 monophthongs; up to 20+ vowel sounds whole). The house's Familia record likewise holds a vowel count to be a dialect property and seated no single English count. Membership below is printed by the RP standard; the parting stands beside it, unsmoothed.",
+      "order_ground": "The conventional RP monophthong chart order (long–short pairs, then the central seats).",
+      "seats": [
+        {
+          "seat": 1,
+          "glyph": "iː",
+          "class": "MOTHER",
+          "note": "long close front; mother I in her long dress"
+        },
+        {
+          "seat": 2,
+          "glyph": "ɪ",
+          "class": "EXTENSION",
+          "note": "the short counterpart — a LENGTH split that lands on a new quality"
+        },
+        {
+          "seat": 3,
+          "glyph": "e",
+          "class": "MOTHER",
+          "note": "mother E"
+        },
+        {
+          "seat": 4,
+          "glyph": "æ",
+          "class": "EXTENSION",
+          "note": "the opened front seat below E; no mother holds it"
+        },
+        {
+          "seat": 5,
+          "glyph": "ɑː",
+          "class": "EXTENSION",
+          "note": "the long open back seat — A's lengthened back twin (described)"
+        },
+        {
+          "seat": 6,
+          "glyph": "ɒ",
+          "class": "MOTHER",
+          "note": "short open back rounded; mother O in her short dress (described)"
+        },
+        {
+          "seat": 7,
+          "glyph": "ɔː",
+          "class": "EXTENSION",
+          "note": "the long of the O family — LENGTH"
+        },
+        {
+          "seat": 8,
+          "glyph": "ʊ",
+          "class": "EXTENSION",
+          "note": "the short counterpart of U — a LENGTH split"
+        },
+        {
+          "seat": 9,
+          "glyph": "uː",
+          "class": "MOTHER",
+          "note": "long close back; mother U in her long dress"
+        },
+        {
+          "seat": 10,
+          "glyph": "ʌ",
+          "class": "CENTRAL",
+          "note": "the open-mid central seat; no mother holds it"
+        },
+        {
+          "seat": 11,
+          "glyph": "ɜː",
+          "class": "CENTRAL",
+          "note": "the long central seat"
+        },
+        {
+          "seat": 12,
+          "glyph": "ə",
+          "class": "CENTRAL",
+          "note": "the reduction seat — the ring's centre-echo, as at 11"
+        }
+      ],
+      "mothers_unseated": "None by the described mapping — but the mapping itself is part of the parting: at this rung the mothers are seated by nearest quality (DESCRIBED), and two of them (A, O) reach their seats only through split families.",
+      "extensions_summary": "7 extensions: two LENGTH splits that became qualities (ɪ, ʊ), one true length (ɔː), the opened æ and backed ɑː, and the three central seats (ʌ, ɜː, ə) — the most mixed extension kind on the ladder, which is the rung's PARTED nature showing in its seats.",
+      "weight": {
+        "status": "NOT-SEATED",
+        "text": "No English letter-value bank weighs a phonemic ring (the house's English banks weigh spellings, not sounds). The seat prints NOT-SEATED."
+      },
+      "census": "Beyond the Familia spoken distribution (tops at 10)."
+    },
+    {
+      "n": 13,
+      "carrier": "Sanskrit",
+      "tier": "ATTESTED",
+      "verdict": "VERIFIED",
+      "verdict_note": "The varṇamālā vowel count, counted exactly: a ā i ī u ū ṛ ṝ ḷ e ai o au = 13. The ḹ seat is printed at its coordinate below — counting it would make 14, off the ladder's top; the count as it falls is 13.",
+      "order_ground": "The varṇamālā order of the grammarians (the Pāṇinian tradition): simples, then the vocalic liquids, then the guṇa/vṛddhi diphthong seats.",
+      "seats": [
+        {
+          "seat": 1,
+          "glyph": "a",
+          "class": "MOTHER",
+          "note": "short; mother A — inherently the tongue's first sound"
+        },
+        {
+          "seat": 2,
+          "glyph": "ā",
+          "class": "LENGTH",
+          "note": "the long of A"
+        },
+        {
+          "seat": 3,
+          "glyph": "i",
+          "class": "MOTHER",
+          "note": "short; mother I"
+        },
+        {
+          "seat": 4,
+          "glyph": "ī",
+          "class": "LENGTH",
+          "note": "the long of I"
+        },
+        {
+          "seat": 5,
+          "glyph": "u",
+          "class": "MOTHER",
+          "note": "short; mother U"
+        },
+        {
+          "seat": 6,
+          "glyph": "ū",
+          "class": "LENGTH",
+          "note": "the long of U"
+        },
+        {
+          "seat": 7,
+          "glyph": "ṛ",
+          "class": "LIQUID",
+          "note": "vocalic r — the liquid family seated as vowels"
+        },
+        {
+          "seat": 8,
+          "glyph": "ṝ",
+          "class": "LIQUID",
+          "note": "the long of ṛ"
+        },
+        {
+          "seat": 9,
+          "glyph": "ḷ",
+          "class": "LIQUID",
+          "note": "vocalic l — the liquid family's second seat"
+        },
+        {
+          "seat": 10,
+          "glyph": "e",
+          "class": "MOTHER",
+          "note": "mother E — inherently long in this tongue (guṇa seat)"
+        },
+        {
+          "seat": 11,
+          "glyph": "ai",
+          "class": "HYBRID",
+          "note": "the vṛddhi of I — a+i by the grammarians' own derivation"
+        },
+        {
+          "seat": 12,
+          "glyph": "o",
+          "class": "MOTHER",
+          "note": "mother O — inherently long (guṇa seat)"
+        },
+        {
+          "seat": 13,
+          "glyph": "au",
+          "class": "HYBRID",
+          "note": "the vṛddhi of U — a+u by the same derivation"
+        }
+      ],
+      "mothers_unseated": "None — all five mothers hold seats; E and O stand inherently long, which the ring prints rather than corrects.",
+      "extensions_summary": "8 extensions in three kinds: LENGTH (ā ī ū), the VOCALIC LIQUIDS (ṛ ṝ ḷ — consonant-family sounds seated as vowels, this tongue's signature extension), and the composed diphthongs (ai au — HYBRID by derivation). THE GHOST SEAT: ḹ, the theoretical long of ḷ, required by the paradigm's symmetry and essentially unattested in the literature — printed as a ghost outside the ring, never seated, never silently dropped.",
+      "weight": {
+        "status": "NOT-SEATED",
+        "text": "Kaṭapayādi is a consonant-led bank (its digits ride on consonant seats); no vowel-only Sanskrit value bank attests. The seat prints NOT-SEATED."
+      },
+      "census": "Beyond the Familia spoken distribution (tops at 10). Cross-reference, printed so the two 13s never blur: the house's CLEOPATRA 13 (8 cardinals + 5 hybrids, Familia claims A5/S4) is a CONSTRUCTED thirteen of another kind — this rung's 13 is a tongue's attested inventory."
+    }
+  ]
+}
