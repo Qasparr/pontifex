@@ -1,0 +1,124 @@
+DEEP DIVE BATTERY — THE ABC COLLISION FINDING (QURAN)
+================================================================
+
+== ENGINE SELF-TEST (inherited law) ==
+راعوث = 777 [precedent 777] — PASS
+corpus: Tanzil Uthmani v1.1, sha256 verified by B's loader; 114 surahs, 6236 ayahs
+
+== THE THREE LETTER ECONOMIES (share of notes) ==
+note   corpus-empirical   reference-Arabic
+  A        0.2698            0.2484
+  B        0.0710            0.1008
+  C        0.1014            0.1153
+  D        0.0707            0.0673
+  E        0.1926            0.2176
+  F        0.1976            0.1684
+  G        0.0969            0.0821
+collision index q = sum f^2: corpus 0.1786, reference 0.1722 (uniform 1/7 = 0.1429)
+
+================================================================
+SPECIMEN 1 — SURAH 91 (الشمس), GAAEAFAEAF
+================================================================
+occurrences found in the published stream: 2 (B printed 2)
+  offset 54: ayah 91:4 — يَغْشَىٰهَا وَٱلسَّمَآءِ
+    decomposition: يَغْشَىٰهَا -> CGGAAEA | وَٱلسَّمَآءِ -> FAEAFA
+  offset 69: ayah 91:5 — بَنَىٰهَا وَٱلْأَرْضِ
+    decomposition: بَنَىٰهَا -> BGAAEA | وَٱلْأَرْضِ -> FAEAFE
+
+-- Surah 91 baseline: string GAAEAFAEAF (L=10), unit of 264 notes, W=255 windows, observed occurrences 2
+   [corpus-empirical] p(specific string) = 2.007e-07; lambda = W*p = 5.117e-05; P(>= 2) = 1.309e-09
+   [reference-Arabic] p(specific string) = 1.044e-07; lambda = W*p = 2.661e-05; P(>= 2) = 3.541e-10
+   [unit-local] p(specific string) = 3.998e-07; lambda = W*p = 1.019e-04; P(>= 2) = 5.195e-09
+   [corpus-empirical] expected colliding window pairs at L=10 anywhere in unit: C(W,2)*q^L = 0.001
+   [unit-local] expected colliding window pairs at L=10 anywhere in unit: C(W,2)*q^L = 0.007
+
+-- THE RHYME COURT: Surah 91's fāṣila, ayah by ayah --
+  91:1: final word وَضُحَىٰهَا -> FEAAAEA   | first word وَٱلشَّمْسِ -> FAEGFA
+  91:2: final word تَلَىٰهَا -> AEAAEA   | first word وَٱلْقَمَرِ -> FAEEFF
+  91:3: final word جَلَّىٰهَا -> CEAAEA   | first word وَٱلنَّهَارِ -> FAEGEAF
+  91:4: final word يَغْشَىٰهَا -> CGGAAEA   | first word وَٱلَّيْلِ -> FAECE
+  91:5: final word بَنَىٰهَا -> BGAAEA   | first word وَٱلسَّمَآءِ -> FAEAFA
+  91:6: final word طَحَىٰهَا -> BAAAEA   | first word وَٱلْأَرْضِ -> FAEAFE
+  91:7: final word سَوَّىٰهَا -> AFAAEA   | first word وَنَفْسٍ -> FGCA
+  91:8: final word وَتَقْوَىٰهَا -> FAEFAAEA   | first word فَأَلْهَمَهَا -> CAEEFEA
+  91:9: final word زَكَّىٰهَا -> GDAAEA   | first word قَدْ -> ED
+  91:10: final word دَسَّىٰهَا -> DAAAEA   | first word وَقَدْ -> FED
+  91:11: final word بِطَغْوَىٰهَآ -> BBGFAAEA   | first word كَذَّبَتْ -> DDBA
+  91:12: final word أَشْقَىٰهَا -> AGEAAEA   | first word إِذِ -> AD
+  91:13: final word وَسُقْيَٰهَا -> FAECAEA   | first word فَقَالَ -> CEAE
+  91:14: final word فَسَوَّىٰهَا -> CAFAAEA   | first word فَكَذَّبُوهُ -> CDDBFE
+  91:15: final word عُقْبَٰهَا -> BEBAEA   | first word وَلَا -> FEA
+  ayahs whose final word ends in ـها (the -hā fāṣila): 15 of 15
+
+-- the 14 ayah-boundary spans (final word + next first word) --
+  1->2: FEAAAEAFAEEFF
+  2->3: AEAAEAFAEGEAF
+  3->4: CEAAEAFAECE
+  4->5: CGGAAEAFAEAFA  <== contains GAAEAFAEAF
+  5->6: BGAAEAFAEAFE  <== contains GAAEAFAEAF
+  6->7: BAAAEAFGCA
+  7->8: AFAAEACAEEFEA
+  8->9: FAEFAAEAED
+  9->10: GDAAEAFED
+  10->11: DAAAEADDBA
+  11->12: BBGFAAEAAD
+  12->13: AGEAAEACEAE
+  13->14: FAECAEACDDBFE
+  14->15: CAFAAEAFEA
+
+-- note-by-note anatomy of the collision --
+  Both occurrences ride the same frame: positions 2-8 of the string are the tail of a verb ending in ـىٰهَا (the -āhā rhyme tail: A A E A) followed by وَٱلْ (wa-l-, the conjunction + definite article: F A E) — identical in both spans BY CONSTRUCTION, because both ayahs end in the rhyme and both next ayahs open with wa-l-. The three positions where the underlying LETTERS differ — ش vs ن at position 1, س vs ا at position 9, م vs ر at position 10 — fall on the SAME seats under the abjad-cyclic law (ش and ن both -> G; س and ا both -> A; م and ر both -> F). Of the string's 10 notes, the rhyme frame + article fix 7 outright; the remaining 3 are seat-coincidences of the mapping's four-letters-per-seat economy.
+
+-- rhyme-preserving permutation control (10,000 shuffles, seed 777) --
+  ayah-final rhyme words held seated; ayah-initial words shuffled across boundaries.
+  trials producing a repeated boundary-spanning 10-gram: 1445 / 10000 = 0.144
+  reading: with the -hā rhyme held and all else broken, a boundary collision of this length arises in 14.4% of shuffles — the rhyme frame is the collision's manufacturer, at a weighed rate.
+
+================================================================
+SPECIMEN 2 — SURAH 18 (الكهف), EACFAEAE
+================================================================
+occurrences found in the published stream: 5 (B printed 5)
+  offset 1879: ayah 18:28 — ٱلْحَيَوٰةِ ٱلدُّنْيَا   [FORMULA verbatim]
+  offset 2906: ayah 18:45 — ٱلْحَيَوٰةِ ٱلدُّنْيَا   [FORMULA verbatim]
+  offset 3012: ayah 18:46 — ٱلْحَيَوٰةِ ٱلدُّنْيَا   [FORMULA verbatim]
+  offset 4905: ayah 18:77 — عَلَيْهِ أَجْرًا قَالَ   [UNRELATED TEXT]
+  offset 6211: ayah 18:104 — ٱلْحَيَوٰةِ ٱلدُّنْيَا   [FORMULA verbatim]
+  formula occurrences (ٱلْحَيَوٰةِ ٱلدُّنْيَا verbatim): 4; unrelated: 1
+
+-- Surah 18 baseline (the string, all 5): string EACFAEAE (L=8), unit of 6592 notes, W=6585 windows, observed occurrences 5
+   [corpus-empirical] p(specific string) = 2.812e-06; lambda = W*p = 1.852e-02; P(>= 5) = 1.787e-11
+   [reference-Arabic] p(specific string) = 3.069e-06; lambda = W*p = 2.021e-02; P(>= 5) = 2.762e-11
+   [unit-local] p(specific string) = 2.468e-06; lambda = W*p = 1.625e-02; P(>= 5) = 9.324e-12
+   [corpus-empirical] expected colliding window pairs at L=8 anywhere in unit: C(W,2)*q^L = 22.484
+   [unit-local] expected colliding window pairs at L=8 anywhere in unit: C(W,2)*q^L = 21.384
+
+-- the collision proper: the ONE unrelated occurrence --
+  Four of the five occurrences are the same two words repeated verbatim — prose by the sheets' own rule, not a collision at all. The collision is the fifth span (18:77, عَلَيْهِ أَجْرًا قَالَ) landing on the formula's string. Its baseline is therefore the expected count of the string OUTSIDE the formula's own seats:
+   [corpus-empirical] lambda over the whole surah = 0.0185; P(>= 1 stray occurrence) = 0.0183
+   [unit-local] lambda over the whole surah = 0.0163; P(>= 1 stray occurrence) = 0.0161
+
+-- corpus-wide context for both specimens --
+  The audit scanned 114 surahs; the honest 'somewhere in the corpus' baseline sums the colliding-pair expectation over every surah's windows, under the corpus economy:
+   L=8: expected colliding window pairs, Quran entire = 1442.5
+   L=10: expected colliding window pairs, Quran entire = 46.0
+
+================================================================
+THE BOUNDARY — SURAH 55 (الرحمن): the candidate that fell at sieve (iv)
+================================================================
+maximal repeats >= 8 in Surah 55: 52 (B printed 52)
+candidate surviving (i)-(iii): AAAAGCBAAAEAFBDFAADDBAG (L=23, occurrences=3)
+  first source: 55:60 — ٱلْإِحْسَٰنُ فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+  sieve (iv) shared-vocabulary coverages per sampled occurrence: [0.783, 0.957, 0.957]
+  all >= 0.50 -> WORD-CARRIED, falls at sieve (iv): True
+    occurrence: 55:60 — ٱلْإِحْسَٰنُ فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    occurrence: 55:70 — خَيْرَٰتٌ حِسَانٌ فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+    occurrence: 55:76 — وَعَبْقَرِىٍّ حِسَانٍ فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ
+
+== TEST COORDINATES RE-DERIVED (B §III.4/III.5) ==
+Surah 55: notes=1614 TVD=0.1114 chi2=111.1 p=0.0000 T3=NOT ARABIC FREQUENCY; T1=KEY HOLDS conc=64.4% mode=A agree=70.5%
+Surah 91: notes=264 TVD=0.1118 chi2=19.34 p=0.0036 T3=ARABIC FREQUENCY; T1=KEY HOLDS conc=91.4% mode=A agree=80.0%
+
+== SUMMARY OF THE REPRODUCTION ==
+Specimen 1 (91, GAAEAFAEAF): 2 occurrences reproduced at the printed coordinates.
+Specimen 2 (18, EACFAEAE): 5 occurrences reproduced (4 formula verbatim + 1 unrelated, at 18:77).
+Both specimens REPRODUCE. Neither promotes: the finding stands COLLISION, now weighed.
