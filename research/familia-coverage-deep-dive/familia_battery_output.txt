@@ -1,0 +1,41 @@
+[PASS] A1 distribution sums to 66: 15+6+25+11+6+3 = 66
+[PASS] A2 C(12,2) = 66: C(12,2) = 66
+[PASS] A3 C(12,3) = 220: C(12,3) = 220
+[PASS] A4 Plate IX spoken line == Plate VII rows: IX {5: 15, 6: 6, 7: 25, 8: 11, 9: 6, 10: 3} vs VII {5: 15, 6: 6, 7: 25, 8: 11, 9: 6, 10: 3}
+[PASS] A5 CLEOPATRA 13 = 8 cardinals + 5 hybrids: 8+5 = 13
+[PASS] A6 Braille powers: 2^6 = 64, 2^8 = 256: 6-dot cell holds 64 patterns; 8-dot cell holds 256
+[PASS] A7 Update's '64 + 256' as an additive glyph count: 64+256 = 320 > the 256 codepoints of U+2800-U+28FF; the 64 six-dot patterns are the first 64 OF the 256, not beside them
+[PASS] A8a Plate IX code list count: Plate IX names 11 items under a 'CODE - 12' heading (C++ absent)
+[PASS] A8b Update + Plate III code list count: Update names 12, Plate III footer names 12 (with C++ and ARM64 Assembly spelled out)
+[PASS] U-range Latin (Basic+Ext-A/B as printed): printed U+0000-U+024F == block U+0000-U+024F
+[PASS] U-range Greek and Coptic: printed U+0370-U+03FF == block U+0370-U+03FF
+[PASS] U-range Cyrillic: printed U+0400-U+04FF == block U+0400-U+04FF
+[PASS] U-range Hebrew: printed U+0590-U+05FF == block U+0590-U+05FF
+[PASS] U-range Arabic: printed U+0600-U+06FF == block U+0600-U+06FF
+[PASS] U-range Hiragana: printed U+3040-U+309F == block U+3040-U+309F
+[PASS] U-range Katakana: printed U+30A0-U+30FF == block U+30A0-U+30FF
+[PASS] U-range CJK Unified Ideographs: printed U+4E00-U+9FFF == block U+4E00-U+9FFF
+[PASS] U-range Hangul Syllables: printed U+AC00-U+D7AF == block U+AC00-U+D7AF
+[PASS] U-range Braille Patterns: printed U+2800-U+28FF == block U+2800-U+28FF
+[PASS] U-SignWriting printed end U+1DAAF covers the assigned repertoire: assigned in printed span: 672; assigned at/above U+1DAB0: 0 (block runs to U+1DAFF, tail unassigned)
+[PASS] U-HamNoSys has no Unicode block: HamNoSys is not encoded in Unicode at all (no block exists); the range printed for it, U+1D800-U+1DAAF, is Sutton SignWriting's neighbourhood
+
+Census over 33 built faces:
+  best coverage Latin 0000-024F: 89.4% in LexStellarrvm-Signs.ttf
+  best coverage Greek 0370-03FF: 93.8% in LexStellarrvm-Sans.ttf
+  best coverage Cyrillic 0400-04FF: 100.0% in LexStellarrvm-Sans.ttf
+  best coverage Hebrew 0590-05FF: 77.7% in LexStellarrvm-Hebrew.ttf
+  best coverage Arabic 0600-06FF: 98.8% in LexStellarrvm-Arabic.ttf
+  best coverage Hiragana 3040-309F: 96.9% in LexStellarrvm-Japanese.ttf
+  best coverage Katakana 30A0-30FF: 100.0% in LexStellarrvm-Japanese.ttf
+  best coverage CJK 4E00-9FFF: 99.9% in LexStellarrvm-Japanese.ttf
+  best coverage Hangul AC00-D7AF: 99.9% in LexStellarrvm-Korean.ttf
+  best coverage Braille 2800-28FF: 100.0% in LexStellarrvm-ABC.ttf
+  best coverage SignWriting 1D800-1DAFF: 0.0% in none
+[PASS] Census: spoken blocks substantially held: Latin 0000-024F 89% (LexStellarrvm-Signs.ttf); Greek 0370-03FF 94% (LexStellarrvm-Sans.ttf); Cyrillic 0400-04FF 100% (LexStellarrvm-Sans.ttf); Hebrew 0590-05FF 78% (LexStellarrvm-Hebrew.ttf); Arabic 0600-06FF 99% (LexStellarrvm-Arabic.ttf); Hiragana 3040-309F 97% (LexStellarrvm-Japanese.ttf); Katakana 30A0-30FF 100% (LexStellarrvm-Japanese.ttf); Hangul AC00-D7AF 100% (LexStellarrvm-Korean.ttf)
+[PASS] Census: CJK ideographs held (partial block is the font reality): 99.9% in LexStellarrvm-Japanese.ttf (no production font holds all 20,992 ideographs; the Joyo+common seat is the Update's own stated standard)
+[PASS] Census: Braille block in a built face: 100.0% in LexStellarrvm-ABC.ttf
+[PASS] Census: SignWriting block in NO built face: best coverage 0.0% (none)
+[PASS] Abjad cross-check RUTH ra'uth = 777: r(200)+a(1)+'(70)+w(6)+th(500) = 777
+
+BATTERY: 26/26 checks PASS
