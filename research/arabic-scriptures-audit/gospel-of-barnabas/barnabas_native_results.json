@@ -1,0 +1,293 @@
+{
+ "source": "barnabas",
+ "tongue": "latin",
+ "scope": "Ragg 1907 English translation, body-bearing chapters only, headings excluded — the corpus as seated by the Barnabas audit (the Italian manuscript-tradition text itself stands NOT REACHED at its coordinate, as in that audit; the native arms here are the Latin arms over the seated layer, and the coordinate prints)",
+ "arms": {
+  "arm1": {
+   "units": [
+    {
+     "unit": "Gospel of Barnabas (Ragg 1907)",
+     "notes": 301923,
+     "distribution": {
+      "notes": 301923,
+      "counts": {
+       "A": 75679,
+       "B": 34672,
+       "C": 6603,
+       "D": 37509,
+       "E": 71198,
+       "F": 42617,
+       "G": 33645
+      },
+      "pct": {
+       "A": 25.1,
+       "B": 11.5,
+       "C": 2.2,
+       "D": 12.4,
+       "E": 23.6,
+       "F": 14.1,
+       "G": 11.1
+      },
+      "chi2": 2203.79,
+      "chi2_p": 0.0,
+      "tvd": 0.0319,
+      "test3": "ENGLISH FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "E",
+      "modal_share_pct": 25.1,
+      "segments": 159,
+      "segment_agreement_pct": 71.1,
+      "tonal_concentration_pct": 87.5,
+      "stability_criteria_met": true,
+      "tvd": 0.0319
+     },
+     "key_verdict": "NO KEY",
+     "phrases_verdict": "MUSICAL PHRASE",
+     "phrases": {
+      "distinct_maximal_repeats": 20002,
+      "sieve_i_identical_core": 9243,
+      "sieve_ii_formula_coverage": 1038,
+      "testable_after_i_ii": 7293,
+      "sieve_iii_control_survivors": 51,
+      "sieve_iv_word_carried": 48,
+      "survivors": [
+       {
+        "phrase": "AEDEGBAGFAEDBE",
+        "length": 14,
+        "occurrences": 8,
+        "first_source": "Chapter 19 — THEREUPON THE DISCIPLES"
+       },
+       {
+        "phrase": "EDBECBBEEEACCADDBGG",
+        "length": 19,
+        "occurrences": 3,
+        "first_source": "Chapter 61 — HIS DISCIPLES ACCORDING"
+       },
+       {
+        "phrase": "FAEBAADBEEEE",
+        "length": 12,
+        "occurrences": 31,
+        "first_source": "Chapter 145 — THE PHARISEES"
+       }
+      ]
+     },
+     "built": false
+    }
+   ],
+   "built_units": [],
+   "key_units": [],
+   "notfreq_units": [],
+   "musical_units": [
+    "Gospel of Barnabas (Ragg 1907)"
+   ],
+   "survivors": [
+    {
+     "unit": "Gospel of Barnabas (Ragg 1907)",
+     "phrase": "AEDEGBAGFAEDBE",
+     "length": 14,
+     "occurrences": 8,
+     "first_source": "Chapter 19 — THEREUPON THE DISCIPLES"
+    },
+    {
+     "unit": "Gospel of Barnabas (Ragg 1907)",
+     "phrase": "EDBECBBEEEACCADDBGG",
+     "length": 19,
+     "occurrences": 3,
+     "first_source": "Chapter 61 — HIS DISCIPLES ACCORDING"
+    },
+    {
+     "unit": "Gospel of Barnabas (Ragg 1907)",
+     "phrase": "FAEBAADBEEEE",
+     "length": 12,
+     "occurrences": 31,
+     "first_source": "Chapter 145 — THE PHARISEES"
+    }
+   ],
+   "pooled": {
+    "notes": 301923,
+    "distribution": {
+     "notes": 301923,
+     "counts": {
+      "A": 75679,
+      "B": 34672,
+      "C": 6603,
+      "D": 37509,
+      "E": 71198,
+      "F": 42617,
+      "G": 33645
+     },
+     "pct": {
+      "A": 25.1,
+      "B": 11.5,
+      "C": 2.2,
+      "D": 12.4,
+      "E": 23.6,
+      "F": 14.1,
+      "G": 11.1
+     },
+     "chi2": 2203.79,
+     "chi2_p": 0.0,
+     "tvd": 0.0319,
+     "test3": "ENGLISH FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "E",
+     "modal_share_pct": 25.1,
+     "segments": 159,
+     "segment_agreement_pct": 71.1,
+     "tonal_concentration_pct": 87.5,
+     "stability_criteria_met": true,
+     "tvd": 0.0319
+    },
+    "key_verdict": "NO KEY"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (native arm1)"
+  },
+  "arm2": {
+   "units": [
+    {
+     "unit": "Gospel of Barnabas (Ragg 1907)",
+     "notes": 301923,
+     "distribution": {
+      "notes": 301923,
+      "counts": {
+       "A": 75679,
+       "B": 34672,
+       "C": 6603,
+       "D": 37509,
+       "E": 71198,
+       "F": 42617,
+       "G": 33645
+      },
+      "pct": {
+       "A": 25.1,
+       "B": 11.5,
+       "C": 2.2,
+       "D": 12.4,
+       "E": 23.6,
+       "F": 14.1,
+       "G": 11.1
+      },
+      "chi2": 2203.79,
+      "chi2_p": 0.0,
+      "tvd": 0.0319,
+      "test3": "ENGLISH FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "E",
+      "modal_share_pct": 25.1,
+      "segments": 159,
+      "segment_agreement_pct": 71.1,
+      "tonal_concentration_pct": 87.5,
+      "stability_criteria_met": true,
+      "tvd": 0.0319
+     },
+     "key_verdict": "NO KEY",
+     "phrases_verdict": "MUSICAL PHRASE",
+     "phrases": {
+      "distinct_maximal_repeats": 20002,
+      "sieve_i_identical_core": 9243,
+      "sieve_ii_formula_coverage": 1038,
+      "testable_after_i_ii": 7293,
+      "sieve_iii_control_survivors": 51,
+      "sieve_iv_word_carried": 48,
+      "survivors": [
+       {
+        "phrase": "AEDEGBAGFAEDBE",
+        "length": 14,
+        "occurrences": 8,
+        "first_source": "Chapter 19 — THEREUPON THE DISCIPLES"
+       },
+       {
+        "phrase": "EDBECBBEEEACCADDBGG",
+        "length": 19,
+        "occurrences": 3,
+        "first_source": "Chapter 61 — HIS DISCIPLES ACCORDING"
+       },
+       {
+        "phrase": "FAEBAADBEEEE",
+        "length": 12,
+        "occurrences": 31,
+        "first_source": "Chapter 145 — THE PHARISEES"
+       }
+      ]
+     },
+     "built": false
+    }
+   ],
+   "built_units": [],
+   "key_units": [],
+   "notfreq_units": [],
+   "musical_units": [
+    "Gospel of Barnabas (Ragg 1907)"
+   ],
+   "survivors": [
+    {
+     "unit": "Gospel of Barnabas (Ragg 1907)",
+     "phrase": "AEDEGBAGFAEDBE",
+     "length": 14,
+     "occurrences": 8,
+     "first_source": "Chapter 19 — THEREUPON THE DISCIPLES"
+    },
+    {
+     "unit": "Gospel of Barnabas (Ragg 1907)",
+     "phrase": "EDBECBBEEEACCADDBGG",
+     "length": 19,
+     "occurrences": 3,
+     "first_source": "Chapter 61 — HIS DISCIPLES ACCORDING"
+    },
+    {
+     "unit": "Gospel of Barnabas (Ragg 1907)",
+     "phrase": "FAEBAADBEEEE",
+     "length": 12,
+     "occurrences": 31,
+     "first_source": "Chapter 145 — THE PHARISEES"
+    }
+   ],
+   "pooled": {
+    "notes": 301923,
+    "distribution": {
+     "notes": 301923,
+     "counts": {
+      "A": 75679,
+      "B": 34672,
+      "C": 6603,
+      "D": 37509,
+      "E": 71198,
+      "F": 42617,
+      "G": 33645
+     },
+     "pct": {
+      "A": 25.1,
+      "B": 11.5,
+      "C": 2.2,
+      "D": 12.4,
+      "E": 23.6,
+      "F": 14.1,
+      "G": 11.1
+     },
+     "chi2": 2203.79,
+     "chi2_p": 0.0,
+     "tvd": 0.0319,
+     "test3": "ENGLISH FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "E",
+     "modal_share_pct": 25.1,
+     "segments": 159,
+     "segment_agreement_pct": 71.1,
+     "tonal_concentration_pct": 87.5,
+     "stability_criteria_met": true,
+     "tvd": 0.0319
+    },
+    "key_verdict": "NO KEY"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (native arm2)"
+  }
+ }
+}

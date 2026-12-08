@@ -50,7 +50,7 @@ No COLLISION of unrelated texts, no named-seat resolution, no BUILT: **the stand
 
 - **ARM 1 (ORDER): UNBUILT.** **ARM 2 (VALUE): UNBUILT.** Beside the sibling filter verdict (UNBUILT): the native arms agree in verdict and part in shape — a key exists under VALUE that the filter's construction could not express, and it is not enough, because the distribution is the tongue's own frequency. The notations *do* hit differently; at this seat the difference does not carry a tune.
 
-*Team III hand-off (Learning Register, Bench 3 — Nag Hammadi seat): read the NH audit and its EEEEEEEE Deep Dive; found both arms UNBUILT with a VALUE-arm key the filter never showed; handed forward to Rhetoric for the summary. Astronomy: the date face is carried from the program.*
+*Team III hand-off (Learning Register, Bench 3 — Nag Hammadi seat; Coptic Bench III-04/III-05, GRAMMATICA): read the NH audit and its EEEEEEEE Deep Dive; found both arms UNBUILT with a VALUE-arm key the filter never showed; handed forward to Rhetoric for the summary. Astronomy: the date face is carried from the program.*
 
 ## COLOPHON
 

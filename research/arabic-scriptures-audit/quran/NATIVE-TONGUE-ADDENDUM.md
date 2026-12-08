@@ -61,7 +61,9 @@ ARM 2's other 61 survivors account by reading as the text's own prose frames —
 - **ARM 2 (VALUE): BUILT at Surah 56 al-Waqi'a; UNBUILT elsewhere and pooled** — the finding referred entire to its Deep Dive, which is running under the standing order.
 - Beside the Latin-filter record: this source's prior verdict was struck through the abjad-cyclic construction itself, so the native test's new information is the VALUE arm entire — and the VALUE arm is where the program's first BUILT stands, as a candidate under audit, not as a seated tune.
 
-*Team III hand-off (Learning Register, Bench 3 — Quran seat): read the sibling audit + Deep Dive; found the reproduction exact and the value arm's conjunction at one surah; handed forward to the Deep Dive bench and to Rhetoric for the summary. Astronomy: the date face is the program's face for 2026-12-08, carried, not re-struck.*
+*Team III hand-off (Learning Register, Bench 3 — Quran seat III-07, GRAMMATICA; VALUE Arm Bench III-18…III-20, ARITHMETICA × MVSICA): read the sibling audit + Deep Dive; found the reproduction exact and the value arm's conjunction at one surah; handed forward to the Deep Dive bench and to Rhetoric for the summary. Astronomy: the date face is the program's face for 2026-12-08, carried, not re-struck.*
+
+**POSTSCRIPT (entered when the Deep Dive landed, 2026-12-08; the addendum above stands as struck):** *THE-NATIVE-VALUE-ARM-DEEP-DIVE* (this folder; MAGVS at `~/workspace/your_files/THE-NATIVE-VALUE-ARM-DEEP-DIVE-MAGVS.pdf`; pushed `75e06e4`; announced live) — tally VERIFIED 5 · PARTED 1 · DESCRIBED 1 · FAILS 2. The BUILT stands untouched in this battery's instrument; as a finding it **parts**: legs 3′/1′ are the value arm's common weather, the distribution leg falls at any floor ≥ 0.11, and the survivor decomposes to a verbatim opening clause ×2 plus a value-class collision over the conditional frame — **promotion to composition FAILS (DD-9)**. The candidate and its parting stand side by side, marked; neither vanishes.
 
 ## COLOPHON
 

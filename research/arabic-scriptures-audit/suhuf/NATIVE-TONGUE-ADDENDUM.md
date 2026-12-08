@@ -41,7 +41,7 @@ ARM 1 reproduces the sibling battery's stream and verdict shape at the same 152 
 - **The Suhuf: NO CORPUS** (native arms included) — the finding of the seat, not a failure of the desk.
 - **The attestation micro-corpus: UNBUILT under both native arms**, descriptive tier, beside the sibling's UNBUILT under the abjad-cyclic seat.
 
-*Team III hand-off (Learning Register, Bench 3 — Suhuf seat): read the Suhuf audit; found the arms agree and the net is empty; handed forward to Rhetoric. Nothing blooms from an empty net.*
+*Team III hand-off (Learning Register, Bench 3 — Suhuf seat; The Small Water III-27, GRAMMATICA): read the Suhuf audit; found the arms agree and the net is empty; handed forward to Rhetoric. Nothing blooms from an empty net.*
 
 ## COLOPHON
 
