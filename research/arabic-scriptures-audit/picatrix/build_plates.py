@@ -231,8 +231,118 @@ def plate_census():
     img.save(OUT / "PLATE-III-CENSUS.png")
 
 
+# ------------------------------------------------------------ PLATE IV
+# Assembly strike (2026-12-08): the tally of record from Strike A —
+# VERIFIED 15 · PARTED 7 · DESCRIBED 6 · NOT-SEATED 2 · FAILS 2 = 32.
+# Five verdict columns in the house five-verdict order (VESTIGATOR §4
+# design); one chip per claim beneath its verdict; tally row at the foot.
+def plate_tally():
+    W, H = 2000, 1250
+    img = Image.new("RGB", (W, H), OBSIDIAN)
+    d = ImageDraw.Draw(img)
+    frame(d, W, H)
+    title_block(d, W, "PLATE IV — THE TALLY",
+                "STRIKE A VERDICTS OVER CLAIMS C-01 – C-32 · TABVLA TABLE 4")
+    cols = [
+        ("VERIFIED", "15", GREEN, ["C-01", "C-02", "C-05", "C-06", "C-08",
+                                    "C-10", "C-17", "C-18", "C-21", "C-24",
+                                    "C-26", "C-27", "C-28", "C-29", "C-30"]),
+        ("PARTED", "7", GOLD, ["C-03", "C-07", "C-09", "C-16", "C-22",
+                               "C-25", "C-31"]),
+        ("DESCRIBED", "6", LAV, ["C-11", "C-12", "C-13", "C-14", "C-15",
+                                 "C-32"]),
+        ("NOT-SEATED", "2", CREAM, ["C-19", "C-20"]),
+        ("FAILS", "2", (232, 120, 120), ["C-04", "C-23"]),
+    ]
+    pw, gap, top, ph = 344, 26, 300, 660
+    x = (W - (pw * 5 + gap * 4)) // 2
+    for head, count, accent, chips in cols:
+        d.rectangle([x, top, x + pw, top + ph], outline=accent, width=3)
+        d.rectangle([x, top, x + pw, top + 150], fill=PURPLE)
+        ctext(d, x + pw // 2, top + 24, head, font(BOLD, 31), GOLD)
+        ctext(d, x + pw // 2, top + 66, count, font(BOLD, 54), accent)
+        yy = top + 176
+        for i in range(0, len(chips), 2):
+            row = chips[i:i + 2]
+            line = "   ".join(row)
+            yy = ctext(d, x + pw // 2, yy, line, font(SERIF, 27), CREAM) + 10
+        x += pw + gap
+    ctext(d, W // 2, 1000,
+          "TOTAL 32 — VERIFIED 15 · PARTED 7 · DESCRIBED 6 · NOT-SEATED 2 · FAILS 2",
+          font(BOLD, 32), CREAM)
+    ctext(d, W // 2, 1046,
+          "TRANSLATORS C-19 / C-20 NOT-SEATED: PINGREE'S OWN “(?)” SURVIVES — NO SEAT TAKEN",
+          font(SERIF, 24), MUTE)
+    footer(d, W, H, "PICATRIX AUDIT · ASSEMBLY · PLATE IV — THE TALLY OF RECORD · SOURCES: THE-PICATRIX-AUDIT.md; TABVLA §4")
+    img.save(OUT / "PLATE-IV-TALLY.png")
+
+
+# ------------------------------------------------------------ PLATE V
+# Assembly strike: Strike B's weighing headlines — title sums, the 0/30
+# bridge scan, the Buqratis derivation, the ABC verdict with its scope law.
+def plate_weighing():
+    W, H = 2000, 1250
+    img = Image.new("RGB", (W, H), OBSIDIAN)
+    d = ImageDraw.Draw(img)
+    frame(d, W, H)
+    title_block(d, W, "PLATE V — THE WEIGHING",
+                "PONTIFEX + ABC · STRIKE B · EACH WORD WEIGHED IN ITS OWN TONGUE")
+    panels = [
+        ("THE TITLE — ABJAD", GOLD, [
+            "Ghayat al-Hakim (short title)",
+            "= 1125",
+            "Long title entire = 2781",
+            "al-Hakim 109 = aḥaqq 109 (echo)",
+            "Greek court parts: telos 605,",
+            "sophos 1040 — title stays home",
+        ]),
+        ("THE BRIDGE SCAN", GREEN, [
+            "Same-referent cross-bank pairs: 30",
+            "BRIDGES: 0 OF 30",
+            "najm (star) = 93 — a find,",
+            "resonance only, no bridge claimed",
+            "Shams (the Sun) = 400 — Arabic",
+            "bank alone; no bridge claimed",
+        ]),
+        ("THE NAME", GOLD, [
+            "Picatrix ← Buqrāṭīs (Book II.10)",
+            "Buqrāṭīs = 382 — consensus",
+            "derivation (Ritter; Thomann 1990)",
+            "Hippocrates equation: FAILS",
+            "PICATRIX Latin ordinal = 94;",
+            "the English 100 refused",
+        ]),
+    ]
+    pw, ph, gap, top = 560, 470, 40, 290
+    x = (W - (pw * 3 + gap * 2)) // 2
+    for head, accent, lines in panels:
+        d.rectangle([x, top, x + pw, top + ph], outline=accent, width=3)
+        d.rectangle([x, top, x + pw, top + 84], fill=PURPLE)
+        ctext(d, x + pw // 2, top + 22, head, font(BOLD, 32), GOLD)
+        yy = top + 112
+        for line in lines:
+            big = line.startswith(("= 1125", "BRIDGES", "Buqrāṭīs = 382"))
+            f = font(BOLD, 27) if big else font(SERIF, 25)
+            col = GREEN if big else CREAM
+            yy = ctext(d, x + pw // 2, yy, line, f, col) + 8
+        x += pw + gap
+    yy = 806
+    yy = ctext(d, W // 2, yy, "ABC VERDICT: UNBUILT — P1 ATALLAH VOL. I (67,550 NOTES, TVD 0.0415)",
+               font(BOLD, 27), CREAM) + 6
+    yy = ctext(d, W // 2, yy, "P2 ATTRELL & PORRECA (236,112 NOTES, TVD 0.0189)",
+               font(BOLD, 27), CREAM) + 8
+    yy = ctext(d, W // 2, yy, "SCOPE LAW: THE VERDICT BINDS ONLY THE TWO ENGLISH-TRANSLATION PORTIONS WEIGHED — ARABIC / LATIN ORIGINALS NOT REACHED",
+               font(SERIF, 24), GOLD) + 8
+    ctext(d, W // 2, yy, "TEXT'S OWN ARITHMETIC: 360° DIVISION PASS · MANSIONS' ROUNDED ARC DRIFTS 12′ — PRINTED, NOT SMOOTHED",
+          font(SERIF, 24), MUTE)
+    footer(d, W, H, "PICATRIX AUDIT · ASSEMBLY · PLATE V — STRIKE B HEADLINES · SOURCES: PONTIFEX-WEIGHING.md; ABC-ANALYSIS.md")
+    img.save(OUT / "PLATE-V-WEIGHING.png")
+
+
 if __name__ == "__main__":
     plate_transmission()
     plate_four_books()
     plate_census()
+    plate_tally()
+    plate_weighing()
     print("plates built:", sorted(p.name for p in OUT.glob("*.png")))

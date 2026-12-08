@@ -136,27 +136,29 @@ Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reser
 
 ---
 
-## §4 — TABLE 4: CLAIMS-TALLY SKELETON (DEPENDENCY seats for Strike A)
+## §4 — TABLE 4: CLAIMS TALLY (filled at assembly, 2026-12-08)
 
-*Reasoning for the skeleton's shape: the rows freeze the claim **topics** the audit must decide, each stated neutrally with its coordinates, so Strike A's verdicts drop into fixed seats and the tally in the finished PDF can be checked cell-for-cell against this table. Verdict vocabulary is the house five: VERIFIED / PARTED / REFUTED / NOT ATTESTED / DESCRIBED. No verdict, count, or tally total is printed in this strike — the total row is itself a DEPENDENCY seat.*
+*Reasoning for the skeleton's shape: the rows freeze the claim **topics** the audit must decide, each stated neutrally with its coordinates, so Strike A's verdicts drop into fixed seats and the tally in the finished PDF can be checked cell-for-cell against this table. Verdict vocabulary is the house five: VERIFIED / PARTED / REFUTED / NOT ATTESTED / DESCRIBED. No verdict, count, or tally total is printed in this strike — the total row is itself a DEPENDENCY seat.* **[Assembly mark, 2026-12-08: the seats are now filled from Strikes A and B, below; Strike C's sentence stands as the record of the frozen state, marked, not vanished. Strike A's verdict vocabulary (VERIFIED / PARTED / DESCRIBED / NOT-SEATED / FAILS) governs the filled cells.]**
+
+**Assembly reconciliation (2026-12-08).** Strike C froze fourteen claim *topics* (P-01–P-14); Strike A froze and weighed thirty-two claims (C-01–C-32). The mapping is topic → claim range, printed here so the tally can be checked cell-for-cell: P-01 → C-04/C-05/C-06 · P-02 → C-02/C-03/C-07 · P-03 → C-22/C-23 · P-04 → C-09/C-10 · P-05 → C-17 · P-06 → C-19/C-20 · P-07 → C-18 · P-08 → C-21 · P-09 → C-08 · P-10 → C-26 · P-11 → C-28 · P-12 → C-31 · P-13 → C-24 · P-14 → C-10. Claims not carried by any P-row (C-01 identity/title, C-11–C-15 the DESCRIBED system claims, C-16, C-25, C-27, C-29, C-30, C-32) are seated in the audit instrument itself and count in the TOTAL row, which is Strike A's tally over all 32 claims. **The five-way tally — VERIFIED 15 · PARTED 7 · DESCRIBED 6 · NOT-SEATED 2 · FAILS 2 · TOTAL 32 — is identical in Strike A's instrument, this table, Plate IV, and the assembled PDF.**
 
 | Claim | Frozen statement (neutral) | Coordinates | Verdict (Strike A) | Pontifex no. (Strike B) |
 |---|---|---|---|---|
-| P-01 | The author is Maslama al-Majrīṭī / Maslama ibn Qāsim al-Qurṭubī / neither | Fierro 1996; de Callataÿ 2013; MSS ascription | **DEPENDENCY — Strike A** | **DEPENDENCY — Strike B** |
-| P-02 | The work was finished 343–348 AH / 954–960 CE (vs. the older mid-XI c. dating) | de Callataÿ 2013, pp. 309–313 | **DEPENDENCY — Strike A** | **DEPENDENCY — Strike B** |
-| P-03 | *Picatrix* derives from Arabic *Buqrāṭis* via the Castilian translator | Ritter & Plessner 1962, p. xxii; Pingree 1986, p. xv n. 3 | **DEPENDENCY — Strike A** | **DEPENDENCY — Strike B** |
-| P-04 | The author compiled the work from 200+ / 224 / 250 earlier works | Prologue; Bakhouche pp. 37, 200; reached secondary survey | **DEPENDENCY — Strike A** | **DEPENDENCY — Strike B** |
-| P-05 | The Castilian translation was completed in 1256 (prologue) / 1256–1258 | Pingree 1986, p. 1; prologue MSS variants (Thorndike: era-dates in the colophons disagree — 1256 / 1295 / 1568–69 forms) | **DEPENDENCY — Strike A** | **DEPENDENCY — Strike B** |
-| P-06 | Yehuda ben Moshe translated into Castilian; Aegidius de Thebaldis into Latin | Pingree 1986, p. xvi n. 10 (both with "?") | **DEPENDENCY — Strike A** | **DEPENDENCY — Strike B** |
-| P-07 | The Castilian survives only in fragments (Reg. lat. 1283a) | Table 1B | **DEPENDENCY — Strike A** | **DEPENDENCY — Strike B** |
-| P-08 | The Latin version shortens/alters the Arabic (philosophical and Islamic-practice passages dropped or changed) | Reached survey texts; testable only against Ritter 1933 + Pingree 1986 directly | **DEPENDENCY — Strike A** | **DEPENDENCY — Strike B** |
-| P-09 | The Latin work has 40 chapters: 7 + 12 + 12 + 9 | Table 2 (this instrument — counts already attested here) | **DEPENDENCY — Strike A** | **DEPENDENCY — Strike B** |
-| P-10 | Influence on Ficino (*De vita*, 1489), Pico, Agrippa is traceable | Komorowska 2015; Perrone Compagni 1977 | **DEPENDENCY — Strike A** | **DEPENDENCY — Strike B** |
-| P-11 | The Arabic text was first published in 1927 / Ritter's edition is 1933 — what each date names | Hartner 1965; Table 1D E1 | **DEPENDENCY — Strike A** | **DEPENDENCY — Strike B** |
-| P-12 | Plessner's claim: a Picatrix translator founded a medieval definition of scientific experiment (Hebrew version passage) | Plessner 1973; Wikipedia content report | **DEPENDENCY — Strike A** | **DEPENDENCY — Strike B** |
-| P-13 | The Latin census: "twenty manuscripts" (headline) vs. 23 enumerated entries | Table 1C (this instrument) | **DEPENDENCY — Strike A** | **DEPENDENCY — Strike B** |
-| P-14 | The Ghaya draws directly on the *Rasāʾil Ikhwān al-Ṣafāʾ* and the *Nabataean Agriculture* (shared passages too literal for coincidence) | de Callataÿ 2013, pp. 330–331 | **DEPENDENCY — Strike A** | **DEPENDENCY — Strike B** |
-| **TOTAL** | Tally across P-01 – P-14 in the five verdicts | — | **DEPENDENCY — Strike A (tally drops here whole; TABVLA prints no partial total)** | **DEPENDENCY — Strike B** |
+| P-01 | The author is Maslama al-Majrīṭī / Maslama ibn Qāsim al-Qurṭubī / neither | Fierro 1996; de Callataÿ 2013; MSS ascription | C-04 FAILS (al-Majrīṭī as author) · C-06 VERIFIED (al-Qurṭubī, specialist consensus) · C-05 VERIFIED (the “Pseudo-Majrīṭī” seat as history) | Strike B §IV: the nisbas weighed — al-Majrīṭī 303, al-Qurṭubī 352; neither number does work in any bank; the attribution stands on manuscripts and dates |
+| P-02 | The work was finished 343–348 AH / 954–960 CE (vs. the older mid-XI c. dating) | de Callataÿ 2013, pp. 309–313 | C-02 VERIFIED (343–348 AH, completed 348 AH / c. 959 CE) · C-03 PARTED (the *Rutba* date split) · C-07 PARTED (mid-XI c. seat superseded, marked) | Strike B §I: *al-natījatayn* = 954 against 954 CE printed as a COLLISION, refused as a bridge |
+| P-03 | *Picatrix* derives from Arabic *Buqrāṭis* via the Castilian translator | Ritter & Plessner 1962, p. xxii; Pingree 1986, p. xv n. 3 | C-22 PARTED (Buqrāṭīs descent leads; bearer unidentified) · C-23 FAILS (the Hippocrates equation as a proven identity) | Strike B §IV: Buqrāṭīs بقراطيس = 382 (consensus derivation); Greek court parts (Ἱπποκράτης 869, Ἁρποκρατίων 1532) |
+| P-04 | The author compiled the work from 200+ / 224 / 250 earlier works | Prologue; Bakhouche pp. 37, 200; reached secondary survey | C-09 PARTED (200+ Latin prologue vs 224 Arabic-side) · C-10 VERIFIED (the source strands) | — (no Pontifex seat; the count rests on the record) |
+| P-05 | The Castilian translation was completed in 1256 (prologue) / 1256–1258 | Pingree 1986, p. 1; prologue MSS variants (Thorndike: era-dates in the colophons disagree — 1256 / 1295 / 1568–69 forms) | C-17 VERIFIED (1256 prologue date; 1256–1258 bounded; era-date variants printed as evidence) | — (no Pontifex seat) |
+| P-06 | Yehuda ben Moshe translated into Castilian; Aegidius de Thebaldis into Latin | Pingree 1986, p. xvi n. 10 (both with "?") | C-19 NOT-SEATED · C-20 NOT-SEATED — both names print with Pingree's “(?)” | — (no Pontifex seat; the question marks are the evidence) |
+| P-07 | The Castilian survives only in fragments (Reg. lat. 1283a) | Table 1B | C-18 VERIFIED (fragments only, Reg. lat. 1283a; catalogue century variance printed) | — |
+| P-08 | The Latin version shortens/alters the Arabic (philosophical and Islamic-practice passages dropped or changed) | Reached survey texts; testable only against Ritter 1933 + Pingree 1986 directly | C-21 VERIFIED (Latin omissions; Burnett's sense-fidelity defence printed, narrowing not parting) | Strike B/ABC §II: the two-text rule — Atallah (Arabic line) and Attrell & Porreca (Latin line) weighed as separate portions P1/P2 |
+| P-09 | The Latin work has 40 chapters: 7 + 12 + 12 + 9 | Table 2 (this instrument — counts already attested here) | C-08 VERIFIED (four books; 7 + 12 + 12 + 9 = 40, Latin recension) | Strike B §V: the text's own arithmetic verified as data (360° division PASS) |
+| P-10 | Influence on Ficino (*De vita*, 1489), Pico, Agrippa is traceable | Komorowska 2015; Perrone Compagni 1977 | C-26 VERIFIED (Ficino, Pico, Agrippa, Bruno, Campanella — documented reading and reuse) | — |
+| P-11 | The Arabic text was first published in 1927 / Ritter's edition is 1933 — what each date names | Hartner 1965; Table 1D E1 | C-28 VERIFIED in part: Ritter's Arabic edition 1933 is catalogue-grade · the 1927 act (Hartner's “first published”) NOT REACHED in Strike A — the seat stays open at that coordinate, printed not smoothed | — |
+| P-12 | Plessner's claim: a Picatrix translator founded a medieval definition of scientific experiment (Hebrew version passage) | Plessner 1973; Wikipedia content report | C-31 PARTED (passage and Latin omission seated; “anticipation of the experimental method” printed as Plessner's thesis, not the audit's seat) | — |
+| P-13 | The Latin census: "twenty manuscripts" (headline) vs. 23 enumerated entries | Table 1C (this instrument) | C-24 VERIFIED with the seam on its face: BPHV headline “twenty manuscripts” · this TABVLA's enumeration of the reached BPHV list = 23 entries (L1–L23) · Strike A's fetched lists report c. 25 items incl. excerpts — three counts, three coordinates, none silently chosen | — |
+| P-14 | The Ghaya draws directly on the *Rasāʾil Ikhwān al-Ṣafāʾ* and the *Nabataean Agriculture* (shared passages too literal for coincidence) | de Callataÿ 2013, pp. 330–331 | C-10 VERIFIED (Brethren of Purity “too many and too literal”; *Nabataean Agriculture* incl. IV.7 excerpts) | — |
+| **TOTAL** | **Tally across C-01 – C-32 (Strike A, seated whole at assembly 2026-12-08): VERIFIED 15 · PARTED 7 · DESCRIBED 6 · NOT-SEATED 2 · FAILS 2 · TOTAL 32** | — | **VERIFIED 15 · PARTED 7 · DESCRIBED 6 · NOT-SEATED 2 · FAILS 2 = 32** | **Bridges 0 of 30 · ABC UNBUILT (P1, P2) — see PONTIFEX-WEIGHING.md / ABC-ANALYSIS.md** |
 
 ---
 
@@ -167,8 +169,8 @@ Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reser
 | Plate I — The Transmission | The road of the text (Table 3 drawn) | **BUILT** — `plates/PLATE-I-TRANSMISSION.png` |
 | Plate II — The Four Books | The structure (Table 2 drawn) | **BUILT** — `plates/PLATE-II-FOUR-BOOKS.png` |
 | Plate III — The Census at a Glance | Table 1 drawn, NOT REACHED seats on its face | **BUILT** — `plates/PLATE-III-CENSUS.png` |
-| Plate IV — The Tally | The five-verdict tally drawn from Table 4 | **PLATE SEAT — AWAITING TALLY** (Strike A verdicts + Strike B numbers; no image built, no numbers invented) |
-| Plate V — The Weighing (Pontifex/ABC bank plate, if Strike B seats one) | Strike B's numbers drawn | **PLATE SEAT — AWAITING TALLY** (Strike B) |
+| Plate IV — The Tally | The five-verdict tally drawn from Table 4 | **BUILT at assembly** — `plates/PLATE-IV-TALLY.png` (tally of record: VERIFIED 15 · PARTED 7 · DESCRIBED 6 · NOT-SEATED 2 · FAILS 2 = 32) |
+| Plate V — The Weighing | Strike B's numbers drawn (title 1125/2781 · bridges 0/30 · Buqrāṭīs 382 · ABC UNBUILT + scope) | **BUILT at assembly** — `plates/PLATE-V-WEIGHING.png` |
 
 ---
 
