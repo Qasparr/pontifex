@@ -1,0 +1,112 @@
+========================================================================
+PICATRIX WEIGHING BATTERY — Strike B, Arabic Scriptures Audit
+========================================================================
+
+-- PART 1: ARABIC ABJAD, FOUNDATIONAL TERMS (ta marbuta = 5) --
+  ghaya (goal)                                   غاية  = 1016  [ة at ta-seat 400: 1411]
+  al-hakim (the sage)                            الحكيم  = 109
+  hakim bare                                     حكيم  = 78
+  FULL SHORT TITLE                               غاية الحكيم  = 1125  [ة at ta-seat 400: 1520]
+  ahaqq (most worthy)                            أحق  = 109
+  al-natijatayn (the two outcomes)               النتيجتين  = 954
+  bi-l-taqdim (for priority)                     بالتقديم  = 587
+  FULL LONG TITLE                                غاية الحكيم وأحق النتيجتين بالتقديم  = 2781  [ة at ta-seat 400: 3176]
+  tilasm (talisman, sg.)                         طلسم  = 139
+  tilasmat (talismans)                           طلسمات  = 540
+  ruh (spirit)                                   روح  = 214
+  ruhaniyya (spiritual entity, sg.)              روحانية  = 280  [ة at ta-seat 400: 675]
+  ruhaniyyat (pl.)                               روحانيات  = 676
+  sirr (secret)                                  سر  = 260
+  sihr (magic, as the text names the art)        سحر  = 268
+  hikma (wisdom)                                 حكمة  = 73  [ة at ta-seat 400: 468]
+  najm (star)                                    نجم  = 93
+  kawkab (planet/star)                           كوكب  = 48
+  falak (sphere)                                 فلك  = 130
+  buqratis (as spelled in Ghaya II.10)           بقراطيس  = 382
+  buqrat (Hippocrates, usual Arabic spelling)    بقراط  = 312
+  maslama (the ascribed author's name)           مسلمة  = 175  [ة at ta-seat 400: 570]
+  al-majriti (nisba, articled)                   المجريطي  = 303
+  al-qurtubi (nisba, articled)                   القرطبي  = 352
+  harran (the Sabians' city)                     حران  = 259
+  CHECK long title == parts + wa (6): 2781 == 2781 -> PASS
+  CHECK short title == ghaya + al-hakim: -> PASS
+
+-- PART 2: THE SEVEN PLANETS, THREE BANKS --
+  planet    arabic bare  articled   greek  latin
+  Saturn             45        76     510    126   (زحل / الزحل / Κρόνος / Saturnus)
+  Jupiter           950       981     612    109   (مشتري / المشتري / Ζεύς / Iuppiter)
+  Mars              850       881     309     48   (مريخ / المريخ / Ἄρης / Mars)
+  Sun               400       431     318     43   (شمس / الشمس / Ἥλιος / Sol)
+  Venus             217       248     993     76   (زهرة / الزهرة / Ἀφροδίτη / Venus)
+  Mercury           284       284     353    121   (عطارد / عطارد / Ἑρμῆς / Mercurius)
+  Moon              340       371     301     45   (قمر / القمر / Σελήνη / Luna)
+  CHECK Saturn: articled - bare == 31 (al-) -> PASS
+  CHECK Jupiter: articled - bare == 31 (al-) -> PASS
+  CHECK Mars: articled - bare == 31 (al-) -> PASS
+  CHECK Sun: articled - bare == 31 (al-) -> PASS
+  CHECK Venus: articled - bare == 31 (al-) -> PASS
+  CHECK Moon: articled - bare == 31 (al-) -> PASS
+
+-- PART 3: GREEK ISOPSEPHY, CONCEPT SEATS --
+  telos (goal, for ghaya)                      τέλος  = 605
+  sophos (sage, for hakim)                     σοφός  = 1040
+  sophia (wisdom, for hikma)                   σοφία  = 781
+  pneuma (spirit, for ruh)                     πνεῦμα  = 576
+  telesma (source-word of tilasm)              τέλεσμα  = 581
+  mageia (magic, for sihr)                     μαγεία  = 60
+  Hippokrates (for buqratis)                   Ἱπποκράτης  = 869
+  Harpokration (Corbin's candidate)            Ἁρποκρατίων  = 1532
+  astron (star, for najm)                      ἄστρον  = 721
+  sphaira (sphere, for falak)                  σφαῖρα  = 812
+
+-- PART 4: THE TRANSMISSION NAME --
+  PICATRIX latin ordinal (23-letter bank)  = 94
+  PICATRIX english ordinal [CONSTRUCTED cross-check] = 100
+  buqratis abjad = 382  vs Hippokrates isopsephy = 869  vs Harpokration = 1532
+
+-- PART 5: BRIDGE SCAN (cross-bank, same referent) --
+  parting: ghaya / telos: 1016 vs 605 (delta 411)
+  parting: hakim / sophos: 78 vs 1040 (delta 962)
+  parting: hikma / sophia: 73 vs 781 (delta 708)
+  parting: ruh / pneuma: 214 vs 576 (delta 362)
+  parting: tilasm / telesma: 139 vs 581 (delta 442)
+  parting: sihr / mageia: 268 vs 60 (delta 208)
+  parting: buqratis / Hippokrates: 382 vs 869 (delta 487)
+  parting: najm / astron: 93 vs 721 (delta 628)
+  parting: falak / sphaira: 130 vs 812 (delta 682)
+  parting: Saturn ar/gk: 45 vs 510 (delta 465)
+  parting: Saturn ar/la: 45 vs 126 (delta 81)
+  parting: Saturn gk/la: 510 vs 126 (delta 384)
+  parting: Jupiter ar/gk: 950 vs 612 (delta 338)
+  parting: Jupiter ar/la: 950 vs 109 (delta 841)
+  parting: Jupiter gk/la: 612 vs 109 (delta 503)
+  parting: Mars ar/gk: 850 vs 309 (delta 541)
+  parting: Mars ar/la: 850 vs 48 (delta 802)
+  parting: Mars gk/la: 309 vs 48 (delta 261)
+  parting: Sun ar/gk: 400 vs 318 (delta 82)
+  parting: Sun ar/la: 400 vs 43 (delta 357)
+  parting: Sun gk/la: 318 vs 43 (delta 275)
+  parting: Venus ar/gk: 217 vs 993 (delta 776)
+  parting: Venus ar/la: 217 vs 76 (delta 141)
+  parting: Venus gk/la: 993 vs 76 (delta 917)
+  parting: Mercury ar/gk: 284 vs 353 (delta 69)
+  parting: Mercury ar/la: 284 vs 121 (delta 163)
+  parting: Mercury gk/la: 353 vs 121 (delta 232)
+  parting: Moon ar/gk: 340 vs 301 (delta 39)
+  parting: Moon ar/la: 340 vs 45 (delta 295)
+  parting: Moon gk/la: 301 vs 45 (delta 256)
+  cross-bank bridges found: 0 of 30 pairs
+
+-- PART 6: WITHIN-BANK STRUCTURAL RESONANCES --
+  RESONANCE: Sun arabic bare = 400
+
+-- PART 7: THE TEXT'S OWN NUMBER MACHINERY (as data) --
+  mansion mean arc = 12.857143 deg = 12 deg 51' 25.7"
+  CHECK 12 signs x 30 deg == 360 -> PASS
+  CHECK 36 decans x 10 deg == 360 -> PASS
+  CHECK 28 mansions x mean arc == 360 (exact fraction) -> PASS
+  CHECK rounded mansion arc 12d51' x 28 == 359d48' (short 12') -> PASS
+  CHECK planetary week 7 x 24 = 168; 168 mod 7 == 0 -> PASS
+  CHECK Chaldean cycle: hour-ruler advances 1/day -> same ruler same hour next week -> PASS
+
+BATTERY RESULT: ALL CHECKS PASS — bridges are reported above, not gated.

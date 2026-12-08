@@ -1,0 +1,20 @@
+========================================================================
+PORTION P1_atallah_vol1_from_arabic — atallah_vol1.txt
+  sha256 d8201e631a75b1d02cfbcb8fd4b2dd4e7173a9aa21a0eb7a50b5db2868c3e5af
+  chars 265319  words 46541  A-G notes 67550
+  distribution {'A': 26.4, 'B': 4.5, 'C': 8.9, 'D': 11.0, 'E': 35.8, 'F': 7.9, 'G': 5.5}  TVD 0.0415  chi2 570.8 (witness)
+  TEST 3': ENGLISH FREQUENCY
+  TEST 1': NO KEY — modal E, fifth B, segments 24/24, E+B concentration 2.0%
+  TEST 2': 409 distinct candidates; sieve(i) prose 80; sieve(ii) prose 121; sieve(iii) tested 40, prose 4, untested 168; sieve(iv) prose 36; SURVIVORS 0
+  CONJUNCTIVE VERDICT (this portion only): UNBUILT
+========================================================================
+PORTION P2_attrell_porreca_from_latin — attrell_porreca_djvu.txt
+  sha256 f79ef411a3e270e5f4a5a309931511e1c21fd1859f6bef05f2c0d19078691c1a
+  chars 1038188  words 175284  A-G notes 236112
+  distribution {'A': 24.5, 'B': 4.1, 'C': 8.6, 'D': 11.5, 'E': 37.4, 'F': 7.6, 'G': 6.3}  TVD 0.0189  chi2 756.8 (witness)
+  TEST 3': ENGLISH FREQUENCY
+  TEST 1': NO KEY — modal E, fifth B, segments 24/24, E+B concentration 0.0%
+  TEST 2': 3127 distinct candidates; sieve(i) prose 456; sieve(ii) prose 358; sieve(iii) tested 40, prose 25, untested 2273; sieve(iv) prose 15; SURVIVORS 0
+  CONJUNCTIVE VERDICT (this portion only): UNBUILT
+
+Results written to data/abc_results.json

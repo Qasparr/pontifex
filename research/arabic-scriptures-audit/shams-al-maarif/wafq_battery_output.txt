@@ -1,0 +1,72 @@
+========================================================================
+SECTION 1 — THE TWO ABJAD BANKS AND THEIR PARTING COORDINATE
+========================================================================
+[PASS] bank size — 28 letters weighed; reasoning: the Arabic alphabet of the abjad system is 28 letters, units/tens/hundreds/thousand
+[PASS] agreeing letters — 22 of 28 letters carry one value in both banks
+[PASS] parting letters — exactly six letters part: sin east 60 / west 300; sad east 90 / west 60; shin east 300 / west 1000; dad east 800 / west 90; za' (heavy) east 900 / west 800; ghayn east 1000 / west 900
+[PASS] eastern value set — eastern bank is a permutation of 1-9, 10-90, 100-900, 1000
+[PASS] western value set — western bank is the same value-set, differently seated: the parting is one of ORDER, not of stock
+
+========================================================================
+SECTION 2 — DIAGNOSTIC WEIGHINGS (each word in its own tongue)
+========================================================================
+[PASS] Allah الله — east 66, west 66; 1+30+30+5 — no parting letter, so the banks cannot part here
+[PASS] Basmala (letters as written, no spaces) — east 786, west 1026; the whole parting is the single sin: 60 east / 300 west (+240)
+[PASS] buduh بدوح — east 20, west 20; 2+4+6+8 — the wafq's own name is variant-invariant
+[PASS] 'arsh عرش — east 570 (70+200+300), west 1270 (70+200+1000); Gardiner's shin discussion in the Lata'if turns on exactly this letter
+[PASS] title شمس المعارف — east 822, west 1762; shams parts at shin (300/1000) and sin (60/300): +940 west
+
+========================================================================
+SECTION 3 — THE GARDINER DIAGNOSTIC (authentic layer = western)
+========================================================================
+[PASS] angel groups cover the alphabet — the eight groups seat all 28 letters exactly once (1+3+4x6)
+[PASS] angel groups ascending — WESTERN bank — western sequence runs 1..1000 with no descent: 1 | 2,3,4 | 5,6,7,8 | 9,10,20,30 | 40,50,60,70 | 80,90,100,200 | 300,400,500,600 | 700,800,900,1000
+[PASS] angel groups ascending — EASTERN bank (must FAIL) — eastern sequence descends at sad (90 in the 40-70 group), dad (800 in the 80-200 group), sin (60 in the 300-600 group) and shin (300 closing the 700-1000 group): the distribution is unintelligible east, exact west — the diagnostic holds
+[PASS] shin is the alphabet's maximum — WESTERN — west shin = 1000, the highest value, 'the final letter' (Gardiner, Brill 2023, ch. 1, on the shin section)
+[PASS] shin is the alphabet's maximum — EASTERN (must FAIL) — east shin = 300; the eastern maximum is ghayn = 1000 — a text discussing shin at 1000 cannot be running the eastern bank
+
+========================================================================
+SECTION 4 — WAFQ ARITHMETIC: THE 3x3 BUDUH SQUARE, CELL BY CELL
+========================================================================
+    row 0: sum = 15
+    row 1: sum = 15
+    row 2: sum = 15
+    col 0: sum = 15
+    col 1: sum = 15
+    col 2: sum = 15
+    diag 0: sum = 15
+    diag 1: sum = 15
+[PASS] buduh square — all 8 lines sum to the constant 15 — 3 rows + 3 columns + 2 diagonals, each computed, each 15
+[PASS] buduh square — cells are 1..9 exactly once — a normal square of order 3
+[PASS] buduh square — centre is 5 — the centre of every normal 3x3 is forced to the constant/3
+[PASS] buduh square — corners are the four even numbers — corners as printed: [4, 2, 8, 6]
+[PASS] buduh mnemonic — corners in ascending order spell b-d-w-h — 2=ba', 4=dal, 6=waw, 8=ha'(heavy) -> بدوح (buduh); these four values are identical in both banks, so the name survives either seating — verified in Section 2 at total 20
+
+========================================================================
+SECTION 5 — PLANETARY SQUARES ORDERS 3-9: CONSTANTS ONLY
+========================================================================
+[PASS] order 3 (Saturn) — claimed constant 15 — forced constant n(n^2+1)/2 = 15; total of all cells 1..9 = 45 = 3 lines x 15
+[PASS] order 4 (Jupiter) — claimed constant 34 — forced constant n(n^2+1)/2 = 34; total of all cells 1..16 = 136 = 4 lines x 34
+[PASS] order 5 (Mars) — claimed constant 65 — forced constant n(n^2+1)/2 = 65; total of all cells 1..25 = 325 = 5 lines x 65
+[PASS] order 6 (Sun) — claimed constant 111 — forced constant n(n^2+1)/2 = 111; total of all cells 1..36 = 666 = 6 lines x 111
+[PASS] order 7 (Venus) — claimed constant 175 — forced constant n(n^2+1)/2 = 175; total of all cells 1..49 = 1225 = 7 lines x 175
+[PASS] order 8 (Mercury) — claimed constant 260 — forced constant n(n^2+1)/2 = 260; total of all cells 1..64 = 2080 = 8 lines x 260
+[PASS] order 9 (Moon) — claimed constant 369 — forced constant n(n^2+1)/2 = 369; total of all cells 1..81 = 3321 = 9 lines x 369
+[NOT REACHED] cell arrangements, orders 4-9 — NOT REACHED — the reachable sources give order, planet and constant, but no 4x4-9x9 cell arrangement attributable to the Shams; none is reconstructed here from the standard planetary squares of other traditions
+
+========================================================================
+SECTION 6 — ABC SCOPE DEMONSTRATION (the 1611 filter, honestly)
+========================================================================
+[PASS] A-G filter over Arabic script yields the empty stream — filter('شمس المعارف') = [] — by construction: the filter is defined on Latin letters and an Arabic-script corpus carries none
+    witness: filter('shams al-maarif') = ['A', 'A', 'A', 'A', 'F'] — over a transliteration the filter would measure the transliterator's Latin choices, not the text; the house does not seat a test on a proxy
+[NOT REACHED] ABC tests (key / phrase / distribution) on this corpus — NOT-SEATED for scope — script coordinate above, plus corpus coordinate: the one full text reached (archive.org djvu OCR, part 2 of the printed Kubra) is OCR-corrupted on its face, so RAW == RECONSTRUCTED cannot be satisfied; no verdict is manufactured
+
+========================================================================
+BATTERY TALLY: 28 PASS / 0 FAIL / 2 NOT REACHED, of 30 checks
+The two FAIL-labelled lines in Section 3 are expected-failure
+controls: the eastern bank MUST fail the authentic layer's
+tests, and it does — they are counted above as PASS because
+the check itself (that east fails) succeeded.
+========================================================================
+
+93 — Live, Love, and let Love, Live.

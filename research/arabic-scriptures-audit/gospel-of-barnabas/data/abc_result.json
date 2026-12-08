@@ -1,0 +1,2100 @@
+{
+ "corpus": {
+  "text": "The Gospel of Barnabas, trans. Lonsdale and Laura Ragg (Oxford, Clarendon Press, 1907), as reproduced at lab.tianmu.org (Good Works Library)",
+  "url": "https://lab.tianmu.org/beta/islamic/general-texts/the-gospel-of-barnabas/",
+  "html_sha256": "7181bb4a4c80bd3a8fe6303b6beb65b3c4e37d38ace51f230dd95c7fa2ca9b64",
+  "html_bytes": 455852,
+  "sections_served": 223,
+  "body_bearing_units": 159,
+  "heading_only_units": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   14,
+   15,
+   37,
+   47,
+   52,
+   56,
+   58,
+   59,
+   62,
+   66,
+   67,
+   80,
+   100,
+   117,
+   118,
+   121,
+   130,
+   137,
+   143,
+   162,
+   163,
+   165,
+   166,
+   168,
+   170,
+   171,
+   172,
+   174,
+   175,
+   176,
+   177,
+   178,
+   179,
+   180,
+   181,
+   183,
+   184,
+   186,
+   190,
+   191,
+   192,
+   197,
+   199,
+   203,
+   204,
+   207,
+   209,
+   211,
+   214,
+   215,
+   216,
+   218,
+   222
+  ],
+  "words_in_stream": 72625
+ },
+ "distribution": {
+  "notes": 99404,
+  "counts": {
+   "A": 23261,
+   "B": 4031,
+   "C": 5197,
+   "D": 13724,
+   "E": 39946,
+   "F": 6895,
+   "G": 6350
+  },
+  "pct": {
+   "A": 23.4,
+   "B": 4.1,
+   "C": 5.2,
+   "D": 13.8,
+   "E": 40.2,
+   "F": 6.9,
+   "G": 6.4
+  },
+  "E_pct": 40.2,
+  "A_pct": 23.4,
+  "EA_pct": 63.6,
+  "chi2": 1474.61,
+  "chi2_p": 1.687353374e-315,
+  "tvd": 0.043,
+  "excess": {
+   "A": -0.008860968327235097,
+   "B": -0.0037408208571121926,
+   "C": -0.030358116299422797,
+   "D": 0.011725161391142103,
+   "E": 0.024328302270114954,
+   "F": 0.0030732751024883515,
+   "G": 0.0038331667200247194
+  },
+  "test3": "ENGLISH FREQUENCY"
+ },
+ "test1_key": {
+  "verdict": "NO KEY",
+  "modal_note": "E",
+  "modal_share_pct": 40.2,
+  "segments": 159,
+  "segment_agreement_pct": 100.0,
+  "fifth": "B",
+  "concentration_pct": 56.6
+ },
+ "test2_phrases": {
+  "verdict": "RESIDUALS REQUIRE ACCOUNTING",
+  "distinct_maximal_repeats": 18028,
+  "testable_population": 5441,
+  "sieve_tally": {
+   "sieve_ii_formula": 484,
+   "sieve_i_identical_core_prose": 138,
+   "residual": 327,
+   "sieve_iv_word_carried": 2430,
+   "sieve_iii_chance": 2062
+  },
+  "residuals": [
+   {
+    "phrase": "EBECAEEE",
+    "length": 8,
+    "occurrences": 35,
+    "first_source": "ch. 12 — scribes because they preached"
+   },
+   {
+    "phrase": "EEEECEAD",
+    "length": 8,
+    "occurrences": 33,
+    "first_source": "ch. 38 — liveth whose presence standeth"
+   },
+   {
+    "phrase": "EEBECAEE",
+    "length": 8,
+    "occurrences": 27,
+    "first_source": "ch. 18 — Believe me because tell"
+   },
+   {
+    "phrase": "BECAEEEE",
+    "length": 8,
+    "occurrences": 23,
+    "first_source": "ch. 17 — because he the messenger"
+   },
+   {
+    "phrase": "EAGDEEEECEAD",
+    "length": 12,
+    "occurrences": 15,
+    "first_source": "ch. 38 — spoken As God liveth whose presence standeth"
+   },
+   {
+    "phrase": "EEAEEDAE",
+    "length": 8,
+    "occurrences": 22,
+    "first_source": "ch. 21 — weep Jesus answered am sent"
+   },
+   {
+    "phrase": "EAEEDAEE",
+    "length": 8,
+    "occurrences": 21,
+    "first_source": "ch. 13 — Gabriel answered Arise Jesus"
+   },
+   {
+    "phrase": "ECBEADAE",
+    "length": 8,
+    "occurrences": 19,
+    "first_source": "ch. 30 — The scribes and Pharisees"
+   },
+   {
+    "phrase": "AEEAEEDE",
+    "length": 8,
+    "occurrences": 17,
+    "first_source": "ch. 16 — are the hate the delights"
+   },
+   {
+    "phrase": "AEEEFEEE",
+    "length": 8,
+    "occurrences": 17,
+    "first_source": "ch. 25 — same Therefore let one"
+   },
+   {
+    "phrase": "EEEFEEAE",
+    "length": 8,
+    "occurrences": 16,
+    "first_source": "ch. 18 — patience wherefore ye lay heart"
+   },
+   {
+    "phrase": "EEBECAEEE",
+    "length": 9,
+    "occurrences": 14,
+    "first_source": "ch. 18 — Believe me because tell the"
+   },
+   {
+    "phrase": "EEDBEEAE",
+    "length": 8,
+    "occurrences": 15,
+    "first_source": "ch. 12 — Blessed be the name"
+   },
+   {
+    "phrase": "EBECAEEEE",
+    "length": 9,
+    "occurrences": 13,
+    "first_source": "ch. 21 — uncleanness because they were"
+   },
+   {
+    "phrase": "DEEFEAEE",
+    "length": 8,
+    "occurrences": 14,
+    "first_source": "ch. 18 — and therefore hate ye"
+   },
+   {
+    "phrase": "ADEEAEED",
+    "length": 8,
+    "occurrences": 14,
+    "first_source": "ch. 19 — said Peter answered"
+   },
+   {
+    "phrase": "EDBEEAEF",
+    "length": 8,
+    "occurrences": 13,
+    "first_source": "ch. 12 — Blessed be the name of"
+   },
+   {
+    "phrase": "EEADEEFE",
+    "length": 8,
+    "occurrences": 13,
+    "first_source": "ch. 22 — between me and thee for ever"
+   },
+   {
+    "phrase": "DEBECAEE",
+    "length": 8,
+    "occurrences": 13,
+    "first_source": "ch. 43 — God verily because he"
+   },
+   {
+    "phrase": "AAGDEEEECEADE",
+    "length": 13,
+    "occurrences": 8,
+    "first_source": "ch. 45 — vain As God liveth whose presence stand the"
+   },
+   {
+    "phrase": "EEDBEEAEF",
+    "length": 9,
+    "occurrences": 11,
+    "first_source": "ch. 12 — Blessed be the name of"
+   },
+   {
+    "phrase": "EEAGDEEEECEAD",
+    "length": 13,
+    "occurrences": 7,
+    "first_source": "ch. 68 — fleeth As God liveth whose presence stand"
+   },
+   {
+    "phrase": "EBECAEEAE",
+    "length": 9,
+    "occurrences": 10,
+    "first_source": "ch. 43 — save because he hath willed"
+   },
+   {
+    "phrase": "FGDEEFEE",
+    "length": 8,
+    "occurrences": 10,
+    "first_source": "ch. 23 — of God wherefore readily"
+   },
+   {
+    "phrase": "AADAGADE",
+    "length": 8,
+    "occurrences": 10,
+    "first_source": "ch. 29 — Abraham and having sat down knees"
+   },
+   {
+    "phrase": "EEGEAEED",
+    "length": 8,
+    "occurrences": 10,
+    "first_source": "ch. 103 — weeping Jesus answered"
+   },
+   {
+    "phrase": "EAAGDEEEECEAD",
+    "length": 13,
+    "occurrences": 6,
+    "first_source": "ch. 50 — Verily say as God liveth whose presence stand"
+   },
+   {
+    "phrase": "EDEAEDFE",
+    "length": 8,
+    "occurrences": 9,
+    "first_source": "ch. 12 — he departed from Jerusalem"
+   },
+   {
+    "phrase": "EAADEEAD",
+    "length": 8,
+    "occurrences": 9,
+    "first_source": "ch. 16 — the mountain and when he had"
+   },
+   {
+    "phrase": "EEADAGADE",
+    "length": 9,
+    "occurrences": 8,
+    "first_source": "ch. 22 — ever And having said Jesus"
+   },
+   {
+    "phrase": "EEADAGAD",
+    "length": 8,
+    "occurrences": 9,
+    "first_source": "ch. 22 — ever And having said"
+   },
+   {
+    "phrase": "ADAGADEE",
+    "length": 8,
+    "occurrences": 9,
+    "first_source": "ch. 29 — and having sat down knees"
+   },
+   {
+    "phrase": "EEEEEGEFGDA",
+    "length": 11,
+    "occurrences": 6,
+    "first_source": "ch. 17 — because he the messenger of God And"
+   },
+   {
+    "phrase": "EAEFGDAD",
+    "length": 8,
+    "occurrences": 8,
+    "first_source": "ch. 1 — greatness of God and"
+   },
+   {
+    "phrase": "EABAAAEE",
+    "length": 8,
+    "occurrences": 8,
+    "first_source": "ch. 24 — father Abraham have mercy"
+   },
+   {
+    "phrase": "CEAEEDEA",
+    "length": 8,
+    "occurrences": 8,
+    "first_source": "ch. 27 — disciples answered We laughed"
+   },
+   {
+    "phrase": "EECFGDEE",
+    "length": 8,
+    "occurrences": 8,
+    "first_source": "ch. 29 — the mercy of God loveth Tell"
+   },
+   {
+    "phrase": "DAGCAEDE",
+    "length": 8,
+    "occurrences": 8,
+    "first_source": "ch. 41 — And having called the"
+   },
+   {
+    "phrase": "EDAFDGEE",
+    "length": 8,
+    "occurrences": 8,
+    "first_source": "ch. 51 — the day of judgment Jesus"
+   },
+   {
+    "phrase": "EEECFGDA",
+    "length": 8,
+    "occurrences": 8,
+    "first_source": "ch. 57 — the elect of God nay"
+   },
+   {
+    "phrase": "EAEEDFED",
+    "length": 8,
+    "occurrences": 8,
+    "first_source": "ch. 78 — Jesus answered If the world"
+   },
+   {
+    "phrase": "EAEBECAEE",
+    "length": 9,
+    "occurrences": 7,
+    "first_source": "ch. 21 — uncleanness because they"
+   },
+   {
+    "phrase": "ECFGDEEFE",
+    "length": 9,
+    "occurrences": 7,
+    "first_source": "ch. 55 — elect of God Wherefore"
+   },
+   {
+    "phrase": "EEBECAEEEA",
+    "length": 10,
+    "occurrences": 6,
+    "first_source": "ch. 18 — Believe me because tell the that"
+   },
+   {
+    "phrase": "EECFGDEEFE",
+    "length": 10,
+    "occurrences": 6,
+    "first_source": "ch. 55 — elect of God Wherefore"
+   },
+   {
+    "phrase": "EEEACCDG",
+    "length": 8,
+    "occurrences": 7,
+    "first_source": "ch. 19 — yourselves the priests according"
+   },
+   {
+    "phrase": "DEEFEEAD",
+    "length": 8,
+    "occurrences": 7,
+    "first_source": "ch. 22 — and thee for ever And"
+   },
+   {
+    "phrase": "GDEEAEED",
+    "length": 8,
+    "occurrences": 7,
+    "first_source": "ch. 26 — God Peter answered"
+   },
+   {
+    "phrase": "AEEEECED",
+    "length": 8,
+    "occurrences": 7,
+    "first_source": "ch. 45 — heart serveth men wretched"
+   },
+   {
+    "phrase": "GEBECAEE",
+    "length": 8,
+    "occurrences": 7,
+    "first_source": "ch. 75 — thought piety because every"
+   },
+   {
+    "phrase": "DAGDEEEE",
+    "length": 8,
+    "occurrences": 7,
+    "first_source": "ch. 96 — answered As God liveth whose presence"
+   },
+   {
+    "phrase": "EEEGEFGDEEA",
+    "length": 11,
+    "occurrences": 5,
+    "first_source": "ch. 39 — the messenger of God Whereupon Adam"
+   },
+   {
+    "phrase": "BECAEEEAE",
+    "length": 9,
+    "occurrences": 6,
+    "first_source": "ch. 18 — because tell the that the"
+   },
+   {
+    "phrase": "AEBECAEEA",
+    "length": 9,
+    "occurrences": 6,
+    "first_source": "ch. 40 — please because ye shall"
+   },
+   {
+    "phrase": "EEECFGDAD",
+    "length": 9,
+    "occurrences": 6,
+    "first_source": "ch. 72 — one elect of God and"
+   },
+   {
+    "phrase": "BECAEEAEEE",
+    "length": 10,
+    "occurrences": 5,
+    "first_source": "ch. 84 — because he spake vehemence"
+   },
+   {
+    "phrase": "EBECAEEAEE",
+    "length": 10,
+    "occurrences": 5,
+    "first_source": "ch. 84 — disciples because he spake vehemence"
+   },
+   {
+    "phrase": "DEECEFGD",
+    "length": 8,
+    "occurrences": 6,
+    "first_source": "ch. 23 — ready the service of God"
+   },
+   {
+    "phrase": "EAGEFGDE",
+    "length": 8,
+    "occurrences": 6,
+    "first_source": "ch. 28 — the angel of God near"
+   },
+   {
+    "phrase": "EAEAEEDF",
+    "length": 8,
+    "occurrences": 6,
+    "first_source": "ch. 43 — lineage James answered Of"
+   },
+   {
+    "phrase": "BECAEEFE",
+    "length": 8,
+    "occurrences": 6,
+    "first_source": "ch. 49 — because they lift the"
+   },
+   {
+    "phrase": "GDEEFEEE",
+    "length": 8,
+    "occurrences": 6,
+    "first_source": "ch. 50 — good therefore they were"
+   },
+   {
+    "phrase": "ADAGEADE",
+    "length": 8,
+    "occurrences": 6,
+    "first_source": "ch. 55 — and angels and men"
+   },
+   {
+    "phrase": "DABECAEE",
+    "length": 8,
+    "occurrences": 6,
+    "first_source": "ch. 61 — day because he"
+   },
+   {
+    "phrase": "EEAFGDEE",
+    "length": 8,
+    "occurrences": 6,
+    "first_source": "ch. 74 — the servants of God Tell me"
+   },
+   {
+    "phrase": "AEDAFDGE",
+    "length": 8,
+    "occurrences": 6,
+    "first_source": "ch. 77 — that the day of judgment"
+   },
+   {
+    "phrase": "EEBAABAA",
+    "length": 8,
+    "occurrences": 6,
+    "first_source": "ch. 88 — condemn others Barnabas And"
+   },
+   {
+    "phrase": "BECAEEEEF",
+    "length": 9,
+    "occurrences": 5,
+    "first_source": "ch. 21 — because they were of"
+   },
+   {
+    "phrase": "EEECEAEED",
+    "length": 9,
+    "occurrences": 5,
+    "first_source": "ch. 20 — here thine country Jesus answered"
+   },
+   {
+    "phrase": "BECAEEAAE",
+    "length": 9,
+    "occurrences": 5,
+    "first_source": "ch. 35 — because he always tempteth"
+   },
+   {
+    "phrase": "AEDAFDGEE",
+    "length": 9,
+    "occurrences": 5,
+    "first_source": "ch. 82 — woman the day of judgement"
+   },
+   {
+    "phrase": "EEEGEAEED",
+    "length": 9,
+    "occurrences": 5,
+    "first_source": "ch. 103 — stranger weeping Jesus answered"
+   },
+   {
+    "phrase": "CEEEEGEFGDA",
+    "length": 11,
+    "occurrences": 4,
+    "first_source": "ch. 36 — except the messenger of God shall"
+   },
+   {
+    "phrase": "EEAAGDEEEECEAD",
+    "length": 14,
+    "occurrences": 3,
+    "first_source": "ch. 50 — progeny Verily say as God liveth whose presence stand"
+   },
+   {
+    "phrase": "AEEBEDEE",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 12 — vanity he rebuked the priests"
+   },
+   {
+    "phrase": "EBECAEEEEF",
+    "length": 10,
+    "occurrences": 4,
+    "first_source": "ch. 21 — uncleanness because they were of"
+   },
+   {
+    "phrase": "DEAEDFEA",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 12 — departed from Jerusalem"
+   },
+   {
+    "phrase": "ADAGAEDE",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 13 — And having passed the"
+   },
+   {
+    "phrase": "GEFGDADA",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 17 — messenger of God And having"
+   },
+   {
+    "phrase": "EFGDADAG",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 17 — messenger of God And having"
+   },
+   {
+    "phrase": "EEBECAEEAE",
+    "length": 10,
+    "occurrences": 4,
+    "first_source": "ch. 109 — overcome misery Because ye have"
+   },
+   {
+    "phrase": "EEAEEDEAEE",
+    "length": 10,
+    "occurrences": 4,
+    "first_source": "ch. 32 — idolaters Jesus answered Verily say the precept"
+   },
+   {
+    "phrase": "EADEEDCE",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 19 — them a devil The disciples"
+   },
+   {
+    "phrase": "AEFGDADA",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 19 — an one of God and a"
+   },
+   {
+    "phrase": "EAEEDAEB",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 21 — Jesus answered am sent but"
+   },
+   {
+    "phrase": "EAEBECAEEE",
+    "length": 10,
+    "occurrences": 4,
+    "first_source": "ch. 21 — uncleanness because they were"
+   },
+   {
+    "phrase": "AEBECAEEEE",
+    "length": 10,
+    "occurrences": 4,
+    "first_source": "ch. 21 — uncleanness because they were"
+   },
+   {
+    "phrase": "GDADEEAD",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 21 — God and then he said"
+   },
+   {
+    "phrase": "FGDACCDG",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 21 — of God according"
+   },
+   {
+    "phrase": "EEDBEFEE",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 26 — people stoned before the"
+   },
+   {
+    "phrase": "DABAAAEE",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 26 — replied Abraham was seven"
+   },
+   {
+    "phrase": "AEEBECAEEE",
+    "length": 10,
+    "occurrences": 4,
+    "first_source": "ch. 26 — shall me evil because serve"
+   },
+   {
+    "phrase": "FAEADEFE",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 27 — father said the festival"
+   },
+   {
+    "phrase": "EEDGEFGD",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 29 — the knowledge of God"
+   },
+   {
+    "phrase": "AFEEAEED",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 30 — eternal life Jesus answered"
+   },
+   {
+    "phrase": "FAEAEECE",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 31 — of Israel have mercy thee"
+   },
+   {
+    "phrase": "EBECAEEACE",
+    "length": 10,
+    "occurrences": 4,
+    "first_source": "ch. 85 — tell because he a creature"
+   },
+   {
+    "phrase": "AEAEEDFA",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 43 — James answered Of Isaac"
+   },
+   {
+    "phrase": "EAEEAFGD",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 45 — ye are servants of God"
+   },
+   {
+    "phrase": "EFGDAAEE",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 46 — prophets of God that at the time"
+   },
+   {
+    "phrase": "DAEBEEEE",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 50 — and a sinner Believe me"
+   },
+   {
+    "phrase": "EFGDADEA",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 54 — messenger of God and he shall"
+   },
+   {
+    "phrase": "DEAEEDBE",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 64 — And Jesus answered be"
+   },
+   {
+    "phrase": "AEFGDEEA",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 65 — a one of God whereas"
+   },
+   {
+    "phrase": "EAGDADAD",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 82 — thee that God and and"
+   },
+   {
+    "phrase": "EEEBAABA",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 83 — anyone here Barnabas"
+   },
+   {
+    "phrase": "ACCDGAEE",
+    "length": 8,
+    "occurrences": 5,
+    "first_source": "ch. 85 — Accordingly hateth the"
+   },
+   {
+    "phrase": "EECEEEEGEFGDA",
+    "length": 13,
+    "occurrences": 3,
+    "first_source": "ch. 36 — come except the messenger of God shall"
+   },
+   {
+    "phrase": "AGDEEEECEADEC",
+    "length": 13,
+    "occurrences": 3,
+    "first_source": "ch. 45 — As God liveth whose presence stand the hypocrite"
+   },
+   {
+    "phrase": "AEEEADEFCAED",
+    "length": 12,
+    "occurrences": 3,
+    "first_source": "ch. 29 — have surely heard myself called"
+   },
+   {
+    "phrase": "DEEEGEFGDEEA",
+    "length": 12,
+    "occurrences": 3,
+    "first_source": "ch. 39 — Mohammed the messenger of God Whereupon Adam"
+   },
+   {
+    "phrase": "EEADFEEAGDEEEECEAD",
+    "length": 18,
+    "occurrences": 2,
+    "first_source": "ch. 68 — sheep and fleeth As God liveth whose presence stand"
+   },
+   {
+    "phrase": "EAGDACEAEDEE",
+    "length": 12,
+    "occurrences": 3,
+    "first_source": "ch. 128 — great God hath created the universe"
+   },
+   {
+    "phrase": "EECFGDEEFEE",
+    "length": 11,
+    "occurrences": 3,
+    "first_source": "ch. 55 — elect of God Wherefore every"
+   },
+   {
+    "phrase": "EECFGDEEFEA",
+    "length": 11,
+    "occurrences": 3,
+    "first_source": "ch. 79 — the mercy of God Wherefore at"
+   },
+   {
+    "phrase": "AEEEEGEFGDA",
+    "length": 11,
+    "occurrences": 3,
+    "first_source": "ch. 54 — awake the messenger of God and"
+   },
+   {
+    "phrase": "DGACEADECBE",
+    "length": 11,
+    "occurrences": 3,
+    "first_source": "ch. 82 — find grace and mercy before"
+   },
+   {
+    "phrase": "EEFAEAEEEAAAADEE",
+    "length": 16,
+    "occurrences": 2,
+    "first_source": "ch. 75 — prayer tell for an example There was a man paid wherefore"
+   },
+   {
+    "phrase": "EAEEDAGDAEECADE",
+    "length": 15,
+    "occurrences": 2,
+    "first_source": "ch. 27 — They answered May God have mercy Said Jesus"
+   },
+   {
+    "phrase": "DEEBEEDBEE",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 12 — created thee Blessed be the"
+   },
+   {
+    "phrase": "EBECAEEEAG",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 105 — senses because even hath God"
+   },
+   {
+    "phrase": "EBECAEEEFE",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 43 — verily because he perfect"
+   },
+   {
+    "phrase": "EFGDEAEEDE",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 44 — sent from God Then answered Jesus"
+   },
+   {
+    "phrase": "BECAEEAEFA",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 89 — because they have faith"
+   },
+   {
+    "phrase": "EEAEEDADEA",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 70 — prophets Jesus answered And ye what"
+   },
+   {
+    "phrase": "EDBECAEEEE",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 21 — single word because they were"
+   },
+   {
+    "phrase": "EFAEEEAEED",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 45 — befall thee Jesus answered"
+   },
+   {
+    "phrase": "FAEEEAEEDE",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 45 — befall thee Jesus answered Verily"
+   },
+   {
+    "phrase": "GDADEEADAD",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 21 — God and then he said woman daughter"
+   },
+   {
+    "phrase": "EADEDCEEAE",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 22 — Then said the disciples Tell master"
+   },
+   {
+    "phrase": "EEADAGADEA",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 22 — ever And having said Jesus sat"
+   },
+   {
+    "phrase": "EADEEEADAE",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 30 — he had risen the he said Take"
+   },
+   {
+    "phrase": "CEAEEDEAAE",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 82 — teach Jesus answered Knowest woman that the"
+   },
+   {
+    "phrase": "EBECAEGDEA",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 36 — me because God willeth and"
+   },
+   {
+    "phrase": "EEADGDADAB",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 41 — thee Then said God And hath robbed"
+   },
+   {
+    "phrase": "EEBECAEGDE",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 36 — after me because God willeth"
+   },
+   {
+    "phrase": "ADAEAEGDAE",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 94 — said May please God that there"
+   },
+   {
+    "phrase": "AGDCEAEDEE",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 39 — spat God created everything"
+   },
+   {
+    "phrase": "CEBECAEEEA",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 45 — hypocrites because their reward"
+   },
+   {
+    "phrase": "EEEEDGEFGD",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 49 — secure thee the judgment of God"
+   },
+   {
+    "phrase": "EEEAGFEDAD",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 92 — weep Then Jesus having lifted hand"
+   },
+   {
+    "phrase": "GEADEFEEEE",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 93 — great multitude of horsemen whereby"
+   },
+   {
+    "phrase": "EADEEDEBEA",
+    "length": 10,
+    "occurrences": 3,
+    "first_source": "ch. 148 — true said the elder but meant"
+   },
+   {
+    "phrase": "AEFGDEAEEDEEAA",
+    "length": 14,
+    "occurrences": 2,
+    "first_source": "ch. 44 — art sent from God Then answered Jesus Verily say that"
+   },
+   {
+    "phrase": "EECEEEEGEFGDAA",
+    "length": 14,
+    "occurrences": 2,
+    "first_source": "ch. 57 — have mercy them The messenger of God shall answer"
+   },
+   {
+    "phrase": "DEABBADAEEEEDE",
+    "length": 14,
+    "occurrences": 2,
+    "first_source": "ch. 45 — And the sabbath day he entered the"
+   },
+   {
+    "phrase": "EEEGDACEDGEEDA",
+    "length": 14,
+    "occurrences": 2,
+    "first_source": "ch. 50 — intolerable punishment when God shall come judge the world many"
+   },
+   {
+    "phrase": "EECEAGDGEFEAEE",
+    "length": 14,
+    "occurrences": 2,
+    "first_source": "ch. 54 — themselves protection Next shall God give life all the elect"
+   },
+   {
+    "phrase": "ADEEEEEGEFGDA",
+    "length": 13,
+    "occurrences": 2,
+    "first_source": "ch. 140 — had even the messenger of God have"
+   },
+   {
+    "phrase": "EAEDADEABEFEA",
+    "length": 13,
+    "occurrences": 2,
+    "first_source": "ch. 35 — created thousand years before aught"
+   },
+   {
+    "phrase": "ECAEEAGEGABEA",
+    "length": 13,
+    "occurrences": 2,
+    "first_source": "ch. 13 — there came the angel Gabriel saying"
+   },
+   {
+    "phrase": "EDADEDCEEADEA",
+    "length": 13,
+    "occurrences": 2,
+    "first_source": "ch. 77 — assuredly said the disciples Then said Jesus mad"
+   },
+   {
+    "phrase": "ECEADBECAEEAA",
+    "length": 13,
+    "occurrences": 2,
+    "first_source": "ch. 35 — disobedience and because he always"
+   },
+   {
+    "phrase": "DAEECEDADEDEE",
+    "length": 13,
+    "occurrences": 2,
+    "first_source": "ch. 96 — God have mercy the world and send messenger"
+   },
+   {
+    "phrase": "ABEEAGEGABEA",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 1 — chamber the angel Gabriel and"
+   },
+   {
+    "phrase": "AEBECAEEEEFE",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 21 — uncleanness because they were of the"
+   },
+   {
+    "phrase": "EAEEDAEEAEEA",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 38 — Then answered Master let wash ourselves as"
+   },
+   {
+    "phrase": "EEAEADEEAAEA",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 16 — the heaven and the earth at one and"
+   },
+   {
+    "phrase": "EEAEEDEEAEEE",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 17 — he Jesus answered There are written the"
+   },
+   {
+    "phrase": "EEEEGEFGDAAA",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 55 — be the messenger of God shall say adore"
+   },
+   {
+    "phrase": "DECEEDEEADAA",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 41 — deceived these and hast made"
+   },
+   {
+    "phrase": "AEEEAEEDEDCE",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 101 — falleth true true answered the disciples"
+   },
+   {
+    "phrase": "EEEEADCEADBE",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 138 — house where Jesus was disciples and besought"
+   },
+   {
+    "phrase": "EBEAFEGEAACE",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 91 — arose by reason of the great miracles"
+   },
+   {
+    "phrase": "EEEEAEEDAEAD",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 71 — Whereupon every one answered Amen And"
+   },
+   {
+    "phrase": "DEEAEEDFEDEE",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 217 — die near the end of the world Wherefore"
+   },
+   {
+    "phrase": "AEABAAAEEDEE",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 24 — flame Abraham answered remember"
+   },
+   {
+    "phrase": "EEEADEEDABAA",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 28 — men the priests and questioned Abraham"
+   },
+   {
+    "phrase": "EECFGDEEFEEE",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 55 — elect of God Wherefore every"
+   },
+   {
+    "phrase": "ECBEADAEEADE",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 142 — the scribes and Pharisees and see"
+   },
+   {
+    "phrase": "EAEADEEDEBEA",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 149 — fresh water Said the elder brother art"
+   },
+   {
+    "phrase": "DDAEAEEDAEEE",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 43 — seed do James answered master tell promise"
+   },
+   {
+    "phrase": "EEEAEAGAEEAF",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 84 — ye when ye are making prayer Ye wash from"
+   },
+   {
+    "phrase": "AAEEEEGEFGDA",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 54 — awake the messenger of God and"
+   },
+   {
+    "phrase": "EDAEEECFGDAD",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 90 — saved all the elect of God And"
+   },
+   {
+    "phrase": "EAGDGEEADEAE",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 68 — punishment that God give hell and then what ye"
+   },
+   {
+    "phrase": "GDGACEADECBE",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 195 — God grace and mercy beautifieth"
+   },
+   {
+    "phrase": "EDFGDBBECAEE",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 89 — friends of God But because they"
+   },
+   {
+    "phrase": "DEEDDCEDEGEA",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 129 — desire word disciples drew nigh Jesus after"
+   },
+   {
+    "phrase": "EABBDEEDEEAB",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 156 — The man born blind replied Neither Abraham"
+   },
+   {
+    "phrase": "EAEBEDEBCEDA",
+    "length": 12,
+    "occurrences": 2,
+    "first_source": "ch. 208 — Jerusalem beyond the brook Cedron saying"
+   },
+   {
+    "phrase": "EEAEFGDADEE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 98 — Jesus the name of God And he the"
+   },
+   {
+    "phrase": "EAEEDEEEEAD",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 32 — true answered every one Then said"
+   },
+   {
+    "phrase": "EBECAEEEEAE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 106 — departeth because the returneth any more"
+   },
+   {
+    "phrase": "BECAEEEAGEA",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 145 — because they knew that through their traditions"
+   },
+   {
+    "phrase": "AEADECEEDEE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 41 — reprobate hast deceived these"
+   },
+   {
+    "phrase": "DAEDADEEFEA",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 50 — judged saved And wherefore man"
+   },
+   {
+    "phrase": "AEDEEFEAEEC",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 76 — cultivated therefore have received"
+   },
+   {
+    "phrase": "EAEEEAEEDAG",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 30 — the law The tempter answered saying"
+   },
+   {
+    "phrase": "BEEDAEEAEED",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 16 — Blessed are the hate the delights"
+   },
+   {
+    "phrase": "EEAEEDEEEBE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 136 — hell Jesus answered Everyone be"
+   },
+   {
+    "phrase": "DABECAEEAGE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 72 — Judas because the angel"
+   },
+   {
+    "phrase": "EADAGADEADE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 81 — life And having said Jesus made"
+   },
+   {
+    "phrase": "AEECADEAEED",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 19 — have mercy and hearken the words"
+   },
+   {
+    "phrase": "EEAEFEAEEFD",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 148 — single example of the Pharisees of old"
+   },
+   {
+    "phrase": "AEAEEDFAEEA",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 73 — man Jesus answered four ways tempteth that"
+   },
+   {
+    "phrase": "EAFFGEDADAE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 21 — were affrighted and prayed"
+   },
+   {
+    "phrase": "DEEAEEDAEBD",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 173 — end Peter answered Shall then body"
+   },
+   {
+    "phrase": "DADEEADADEC",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 46 — God And when he had said the chiefpriests"
+   },
+   {
+    "phrase": "DEADEDCEEAE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 22 — God Then said the disciples Tell master"
+   },
+   {
+    "phrase": "DEAGECAEDEE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 41 — called the angel Michael holdeth the"
+   },
+   {
+    "phrase": "FAEABAAEEEA",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 24 — father Abraham house there are"
+   },
+   {
+    "phrase": "DBEEDCEAEED",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 26 — credible The disciples answered"
+   },
+   {
+    "phrase": "AEGDAEBEABE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 151 — please God that we be able"
+   },
+   {
+    "phrase": "EDEEADAGAEA",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 145 — tarried listen Jesus said again Elijah"
+   },
+   {
+    "phrase": "EEEAGAEDEAE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 31 — given thee hath granted health The"
+   },
+   {
+    "phrase": "AEEAADAGADE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 46 — an elephant And having said he"
+   },
+   {
+    "phrase": "EAEEADEFGDA",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 131 — eaten all the ones and prophets of God And"
+   },
+   {
+    "phrase": "EEEADCEAEDE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 129 — leper Jesus had cleansed invited"
+   },
+   {
+    "phrase": "EEBECAEGDEA",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 36 — after me because God willeth and"
+   },
+   {
+    "phrase": "GDEEFEAEEEA",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 96 — God wherefore pray thee the name"
+   },
+   {
+    "phrase": "EEEEEGDGAEE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 114 — have merit Tell me when God gave the"
+   },
+   {
+    "phrase": "AEEEADAGADE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 50 — rather serve And having said he"
+   },
+   {
+    "phrase": "EDEEAEEDFED",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 220 — reserved me near the end of the world"
+   },
+   {
+    "phrase": "DEEEEGEFGDA",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 54 — wickedness The messenger of God shall"
+   },
+   {
+    "phrase": "CEADAEAEDEA",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 63 — certain days Jesus passed near"
+   },
+   {
+    "phrase": "EADEEADCBEA",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 68 — Then said Jesus priests and scribes and"
+   },
+   {
+    "phrase": "EBEDECEEDFA",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 70 — themselves be deceived of Satan"
+   },
+   {
+    "phrase": "FGDEEFEAEEE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 96 — of God Therefore pray thee tell"
+   },
+   {
+    "phrase": "BBECAEEAEFA",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 89 — But because they have faith"
+   },
+   {
+    "phrase": "AGEADEFEEEE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 93 — a great multitude of horsemen whereby"
+   },
+   {
+    "phrase": "EEDDAAEEAEE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 113 — after the midday prayer they ate Jesus"
+   },
+   {
+    "phrase": "EADAGDCEAED",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 123 — even as day God created"
+   },
+   {
+    "phrase": "DAGDCEAEDEE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 152 — answered hath God created seeing"
+   },
+   {
+    "phrase": "EADEEDEBEAA",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 148 — true said the elder but meant say"
+   },
+   {
+    "phrase": "EGEGEAEEDBE",
+    "length": 11,
+    "occurrences": 2,
+    "first_source": "ch. 149 — given spring The younger answered brother"
+   },
+   {
+    "phrase": "AGEGABEAEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 13 — angel Gabriel answered"
+   },
+   {
+    "phrase": "GEDEAEDADE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 1 — angel departed and the"
+   },
+   {
+    "phrase": "EAEFGDADAE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 19 — yet an one of God and a prophet"
+   },
+   {
+    "phrase": "EACEDEDEEA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 12 — Then ascended Jesus the place"
+   },
+   {
+    "phrase": "ACEAEDEEGE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 18 — hath created everything there"
+   },
+   {
+    "phrase": "AEEBEDEEFE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 12 — vanity he rebuked the priests for their"
+   },
+   {
+    "phrase": "BECAEEEAEA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 112 — because never have harboured"
+   },
+   {
+    "phrase": "EEFEADEEAE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 31 — Therefore said he None shall eat"
+   },
+   {
+    "phrase": "EEAEEDEGDA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 39 — pride Jesus answered When God had"
+   },
+   {
+    "phrase": "EAAEAEADEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 48 — them all that we have And ye see"
+   },
+   {
+    "phrase": "DGDADEEADA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 21 — prayed God and then he said woman"
+   },
+   {
+    "phrase": "GEFGDADAGA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 17 — messenger of God And having said"
+   },
+   {
+    "phrase": "EFGDEEFEEA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 23 — service of God wherefore readily"
+   },
+   {
+    "phrase": "DEEFAEADEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 22 — guard the house of master and expose"
+   },
+   {
+    "phrase": "DAEECGDAEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 17 — said Have mercy God have mercy"
+   },
+   {
+    "phrase": "AGADEADEAE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 18 — Having said Jesus said Ye have"
+   },
+   {
+    "phrase": "AGADEADEEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 112 — Having said Jesus said Ye needs"
+   },
+   {
+    "phrase": "AEEFGDAGDE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 18 — feather the of God Shall God then"
+   },
+   {
+    "phrase": "CEAEDEEGEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 18 — created everything there"
+   },
+   {
+    "phrase": "BECAEEFEAE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 129 — because they feared"
+   },
+   {
+    "phrase": "EEEDCEEEED",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 21 — people The disciples were moved"
+   },
+   {
+    "phrase": "AEAEEDAEAG",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 75 — Bartholomew answered master what ought"
+   },
+   {
+    "phrase": "DEEABECAEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 50 — desert pray because he"
+   },
+   {
+    "phrase": "AEEECEEDEG",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 92 — eat When they perceived the governor"
+   },
+   {
+    "phrase": "EEEEEFEEGD",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 49 — before the time Wherefore the God"
+   },
+   {
+    "phrase": "EDBECAEECE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 69 — other world because the wicked"
+   },
+   {
+    "phrase": "EDEEEDCEEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 21 — uncircumcised people The disciples were"
+   },
+   {
+    "phrase": "EBEFEEEEEF",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 49 — judge before the time Wherefore"
+   },
+   {
+    "phrase": "ECEEAEEDEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 97 — prophets come Jesus answered There"
+   },
+   {
+    "phrase": "ECEAEBECAE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 21 — their uncleanness because"
+   },
+   {
+    "phrase": "ADEEFAEADE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 22 — guard the house of master and expose"
+   },
+   {
+    "phrase": "EFAEADEEEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 26 — hate father and mother Jesus replied"
+   },
+   {
+    "phrase": "EDEEABECAE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 23 — circumcised the earth because"
+   },
+   {
+    "phrase": "ABEEDCEDEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 57 — shall be reduced Wherefore"
+   },
+   {
+    "phrase": "EDEDBEEEAD",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 26 — answered He would believe mad"
+   },
+   {
+    "phrase": "GEEFAEADEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 26 — giver When father and mother every"
+   },
+   {
+    "phrase": "EBECAEEFEC",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 49 — them because they lift the scepter"
+   },
+   {
+    "phrase": "BECAEEFAEF",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 26 — because the father of"
+   },
+   {
+    "phrase": "AAAEEEADAE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 95 — mortal as are other men And have"
+   },
+   {
+    "phrase": "AEEECEAEED",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 29 — calleth me The voice answered"
+   },
+   {
+    "phrase": "DBECAEAEEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 149 — answered Because have yet learned"
+   },
+   {
+    "phrase": "FAAEAGEEEA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 31 — faith that he hath given thee hath"
+   },
+   {
+    "phrase": "EDEAAEEDAA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 31 — healed The man answered At what"
+   },
+   {
+    "phrase": "EEGDFAEEEA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 31 — There the God of Israel the true and"
+   },
+   {
+    "phrase": "EEEACFCEFA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 32 — Render me the sacrifice of praise"
+   },
+   {
+    "phrase": "EEADEFECBE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 32 — Thereupon said one of the scribes"
+   },
+   {
+    "phrase": "AADEEFEEDE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 40 — unclean and therefore he drive"
+   },
+   {
+    "phrase": "CAEAEFFEED",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 42 — because have suffered"
+   },
+   {
+    "phrase": "EDFEAEADEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 35 — departed from Jerusalem and went the"
+   },
+   {
+    "phrase": "DBECAEEAAF",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 136 — And because he hath human flesh"
+   },
+   {
+    "phrase": "DBECAEEAGE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 65 — called because the angel"
+   },
+   {
+    "phrase": "EEBECAEAAA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 36 — greater torments Because Satan had"
+   },
+   {
+    "phrase": "BECAEGDEEC",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 127 — because through pride he incorrigible"
+   },
+   {
+    "phrase": "EEDABEEEEA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 38 — burden like idolatry Believe me that"
+   },
+   {
+    "phrase": "ADAAGEAEAE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 39 — advantage trample that piece"
+   },
+   {
+    "phrase": "EDEEGEFGDA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 39 — Mohammed messenger of God Have"
+   },
+   {
+    "phrase": "AADAGCAEDE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 41 — travail And having called the"
+   },
+   {
+    "phrase": "DEADBECAEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 41 — and he said Because reprobate"
+   },
+   {
+    "phrase": "CEADECEEDA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 217 — seducer hast deceived all"
+   },
+   {
+    "phrase": "EEADEEDEBE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 148 — Israel true said the elder but meant"
+   },
+   {
+    "phrase": "DEBECAEEFE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 76 — husbandmen Because the first knew"
+   },
+   {
+    "phrase": "DEBECAEEAE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 101 — and ye Because he hath love"
+   },
+   {
+    "phrase": "EAEFGDAAEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 46 — open many prophets of God that at the time"
+   },
+   {
+    "phrase": "EFGDADEEAD",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 46 — ones of God And when he had"
+   },
+   {
+    "phrase": "EFGDAEEDED",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 51 — peace if God say these words me depart"
+   },
+   {
+    "phrase": "ADEEEADBGE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 134 — and the sense and bringeth"
+   },
+   {
+    "phrase": "DEEDBECAEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 51 — answered Never Lord because he"
+   },
+   {
+    "phrase": "DADGDAEAEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 55 — God And God shall speak messenger"
+   },
+   {
+    "phrase": "EDADEAGAAG",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 54 — raised shall sound trumpet again saying"
+   },
+   {
+    "phrase": "ACAEDBECAE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 65 — was called because"
+   },
+   {
+    "phrase": "BECAEEAGEG",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 72 — because the angel Gabriel"
+   },
+   {
+    "phrase": "EAEFEEEFAE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 68 — the sake of the people of Israel"
+   },
+   {
+    "phrase": "AEBBECAEEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 73 — pleasure but because he knoweth"
+   },
+   {
+    "phrase": "EBBECAEEEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 159 — them but because they persecute"
+   },
+   {
+    "phrase": "EADADFAEAA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 74 — cause saith David father that ascend"
+   },
+   {
+    "phrase": "EEAFGDEEEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 74 — the servants of God Tell me he examineth"
+   },
+   {
+    "phrase": "EEEGEEAGEA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 76 — wherefore there owing thee a great"
+   },
+   {
+    "phrase": "FDEEDEEEEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 110 — For indeed every one even"
+   },
+   {
+    "phrase": "EDEEEADADD",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 147 — angered when he heard and would"
+   },
+   {
+    "phrase": "CEADECFGDA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 81 — grace and mercy of God And"
+   },
+   {
+    "phrase": "EAEECACEEA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 83 — one another Perchance some wayfarer"
+   },
+   {
+    "phrase": "EAGEBECAEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 83 — likeness among men because thine"
+   },
+   {
+    "phrase": "DEDEBECAEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 85 — answered He doth well because he"
+   },
+   {
+    "phrase": "AEFEDFEABE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 86 — vanities of the world if he shall be"
+   },
+   {
+    "phrase": "ECACEAAAAE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 86 — perchance a man shall have"
+   },
+   {
+    "phrase": "DDBEEEEADE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 157 — did believe they said the"
+   },
+   {
+    "phrase": "EEECACEAGD",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 127 — there perchance any good"
+   },
+   {
+    "phrase": "AEEAAGEEFE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 99 — a little more that was right wherefore"
+   },
+   {
+    "phrase": "ECBEAEEDEE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 109 — the such oblivion Then answered he writeth"
+   },
+   {
+    "phrase": "EAEEDEEGDE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 149 — younger answered He kept good the"
+   },
+   {
+    "phrase": "EAEFGDGEEA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 126 — the name of God give health"
+   },
+   {
+    "phrase": "FAEBECAEEA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 127 — famine because they have"
+   },
+   {
+    "phrase": "AEEFEFEADE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 134 — Satan joineth himself the flesh and the"
+   },
+   {
+    "phrase": "BECAEEEBEG",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 138 — because here began"
+   },
+   {
+    "phrase": "EGFAEADEAE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 160 — the kings of Israel and their tyrants writeth"
+   },
+   {
+    "phrase": "ABEABEDAGA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 142 — shall be able do anything and"
+   },
+   {
+    "phrase": "EEEECFDEDE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 145 — Pharisees were confounded when"
+   },
+   {
+    "phrase": "DCEAEDAGDA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 152 — had created as God hath"
+   },
+   {
+    "phrase": "EEABBDAEED",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 157 — sinner The man born blind answered"
+   },
+   {
+    "phrase": "AEBEEDEADA",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 188 — have been sold Then said Haggai"
+   },
+   {
+    "phrase": "AEECEFEADE",
+    "length": 10,
+    "occurrences": 2,
+    "first_source": "ch. 217 — cause the chief priests and the"
+   }
+  ]
+ },
+ "conjunctive_verdict": "UNBUILT"
+}

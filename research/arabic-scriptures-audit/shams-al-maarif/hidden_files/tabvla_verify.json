@@ -1,0 +1,212 @@
+{
+ "squares": {
+  "Saturn 3x3": {
+   "n": 3,
+   "rows": [
+    15,
+    15,
+    15
+   ],
+   "cols": [
+    15,
+    15,
+    15
+   ],
+   "d1": 15,
+   "d2": 15,
+   "total": 45,
+   "is_perm": true,
+   "magic": true,
+   "const": 15,
+   "formula": 15
+  },
+  "Jupiter 4x4": {
+   "n": 4,
+   "rows": [
+    34,
+    34,
+    34,
+    34
+   ],
+   "cols": [
+    34,
+    34,
+    34,
+    34
+   ],
+   "d1": 34,
+   "d2": 34,
+   "total": 136,
+   "is_perm": true,
+   "magic": true,
+   "const": 34,
+   "formula": 34
+  },
+  "Mars 5x5": {
+   "n": 5,
+   "rows": [
+    65,
+    65,
+    65,
+    65,
+    65
+   ],
+   "cols": [
+    65,
+    65,
+    65,
+    65,
+    65
+   ],
+   "d1": 65,
+   "d2": 65,
+   "total": 325,
+   "is_perm": true,
+   "magic": true,
+   "const": 65,
+   "formula": 65
+  },
+  "Sun 6x6": {
+   "n": 6,
+   "rows": [
+    111,
+    111,
+    111,
+    111,
+    111,
+    111
+   ],
+   "cols": [
+    111,
+    111,
+    111,
+    111,
+    111,
+    111
+   ],
+   "d1": 111,
+   "d2": 111,
+   "total": 666,
+   "is_perm": true,
+   "magic": true,
+   "const": 111,
+   "formula": 111
+  },
+  "Venus 7x7": {
+   "n": 7,
+   "rows": [
+    175,
+    175,
+    175,
+    175,
+    175,
+    175,
+    175
+   ],
+   "cols": [
+    175,
+    175,
+    175,
+    175,
+    175,
+    175,
+    175
+   ],
+   "d1": 175,
+   "d2": 175,
+   "total": 1225,
+   "is_perm": true,
+   "magic": true,
+   "const": 175,
+   "formula": 175
+  },
+  "Mercury 8x8": {
+   "n": 8,
+   "rows": [
+    260,
+    260,
+    260,
+    260,
+    260,
+    260,
+    260,
+    260
+   ],
+   "cols": [
+    260,
+    260,
+    260,
+    260,
+    260,
+    260,
+    260,
+    260
+   ],
+   "d1": 260,
+   "d2": 260,
+   "total": 2080,
+   "is_perm": true,
+   "magic": true,
+   "const": 260,
+   "formula": 260
+  },
+  "Moon 9x9": {
+   "n": 9,
+   "rows": [
+    369,
+    369,
+    369,
+    369,
+    369,
+    369,
+    369,
+    369,
+    369
+   ],
+   "cols": [
+    369,
+    369,
+    369,
+    369,
+    369,
+    369,
+    369,
+    369,
+    369
+   ],
+   "d1": 369,
+   "d2": 369,
+   "total": 3321,
+   "is_perm": true,
+   "magic": true,
+   "const": 369,
+   "formula": 369
+  }
+ },
+ "checks": {
+  "Allah (Mashriqi)": [
+   66,
+   66
+  ],
+  "Muhammad (Mashriqi)": [
+   92,
+   92
+  ],
+  "Basmala full (Mashriqi)": [
+   786,
+   786
+  ],
+  "Buduh B+D+W+H (Mashriqi)": [
+   20,
+   20
+  ],
+  "Abjad total, all 28 (Mashriqi)": [
+   5995,
+   5995
+  ],
+  "Abjad total, all 28 (Maghrebi)": [
+   5995,
+   5995
+  ]
+ }
+}
