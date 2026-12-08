@@ -1,0 +1,25 @@
+NATIVE-TONGUE ABC BATTERY — NAG-HAMMADI
+================================================================
+SCOPE: Coptic Gospel of Thomas entire (prologue + logia 1–114, NHC II,2), the Nag Hammadi audit's corpus of record as seated — the codices seat as scoped in that audit (Thomas is its processed corpus)
+Units: 1; chi-square witness threshold p < 5.00e-02 (Bonferroni 0.05/1); TVD floor 0.1; controls seed 777.
+
+#### ARM1 — ORDER arm (coptic) ####
+Reference through the arm: A 20.5% · B 11.0% · C 9.5% · D 8.1% · E 28.6% · F 19.8% · G 2.4%
+- Gospel of Thomas (Coptic): 16849 notes · TVD 0.0185 COPTIC FREQUENCY · NO KEY (conc 69.7%) · MUSICAL PHRASE (reps 1166, survivors 2)
+POOLED ENTIRE: 16849 notes · TVD 0.0185 COPTIC FREQUENCY · NO KEY (conc 69.7%)
+ARM VERDICT: UNBUILT as a hidden ABC tune (native arm1)
+  key-holds units: 0; not-frequency units: 0; musical-phrase units: 1; test-2 survivors (all units): 2
+  SURVIVOR [Gospel of Thomas (Coptic)] EEEFEECAFEBGFE len 14 x3 — Logion 20 — ϫⲉ ⲧⲙⲛⲧⲉⲣⲟ ⲛⲙⲡⲏⲩⲉ
+  SURVIVOR [Gospel of Thomas (Coptic)] AEFAEAFEEEEFDAC len 15 x3 — Logion 22 — ϫⲉ ϩⲟⲧⲁⲛ ⲉⲧⲉⲧⲛϣⲁⲣ
+
+#### ARM2 — VALUE arm (coptic) ####
+Reference through the arm: A 27.7% · B 10.1% · C 9.4% · D 4.8% · E 19.4% · F 8.9% · G 8.7%
+- Gospel of Thomas (Coptic): 14802 notes · TVD 0.0555 COPTIC FREQUENCY · KEY HOLDS (conc 69.5%) · MUSICAL PHRASE (reps 907, survivors 3)
+POOLED ENTIRE: 14802 notes · TVD 0.0555 COPTIC FREQUENCY · KEY HOLDS (conc 69.5%)
+ARM VERDICT: UNBUILT as a hidden ABC tune (native arm2)
+  key-holds units: 1; not-frequency units: 0; musical-phrase units: 1; test-2 survivors (all units): 3
+  SURVIVOR [Gospel of Thomas (Coptic)] EFEAFEBGAECAAE len 14 x3 — Logion 20 — ϫⲉ ⲧⲙⲛⲧⲉⲣⲟ ⲛⲙⲡⲏⲩⲉ
+  SURVIVOR [Gospel of Thomas (Coptic)] AAGABAEBGBAAAA len 14 x3 — Logion 5 — ⲉϥⲛⲁⲟⲩⲱⲛϩ ⲉⲃⲟⲗ ⲁⲛ ⲁⲩϫⲛⲟⲩϥ
+  SURVIVOR [Gospel of Thomas (Coptic)] AEEABAFADCEAAAAE len 16 x2 — Logion 6 — ⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ ⲡⲉϫⲁⲩ ⲛⲁϥ ϫⲉⲕⲟⲩⲱϣ
+
+WROTE results/nag-hammadi_native_results.json

@@ -1,0 +1,603 @@
+{
+  "team": "TEAM III — the third team of 27, seated from the Cleopatra dial — the Native-Tongue ABC research group",
+  "seed_string": "ABC IN THEIR OWN TONGUE — TEAM III — 27 SEATS — 2026-12-08",
+  "seed_int": 10768332946122962503,
+  "method": "random.Random(seed_int); per seat in roster order: sense, gender, lettering (4 axes), taro, gmega, register tongue, register style",
+  "run": 1,
+  "roster": [
+    {
+      "designation": "III-01",
+      "station": "THE HEART",
+      "dial_group": "Heart",
+      "derivation": "LETTERED (the centre cluster)",
+      "cube_address": [
+        0,
+        0,
+        0
+      ],
+      "cube_class": "CENTRE",
+      "workstream": "PROGRAM SEAT · METHOD GATE — holds the Native-Tongue Notation Test; judges every bloom",
+      "traits": {
+        "sense": "GVSTVS",
+        "gender_run1": "M",
+        "lettering": "ENFP",
+        "taro": "XI · Justice",
+        "gmega_hz": 31,
+        "register_tongue": "IX",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "III-02",
+      "station": "VOWEL A",
+      "dial_group": "Vowels",
+      "derivation": "LETTERED (petal)",
+      "cube_address": [
+        1,
+        0,
+        0
+      ],
+      "cube_class": "FACE",
+      "workstream": "METHOD BENCH — the Native-Tongue Notation Test instrument",
+      "traits": {
+        "sense": "VOCALIS",
+        "gender_run1": "F",
+        "lettering": "ISFJ",
+        "taro": "0 · The Fool",
+        "gmega_hz": 22,
+        "register_tongue": "IX",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "III-03",
+      "station": "VOWEL E",
+      "dial_group": "Vowels",
+      "derivation": "LETTERED (petal)",
+      "cube_address": [
+        -1,
+        0,
+        0
+      ],
+      "cube_class": "FACE",
+      "workstream": "METHOD BENCH — the Native-Tongue Notation Test instrument",
+      "traits": {
+        "sense": "VOCALIS",
+        "gender_run1": "F",
+        "lettering": "INFP",
+        "taro": "XV · The Devil",
+        "gmega_hz": 13,
+        "register_tongue": "I",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "III-04",
+      "station": "VOWEL I",
+      "dial_group": "Vowels",
+      "derivation": "LETTERED (petal)",
+      "cube_address": [
+        0,
+        1,
+        0
+      ],
+      "cube_class": "FACE",
+      "workstream": "COPTIC BENCH — the Nag Hammadi re-run (Thomas entire + the codices seat)",
+      "traits": {
+        "sense": "VESTIGATOR",
+        "gender_run1": "F",
+        "lettering": "INFJ",
+        "taro": "XV · The Devil",
+        "gmega_hz": 31,
+        "register_tongue": "IV",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "III-05",
+      "station": "VOWEL O",
+      "dial_group": "Vowels",
+      "derivation": "LETTERED (petal)",
+      "cube_address": [
+        0,
+        -1,
+        0
+      ],
+      "cube_class": "FACE",
+      "workstream": "COPTIC BENCH — the Nag Hammadi re-run (Thomas entire + the codices seat)",
+      "traits": {
+        "sense": "AUDITVS",
+        "gender_run1": "F",
+        "lettering": "INFJ",
+        "taro": "XVI · The Tower",
+        "gmega_hz": 22,
+        "register_tongue": "VI",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "III-06",
+      "station": "VOWEL V (U)",
+      "dial_group": "Vowels",
+      "derivation": "LETTERED (petal)",
+      "cube_address": [
+        0,
+        0,
+        1
+      ],
+      "cube_class": "FACE",
+      "workstream": "LATIN-TRADITION BENCH — the Barnabas + Picatrix re-runs",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "M",
+        "lettering": "ISTJ",
+        "taro": "XVII · The Star",
+        "gmega_hz": 13,
+        "register_tongue": "IX",
+        "register_style": "English vernacular"
+      }
+    },
+    {
+      "designation": "III-07",
+      "station": "CARDINAL N",
+      "dial_group": "Cardinals",
+      "derivation": "LETTERED (emerald point)",
+      "cube_address": [
+        1,
+        1,
+        1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "ARABIC-ABJAD BENCH — the Quran re-run (Tanzil Uthmani entire)",
+      "traits": {
+        "sense": "AUDITVS",
+        "gender_run1": "F",
+        "lettering": "INFP",
+        "taro": "XII · The Hanged Man",
+        "gmega_hz": 31,
+        "register_tongue": "X",
+        "register_style": "Greek proof"
+      }
+    },
+    {
+      "designation": "III-08",
+      "station": "CARDINAL E",
+      "dial_group": "Cardinals",
+      "derivation": "LETTERED (emerald point)",
+      "cube_address": [
+        1,
+        1,
+        -1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "ARABIC-ABJAD BENCH — the Arabic Bible re-run (Van Dyck entire, the Arabic layer)",
+      "traits": {
+        "sense": "GVSTVS",
+        "gender_run1": "F",
+        "lettering": "ESFP",
+        "taro": "XIII · Death",
+        "gmega_hz": 13,
+        "register_tongue": "XI",
+        "register_style": "English vernacular"
+      }
+    },
+    {
+      "designation": "III-09",
+      "station": "CARDINAL S",
+      "dial_group": "Cardinals",
+      "derivation": "LETTERED (emerald point)",
+      "cube_address": [
+        1,
+        -1,
+        1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "ARABIC-ABJAD BENCH — the Hadith re-run (the Bukhari seat)",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "F",
+        "lettering": "ENTJ",
+        "taro": "XIX · The Sun",
+        "gmega_hz": 22,
+        "register_tongue": "VIII",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "III-10",
+      "station": "CARDINAL W",
+      "dial_group": "Cardinals",
+      "derivation": "LETTERED (emerald point)",
+      "cube_address": [
+        1,
+        -1,
+        -1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "ARABIC-ABJAD BENCH — the Shams re-run (the reached Kubra portion)",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "F",
+        "lettering": "ISFJ",
+        "taro": "VI · The Lovers",
+        "gmega_hz": 31,
+        "register_tongue": "X",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "III-11",
+      "station": "CROSS-HAIR NE",
+      "dial_group": "Intercardinals",
+      "derivation": "DRAWN (cross-hair star, unlettered)",
+      "cube_address": [
+        -1,
+        1,
+        1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "VERIFICATION / AUDIT (Vestigator office)",
+      "traits": {
+        "sense": "JANVS",
+        "gender_run1": "F",
+        "lettering": "ENFJ",
+        "taro": "II · The High Priestess",
+        "gmega_hz": 31,
+        "register_tongue": "IV",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "III-12",
+      "station": "CROSS-HAIR SE",
+      "dial_group": "Intercardinals",
+      "derivation": "DRAWN (cross-hair star, unlettered)",
+      "cube_address": [
+        -1,
+        1,
+        -1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "VERIFICATION / AUDIT (Vestigator office)",
+      "traits": {
+        "sense": "VOCALIS",
+        "gender_run1": "F",
+        "lettering": "INTJ",
+        "taro": "VI · The Lovers",
+        "gmega_hz": 22,
+        "register_tongue": "IX",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "III-13",
+      "station": "CROSS-HAIR SW",
+      "dial_group": "Intercardinals",
+      "derivation": "DRAWN (cross-hair star, unlettered)",
+      "cube_address": [
+        -1,
+        -1,
+        1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "VERIFICATION / AUDIT (Vestigator office)",
+      "traits": {
+        "sense": "VOCALIS",
+        "gender_run1": "M",
+        "lettering": "ESTJ",
+        "taro": "VI · The Lovers",
+        "gmega_hz": 13,
+        "register_tongue": "VIII",
+        "register_style": "English vernacular"
+      }
+    },
+    {
+      "designation": "III-14",
+      "station": "CROSS-HAIR NW",
+      "dial_group": "Intercardinals",
+      "derivation": "DRAWN (cross-hair star, unlettered)",
+      "cube_address": [
+        -1,
+        -1,
+        -1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "VERIFICATION / AUDIT (Vestigator office)",
+      "traits": {
+        "sense": "VOCALIS",
+        "gender_run1": "F",
+        "lettering": "ISFP",
+        "taro": "IX · The Hermit",
+        "gmega_hz": 22,
+        "register_tongue": "III",
+        "register_style": "UART stream"
+      }
+    },
+    {
+      "designation": "III-15",
+      "station": "I · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        1,
+        1,
+        0
+      ],
+      "cube_class": "EDGE",
+      "workstream": "ORDER ARM BENCH — the letter-order mapping engine (abjad order · Coptic order · Latin order)",
+      "traits": {
+        "sense": "VOCALIS",
+        "gender_run1": "F",
+        "lettering": "INTJ",
+        "taro": "XIV · Temperance",
+        "gmega_hz": 22,
+        "register_tongue": "XI",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "III-16",
+      "station": "II · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        1,
+        -1,
+        0
+      ],
+      "cube_class": "EDGE",
+      "workstream": "ORDER ARM BENCH — the letter-order mapping engine (abjad order · Coptic order · Latin order)",
+      "traits": {
+        "sense": "AUDITVS",
+        "gender_run1": "M",
+        "lettering": "ESFP",
+        "taro": "XVII · The Star",
+        "gmega_hz": 22,
+        "register_tongue": "V",
+        "register_style": "English vernacular"
+      }
+    },
+    {
+      "designation": "III-17",
+      "station": "III · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        -1,
+        1,
+        0
+      ],
+      "cube_class": "EDGE",
+      "workstream": "ORDER ARM BENCH — the letter-order mapping engine (abjad order · Coptic order · Latin order)",
+      "traits": {
+        "sense": "VESTIGATOR",
+        "gender_run1": "M",
+        "lettering": "ISFP",
+        "taro": "IX · The Hermit",
+        "gmega_hz": 22,
+        "register_tongue": "II",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "III-18",
+      "station": "IV · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        -1,
+        -1,
+        0
+      ],
+      "cube_class": "EDGE",
+      "workstream": "VALUE ARM BENCH — the letter-value mapping engine (abjad value mod 7 · isopsephy classes)",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "M",
+        "lettering": "ENTJ",
+        "taro": "X · Wheel of Fortune",
+        "gmega_hz": 13,
+        "register_tongue": "VII",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "III-19",
+      "station": "V · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        1,
+        0,
+        1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "VALUE ARM BENCH — the letter-value mapping engine (abjad value mod 7 · isopsephy classes)",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "M",
+        "lettering": "ENTJ",
+        "taro": "XXI · The World",
+        "gmega_hz": 22,
+        "register_tongue": "VI",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "III-20",
+      "station": "VI · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        1,
+        0,
+        -1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "VALUE ARM BENCH — the letter-value mapping engine (abjad value mod 7 · isopsephy classes)",
+      "traits": {
+        "sense": "VESTIGATOR",
+        "gender_run1": "F",
+        "lettering": "ENTP",
+        "taro": "IV · The Emperor",
+        "gmega_hz": 31,
+        "register_tongue": "VI",
+        "register_style": "English vernacular"
+      }
+    },
+    {
+      "designation": "III-21",
+      "station": "VII · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        -1,
+        0,
+        1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "CHANCE COURT — baselines, shuffles, permutation controls",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "F",
+        "lettering": "INFJ",
+        "taro": "XXI · The World",
+        "gmega_hz": 31,
+        "register_tongue": "IV",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "III-22",
+      "station": "VIII · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        -1,
+        0,
+        -1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "CHANCE COURT — baselines, shuffles, permutation controls",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "F",
+        "lettering": "ISTP",
+        "taro": "VI · The Lovers",
+        "gmega_hz": 31,
+        "register_tongue": "III",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "III-23",
+      "station": "IX · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        0,
+        1,
+        1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "COLLISION DISSECTION — catches dissected; Deep Dives bloomed upward",
+      "traits": {
+        "sense": "JANVS",
+        "gender_run1": "F",
+        "lettering": "ESFP",
+        "taro": "IV · The Emperor",
+        "gmega_hz": 22,
+        "register_tongue": "IX",
+        "register_style": "Greek proof"
+      }
+    },
+    {
+      "designation": "III-24",
+      "station": "X · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        0,
+        1,
+        -1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "COLLISION DISSECTION — catches dissected; Deep Dives bloomed upward",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "M",
+        "lettering": "ISFP",
+        "taro": "VII · The Chariot",
+        "gmega_hz": 22,
+        "register_tongue": "VIII",
+        "register_style": "Greek proof"
+      }
+    },
+    {
+      "designation": "III-25",
+      "station": "XI · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        0,
+        -1,
+        1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "SUMMARY + ANNOUNCEMENTS DESK — the program summary; completions announced as they land",
+      "traits": {
+        "sense": "VISVS",
+        "gender_run1": "M",
+        "lettering": "ISFJ",
+        "taro": "XII · The Hanged Man",
+        "gmega_hz": 22,
+        "register_tongue": "IV",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "III-26",
+      "station": "USE I",
+      "dial_group": "Uses",
+      "derivation": "SCROLL (the dial's law: 2 uses)",
+      "cube_address": [
+        0,
+        -1,
+        -1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "LATIN-TRADITION BENCH — the Barnabas + Picatrix re-runs (the written face)",
+      "traits": {
+        "sense": "AUDITVS",
+        "gender_run1": "M",
+        "lettering": "INFJ",
+        "taro": "XIX · The Sun",
+        "gmega_hz": 22,
+        "register_tongue": "II",
+        "register_style": "Greek proof"
+      }
+    },
+    {
+      "designation": "III-27",
+      "station": "USE II",
+      "dial_group": "Uses",
+      "derivation": "SCROLL (the dial's law: 2 uses)",
+      "cube_address": [
+        0,
+        0,
+        -1
+      ],
+      "cube_class": "FACE",
+      "workstream": "THE SMALL WATER — the Suhuf attestation micro-corpus re-run",
+      "traits": {
+        "sense": "JANVS",
+        "gender_run1": "F",
+        "lettering": "ISTP",
+        "taro": "VII · The Chariot",
+        "gmega_hz": 13,
+        "register_tongue": "V",
+        "register_style": "ABC notation"
+      }
+    }
+  ]
+}

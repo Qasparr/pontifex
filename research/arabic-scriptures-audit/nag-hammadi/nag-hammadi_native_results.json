@@ -1,0 +1,282 @@
+{
+ "source": "nag-hammadi",
+ "tongue": "coptic",
+ "scope": "Coptic Gospel of Thomas entire (prologue + logia 1–114, NHC II,2), the Nag Hammadi audit's corpus of record as seated — the codices seat as scoped in that audit (Thomas is its processed corpus)",
+ "arms": {
+  "arm1": {
+   "units": [
+    {
+     "unit": "Gospel of Thomas (Coptic)",
+     "notes": 16849,
+     "distribution": {
+      "notes": 16849,
+      "counts": {
+       "A": 3557,
+       "B": 1842,
+       "C": 1435,
+       "D": 1283,
+       "E": 5032,
+       "F": 3298,
+       "G": 402
+      },
+      "pct": {
+       "A": 21.1,
+       "B": 10.9,
+       "C": 8.5,
+       "D": 7.6,
+       "E": 29.9,
+       "F": 19.6,
+       "G": 2.4
+      },
+      "chi2": 35.92,
+      "chi2_p": 2.8521470106138713e-06,
+      "tvd": 0.0185,
+      "test3": "COPTIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "E",
+      "fifth": "B",
+      "modal_share_pct": 29.9,
+      "segments": 115,
+      "segment_agreement_pct": 89.6,
+      "tonal_concentration_pct": 69.7,
+      "stability_criteria_met": true,
+      "tvd": 0.0185
+     },
+     "key_verdict": "NO KEY",
+     "phrases_verdict": "MUSICAL PHRASE",
+     "phrases": {
+      "distinct_maximal_repeats": 1166,
+      "sieve_i_identical_core": 470,
+      "sieve_ii_formula_coverage": 19,
+      "testable_after_i_ii": 221,
+      "sieve_iii_control_survivors": 23,
+      "sieve_iv_word_carried": 21,
+      "survivors": [
+       {
+        "phrase": "EEEFEECAFEBGFE",
+        "length": 14,
+        "occurrences": 3,
+        "first_source": "Logion 20 — ϫⲉ ⲧⲙⲛⲧⲉⲣⲟ ⲛⲙⲡⲏⲩⲉ"
+       },
+       {
+        "phrase": "AEFAEAFEEEEFDAC",
+        "length": 15,
+        "occurrences": 3,
+        "first_source": "Logion 22 — ϫⲉ ϩⲟⲧⲁⲛ ⲉⲧⲉⲧⲛϣⲁⲣ"
+       }
+      ]
+     },
+     "built": false
+    }
+   ],
+   "built_units": [],
+   "key_units": [],
+   "notfreq_units": [],
+   "musical_units": [
+    "Gospel of Thomas (Coptic)"
+   ],
+   "survivors": [
+    {
+     "unit": "Gospel of Thomas (Coptic)",
+     "phrase": "EEEFEECAFEBGFE",
+     "length": 14,
+     "occurrences": 3,
+     "first_source": "Logion 20 — ϫⲉ ⲧⲙⲛⲧⲉⲣⲟ ⲛⲙⲡⲏⲩⲉ"
+    },
+    {
+     "unit": "Gospel of Thomas (Coptic)",
+     "phrase": "AEFAEAFEEEEFDAC",
+     "length": 15,
+     "occurrences": 3,
+     "first_source": "Logion 22 — ϫⲉ ϩⲟⲧⲁⲛ ⲉⲧⲉⲧⲛϣⲁⲣ"
+    }
+   ],
+   "pooled": {
+    "notes": 16849,
+    "distribution": {
+     "notes": 16849,
+     "counts": {
+      "A": 3557,
+      "B": 1842,
+      "C": 1435,
+      "D": 1283,
+      "E": 5032,
+      "F": 3298,
+      "G": 402
+     },
+     "pct": {
+      "A": 21.1,
+      "B": 10.9,
+      "C": 8.5,
+      "D": 7.6,
+      "E": 29.9,
+      "F": 19.6,
+      "G": 2.4
+     },
+     "chi2": 35.92,
+     "chi2_p": 2.8521470106138713e-06,
+     "tvd": 0.0185,
+     "test3": "COPTIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "E",
+     "fifth": "B",
+     "modal_share_pct": 29.9,
+     "segments": 115,
+     "segment_agreement_pct": 89.6,
+     "tonal_concentration_pct": 69.7,
+     "stability_criteria_met": true,
+     "tvd": 0.0185
+    },
+    "key_verdict": "NO KEY"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (native arm1)"
+  },
+  "arm2": {
+   "units": [
+    {
+     "unit": "Gospel of Thomas (Coptic)",
+     "notes": 14802,
+     "distribution": {
+      "notes": 14802,
+      "counts": {
+       "A": 4740,
+       "B": 1549,
+       "C": 1598,
+       "D": 754,
+       "E": 3380,
+       "F": 1477,
+       "G": 1304
+      },
+      "pct": {
+       "A": 32.0,
+       "B": 10.5,
+       "C": 10.8,
+       "D": 5.1,
+       "E": 22.8,
+       "F": 10.0,
+       "G": 8.8
+      },
+      "chi2": 246.29,
+      "chi2_p": 2.5416411791143806e-50,
+      "tvd": 0.0555,
+      "test3": "COPTIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "E",
+      "modal_share_pct": 32.0,
+      "segments": 115,
+      "segment_agreement_pct": 79.1,
+      "tonal_concentration_pct": 69.5,
+      "stability_criteria_met": true,
+      "tvd": 0.0555
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "MUSICAL PHRASE",
+     "phrases": {
+      "distinct_maximal_repeats": 907,
+      "sieve_i_identical_core": 294,
+      "sieve_ii_formula_coverage": 15,
+      "testable_after_i_ii": 181,
+      "sieve_iii_control_survivors": 17,
+      "sieve_iv_word_carried": 14,
+      "survivors": [
+       {
+        "phrase": "EFEAFEBGAECAAE",
+        "length": 14,
+        "occurrences": 3,
+        "first_source": "Logion 20 — ϫⲉ ⲧⲙⲛⲧⲉⲣⲟ ⲛⲙⲡⲏⲩⲉ"
+       },
+       {
+        "phrase": "AAGABAEBGBAAAA",
+        "length": 14,
+        "occurrences": 3,
+        "first_source": "Logion 5 — ⲉϥⲛⲁⲟⲩⲱⲛϩ ⲉⲃⲟⲗ ⲁⲛ ⲁⲩϫⲛⲟⲩϥ"
+       },
+       {
+        "phrase": "AEEABAFADCEAAAAE",
+        "length": 16,
+        "occurrences": 2,
+        "first_source": "Logion 6 — ⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ ⲡⲉϫⲁⲩ ⲛⲁϥ ϫⲉⲕⲟⲩⲱϣ"
+       }
+      ]
+     },
+     "built": false
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Gospel of Thomas (Coptic)"
+   ],
+   "notfreq_units": [],
+   "musical_units": [
+    "Gospel of Thomas (Coptic)"
+   ],
+   "survivors": [
+    {
+     "unit": "Gospel of Thomas (Coptic)",
+     "phrase": "EFEAFEBGAECAAE",
+     "length": 14,
+     "occurrences": 3,
+     "first_source": "Logion 20 — ϫⲉ ⲧⲙⲛⲧⲉⲣⲟ ⲛⲙⲡⲏⲩⲉ"
+    },
+    {
+     "unit": "Gospel of Thomas (Coptic)",
+     "phrase": "AAGABAEBGBAAAA",
+     "length": 14,
+     "occurrences": 3,
+     "first_source": "Logion 5 — ⲉϥⲛⲁⲟⲩⲱⲛϩ ⲉⲃⲟⲗ ⲁⲛ ⲁⲩϫⲛⲟⲩϥ"
+    },
+    {
+     "unit": "Gospel of Thomas (Coptic)",
+     "phrase": "AEEABAFADCEAAAAE",
+     "length": 16,
+     "occurrences": 2,
+     "first_source": "Logion 6 — ⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ ⲡⲉϫⲁⲩ ⲛⲁϥ ϫⲉⲕⲟⲩⲱϣ"
+    }
+   ],
+   "pooled": {
+    "notes": 14802,
+    "distribution": {
+     "notes": 14802,
+     "counts": {
+      "A": 4740,
+      "B": 1549,
+      "C": 1598,
+      "D": 754,
+      "E": 3380,
+      "F": 1477,
+      "G": 1304
+     },
+     "pct": {
+      "A": 32.0,
+      "B": 10.5,
+      "C": 10.8,
+      "D": 5.1,
+      "E": 22.8,
+      "F": 10.0,
+      "G": 8.8
+     },
+     "chi2": 246.29,
+     "chi2_p": 2.5416411791143806e-50,
+     "tvd": 0.0555,
+     "test3": "COPTIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "E",
+     "modal_share_pct": 32.0,
+     "segments": 115,
+     "segment_agreement_pct": 79.1,
+     "tonal_concentration_pct": 69.5,
+     "stability_criteria_met": true,
+     "tvd": 0.0555
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (native arm2)"
+  }
+ }
+}

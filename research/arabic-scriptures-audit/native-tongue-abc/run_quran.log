@@ -1,0 +1,370 @@
+NATIVE-TONGUE ABC BATTERY — QURAN
+================================================================
+SCOPE: Tanzil Uthmani v1.1 entire, 114 surahs / 6,236 ayahs, sha256 203f0f1bf3158b1e… (the Quran audit's corpus of record, reused as seated)
+Units: 114; chi-square witness threshold p < 4.39e-04 (Bonferroni 0.05/114); TVD floor 0.1; controls seed 777.
+
+#### ARM1 — ORDER arm (arabic) ####
+Reference through the arm: A 24.8% · B 10.1% · C 11.5% · D 6.7% · E 21.8% · F 16.8% · G 8.2%
+- Surah 1 الفاتحة: 145 notes · TVD 0.0476 ARABIC FREQUENCY · NO KEY (conc 43.1%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Surah 2 البقرة: 26340 notes · TVD 0.0617 ARABIC FREQUENCY · NO KEY (conc 36.4%) · MUSICAL PHRASE (reps 1530, survivors 9)
+- Surah 3 آل عمران: 15032 notes · TVD 0.0631 ARABIC FREQUENCY · NO KEY (conc 28.0%) · MUSICAL PHRASE (reps 721, survivors 3)
+- Surah 4 النساء: 16402 notes · TVD 0.0646 ARABIC FREQUENCY · NO KEY (conc 33.8%) · MUSICAL PHRASE (reps 843, survivors 1)
+- Surah 5 المائدة: 12240 notes · TVD 0.068 ARABIC FREQUENCY · NO KEY (conc 39.2%) · MUSICAL PHRASE (reps 479, survivors 6)
+- Surah 6 الأنعام: 12799 notes · TVD 0.0741 ARABIC FREQUENCY · NO KEY (conc 19.5%) · MUSICAL PHRASE (reps 466, survivors 1)
+- Surah 7 الأعراف: 14510 notes · TVD 0.0821 ARABIC FREQUENCY · NO KEY (conc 33.7%) · MUSICAL PHRASE (reps 513, survivors 1)
+- Surah 8 الأنفال: 5416 notes · TVD 0.0625 ARABIC FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 178, survivors 3)
+- Surah 9 التوبة: 11175 notes · TVD 0.0578 ARABIC FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 515, survivors 4)
+- Surah 10 يونس: 7635 notes · TVD 0.0721 ARABIC FREQUENCY · NO KEY (conc 32.4%) · MUSICAL PHRASE (reps 226, survivors 3)
+- Surah 11 هود: 7854 notes · TVD 0.0822 ARABIC FREQUENCY · NO KEY (conc 27.6%) · MUSICAL PHRASE (reps 179, survivors 3)
+- Surah 12 يوسف: 7336 notes · TVD 0.0628 ARABIC FREQUENCY · KEY HOLDS (conc 67.8%) · PROSE REPEATS ONLY (reps 192, survivors 0)
+- Surah 13 الرعد: 3550 notes · TVD 0.0411 ARABIC FREQUENCY · NO KEY (conc 41.1%) · MUSICAL PHRASE (reps 55, survivors 2)
+- Surah 14 ابراهيم: 3550 notes · TVD 0.0757 ARABIC FREQUENCY · NO KEY (conc 25.8%) · MUSICAL PHRASE (reps 50, survivors 1)
+- Surah 15 الحجر: 2882 notes · TVD 0.085 ARABIC FREQUENCY · NO KEY (conc 19.5%) · PROSE REPEATS ONLY (reps 41, survivors 0)
+- Surah 16 النحل: 7860 notes · TVD 0.0583 ARABIC FREQUENCY · NO KEY (conc 4.3%) · MUSICAL PHRASE (reps 217, survivors 2)
+- Surah 17 الإسراء: 6670 notes · TVD 0.0765 ARABIC FREQUENCY · NO KEY (conc 44.5%) · PROSE REPEATS ONLY (reps 110, survivors 0)
+- Surah 18 الكهف: 6592 notes · TVD 0.0673 ARABIC FREQUENCY · NO KEY (conc 49.6%) · MUSICAL PHRASE (reps 98, survivors 1)
+- Surah 19 مريم: 3970 notes · TVD 0.0894 ARABIC FREQUENCY · NO KEY (conc 45.7%) · PROSE REPEATS ONLY (reps 70, survivors 0)
+- Surah 20 طه: 5526 notes · TVD 0.0706 ARABIC FREQUENCY · KEY HOLDS (conc 88.3%) · PROSE REPEATS ONLY (reps 87, survivors 0)
+- Surah 21 الأنبياء: 5120 notes · TVD 0.0838 ARABIC FREQUENCY · NO KEY (conc 29.3%) · MUSICAL PHRASE (reps 98, survivors 1)
+- Surah 22 الحج: 5357 notes · TVD 0.0378 ARABIC FREQUENCY · NO KEY (conc 17.9%) · MUSICAL PHRASE (reps 143, survivors 1)
+- Surah 23 المؤمنون: 4507 notes · TVD 0.0779 ARABIC FREQUENCY · NO KEY (conc 16.1%) · MUSICAL PHRASE (reps 76, survivors 1)
+- Surah 24 النور: 5773 notes · TVD 0.0455 ARABIC FREQUENCY · NO KEY (conc 10.2%) · MUSICAL PHRASE (reps 161, survivors 1)
+- Surah 25 الفرقان: 3894 notes · TVD 0.0778 ARABIC FREQUENCY · NO KEY (conc 40.6%) · PROSE REPEATS ONLY (reps 60, survivors 0)
+- Surah 26 الشعراء: 5647 notes · TVD 0.0863 ARABIC FREQUENCY · NO KEY (conc 13.5%) · PROSE REPEATS ONLY (reps 129, survivors 0)
+- Surah 27 النمل: 4806 notes · TVD 0.0762 ARABIC FREQUENCY · NO KEY (conc 35.8%) · MUSICAL PHRASE (reps 94, survivors 1)
+- Surah 28 القصص: 5980 notes · TVD 0.0766 ARABIC FREQUENCY · NO KEY (conc 44.2%) · PROSE REPEATS ONLY (reps 125, survivors 0)
+- Surah 29 العنكبوت: 4333 notes · TVD 0.0644 ARABIC FREQUENCY · NO KEY (conc 28.6%) · MUSICAL PHRASE (reps 92, survivors 2)
+- Surah 30 الروم: 3489 notes · TVD 0.0612 ARABIC FREQUENCY · NO KEY (conc 4.1%) · PROSE REPEATS ONLY (reps 69, survivors 0)
+- Surah 31 لقمان: 2188 notes · TVD 0.0581 ARABIC FREQUENCY · NO KEY (conc 39.1%) · PROSE REPEATS ONLY (reps 35, survivors 0)
+- Surah 32 السجدة: 1569 notes · TVD 0.0941 ARABIC FREQUENCY · NO KEY (conc 13.4%) · MUSICAL PHRASE (reps 9, survivors 1)
+- Surah 33 الأحزاب: 5785 notes · TVD 0.0735 ARABIC FREQUENCY · NO KEY (conc 35.2%) · MUSICAL PHRASE (reps 163, survivors 1)
+- Surah 34 سبإ: 3608 notes · TVD 0.0662 ARABIC FREQUENCY · NO KEY (conc 17.3%) · PROSE REPEATS ONLY (reps 61, survivors 0)
+- Surah 35 فاطر: 3247 notes · TVD 0.066 ARABIC FREQUENCY · NO KEY (conc 24.8%) · MUSICAL PHRASE (reps 50, survivors 1)
+- Surah 36 يس: 3071 notes · TVD 0.0898 ARABIC FREQUENCY · NO KEY (conc 10.5%) · PROSE REPEATS ONLY (reps 44, survivors 0)
+- Surah 37 الصافات: 3922 notes · TVD 0.077 ARABIC FREQUENCY · NO KEY (conc 21.5%) · MUSICAL PHRASE (reps 71, survivors 1)
+- Surah 38 ص: 3094 notes · TVD 0.0756 ARABIC FREQUENCY · KEY HOLDS (conc 52.2%) · PROSE REPEATS ONLY (reps 30, survivors 0)
+- Surah 39 الزمر: 4892 notes · TVD 0.0452 ARABIC FREQUENCY · NO KEY (conc 38.4%) · MUSICAL PHRASE (reps 97, survivors 2)
+- Surah 40 غافر: 5132 notes · TVD 0.0686 ARABIC FREQUENCY · NO KEY (conc 32.8%) · PROSE REPEATS ONLY (reps 124, survivors 0)
+- Surah 41 فصلت: 3363 notes · TVD 0.0799 ARABIC FREQUENCY · NO KEY (conc 37.1%) · MUSICAL PHRASE (reps 50, survivors 1)
+- Surah 42 الشورى: 3533 notes · TVD 0.0565 ARABIC FREQUENCY · NO KEY (conc 12.0%) · MUSICAL PHRASE (reps 76, survivors 1)
+- Surah 43 الزخرف: 3630 notes · TVD 0.0671 ARABIC FREQUENCY · NO KEY (conc 15.8%) · MUSICAL PHRASE (reps 41, survivors 1)
+- Surah 44 الدخان: 1483 notes · TVD 0.1039 NOT ARABIC FREQUENCY · NO KEY (conc 13.2%) · PROSE REPEATS ONLY (reps 10, survivors 0)
+- Surah 45 الجاثية: 2094 notes · TVD 0.0751 ARABIC FREQUENCY · KEY HOLDS (conc 50.7%) · PROSE REPEATS ONLY (reps 34, survivors 0)
+- Surah 46 الأحقاف: 2690 notes · TVD 0.0847 ARABIC FREQUENCY · NO KEY (conc 44.9%) · MUSICAL PHRASE (reps 34, survivors 1)
+- Surah 47 محمد: 2440 notes · TVD 0.0629 ARABIC FREQUENCY · NO KEY (conc 23.6%) · MUSICAL PHRASE (reps 59, survivors 2)
+- Surah 48 الفتح: 2513 notes · TVD 0.0546 ARABIC FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 46, survivors 0)
+- Surah 49 الحجرات: 1543 notes · TVD 0.0791 ARABIC FREQUENCY · NO KEY (conc 47.5%) · PROSE REPEATS ONLY (reps 36, survivors 0)
+- Surah 50 ق: 1511 notes · TVD 0.0506 ARABIC FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 10, survivors 0)
+- Surah 51 الذاريات: 1552 notes · TVD 0.0867 ARABIC FREQUENCY · NO KEY (conc 15.5%) · PROSE REPEATS ONLY (reps 9, survivors 0)
+- Surah 52 الطور: 1326 notes · TVD 0.1 ARABIC FREQUENCY · NO KEY (conc 76.5%) · PROSE REPEATS ONLY (reps 9, survivors 0)
+- Surah 53 النجم: 1491 notes · TVD 0.1369 NOT ARABIC FREQUENCY · KEY HOLDS (conc 70.3%) · PROSE REPEATS ONLY (reps 17, survivors 0)
+- Surah 54 القمر: 1465 notes · TVD 0.1074 NOT ARABIC FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 19, survivors 0)
+- Surah 55 الرحمن: 1614 notes · TVD 0.1114 NOT ARABIC FREQUENCY · KEY HOLDS (conc 64.4%) · PROSE REPEATS ONLY (reps 52, survivors 0)
+- Surah 56 الواقعة: 1745 notes · TVD 0.1223 NOT ARABIC FREQUENCY · NO KEY (conc 6.2%) · PROSE REPEATS ONLY (reps 40, survivors 0)
+- Surah 57 الحديد: 2554 notes · TVD 0.0664 ARABIC FREQUENCY · NO KEY (conc 17.5%) · PROSE REPEATS ONLY (reps 39, survivors 0)
+- Surah 58 المجادلة: 2056 notes · TVD 0.0648 ARABIC FREQUENCY · NO KEY (conc 30.6%) · PROSE REPEATS ONLY (reps 34, survivors 0)
+- Surah 59 الحشر: 1984 notes · TVD 0.0662 ARABIC FREQUENCY · NO KEY (conc 37.0%) · MUSICAL PHRASE (reps 31, survivors 1)
+- Surah 60 الممتحنة: 1554 notes · TVD 0.0824 ARABIC FREQUENCY · NO KEY (conc 15.0%) · MUSICAL PHRASE (reps 21, survivors 1)
+- Surah 61 الصف: 972 notes · TVD 0.0809 ARABIC FREQUENCY · NO KEY (conc 35.0%) · PROSE REPEATS ONLY (reps 14, survivors 0)
+- Surah 62 الجمعة: 773 notes · TVD 0.0667 ARABIC FREQUENCY · NO KEY (conc 37.6%) · PROSE REPEATS ONLY (reps 5, survivors 0)
+- Surah 63 المنافقون: 806 notes · TVD 0.0691 ARABIC FREQUENCY · NO KEY (conc 29.6%) · PROSE REPEATS ONLY (reps 8, survivors 0)
+- Surah 64 التغابن: 1099 notes · TVD 0.0673 ARABIC FREQUENCY · NO KEY (conc 17.3%) · PROSE REPEATS ONLY (reps 16, survivors 0)
+- Surah 65 الطلاق: 1203 notes · TVD 0.0482 ARABIC FREQUENCY · NO KEY (conc 75.8%) · PROSE REPEATS ONLY (reps 14, survivors 0)
+- Surah 66 التحريم: 1112 notes · TVD 0.0802 ARABIC FREQUENCY · NO KEY (conc 44.4%) · PROSE REPEATS ONLY (reps 14, survivors 0)
+- Surah 67 الملك: 1351 notes · TVD 0.0762 ARABIC FREQUENCY · NO KEY (conc 17.7%) · PROSE REPEATS ONLY (reps 15, survivors 0)
+- Surah 68 القلم: 1298 notes · TVD 0.0905 ARABIC FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 5, survivors 0)
+- Surah 69 الحاقة: 1134 notes · TVD 0.0428 ARABIC FREQUENCY · NO KEY (conc 38.7%) · PROSE REPEATS ONLY (reps 7, survivors 0)
+- Surah 70 المعارج: 984 notes · TVD 0.0841 ARABIC FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 13, survivors 0)
+- Surah 71 نوح: 963 notes · TVD 0.1109 NOT ARABIC FREQUENCY · NO KEY (conc 33.6%) · PROSE REPEATS ONLY (reps 6, survivors 0)
+- Surah 72 الجن: 1114 notes · TVD 0.098 ARABIC FREQUENCY · NO KEY (conc 42.5%) · PROSE REPEATS ONLY (reps 15, survivors 0)
+- Surah 73 المزمل: 855 notes · TVD 0.0554 ARABIC FREQUENCY · NO KEY (conc 39.2%) · PROSE REPEATS ONLY (reps 4, survivors 0)
+- Surah 74 المدثر: 1039 notes · TVD 0.0844 ARABIC FREQUENCY · NO KEY (conc 13.8%) · PROSE REPEATS ONLY (reps 6, survivors 0)
+- Surah 75 القيامة: 697 notes · TVD 0.0595 ARABIC FREQUENCY · NO KEY (conc 93.9%) · PROSE REPEATS ONLY (reps 7, survivors 0)
+- Surah 76 الانسان: 1090 notes · TVD 0.0863 ARABIC FREQUENCY · NO KEY (conc 33.1%) · PROSE REPEATS ONLY (reps 6, survivors 0)
+- Surah 77 المرسلات: 844 notes · TVD 0.1154 NOT ARABIC FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 18, survivors 0)
+- Surah 78 النبإ: 790 notes · TVD 0.1046 NOT ARABIC FREQUENCY · KEY HOLDS (conc 75.0%) · PROSE REPEATS ONLY (reps 3, survivors 0)
+- Surah 79 النازعات: 817 notes · TVD 0.1139 NOT ARABIC FREQUENCY · KEY HOLDS (conc 100.0%) · PROSE REPEATS ONLY (reps 4, survivors 0)
+- Surah 80 عبس: 556 notes · TVD 0.063 ARABIC FREQUENCY · NO KEY (conc 38.8%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Surah 81 التكوير: 428 notes · TVD 0.123 NOT ARABIC FREQUENCY · NO KEY (conc 54.2%) · PROSE REPEATS ONLY (reps 10, survivors 0)
+- Surah 82 الإنفطار: 333 notes · TVD 0.1213 NOT ARABIC FREQUENCY · NO KEY (conc 30.3%) · PROSE REPEATS ONLY (reps 4, survivors 0)
+- Surah 83 المطففين: 759 notes · TVD 0.0905 ARABIC FREQUENCY · NO KEY (conc 9.5%) · PROSE REPEATS ONLY (reps 12, survivors 0)
+- Surah 84 الإنشقاق: 447 notes · TVD 0.0933 ARABIC FREQUENCY · NO KEY (conc 65.0%) · PROSE REPEATS ONLY (reps 3, survivors 0)
+- Surah 85 البروج: 471 notes · TVD 0.0877 ARABIC FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Surah 86 الطارق: 253 notes · TVD 0.0614 ARABIC FREQUENCY · NO KEY (conc 13.9%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 87 الأعلى: 312 notes · TVD 0.1363 NOT ARABIC FREQUENCY · KEY HOLDS (conc 79.1%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 88 الغاشية: 385 notes · TVD 0.0523 ARABIC FREQUENCY · NO KEY (conc 26.2%) · PROSE REPEATS ONLY (reps 3, survivors 0)
+- Surah 89 الفجر: 589 notes · TVD 0.0984 ARABIC FREQUENCY · NO KEY (conc 51.3%) · PROSE REPEATS ONLY (reps 3, survivors 0)
+- Surah 90 البلد: 345 notes · TVD 0.0811 ARABIC FREQUENCY · NO KEY (conc 47.7%) · PROSE REPEATS ONLY (reps 4, survivors 0)
+- Surah 91 الشمس: 264 notes · TVD 0.1118 ARABIC FREQUENCY · KEY HOLDS (conc 91.4%) · MUSICAL PHRASE (reps 2, survivors 1)
+- Surah 92 الليل: 333 notes · TVD 0.1559 NOT ARABIC FREQUENCY · KEY HOLDS (conc 93.0%) · PROSE REPEATS ONLY (reps 3, survivors 0)
+- Surah 93 الضحى: 172 notes · TVD 0.1506 ARABIC FREQUENCY · NO KEY (conc 43.6%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 94 الشرح: 103 notes · TVD 0.1579 ARABIC FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Surah 95 التين: 163 notes · TVD 0.1003 ARABIC FREQUENCY · NO KEY (conc 39.3%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 96 العلق: 295 notes · TVD 0.1174 ARABIC FREQUENCY · KEY HOLDS (conc 76.7%) · PROSE REPEATS ONLY (reps 2, survivors 0)
+- Surah 97 القدر: 117 notes · TVD 0.0794 ARABIC FREQUENCY · NO KEY (conc 60.6%) · PROSE REPEATS ONLY (reps 2, survivors 0)
+- Surah 98 البينة: 410 notes · TVD 0.0672 ARABIC FREQUENCY · NO KEY (conc 15.7%) · PROSE REPEATS ONLY (reps 5, survivors 0)
+- Surah 99 الزلزلة: 159 notes · TVD 0.0738 ARABIC FREQUENCY · KEY HOLDS (conc 64.1%) · PROSE REPEATS ONLY (reps 2, survivors 0)
+- Surah 100 العاديات: 171 notes · TVD 0.0483 ARABIC FREQUENCY · NO KEY (conc 17.6%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 101 القارعة: 162 notes · TVD 0.0875 ARABIC FREQUENCY · NO KEY (conc 19.0%) · PROSE REPEATS ONLY (reps 4, survivors 0)
+- Surah 102 التكاثر: 124 notes · TVD 0.0656 ARABIC FREQUENCY · NO KEY (conc 2.4%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Surah 103 العصر: 73 notes · TVD 0.1871 ARABIC FREQUENCY · KEY HOLDS (conc 72.5%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Surah 104 الهمزة: 134 notes · TVD 0.1031 ARABIC FREQUENCY · NO KEY (conc 49.8%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 105 الفيل: 97 notes · TVD 0.1358 ARABIC FREQUENCY · NO KEY (conc 17.2%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 106 قريش: 76 notes · TVD 0.0715 ARABIC FREQUENCY · NO KEY (conc 0.0%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 107 الماعون: 114 notes · TVD 0.0861 ARABIC FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Surah 108 الكوثر: 43 notes · TVD 0.1525 ARABIC FREQUENCY · NO KEY (conc 20.1%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 109 الكافرون: 99 notes · TVD 0.1815 ARABIC FREQUENCY · NO KEY (conc 19.0%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Surah 110 النصر: 79 notes · TVD 0.1577 ARABIC FREQUENCY · KEY HOLDS (conc 66.9%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 111 المسد: 83 notes · TVD 0.1498 ARABIC FREQUENCY · KEY HOLDS (conc 83.9%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 112 الإخلاص: 47 notes · TVD 0.2701 ARABIC FREQUENCY · KEY HOLDS (conc 53.5%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 113 الفلق: 73 notes · TVD 0.1324 ARABIC FREQUENCY · NO KEY (conc 19.4%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 114 الناس: 81 notes · TVD 0.1756 ARABIC FREQUENCY · KEY HOLDS (conc 76.7%) · NO 8+ REPEATS (reps 0, survivors 0)
+POOLED ENTIRE: 332330 notes · TVD 0.0688 ARABIC FREQUENCY · NO KEY (conc 30.9%)
+ARM VERDICT: UNBUILT as a hidden ABC tune (native arm1)
+  key-holds units: 18; not-frequency units: 13; musical-phrase units: 33; test-2 survivors (all units): 62
+  SURVIVOR [Surah 2 البقرة] AFEACDEFAE len 10 x6 — 2:5 — واولايك هم المفلحون
+  SURVIVOR [Surah 2 البقرة] FAEDCGAFGFA len 11 x6 — 2:9 — والذين امنوا
+  SURVIVOR [Surah 2 البقرة] AEDCGAFGFAA len 11 x7 — 2:153 — الذين امنوا استعينوا
+  SURVIVOR [Surah 2 البقرة] EFABEFFAA len 9 x11 — 2:33 — والارض واعلم ما تبدون
+  SURVIVOR [Surah 2 البقرة] ADDFFAGBFAA len 11 x4 — 2:40 — اذكروا نعمتا
+  SURVIVOR [Surah 2 البقرة] EBEDFAGDFFGFADAA len 16 x2 — 2:52 — لعلكم تشكرون واذ اتينا
+  SURVIVOR [Surah 2 البقرة] FAEFACDAEAFAFFAC len 16 x3 — 2:144 — شطر المسجد الحرام وحيث
+  SURVIVOR [Surah 2 البقرة] FAEFACDAEAFAFFA len 15 x4 — 2:144 — شطر المسجد الحرام وحيث
+  SURVIVOR [Surah 2 البقرة] AEFACDAEAFAFFA len 14 x5 — 2:144 — المسجد الحرام وحيث
+  SURVIVOR [Surah 3 آل عمران] AEAFFAAEFAEAGCCEF len 17 x2 — 3:3 — التورااه والانجيل من
+  SURVIVOR [Surah 3 آل عمران] AEDCGAFGFAF len 11 x5 — 3:57 — الذين امنوا وعملوا
+  SURVIVOR [Surah 3 آل عمران] BAEFAECGAGAEDCG len 15 x2 — 3:76 — يحب المتقين ان الذين
+  SURVIVOR [Surah 4 النساء] AEFAAEBCCGFGAEF len 15 x3 — 4:75 — والمستضعفين من الرجال
+  SURVIVOR [Surah 5 المائدة] AAEFAAEEE len 9 x12 — 5:2 — واتقوا الله
+  SURVIVOR [Surah 5 المائدة] AEAFFAAEFAEAGCCEF len 17 x3 — 5:66 — التورااه والانجيل وما
+  SURVIVOR [Surah 5 المائدة] AEAFFAAEFA len 10 x4 — 5:46 — التورااه واتيناه
+  SURVIVOR [Surah 5 المائدة] FAEFBAGCFGFAEAABAFB len 19 x2 — 5:44 — والربانيون والاحبار بما
+  SURVIVOR [Surah 5 المائدة] FAAGGEAECDF len 11 x4 — 5:64 — ما انزل اليك من
+  SURVIVOR [Surah 5 المائدة] EFFAAGGEAECDF len 13 x3 — 5:64 — منهم ما انزل اليك من
+  SURVIVOR [Surah 6 الأنعام] EACAAEEFFC len 10 x4 — 6:97 — الايات لقوم يعلمون
+  SURVIVOR [Surah 7 الأعراف] EAEFACAFFAAA len 12 x3 — 7:115 — قالوا ياموساا
+  SURVIVOR [Surah 8 الأنفال] AEDCGDCFFAAE len 12 x3 — 8:12 — الذين كفروا الرعب
+  SURVIVOR [Surah 8 الأنفال] AEDCGDCFFAA len 11 x4 — 8:12 — الذين كفروا الرعب
+  SURVIVOR [Surah 8 الأنفال] FAEDCGDCFFA len 11 x3 — 8:15 — لقيتم الذين كفروا
+  SURVIVOR [Surah 9 التوبة] AEACFAEAEDGCA len 13 x3 — 9:38 — بالحيواه الدنيا
+  SURVIVOR [Surah 9 التوبة] CAEDFABAFFAE len 12 x4 — 9:41 — وجاهدوا باموالكم
+  SURVIVOR [Surah 9 التوبة] CAECFGBAEEE len 11 x5 — 9:42 — وسيحلفون بالله
+  SURVIVOR [Surah 9 التوبة] AEFEACFCGFAEAGDAF len 17 x2 — 9:100 — المهاجرين والانصار
+  SURVIVOR [Surah 10 يونس] ABAEACFAEAEDGCA len 15 x2 — 10:7 — ورضوا بالحيواه الدنيا
+  SURVIVOR [Surah 10 يونس] AEACFAEAEDGCAF len 14 x4 — 10:7 — بالحيواه الدنيا واطمانوا
+  SURVIVOR [Surah 10 يونس] AEACFAEAEDGCA len 13 x6 — 10:7 — بالحيواه الدنيا
+  SURVIVOR [Surah 11 هود] AEDCGAFGFAFB len 12 x4 — 11:23 — الذين امنوا وعملوا
+  SURVIVOR [Surah 11 هود] AFFGAGCCGA len 10 x4 — 11:58 — امرنا نجينا
+  SURVIVOR [Surah 11 هود] DFACBBDABAF len 11 x3 — 11:62 — نعبد ما يعبد اباونا
+  SURVIVOR [Surah 13 الرعد] AEACFAEAEDGCAF len 14 x2 — 13:26 — بالحيواه الدنيا وما
+  SURVIVOR [Surah 13 الرعد] AEACFAEAEDGCA len 13 x3 — 13:26 — بالحيواه الدنيا
+  SURVIVOR [Surah 14 ابراهيم] AEAFAFAAF len 9 x5 — 14:2 — السماوات وما
+  SURVIVOR [Surah 16 النحل] AEDCGEACFF len 10 x4 — 16:22 — فالذين لا يومنون
+  SURVIVOR [Surah 16 النحل] EFAEFEACDE len 10 x4 — 16:28 — تتوفااهم الملايكه
+  SURVIVOR [Surah 18 الكهف] EACFAEAE len 8 x5 — 18:28 — الحيواه الدنيا
+  SURVIVOR [Surah 21 الأنبياء] GFFAAFAEGA len 10 x3 — 21:6 — يومنون وما ارسلنا
+  SURVIVOR [Surah 22 الحج] AEDCGDCFFAF len 11 x3 — 22:25 — الذين كفروا ويصدون
+  SURVIVOR [Surah 23 المؤمنون] AFEACDEFAE len 10 x3 — 23:7 — فاولايك هم العادون
+  SURVIVOR [Surah 24 النور] AFEACDEFAE len 10 x5 — 24:4 — واولايك هم الفاسقون
+  SURVIVOR [Surah 27 النمل] AAFGAFAEFCGEAE len 14 x2 — 27:31 — واتونا مسلمين قالت
+  SURVIVOR [Surah 29 العنكبوت] AEDCGAFGFAF len 11 x4 — 29:7 — والذين امنوا وعملوا
+  SURVIVOR [Surah 29 العنكبوت] CAABCEFGDBAEBDABF len 17 x2 — 29:53 — ويستعجلونك بالعذاب ولولا
+  SURVIVOR [Surah 32 السجدة] FDFEFABDABAE len 12 x2 — 32:14 — وذوقوا عذاب الخلد
+  SURVIVOR [Surah 33 الأحزاب] AEFFFGCGFAEF len 12 x4 — 33:6 — المومنين والمهاجرين
+  SURVIVOR [Surah 35 فاطر] DFAEDCGADBFGFGDFG len 17 x2 — 35:13 — الملك والذين تدعون من دونه
+  SURVIVOR [Surah 37 الصافات] BBADGAAEFF len 10 x5 — 37:81 — عبادنا المومنين
+  SURVIVOR [Surah 39 الزمر] AEAFAFAAF len 9 x7 — 39:5 — السماوات والارض
+  SURVIVOR [Surah 39 الزمر] AEDCGAAEFA len 10 x4 — 39:20 — الذين اتقوا
+  SURVIVOR [Surah 41 فصلت] AEEEAEDACEEE len 12 x2 — 41:15 — الله الذا خلقهم
+  SURVIVOR [Surah 42 الشورى] ABCEBEAAEDCG len 12 x2 — 42:18 — يستعجل بها الذين
+  SURVIVOR [Surah 43 الزخرف] AGAEFGAFGEFCAGF len 15 x2 — 43:25 — فانتقمنا منهم فانظر
+  SURVIVOR [Surah 46 الأحقاف] AEDCGDCFFAB len 11 x3 — 46:3 — والذين كفروا عما
+  SURVIVOR [Surah 47 محمد] FAEDCGDCFFAC len 12 x3 — 47:4 — لقيتم الذين كفروا فضرب
+  SURVIVOR [Surah 47 محمد] AEEFDAEDBAG len 11 x3 — 47:2 — بالهم ذالك بان
+  SURVIVOR [Surah 59 الحشر] AFEACDEFAE len 10 x3 — 59:8 — اولايك هم الصادقون
+  SURVIVOR [Surah 60 الممتحنة] EAAEFDFCAAEDCGF len 15 x2 — 60:8 — يقاتلوكم فا الدين ولم
+  SURVIVOR [Surah 91 الشمس] GAAEAFAEAF len 10 x2 — 91:4 — يغشااها والسما
+
+#### ARM2 — VALUE arm (arabic) ####
+Reference through the arm: A 29.0% · B 20.4% · C 11.6% · D 9.5% · E 13.9% · F 10.1% · G 5.5%
+- Surah 1 الفاتحة: 145 notes · TVD 0.0517 ARABIC FREQUENCY · KEY HOLDS (conc 66.4%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Surah 2 البقرة: 26340 notes · TVD 0.0732 ARABIC FREQUENCY · KEY HOLDS (conc 62.9%) · MUSICAL PHRASE (reps 1695, survivors 7)
+- Surah 3 آل عمران: 15032 notes · TVD 0.0711 ARABIC FREQUENCY · KEY HOLDS (conc 62.8%) · MUSICAL PHRASE (reps 846, survivors 6)
+- Surah 4 النساء: 16402 notes · TVD 0.0797 ARABIC FREQUENCY · KEY HOLDS (conc 57.0%) · MUSICAL PHRASE (reps 923, survivors 3)
+- Surah 5 المائدة: 12240 notes · TVD 0.0742 ARABIC FREQUENCY · KEY HOLDS (conc 68.4%) · MUSICAL PHRASE (reps 538, survivors 6)
+- Surah 6 الأنعام: 12799 notes · TVD 0.0737 ARABIC FREQUENCY · KEY HOLDS (conc 52.1%) · PROSE REPEATS ONLY (reps 506, survivors 0)
+- Surah 7 الأعراف: 14510 notes · TVD 0.083 ARABIC FREQUENCY · KEY HOLDS (conc 68.2%) · MUSICAL PHRASE (reps 594, survivors 1)
+- Surah 8 الأنفال: 5416 notes · TVD 0.0673 ARABIC FREQUENCY · NO KEY (conc 38.2%) · MUSICAL PHRASE (reps 178, survivors 1)
+- Surah 9 التوبة: 11175 notes · TVD 0.072 ARABIC FREQUENCY · KEY HOLDS (conc 56.4%) · MUSICAL PHRASE (reps 554, survivors 7)
+- Surah 10 يونس: 7635 notes · TVD 0.0731 ARABIC FREQUENCY · KEY HOLDS (conc 74.9%) · MUSICAL PHRASE (reps 246, survivors 4)
+- Surah 11 هود: 7854 notes · TVD 0.0805 ARABIC FREQUENCY · KEY HOLDS (conc 65.7%) · MUSICAL PHRASE (reps 203, survivors 2)
+- Surah 12 يوسف: 7336 notes · TVD 0.0778 ARABIC FREQUENCY · KEY HOLDS (conc 82.7%) · MUSICAL PHRASE (reps 236, survivors 2)
+- Surah 13 الرعد: 3550 notes · TVD 0.0457 ARABIC FREQUENCY · NO KEY (conc 35.5%) · MUSICAL PHRASE (reps 64, survivors 2)
+- Surah 14 ابراهيم: 3550 notes · TVD 0.0558 ARABIC FREQUENCY · KEY HOLDS (conc 62.4%) · PROSE REPEATS ONLY (reps 53, survivors 0)
+- Surah 15 الحجر: 2882 notes · TVD 0.0775 ARABIC FREQUENCY · KEY HOLDS (conc 81.4%) · PROSE REPEATS ONLY (reps 45, survivors 0)
+- Surah 16 النحل: 7860 notes · TVD 0.0674 ARABIC FREQUENCY · KEY HOLDS (conc 58.2%) · PROSE REPEATS ONLY (reps 239, survivors 0)
+- Surah 17 الإسراء: 6670 notes · TVD 0.0766 ARABIC FREQUENCY · KEY HOLDS (conc 65.5%) · PROSE REPEATS ONLY (reps 139, survivors 0)
+- Surah 18 الكهف: 6592 notes · TVD 0.0588 ARABIC FREQUENCY · KEY HOLDS (conc 85.6%) · PROSE REPEATS ONLY (reps 120, survivors 0)
+- Surah 19 مريم: 3970 notes · TVD 0.0901 ARABIC FREQUENCY · KEY HOLDS (conc 76.3%) · PROSE REPEATS ONLY (reps 89, survivors 0)
+- Surah 20 طه: 5526 notes · TVD 0.082 ARABIC FREQUENCY · KEY HOLDS (conc 86.2%) · PROSE REPEATS ONLY (reps 121, survivors 0)
+- Surah 21 الأنبياء: 5120 notes · TVD 0.0893 ARABIC FREQUENCY · KEY HOLDS (conc 75.9%) · MUSICAL PHRASE (reps 123, survivors 1)
+- Surah 22 الحج: 5357 notes · TVD 0.0454 ARABIC FREQUENCY · NO KEY (conc 61.3%) · MUSICAL PHRASE (reps 149, survivors 1)
+- Surah 23 المؤمنون: 4507 notes · TVD 0.0849 ARABIC FREQUENCY · KEY HOLDS (conc 74.5%) · PROSE REPEATS ONLY (reps 82, survivors 0)
+- Surah 24 النور: 5773 notes · TVD 0.0672 ARABIC FREQUENCY · KEY HOLDS (conc 54.6%) · MUSICAL PHRASE (reps 184, survivors 3)
+- Surah 25 الفرقان: 3894 notes · TVD 0.0752 ARABIC FREQUENCY · KEY HOLDS (conc 55.8%) · PROSE REPEATS ONLY (reps 63, survivors 0)
+- Surah 26 الشعراء: 5647 notes · TVD 0.0853 ARABIC FREQUENCY · KEY HOLDS (conc 70.3%) · PROSE REPEATS ONLY (reps 151, survivors 0)
+- Surah 27 النمل: 4806 notes · TVD 0.0767 ARABIC FREQUENCY · KEY HOLDS (conc 78.7%) · MUSICAL PHRASE (reps 99, survivors 1)
+- Surah 28 القصص: 5980 notes · TVD 0.0861 ARABIC FREQUENCY · KEY HOLDS (conc 81.0%) · PROSE REPEATS ONLY (reps 157, survivors 0)
+- Surah 29 العنكبوت: 4333 notes · TVD 0.0796 ARABIC FREQUENCY · KEY HOLDS (conc 69.3%) · MUSICAL PHRASE (reps 119, survivors 2)
+- Surah 30 الروم: 3489 notes · TVD 0.0554 ARABIC FREQUENCY · NO KEY (conc 48.3%) · PROSE REPEATS ONLY (reps 80, survivors 0)
+- Surah 31 لقمان: 2188 notes · TVD 0.0642 ARABIC FREQUENCY · KEY HOLDS (conc 61.8%) · PROSE REPEATS ONLY (reps 37, survivors 0)
+- Surah 32 السجدة: 1569 notes · TVD 0.0841 ARABIC FREQUENCY · KEY HOLDS (conc 80.5%) · PROSE REPEATS ONLY (reps 8, survivors 0)
+- Surah 33 الأحزاب: 5785 notes · TVD 0.0873 ARABIC FREQUENCY · KEY HOLDS (conc 64.1%) · MUSICAL PHRASE (reps 199, survivors 1)
+- Surah 34 سبإ: 3608 notes · TVD 0.0575 ARABIC FREQUENCY · KEY HOLDS (conc 58.6%) · MUSICAL PHRASE (reps 68, survivors 1)
+- Surah 35 فاطر: 3247 notes · TVD 0.0487 ARABIC FREQUENCY · NO KEY (conc 57.5%) · MUSICAL PHRASE (reps 53, survivors 1)
+- Surah 36 يس: 3071 notes · TVD 0.0923 ARABIC FREQUENCY · KEY HOLDS (conc 81.1%) · PROSE REPEATS ONLY (reps 54, survivors 0)
+- Surah 37 الصافات: 3922 notes · TVD 0.0779 ARABIC FREQUENCY · KEY HOLDS (conc 86.6%) · PROSE REPEATS ONLY (reps 74, survivors 0)
+- Surah 38 ص: 3094 notes · TVD 0.0793 ARABIC FREQUENCY · KEY HOLDS (conc 80.7%) · PROSE REPEATS ONLY (reps 41, survivors 0)
+- Surah 39 الزمر: 4892 notes · TVD 0.0525 ARABIC FREQUENCY · KEY HOLDS (conc 76.1%) · MUSICAL PHRASE (reps 119, survivors 1)
+- Surah 40 غافر: 5132 notes · TVD 0.0641 ARABIC FREQUENCY · KEY HOLDS (conc 62.1%) · PROSE REPEATS ONLY (reps 141, survivors 0)
+- Surah 41 فصلت: 3363 notes · TVD 0.0755 ARABIC FREQUENCY · KEY HOLDS (conc 77.1%) · PROSE REPEATS ONLY (reps 69, survivors 0)
+- Surah 42 الشورى: 3533 notes · TVD 0.0538 ARABIC FREQUENCY · KEY HOLDS (conc 51.1%) · PROSE REPEATS ONLY (reps 73, survivors 0)
+- Surah 43 الزخرف: 3630 notes · TVD 0.0762 ARABIC FREQUENCY · KEY HOLDS (conc 73.5%) · MUSICAL PHRASE (reps 46, survivors 1)
+- Surah 44 الدخان: 1483 notes · TVD 0.0954 ARABIC FREQUENCY · KEY HOLDS (conc 74.3%) · PROSE REPEATS ONLY (reps 13, survivors 0)
+- Surah 45 الجاثية: 2094 notes · TVD 0.0837 ARABIC FREQUENCY · KEY HOLDS (conc 78.1%) · PROSE REPEATS ONLY (reps 35, survivors 0)
+- Surah 46 الأحقاف: 2690 notes · TVD 0.0794 ARABIC FREQUENCY · KEY HOLDS (conc 74.3%) · MUSICAL PHRASE (reps 39, survivors 1)
+- Surah 47 محمد: 2440 notes · TVD 0.0808 ARABIC FREQUENCY · KEY HOLDS (conc 67.4%) · MUSICAL PHRASE (reps 58, survivors 2)
+- Surah 48 الفتح: 2513 notes · TVD 0.0492 ARABIC FREQUENCY · NO KEY (conc 37.9%) · PROSE REPEATS ONLY (reps 52, survivors 0)
+- Surah 49 الحجرات: 1543 notes · TVD 0.0903 ARABIC FREQUENCY · KEY HOLDS (conc 63.1%) · PROSE REPEATS ONLY (reps 42, survivors 0)
+- Surah 50 ق: 1511 notes · TVD 0.0279 ARABIC FREQUENCY · NO KEY (conc 18.0%) · PROSE REPEATS ONLY (reps 11, survivors 0)
+- Surah 51 الذاريات: 1552 notes · TVD 0.0702 ARABIC FREQUENCY · KEY HOLDS (conc 71.2%) · PROSE REPEATS ONLY (reps 6, survivors 0)
+- Surah 52 الطور: 1326 notes · TVD 0.0886 ARABIC FREQUENCY · KEY HOLDS (conc 51.8%) · PROSE REPEATS ONLY (reps 7, survivors 0)
+- Surah 53 النجم: 1491 notes · TVD 0.1333 NOT ARABIC FREQUENCY · KEY HOLDS (conc 83.1%) · PROSE REPEATS ONLY (reps 20, survivors 0)
+- Surah 54 القمر: 1465 notes · TVD 0.0876 ARABIC FREQUENCY · NO KEY (conc 13.7%) · PROSE REPEATS ONLY (reps 15, survivors 0)
+- Surah 55 الرحمن: 1614 notes · TVD 0.1064 NOT ARABIC FREQUENCY · KEY HOLDS (conc 94.0%) · PROSE REPEATS ONLY (reps 61, survivors 0)
+- Surah 56 الواقعة: 1745 notes · TVD 0.1082 NOT ARABIC FREQUENCY · KEY HOLDS (conc 64.4%) · MUSICAL PHRASE (reps 43, survivors 1) · ** BUILT **
+- Surah 57 الحديد: 2554 notes · TVD 0.0575 ARABIC FREQUENCY · NO KEY (conc 45.8%) · MUSICAL PHRASE (reps 38, survivors 1)
+- Surah 58 المجادلة: 2056 notes · TVD 0.0823 ARABIC FREQUENCY · KEY HOLDS (conc 62.9%) · PROSE REPEATS ONLY (reps 43, survivors 0)
+- Surah 59 الحشر: 1984 notes · TVD 0.0723 ARABIC FREQUENCY · KEY HOLDS (conc 65.2%) · MUSICAL PHRASE (reps 35, survivors 1)
+- Surah 60 الممتحنة: 1554 notes · TVD 0.0971 ARABIC FREQUENCY · KEY HOLDS (conc 54.2%) · MUSICAL PHRASE (reps 23, survivors 1)
+- Surah 61 الصف: 972 notes · TVD 0.0704 ARABIC FREQUENCY · KEY HOLDS (conc 63.9%) · PROSE REPEATS ONLY (reps 11, survivors 0)
+- Surah 62 الجمعة: 773 notes · TVD 0.0635 ARABIC FREQUENCY · KEY HOLDS (conc 65.0%) · PROSE REPEATS ONLY (reps 4, survivors 0)
+- Surah 63 المنافقون: 806 notes · TVD 0.0615 ARABIC FREQUENCY · NO KEY (conc 46.1%) · PROSE REPEATS ONLY (reps 10, survivors 0)
+- Surah 64 التغابن: 1099 notes · TVD 0.069 ARABIC FREQUENCY · NO KEY (conc 20.2%) · PROSE REPEATS ONLY (reps 12, survivors 0)
+- Surah 65 الطلاق: 1203 notes · TVD 0.0437 ARABIC FREQUENCY · NO KEY (conc 100.0%) · PROSE REPEATS ONLY (reps 14, survivors 0)
+- Surah 66 التحريم: 1112 notes · TVD 0.087 ARABIC FREQUENCY · KEY HOLDS (conc 84.5%) · PROSE REPEATS ONLY (reps 14, survivors 0)
+- Surah 67 الملك: 1351 notes · TVD 0.0577 ARABIC FREQUENCY · NO KEY (conc 42.9%) · PROSE REPEATS ONLY (reps 16, survivors 0)
+- Surah 68 القلم: 1298 notes · TVD 0.0734 ARABIC FREQUENCY · KEY HOLDS (conc 52.1%) · PROSE REPEATS ONLY (reps 6, survivors 0)
+- Surah 69 الحاقة: 1134 notes · TVD 0.0688 ARABIC FREQUENCY · KEY HOLDS (conc 71.9%) · PROSE REPEATS ONLY (reps 7, survivors 0)
+- Surah 70 المعارج: 984 notes · TVD 0.0785 ARABIC FREQUENCY · KEY HOLDS (conc 52.7%) · PROSE REPEATS ONLY (reps 11, survivors 0)
+- Surah 71 نوح: 963 notes · TVD 0.0914 ARABIC FREQUENCY · NO KEY (conc 40.7%) · PROSE REPEATS ONLY (reps 5, survivors 0)
+- Surah 72 الجن: 1114 notes · TVD 0.1056 NOT ARABIC FREQUENCY · KEY HOLDS (conc 74.3%) · PROSE REPEATS ONLY (reps 16, survivors 0)
+- Surah 73 المزمل: 855 notes · TVD 0.0609 ARABIC FREQUENCY · NO KEY (conc 46.4%) · PROSE REPEATS ONLY (reps 3, survivors 0)
+- Surah 74 المدثر: 1039 notes · TVD 0.0693 ARABIC FREQUENCY · NO KEY (conc 34.4%) · PROSE REPEATS ONLY (reps 9, survivors 0)
+- Surah 75 القيامة: 697 notes · TVD 0.055 ARABIC FREQUENCY · KEY HOLDS (conc 99.0%) · PROSE REPEATS ONLY (reps 8, survivors 0)
+- Surah 76 الانسان: 1090 notes · TVD 0.0745 ARABIC FREQUENCY · KEY HOLDS (conc 50.8%) · PROSE REPEATS ONLY (reps 7, survivors 0)
+- Surah 77 المرسلات: 844 notes · TVD 0.0887 ARABIC FREQUENCY · NO KEY (conc 4.5%) · PROSE REPEATS ONLY (reps 22, survivors 0)
+- Surah 78 النبإ: 790 notes · TVD 0.1221 NOT ARABIC FREQUENCY · KEY HOLDS (conc 76.8%) · PROSE REPEATS ONLY (reps 9, survivors 0)
+- Surah 79 النازعات: 817 notes · TVD 0.1101 NOT ARABIC FREQUENCY · KEY HOLDS (conc 100.0%) · PROSE REPEATS ONLY (reps 3, survivors 0)
+- Surah 80 عبس: 556 notes · TVD 0.0951 ARABIC FREQUENCY · NO KEY (conc 70.1%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Surah 81 التكوير: 428 notes · TVD 0.1198 NOT ARABIC FREQUENCY · NO KEY (conc 48.6%) · PROSE REPEATS ONLY (reps 10, survivors 0)
+- Surah 82 الإنفطار: 333 notes · TVD 0.1006 ARABIC FREQUENCY · NO KEY (conc 46.1%) · PROSE REPEATS ONLY (reps 4, survivors 0)
+- Surah 83 المطففين: 759 notes · TVD 0.0836 ARABIC FREQUENCY · NO KEY (conc 49.3%) · PROSE REPEATS ONLY (reps 10, survivors 0)
+- Surah 84 الإنشقاق: 447 notes · TVD 0.0845 ARABIC FREQUENCY · KEY HOLDS (conc 67.1%) · PROSE REPEATS ONLY (reps 4, survivors 0)
+- Surah 85 البروج: 471 notes · TVD 0.0618 ARABIC FREQUENCY · NO KEY (conc 4.9%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Surah 86 الطارق: 253 notes · TVD 0.0397 ARABIC FREQUENCY · NO KEY (conc 25.2%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 87 الأعلى: 312 notes · TVD 0.0998 ARABIC FREQUENCY · KEY HOLDS (conc 75.2%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 88 الغاشية: 385 notes · TVD 0.0738 ARABIC FREQUENCY · NO KEY (conc 21.1%) · PROSE REPEATS ONLY (reps 2, survivors 0)
+- Surah 89 الفجر: 589 notes · TVD 0.0627 ARABIC FREQUENCY · KEY HOLDS (conc 55.1%) · PROSE REPEATS ONLY (reps 3, survivors 0)
+- Surah 90 البلد: 345 notes · TVD 0.0652 ARABIC FREQUENCY · KEY HOLDS (conc 71.7%) · PROSE REPEATS ONLY (reps 4, survivors 0)
+- Surah 91 الشمس: 264 notes · TVD 0.1073 ARABIC FREQUENCY · KEY HOLDS (conc 80.9%) · MUSICAL PHRASE (reps 5, survivors 1)
+- Surah 92 الليل: 333 notes · TVD 0.143 NOT ARABIC FREQUENCY · KEY HOLDS (conc 93.4%) · PROSE REPEATS ONLY (reps 4, survivors 0)
+- Surah 93 الضحى: 172 notes · TVD 0.1072 ARABIC FREQUENCY · NO KEY (conc 28.1%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 94 الشرح: 103 notes · TVD 0.2246 NOT ARABIC FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Surah 95 التين: 163 notes · TVD 0.0788 ARABIC FREQUENCY · NO KEY (conc 83.8%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 96 العلق: 295 notes · TVD 0.1185 ARABIC FREQUENCY · KEY HOLDS (conc 87.6%) · PROSE REPEATS ONLY (reps 3, survivors 0)
+- Surah 97 القدر: 117 notes · TVD 0.0838 ARABIC FREQUENCY · NO KEY (conc 49.6%) · PROSE REPEATS ONLY (reps 2, survivors 0)
+- Surah 98 البينة: 410 notes · TVD 0.0929 ARABIC FREQUENCY · KEY HOLDS (conc 74.8%) · PROSE REPEATS ONLY (reps 6, survivors 0)
+- Surah 99 الزلزلة: 159 notes · TVD 0.0751 ARABIC FREQUENCY · KEY HOLDS (conc 58.1%) · PROSE REPEATS ONLY (reps 2, survivors 0)
+- Surah 100 العاديات: 171 notes · TVD 0.0353 ARABIC FREQUENCY · NO KEY (conc 40.3%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 101 القارعة: 162 notes · TVD 0.1326 ARABIC FREQUENCY · KEY HOLDS (conc 68.2%) · PROSE REPEATS ONLY (reps 3, survivors 0)
+- Surah 102 التكاثر: 124 notes · TVD 0.0673 ARABIC FREQUENCY · NO KEY (conc 36.7%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Surah 103 العصر: 73 notes · TVD 0.2396 ARABIC FREQUENCY · KEY HOLDS (conc 56.4%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Surah 104 الهمزة: 134 notes · TVD 0.1139 ARABIC FREQUENCY · KEY HOLDS (conc 81.2%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 105 الفيل: 97 notes · TVD 0.1184 ARABIC FREQUENCY · NO KEY (conc 19.2%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 106 قريش: 76 notes · TVD 0.0766 ARABIC FREQUENCY · NO KEY (conc 42.4%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 107 الماعون: 114 notes · TVD 0.0962 ARABIC FREQUENCY · NO KEY (conc 17.9%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Surah 108 الكوثر: 43 notes · TVD 0.2141 ARABIC FREQUENCY · NO KEY (conc 49.2%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 109 الكافرون: 99 notes · TVD 0.1357 ARABIC FREQUENCY · KEY HOLDS (conc 61.8%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Surah 110 النصر: 79 notes · TVD 0.17 ARABIC FREQUENCY · KEY HOLDS (conc 59.7%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 111 المسد: 83 notes · TVD 0.1267 ARABIC FREQUENCY · KEY HOLDS (conc 99.6%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 112 الإخلاص: 47 notes · TVD 0.1845 ARABIC FREQUENCY · KEY HOLDS (conc 77.2%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 113 الفلق: 73 notes · TVD 0.1177 ARABIC FREQUENCY · NO KEY (conc 9.5%) · NO 8+ REPEATS (reps 0, survivors 0)
+- Surah 114 الناس: 81 notes · TVD 0.1807 ARABIC FREQUENCY · NO KEY (conc 44.5%) · NO 8+ REPEATS (reps 0, survivors 0)
+POOLED ENTIRE: 332330 notes · TVD 0.0696 ARABIC FREQUENCY · KEY HOLDS (conc 65.1%)
+ARM VERDICT: BUILT — Surah 56 الواقعة
+  key-holds units: 78; not-frequency units: 9; musical-phrase units: 28; test-2 survivors (all units): 62
+  SURVIVOR [Surah 2 البقرة] ABFBFAEFAA len 10 x6 — 2:43 — الصلواه واتوا
+  SURVIVOR [Surah 2 البقرة] AFBACFEEABE len 11 x5 — 2:5 — واولايك هم المفلحون
+  SURVIVOR [Surah 2 البقرة] AFBACFEEAB len 10 x6 — 2:5 — واولايك هم المفلحون
+  SURVIVOR [Surah 2 البقرة] ABGCAAEAFAA len 11 x7 — 2:153 — الذين امنوا استعينوا
+  SURVIVOR [Surah 2 البقرة] ABGCAAEA len 8 x27 — 2:9 — والذين امنوا
+  SURVIVOR [Surah 2 البقرة] FAGBEFAAA len 9 x11 — 2:55 — الصاعقه وانتم
+  SURVIVOR [Surah 2 البقرة] ABEDCDABADAEFA len 14 x5 — 2:144 — المسجد الحرام وحيث
+  SURVIVOR [Surah 3 آل عمران] EABFAABFABAFE len 13 x3 — 3:48 — ويعلمه الكتاب والحكمه
+  SURVIVOR [Surah 3 آل عمران] AFAFAABFAAB len 11 x6 — 3:19 — اوتوا الكتاب
+  SURVIVOR [Surah 3 آل عمران] FAFAABFAAB len 10 x7 — 3:19 — اوتوا الكتاب
+  SURVIVOR [Surah 3 آل عمران] ABGCAAEAFAF len 11 x5 — 3:57 — الذين امنوا وعملوا
+  SURVIVOR [Surah 3 آل عمران] AAEBABFAABBEA len 13 x6 — 3:65 — يااهل الكتاب لم تحاجون
+  SURVIVOR [Surah 3 آل عمران] EBABFAABB len 9 x9 — 3:65 — يااهل الكتاب لم
+  SURVIVOR [Surah 4 النساء] GBCEAAFCEA len 10 x8 — 4:11 — عليما حكيما
+  SURVIVOR [Surah 4 النساء] ABEDABGCCAEAAB len 14 x3 — 4:75 — والمستضعفين من الرجال
+  SURVIVOR [Surah 4 النساء] AAFBCAEADFAAB len 13 x3 — 4:119 — الشيطان وليا من دون الله
+  SURVIVOR [Surah 5 المائدة] CAACEAAB len 8 x19 — 5:1 — ياايها الذين
+  SURVIVOR [Surah 5 المائدة] AABFAABBE len 9 x12 — 5:2 — واتقوا الله
+  SURVIVOR [Surah 5 المائدة] ABAFDAAEFABAACCBF len 17 x3 — 5:66 — التورااه والانجيل وما
+  SURVIVOR [Surah 5 المائدة] ABAFDAAEFA len 10 x4 — 5:46 — التورااه واتيناه
+  SURVIVOR [Surah 5 المائدة] EAAAGBABCFE len 11 x4 — 5:64 — ما انزل اليك من
+  SURVIVOR [Surah 5 المائدة] FEAAAGBABC len 10 x5 — 5:59 — وما انزل الينا
+  SURVIVOR [Surah 7 الأعراف] BABFACAEFDAA len 12 x3 — 7:115 — قالوا ياموساا
+  SURVIVOR [Surah 8 الأنفال] ABGCAFCDFAAB len 12 x3 — 8:12 — الذين كفروا الرعب
+  SURVIVOR [Surah 9 التوبة] CAEDFABAEFAB len 12 x4 — 9:41 — وجاهدوا باموالكم
+  SURVIVOR [Surah 9 التوبة] ABACFAEABDACA len 13 x3 — 9:38 — بالحيواه الدنيا
+  SURVIVOR [Surah 9 التوبة] DCABCFABABBE len 12 x3 — 9:42 — وسيحلفون بالله
+  SURVIVOR [Surah 9 التوبة] CABCFABABBEBF len 13 x3 — 9:42 — وسيحلفون بالله لو
+  SURVIVOR [Surah 9 التوبة] CABCFABABBE len 11 x5 — 9:42 — وسيحلفون بالله
+  SURVIVOR [Surah 9 التوبة] ABACCDFAEACACBFAA len 17 x2 — 9:91 — الذين لا يجدون ما ينفقون حرج
+  SURVIVOR [Surah 9 التوبة] ABEEACDCAFABAAFAD len 17 x2 — 9:100 — المهاجرين والانصار
+  SURVIVOR [Surah 10 يونس] ABGCAAEAFAFG len 12 x3 — 10:4 — الذين امنوا وعملوا
+  SURVIVOR [Surah 10 يونس] ABGCAAEAFAF len 11 x4 — 10:4 — الذين امنوا وعملوا
+  SURVIVOR [Surah 10 يونس] ABACFAEABDACAF len 14 x4 — 10:7 — بالحيواه الدنيا واطمانوا
+  SURVIVOR [Surah 10 يونس] ABACFAEABDACA len 13 x6 — 10:7 — بالحيواه الدنيا
+  SURVIVOR [Surah 11 هود] ADAFCDFADB len 10 x4 — 11:3 — استغفروا ربكم
+  SURVIVOR [Surah 11 هود] DAFCDFADB len 9 x5 — 11:3 — استغفروا ربكم
+  SURVIVOR [Surah 12 يوسف] ABFACAABA len 9 x6 — 12:11 — قالوا ياابانا
+  SURVIVOR [Surah 12 يوسف] BFACAABA len 8 x7 — 12:11 — قالوا ياابانا
+  SURVIVOR [Surah 13 الرعد] ABACFAEABDACAF len 14 x2 — 13:26 — بالحيواه الدنيا وما
+  SURVIVOR [Surah 13 الرعد] ABACFAEABDACA len 13 x3 — 13:26 — بالحيواه الدنيا
+  SURVIVOR [Surah 21 الأنبياء] AFEAADDBAA len 10 x3 — 21:6 — يومنون وما ارسلنا
+  SURVIVOR [Surah 22 الحج] BEEACAABDEAFA len 13 x3 — 22:18 — له من فا السماوات
+  SURVIVOR [Surah 24 النور] AFBACFEEAB len 10 x5 — 24:4 — واولايك هم الفاسقون
+  SURVIVOR [Surah 24 النور] ABBEGBCEA len 9 x5 — 24:7 — الله عليه ان
+  SURVIVOR [Surah 24 النور] GCAAEAFA len 8 x7 — 24:19 — الذين امنوا
+  SURVIVOR [Surah 27 النمل] AAFAAEDBECABAB len 14 x2 — 27:31 — واتونا مسلمين قالت
+  SURVIVOR [Surah 29 العنكبوت] ABGCAAEAFAF len 11 x4 — 29:7 — والذين امنوا وعملوا
+  SURVIVOR [Surah 29 العنكبوت] CDAGCBFAFBABGGABF len 17 x2 — 29:53 — ويستعجلونك بالعذاب ولولا
+  SURVIVOR [Surah 33 الأحزاب] ABEFEACAFABE len 12 x4 — 33:6 — المومنين والمهاجرين
+  SURVIVOR [Surah 34 سبإ] AABDEAFA len 8 x5 — 34:1 — فا السماوات
+  SURVIVOR [Surah 35 فاطر] ABGCAADGFAEADFA len 15 x2 — 35:13 — والذين تدعون من دونه
+  SURVIVOR [Surah 39 الزمر] AAEAFDBFAF len 10 x4 — 39:24 — كنتم تكسبون كذب
+  SURVIVOR [Surah 43 الزخرف] AAABEAAEAEECA len 13 x2 — 43:25 — فانتقمنا منهم فانظر
+  SURVIVOR [Surah 46 الأحقاف] ABGCAFCDFAG len 11 x3 — 46:3 — والذين كفروا عما
+  SURVIVOR [Surah 47 محمد] ABGCAFCDFAC len 11 x3 — 47:4 — الذين كفروا فضرب
+  SURVIVOR [Surah 47 محمد] ABEEGABFBAA len 11 x3 — 47:2 — بالهم ذالك بان
+  SURVIVOR [Surah 56 الواقعة] FAEAAAFAAE len 10 x3 — 56:87 — ترجعونها ان كنتم
+  SURVIVOR [Surah 57 الحديد] BGCAAEAFAAA len 11 x3 — 57:13 — للذين امنوا انظرونا
+  SURVIVOR [Surah 59 الحشر] AFBACFEEAB len 10 x3 — 59:8 — اولايك هم الصادقون
+  SURVIVOR [Surah 60 الممتحنة] BAABFFECAABDCAF len 15 x2 — 60:8 — يقاتلوكم فا الدين ولم
+  SURVIVOR [Surah 91 الشمس] FEABAAAEAFA len 11 x2 — 91:5 — وما بنااها والارض
+
+WROTE results/quran_native_results.json
