@@ -1,0 +1,108 @@
+========================================================================
+DD BATTERY — THE EEEEEEEE COLLISION, DISSECTED
+========================================================================
+CORPUS SHA-256: 67bd705c2f8a6f221dece176ea01d2d94a56a9bfcbc4fb2c7fb5c02dddf905bb  (PROVENANCE match: True)
+notes: 4765  A 1631 (34.23%)  B 193 (4.05%)  C 36 (0.76%)  D 46 (0.97%)  E 2474 (51.92%)  F 12 (0.25%)  G 373 (7.83%)
+
+RECOUNT: EEEEEEEE occurrences (overlapping, global stream): 37
+  logia by first note: [10, 11, 21, 22, 24, 24, 25, 28, 28, 31, 31, 31, 62, 62, 62, 63, 65, 65, 72, 75, 75, 79, 97, 97, 97, 97, 98, 98, 98, 98, 102, 102, 102, 106, 107, 108, 109]
+  B printed:           [10, 11, 21, 22, 24, 24, 25, 28, 28, 31, 31, 31, 62, 62, 62, 63, 65, 65, 72, 75, 75, 79, 97, 97, 97, 97, 98, 98, 98, 98, 102, 102, 102, 106, 107, 108, 109]
+  AGREEMENT: count True, logia list identical: True
+  word common to all 37 occurrences: NONE (B printed NONE)
+
+MAXIMAL E RUNS of length >= 8: 17 (the 37 windows are these runs, overlapped)
+  start note 477: length 8, logia 10->11 (CROSSES the logion boundary), windows 1
+  start note 507: length 8, logia 11, windows 1
+  start note 1200: length 8, logia 21, windows 1
+  start note 1287: length 8, logia 22, windows 1
+  start note 1460: length 10, logia 24->25 (CROSSES the logion boundary), windows 3
+  start note 1608: length 9, logia 28, windows 2
+  start note 1708: length 10, logia 31->32 (CROSSES the logion boundary), windows 3
+  start note 2893: length 10, logia 62->63 (CROSSES the logion boundary), windows 3
+  start note 2933: length 8, logia 63, windows 1
+  start note 3203: length 9, logia 65, windows 2
+  start note 3431: length 8, logia 72->73 (CROSSES the logion boundary), windows 1
+  start note 3488: length 9, logia 75->76 (CROSSES the logion boundary), windows 2
+  start note 3692: length 8, logia 79->80 (CROSSES the logion boundary), windows 1
+  start note 4168: length 15, logia 97->98 (CROSSES the logion boundary), windows 8
+  start note 4359: length 10, logia 102, windows 3
+  start note 4488: length 9, logia 106->107 (CROSSES the logion boundary), windows 2
+  start note 4548: length 9, logia 108->109 (CROSSES the logion boundary), windows 2
+  windows sum: 37
+  longest E run in the work: 15
+  runs >= 8 crossing a logion boundary: 10 of 17
+
+RUN-LENGTH DISTRIBUTIONS (maximal runs, whole work):
+  A: {1: 698, 2: 265, 3: 88, 4: 25, 5: 4, 6: 2, 7: 1}
+  B: {1: 169, 2: 12}
+  C: {1: 32, 2: 2}
+  D: {1: 43, 3: 1}
+  E: {1: 638, 2: 293, 3: 146, 4: 71, 5: 39, 6: 19, 7: 9, 8: 7, 9: 5, 10: 4, 15: 1}
+  F: {1: 4, 2: 4}
+  G: {1: 280, 2: 42, 3: 3}
+
+DISSECTION: 37 spans; raw span length min 17, max 54, mean 31.3 raw letters for 8 kept notes
+CARRIERS — source tokens credited per kept E in the 37 spans (296 E-slots):
+  ⲡⲉϫⲉ: 51 (17.2%)
+  ϫⲉ: 27 (9.1%)
+  ⲉⲩⲣⲱⲙⲉ: 19 (6.4%)
+  ⲧⲙⲛⲧⲉⲣⲟ: 13 (4.4%)
+  ⲙⲡⲉⲓⲱⲧ: 10 (3.4%)
+  ⲉⲥⲧⲛⲧⲱⲛ: 10 (3.4%)
+  ⲉⲩⲉⲓⲛⲉ: 8 (2.7%)
+  ⲉϥϣⲟⲩⲉⲓⲧ: 7 (2.4%)
+  ⲙⲉⲣⲉ: 6 (2.0%)
+  ⲛⲁⲉⲓⲛⲉⲛⲉϥⲙⲉⲉⲩⲉ: 6 (2.0%)
+  ⲛϩⲉⲛⲉϩⲟⲟⲩ: 6 (2.0%)
+  ⲉϥϫⲟⲥⲉ: 5 (1.7%)
+  ⲉⲡⲉϥϫⲟⲉⲓⲥ: 5 (1.7%)
+  ⲛϣⲉⲗⲉⲉⲧ: 5 (1.7%)
+  ⲛⲉⲧⲉⲧⲛⲉⲓⲣⲉ: 4 (1.4%)
+  dialogue frame peje + je: 78/296 (26.4%)
+  kingdom-parable frame tokens: 52/296 (17.6%)
+
+MODELS — expected EEEEEEEE under independence:
+  (i) measured p(E)=0.5192: expected overlapping occurrences 25.13; observed 37; ratio 1.47
+      expected maximal runs >= 8: 12.08; observed 17
+      expected maximum run length ~ 11.8; observed 15
+  (ii) baseline p(E)=0.4889: expected overlapping occurrences 15.54; observed 37; ratio 2.38
+
+CONTROLS (a) — B's statistic replicated (max repeat of ANY length-8 string, 10+10 shuffles, seed 777):
+  letter-shuffle max 31, word-shuffle max 29 (B printed 31/29); observed 37 beats both: True
+
+CONTROLS (b) — EEEEEEEE-SPECIFIC shuffle distributions (200 trials each, seed 777):
+  letter-shuffle: mean 25.00, sd 8.50, max 59, fraction of trials >= 37: 0.090
+  word-shuffle:   mean 17.80, sd 6.72, max 39, fraction of trials >= 37: 0.015
+  letter-shuffle max E-run: mean 12.22, max 21; observed 15
+
+PER-LOGION COORDINATES (logia carrying occurrences):
+  logion 10: occurrences 1, notes 18, E 12 (66.7%)
+  logion 11: occurrences 1, notes 67, E 40 (59.7%)
+  logion 21: occurrences 1, notes 158, E 97 (61.4%)
+  logion 22: occurrences 1, notes 119, E 64 (53.8%)
+  logion 24: occurrences 2, notes 45, E 27 (60.0%)
+  logion 25: occurrences 1, notes 17, E 13 (76.5%)
+  logion 28: occurrences 2, notes 84, E 49 (58.3%)
+  logion 31: occurrences 3, notes 15, E 10 (66.7%)
+  logion 62: occurrences 3, notes 23, E 14 (60.9%)
+  logion 63: occurrences 1, notes 56, E 27 (48.2%)
+  logion 65: occurrences 2, notes 118, E 69 (58.5%)
+  logion 72: occurrences 1, notes 43, E 21 (48.8%)
+  logion 75: occurrences 2, notes 18, E 9 (50.0%)
+  logion 79: occurrences 1, notes 58, E 31 (53.4%)
+  logion 97: occurrences 4, notes 58, E 41 (70.7%)
+  logion 98: occurrences 4, notes 37, E 23 (62.2%)
+  logion 102: occurrences 3, notes 22, E 17 (77.3%)
+  logion 106: occurrences 1, notes 25, E 15 (60.0%)
+  logion 107: occurrences 1, notes 37, E 23 (62.2%)
+  logion 108: occurrences 1, notes 23, E 12 (52.2%)
+  logion 109: occurrences 1, notes 59, E 32 (54.2%)
+  work-wide E share: 51.92%
+  logion 97 opening tokens: ⲡⲉϫⲉ ⲓⲥ ϫⲉ ⲧⲙⲛⲧⲉⲣⲟ ⲙⲡⲉⲓⲱⲧ ⲉⲥⲧⲛⲧⲱⲛ ⲁⲩⲥϩⲓⲙⲉ ⲉⲥϥⲓ
+  logion 97 closing tokens: ⲁⲥⲕⲁ ⲡϭⲗⲙⲉⲉⲓ ⲁⲡⲉⲥⲏⲧ ⲁⲥϩⲉ ⲉⲣⲟϥ ⲉϥϣⲟⲩⲉⲓⲧ
+  logion 98 opening tokens: ⲡⲉϫⲉ ⲓⲥ ⲧⲙⲛⲧⲉⲣⲟ ⲙⲡⲉⲓⲱⲧ ⲉⲥⲧⲛⲧⲱⲛ ⲉⲩⲣⲱⲙⲉ ⲉϥⲟⲩⲱϣ ⲉⲙⲟⲩⲧ
+  logion 98 closing tokens: ⲧⲉϥϭⲓϫ ⲛⲁⲧⲱⲕ ⲉϩⲟⲩⲛ ⲧⲟⲧⲉ ⲁϥϩⲱⲧⲃ ⲙⲡⲙⲉⲅⲓⲥⲧⲁⲛⲟⲥ
+
+Wrote dd_stats.json and dd_tabvla.csv beside this battery.
+
+93 — Live, Love, and let Love, Live.
