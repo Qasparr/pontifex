@@ -32,7 +32,12 @@ blooming-onion discipline. At 17:44 EST, the framework:
 **"Trivivm Qvadrivm"** — the seven liberal arts are the team's
 learning architecture, and the Learning Register is organized by
 them. The assignment, the arts map, and the register stand beside
-this roster (ASSIGNMENT.md, LEARNING-REGISTER.md).
+this roster (ASSIGNMENT.md, LEARNING-REGISTER-SEVEN-ARTS.md).
+The program desk's bench-organized working register
+(LEARNING-REGISTER.md) stands in the same folder, opened before
+this roster landed; the relation between the two registers is
+printed at the arts register's head, and neither replaces the
+other.
 
 **Teams I and II stand untouched.** Team I (seated 2026-12-07,
 roster SHA-256 `5d7ba814…`) and Team II (seated 2026-12-08,
@@ -175,7 +180,7 @@ III-24) · Verification / Audit 4 (III-11…III-14) · Summary +
 Announcements Desk 1 (III-25). Total 27. The full assignment —
 benches as research groups, the TRIVIVM · QVADRIVIVM map, first
 tasks and gates — stands in ASSIGNMENT.md; the learning
-architecture stands in LEARNING-REGISTER.md.
+architecture stands in LEARNING-REGISTER-SEVEN-ARTS.md.
 
 Distribution logic, printed for the record, in the seated style:
 the Heart holds the method itself, as Team I's Heart held the
@@ -272,7 +277,7 @@ and MVSICA (its numbers are its notes; the crossing is marked,
 not hidden), and ASTRONOMIA carries **no bench this strike** —
 its seat is printed empty rather than filled by forcing a bench
 into an art it does not carry. *Where:* ASSIGNMENT.md §III,
-LEARNING-REGISTER.md §VII. *When:* at the seating. *Why:* the
+LEARNING-REGISTER-SEVEN-ARTS.md §VII. *When:* at the seating. *Why:* the
 founder seated the framework and its own restraint in the same
 breath ("leave the seat printed empty where an art has no bench
 on a given strike"); the joins beneath the framework are desk
@@ -314,9 +319,11 @@ his coinage, unexpanded at this desk.
 
 The team's first deliverable is this seating itself: `ROSTER.md`,
 `roster.json`, `strike_roster_iii.py`, `ASSIGNMENT.md`, and
-`LEARNING-REGISTER.md` — the roster, its auditable engine, the
-assignment of the 27 to the native-tongue program as a research
-group, and the register in which the group will learn. The
+`LEARNING-REGISTER-SEVEN-ARTS.md` — the roster, its auditable
+engine, the assignment of the 27 to the native-tongue program as
+a research group, and the arts-organized register in which the
+group will learn (the desk's bench register, LEARNING-REGISTER.md,
+stands beside it in the same folder, untouched by this seating). The
 benches' own first tasks stand in ASSIGNMENT.md; none is struck
 by this document. The program's re-runs were already running
 under a sibling commission when this team was seated; the team's
