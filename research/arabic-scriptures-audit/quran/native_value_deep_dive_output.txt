@@ -1,0 +1,173 @@
+NATIVE VALUE-ARM DEEP DIVE BATTERY — SURAH 56 BUILT
+================================================================
+RAW == RECONSTRUCTED: True (raw 1745 notes, rebuilt 1745)
+Surah 56: notes=1745 TVD=0.1082 chi2=100.31 p=2.162e-19 T3=NOT ARABIC FREQUENCY
+Key: KEY HOLDS mode=A share=35.9% agree=74.0% conc=64.4%
+Reference through ARM 2: A 28.99% B 20.43% C 11.61% D 9.55% E 13.85% F 10.06% G 5.51%
+Unit pct: {'A': 35.9, 'B': 16.2, 'C': 9.5, 'D': 6.4, 'E': 13.9, 'F': 13.9, 'G': 4.2} counts: {'A': 626, 'B': 283, 'C': 166, 'D': 111, 'E': 243, 'F': 243, 'G': 73}
+
+SURVIVOR FAEAAAFAAE: occurrences=3 offsets=[1570, 1623, 1665]
+  offset 1570: 56:87 — ترجعونها ان كنتم | touched=['ترجعونها', 'ان', 'كنتم'] | core=['ان', 'كنتم']
+      word ترجعونها -> ADCGFAEA
+      word ان -> AA
+      word كنتم -> FAAE
+  offset 1623: 56:90 — واما ان كان من | touched=['واما', 'ان', 'كان', 'من'] | core=['واما', 'ان', 'كان']
+      word واما -> FAEA
+      word ان -> AA
+      word كان -> FAA
+      word من -> EA
+  offset 1665: 56:92 — واما ان كان من | touched=['واما', 'ان', 'كان', 'من'] | core=['واما', 'ان', 'كان']
+      word واما -> FAEA
+      word ان -> AA
+      word كان -> FAA
+      word من -> EA
+
+AYAH TEXTS 87/90/92 (normalized words + arm2):
+  56:87: raw=تَرْجِعُونَهَآ إِن كُنتُمْ صَٰدِقِينَ | norm=['ترجعونها', 'ان', 'كنتم', 'صادقين'] | arm2=ADCGFAEAAAFAAEFADBCA
+  56:90: raw=وَأَمَّآ إِن كَانَ مِنْ أَصْحَٰبِ ٱلْيَمِينِ | norm=['واما', 'ان', 'كان', 'من', 'اصحاب', 'اليمين'] | arm2=FAEAAAFAAEAAFAABABCECA
+  56:92: raw=وَأَمَّآ إِن كَانَ مِنَ ٱلْمُكَذِّبِينَ ٱلضَّآلِّينَ | norm=['واما', 'ان', 'كان', 'من', 'المكذبين', 'الضالين'] | arm2=FAEAAAFAAEAABEFGBCAABBABCA
+  90==92 verbatim (raw ayah text): False
+
+FASILA COURT — Surah 56 ayah-final words (arm2 projection, last 3 notes):
+  final-word tail (last-3-notes) distribution: {'BGE': 1, 'GBE': 1, 'CGE': 1, 'DCA': 5, 'BDA': 1, 'BCA': 9, 'ACE': 2, 'EAE': 1, 'FEE': 1, 'BFA': 11, 'GCE': 2, 'FAE': 1, 'DFA': 8, 'GCA': 2, 'CFA': 3, 'EFA': 5, 'AFA': 5, 'CEA': 1, 'AEA': 1, 'ECA': 5, 'BFD': 2, 'DFD': 1, 'FFB': 1, 'CDE': 1, 'FGE': 2, 'ADA': 1, 'ABA': 1, 'EAB': 1, 'ECE': 4, 'EFE': 1, 'DCE': 6, 'CCA': 1, 'BFE': 3, 'GFA': 1, 'FFA': 1, 'FCA': 1, 'CFE': 1, 'ACA': 1}
+  distinct final words: 88 of 96 ayahs
+    56:1: ٱلْوَاقِعَةُ norm=الواقعه -> ABFABGE
+    56:2: كَاذِبَةٌ norm=كاذبه -> FAGBE
+    56:3: رَّافِعَةٌ norm=رافعه -> DACGE
+    56:4: رَجًّا norm=رجا -> DCA
+    56:5: بَسًّا norm=بسا -> BDA
+    56:6: مُّنۢبَثًّا norm=منبثا -> EABCA
+    56:7: ثَلَٰثَةً norm=ثلاثه -> CBACE
+    56:8: ٱلْمَيْمَنَةِ norm=الميمنه -> ABECEAE
+    56:9: ٱلْمَشْـَٔمَةِ norm=المشمه -> ABEFEE
+    56:10: ٱلسَّٰبِقُونَ norm=السابقون -> ABDABBFA
+    56:11: ٱلْمُقَرَّبُونَ norm=المقربون -> ABEBDBFA
+    56:12: ٱلنَّعِيمِ norm=النعيم -> ABAGCE
+    56:13: ٱلْأَوَّلِينَ norm=الاولين -> ABAFBCA
+    56:14: ٱلْـَٔاخِرِينَ norm=الاخرين -> ABAEDCA
+    56:15: مَّوْضُونَةٍ norm=موضونه -> EFBFAE
+    56:16: مُتَقَٰبِلِينَ norm=متقابلين -> EABABBCA
+    56:17: مُّخَلَّدُونَ norm=مخلدون -> EEBDFA
+    56:18: مَّعِينٍ norm=معين -> EGCA
+    56:19: يُنزِفُونَ norm=ينزفون -> CAGCFA
+    56:20: يَتَخَيَّرُونَ norm=يتخيرون -> CAECDFA
+    56:21: يَشْتَهُونَ norm=يشتهون -> CFAEFA
+    56:22: عِينٌ norm=عين -> GCA
+    56:23: ٱلْمَكْنُونِ norm=المكنون -> ABEFAFA
+    56:24: يَعْمَلُونَ norm=يعملون -> CGEBFA
+    56:25: تَأْثِيمًا norm=تاثيما -> AACCEA
+    56:26: سَلَٰمًا norm=سلاما -> DBAEA
+    56:27: ٱلْيَمِينِ norm=اليمين -> ABCECA
+    56:28: مَّخْضُودٍ norm=مخضود -> EEBFD
+    56:29: مَّنضُودٍ norm=منضود -> EABFD
+    56:30: مَّمْدُودٍ norm=ممدود -> EEDFD
+    56:31: مَّسْكُوبٍ norm=مسكوب -> EDFFB
+    56:32: كَثِيرَةٍ norm=كثيره -> FCCDE
+    56:33: مَمْنُوعَةٍ norm=ممنوعه -> EEAFGE
+    56:34: مَّرْفُوعَةٍ norm=مرفوعه -> EDCFGE
+    56:35: إِنشَآءً norm=انشا -> AAFA
+    56:36: أَبْكَارًا norm=ابكارا -> ABFADA
+    56:37: أَتْرَابًا norm=اترابا -> AADABA
+    56:38: ٱلْيَمِينِ norm=اليمين -> ABCECA
+    56:39: ٱلْأَوَّلِينَ norm=الاولين -> ABAFBCA
+    56:40: ٱلْـَٔاخِرِينَ norm=الاخرين -> ABAEDCA
+    56:41: ٱلشِّمَالِ norm=الشمال -> ABFEAB
+    56:42: وَحَمِيمٍ norm=وحميم -> FAECE
+    56:43: يَحْمُومٍ norm=يحموم -> CAEFE
+    56:44: كَرِيمٍ norm=كريم -> FDCE
+    56:45: مُتْرَفِينَ norm=مترفين -> EADCCA
+    56:46: ٱلْعَظِيمِ norm=العظيم -> ABGDCE
+    56:47: لَمَبْعُوثُونَ norm=لمبعوثون -> BEBGFCFA
+    56:48: ٱلْأَوَّلُونَ norm=الاولون -> ABAFBFA
+    56:49: وَٱلْـَٔاخِرِينَ norm=والاخرين -> FABAEDCA
+    56:50: مَّعْلُومٍ norm=معلوم -> EGBFE
+    56:51: ٱلْمُكَذِّبُونَ norm=المكذبون -> ABEFGBFA
+    56:52: زَقُّومٍ norm=زقوم -> GBFE
+    56:53: ٱلْبُطُونَ norm=البطون -> ABBBFA
+    56:54: ٱلْحَمِيمِ norm=الحميم -> ABAECE
+    56:55: ٱلْهِيمِ norm=الهيم -> ABECE
+    56:56: ٱلدِّينِ norm=الدين -> ABDCA
+    56:57: تُصَدِّقُونَ norm=تصدقون -> AFDBFA
+    56:58: تُمْنُونَ norm=تمنون -> AEAFA
+    56:59: ٱلْخَٰلِقُونَ norm=الخالقون -> ABEABBFA
+    56:60: بِمَسْبُوقِينَ norm=بمسبوقين -> BEDBFBCA
+    56:61: تَعْلَمُونَ norm=تعلمون -> AGBEFA
+    56:62: تَذَكَّرُونَ norm=تذكرون -> AGFDFA
+    56:63: تَحْرُثُونَ norm=تحرثون -> AADCFA
+    56:64: ٱلزَّٰرِعُونَ norm=الزارعون -> ABGADGFA
+    56:65: تَفَكَّهُونَ norm=تفكهون -> ACFEFA
+    56:66: لَمُغْرَمُونَ norm=لمغرمون -> BEFDEFA
+    56:67: مَحْرُومُونَ norm=محرومون -> EADFEFA
+    56:68: تَشْرَبُونَ norm=تشربون -> AFDBFA
+    56:69: ٱلْمُنزِلُونَ norm=المنزلون -> ABEAGBFA
+    56:70: تَشْكُرُونَ norm=تشكرون -> AFFDFA
+    56:71: تُورُونَ norm=تورون -> AFDFA
+    56:72: ٱلْمُنشِـُٔونَ norm=المنشون -> ABEAFFA
+    56:73: لِّلْمُقْوِينَ norm=للمقوين -> BBEBFCA
+    56:74: ٱلْعَظِيمِ norm=العظيم -> ABGDCE
+    56:75: ٱلنُّجُومِ norm=النجوم -> ABACFE
+    56:76: عَظِيمٌ norm=عظيم -> GDCE
+    56:77: كَرِيمٌ norm=كريم -> FDCE
+    56:78: مَّكْنُونٍ norm=مكنون -> EFAFA
+    56:79: ٱلْمُطَهَّرُونَ norm=المطهرون -> ABEBEDFA
+    56:80: ٱلْعَٰلَمِينَ norm=العالمين -> ABGABECA
+    56:81: مُّدْهِنُونَ norm=مدهنون -> EDEAFA
+    56:82: تُكَذِّبُونَ norm=تكذبون -> AFGBFA
+    56:83: ٱلْحُلْقُومَ norm=الحلقوم -> ABABBFE
+    56:84: تَنظُرُونَ norm=تنظرون -> AADDFA
+    56:85: تُبْصِرُونَ norm=تبصرون -> ABFDFA
+    56:86: مَدِينِينَ norm=مدينين -> EDCACA
+    56:87: صَٰدِقِينَ norm=صادقين -> FADBCA
+    56:88: ٱلْمُقَرَّبِينَ norm=المقربين -> ABEBDBCA
+    56:89: نَعِيمٍ norm=نعيم -> AGCE
+    56:90: ٱلْيَمِينِ norm=اليمين -> ABCECA
+    56:91: ٱلْيَمِينِ norm=اليمين -> ABCECA
+    56:92: ٱلضَّآلِّينَ norm=الضالين -> ABBABCA
+    56:93: حَمِيمٍ norm=حميم -> AECE
+    56:94: جَحِيمٍ norm=جحيم -> CACE
+    56:95: ٱلْيَقِينِ norm=اليقين -> ABCBCA
+    56:96: ٱلْعَظِيمِ norm=العظيم -> ABGDCE
+
+CONDITIONAL FRAME: occurrences share the frame in + following word (kuntum / kana min).
+  Occ1 core differs from occ2/3 core; occ2==occ3 touched words identical: see above.
+
+CHANCE COURT — collision indices: corpus q=0.1964 reference q=0.1807 unit-local q=0.2086 uniform=0.1429
+  [corpus-empirical] p(s)=4.224e-07 lambda=7.333e-04 P(>=3)=6.568e-11 P(>=1)=0.0007
+  [reference-Arabic] p(s)=1.153e-07 lambda=2.002e-04 P(>=3)=1.337e-12 P(>=1)=0.0002
+  [unit-local] p(s)=8.015e-07 lambda=1.391e-03 P(>=3)=4.485e-10 P(>=1)=0.0014
+  [corpus] expected colliding pairs L=10 in Surah 56: 0.1287
+  [unit] expected colliding pairs L=10 in Surah 56: 0.2352
+  corpus-wide expected colliding pairs L=10 (ARM 2, corpus q): 118.8
+
+WORD-SHUFFLE CONTROL (200 trials, seed 777): trials containing FAEAAAFAAE: 8/200; trials with any len-10 repeat >=3: 1/200; mean max-repeat 1.50
+LETTER-SHUFFLE CONTROL (200 trials): trials containing FAEAAAFAAE: 0/200; trials with any len-10 repeat >=3: 2/200
+FASILA-PRESERVING CONTROL (200 trials; ayah-final words held, interior words shuffled): trials containing FAEAAAFAAE: 1/200; trials with any len-10 repeat >=3: 3/200; mean max-repeat 1.67
+
+BACKGROUND — ARM 2 not-frequency surahs:
+  Surah 53 النجم: n=1491 TVD=0.1333 key=KEY HOLDS conc=83.1% phrases=PROSE REPEATS ONLY
+  Surah 55 الرحمن: n=1614 TVD=0.1064 key=KEY HOLDS conc=94.0% phrases=PROSE REPEATS ONLY
+  Surah 56 الواقعة: n=1745 TVD=0.1082 key=KEY HOLDS conc=64.4% phrases=MUSICAL PHRASE
+  Surah 72 الجن: n=1114 TVD=0.1056 key=KEY HOLDS conc=74.3% phrases=PROSE REPEATS ONLY
+  Surah 78 النبإ: n=790 TVD=0.1221 key=KEY HOLDS conc=76.8% phrases=PROSE REPEATS ONLY
+  Surah 79 النازعات: n=817 TVD=0.1101 key=KEY HOLDS conc=100.0% phrases=PROSE REPEATS ONLY
+  Surah 81 التكوير: n=428 TVD=0.1198 key=NO KEY conc=48.6% phrases=PROSE REPEATS ONLY
+  Surah 92 الليل: n=333 TVD=0.143 key=KEY HOLDS conc=93.4% phrases=PROSE REPEATS ONLY
+  Surah 94 الشرح: n=103 TVD=0.2246 key=NO KEY conc=0.0% phrases=PROSE REPEATS ONLY
+ARM 2 totals: KEY HOLDS 78/114; MUSICAL 28/114; NOTFREQ 9/114; BUILT ['Surah 56 الواقعة']
+
+SENSITIVITY — TVD floor sweep for Surah 56 (TVD=0.1082, p=2.16e-19 < Bonferroni 4.39e-04 at every floor):
+  floor 0.05: test3 leg PASSES -> BUILT stands
+  floor 0.08: test3 leg PASSES -> BUILT stands
+  floor 0.1: test3 leg PASSES -> BUILT stands
+  floor 0.105: test3 leg PASSES -> BUILT stands
+  floor 0.1082: test3 leg PASSES -> BUILT stands
+  floor 0.11: test3 leg FAILS -> BUILT falls (test 3 leg only)
+  floor 0.12: test3 leg FAILS -> BUILT falls (test 3 leg only)
+  floor 0.15: test3 leg FAILS -> BUILT falls (test 3 leg only)
+  floor 0.2: test3 leg FAILS -> BUILT falls (test 3 leg only)
+  Margin over seated floor 0.10: 0.0082 (as commissioned).
+
+SENSITIVITY — alt convention seat=value mod 7 (NOT the law of record):
+  Surah 56 alt: notes=1745 TVD=0.1082 p=2.162e-19 T3=NOT ARABIC FREQUENCY key=KEY HOLDS conc=64.4%
+  FAEAAAFAAE occurrences under alt mapping: 0 (the survivor is a creature of the (value-1) convention; alt stream differs)
+  alt reference: A 5.51% B 28.99% C 20.43% D 11.61% E 9.55% F 13.85% G 10.06%
