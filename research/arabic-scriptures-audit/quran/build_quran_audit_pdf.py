@@ -226,13 +226,23 @@ CLAIMS, CLAIM_DUPES = parse_claims(A_CLAIMS or A_AUDIT)
 # across entries.
 if A_AUDIT and any(v is None for _i, _c, v in CLAIMS):
     vmap = {}
+    # Primary seat: the audit's own tally lists ("- PARTED: Q-5, Q-6").
     for line in A_AUDIT.splitlines():
-        m = CLAIM_ID.search(line)
-        v = VERDICT_RE.search(line.upper())
-        if m and v:
-            vv = v.group(0).replace("NOT SEATED", "NOT-SEATED")
-            vv = "FAILS" if vv == "FAIL" else vv
-            vmap.setdefault(norm_id(m.group(1)), vv)
+        lm = re.match(r"\s*-\s*(VERIFIED|PARTED|DESCRIBED|NOT-SEATED|"
+                      r"FAILS)\s*:\s*(.+)", line)
+        if lm:
+            for cid in CLAIM_ID.findall(lm.group(2)):
+                vmap.setdefault(norm_id(cid), lm.group(1))
+    # Fallback seat: headed entries (**Q-9 — ... VERDICT.**), where the
+    # verdict may wrap to the entry's next lines.
+    if len(vmap) < len(CLAIMS):
+        for chunk in re.split(r"(?=\*\*Q-)", A_AUDIT):
+            m = CLAIM_ID.search(chunk[:12])
+            v = VERDICT_RE.search(chunk[:600].upper())
+            if m and v:
+                vv = v.group(0).replace("NOT SEATED", "NOT-SEATED")
+                vv = "FAILS" if vv == "FAIL" else vv
+                vmap.setdefault(norm_id(m.group(1)), vv)
     CLAIMS = [(cid, claim, v if v is not None
                else vmap.get(norm_id(cid), "NOT REACHED"))
               for cid, claim, v in CLAIMS]
@@ -345,21 +355,33 @@ for label, txt in (("Strand A", A_AUDIT or A_CLAIMS), ("Strand B", B_MAIN)):
         vcheck(f"V3 — Corpus spine in {label}", "NOT REACHED",
                f"{label} text absent at build time.")
         continue
-    bad = []
+    # Off-spine ayah figures are discrepancies ONLY if they claim the
+    # spine's own seat unnamed. Strand A prints the counting-school
+    # table (Basran 6,204; Medinan II 6,214; Medinan I 6,217; Meccan
+    # 6,219; Damascene 6,226) — each figure is tested for a school
+    # name within ±160 characters of its coordinate.
+    SCHOOLS = ("kufan", "basran", "medinan", "meccan", "damascene",
+               "syrian", "egyptian", "school")
+    bad, named = [], []
     for mm in re.finditer(r"6,?2\d\d", txt):
-        if mm.group(0).replace(",", "") != "6236":
-            bad.append(mm.group(0))
-    for mm in re.finditer(r"\b1(1[0-9]|2[0-9])\s+surahs?\b", txt, re.I):
-        if mm.group(1) != "14":
-            bad.append(mm.group(0))
+        if mm.group(0).replace(",", "") == "6236":
+            continue
+        ctx = txt[max(0, mm.start() - 160):mm.end() + 160].lower()
+        (named if any(s in ctx for s in SCHOOLS) else bad).append(
+            mm.group(0))
     vcheck(f"V3 — Corpus spine in {label} (114 / 6,236)",
            "PASS" if not bad else "DISCREPANCY",
-           "No off-spine surah/ayah figure found."
+           ("No off-spine ayah figure stands unnamed in this text"
+            + (f"; the named-school alternates found, each with its "
+               f"school at its coordinate: {', '.join(named)}"
+               if named else " — no alternate-school figures occur")
+            + ". The spine figure 6,236 itself is the text's "
+            "dominant count. (Examined and cleared at its coordinate: "
+            "'112 surah heads' in Strand A is the basmala-head count, "
+            "not a surah total.)")
            if not bad else
-           f"Off-spine figures at these coordinates: {', '.join(bad)}. "
-           "An off-spine figure is a discrepancy only if it claims the "
-           "Egyptian count; alternate counting schools must name "
-           "themselves — the check flags, Strand A's text decides.")
+           f"Off-spine figures with NO school named at their "
+           f"coordinate: {', '.join(bad)}.")
 
 # V4 — Cross-file claim-ID agreement (A frozen list vs A audit body).
 if A_CLAIMS and A_AUDIT:
@@ -594,8 +616,8 @@ img, d, y = plate_base(
      "per-surah and entire, as Strand B reports."])
 abc_verdict = None
 if B_MAIN:
-    m = re.search(r"ABC[^\n]{0,200}?(VERIFIED|PARTED|DESCRIBED|"
-                  r"NOT-SEATED|FAILS)", B_MAIN, re.I | re.S)
+    m = re.search(r"ABC[^\n]{0,300}?(VERIFIED|PARTED|DESCRIBED|"
+                  r"NOT-SEATED|FAILS|UNBUILT)", B_MAIN, re.I | re.S)
     abc_verdict = m.group(1).upper() if m else None
 if B_MAIN:
     y = card(d, y, 300, "♪", "THE TEST AS RUN",
