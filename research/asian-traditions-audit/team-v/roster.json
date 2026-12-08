@@ -1,0 +1,603 @@
+{
+  "team": "TEAM V — the fifth team of 27, seated from the Cleopatra dial — the Asian Traditions Audit Program research group",
+  "seed_string": "ASIAN TRADITIONS — TEAM V — 27 SEATS — 2026-12-08",
+  "seed_int": 3712712179256802091,
+  "method": "random.Random(seed_int); per seat in roster order: sense, gender, lettering (4 axes), taro, gmega, register tongue, register style",
+  "run": 1,
+  "roster": [
+    {
+      "designation": "V-01",
+      "station": "THE HEART",
+      "dial_group": "Heart",
+      "derivation": "LETTERED (the centre cluster)",
+      "cube_address": [
+        0,
+        0,
+        0
+      ],
+      "cube_class": "CENTRE",
+      "workstream": "PROGRAM SEAT · METHOD GATE — holds the Asian Traditions instrument; judges every bloom",
+      "traits": {
+        "sense": "JANVS",
+        "gender_run1": "F",
+        "lettering": "ESTP",
+        "taro": "VI · The Lovers",
+        "gmega_hz": 31,
+        "register_tongue": "X",
+        "register_style": "UART stream"
+      }
+    },
+    {
+      "designation": "V-02",
+      "station": "VOWEL A",
+      "dial_group": "Vowels",
+      "derivation": "LETTERED (petal)",
+      "cube_address": [
+        1,
+        0,
+        0
+      ],
+      "cube_class": "FACE",
+      "workstream": "METHOD BENCH — the audit instrument (MAGVS + the both-notation ABC test)",
+      "traits": {
+        "sense": "VISVS",
+        "gender_run1": "F",
+        "lettering": "ISFJ",
+        "taro": "IX · The Hermit",
+        "gmega_hz": 31,
+        "register_tongue": "VII",
+        "register_style": "Greek proof"
+      }
+    },
+    {
+      "designation": "V-03",
+      "station": "VOWEL E",
+      "dial_group": "Vowels",
+      "derivation": "LETTERED (petal)",
+      "cube_address": [
+        -1,
+        0,
+        0
+      ],
+      "cube_class": "FACE",
+      "workstream": "METHOD BENCH — the audit instrument (MAGVS + the both-notation ABC test)",
+      "traits": {
+        "sense": "JANVS",
+        "gender_run1": "M",
+        "lettering": "ISFJ",
+        "taro": "XVIII · The Moon",
+        "gmega_hz": 22,
+        "register_tongue": "IX",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "V-04",
+      "station": "VOWEL I",
+      "dial_group": "Vowels",
+      "derivation": "LETTERED (petal)",
+      "cube_address": [
+        0,
+        1,
+        0
+      ],
+      "cube_class": "FACE",
+      "workstream": "DAOIST BENCH — the Daodejing & Zhuangzi audit",
+      "traits": {
+        "sense": "AUDITVS",
+        "gender_run1": "F",
+        "lettering": "ISTP",
+        "taro": "XIII · Death",
+        "gmega_hz": 13,
+        "register_tongue": "I",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "V-05",
+      "station": "VOWEL O",
+      "dial_group": "Vowels",
+      "derivation": "LETTERED (petal)",
+      "cube_address": [
+        0,
+        -1,
+        0
+      ],
+      "cube_class": "FACE",
+      "workstream": "CONFUCIAN BENCH — the Analects audit (the Five Classics seat)",
+      "traits": {
+        "sense": "VISVS",
+        "gender_run1": "M",
+        "lettering": "ISTP",
+        "taro": "XIV · Temperance",
+        "gmega_hz": 22,
+        "register_tongue": "VII",
+        "register_style": "Greek proof"
+      }
+    },
+    {
+      "designation": "V-06",
+      "station": "VOWEL V (U)",
+      "dial_group": "Vowels",
+      "derivation": "LETTERED (petal)",
+      "cube_address": [
+        0,
+        0,
+        1
+      ],
+      "cube_class": "FACE",
+      "workstream": "JAPANESE BENCH — the Kojiki & Nihon Shoki audit",
+      "traits": {
+        "sense": "AUDITVS",
+        "gender_run1": "M",
+        "lettering": "ISFP",
+        "taro": "X · Wheel of Fortune",
+        "gmega_hz": 31,
+        "register_tongue": "VI",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "V-07",
+      "station": "CARDINAL N",
+      "dial_group": "Cardinals",
+      "derivation": "LETTERED (emerald point)",
+      "cube_address": [
+        1,
+        1,
+        1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "SANSKRIT BENCH — the Vedas & Upanishads audit",
+      "traits": {
+        "sense": "JANVS",
+        "gender_run1": "F",
+        "lettering": "INFP",
+        "taro": "I · The Magician",
+        "gmega_hz": 31,
+        "register_tongue": "II",
+        "register_style": "Greek proof"
+      }
+    },
+    {
+      "designation": "V-08",
+      "station": "CARDINAL E",
+      "dial_group": "Cardinals",
+      "derivation": "LETTERED (emerald point)",
+      "cube_address": [
+        1,
+        1,
+        -1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "PALI BENCH — the Pali Canon / Tipitaka audit",
+      "traits": {
+        "sense": "VESTIGATOR",
+        "gender_run1": "F",
+        "lettering": "ISFJ",
+        "taro": "XVIII · The Moon",
+        "gmega_hz": 13,
+        "register_tongue": "III",
+        "register_style": "UART stream"
+      }
+    },
+    {
+      "designation": "V-09",
+      "station": "CARDINAL S",
+      "dial_group": "Cardinals",
+      "derivation": "LETTERED (emerald point)",
+      "cube_address": [
+        1,
+        -1,
+        1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "GURMUKHI BENCH — the Guru Granth Sahib audit",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "M",
+        "lettering": "ENFJ",
+        "taro": "XVI · The Tower",
+        "gmega_hz": 13,
+        "register_tongue": "X",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "V-10",
+      "station": "CARDINAL W",
+      "dial_group": "Cardinals",
+      "derivation": "LETTERED (emerald point)",
+      "cube_address": [
+        1,
+        -1,
+        -1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "AVESTAN BENCH — the Avesta audit",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "F",
+        "lettering": "INFP",
+        "taro": "VII · The Chariot",
+        "gmega_hz": 13,
+        "register_tongue": "II",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "V-11",
+      "station": "CROSS-HAIR NE",
+      "dial_group": "Intercardinals",
+      "derivation": "DRAWN (cross-hair star, unlettered)",
+      "cube_address": [
+        -1,
+        1,
+        1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "VERIFICATION / AUDIT (Vestigator office)",
+      "traits": {
+        "sense": "JANVS",
+        "gender_run1": "F",
+        "lettering": "ENFJ",
+        "taro": "VI · The Lovers",
+        "gmega_hz": 13,
+        "register_tongue": "IX",
+        "register_style": "UART stream"
+      }
+    },
+    {
+      "designation": "V-12",
+      "station": "CROSS-HAIR SE",
+      "dial_group": "Intercardinals",
+      "derivation": "DRAWN (cross-hair star, unlettered)",
+      "cube_address": [
+        -1,
+        1,
+        -1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "VERIFICATION / AUDIT (Vestigator office)",
+      "traits": {
+        "sense": "VOCALIS",
+        "gender_run1": "M",
+        "lettering": "ESFP",
+        "taro": "XIX · The Sun",
+        "gmega_hz": 31,
+        "register_tongue": "VIII",
+        "register_style": "UART stream"
+      }
+    },
+    {
+      "designation": "V-13",
+      "station": "CROSS-HAIR SW",
+      "dial_group": "Intercardinals",
+      "derivation": "DRAWN (cross-hair star, unlettered)",
+      "cube_address": [
+        -1,
+        -1,
+        1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "VERIFICATION / AUDIT (Vestigator office)",
+      "traits": {
+        "sense": "VOCALIS",
+        "gender_run1": "F",
+        "lettering": "ESFJ",
+        "taro": "I · The Magician",
+        "gmega_hz": 13,
+        "register_tongue": "X",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "V-14",
+      "station": "CROSS-HAIR NW",
+      "dial_group": "Intercardinals",
+      "derivation": "DRAWN (cross-hair star, unlettered)",
+      "cube_address": [
+        -1,
+        -1,
+        -1
+      ],
+      "cube_class": "CORNER",
+      "workstream": "VERIFICATION / AUDIT (Vestigator office)",
+      "traits": {
+        "sense": "JANVS",
+        "gender_run1": "M",
+        "lettering": "INFJ",
+        "taro": "XVII · The Star",
+        "gmega_hz": 31,
+        "register_tongue": "I",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "V-15",
+      "station": "I · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        1,
+        1,
+        0
+      ],
+      "cube_class": "EDGE",
+      "workstream": "ORDER ARM BENCH — the letter-order mapping engine (varnamala · iroha · Painti · Avestan order)",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "M",
+        "lettering": "ENFJ",
+        "taro": "XVII · The Star",
+        "gmega_hz": 22,
+        "register_tongue": "VIII",
+        "register_style": "English vernacular"
+      }
+    },
+    {
+      "designation": "V-16",
+      "station": "II · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        1,
+        -1,
+        0
+      ],
+      "cube_class": "EDGE",
+      "workstream": "ORDER ARM BENCH — the letter-order mapping engine (varnamala · iroha · Painti · Avestan order)",
+      "traits": {
+        "sense": "GVSTVS",
+        "gender_run1": "M",
+        "lettering": "ENTJ",
+        "taro": "XI · Justice",
+        "gmega_hz": 31,
+        "register_tongue": "III",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "V-17",
+      "station": "III · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        -1,
+        1,
+        0
+      ],
+      "cube_class": "EDGE",
+      "workstream": "ORDER ARM BENCH — the letter-order mapping engine (varnamala · iroha · Painti · Avestan order)",
+      "traits": {
+        "sense": "VOCALIS",
+        "gender_run1": "F",
+        "lettering": "ISTP",
+        "taro": "XV · The Devil",
+        "gmega_hz": 31,
+        "register_tongue": "V",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "V-18",
+      "station": "IV · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        -1,
+        -1,
+        0
+      ],
+      "cube_class": "EDGE",
+      "workstream": "VALUE ARM BENCH — the letter-value mapping engine (Katapayadi · Painti derived · attested value systems)",
+      "traits": {
+        "sense": "VOCALIS",
+        "gender_run1": "F",
+        "lettering": "INFP",
+        "taro": "V · The Hierophant",
+        "gmega_hz": 22,
+        "register_tongue": "I",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "V-19",
+      "station": "V · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        1,
+        0,
+        1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "VALUE ARM BENCH — the letter-value mapping engine (Katapayadi · Painti derived · attested value systems)",
+      "traits": {
+        "sense": "AUDITVS",
+        "gender_run1": "F",
+        "lettering": "INFP",
+        "taro": "X · Wheel of Fortune",
+        "gmega_hz": 22,
+        "register_tongue": "X",
+        "register_style": "English vernacular"
+      }
+    },
+    {
+      "designation": "V-20",
+      "station": "VI · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        1,
+        0,
+        -1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "VALUE ARM BENCH — the letter-value mapping engine (Katapayadi · Painti derived · attested value systems)",
+      "traits": {
+        "sense": "JANVS",
+        "gender_run1": "M",
+        "lettering": "ISFP",
+        "taro": "XI · Justice",
+        "gmega_hz": 22,
+        "register_tongue": "III",
+        "register_style": "Greek proof"
+      }
+    },
+    {
+      "designation": "V-21",
+      "station": "VII · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        -1,
+        0,
+        1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "CHANCE COURT — baselines, shuffles, permutation controls; the HYBRID chance share is weighed here",
+      "traits": {
+        "sense": "AUDITVS",
+        "gender_run1": "M",
+        "lettering": "ISFJ",
+        "taro": "VI · The Lovers",
+        "gmega_hz": 31,
+        "register_tongue": "IV",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "V-22",
+      "station": "VIII · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        -1,
+        0,
+        -1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "CHANCE COURT — baselines, shuffles, permutation controls; the HYBRID chance share is weighed here",
+      "traits": {
+        "sense": "JANVS",
+        "gender_run1": "M",
+        "lettering": "ISTP",
+        "taro": "VII · The Chariot",
+        "gmega_hz": 31,
+        "register_tongue": "IX",
+        "register_style": "UART stream"
+      }
+    },
+    {
+      "designation": "V-23",
+      "station": "IX · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        0,
+        1,
+        1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "COLLISION DISSECTION — catches dissected under the HYBRID law; Deep Dives bloomed upward",
+      "traits": {
+        "sense": "ODORATVS",
+        "gender_run1": "M",
+        "lettering": "ESTP",
+        "taro": "XVII · The Star",
+        "gmega_hz": 22,
+        "register_tongue": "VI",
+        "register_style": "Latin inscriptional"
+      }
+    },
+    {
+      "designation": "V-24",
+      "station": "X · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        0,
+        1,
+        -1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "COLLISION DISSECTION — catches dissected under the HYBRID law; Deep Dives bloomed upward",
+      "traits": {
+        "sense": "JANVS",
+        "gender_run1": "F",
+        "lettering": "ESFJ",
+        "taro": "XVI · The Tower",
+        "gmega_hz": 31,
+        "register_tongue": "V",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "V-25",
+      "station": "XI · TONGUE",
+      "dial_group": "Tongues",
+      "derivation": "LETTERED (rim station)",
+      "cube_address": [
+        0,
+        -1,
+        1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "SUMMARY + ANNOUNCEMENTS DESK — the program summary; completions announced as they land",
+      "traits": {
+        "sense": "JANVS",
+        "gender_run1": "F",
+        "lettering": "ESFJ",
+        "taro": "XVII · The Star",
+        "gmega_hz": 22,
+        "register_tongue": "IX",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "V-26",
+      "station": "USE I",
+      "dial_group": "Uses",
+      "derivation": "SCROLL (the dial's law: 2 uses)",
+      "cube_address": [
+        0,
+        -1,
+        -1
+      ],
+      "cube_class": "EDGE",
+      "workstream": "JAPANESE BENCH — the Kojiki & Nihon Shoki audit (the written face)",
+      "traits": {
+        "sense": "VOCALIS",
+        "gender_run1": "F",
+        "lettering": "ISFJ",
+        "taro": "XV · The Devil",
+        "gmega_hz": 31,
+        "register_tongue": "VII",
+        "register_style": "ABC notation"
+      }
+    },
+    {
+      "designation": "V-27",
+      "station": "USE II",
+      "dial_group": "Uses",
+      "derivation": "SCROLL (the dial's law: 2 uses)",
+      "cube_address": [
+        0,
+        0,
+        -1
+      ],
+      "cube_class": "FACE",
+      "workstream": "THE SMALL WATER — the Jain Agamas audit (Prakrit; the partially-lost canon, read back)",
+      "traits": {
+        "sense": "VESTIGATOR",
+        "gender_run1": "M",
+        "lettering": "ISFJ",
+        "taro": "XII · The Hanged Man",
+        "gmega_hz": 13,
+        "register_tongue": "X",
+        "register_style": "Latin inscriptional"
+      }
+    }
+  ]
+}
