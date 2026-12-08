@@ -1,0 +1,56 @@
+{
+ "corpus": "THE ATTESTATION MICRO-CORPUS — the Arabic text of the Quranic passages that attest the Suhuf. NOT the Suhuf themselves, of which no text is extant.",
+ "source": "Tanzil Quran Text (Uthmani, Version 1.1), XML edition — the same seated corpus as the sibling Quran strand (pontifex_abc_battery.py), at ~/workspace/pontifex/research/arabic-scriptures-audit/quran/data/quran-uthmani.xml",
+ "source_sha256": "203f0f1bf3158b1e5be4ab9f8f6870e570aab6d9a626fe6192a70b75d4afe0fd",
+ "extraction": "Ayah texts copied byte-for-byte from the Tanzil XML by script (no hand transcription); diacritics are the XML's own and are stripped only inside the battery's published normalization.",
+ "passages": [
+  {
+   "passage": "Q 87:18-19",
+   "surah_name": "al-A'la",
+   "ayahs": [
+    {
+     "ref": "87:18",
+     "text": "إِنَّ هَٰذَا لَفِى ٱلصُّحُفِ ٱلْأُولَىٰ"
+    },
+    {
+     "ref": "87:19",
+     "text": "صُحُفِ إِبْرَٰهِيمَ وَمُوسَىٰ"
+    }
+   ]
+  },
+  {
+   "passage": "Q 53:36-37",
+   "surah_name": "an-Najm",
+   "ayahs": [
+    {
+     "ref": "53:36",
+     "text": "أَمْ لَمْ يُنَبَّأْ بِمَا فِى صُحُفِ مُوسَىٰ"
+    },
+    {
+     "ref": "53:37",
+     "text": "وَإِبْرَٰهِيمَ ٱلَّذِى وَفَّىٰٓ"
+    }
+   ]
+  },
+  {
+   "passage": "Q 20:133",
+   "surah_name": "Ta-Ha",
+   "ayahs": [
+    {
+     "ref": "20:133",
+     "text": "وَقَالُوا۟ لَوْلَا يَأْتِينَا بِـَٔايَةٍ مِّن رَّبِّهِۦٓ أَوَلَمْ تَأْتِهِم بَيِّنَةُ مَا فِى ٱلصُّحُفِ ٱلْأُولَىٰ"
+    }
+   ]
+  },
+  {
+   "passage": "Q 98:2",
+   "surah_name": "al-Bayyina",
+   "ayahs": [
+    {
+     "ref": "98:2",
+     "text": "رَسُولٌ مِّنَ ٱللَّهِ يَتْلُوا۟ صُحُفًا مُّطَهَّرَةً"
+    }
+   ]
+  }
+ ]
+}

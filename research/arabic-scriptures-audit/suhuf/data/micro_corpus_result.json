@@ -1,0 +1,133 @@
+{
+ "suhuf_verdict": "NO CORPUS",
+ "abjad": {
+  "صحف": 178,
+  "صحيفة": 193,
+  "صحف إبراهيم": 437,
+  "إبراهيم": 259,
+  "موسى": 107,
+  "الصحف الأولى": 278,
+  "صحفا": 179,
+  "صحف إبراهيم وموسى": 550,
+  "وموسى": 113
+ },
+ "cross_bank": {
+  "Hebrew mispar hechrechi:אברהם": 248,
+  "Greek isopsephy:ιβραημ": 161,
+  "Hebrew mispar hechrechi:משה": 345,
+  "Greek isopsephy:μωυσης": 1648,
+  "Hebrew mispar hechrechi:ספר": 340,
+  "Greek isopsephy:βιβλος": 314,
+  "English ordinal:SUHUF": 75,
+  "English ordinal:IBRAHIM": 60,
+  "English ordinal:ABRAHAM": 44,
+  "English ordinal:MUSA": 54,
+  "English ordinal:MOSES": 71
+ },
+ "bridges": [],
+ "micro_corpus": {
+  "source_sha256": "203f0f1bf3158b1e5be4ab9f8f6870e570aab6d9a626fe6192a70b75d4afe0fd",
+  "ayahs": [
+   "87:18",
+   "87:19",
+   "53:36",
+   "53:37",
+   "20:133",
+   "98:2"
+  ],
+  "distribution": {
+   "notes": 152,
+   "counts": {
+    "A": 55,
+    "B": 8,
+    "C": 17,
+    "D": 7,
+    "E": 28,
+    "F": 31,
+    "G": 6
+   },
+   "pct": {
+    "A": 36.2,
+    "B": 5.3,
+    "C": 11.2,
+    "D": 4.6,
+    "E": 18.4,
+    "F": 20.4,
+    "G": 3.9
+   },
+   "chi2": 17.69,
+   "chi2_p": 0.007042919663850436,
+   "tvd": 0.149,
+   "test3": "NOT ARABIC FREQUENCY"
+  },
+  "test1_key": "KEY HOLDS",
+  "key_detail": {
+   "modal_note": "A",
+   "fifth": "E",
+   "modal_share_pct": 36.2,
+   "segments": 6,
+   "segment_agreement_pct": 83.3,
+   "tonal_concentration_pct": 76.1,
+   "stability_criteria_met": true,
+   "tvd": 0.149
+  },
+  "test2_phrase": "PROSE REPEATS ONLY",
+  "phrase_detail": {
+   "distinct_maximal_repeats": 1,
+   "all_repeats": [
+    {
+     "phrase": "CAAEDACAEAFEAA",
+     "length": 14,
+     "occurrences": 2,
+     "first_source": "87:18 — لَفِى ٱلصُّحُفِ ٱلْأُولَىٰ"
+    }
+   ],
+   "sieve_i_identical_core": 0,
+   "sieve_ii_formula_coverage": 1,
+   "testable_after_i_ii": 0,
+   "sieve_iii_control_survivors": 0,
+   "sieve_iv_word_carried": 0,
+   "survivors": []
+  },
+  "alt_mapping": {
+   "distribution": {
+    "notes": 152,
+    "counts": {
+     "A": 43,
+     "B": 27,
+     "C": 22,
+     "D": 6,
+     "E": 13,
+     "F": 27,
+     "G": 14
+    },
+    "pct": {
+     "A": 28.3,
+     "B": 17.8,
+     "C": 14.5,
+     "D": 3.9,
+     "E": 8.6,
+     "F": 17.8,
+     "G": 9.2
+    },
+    "chi2": 16.82,
+    "chi2_p": 0.009973956826926065,
+    "tvd": 0.1258,
+    "test3": "NOT ARABIC FREQUENCY"
+   },
+   "test1_key": "NO KEY",
+   "key_detail": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 28.3,
+    "segments": 6,
+    "segment_agreement_pct": 66.7,
+    "tonal_concentration_pct": 41.5,
+    "stability_criteria_met": true,
+    "tvd": 0.1258
+   }
+  },
+  "conjunctive_built": false
+ },
+ "raw_eq_reconstructed": true
+}
