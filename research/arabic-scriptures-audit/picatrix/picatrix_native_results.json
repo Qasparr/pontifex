@@ -1,0 +1,763 @@
+{
+ "source": "picatrix",
+ "tongue": "latin",
+ "scope": "The two English translation layers as seated by the Picatrix audit; segments are 24 equal blocks (the sibling battery's proxy segmentation). The Arabic Ritter text and Pingree's Latin stand NOT REACHED, so the native test on the work's own tongues is NOT-SEATED at that coordinate; the Latin arms run over the seated layers as witnesses",
+ "arms": {
+  "arm1": {
+   "units": [
+    {
+     "unit": "Atallah Vol. I (English from the Arabic)",
+     "notes": 203593,
+     "distribution": {
+      "notes": 203593,
+      "counts": {
+       "A": 46445,
+       "B": 27417,
+       "C": 6981,
+       "D": 22363,
+       "E": 46870,
+       "F": 30501,
+       "G": 23016
+      },
+      "pct": {
+       "A": 22.8,
+       "B": 13.5,
+       "C": 3.4,
+       "D": 11.0,
+       "E": 23.0,
+       "F": 15.0,
+       "G": 11.3
+      },
+      "chi2": 1000.97,
+      "chi2_p": 5.5098310706068876e-213,
+      "tvd": 0.0232,
+      "test3": "ENGLISH FREQUENCY"
+     },
+     "key": {
+      "modal_note": "E",
+      "fifth": "B",
+      "modal_share_pct": 23.0,
+      "segments": 24,
+      "segment_agreement_pct": 58.3,
+      "tonal_concentration_pct": 32.3,
+      "stability_criteria_met": false,
+      "tvd": 0.0232
+     },
+     "key_verdict": "NO KEY",
+     "phrases_verdict": "MUSICAL PHRASE",
+     "phrases": {
+      "distinct_maximal_repeats": 20007,
+      "sieve_i_identical_core": 9429,
+      "sieve_ii_formula_coverage": 987,
+      "testable_after_i_ii": 5968,
+      "sieve_iii_control_survivors": 24,
+      "sieve_iv_word_carried": 19,
+      "survivors": [
+       {
+        "phrase": "FAECAADACFEDBEFBC",
+        "length": 17,
+        "occurrences": 19,
+        "first_source": "Block 1 — THE CHARACTERISTICS"
+       },
+       {
+        "phrase": "AECAADACFEDBEFBC",
+        "length": 16,
+        "occurrences": 25,
+        "first_source": "Block 1 — THE CHARACTERISTICS"
+       },
+       {
+        "phrase": "DGAEBADDCAGEFEEEAFBAG",
+        "length": 21,
+        "occurrences": 4,
+        "first_source": "Block 12 — DUAL BODY CONSTELLATION"
+       },
+       {
+        "phrase": "EFABBEBEBGGBGBEDBGGE",
+        "length": 20,
+        "occurrences": 6,
+        "first_source": "Block 4 — STAB ILIZIN G BUILDINGS"
+       },
+       {
+        "phrase": "DEFABBEBEBGGBGBEDBGGE",
+        "length": 21,
+        "occurrences": 5,
+        "first_source": "Block 4 — AND STAB ILIZIN G BUILDINGS"
+       }
+      ]
+     },
+     "built": false
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "notes": 714633,
+     "distribution": {
+      "notes": 714633,
+      "counts": {
+       "A": 156921,
+       "B": 92153,
+       "C": 24853,
+       "D": 86699,
+       "E": 166525,
+       "F": 100691,
+       "G": 86791
+      },
+      "pct": {
+       "A": 22.0,
+       "B": 12.9,
+       "C": 3.5,
+       "D": 12.1,
+       "E": 23.3,
+       "F": 14.1,
+       "G": 12.1
+      },
+      "chi2": 1126.82,
+      "chi2_p": 3.2837813059480956e-240,
+      "tvd": 0.0163,
+      "test3": "ENGLISH FREQUENCY"
+     },
+     "key": {
+      "modal_note": "E",
+      "fifth": "B",
+      "modal_share_pct": 23.3,
+      "segments": 24,
+      "segment_agreement_pct": 79.2,
+      "tonal_concentration_pct": 20.2,
+      "stability_criteria_met": true,
+      "tvd": 0.0163
+     },
+     "key_verdict": "NO KEY",
+     "phrases_verdict": "MUSICAL PHRASE",
+     "phrases": {
+      "distinct_maximal_repeats": 20002,
+      "sieve_i_identical_core": 8389,
+      "sieve_ii_formula_coverage": 848,
+      "testable_after_i_ii": 8478,
+      "sieve_iii_control_survivors": 146,
+      "sieve_iv_word_carried": 134,
+      "survivors": [
+       {
+        "phrase": "FAEEGFFGFBGAFBAGAFEAFGDG",
+        "length": 24,
+        "occurrences": 3,
+        "first_source": "Block 10 — THE SUFFUMIGATION OF SATURN"
+       },
+       {
+        "phrase": "EEFAEEGFFGFBGAFBAGAFAEDFBFE",
+        "length": 27,
+        "occurrences": 2,
+        "first_source": "Block 13 — CALL THE SUFFUMIGATION OF HERMITS"
+       },
+       {
+        "phrase": "FADEAEGFFGFBGAFBAGFDAFFA",
+        "length": 24,
+        "occurrences": 3,
+        "first_source": "Block 15 — MAKE A SUFFUMIGATION FROM THIS"
+       },
+       {
+        "phrase": "DBFFEDAGDBEEEEGEDAA",
+        "length": 19,
+        "occurrences": 8,
+        "first_source": "Block 22 — RITTER AND PLESSNER HAVE"
+       },
+       {
+        "phrase": "DEGFFGFBGAFEBFBBFA",
+        "length": 18,
+        "occurrences": 9,
+        "first_source": "Block 5 — WOULD SUFFUMIGATE IT WITH"
+       },
+       {
+        "phrase": "EGFFGFBGAFBAG",
+        "length": 13,
+        "occurrences": 152,
+        "first_source": "Block 1 — SUFFUMIGATIONS"
+       },
+       {
+        "phrase": "EGFFGFBGAFB",
+        "length": 11,
+        "occurrences": 161,
+        "first_source": "Block 1 — SUFFUMIGATIONS"
+       },
+       {
+        "phrase": "EGFFGFBGAFEBFBBFAF",
+        "length": 18,
+        "occurrences": 8,
+        "first_source": "Block 5 — SUFFUMIGATE IT WITH THE"
+       },
+       {
+        "phrase": "EGFFGFBGAFEBBFAFAE",
+        "length": 18,
+        "occurrences": 6,
+        "first_source": "Block 14 — SUFFUMI GATE WITH THE"
+       },
+       {
+        "phrase": "EGFFGFBGAFEFABEBBFA",
+        "length": 19,
+        "occurrences": 9,
+        "first_source": "Block 21 — SUFFUMI GATE THIS WITH"
+       },
+       {
+        "phrase": "EGFFGFBGAF",
+        "length": 10,
+        "occurrences": 240,
+        "first_source": "Block 1 — SUFFUMIGATIONS"
+       },
+       {
+        "phrase": "AEDFEEFDBEFEGBEFGE",
+        "length": 18,
+        "occurrences": 8,
+        "first_source": "Block 1 — HERMES TRISMEGISTUS"
+       }
+      ]
+     },
+     "built": false
+    }
+   ],
+   "built_units": [],
+   "key_units": [],
+   "notfreq_units": [],
+   "musical_units": [
+    "Atallah Vol. I (English from the Arabic)",
+    "Attrell & Porreca (English from Pingree's Latin)"
+   ],
+   "survivors": [
+    {
+     "unit": "Atallah Vol. I (English from the Arabic)",
+     "phrase": "FAECAADACFEDBEFBC",
+     "length": 17,
+     "occurrences": 19,
+     "first_source": "Block 1 — THE CHARACTERISTICS"
+    },
+    {
+     "unit": "Atallah Vol. I (English from the Arabic)",
+     "phrase": "AECAADACFEDBEFBC",
+     "length": 16,
+     "occurrences": 25,
+     "first_source": "Block 1 — THE CHARACTERISTICS"
+    },
+    {
+     "unit": "Atallah Vol. I (English from the Arabic)",
+     "phrase": "DGAEBADDCAGEFEEEAFBAG",
+     "length": 21,
+     "occurrences": 4,
+     "first_source": "Block 12 — DUAL BODY CONSTELLATION"
+    },
+    {
+     "unit": "Atallah Vol. I (English from the Arabic)",
+     "phrase": "EFABBEBEBGGBGBEDBGGE",
+     "length": 20,
+     "occurrences": 6,
+     "first_source": "Block 4 — STAB ILIZIN G BUILDINGS"
+    },
+    {
+     "unit": "Atallah Vol. I (English from the Arabic)",
+     "phrase": "DEFABBEBEBGGBGBEDBGGE",
+     "length": 21,
+     "occurrences": 5,
+     "first_source": "Block 4 — AND STAB ILIZIN G BUILDINGS"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "FAEEGFFGFBGAFBAGAFEAFGDG",
+     "length": 24,
+     "occurrences": 3,
+     "first_source": "Block 10 — THE SUFFUMIGATION OF SATURN"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "EEFAEEGFFGFBGAFBAGAFAEDFBFE",
+     "length": 27,
+     "occurrences": 2,
+     "first_source": "Block 13 — CALL THE SUFFUMIGATION OF HERMITS"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "FADEAEGFFGFBGAFBAGFDAFFA",
+     "length": 24,
+     "occurrences": 3,
+     "first_source": "Block 15 — MAKE A SUFFUMIGATION FROM THIS"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "DBFFEDAGDBEEEEGEDAA",
+     "length": 19,
+     "occurrences": 8,
+     "first_source": "Block 22 — RITTER AND PLESSNER HAVE"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "DEGFFGFBGAFEBFBBFA",
+     "length": 18,
+     "occurrences": 9,
+     "first_source": "Block 5 — WOULD SUFFUMIGATE IT WITH"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "EGFFGFBGAFBAG",
+     "length": 13,
+     "occurrences": 152,
+     "first_source": "Block 1 — SUFFUMIGATIONS"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "EGFFGFBGAFB",
+     "length": 11,
+     "occurrences": 161,
+     "first_source": "Block 1 — SUFFUMIGATIONS"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "EGFFGFBGAFEBFBBFAF",
+     "length": 18,
+     "occurrences": 8,
+     "first_source": "Block 5 — SUFFUMIGATE IT WITH THE"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "EGFFGFBGAFEBBFAFAE",
+     "length": 18,
+     "occurrences": 6,
+     "first_source": "Block 14 — SUFFUMI GATE WITH THE"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "EGFFGFBGAFEFABEBBFA",
+     "length": 19,
+     "occurrences": 9,
+     "first_source": "Block 21 — SUFFUMI GATE THIS WITH"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "EGFFGFBGAF",
+     "length": 10,
+     "occurrences": 240,
+     "first_source": "Block 1 — SUFFUMIGATIONS"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "AEDFEEFDBEFEGBEFGE",
+     "length": 18,
+     "occurrences": 8,
+     "first_source": "Block 1 — HERMES TRISMEGISTUS"
+    }
+   ],
+   "pooled": {
+    "notes": 918226,
+    "distribution": {
+     "notes": 918226,
+     "counts": {
+      "A": 203366,
+      "B": 119570,
+      "C": 31834,
+      "D": 109062,
+      "E": 213395,
+      "F": 131192,
+      "G": 109807
+     },
+     "pct": {
+      "A": 22.1,
+      "B": 13.0,
+      "C": 3.5,
+      "D": 11.9,
+      "E": 23.2,
+      "F": 14.3,
+      "G": 12.0
+     },
+     "chi2": 1680.0,
+     "chi2_p": 0.0,
+     "tvd": 0.017,
+     "test3": "ENGLISH FREQUENCY"
+    },
+    "key": {
+     "modal_note": "E",
+     "fifth": "B",
+     "modal_share_pct": 23.2,
+     "segments": 48,
+     "segment_agreement_pct": 68.8,
+     "tonal_concentration_pct": 19.0,
+     "stability_criteria_met": true,
+     "tvd": 0.017
+    },
+    "key_verdict": "NO KEY"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (native arm1)"
+  },
+  "arm2": {
+   "units": [
+    {
+     "unit": "Atallah Vol. I (English from the Arabic)",
+     "notes": 203593,
+     "distribution": {
+      "notes": 203593,
+      "counts": {
+       "A": 46445,
+       "B": 27417,
+       "C": 6981,
+       "D": 22363,
+       "E": 46870,
+       "F": 30501,
+       "G": 23016
+      },
+      "pct": {
+       "A": 22.8,
+       "B": 13.5,
+       "C": 3.4,
+       "D": 11.0,
+       "E": 23.0,
+       "F": 15.0,
+       "G": 11.3
+      },
+      "chi2": 1000.97,
+      "chi2_p": 5.5098310706068876e-213,
+      "tvd": 0.0232,
+      "test3": "ENGLISH FREQUENCY"
+     },
+     "key": {
+      "modal_note": "E",
+      "fifth": "B",
+      "modal_share_pct": 23.0,
+      "segments": 24,
+      "segment_agreement_pct": 58.3,
+      "tonal_concentration_pct": 32.3,
+      "stability_criteria_met": false,
+      "tvd": 0.0232
+     },
+     "key_verdict": "NO KEY",
+     "phrases_verdict": "MUSICAL PHRASE",
+     "phrases": {
+      "distinct_maximal_repeats": 20007,
+      "sieve_i_identical_core": 9429,
+      "sieve_ii_formula_coverage": 987,
+      "testable_after_i_ii": 5968,
+      "sieve_iii_control_survivors": 24,
+      "sieve_iv_word_carried": 19,
+      "survivors": [
+       {
+        "phrase": "FAECAADACFEDBEFBC",
+        "length": 17,
+        "occurrences": 19,
+        "first_source": "Block 1 — THE CHARACTERISTICS"
+       },
+       {
+        "phrase": "AECAADACFEDBEFBC",
+        "length": 16,
+        "occurrences": 25,
+        "first_source": "Block 1 — THE CHARACTERISTICS"
+       },
+       {
+        "phrase": "DGAEBADDCAGEFEEEAFBAG",
+        "length": 21,
+        "occurrences": 4,
+        "first_source": "Block 12 — DUAL BODY CONSTELLATION"
+       },
+       {
+        "phrase": "EFABBEBEBGGBGBEDBGGE",
+        "length": 20,
+        "occurrences": 6,
+        "first_source": "Block 4 — STAB ILIZIN G BUILDINGS"
+       },
+       {
+        "phrase": "DEFABBEBEBGGBGBEDBGGE",
+        "length": 21,
+        "occurrences": 5,
+        "first_source": "Block 4 — AND STAB ILIZIN G BUILDINGS"
+       }
+      ]
+     },
+     "built": false
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "notes": 714633,
+     "distribution": {
+      "notes": 714633,
+      "counts": {
+       "A": 156921,
+       "B": 92153,
+       "C": 24853,
+       "D": 86699,
+       "E": 166525,
+       "F": 100691,
+       "G": 86791
+      },
+      "pct": {
+       "A": 22.0,
+       "B": 12.9,
+       "C": 3.5,
+       "D": 12.1,
+       "E": 23.3,
+       "F": 14.1,
+       "G": 12.1
+      },
+      "chi2": 1126.82,
+      "chi2_p": 3.2837813059480956e-240,
+      "tvd": 0.0163,
+      "test3": "ENGLISH FREQUENCY"
+     },
+     "key": {
+      "modal_note": "E",
+      "fifth": "B",
+      "modal_share_pct": 23.3,
+      "segments": 24,
+      "segment_agreement_pct": 79.2,
+      "tonal_concentration_pct": 20.2,
+      "stability_criteria_met": true,
+      "tvd": 0.0163
+     },
+     "key_verdict": "NO KEY",
+     "phrases_verdict": "MUSICAL PHRASE",
+     "phrases": {
+      "distinct_maximal_repeats": 20002,
+      "sieve_i_identical_core": 8389,
+      "sieve_ii_formula_coverage": 848,
+      "testable_after_i_ii": 8478,
+      "sieve_iii_control_survivors": 146,
+      "sieve_iv_word_carried": 134,
+      "survivors": [
+       {
+        "phrase": "FAEEGFFGFBGAFBAGAFEAFGDG",
+        "length": 24,
+        "occurrences": 3,
+        "first_source": "Block 10 — THE SUFFUMIGATION OF SATURN"
+       },
+       {
+        "phrase": "EEFAEEGFFGFBGAFBAGAFAEDFBFE",
+        "length": 27,
+        "occurrences": 2,
+        "first_source": "Block 13 — CALL THE SUFFUMIGATION OF HERMITS"
+       },
+       {
+        "phrase": "FADEAEGFFGFBGAFBAGFDAFFA",
+        "length": 24,
+        "occurrences": 3,
+        "first_source": "Block 15 — MAKE A SUFFUMIGATION FROM THIS"
+       },
+       {
+        "phrase": "DBFFEDAGDBEEEEGEDAA",
+        "length": 19,
+        "occurrences": 8,
+        "first_source": "Block 22 — RITTER AND PLESSNER HAVE"
+       },
+       {
+        "phrase": "DEGFFGFBGAFEBFBBFA",
+        "length": 18,
+        "occurrences": 9,
+        "first_source": "Block 5 — WOULD SUFFUMIGATE IT WITH"
+       },
+       {
+        "phrase": "EGFFGFBGAFBAG",
+        "length": 13,
+        "occurrences": 152,
+        "first_source": "Block 1 — SUFFUMIGATIONS"
+       },
+       {
+        "phrase": "EGFFGFBGAFB",
+        "length": 11,
+        "occurrences": 161,
+        "first_source": "Block 1 — SUFFUMIGATIONS"
+       },
+       {
+        "phrase": "EGFFGFBGAFEBFBBFAF",
+        "length": 18,
+        "occurrences": 8,
+        "first_source": "Block 5 — SUFFUMIGATE IT WITH THE"
+       },
+       {
+        "phrase": "EGFFGFBGAFEBBFAFAE",
+        "length": 18,
+        "occurrences": 6,
+        "first_source": "Block 14 — SUFFUMI GATE WITH THE"
+       },
+       {
+        "phrase": "EGFFGFBGAFEFABEBBFA",
+        "length": 19,
+        "occurrences": 9,
+        "first_source": "Block 21 — SUFFUMI GATE THIS WITH"
+       },
+       {
+        "phrase": "EGFFGFBGAF",
+        "length": 10,
+        "occurrences": 240,
+        "first_source": "Block 1 — SUFFUMIGATIONS"
+       },
+       {
+        "phrase": "AEDFEEFDBEFEGBEFGE",
+        "length": 18,
+        "occurrences": 8,
+        "first_source": "Block 1 — HERMES TRISMEGISTUS"
+       }
+      ]
+     },
+     "built": false
+    }
+   ],
+   "built_units": [],
+   "key_units": [],
+   "notfreq_units": [],
+   "musical_units": [
+    "Atallah Vol. I (English from the Arabic)",
+    "Attrell & Porreca (English from Pingree's Latin)"
+   ],
+   "survivors": [
+    {
+     "unit": "Atallah Vol. I (English from the Arabic)",
+     "phrase": "FAECAADACFEDBEFBC",
+     "length": 17,
+     "occurrences": 19,
+     "first_source": "Block 1 — THE CHARACTERISTICS"
+    },
+    {
+     "unit": "Atallah Vol. I (English from the Arabic)",
+     "phrase": "AECAADACFEDBEFBC",
+     "length": 16,
+     "occurrences": 25,
+     "first_source": "Block 1 — THE CHARACTERISTICS"
+    },
+    {
+     "unit": "Atallah Vol. I (English from the Arabic)",
+     "phrase": "DGAEBADDCAGEFEEEAFBAG",
+     "length": 21,
+     "occurrences": 4,
+     "first_source": "Block 12 — DUAL BODY CONSTELLATION"
+    },
+    {
+     "unit": "Atallah Vol. I (English from the Arabic)",
+     "phrase": "EFABBEBEBGGBGBEDBGGE",
+     "length": 20,
+     "occurrences": 6,
+     "first_source": "Block 4 — STAB ILIZIN G BUILDINGS"
+    },
+    {
+     "unit": "Atallah Vol. I (English from the Arabic)",
+     "phrase": "DEFABBEBEBGGBGBEDBGGE",
+     "length": 21,
+     "occurrences": 5,
+     "first_source": "Block 4 — AND STAB ILIZIN G BUILDINGS"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "FAEEGFFGFBGAFBAGAFEAFGDG",
+     "length": 24,
+     "occurrences": 3,
+     "first_source": "Block 10 — THE SUFFUMIGATION OF SATURN"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "EEFAEEGFFGFBGAFBAGAFAEDFBFE",
+     "length": 27,
+     "occurrences": 2,
+     "first_source": "Block 13 — CALL THE SUFFUMIGATION OF HERMITS"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "FADEAEGFFGFBGAFBAGFDAFFA",
+     "length": 24,
+     "occurrences": 3,
+     "first_source": "Block 15 — MAKE A SUFFUMIGATION FROM THIS"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "DBFFEDAGDBEEEEGEDAA",
+     "length": 19,
+     "occurrences": 8,
+     "first_source": "Block 22 — RITTER AND PLESSNER HAVE"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "DEGFFGFBGAFEBFBBFA",
+     "length": 18,
+     "occurrences": 9,
+     "first_source": "Block 5 — WOULD SUFFUMIGATE IT WITH"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "EGFFGFBGAFBAG",
+     "length": 13,
+     "occurrences": 152,
+     "first_source": "Block 1 — SUFFUMIGATIONS"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "EGFFGFBGAFB",
+     "length": 11,
+     "occurrences": 161,
+     "first_source": "Block 1 — SUFFUMIGATIONS"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "EGFFGFBGAFEBFBBFAF",
+     "length": 18,
+     "occurrences": 8,
+     "first_source": "Block 5 — SUFFUMIGATE IT WITH THE"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "EGFFGFBGAFEBBFAFAE",
+     "length": 18,
+     "occurrences": 6,
+     "first_source": "Block 14 — SUFFUMI GATE WITH THE"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "EGFFGFBGAFEFABEBBFA",
+     "length": 19,
+     "occurrences": 9,
+     "first_source": "Block 21 — SUFFUMI GATE THIS WITH"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "EGFFGFBGAF",
+     "length": 10,
+     "occurrences": 240,
+     "first_source": "Block 1 — SUFFUMIGATIONS"
+    },
+    {
+     "unit": "Attrell & Porreca (English from Pingree's Latin)",
+     "phrase": "AEDFEEFDBEFEGBEFGE",
+     "length": 18,
+     "occurrences": 8,
+     "first_source": "Block 1 — HERMES TRISMEGISTUS"
+    }
+   ],
+   "pooled": {
+    "notes": 918226,
+    "distribution": {
+     "notes": 918226,
+     "counts": {
+      "A": 203366,
+      "B": 119570,
+      "C": 31834,
+      "D": 109062,
+      "E": 213395,
+      "F": 131192,
+      "G": 109807
+     },
+     "pct": {
+      "A": 22.1,
+      "B": 13.0,
+      "C": 3.5,
+      "D": 11.9,
+      "E": 23.2,
+      "F": 14.3,
+      "G": 12.0
+     },
+     "chi2": 1680.0,
+     "chi2_p": 0.0,
+     "tvd": 0.017,
+     "test3": "ENGLISH FREQUENCY"
+    },
+    "key": {
+     "modal_note": "E",
+     "fifth": "B",
+     "modal_share_pct": 23.2,
+     "segments": 48,
+     "segment_agreement_pct": 68.8,
+     "tonal_concentration_pct": 19.0,
+     "stability_criteria_met": true,
+     "tvd": 0.017
+    },
+    "key_verdict": "NO KEY"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (native arm2)"
+  }
+ }
+}
