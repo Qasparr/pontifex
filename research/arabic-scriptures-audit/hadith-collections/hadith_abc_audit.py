@@ -164,6 +164,49 @@ class Stream:
         return self.units[touched[0][0]][0], " ".join(words)
 
 
+def maximal_repeats_fast(stream, min_len=8):
+    """Maximal repeated substrings, length >= min_len, occ >= 2.
+
+    MECHANISM: the same DEFINITION the house audit's
+    maximal_repeats implements (a repeat that can be extended
+    neither right nor left over >= 2 occurrences), computed
+    iteratively: seed with min_len-gram groups, extend right by
+    subgrouping on the next character, register a string when its
+    group can no longer move right together, then test left
+    extension over the same occurrence set. The house recursive
+    version exceeded the interpreter on this 1,053,886-note stream
+    (verbatim-repeated hadiths make very long repeats); the
+    definition is unchanged, only the traversal. DOCTRINE: a
+    mechanism swap that preserves the definition is printed, as
+    here, never silent.
+    """
+    n = len(stream)
+    grams = defaultdict(list)
+    for i in range(n - min_len + 1):
+        grams[stream[i:i + min_len]].append(i)
+    found = {}
+    stack = [(g, ps) for g, ps in grams.items() if len(ps) >= 2]
+    while stack:
+        s, positions = stack.pop()
+        groups = defaultdict(list)
+        for p in positions:
+            q = p + len(s)
+            groups[stream[q] if q < n else None].append(p)
+        extendable = {ch: ps for ch, ps in groups.items()
+                      if ch is not None and len(ps) >= 2}
+        for ch, ps in extendable.items():
+            stack.append((s + ch, ps))
+        if len(groups) > 1 or not extendable:
+            # Right-maximal over this set; test left extension.
+            prevs = {stream[p - 1] if p > 0 else None
+                     for p in positions}
+            if len(prevs) == 1 and None not in prevs:
+                continue  # left-extendable: not maximal
+            if s not in found or len(positions) > len(found[s]):
+                found[s] = sorted(positions)
+    return found
+
+
 def lcs(a, b):
     """Longest common subsequence of two word lists (sieve ii)."""
     if len(a) > len(b):
@@ -284,7 +327,7 @@ def test_key_prime(bs, dist):
 def main():
     out = []
     def emit(s=""):
-        print(s); out.append(s)
+        print(s, flush=True); out.append(s)
 
     for path in (ARA, ENG):
         sha = hashlib.sha256(path.read_bytes()).hexdigest()
@@ -325,79 +368,88 @@ def main():
          f"tonal concentration ({t1d['modal_note']}+{t1d['fifth']})="
          f"{t1d['tonal_concentration_pct']}% -> {t1}")
 
-    emit("\nTEST 2' (phrases): computing maximal repeats (8+)...")
-    reps = wba.maximal_repeats(bs.notes)
-    emit(f"distinct maximal repeats 8+: {len(reps)}")
-    n_ident = n_formula = 0
-    pool = []
-    for s, positions in reps.items():
-        cores = {tuple(bs.core_words(p, len(s))) for p in positions[:6]}
-        if len(cores) == 1 and len(next(iter(cores))) > 0:
-            n_ident += 1
-            continue
-        if len(s) >= 10 or len(positions) >= 5:
-            pool.append((s, positions))
-        else:
-            # Below the testable population: collocation noise by
-            # the stated population rule; counted, not sieved.
-            pass
-    emit(f"sieve (i) identical core -> PROSE: {n_ident}; "
-         f"testable population (len>=10 or occ>=5): {len(pool)}")
-    survivors2 = []
-    for s, positions in pool:
-        if frame_coverage(bs, positions, len(s)) >= FORMULA_COVERAGE_MIN:
-            n_formula += 1
-        else:
-            survivors2.append((s, positions))
-    emit(f"sieve (ii) formula frame >=80% -> PROSE: {n_formula}; "
-         f"survivors: {len(survivors2)}")
-
-    # Sieve (iii) controls — shuffles of this stream's own matter.
-    rng = random.Random(CONTROL_SEED)
-    notes_list = list(bs.notes)
-    words_all = [w for _, ws, _ in bs.units for w in ws]
-    lengths = sorted({len(s) for s, _ in survivors2})
-    emit(f"sieve (iii) controls: lengths {lengths}; "
-         f"{N_CONTROLS} letter-shuffles + {N_CONTROLS} word-shuffles, "
-         f"seed {CONTROL_SEED}")
-    ctrl_max = {L: 0 for L in lengths}
-    for trial in range(N_CONTROLS):
-        sh = notes_list[:]
-        rng.shuffle(sh)
-        sh = "".join(sh)
-        for L in lengths:
-            ctrl_max[L] = max(ctrl_max[L], max_repeat_at_length(sh, L))
-        emit(f"  letter-shuffle {trial + 1} done; running maxima "
-             f"{ {L: ctrl_max[L] for L in lengths} }")
-    for trial in range(N_CONTROLS):
-        ws = words_all[:]
-        rng.shuffle(ws)
-        sh = "".join(c.upper() for w in ws for c in w
-                     if c.lower() in wba.AG)
-        for L in lengths:
-            ctrl_max[L] = max(ctrl_max[L], max_repeat_at_length(sh, L))
-        emit(f"  word-shuffle {trial + 1} done; running maxima "
-             f"{ {L: ctrl_max[L] for L in lengths} }")
-    survivors3 = [(s, p) for s, p in survivors2
-                  if len(p) > ctrl_max[len(s)]]
-    emit(f"sieve (iii): candidates beating every control: "
-         f"{len(survivors3)}")
-
+    # TEST 2 — UNIT LAW, STATED BEFORE THIS RUN: in the house
+    # audit the three tests run PER BOOK (66 units), and the
+    # verdict is the conjunction over units. Bukhari's own books
+    # (kitabs) are the units here: test 2 runs per kitab, each
+    # kitab's stream extracted from the collection stream by its
+    # segment span, with provenance offsets preserved. A first,
+    # collection-scale traversal (run 2 of this battery, log
+    # preserved beside this script) measured 324,876 distinct
+    # maximal repeats at collection scale — a population whose
+    # control stage is not computable in this seat's budget; that
+    # scale is printed NOT REACHED for sieves (iii)-(iv), and no
+    # verdict is taken from it. Cross-kitab repeats (the repeated
+    # isnad chains) live at that scale; the coordinate stays open.
+    emit("\nTEST 2' (phrases): per-kitab runs (98 units)...")
     survivors4 = []
-    n_wordcarried = 0
-    for s, positions in survivors3:
-        if shared_vocab_coverage(bs, positions, len(s)) \
-                >= SHARED_COVERAGE_MIN:
-            n_wordcarried += 1
-        else:
-            survivors4.append((s, positions))
-    emit(f"sieve (iv) shared vocabulary >=50% -> PROSE (word-carried): "
-         f"{n_wordcarried}; RESIDUAL CANDIDATES: {len(survivors4)}")
-    for s, positions in sorted(survivors4,
-                               key=lambda kv: -len(kv[1]))[:40]:
+    kitab_summary = []
+    for bk, (a, b) in sorted(bs.segment_spans.items()):
+        sub_notes = bs.notes[a:b]
+        if len(sub_notes) < 16:
+            kitab_summary.append((bk, len(sub_notes), "TOO SHORT"))
+            continue
+        reps = maximal_repeats_fast(sub_notes)
+        pool = []
+        n_ident = 0
+        for s, positions in reps.items():
+            gpos = [p + a for p in positions]
+            cores = {tuple(bs.core_words(p, len(s))) for p in gpos[:6]}
+            if len(cores) == 1 and len(next(iter(cores))) > 0:
+                n_ident += 1
+                continue
+            if len(s) >= 10 or len(positions) >= 5:
+                pool.append((s, gpos))
+        surv2 = []
+        for s, gpos in pool:
+            if frame_coverage(bs, gpos, len(s)) \
+                    < FORMULA_COVERAGE_MIN:
+                surv2.append((s, gpos))
+        # Sieve (iii) controls on this kitab's own matter.
+        rng = random.Random(CONTROL_SEED)
+        lengths = sorted({len(s) for s, _ in surv2})
+        ctrl_max = {L: 0 for L in lengths}
+        if lengths:
+            nl = list(sub_notes)
+            for _ in range(N_CONTROLS):
+                sh = nl[:]
+                rng.shuffle(sh)
+                sh = "".join(sh)
+                for L in lengths:
+                    ctrl_max[L] = max(ctrl_max[L],
+                                      max_repeat_at_length(sh, L))
+            unit_words = [w for _, ws, ub in bs.units if ub == bk
+                          for w in ws]
+            for _ in range(N_CONTROLS):
+                ws = unit_words[:]
+                rng.shuffle(ws)
+                sh = "".join(c.upper() for w in ws for c in w
+                             if c.lower() in wba.AG)
+                for L in lengths:
+                    ctrl_max[L] = max(ctrl_max[L],
+                                      max_repeat_at_length(sh, L))
+        surv3 = [(s, p) for s, p in surv2 if len(p) > ctrl_max[len(s)]]
+        n_res = 0
+        for s, gpos in surv3:
+            if shared_vocab_coverage(bs, gpos, len(s)) \
+                    >= SHARED_COVERAGE_MIN:
+                continue
+            n_res += 1
+            survivors4.append((bk, s, gpos))
+        kitab_summary.append((bk, len(sub_notes),
+                              f"repeats={len(reps)} ident={n_ident} "
+                              f"pool={len(pool)} surv2={len(surv2)} "
+                              f"surv3={len(surv3)} residual={n_res}"))
+        emit(f"  kitab {bk}: notes={len(sub_notes)} "
+             f"repeats={len(reps)} residual={n_res}")
+    emit(f"TEST 2' totals: RESIDUAL CANDIDATES across all kitabs: "
+         f"{len(survivors4)}")
+    for bk, s, positions in sorted(survivors4,
+                                   key=lambda kv: -len(kv[2]))[:40]:
         label, txt = bs.span_text(positions[0], len(s))
-        emit(f"  RESIDUAL {s} len={len(s)} occ={len(positions)} "
-             f"first at hadith {label}: {txt[:110]}")
+        emit(f"  RESIDUAL kitab={bk} {s} len={len(s)} "
+             f"occ={len(positions)} first at hadith {label}: "
+             f"{txt[:110]}")
 
     t2 = "MUSICAL PHRASE" if survivors4 else "PROSE REPEATS ONLY"
     emit(f"\nTEST 2' verdict: {t2} "

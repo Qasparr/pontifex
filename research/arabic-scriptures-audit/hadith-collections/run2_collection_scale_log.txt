@@ -1,0 +1,16 @@
+corpus file: ara-bukhari.json sha256=e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562
+corpus file: eng-bukhari.json sha256=b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988
+edition: hadith-api ara-bukhari / eng-bukhari (sunnah.com-derived); arabic hadiths=7589 english hadiths=7589
+ARABIC ORIGINAL: 4589716 chars; Latin A-G letters in it: 0 -> the unchanged filter yields an EMPTY stream on the original (script fact, not a finding).
+ENGLISH TRANSLATION STREAM: 1053886 notes over 7589 hadiths, 98 books
+
+TEST 3' (distribution): notes=1053886 E=34.9 A=30.5 E+A=65.4 chi2=49961.54 p=0 TVD=0.0891 -> ENGLISH FREQUENCY
+TEST 3' verdict at the amended floor (TVD>=0.10): ENGLISH FREQUENCY
+
+TEST 1' (key): modal=E share=34.9% segments=98 agreement=88.8% TVD=0.0891 tonal concentration (E+B)=13.1% -> NO KEY
+
+TEST 2' (phrases): computing maximal repeats (8+)...
+distinct maximal repeats 8+: 324876
+sieve (i) identical core -> PROSE: 12179; testable population (len>=10 or occ>=5): 220374
+sieve (ii) formula frame >=80% -> PROSE: 17548; survivors: 202826
+sieve (iii) controls: lengths [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 38, 43, 45, 46, 48, 51, 55, 74]; 10 letter-shuffles + 10 word-shuffles, seed 777

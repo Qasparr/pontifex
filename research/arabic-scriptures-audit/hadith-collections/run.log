@@ -1,0 +1,154 @@
+corpus file: ara-bukhari.json sha256=e34a3402889ca378871da3c5984b7875c680920e93f1c8738ac7afe502179562
+corpus file: eng-bukhari.json sha256=b3a10b8d50949e86cec82b0d323ce0eae3e2f713fa2f3daa5361638feb795988
+edition: hadith-api ara-bukhari / eng-bukhari (sunnah.com-derived); arabic hadiths=7589 english hadiths=7589
+ARABIC ORIGINAL: 4589716 chars; Latin A-G letters in it: 0 -> the unchanged filter yields an EMPTY stream on the original (script fact, not a finding).
+ENGLISH TRANSLATION STREAM: 1053886 notes over 7589 hadiths, 98 books
+
+TEST 3' (distribution): notes=1053886 E=34.9 A=30.5 E+A=65.4 chi2=49961.54 p=0 TVD=0.0891 -> ENGLISH FREQUENCY
+TEST 3' verdict at the amended floor (TVD>=0.10): ENGLISH FREQUENCY
+
+TEST 1' (key): modal=E share=34.9% segments=98 agreement=88.8% TVD=0.0891 tonal concentration (E+B)=13.1% -> NO KEY
+
+TEST 2' (phrases): per-kitab runs (98 units)...
+  kitab 1: notes=3994 repeats=121 residual=0
+  kitab 2: notes=6453 repeats=330 residual=5
+  kitab 3: notes=11727 repeats=813 residual=6
+  kitab 4: notes=11411 repeats=961 residual=20
+  kitab 5: notes=4000 repeats=265 residual=1
+  kitab 6: notes=4124 repeats=233 residual=2
+  kitab 7: notes=3301 repeats=120 residual=0
+  kitab 8: notes=19206 repeats=1917 residual=17
+  kitab 9: notes=9320 repeats=648 residual=2
+  kitab 10: notes=30972 repeats=3961 residual=82
+  kitab 11: notes=6872 repeats=435 residual=2
+  kitab 12: notes=851 repeats=16 residual=0
+  kitab 13: notes=6783 repeats=328 residual=1
+  kitab 14: notes=1365 repeats=38 residual=0
+  kitab 15: notes=4906 repeats=311 residual=0
+  kitab 16: notes=5517 repeats=332 residual=1
+  kitab 17: notes=854 repeats=28 residual=0
+  kitab 18: notes=3448 repeats=171 residual=4
+  kitab 19: notes=8561 repeats=511 residual=60
+  kitab 20: notes=893 repeats=20 residual=0
+  kitab 21: notes=3551 repeats=140 residual=4
+  kitab 22: notes=2365 repeats=104 residual=0
+  kitab 23: notes=21874 repeats=1810 residual=7
+  kitab 24: notes=16193 repeats=1168 residual=10
+  kitab 25: notes=32863 repeats=4417 residual=12
+  kitab 26: notes=5415 repeats=237 residual=6
+  kitab 27: notes=1829 repeats=72 residual=0
+  kitab 28: notes=5552 repeats=272 residual=0
+  kitab 29: notes=2467 repeats=73 residual=0
+  kitab 30: notes=11713 repeats=997 residual=5
+  kitab 31: notes=857 repeats=18 residual=0
+  kitab 32: notes=1152 repeats=46 residual=1
+  kitab 33: notes=2543 repeats=130 residual=1
+  kitab 34: notes=20491 repeats=1797 residual=10
+  kitab 35: notes=2369 repeats=136 residual=1
+  kitab 36: notes=319 repeats=1 residual=0
+  kitab 37: notes=3850 repeats=114 residual=2
+  kitab 38: notes=384 repeats=12 residual=0
+  kitab 39: notes=2780 repeats=65 residual=1
+  kitab 40: notes=3938 repeats=142 residual=0
+  kitab 41: notes=4098 repeats=122 residual=0
+  kitab 42: notes=4480 repeats=169 residual=4
+  kitab 43: notes=3349 repeats=106 residual=0
+  kitab 44: notes=2184 repeats=56 residual=3
+  kitab 45: notes=2373 repeats=104 residual=0
+  kitab 46: notes=5692 repeats=292 residual=3
+  kitab 47: notes=4016 repeats=122 residual=0
+  kitab 48: notes=1199 repeats=24 residual=0
+  kitab 49: notes=4680 repeats=221 residual=5
+  kitab 50: notes=1209 repeats=42 residual=0
+  kitab 51: notes=8664 repeats=525 residual=0
+  kitab 52: notes=9740 repeats=549 residual=14
+  kitab 53: notes=4589 repeats=168 residual=0
+  kitab 54: notes=11997 repeats=368 residual=2
+  kitab 55: notes=5920 repeats=282 residual=0
+  kitab 56: notes=43606 repeats=5181 residual=17
+  kitab 57: notes=13149 repeats=859 residual=0
+  kitab 58: notes=7337 repeats=265 residual=4
+  kitab 59: notes=14585 repeats=1213 residual=18
+  kitab 60: notes=29608 repeats=2939 residual=6
+  kitab 61: notes=21692 repeats=1857 residual=10
+  kitab 62: notes=20665 repeats=1820 residual=0
+  kitab 63: notes=29876 repeats=3151 residual=1
+  kitab 64: notes=97834 repeats=16787 residual=43
+  kitab 65: notes=85284 repeats=15069 residual=35
+  kitab 66: notes=10637 repeats=722 residual=7
+  kitab 67: notes=25652 repeats=2956 residual=12
+  kitab 68: notes=13516 repeats=1089 residual=5
+  kitab 69: notes=3092 repeats=126 residual=1
+  kitab 70: notes=10037 repeats=816 residual=9
+  kitab 71: notes=888 repeats=18 residual=0
+  kitab 72: notes=7404 repeats=467 residual=6
+  kitab 73: notes=3673 repeats=260 residual=4
+  kitab 74: notes=5366 repeats=290 residual=2
+  kitab 75: notes=4642 repeats=208 residual=1
+  kitab 76: notes=11656 repeats=854 residual=2
+  kitab 77: notes=17098 repeats=1566 residual=8
+  kitab 78: notes=30496 repeats=3711 residual=9
+  kitab 79: notes=10378 repeats=670 residual=11
+  kitab 80: notes=12897 repeats=1277 residual=160
+  kitab 81: notes=21547 repeats=2244 residual=10
+  kitab 82: notes=3362 repeats=129 residual=5
+  kitab 83: notes=10533 repeats=735 residual=6
+  kitab 84: notes=2300 repeats=79 residual=0
+  kitab 85: notes=5851 repeats=249 residual=0
+  kitab 86: notes=14257 repeats=1007 residual=8
+  kitab 87: notes=8028 repeats=431 residual=5
+  kitab 88: notes=3916 repeats=137 residual=0
+  kitab 89: notes=1594 repeats=30 residual=0
+  kitab 90: notes=4753 repeats=164 residual=1
+  kitab 91: notes=11245 repeats=747 residual=1
+  kitab 92: notes=10298 repeats=542 residual=12
+  kitab 93: notes=12985 repeats=886 residual=4
+  kitab 94: notes=2291 repeats=73 residual=1
+  kitab 95: notes=2757 repeats=121 residual=0
+  kitab 96: notes=14917 repeats=1166 residual=7
+  kitab 97: notes=30931 repeats=3557 residual=40
+TEST 2' totals: RESIDUAL CANDIDATES across all kitabs: 765
+  RESIDUAL kitab=80 AAAAAAAA len=8 occ=210 first at hadith #6306: Allah Allahumma anta Rabbi
+  RESIDUAL kitab=80 AAAAAAAAA len=9 occ=158 first at hadith #6306: la ilaha illa anta Khalaqtani
+  RESIDUAL kitab=80 AAAAAAAAAA len=10 occ=121 first at hadith #6306: la ilaha illa anta Khalaqtani wa
+  RESIDUAL kitab=19 AAAAAAAA len=8 occ=71 first at hadith #1120: Anta qaiyyimus samawati wal ard
+  RESIDUAL kitab=80 AAAAAAAAAAAAA len=13 occ=61 first at hadith #6306: la ilaha illa anta Khalaqtani wa ana Abduka
+  RESIDUAL kitab=10 AAAAAAAA len=8 occ=56 first at hadith #613: La hawla wala quwata illa
+  RESIDUAL kitab=64 AAAEDABA len=8 occ=48 first at hadith #3957: Qur'an Narrated Al Bara
+  RESIDUAL kitab=64 AEDABAAA len=8 occ=41 first at hadith #3955: Narrated Al Bara and
+  RESIDUAL kitab=80 DAAAAAAA len=8 occ=41 first at hadith #6306: Abduka wa ana ala ahdika
+  RESIDUAL kitab=56 AEDABAAA len=8 occ=38 first at hadith #2785: Narrated Abu Huraira A
+  RESIDUAL kitab=65 AEDABAAA len=8 occ=38 first at hadith #4475: Narrated Abu Huraira Allah's
+  RESIDUAL kitab=56 AAEDAAEE len=8 occ=34 first at hadith #2788: Haram asked What makes smile
+  RESIDUAL kitab=65 AAEDABAAA len=9 occ=34 first at hadith #4475: Narrated Abu Huraira Allah's
+  RESIDUAL kitab=78 AAEDABAAA len=9 occ=34 first at hadith #5971: Narrated Abu Huraira A
+  RESIDUAL kitab=80 ADAAAAAA len=8 occ=34 first at hadith #6311: and say Allahumma aslamtu
+  RESIDUAL kitab=10 AEDABAAA len=8 occ=32 first at hadith #608: Narrated Abu Huraira Allah's
+  RESIDUAL kitab=65 AEDABAAAA len=9 occ=32 first at hadith #4475: Narrated Abu Huraira Allah's
+  RESIDUAL kitab=80 AAADAAAA len=8 occ=32 first at hadith #6306: ahdika wa wa dika mastata
+  RESIDUAL kitab=10 AAEDABAAA len=9 occ=31 first at hadith #608: Narrated Abu Huraira Allah's
+  RESIDUAL kitab=65 EAAEDABAA len=9 occ=31 first at hadith #4474: me Narrated Abu Huraira
+  RESIDUAL kitab=80 AAAADAAA len=8 occ=31 first at hadith #6306: ana ala ahdika wa wa
+  RESIDUAL kitab=10 ADAAEEGE len=8 occ=30 first at hadith #611: Al Khudri Allah's Messenger
+  RESIDUAL kitab=64 EEEADEEE len=8 occ=30 first at hadith #3958: believer and they were
+  RESIDUAL kitab=65 AAEDABAAAA len=10 occ=30 first at hadith #4475: Narrated Abu Huraira Allah's
+  RESIDUAL kitab=80 AADAAAAA len=8 occ=30 first at hadith #6306: wa wa dika mastata A
+  RESIDUAL kitab=80 AAAAADAA len=8 occ=30 first at hadith #6306: ana ala ahdika wa
+  RESIDUAL kitab=80 DAAAAAAAA len=9 occ=30 first at hadith #6311: and say Allahumma aslamtu wajhi ilaika
+  RESIDUAL kitab=56 EDABAAAA len=8 occ=29 first at hadith #2785: Narrated Abu Huraira A man
+  RESIDUAL kitab=64 EEEEADEE len=8 occ=29 first at hadith #3983: letter Then we made her
+  RESIDUAL kitab=64 AAEDAAEE len=8 occ=29 first at hadith #3962: Narrated Anas The Prophet
+  RESIDUAL kitab=64 AEDABDAB len=8 occ=29 first at hadith #3950: Narrated Abdullah bin
+  RESIDUAL kitab=97 EDABAAAA len=8 occ=29 first at hadith #7378: Narrated Abu Musa Al Ash ari
+  RESIDUAL kitab=10 AAAAAADA len=8 occ=27 first at hadith #614: salatil qa'imah ati Muhammadan
+  RESIDUAL kitab=56 AAEDABAAE len=9 occ=27 first at hadith #2787: Narrated Abu Huraira heard
+  RESIDUAL kitab=97 AAAAAAAAA len=9 occ=27 first at hadith #7381: say at Tahiyatu lahi was sala watu
+  RESIDUAL kitab=10 AEADEEEE len=8 occ=26 first at hadith #635: father said While we were
+  RESIDUAL kitab=80 ADAAAAAAA len=9 occ=26 first at hadith #6311: and say Allahumma aslamtu wajhi
+  RESIDUAL kitab=97 ABAAAAEE len=8 occ=26 first at hadith #7378: Abu Musa Al Ash ari The Prophet
+  RESIDUAL kitab=10 AAAAADAA len=8 occ=25 first at hadith #614: qa'imah ati Muhammadan al
+  RESIDUAL kitab=10 ADEEEEAE len=8 occ=25 first at hadith #611: said Whenever hear the
+
+TEST 2' verdict: MUSICAL PHRASE (residuals above are printed for the reading-accounting in the report; a residual is a CANDIDATE, not a hit)
+
+CONJUNCTIVE VERDICT AT THE SEAT PROCESSED (Sahih al-Bukhari entire, English translation layer): UNBUILT as a hidden ABC tune
