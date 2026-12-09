@@ -1,0 +1,1133 @@
+{
+ "reading": "arm1_order",
+ "units": [
+  {
+   "unit": "Analects · 學而第一",
+   "notes": 497,
+   "distribution": {
+    "notes": 497,
+    "counts": {
+     "A": 74,
+     "B": 93,
+     "C": 58,
+     "D": 111,
+     "E": 67,
+     "F": 35,
+     "G": 59
+    },
+    "pct": {
+     "A": 14.9,
+     "B": 18.7,
+     "C": 11.7,
+     "D": 22.3,
+     "E": 13.5,
+     "F": 7.0,
+     "G": 11.9
+    },
+    "chi2": 8.67,
+    "chi2_p": 0.1931952173608211,
+    "tvd": 0.049,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 22.3,
+    "segments": 16,
+    "segment_agreement_pct": 50.0,
+    "tonal_concentration_pct": 36.0,
+    "stability_criteria_met": false,
+    "tvd": 0.049
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "NO 8+ REPEATS",
+   "phrases": {
+    "distinct_maximal_repeats": 0,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.05,
+     "expected_pairs_L10": 0.0,
+     "distinct_repeats_L8plus": 0
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 爲政第二",
+   "notes": 567,
+   "distribution": {
+    "notes": 567,
+    "counts": {
+     "A": 71,
+     "B": 113,
+     "C": 83,
+     "D": 133,
+     "E": 75,
+     "F": 39,
+     "G": 53
+    },
+    "pct": {
+     "A": 12.5,
+     "B": 19.9,
+     "C": 14.6,
+     "D": 23.5,
+     "E": 13.2,
+     "F": 6.9,
+     "G": 9.3
+    },
+    "chi2": 8.45,
+    "chi2_p": 0.20718389328287876,
+    "tvd": 0.0505,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 23.5,
+    "segments": 24,
+    "segment_agreement_pct": 58.3,
+    "tonal_concentration_pct": 39.9,
+    "stability_criteria_met": false,
+    "tvd": 0.0505
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "NO 8+ REPEATS",
+   "phrases": {
+    "distinct_maximal_repeats": 0,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.08,
+     "expected_pairs_L10": 0.0,
+     "distinct_repeats_L8plus": 0
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 八佾第三",
+   "notes": 689,
+   "distribution": {
+    "notes": 689,
+    "counts": {
+     "A": 100,
+     "B": 159,
+     "C": 93,
+     "D": 132,
+     "E": 92,
+     "F": 71,
+     "G": 42
+    },
+    "pct": {
+     "A": 14.5,
+     "B": 23.1,
+     "C": 13.5,
+     "D": 19.2,
+     "E": 13.4,
+     "F": 10.3,
+     "G": 6.1
+    },
+    "chi2": 14.88,
+    "chi2_p": 0.021201558469916323,
+    "tvd": 0.0565,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 23.1,
+    "segments": 26,
+    "segment_agreement_pct": 42.3,
+    "tonal_concentration_pct": 57.5,
+    "stability_criteria_met": false,
+    "tvd": 0.0565
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.11,
+     "expected_pairs_L10": 0.0,
+     "distinct_repeats_L8plus": 1
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 里仁第四",
+   "notes": 507,
+   "distribution": {
+    "notes": 507,
+    "counts": {
+     "A": 73,
+     "B": 100,
+     "C": 57,
+     "D": 103,
+     "E": 73,
+     "F": 47,
+     "G": 54
+    },
+    "pct": {
+     "A": 14.4,
+     "B": 19.7,
+     "C": 11.2,
+     "D": 20.3,
+     "E": 14.4,
+     "F": 9.3,
+     "G": 10.7
+    },
+    "chi2": 4.29,
+    "chi2_p": 0.6379164525443959,
+    "tvd": 0.0419,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 20.3,
+    "segments": 26,
+    "segment_agreement_pct": 50.0,
+    "tonal_concentration_pct": 11.8,
+    "stability_criteria_met": false,
+    "tvd": 0.0419
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.04,
+     "expected_pairs_L10": 0.0,
+     "distinct_repeats_L8plus": 1
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 公冶長第五",
+   "notes": 868,
+   "distribution": {
+    "notes": 868,
+    "counts": {
+     "A": 95,
+     "B": 192,
+     "C": 109,
+     "D": 190,
+     "E": 148,
+     "F": 69,
+     "G": 65
+    },
+    "pct": {
+     "A": 10.9,
+     "B": 22.1,
+     "C": 12.6,
+     "D": 21.9,
+     "E": 17.1,
+     "F": 7.9,
+     "G": 7.5
+    },
+    "chi2": 20.16,
+    "chi2_p": 0.0025935377487693693,
+    "tvd": 0.0532,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 22.1,
+    "segments": 28,
+    "segment_agreement_pct": 17.9,
+    "tonal_concentration_pct": 4.9,
+    "stability_criteria_met": false,
+    "tvd": 0.0532
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 6,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.21,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 6
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 雍也第六",
+   "notes": 816,
+   "distribution": {
+    "notes": 816,
+    "counts": {
+     "A": 97,
+     "B": 166,
+     "C": 106,
+     "D": 185,
+     "E": 104,
+     "F": 88,
+     "G": 70
+    },
+    "pct": {
+     "A": 11.9,
+     "B": 20.3,
+     "C": 13.0,
+     "D": 22.7,
+     "E": 12.7,
+     "F": 10.8,
+     "G": 8.6
+    },
+    "chi2": 11.61,
+    "chi2_p": 0.07138290877874379,
+    "tvd": 0.048,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 22.7,
+    "segments": 28,
+    "segment_agreement_pct": 53.6,
+    "tonal_concentration_pct": 24.5,
+    "stability_criteria_met": false,
+    "tvd": 0.048
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 2,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.13,
+     "expected_pairs_L10": 0.0,
+     "distinct_repeats_L8plus": 2
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 述而第七",
+   "notes": 877,
+   "distribution": {
+    "notes": 877,
+    "counts": {
+     "A": 130,
+     "B": 181,
+     "C": 95,
+     "D": 196,
+     "E": 102,
+     "F": 80,
+     "G": 93
+    },
+    "pct": {
+     "A": 14.8,
+     "B": 20.6,
+     "C": 10.8,
+     "D": 22.3,
+     "E": 11.6,
+     "F": 9.1,
+     "G": 10.6
+    },
+    "chi2": 7.54,
+    "chi2_p": 0.27394130895059854,
+    "tvd": 0.0415,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 22.3,
+    "segments": 37,
+    "segment_agreement_pct": 45.9,
+    "tonal_concentration_pct": 42.3,
+    "stability_criteria_met": false,
+    "tvd": 0.0415
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 2,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.16,
+     "expected_pairs_L10": 0.0,
+     "distinct_repeats_L8plus": 2
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 泰伯第八",
+   "notes": 617,
+   "distribution": {
+    "notes": 617,
+    "counts": {
+     "A": 96,
+     "B": 136,
+     "C": 63,
+     "D": 127,
+     "E": 78,
+     "F": 49,
+     "G": 68
+    },
+    "pct": {
+     "A": 15.6,
+     "B": 22.0,
+     "C": 10.2,
+     "D": 20.6,
+     "E": 12.6,
+     "F": 7.9,
+     "G": 11.0
+    },
+    "chi2": 6.37,
+    "chi2_p": 0.3829391928507039,
+    "tvd": 0.0392,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 22.0,
+    "segments": 21,
+    "segment_agreement_pct": 28.6,
+    "tonal_concentration_pct": 4.0,
+    "stability_criteria_met": false,
+    "tvd": 0.0392
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.08,
+     "expected_pairs_L10": 0.0,
+     "distinct_repeats_L8plus": 1
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 子罕第九",
+   "notes": 806,
+   "distribution": {
+    "notes": 806,
+    "counts": {
+     "A": 126,
+     "B": 148,
+     "C": 94,
+     "D": 177,
+     "E": 112,
+     "F": 81,
+     "G": 68
+    },
+    "pct": {
+     "A": 15.6,
+     "B": 18.4,
+     "C": 11.7,
+     "D": 22.0,
+     "E": 13.9,
+     "F": 10.0,
+     "G": 8.4
+    },
+    "chi2": 10.55,
+    "chi2_p": 0.10344260911907543,
+    "tvd": 0.0462,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 22.0,
+    "segments": 31,
+    "segment_agreement_pct": 35.5,
+    "tonal_concentration_pct": 48.6,
+    "stability_criteria_met": false,
+    "tvd": 0.0462
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "NO 8+ REPEATS",
+   "phrases": {
+    "distinct_maximal_repeats": 0,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.11,
+     "expected_pairs_L10": 0.0,
+     "distinct_repeats_L8plus": 0
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 鄉黨第十",
+   "notes": 645,
+   "distribution": {
+    "notes": 645,
+    "counts": {
+     "A": 122,
+     "B": 144,
+     "C": 69,
+     "D": 95,
+     "E": 113,
+     "F": 44,
+     "G": 58
+    },
+    "pct": {
+     "A": 18.9,
+     "B": 22.3,
+     "C": 10.7,
+     "D": 14.7,
+     "E": 17.5,
+     "F": 6.8,
+     "G": 9.0
+    },
+    "chi2": 40.55,
+    "chi2_p": 3.551879903756565e-07,
+    "tvd": 0.1015,
+    "test3": "NOT CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 22.3,
+    "segments": 18,
+    "segment_agreement_pct": 22.2,
+    "tonal_concentration_pct": 4.6,
+    "stability_criteria_met": false,
+    "tvd": 0.1015
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 2,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.1,
+     "expected_pairs_L10": 0.0,
+     "distinct_repeats_L8plus": 2
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 先進第十一",
+   "notes": 1056,
+   "distribution": {
+    "notes": 1056,
+    "counts": {
+     "A": 144,
+     "B": 218,
+     "C": 154,
+     "D": 246,
+     "E": 133,
+     "F": 87,
+     "G": 74
+    },
+    "pct": {
+     "A": 13.6,
+     "B": 20.6,
+     "C": 14.6,
+     "D": 23.3,
+     "E": 12.6,
+     "F": 8.2,
+     "G": 7.0
+    },
+    "chi2": 16.02,
+    "chi2_p": 0.013648592471841369,
+    "tvd": 0.0471,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 23.3,
+    "segments": 25,
+    "segment_agreement_pct": 56.0,
+    "tonal_concentration_pct": 39.2,
+    "stability_criteria_met": false,
+    "tvd": 0.0471
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 7,
+    "sieve_i_identical_core": 5,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.29,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 7
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 顏淵第十二",
+   "notes": 992,
+   "distribution": {
+    "notes": 992,
+    "counts": {
+     "A": 135,
+     "B": 231,
+     "C": 120,
+     "D": 222,
+     "E": 116,
+     "F": 77,
+     "G": 91
+    },
+    "pct": {
+     "A": 13.6,
+     "B": 23.3,
+     "C": 12.1,
+     "D": 22.4,
+     "E": 11.7,
+     "F": 7.8,
+     "G": 9.2
+    },
+    "chi2": 4.14,
+    "chi2_p": 0.6572356920373577,
+    "tvd": 0.0268,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 23.3,
+    "segments": 24,
+    "segment_agreement_pct": 50.0,
+    "tonal_concentration_pct": 56.2,
+    "stability_criteria_met": false,
+    "tvd": 0.0268
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 7,
+    "sieve_i_identical_core": 6,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.27,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 7
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 子路第十三",
+   "notes": 1038,
+   "distribution": {
+    "notes": 1038,
+    "counts": {
+     "A": 130,
+     "B": 241,
+     "C": 160,
+     "D": 207,
+     "E": 119,
+     "F": 84,
+     "G": 97
+    },
+    "pct": {
+     "A": 12.5,
+     "B": 23.2,
+     "C": 15.4,
+     "D": 19.9,
+     "E": 11.5,
+     "F": 8.1,
+     "G": 9.3
+    },
+    "chi2": 19.65,
+    "chi2_p": 0.003192616873557829,
+    "tvd": 0.0548,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 23.2,
+    "segments": 30,
+    "segment_agreement_pct": 43.3,
+    "tonal_concentration_pct": 26.7,
+    "stability_criteria_met": false,
+    "tvd": 0.0548
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.25,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 5
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 憲問第十四",
+   "notes": 1343,
+   "distribution": {
+    "notes": 1343,
+    "counts": {
+     "A": 164,
+     "B": 311,
+     "C": 155,
+     "D": 280,
+     "E": 197,
+     "F": 124,
+     "G": 112
+    },
+    "pct": {
+     "A": 12.2,
+     "B": 23.2,
+     "C": 11.5,
+     "D": 20.8,
+     "E": 14.7,
+     "F": 9.2,
+     "G": 8.3
+    },
+    "chi2": 9.84,
+    "chi2_p": 0.13151946962504926,
+    "tvd": 0.0387,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 23.2,
+    "segments": 47,
+    "segment_agreement_pct": 29.8,
+    "tonal_concentration_pct": 59.7,
+    "stability_criteria_met": false,
+    "tvd": 0.0387
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.43,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 5
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 衞靈公第十五",
+   "notes": 905,
+   "distribution": {
+    "notes": 905,
+    "counts": {
+     "A": 126,
+     "B": 212,
+     "C": 94,
+     "D": 208,
+     "E": 98,
+     "F": 84,
+     "G": 83
+    },
+    "pct": {
+     "A": 13.9,
+     "B": 23.4,
+     "C": 10.4,
+     "D": 23.0,
+     "E": 10.8,
+     "F": 9.3,
+     "G": 9.2
+    },
+    "chi2": 9.48,
+    "chi2_p": 0.14810037049562946,
+    "tvd": 0.0419,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 23.4,
+    "segments": 41,
+    "segment_agreement_pct": 29.3,
+    "tonal_concentration_pct": 61.3,
+    "stability_criteria_met": false,
+    "tvd": 0.0419
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "NO 8+ REPEATS",
+   "phrases": {
+    "distinct_maximal_repeats": 0,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.24,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 0
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 季氏第十六",
+   "notes": 874,
+   "distribution": {
+    "notes": 874,
+    "counts": {
+     "A": 145,
+     "B": 200,
+     "C": 83,
+     "D": 177,
+     "E": 116,
+     "F": 87,
+     "G": 66
+    },
+    "pct": {
+     "A": 16.6,
+     "B": 22.9,
+     "C": 9.5,
+     "D": 20.3,
+     "E": 13.3,
+     "F": 10.0,
+     "G": 7.6
+    },
+    "chi2": 16.42,
+    "chi2_p": 0.01167972396385427,
+    "tvd": 0.0558,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 22.9,
+    "segments": 14,
+    "segment_agreement_pct": 50.0,
+    "tonal_concentration_pct": 49.1,
+    "stability_criteria_met": false,
+    "tvd": 0.0558
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.19,
+     "expected_pairs_L10": 0.0,
+     "distinct_repeats_L8plus": 4
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 陽貨第十七",
+   "notes": 1020,
+   "distribution": {
+    "notes": 1020,
+    "counts": {
+     "A": 107,
+     "B": 227,
+     "C": 128,
+     "D": 239,
+     "E": 150,
+     "F": 80,
+     "G": 89
+    },
+    "pct": {
+     "A": 10.5,
+     "B": 22.3,
+     "C": 12.5,
+     "D": 23.4,
+     "E": 14.7,
+     "F": 7.8,
+     "G": 8.7
+    },
+    "chi2": 14.48,
+    "chi2_p": 0.02474504006644753,
+    "tvd": 0.0465,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 23.4,
+    "segments": 26,
+    "segment_agreement_pct": 46.2,
+    "tonal_concentration_pct": 42.5,
+    "stability_criteria_met": false,
+    "tvd": 0.0465
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 7,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 4,
+    "testable_after_i_ii": 1,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 0.3,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 7
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 微子第十八",
+   "notes": 618,
+   "distribution": {
+    "notes": 618,
+    "counts": {
+     "A": 113,
+     "B": 133,
+     "C": 58,
+     "D": 135,
+     "E": 70,
+     "F": 36,
+     "G": 73
+    },
+    "pct": {
+     "A": 18.3,
+     "B": 21.5,
+     "C": 9.4,
+     "D": 21.8,
+     "E": 11.3,
+     "F": 5.8,
+     "G": 11.8
+    },
+    "chi2": 25.57,
+    "chi2_p": 0.00026817811754294054,
+    "tvd": 0.0767,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 21.8,
+    "segments": 11,
+    "segment_agreement_pct": 45.5,
+    "tonal_concentration_pct": 63.0,
+    "stability_criteria_met": false,
+    "tvd": 0.0767
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "NO 8+ REPEATS",
+   "phrases": {
+    "distinct_maximal_repeats": 0,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.11,
+     "expected_pairs_L10": 0.0,
+     "distinct_repeats_L8plus": 0
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 子張第十九",
+   "notes": 842,
+   "distribution": {
+    "notes": 842,
+    "counts": {
+     "A": 109,
+     "B": 196,
+     "C": 75,
+     "D": 202,
+     "E": 111,
+     "F": 54,
+     "G": 95
+    },
+    "pct": {
+     "A": 12.9,
+     "B": 23.3,
+     "C": 8.9,
+     "D": 24.0,
+     "E": 13.2,
+     "F": 6.4,
+     "G": 11.3
+    },
+    "chi2": 20.53,
+    "chi2_p": 0.002223305566334536,
+    "tvd": 0.0638,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 24.0,
+    "segments": 25,
+    "segment_agreement_pct": 64.0,
+    "tonal_concentration_pct": 39.9,
+    "stability_criteria_met": false,
+    "tvd": 0.0638
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 3,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.25,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 3
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Analects · 堯曰第二十",
+   "notes": 371,
+   "distribution": {
+    "notes": 371,
+    "counts": {
+     "A": 62,
+     "B": 84,
+     "C": 46,
+     "D": 75,
+     "E": 40,
+     "F": 25,
+     "G": 39
+    },
+    "pct": {
+     "A": 16.7,
+     "B": 22.6,
+     "C": 12.4,
+     "D": 20.2,
+     "E": 10.8,
+     "F": 6.7,
+     "G": 10.5
+    },
+    "chi2": 6.66,
+    "chi2_p": 0.3532835996014577,
+    "tvd": 0.0563,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 22.6,
+    "segments": 3,
+    "segment_agreement_pct": 66.7,
+    "tonal_concentration_pct": 13.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0563
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "NO 8+ REPEATS",
+   "phrases": {
+    "distinct_maximal_repeats": 0,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.03,
+     "expected_pairs_L10": 0.0,
+     "distinct_repeats_L8plus": 0
+    },
+    "survivors": []
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [],
+ "notfreq_units": [
+  "Analects · 鄉黨第十"
+ ],
+ "musical_units": [],
+ "survivors": [],
+ "verdict": "UNBUILT as a hidden ABC tune (arm1_order)"
+}

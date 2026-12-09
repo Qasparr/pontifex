@@ -1,0 +1,33 @@
+CONFUCIAN ANALECTS — ABC BATTERY (three readings; ARM 2 NOT-SEATED)
+================================================================
+Units: 20 (the Analects per pian, 20). Corpus as seated in CORPUS-SEAT.md (received text: 20 pian, 501 sections, 15,948 Han characters).
+Chi-square witness threshold p < 2.50e-03 (Bonferroni 0.05/20); TVD floor 0.1; controls seed 777.
+Frequency Court seat: LEAVE-ONE-OUT — each unit tested against the pooled frequencies of every other unit, pushed through the same reading.
+
+#### ARM 2 · VALUE ####
+NOT-SEATED — Assignment SSV: NOT-SEATED for Chinese — no letter-value system attests; characters are not an alphabet. The DERIVED stroke-count bank of the Pontifex weighing is a desk derivation from dictionary facts, not an attested Chinese notation-value system, and does not seat this arm; it is not let in by the back door. The arm is printed at its coordinate, never run, never forced.
+
+#### LATIN-FILTER over PINYIN (form of record) ####
+Pooled corpus: 10918 notes · A 23.0% · B 8.1% · C 3.6% · D 4.1% · E 39.6% · F 3.2% · G 18.4%
+- Analects · 學而第一: 332 notes · TVD 0.0443 CHINESE FREQUENCY · NO KEY (conc 75.9%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Analects · 爲政第二: 354 notes · TVD 0.0465 CHINESE FREQUENCY · NO KEY (conc 87.3%) · PROSE REPEATS ONLY (reps 1, survivors 0)
+- Analects · 八佾第三: 460 notes · TVD 0.0394 CHINESE FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 4, survivors 0)
+- Analects · 里仁第四: 338 notes · TVD 0.0996 CHINESE FREQUENCY · KEY HOLDS (conc 80.2%) · PROSE REPEATS ONLY (reps 3, survivors 0)
+- Analects · 公冶長第五: 574 notes · TVD 0.0718 CHINESE FREQUENCY · KEY HOLDS (conc 71.2%) · PROSE REPEATS ONLY (reps 7, survivors 0)
+- Analects · 雍也第六: 558 notes · TVD 0.061 CHINESE FREQUENCY · KEY HOLDS (conc 96.0%) · PROSE REPEATS ONLY (reps 13, survivors 0)
+- Analects · 述而第七: 581 notes · TVD 0.0746 CHINESE FREQUENCY · KEY HOLDS (conc 97.9%) · PROSE REPEATS ONLY (reps 4, survivors 0)
+- Analects · 泰伯第八: 432 notes · TVD 0.0612 CHINESE FREQUENCY · NO KEY (conc 12.7%) · PROSE REPEATS ONLY (reps 2, survivors 0)
+- Analects · 子罕第九: 526 notes · TVD 0.0321 CHINESE FREQUENCY · NO KEY (conc 4.9%) · PROSE REPEATS ONLY (reps 3, survivors 0)
+- Analects · 鄉黨第十: 465 notes · TVD 0.165 NOT CHINESE FREQUENCY · NO KEY (conc 63.4%) · PROSE REPEATS ONLY (reps 2, survivors 0)
+- Analects · 先進第十一: 700 notes · TVD 0.0689 CHINESE FREQUENCY · KEY HOLDS (conc 51.0%) · PROSE REPEATS ONLY (reps 6, survivors 0)
+- Analects · 顏淵第十二: 701 notes · TVD 0.0351 CHINESE FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 9, survivors 0)
+- Analects · 子路第十三: 753 notes · TVD 0.03 CHINESE FREQUENCY · NO KEY (conc 48.4%) · PROSE REPEATS ONLY (reps 11, survivors 0)
+- Analects · 憲問第十四: 990 notes · TVD 0.0505 CHINESE FREQUENCY · NO KEY (conc 14.3%) · PROSE REPEATS ONLY (reps 11, survivors 0)
+- Analects · 衞靈公第十五: 601 notes · TVD 0.0276 CHINESE FREQUENCY · NO KEY (conc 42.4%) · PROSE REPEATS ONLY (reps 8, survivors 0)
+- Analects · 季氏第十六: 614 notes · TVD 0.0479 CHINESE FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 3, survivors 0)
+- Analects · 陽貨第十七: 687 notes · TVD 0.0604 CHINESE FREQUENCY · NO KEY (conc 20.1%) · PROSE REPEATS ONLY (reps 6, survivors 0)
+- Analects · 微子第十八: 394 notes · TVD 0.0617 CHINESE FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 2, survivors 0)
+- Analects · 子張第十九: 590 notes · TVD 0.0406 CHINESE FREQUENCY · NO KEY (conc 15.0%) · PROSE REPEATS ONLY (reps 3, survivors 0)
+- Analects · 堯曰第二十: 268 notes · TVD 0.0842 CHINESE FREQUENCY · NO KEY (conc 6.7%) · PROSE REPEATS ONLY (reps 3, survivors 0)
+READING VERDICT: UNBUILT as a hidden ABC tune (latin_filter)
+  key-holds: 5; not-frequency: 1; musical-phrase units: 0; survivors total: 0

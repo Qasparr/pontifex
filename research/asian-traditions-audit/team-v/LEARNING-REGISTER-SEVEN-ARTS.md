@@ -658,7 +658,137 @@ NO CATCH — the Deep Dive does not fire for Source 3.*
 
 ### Source 4 — The Confucian Analects (V-05)
 
-— *open.*
+*Strand A's entries, entered 2026-12-08 from MAGVS-AUDIT.md
+§XIII on its landing (tally of record: 37 claims — VERIFIED 27
+· PARTED 8 · DESCRIBED 0 · FAILS 2; DESCRIBED 0 by design, the
+Five Classics seat carrying no frozen claims per the
+assignment's seat law; the two failures the Shijing
+3,000→305 deletion claim and the editorship-of-the-Five-
+Classics-entire claim, both failing on the record with the
+bounded transmitter/teacher claims standing beside them).
+Strand B's entries join them when its report lands. Queued
+only.*
+
+- **QC-1 · The Shijing 詩經 entire** · Source 4, Strand A ·
+  Chinese · seat: a Five-Classics source seat · met as seat
+  §VII.1 and as the corpus of the failed deletion claim C-22.
+- **QC-2 · The Shujing 書經 entire** · Source 4, Strand A ·
+  Chinese · seat: a Five-Classics source seat · met as seat
+  §VII.2 only; its Old Text authenticity problem named as a
+  coordinate, not weighed.
+- **QC-3 · The Liji 禮記 (as one of the Five Classics)** ·
+  Source 4, Strand A · Chinese · seat: a Five-Classics source
+  seat · met as seat §VII.3 and as the Han-compilation
+  coordinate inside C-23.
+- **QC-4 · The Yijing 易經 entire (incl. the Ten Wings)** ·
+  Source 4, Strand A · Chinese · seat: a Five-Classics source
+  seat · met as seat §VII.4 only.
+- **QC-5 · The Chunqiu 春秋 entire, with its three
+  commentaries** · Source 4, Strand A · Chinese · seat: a
+  Five-Classics source seat · met as seat §VII.5; only the
+  authorship claim about Confucius was frozen (C-21).
+- **QC-6 · The Dingzhou Analects corpus entire** · Source 4,
+  Strand A · Chinese (Han clerical on bamboo) · seat: an
+  excavated-witness corpus seat beside Guodian/Mawangdui · met
+  as a witness at C-13/C-14; NOT REACHED as an edition.
+- **QC-7 · The Kongzi Jiayu 孔子家語** · Source 4, Strand A ·
+  Chinese · seat: a Confucius-material corpus seat · met in
+  the related-texts record; named, never opened.
+- **QC-8 · The Mengzi 孟子 corpus entire** · Source 4,
+  Strand A · Chinese · seat: a Masters-corpus / Four Books seat
+  · met three times as evidence (C-03, C-21, C-27), never as a
+  corpus.
+- **QC-9 · The Xunzi 荀子 corpus entire** · Source 4, Strand
+  A · Chinese · seat: a Masters-corpus source seat · met at
+  the edge of the biography wells and the Brooks strata
+  disputes; never opened.
+- **QC-10 · The Liji 禮記 entire — as a corpus in its own
+  right** · Source 4, Strand A · Chinese · seat: a
+  ritual-corpus seat · a deliberate second entry beside QC-3,
+  printed as a double entry, not merged.
+- **QC-11 · The stone-classics inscription corpus (Xiping
+  stelae entire and the later line)** · Source 4, Strand A ·
+  Chinese (clerical / three-script stone) · seat: an
+  inscription-corpus seat · met as a canonization act at C-25.
+- **QC-12 · The P'yŏngyang Analects** · Source 4, Strand A ·
+  Chinese (Han bamboo) · seat: a second excavated-witness seat
+  beside Dingzhou · met as Dingzhou's twin; NOT REACHED as an
+  edition.
+- **QC-13 · The Haihunhou Analects fragments (incl. the
+  reported Zhidao chapter)** · Source 4, Strand A · Chinese
+  (Han bamboo) · seat: a Qi-recension witness seat · met as a
+  report — a chapter the received text lacks, inked on Haihun
+  strips; not yet seated in a published edition this strike
+  reached.
+- **QC-14 · The Warring States sayings manuscripts (Zhongni
+  Said / Kongzi Said materials)** · Source 4, Strand A ·
+  Chinese (Chu script) · seat: a pre-Han sayings-corpus seat ·
+  met at C-20 as circulation evidence; never opened.
+- **QC-15 · The Kongcongzi 孔叢子** · Source 4, Strand A ·
+  Chinese · seat: a Kong-family corpus seat · met in the
+  related-texts table; named only.
+- **QC-16 · He Yan's Lunyu jijie as a commentary corpus
+  entire** · Source 4, Strand A · Chinese · seat: a
+  commentary-corpus seat under V-05 extended · weighed only as
+  a transmission seat (C-16/C-27).
+
+*Strand B's entries (from ABC-ANALYSIS.md §V, entered
+2026-12-08 on its landing; queued only, none run):*
+
+- **QB4-1 · The ctext Analects seat** · Source 4, Strand B ·
+  Chinese · seat: the first-road corpus seat · met as NOT
+  REACHED (API authentication wall; bot check not bypassed) —
+  the corpus seated on the Wikisource road instead.
+- **QB4-2 · The Dingzhou bamboo Analects** · Source 4,
+  Strand B · Chinese (Han clerical on bamboo) · seat: an
+  excavated-witness battery seat (kin to QC-6) · met as NOT
+  REACHED at its coordinate, never reconstructed.
+- **QB4-3 · The Five Classics corpora （詩經·尚書·禮記·周易·
+  春秋）** · Source 4, Strand B · Chinese · seat: battery
+  seats beside QC-1…QC-5 · met via the index's 十三經/四書
+  frames and the corpus's own 詩 quotation.
+- **QB4-4 · The Mengzi** · Source 4, Strand B · Chinese ·
+  seat: with QC-8 · met as a named Four Books seat.
+- **QB4-5 · The Xunzi** · Source 4, Strand B · Chinese · seat:
+  with QC-9 · queued by name only — expressly NOT met as a
+  text, printed as such.
+- **QB4-6 · 大學 · 中庸 (the Great Learning and the Doctrine
+  of the Mean)** · Source 4, Strand B · Chinese · seat:
+  Four Books seats quarried from the Liji (kin to QC-10) · met
+  as named seats.
+- **QB4-7 · The 《論語註疏》 commentarial seat** · Source 4,
+  Strand B · Chinese · seat: a commentary-corpus battery seat
+  (the He Yan 集解 line inside it; kin to QC-16) · met as the
+  link line on every pian page.
+- **QB4-8 · Zheng Xuan / He Yan commentarial lines as
+  named** · Source 4, Strand B · Chinese · seat: with QB4-7 ·
+  met as named lines.
+- **QB4-9 · The 齊論/古論/魯論 lost recensions (incl. the
+  index's 知道第二十二 ghost seat)** · Source 4, Strand B ·
+  Chinese (lost) · seat: loss-register battery seats · met as
+  the recension names and one ghost pian in the index.
+- **QB4-10 · Unihan as instrument-blob** · Source 4, Strand B
+  · seat: with QB3-7 · met as the reused seat (copied with the
+  copy printed, byte-identical).
+- **QB4-11 · The 序說 / 全覽 furniture seats** · Source 4,
+  Strand B · Chinese · seat: paratext seats · met in the
+  extraction furniture.
+
+*Strand B bloom, logged by the Heart (V-01) on receipt: the
+Analects counts 15,948 Han characters · 501 sections · 20 pian
+— printed beside Strand A's C-08/C-09 census coordinates
+(tradition's 492章 against the corpus's own 501 breaks; the
+index's round 1.2万字 against the counted 15,948; neither
+strand borrowed the other's number). Pontifex: no bridge and
+no near miss within distance 2 （論語 29 · 孔子 7 · 仁 4 ·
+義 13 · 禮 18 · 智 12 · 信 9 · 孝 7 · 學 16 · 道 13 · 君子 10 ·
+天命 12, DERIVED stroke bank; internal agreements 義=道=13,
+智=天命=12, 孔子=孝=7 printed as their own species). Source 4
+ABC: Latin-filter UNBUILT (10,918 notes) · ARM 1 ORDER UNBUILT
+(15,948 notes, drops 0) · ARM 2 VALUE NOT-SEATED per §V — no
+survivor arose in either reading; the repeat field decomposed
+whole (the 子曰 formula family: 385 of 501 sections), RESIDUE:
+none; NO CATCH — the Deep Dive does not fire for Source 4.*
 
 ### Source 5 — The Kojiki & Nihon Shoki (V-06 + V-26)
 
