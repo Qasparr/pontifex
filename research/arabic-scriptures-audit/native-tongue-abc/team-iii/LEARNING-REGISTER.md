@@ -60,6 +60,7 @@ Arabic Bible (Arabic layer, first native run) · Hadith (Arabic Bukhari, first n
 ## BENCH 4 — SHUFFLE COURT · *Logic, with Arithmetic*
 **READ** — the precedent's calibration: a candidate is musical only if it beats the maximum same-length repeat count in each of ten letter-shuffles and ten word-shuffles of its own unit (seed 777).
 **FOUND** — (entries land as the remaining seats report.)
+**FOUND (program close)** — the controls at scale broke the first engine: three runs died by SIGTERM inside sieve (iii)'s Counter-form control counting (Hadith/Shams/Picatrix in the concurrent wave; Shams again alone — diagnosis by instrument: maximal_repeats takes 6.8 s on the Shams stream; the cost was 20 shuffles × 42 testable lengths × ~1.07M positions ≈ 10^9 substring operations). **Engine upkeep (ORDER/VALUE benches, desk pen):** control maxima rebuilt on a uint64 polynomial-hash path, every maximum verified exactly with the Counter as fallback — equivalence PROVEN IDENTICAL on Barnabas (both arms) and Picatrix-Atallah before the path was trusted. The sieve's law did not change; its arithmetic did. All eight re-runs then closed.
 **HANDED FORWARD** — survivors are candidates, not findings: they rise to the accounting bench, and only a COLLISION class or a conjunctive BUILT rises further, to a Deep Dive.
 
 ## BENCH 5 — VESTIGATOR OFFICE · *Logic*
@@ -70,7 +71,8 @@ Arabic Bible (Arabic layer, first native run) · Hadith (Arabic Bukhari, first n
 ## BENCH 6 — SUMMARY / ANNOUNCEMENTS DESK · *Rhetoric, with Geometry (TABVLA) and Astronomy (the date faces)*
 **READ** — the founder's orders of 15:33 and 15:42–15:43 EST (push + announce as each completes; the conditional Deep Dive order; push + announce the Deep Dive too).
 **FOUND** — four announcements from the prior progression stand HELD at the approval gate (Arabic Bible, Hadith, Quran Collision Deep Dive, Nag Hammadi EEEEEEEE Deep Dive) — not this team's to re-fire; the coordinate is recorded so the summary does not claim them.
-**HANDED FORWARD** — each native addendum announces as it lands; held cards print as held, never retried unasked.
+**FOUND (this program's outward ledger, closed 2026-12-08)** — LIVE (4): the Quran native addendum (pfbid02ucfgr…), Nag Hammadi (pfbid0BbeP2p…), Suhuf (pfbid0nTZXiF…), and the Value-Arm Deep Dive (pfbid0iKQdVL…, by its own desk). **HELD at DECLINED approval cards (6), never retried, awaiting the founder's word:** Barnabas (approval connector-attempt-bc53f13f…), Arabic Bible, Picatrix, Shams, Hadith, and the program summary — six consecutive declines after the four approvals; the pattern is printed in the summary MAGVS §V for the founder's eye. The work itself stands pushed entire (head d886530 at the summary's seating). *Desk note, marked: several of these hold entries were first attempted by silent string-replace and did not land; they are entered now by exact edit, and the miss is recorded rather than smoothed.*
+**HANDED FORWARD** — each native addendum announces as it lands; held cards print as held, never retried unasked. The program summary (Teacher's Revision MAGVS, 3 pp.) stands at ~/workspace/your_files/THE-NATIVE-TONGUE-ABC-AUDIT-MAGVS.pdf; all eight addenda + the method instrument + this register stand in the repo.
 
 ---
 *Register kept by the coordinator desk; benches enter their lines as results land. Disagreements print here and in the addenda — synergy, not argument.*
