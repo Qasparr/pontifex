@@ -1,0 +1,1761 @@
+{
+ "reading": "latin_filter",
+ "units": [
+  {
+   "unit": "Ṛgveda Maṇḍala 1",
+   "notes": 64350,
+   "distribution": {
+    "notes": 64350,
+    "counts": {
+     "A": 46410,
+     "B": 2637,
+     "C": 1907,
+     "D": 6729,
+     "E": 4923,
+     "F": 0,
+     "G": 1744
+    },
+    "pct": {
+     "A": 72.1,
+     "B": 4.1,
+     "C": 3.0,
+     "D": 10.5,
+     "E": 7.7,
+     "F": 0.0,
+     "G": 2.7
+    },
+    "chi2": 857.46,
+    "chi2_p": 5.887905926664258e-182,
+    "tvd": 0.0282,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 72.1,
+    "segments": 191,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0282
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 20002,
+    "sieve_i_identical_core": 13,
+    "sieve_ii_formula_coverage": 45,
+    "testable_after_i_ii": 18949,
+    "sieve_iii_control_survivors": 5,
+    "sieve_iv_word_carried": 5,
+    "collision_census": {
+     "expected_pairs_L8": 15016611.23,
+     "expected_pairs_L10": 4382243.0,
+     "distinct_repeats_L8plus": 20002
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 2",
+   "notes": 15409,
+   "distribution": {
+    "notes": 15409,
+    "counts": {
+     "A": 11009,
+     "B": 748,
+     "C": 396,
+     "D": 1762,
+     "E": 1124,
+     "F": 0,
+     "G": 370
+    },
+    "pct": {
+     "A": 71.4,
+     "B": 4.9,
+     "C": 2.6,
+     "D": 11.4,
+     "E": 7.3,
+     "F": 0.0,
+     "G": 2.4
+    },
+    "chi2": 317.89,
+    "chi2_p": 1.1995173450790212e-65,
+    "tvd": 0.0406,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 71.4,
+    "segments": 43,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0406
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4625,
+    "sieve_i_identical_core": 6,
+    "sieve_ii_formula_coverage": 30,
+    "testable_after_i_ii": 3924,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 765971.11,
+     "expected_pairs_L10": 217084.43,
+     "distinct_repeats_L8plus": 4625
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 3",
+   "notes": 20497,
+   "distribution": {
+    "notes": 20497,
+    "counts": {
+     "A": 14520,
+     "B": 823,
+     "C": 535,
+     "D": 2260,
+     "E": 1671,
+     "F": 0,
+     "G": 688
+    },
+    "pct": {
+     "A": 70.8,
+     "B": 4.0,
+     "C": 2.6,
+     "D": 11.0,
+     "E": 8.2,
+     "F": 0.0,
+     "G": 3.4
+    },
+    "chi2": 547.54,
+    "chi2_p": 4.777346563185168e-115,
+    "tvd": 0.0403,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 70.8,
+    "segments": 62,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0403
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 6237,
+    "sieve_i_identical_core": 7,
+    "sieve_ii_formula_coverage": 49,
+    "testable_after_i_ii": 5261,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 1194009.82,
+     "expected_pairs_L10": 327843.75,
+     "distinct_repeats_L8plus": 6237
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 4",
+   "notes": 19361,
+   "distribution": {
+    "notes": 19361,
+    "counts": {
+     "A": 13839,
+     "B": 792,
+     "C": 580,
+     "D": 2186,
+     "E": 1447,
+     "F": 0,
+     "G": 517
+    },
+    "pct": {
+     "A": 71.5,
+     "B": 4.1,
+     "C": 3.0,
+     "D": 11.3,
+     "E": 7.5,
+     "F": 0.0,
+     "G": 2.7
+    },
+    "chi2": 347.3,
+    "chi2_p": 5.873099938589729e-72,
+    "tvd": 0.0361,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 71.5,
+    "segments": 58,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0361
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5985,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 19,
+    "testable_after_i_ii": 5125,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1211432.3,
+     "expected_pairs_L10": 343488.27,
+     "distinct_repeats_L8plus": 5985
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 5",
+   "notes": 23234,
+   "distribution": {
+    "notes": 23234,
+    "counts": {
+     "A": 16690,
+     "B": 900,
+     "C": 669,
+     "D": 2370,
+     "E": 1877,
+     "F": 0,
+     "G": 728
+    },
+    "pct": {
+     "A": 71.8,
+     "B": 3.9,
+     "C": 2.9,
+     "D": 10.2,
+     "E": 8.1,
+     "F": 0.0,
+     "G": 3.1
+    },
+    "chi2": 404.79,
+    "chi2_p": 2.6112716015239903e-84,
+    "tvd": 0.0299,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 71.8,
+    "segments": 87,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0299
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 7299,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 6361,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1844787.69,
+     "expected_pairs_L10": 530424.78,
+     "distinct_repeats_L8plus": 7299
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 6",
+   "notes": 24539,
+   "distribution": {
+    "notes": 24539,
+    "counts": {
+     "A": 17592,
+     "B": 977,
+     "C": 696,
+     "D": 2727,
+     "E": 1827,
+     "F": 0,
+     "G": 720
+    },
+    "pct": {
+     "A": 71.7,
+     "B": 4.0,
+     "C": 2.8,
+     "D": 11.1,
+     "E": 7.4,
+     "F": 0.0,
+     "G": 2.9
+    },
+    "chi2": 510.35,
+    "chi2_p": 4.954558473479659e-107,
+    "tvd": 0.037,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 71.7,
+    "segments": 75,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.037
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 7939,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 6855,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2022196.9,
+     "expected_pairs_L10": 578900.51,
+     "distinct_repeats_L8plus": 7939
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 7",
+   "notes": 27633,
+   "distribution": {
+    "notes": 27633,
+    "counts": {
+     "A": 19870,
+     "B": 1154,
+     "C": 799,
+     "D": 2972,
+     "E": 2089,
+     "F": 0,
+     "G": 749
+    },
+    "pct": {
+     "A": 71.9,
+     "B": 4.2,
+     "C": 2.9,
+     "D": 10.8,
+     "E": 7.6,
+     "F": 0.0,
+     "G": 2.7
+    },
+    "chi2": 425.22,
+    "chi2_p": 1.0515217684774455e-88,
+    "tvd": 0.0312,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 71.9,
+    "segments": 104,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0312
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 8954,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 24,
+    "testable_after_i_ii": 7897,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2664559.98,
+     "expected_pairs_L10": 770143.08,
+     "distinct_repeats_L8plus": 8954
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 8",
+   "notes": 43033,
+   "distribution": {
+    "notes": 43033,
+    "counts": {
+     "A": 30886,
+     "B": 1634,
+     "C": 1146,
+     "D": 4687,
+     "E": 3430,
+     "F": 0,
+     "G": 1250
+    },
+    "pct": {
+     "A": 71.8,
+     "B": 3.8,
+     "C": 2.7,
+     "D": 10.9,
+     "E": 8.0,
+     "F": 0.0,
+     "G": 2.9
+    },
+    "chi2": 831.36,
+    "chi2_p": 2.5797007156615394e-176,
+    "tvd": 0.0345,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 71.8,
+    "segments": 103,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0345
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 14744,
+    "sieve_i_identical_core": 22,
+    "sieve_ii_formula_coverage": 66,
+    "testable_after_i_ii": 13122,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 6338292.13,
+     "expected_pairs_L10": 1823137.71,
+     "distinct_repeats_L8plus": 14744
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 9",
+   "notes": 28475,
+   "distribution": {
+    "notes": 28475,
+    "counts": {
+     "A": 20868,
+     "B": 1113,
+     "C": 678,
+     "D": 3183,
+     "E": 2034,
+     "F": 0,
+     "G": 599
+    },
+    "pct": {
+     "A": 73.3,
+     "B": 3.9,
+     "C": 2.4,
+     "D": 11.2,
+     "E": 7.1,
+     "F": 0.0,
+     "G": 2.1
+    },
+    "chi2": 541.04,
+    "chi2_p": 1.2028804953015854e-113,
+    "tvd": 0.0369,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 73.3,
+    "segments": 114,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 20.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0369
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 9756,
+    "sieve_i_identical_core": 8,
+    "sieve_ii_formula_coverage": 17,
+    "testable_after_i_ii": 8872,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 3765421.04,
+     "expected_pairs_L10": 1168930.63,
+     "distinct_repeats_L8plus": 9756
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 10",
+   "notes": 60508,
+   "distribution": {
+    "notes": 60508,
+    "counts": {
+     "A": 43631,
+     "B": 2432,
+     "C": 1681,
+     "D": 6405,
+     "E": 4740,
+     "F": 0,
+     "G": 1619
+    },
+    "pct": {
+     "A": 72.1,
+     "B": 4.0,
+     "C": 2.8,
+     "D": 10.6,
+     "E": 7.8,
+     "F": 0.0,
+     "G": 2.7
+    },
+    "chi2": 866.23,
+    "chi2_p": 7.481612157826638e-184,
+    "tvd": 0.0291,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 72.1,
+    "segments": 191,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0291
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 20002,
+    "sieve_i_identical_core": 13,
+    "sieve_ii_formula_coverage": 59,
+    "testable_after_i_ii": 18764,
+    "sieve_iii_control_survivors": 19,
+    "sieve_iv_word_carried": 16,
+    "collision_census": {
+     "expected_pairs_L8": 13310734.87,
+     "expected_pairs_L10": 3886886.37,
+     "distinct_repeats_L8plus": 20002
+    },
+    "survivors": [
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "length": 30,
+      "occurrences": 15,
+      "first_source": "Sūkta 10.018 — dhātar āyūṁṣi kalpayaiṣām ā rohatāyur jarasaṁ vṛṇānā anupūrvaṁ yatamānā yati ṣṭha iha tvaṣṭā sujanimā sajoṣā",
+      "hybrid": {
+       "verbatim_share": "2/15 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 17.52,
+        "letter_shuffle_max": 10,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 13,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAAAAAA",
+      "length": 23,
+      "occurrences": 60,
+      "first_source": "Sūkta 10.002 — janitā tvā jajāna sa ā yajasva nṛvatīr anu kṣāḥ spārhā iṣaḥ kṣumatīr viśvajanyāḥ yaṁ tvā",
+      "hybrid": {
+       "verbatim_share": "3/60 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 1302.27,
+        "letter_shuffle_max": 45,
+        "word_shuffle_max": 32
+       },
+       "residue_occurrences": 57,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAA",
+      "length": 19,
+      "occurrences": 181,
+      "first_source": "Sūkta 10.002 — janitā tvā jajāna sa ā yajasva nṛvatīr anu kṣāḥ spārhā iṣaḥ kṣumatīr viśvajanyāḥ",
+      "hybrid": {
+       "verbatim_share": "3/181 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 15272.18,
+        "letter_shuffle_max": 158,
+        "word_shuffle_max": 107
+       },
+       "residue_occurrences": 178,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "notes": 36749,
+   "distribution": {
+    "notes": 36749,
+    "counts": {
+     "A": 26597,
+     "B": 1718,
+     "C": 1246,
+     "D": 3026,
+     "E": 3384,
+     "F": 1,
+     "G": 777
+    },
+    "pct": {
+     "A": 72.4,
+     "B": 4.7,
+     "C": 3.4,
+     "D": 8.2,
+     "E": 9.2,
+     "F": 0.0,
+     "G": 2.1
+    },
+    "chi2": 472.49,
+    "chi2_p": 7.079895103383308e-99,
+    "tvd": 0.0319,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 72.4,
+    "segments": 136,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 60.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0319
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 10705,
+    "sieve_i_identical_core": 56,
+    "sieve_ii_formula_coverage": 196,
+    "testable_after_i_ii": 9535,
+    "sieve_iii_control_survivors": 42,
+    "sieve_iv_word_carried": 29,
+    "collision_census": {
+     "expected_pairs_L8": 5090241.83,
+     "expected_pairs_L10": 1499874.06,
+     "distinct_repeats_L8plus": 10705
+    },
+    "survivors": [
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAEAAABGAAAGAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "length": 62,
+      "occurrences": 2,
+      "first_source": "Block 46 — bhāradvājaḥ pārāśaryāt pārāśaryo vaijavāpāyanāt vaijavāpāyanaḥ kauśikāyaneḥ kauśikāyaniḥ BrhUp_2,6.2 ghṛtakauśikāt ghṛtakauśikaḥ prāśaryāyaṇāt pāraśaryāyaṇaḥ pārāśaryāt pārāśaryo jātūkarṇyāt jātūkarṇya āsurāyaṇāc",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "length": 36,
+      "occurrences": 10,
+      "first_source": "Block 94 — evātmānaṃ paśyati sarvam ātmānaṃ paśyati nainaṃ pāpmā tarati sarvaṃ pāpmānaṃ tarati nainaṃ pāpmā tapati sarvaṃ pāpmānaṃ",
+      "hybrid": {
+       "verbatim_share": "2/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.19,
+        "letter_shuffle_max": 9,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 8,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "length": 31,
+      "occurrences": 27,
+      "first_source": "Block 46 — ghṛtakauśikaḥ prāśaryāyaṇāt pāraśaryāyaṇaḥ pārāśaryāt pārāśaryo jātūkarṇyāt jātūkarṇya āsurāyaṇāc",
+      "hybrid": {
+       "verbatim_share": "3/27 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 4.02,
+        "letter_shuffle_max": 14,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 24,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "length": 28,
+      "occurrences": 44,
+      "first_source": "Block 46 — ghṛtakauśikaḥ prāśaryāyaṇāt pāraśaryāyaṇaḥ pārāśaryāt pārāśaryo jātūkarṇyāt jātūkarṇya āsurāyaṇāc",
+      "hybrid": {
+       "verbatim_share": "4/44 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 25.11,
+        "letter_shuffle_max": 17,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 40,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "length": 27,
+      "occurrences": 52,
+      "first_source": "Block 46 — ghṛtakauśikaḥ prāśaryāyaṇāt pāraśaryāyaṇaḥ pārāśaryāt pārāśaryo jātūkarṇyāt jātūkarṇya",
+      "hybrid": {
+       "verbatim_share": "4/52 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 46.26,
+        "letter_shuffle_max": 18,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 48,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAAAAAAA",
+      "length": 24,
+      "occurrences": 78,
+      "first_source": "Block 12 — bhavati sa yat 'smāt sarvasmāt sarvān pāpmana auṣat tasmāt puruṣaḥ oṣati ha vai sa taṃ 'smāt",
+      "hybrid": {
+       "verbatim_share": "4/78 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 289.25,
+        "letter_shuffle_max": 27,
+        "word_shuffle_max": 17
+       },
+       "residue_occurrences": 74,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAAA",
+      "length": 20,
+      "occurrences": 141,
+      "first_source": "Block 12 — bhavati sa yat 'smāt sarvasmāt sarvān pāpmana auṣat tasmāt puruṣaḥ oṣati ha",
+      "hybrid": {
+       "verbatim_share": "4/141 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3331.48,
+        "letter_shuffle_max": 94,
+        "word_shuffle_max": 56
+       },
+       "residue_occurrences": 137,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAA",
+      "length": 17,
+      "occurrences": 270,
+      "first_source": "Block 3 — 'śrāmyat sa tapo 'tapyata tasya śrāntasya taptasya yaśo vīryam",
+      "hybrid": {
+       "verbatim_share": "8/270 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 20828.7,
+        "letter_shuffle_max": 214,
+        "word_shuffle_max": 134
+       },
+       "residue_occurrences": 262,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAA",
+      "length": 16,
+      "occurrences": 341,
+      "first_source": "Block 3 — 'śrāmyat sa tapo 'tapyata tasya śrāntasya taptasya yaśo",
+      "hybrid": {
+       "verbatim_share": "16/341 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 38371.07,
+        "letter_shuffle_max": 279,
+        "word_shuffle_max": 181
+       },
+       "residue_occurrences": 325,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAA",
+      "length": 15,
+      "occurrences": 437,
+      "first_source": "Block 1 — ahar vā aśvaṃ purastān mahimānvajāyata tasya",
+      "hybrid": {
+       "verbatim_share": "8/437 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 70688.01,
+        "letter_shuffle_max": 360,
+        "word_shuffle_max": 252
+       },
+       "residue_occurrences": 429,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAA",
+      "length": 14,
+      "occurrences": 560,
+      "first_source": "Block 1 — ahar vā aśvaṃ purastān mahimānvajāyata tasya",
+      "hybrid": {
+       "verbatim_share": "8/560 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 130222.95,
+        "letter_shuffle_max": 482,
+        "word_shuffle_max": 352
+       },
+       "residue_occurrences": 552,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAA",
+      "length": 13,
+      "occurrences": 710,
+      "first_source": "Block 1 — ca parvāṇy ahorātrāṇi pratiṣṭhā nakṣatrāṇy asthīni nabho",
+      "hybrid": {
+       "verbatim_share": "16/710 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 239899.51,
+        "letter_shuffle_max": 637,
+        "word_shuffle_max": 488
+       },
+       "residue_occurrences": 694,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAA",
+      "length": 12,
+      "occurrences": 895,
+      "first_source": "Block 1 — vaiśvānaraḥ saṃvatsara ātmāśvasya",
+      "hybrid": {
+       "verbatim_share": "16/895 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 441948.0,
+        "letter_shuffle_max": 877,
+        "word_shuffle_max": 678
+       },
+       "residue_occurrences": 879,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "notes": 32104,
+   "distribution": {
+    "notes": 32104,
+    "counts": {
+     "A": 22677,
+     "B": 1261,
+     "C": 1771,
+     "D": 2835,
+     "E": 2880,
+     "F": 0,
+     "G": 680
+    },
+    "pct": {
+     "A": 70.6,
+     "B": 3.9,
+     "C": 5.5,
+     "D": 8.8,
+     "E": 9.0,
+     "F": 0.0,
+     "G": 2.1
+    },
+    "chi2": 1103.11,
+    "chi2_p": 4.43682248944527e-235,
+    "tvd": 0.0401,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 70.6,
+    "segments": 126,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 32.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0401
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 9222,
+    "sieve_i_identical_core": 56,
+    "sieve_ii_formula_coverage": 207,
+    "testable_after_i_ii": 7954,
+    "sieve_iii_control_survivors": 40,
+    "sieve_iv_word_carried": 39,
+    "collision_census": {
+     "expected_pairs_L8": 2746288.43,
+     "expected_pairs_L10": 742005.66,
+     "distinct_repeats_L8plus": 9222
+    },
+    "survivors": [
+     {
+      "phrase": "ADAAAEAAADEADABAADABADAAADAAAADAAADEAAADA",
+      "length": 41,
+      "occurrences": 4,
+      "first_source": "Block 99 — daivaṃ nidhiṃ vākovākyam ekāyanaṃ devavidyāṃ brahmavidyāṃ bhūtavidyāṃ kṣatravidyāṃ nakṣatravidyāṃ sarpadevajanavidyām",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "notes": 39413,
+   "distribution": {
+    "notes": 39413,
+    "counts": {
+     "A": 29360,
+     "B": 1661,
+     "C": 1382,
+     "D": 3428,
+     "E": 3119,
+     "F": 0,
+     "G": 463
+    },
+    "pct": {
+     "A": 74.5,
+     "B": 4.2,
+     "C": 3.5,
+     "D": 8.7,
+     "E": 7.9,
+     "F": 0.0,
+     "G": 1.2
+    },
+    "chi2": 630.3,
+    "chi2_p": 6.7864479168157774e-133,
+    "tvd": 0.0366,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 74.5,
+    "segments": 153,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 75.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0366
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 13629,
+    "sieve_i_identical_core": 19,
+    "sieve_ii_formula_coverage": 21,
+    "testable_after_i_ii": 12465,
+    "sieve_iii_control_survivors": 11,
+    "sieve_iv_word_carried": 10,
+    "collision_census": {
+     "expected_pairs_L8": 8884056.52,
+     "expected_pairs_L10": 2905354.51,
+     "distinct_repeats_L8plus": 13629
+    },
+    "survivors": [
+     {
+      "phrase": "AAAEAAAAEAEAAAAAAAAAAAAEAAAAAAAAAAAAEAAAAAAAAAAAEAAAAAAAAAAAAEAAADAAAAAAAAAAA",
+      "length": 77,
+      "occurrences": 2,
+      "first_source": "Vallī 2 ¶ 42 — ekaḥ sa ya evaṃvit asmāllokātpretya etamannamayamātmānamupasaṅkrāmati etaṃ prāṇamayamātmānamupasaṅkrāmati etaṃ manomayamātmānamupasaṅkrāmati etaṃ vijñānamayamātmānamupasaṅkrāmati etamānandamayamātmānamupasaṅkrāmati tadapyeṣa",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Aitareya Upaniṣad",
+   "notes": 1730,
+   "distribution": {
+    "notes": 1730,
+    "counts": {
+     "A": 1245,
+     "B": 92,
+     "C": 71,
+     "D": 148,
+     "E": 124,
+     "F": 0,
+     "G": 50
+    },
+    "pct": {
+     "A": 72.0,
+     "B": 5.3,
+     "C": 4.1,
+     "D": 8.6,
+     "E": 7.2,
+     "F": 0.0,
+     "G": 2.9
+    },
+    "chi2": 26.69,
+    "chi2_p": 0.00016552569106691436,
+    "tvd": 0.0276,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 72.0,
+    "segments": 8,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 1.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0276
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 346,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 4,
+    "testable_after_i_ii": 262,
+    "sieve_iii_control_survivors": 16,
+    "sieve_iv_word_carried": 12,
+    "collision_census": {
+     "expected_pairs_L8": 10062.15,
+     "expected_pairs_L10": 2880.93,
+     "distinct_repeats_L8plus": 346
+    },
+    "survivors": [
+     {
+      "phrase": "AAAAAAAAAAAAAAAA",
+      "length": 16,
+      "occurrences": 17,
+      "first_source": "Block 4 — ajāyata yā vai sā ajāyatānnaṃ vai tat AitUp_1,3.2 tad",
+      "hybrid": {
+       "verbatim_share": "3/17 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 67.62,
+        "letter_shuffle_max": 11,
+        "word_shuffle_max": 16
+       },
+       "residue_occurrences": 14,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAA",
+      "length": 15,
+      "occurrences": 22,
+      "first_source": "Block 1 — kiñcana miṣat sa īkṣata lokān sṛjā AitUp_1,1.1 sa imāṃl lokān asṛjatāmbho",
+      "hybrid": {
+       "verbatim_share": "2/22 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 126.37,
+        "letter_shuffle_max": 16,
+        "word_shuffle_max": 18
+       },
+       "residue_occurrences": 20,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAA",
+      "length": 14,
+      "occurrences": 28,
+      "first_source": "Block 1 — kiñcana miṣat sa īkṣata lokān sṛjā AitUp_1,1.1 sa imāṃl lokān asṛjatāmbho",
+      "hybrid": {
+       "verbatim_share": "2/28 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 236.16,
+        "letter_shuffle_max": 22,
+        "word_shuffle_max": 22
+       },
+       "residue_occurrences": 26,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAA",
+      "length": 13,
+      "occurrences": 36,
+      "first_source": "Block 1 — kiñcana miṣat sa īkṣata lokān sṛjā AitUp_1,1.1 sa imāṃl lokān asṛjatāmbho",
+      "hybrid": {
+       "verbatim_share": "3/36 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 441.36,
+        "letter_shuffle_max": 32,
+        "word_shuffle_max": 27
+       },
+       "residue_occurrences": 33,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Īśā Upaniṣad",
+   "notes": 571,
+   "distribution": {
+    "notes": 571,
+    "counts": {
+     "A": 403,
+     "B": 23,
+     "C": 20,
+     "D": 58,
+     "E": 60,
+     "F": 0,
+     "G": 7
+    },
+    "pct": {
+     "A": 70.6,
+     "B": 4.0,
+     "C": 3.5,
+     "D": 10.2,
+     "E": 10.5,
+     "F": 0.0,
+     "G": 1.2
+    },
+    "chi2": 12.12,
+    "chi2_p": 0.05925117244226931,
+    "tvd": 0.0354,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 70.6,
+    "segments": 2,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 79.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0354
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 92,
+    "sieve_i_identical_core": 5,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 41,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 881.73,
+     "expected_pairs_L10": 239.0,
+     "distinct_repeats_L8plus": 92
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Śvetāśvatara Upaniṣad",
+   "notes": 4294,
+   "distribution": {
+    "notes": 4294,
+    "counts": {
+     "A": 2955,
+     "B": 196,
+     "C": 132,
+     "D": 384,
+     "E": 513,
+     "F": 0,
+     "G": 114
+    },
+    "pct": {
+     "A": 68.8,
+     "B": 4.6,
+     "C": 3.1,
+     "D": 8.9,
+     "E": 11.9,
+     "F": 0.0,
+     "G": 2.7
+    },
+    "chi2": 124.79,
+    "chi2_p": 1.6050365282866379e-24,
+    "tvd": 0.0507,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 68.8,
+    "segments": 12,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 82.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0507
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 937,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 644,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 35646.8,
+     "expected_pairs_L10": 8888.46,
+     "distinct_repeats_L8plus": 937
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Praśna Upaniṣad",
+   "notes": 3320,
+   "distribution": {
+    "notes": 3320,
+    "counts": {
+     "A": 2458,
+     "B": 116,
+     "C": 177,
+     "D": 218,
+     "E": 307,
+     "F": 0,
+     "G": 44
+    },
+    "pct": {
+     "A": 74.0,
+     "B": 3.5,
+     "C": 5.3,
+     "D": 6.6,
+     "E": 9.2,
+     "F": 0.0,
+     "G": 1.3
+    },
+    "chi2": 172.0,
+    "chi2_p": 1.6939610990812676e-34,
+    "tvd": 0.0619,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 74.0,
+    "segments": 13,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 58.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0619
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 818,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 5,
+    "testable_after_i_ii": 646,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 57163.75,
+     "expected_pairs_L10": 18241.3,
+     "distinct_repeats_L8plus": 818
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Māṇḍūkya Upaniṣad",
+   "notes": 510,
+   "distribution": {
+    "notes": 510,
+    "counts": {
+     "A": 392,
+     "B": 20,
+     "C": 15,
+     "D": 43,
+     "E": 32,
+     "F": 0,
+     "G": 8
+    },
+    "pct": {
+     "A": 76.9,
+     "B": 3.9,
+     "C": 2.9,
+     "D": 8.4,
+     "E": 6.3,
+     "F": 0.0,
+     "G": 1.6
+    },
+    "chi2": 8.31,
+    "chi2_p": 0.21601443878491394,
+    "tvd": 0.0507,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 76.9,
+    "segments": 2,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 97.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0507
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 93,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 70,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2250.68,
+     "expected_pairs_L10": 815.86,
+     "distinct_repeats_L8plus": 93
+    },
+    "survivors": []
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [
+  "Śvetāśvatara Upaniṣad",
+  "Praśna Upaniṣad",
+  "Māṇḍūkya Upaniṣad"
+ ],
+ "notfreq_units": [],
+ "musical_units": [
+  "Ṛgveda Maṇḍala 10",
+  "Bṛhadāraṇyaka Upaniṣad",
+  "Chāndogya Upaniṣad",
+  "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+  "Aitareya Upaniṣad"
+ ],
+ "survivors": [
+  {
+   "unit": "Ṛgveda Maṇḍala 10",
+   "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "length": 30,
+   "occurrences": 15,
+   "first_source": "Sūkta 10.018 — dhātar āyūṁṣi kalpayaiṣām ā rohatāyur jarasaṁ vṛṇānā anupūrvaṁ yatamānā yati ṣṭha iha tvaṣṭā sujanimā sajoṣā",
+   "hybrid": {
+    "verbatim_share": "2/15 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 17.52,
+     "letter_shuffle_max": 10,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 13,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 10",
+   "phrase": "AAAAAAAAAAAAAAAAAAAAAAA",
+   "length": 23,
+   "occurrences": 60,
+   "first_source": "Sūkta 10.002 — janitā tvā jajāna sa ā yajasva nṛvatīr anu kṣāḥ spārhā iṣaḥ kṣumatīr viśvajanyāḥ yaṁ tvā",
+   "hybrid": {
+    "verbatim_share": "3/60 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 1302.27,
+     "letter_shuffle_max": 45,
+     "word_shuffle_max": 32
+    },
+    "residue_occurrences": 57,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 10",
+   "phrase": "AAAAAAAAAAAAAAAAAAA",
+   "length": 19,
+   "occurrences": 181,
+   "first_source": "Sūkta 10.002 — janitā tvā jajāna sa ā yajasva nṛvatīr anu kṣāḥ spārhā iṣaḥ kṣumatīr viśvajanyāḥ",
+   "hybrid": {
+    "verbatim_share": "3/181 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 15272.18,
+     "letter_shuffle_max": 158,
+     "word_shuffle_max": 107
+    },
+    "residue_occurrences": 178,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAEAAABGAAAGAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "length": 62,
+   "occurrences": 2,
+   "first_source": "Block 46 — bhāradvājaḥ pārāśaryāt pārāśaryo vaijavāpāyanāt vaijavāpāyanaḥ kauśikāyaneḥ kauśikāyaniḥ BrhUp_2,6.2 ghṛtakauśikāt ghṛtakauśikaḥ prāśaryāyaṇāt pāraśaryāyaṇaḥ pārāśaryāt pārāśaryo jātūkarṇyāt jātūkarṇya āsurāyaṇāc",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "length": 36,
+   "occurrences": 10,
+   "first_source": "Block 94 — evātmānaṃ paśyati sarvam ātmānaṃ paśyati nainaṃ pāpmā tarati sarvaṃ pāpmānaṃ tarati nainaṃ pāpmā tapati sarvaṃ pāpmānaṃ",
+   "hybrid": {
+    "verbatim_share": "2/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.19,
+     "letter_shuffle_max": 9,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 8,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "length": 31,
+   "occurrences": 27,
+   "first_source": "Block 46 — ghṛtakauśikaḥ prāśaryāyaṇāt pāraśaryāyaṇaḥ pārāśaryāt pārāśaryo jātūkarṇyāt jātūkarṇya āsurāyaṇāc",
+   "hybrid": {
+    "verbatim_share": "3/27 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 4.02,
+     "letter_shuffle_max": 14,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 24,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "length": 28,
+   "occurrences": 44,
+   "first_source": "Block 46 — ghṛtakauśikaḥ prāśaryāyaṇāt pāraśaryāyaṇaḥ pārāśaryāt pārāśaryo jātūkarṇyāt jātūkarṇya āsurāyaṇāc",
+   "hybrid": {
+    "verbatim_share": "4/44 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 25.11,
+     "letter_shuffle_max": 17,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 40,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "length": 27,
+   "occurrences": 52,
+   "first_source": "Block 46 — ghṛtakauśikaḥ prāśaryāyaṇāt pāraśaryāyaṇaḥ pārāśaryāt pārāśaryo jātūkarṇyāt jātūkarṇya",
+   "hybrid": {
+    "verbatim_share": "4/52 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 46.26,
+     "letter_shuffle_max": 18,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 48,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "AAAAAAAAAAAAAAAAAAAAAAAA",
+   "length": 24,
+   "occurrences": 78,
+   "first_source": "Block 12 — bhavati sa yat 'smāt sarvasmāt sarvān pāpmana auṣat tasmāt puruṣaḥ oṣati ha vai sa taṃ 'smāt",
+   "hybrid": {
+    "verbatim_share": "4/78 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 289.25,
+     "letter_shuffle_max": 27,
+     "word_shuffle_max": 17
+    },
+    "residue_occurrences": 74,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "AAAAAAAAAAAAAAAAAAAA",
+   "length": 20,
+   "occurrences": 141,
+   "first_source": "Block 12 — bhavati sa yat 'smāt sarvasmāt sarvān pāpmana auṣat tasmāt puruṣaḥ oṣati ha",
+   "hybrid": {
+    "verbatim_share": "4/141 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3331.48,
+     "letter_shuffle_max": 94,
+     "word_shuffle_max": 56
+    },
+    "residue_occurrences": 137,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "AAAAAAAAAAAAAAAAA",
+   "length": 17,
+   "occurrences": 270,
+   "first_source": "Block 3 — 'śrāmyat sa tapo 'tapyata tasya śrāntasya taptasya yaśo vīryam",
+   "hybrid": {
+    "verbatim_share": "8/270 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 20828.7,
+     "letter_shuffle_max": 214,
+     "word_shuffle_max": 134
+    },
+    "residue_occurrences": 262,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "AAAAAAAAAAAAAAAA",
+   "length": 16,
+   "occurrences": 341,
+   "first_source": "Block 3 — 'śrāmyat sa tapo 'tapyata tasya śrāntasya taptasya yaśo",
+   "hybrid": {
+    "verbatim_share": "16/341 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 38371.07,
+     "letter_shuffle_max": 279,
+     "word_shuffle_max": 181
+    },
+    "residue_occurrences": 325,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "AAAAAAAAAAAAAAA",
+   "length": 15,
+   "occurrences": 437,
+   "first_source": "Block 1 — ahar vā aśvaṃ purastān mahimānvajāyata tasya",
+   "hybrid": {
+    "verbatim_share": "8/437 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 70688.01,
+     "letter_shuffle_max": 360,
+     "word_shuffle_max": 252
+    },
+    "residue_occurrences": 429,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "AAAAAAAAAAAAAA",
+   "length": 14,
+   "occurrences": 560,
+   "first_source": "Block 1 — ahar vā aśvaṃ purastān mahimānvajāyata tasya",
+   "hybrid": {
+    "verbatim_share": "8/560 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 130222.95,
+     "letter_shuffle_max": 482,
+     "word_shuffle_max": 352
+    },
+    "residue_occurrences": 552,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "AAAAAAAAAAAAA",
+   "length": 13,
+   "occurrences": 710,
+   "first_source": "Block 1 — ca parvāṇy ahorātrāṇi pratiṣṭhā nakṣatrāṇy asthīni nabho",
+   "hybrid": {
+    "verbatim_share": "16/710 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 239899.51,
+     "letter_shuffle_max": 637,
+     "word_shuffle_max": 488
+    },
+    "residue_occurrences": 694,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "AAAAAAAAAAAA",
+   "length": 12,
+   "occurrences": 895,
+   "first_source": "Block 1 — vaiśvānaraḥ saṃvatsara ātmāśvasya",
+   "hybrid": {
+    "verbatim_share": "16/895 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 441948.0,
+     "letter_shuffle_max": 877,
+     "word_shuffle_max": 678
+    },
+    "residue_occurrences": 879,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "ADAAAEAAADEADABAADABADAAADAAAADAAADEAAADA",
+   "length": 41,
+   "occurrences": 4,
+   "first_source": "Block 99 — daivaṃ nidhiṃ vākovākyam ekāyanaṃ devavidyāṃ brahmavidyāṃ bhūtavidyāṃ kṣatravidyāṃ nakṣatravidyāṃ sarpadevajanavidyām",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "AAAEAAAAEAEAAAAAAAAAAAAEAAAAAAAAAAAAEAAAAAAAAAAAEAAAAAAAAAAAAEAAADAAAAAAAAAAA",
+   "length": 77,
+   "occurrences": 2,
+   "first_source": "Vallī 2 ¶ 42 — ekaḥ sa ya evaṃvit asmāllokātpretya etamannamayamātmānamupasaṅkrāmati etaṃ prāṇamayamātmānamupasaṅkrāmati etaṃ manomayamātmānamupasaṅkrāmati etaṃ vijñānamayamātmānamupasaṅkrāmati etamānandamayamātmānamupasaṅkrāmati tadapyeṣa",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Aitareya Upaniṣad",
+   "phrase": "AAAAAAAAAAAAAAAA",
+   "length": 16,
+   "occurrences": 17,
+   "first_source": "Block 4 — ajāyata yā vai sā ajāyatānnaṃ vai tat AitUp_1,3.2 tad",
+   "hybrid": {
+    "verbatim_share": "3/17 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 67.62,
+     "letter_shuffle_max": 11,
+     "word_shuffle_max": 16
+    },
+    "residue_occurrences": 14,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Aitareya Upaniṣad",
+   "phrase": "AAAAAAAAAAAAAAA",
+   "length": 15,
+   "occurrences": 22,
+   "first_source": "Block 1 — kiñcana miṣat sa īkṣata lokān sṛjā AitUp_1,1.1 sa imāṃl lokān asṛjatāmbho",
+   "hybrid": {
+    "verbatim_share": "2/22 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 126.37,
+     "letter_shuffle_max": 16,
+     "word_shuffle_max": 18
+    },
+    "residue_occurrences": 20,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Aitareya Upaniṣad",
+   "phrase": "AAAAAAAAAAAAAA",
+   "length": 14,
+   "occurrences": 28,
+   "first_source": "Block 1 — kiñcana miṣat sa īkṣata lokān sṛjā AitUp_1,1.1 sa imāṃl lokān asṛjatāmbho",
+   "hybrid": {
+    "verbatim_share": "2/28 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 236.16,
+     "letter_shuffle_max": 22,
+     "word_shuffle_max": 22
+    },
+    "residue_occurrences": 26,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Aitareya Upaniṣad",
+   "phrase": "AAAAAAAAAAAAA",
+   "length": 13,
+   "occurrences": 36,
+   "first_source": "Block 1 — kiñcana miṣat sa īkṣata lokān sṛjā AitUp_1,1.1 sa imāṃl lokān asṛjatāmbho",
+   "hybrid": {
+    "verbatim_share": "3/36 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 441.36,
+     "letter_shuffle_max": 32,
+     "word_shuffle_max": 27
+    },
+    "residue_occurrences": 33,
+    "residue_faces": true
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (latin_filter)"
+}

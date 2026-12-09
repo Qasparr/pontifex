@@ -1,0 +1,4980 @@
+{
+ "reading": "arm1_order",
+ "units": [
+  {
+   "unit": "Ṛgveda Maṇḍala 1",
+   "notes": 174920,
+   "distribution": {
+    "notes": 174920,
+    "counts": {
+     "A": 56815,
+     "B": 18794,
+     "C": 25101,
+     "D": 20204,
+     "E": 13764,
+     "F": 25907,
+     "G": 14335
+    },
+    "pct": {
+     "A": 32.5,
+     "B": 10.7,
+     "C": 14.3,
+     "D": 11.6,
+     "E": 7.9,
+     "F": 14.8,
+     "G": 8.2
+    },
+    "chi2": 2488.06,
+    "chi2_p": 0.0,
+    "tvd": 0.0473,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 32.5,
+    "segments": 191,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 37.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0473
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 20001,
+    "sieve_i_identical_core": 4337,
+    "sieve_ii_formula_coverage": 94,
+    "testable_after_i_ii": 3222,
+    "sieve_iii_control_survivors": 19,
+    "sieve_iv_word_carried": 17,
+    "collision_census": {
+     "expected_pairs_L8": 21744.51,
+     "expected_pairs_L10": 750.8,
+     "distinct_repeats_L8plus": 20001
+    },
+    "survivors": [
+     {
+      "phrase": "ECAADCCABE",
+      "length": 10,
+      "occurrences": 24,
+      "first_source": "Sūkta 1.035 — bhuvane virāṣāṭ",
+      "hybrid": {
+       "verbatim_share": "23/24 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 750.8,
+        "letter_shuffle_max": 10,
+        "word_shuffle_max": 21
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ECAADCCAB",
+      "length": 9,
+      "occurrences": 26,
+      "first_source": "Sūkta 1.035 — bhuvane virāṣāṭ",
+      "hybrid": {
+       "verbatim_share": "25/26 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 4040.52,
+        "letter_shuffle_max": 22,
+        "word_shuffle_max": 22
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 2",
+   "notes": 41573,
+   "distribution": {
+    "notes": 41573,
+    "counts": {
+     "A": 13525,
+     "B": 4329,
+     "C": 5863,
+     "D": 4624,
+     "E": 3187,
+     "F": 6467,
+     "G": 3578
+    },
+    "pct": {
+     "A": 32.5,
+     "B": 10.4,
+     "C": 14.1,
+     "D": 11.1,
+     "E": 7.7,
+     "F": 15.6,
+     "G": 8.6
+    },
+    "chi2": 805.82,
+    "chi2_p": 8.528997557190176e-171,
+    "tvd": 0.0547,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 32.5,
+    "segments": 43,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 28.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0547
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1917,
+    "sieve_i_identical_core": 532,
+    "sieve_ii_formula_coverage": 19,
+    "testable_after_i_ii": 230,
+    "sieve_iii_control_survivors": 4,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 1260.35,
+     "expected_pairs_L10": 43.8,
+     "distinct_repeats_L8plus": 1917
+    },
+    "survivors": [
+     {
+      "phrase": "DAAGFACAFBADD",
+      "length": 13,
+      "occurrences": 9,
+      "first_source": "Sūkta 2.001 — brahmaṇas pate",
+      "hybrid": {
+       "verbatim_share": "6/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.28,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BDAAGFACAFBAD",
+      "length": 13,
+      "occurrences": 8,
+      "first_source": "Sūkta 2.023 — suvṛdhā brahmaṇas pate",
+      "hybrid": {
+       "verbatim_share": "7/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.28,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 3",
+   "notes": 55231,
+   "distribution": {
+    "notes": 55231,
+    "counts": {
+     "A": 17852,
+     "B": 6086,
+     "C": 7973,
+     "D": 6233,
+     "E": 4177,
+     "F": 8413,
+     "G": 4497
+    },
+    "pct": {
+     "A": 32.3,
+     "B": 11.0,
+     "C": 14.4,
+     "D": 11.3,
+     "E": 7.6,
+     "F": 15.2,
+     "G": 8.1
+    },
+    "chi2": 838.48,
+    "chi2_p": 7.452391223825971e-178,
+    "tvd": 0.0477,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 32.3,
+    "segments": 62,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 26.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0477
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3408,
+    "sieve_i_identical_core": 1006,
+    "sieve_ii_formula_coverage": 25,
+    "testable_after_i_ii": 404,
+    "sieve_iii_control_survivors": 10,
+    "sieve_iv_word_carried": 4,
+    "collision_census": {
+     "expected_pairs_L8": 2160.29,
+     "expected_pairs_L10": 74.53,
+     "distinct_repeats_L8plus": 3408
+    },
+    "survivors": [
+     {
+      "phrase": "AGACAFBABGA",
+      "length": 11,
+      "occurrences": 8,
+      "first_source": "Sūkta 3.001 — śaśvattamaṁ havamānāya",
+      "hybrid": {
+       "verbatim_share": "7/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 13.84,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FAACBCAFBD",
+      "length": 10,
+      "occurrences": 13,
+      "first_source": "Sūkta 3.002 — atyo na vājasātaye",
+      "hybrid": {
+       "verbatim_share": "0/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 74.53,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 13,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AFCAFAAFAF",
+      "length": 10,
+      "occurrences": 14,
+      "first_source": "Sūkta 3.030 — ahastam indra sam",
+      "hybrid": {
+       "verbatim_share": "12/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 74.53,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "CDAAGAABAB",
+      "length": 10,
+      "occurrences": 13,
+      "first_source": "Sūkta 3.018 — susanitar dhanānāṁ",
+      "hybrid": {
+       "verbatim_share": "0/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 74.53,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 13,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FAFEAADCAF",
+      "length": 10,
+      "occurrences": 23,
+      "first_source": "Sūkta 3.031 — sam airat indro",
+      "hybrid": {
+       "verbatim_share": "22/23 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 74.53,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BAAFACABFAAEADACDABC",
+      "length": 20,
+      "occurrences": 2,
+      "first_source": "Sūkta 3.033 — prasavaḥ sargataktaḥ kiṁyur",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 4",
+   "notes": 51891,
+   "distribution": {
+    "notes": 51891,
+    "counts": {
+     "A": 16913,
+     "B": 5597,
+     "C": 7245,
+     "D": 5817,
+     "E": 4007,
+     "F": 7872,
+     "G": 4440
+    },
+    "pct": {
+     "A": 32.6,
+     "B": 10.8,
+     "C": 14.0,
+     "D": 11.2,
+     "E": 7.7,
+     "F": 15.2,
+     "G": 8.6
+    },
+    "chi2": 834.17,
+    "chi2_p": 6.357594096503226e-177,
+    "tvd": 0.0501,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 32.6,
+    "segments": 58,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 32.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0501
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2813,
+    "sieve_i_identical_core": 749,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 269,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 1946.79,
+     "expected_pairs_L10": 67.51,
+     "distinct_repeats_L8plus": 2813
+    },
+    "survivors": [
+     {
+      "phrase": "DCAACCAACAAAAFAFAAAADEA",
+      "length": 23,
+      "occurrences": 2,
+      "first_source": "Sūkta 4.035 — ekaṁ vicakra camasaṁ caturdhā",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 5",
+   "notes": 62697,
+   "distribution": {
+    "notes": 62697,
+    "counts": {
+     "A": 20375,
+     "B": 6500,
+     "C": 8701,
+     "D": 7373,
+     "E": 5102,
+     "F": 9222,
+     "G": 5424
+    },
+    "pct": {
+     "A": 32.5,
+     "B": 10.4,
+     "C": 13.9,
+     "D": 11.8,
+     "E": 8.1,
+     "F": 14.7,
+     "G": 8.7
+    },
+    "chi2": 956.57,
+    "chi2_p": 2.2083473150864023e-203,
+    "tvd": 0.0488,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 32.5,
+    "segments": 87,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 39.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0488
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3882,
+    "sieve_i_identical_core": 1030,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 398,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 2717.98,
+     "expected_pairs_L10": 93.21,
+     "distinct_repeats_L8plus": 3882
+    },
+    "survivors": [
+     {
+      "phrase": "AFGAGCFCAGADAFDAAA",
+      "length": 18,
+      "occurrences": 2,
+      "first_source": "Sūkta 5.017 — asya hi svayaśastara",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 6",
+   "notes": 66932,
+   "distribution": {
+    "notes": 66932,
+    "counts": {
+     "A": 21729,
+     "B": 7066,
+     "C": 9549,
+     "D": 7522,
+     "E": 5174,
+     "F": 10106,
+     "G": 5786
+    },
+    "pct": {
+     "A": 32.5,
+     "B": 10.6,
+     "C": 14.3,
+     "D": 11.2,
+     "E": 7.7,
+     "F": 15.1,
+     "G": 8.6
+    },
+    "chi2": 1125.77,
+    "chi2_p": 5.550633969152797e-240,
+    "tvd": 0.0521,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 32.5,
+    "segments": 75,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 29.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0521
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4359,
+    "sieve_i_identical_core": 1064,
+    "sieve_ii_formula_coverage": 17,
+    "testable_after_i_ii": 509,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 3176.21,
+     "expected_pairs_L10": 109.6,
+     "distinct_repeats_L8plus": 4359
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 7",
+   "notes": 75970,
+   "distribution": {
+    "notes": 75970,
+    "counts": {
+     "A": 24323,
+     "B": 8442,
+     "C": 10653,
+     "D": 8762,
+     "E": 5917,
+     "F": 11702,
+     "G": 6171
+    },
+    "pct": {
+     "A": 32.0,
+     "B": 11.1,
+     "C": 14.0,
+     "D": 11.5,
+     "E": 7.8,
+     "F": 15.4,
+     "G": 8.1
+    },
+    "chi2": 1118.84,
+    "chi2_p": 1.7501618413487564e-238,
+    "tvd": 0.0445,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 32.0,
+    "segments": 104,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 26.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0445
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5435,
+    "sieve_i_identical_core": 1561,
+    "sieve_ii_formula_coverage": 56,
+    "testable_after_i_ii": 683,
+    "sieve_iii_control_survivors": 7,
+    "sieve_iv_word_carried": 7,
+    "collision_census": {
+     "expected_pairs_L8": 3825.56,
+     "expected_pairs_L10": 129.81,
+     "distinct_repeats_L8plus": 5435
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 8",
+   "notes": 116706,
+   "distribution": {
+    "notes": 116706,
+    "counts": {
+     "A": 37852,
+     "B": 11836,
+     "C": 16757,
+     "D": 13706,
+     "E": 8844,
+     "F": 17916,
+     "G": 9795
+    },
+    "pct": {
+     "A": 32.4,
+     "B": 10.1,
+     "C": 14.4,
+     "D": 11.7,
+     "E": 7.6,
+     "F": 15.4,
+     "G": 8.4
+    },
+    "chi2": 1996.64,
+    "chi2_p": 0.0,
+    "tvd": 0.0512,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 32.4,
+    "segments": 103,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 26.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0512
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 11363,
+    "sieve_i_identical_core": 3259,
+    "sieve_ii_formula_coverage": 55,
+    "testable_after_i_ii": 1883,
+    "sieve_iii_control_survivors": 25,
+    "sieve_iv_word_carried": 24,
+    "collision_census": {
+     "expected_pairs_L8": 9856.09,
+     "expected_pairs_L10": 341.85,
+     "distinct_repeats_L8plus": 11363
+    },
+    "survivors": [
+     {
+      "phrase": "DAFADCCA",
+      "length": 8,
+      "occurrences": 39,
+      "first_source": "Sūkta 8.005 — gomantam aśvinā",
+      "hybrid": {
+       "verbatim_share": "0/39 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 9856.09,
+        "letter_shuffle_max": 20,
+        "word_shuffle_max": 38
+       },
+       "residue_occurrences": 39,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 9",
+   "notes": 77932,
+   "distribution": {
+    "notes": 77932,
+    "counts": {
+     "A": 25899,
+     "B": 8667,
+     "C": 11685,
+     "D": 7890,
+     "E": 5249,
+     "F": 12279,
+     "G": 6263
+    },
+    "pct": {
+     "A": 33.2,
+     "B": 11.1,
+     "C": 15.0,
+     "D": 10.1,
+     "E": 6.7,
+     "F": 15.8,
+     "G": 8.0
+    },
+    "chi2": 1837.83,
+    "chi2_p": 0.0,
+    "tvd": 0.0599,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 33.2,
+    "segments": 114,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 22.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0599
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 8177,
+    "sieve_i_identical_core": 3514,
+    "sieve_ii_formula_coverage": 88,
+    "testable_after_i_ii": 1466,
+    "sieve_iii_control_survivors": 13,
+    "sieve_iv_word_carried": 11,
+    "collision_census": {
+     "expected_pairs_L8": 5459.64,
+     "expected_pairs_L10": 199.92,
+     "distinct_repeats_L8plus": 8177
+    },
+    "survivors": [
+     {
+      "phrase": "BACAFCAFAGEFADDAFA",
+      "length": 18,
+      "occurrences": 3,
+      "first_source": "Sūkta 9.064 — pavasva madhumattamaḥ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AFABGDAFFBA",
+      "length": 11,
+      "occurrences": 21,
+      "first_source": "Sūkta 9.096 — indrāyendo pavamāno",
+      "hybrid": {
+       "verbatim_share": "0/21 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 38.26,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 21,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 10",
+   "notes": 161666,
+   "distribution": {
+    "notes": 161666,
+    "counts": {
+     "A": 52690,
+     "B": 17971,
+     "C": 22712,
+     "D": 18655,
+     "E": 12061,
+     "F": 23707,
+     "G": 13870
+    },
+    "pct": {
+     "A": 32.6,
+     "B": 11.1,
+     "C": 14.0,
+     "D": 11.5,
+     "E": 7.5,
+     "F": 14.7,
+     "G": 8.6
+    },
+    "chi2": 1859.04,
+    "chi2_p": 0.0,
+    "tvd": 0.0435,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 32.6,
+    "segments": 191,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 33.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0435
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 17175,
+    "sieve_i_identical_core": 3446,
+    "sieve_ii_formula_coverage": 63,
+    "testable_after_i_ii": 2502,
+    "sieve_iii_control_survivors": 13,
+    "sieve_iv_word_carried": 12,
+    "collision_census": {
+     "expected_pairs_L8": 18768.65,
+     "expected_pairs_L10": 649.74,
+     "distinct_repeats_L8plus": 17175
+    },
+    "survivors": [
+     {
+      "phrase": "FDCDEGFGACGACBGAAA",
+      "length": 18,
+      "occurrences": 3,
+      "first_source": "Sūkta 10.118 — devebhyo havyavāhana",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "notes": 96258,
+   "distribution": {
+    "notes": 96258,
+    "counts": {
+     "A": 29976,
+     "B": 12167,
+     "C": 12745,
+     "D": 13659,
+     "E": 6779,
+     "F": 12312,
+     "G": 8620
+    },
+    "pct": {
+     "A": 31.1,
+     "B": 12.6,
+     "C": 13.2,
+     "D": 14.2,
+     "E": 7.0,
+     "F": 12.8,
+     "G": 9.0
+    },
+    "chi2": 1526.05,
+    "chi2_p": 0.0,
+    "tvd": 0.0527,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 31.1,
+    "segments": 136,
+    "segment_agreement_pct": 98.5,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0527
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 8123,
+    "sieve_i_identical_core": 2838,
+    "sieve_ii_formula_coverage": 162,
+    "testable_after_i_ii": 2403,
+    "sieve_iii_control_survivors": 108,
+    "sieve_iv_word_carried": 103,
+    "collision_census": {
+     "expected_pairs_L8": 5095.62,
+     "expected_pairs_L10": 165.02,
+     "distinct_repeats_L8plus": 8123
+    },
+    "survivors": [
+     {
+      "phrase": "ADCAACDFADAGEB",
+      "length": 14,
+      "occurrences": 29,
+      "first_source": "Block 2 — arkyasyārkatvaṃ veda BrhUp_1,2.1",
+      "hybrid": {
+       "verbatim_share": "1/29 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.17,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 18
+       },
+       "residue_occurrences": 28,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DCAACDFADAGEB",
+      "length": 13,
+      "occurrences": 30,
+      "first_source": "Block 2 — arkyasyārkatvaṃ veda BrhUp_1,2.1",
+      "hybrid": {
+       "verbatim_share": "1/30 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.96,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 26
+       },
+       "residue_occurrences": 29,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "CAGADCGADCAACDFADAGEB",
+      "length": 21,
+      "occurrences": 6,
+      "first_source": "Block 8 — ativahati ya evaṃ veda BrhUp_1,3.16",
+      "hybrid": {
+       "verbatim_share": "1/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FBFEDAFFCAFAACAFCEGBBA",
+      "length": 22,
+      "occurrences": 3,
+      "first_source": "Block 29 — mā maitasminsaṃvadiṣṭhāḥ atiṣṭhāḥ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AGFCBAAGBCEACABCGA",
+      "length": 18,
+      "occurrences": 9,
+      "first_source": "Block 38 — sa hovāca yājñavalkyaḥ",
+      "hybrid": {
+       "verbatim_share": "8/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "notes": 82155,
+   "distribution": {
+    "notes": 82155,
+    "counts": {
+     "A": 25237,
+     "B": 11260,
+     "C": 10808,
+     "D": 11429,
+     "E": 6025,
+     "F": 10918,
+     "G": 6478
+    },
+    "pct": {
+     "A": 30.7,
+     "B": 13.7,
+     "C": 13.2,
+     "D": 13.9,
+     "E": 7.3,
+     "F": 13.3,
+     "G": 7.9
+    },
+    "chi2": 1484.15,
+    "chi2_p": 1.4548064e-317,
+    "tvd": 0.0548,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 30.7,
+    "segments": 126,
+    "segment_agreement_pct": 99.2,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0548
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 6657,
+    "sieve_i_identical_core": 2288,
+    "sieve_ii_formula_coverage": 202,
+    "testable_after_i_ii": 2095,
+    "sieve_iii_control_survivors": 176,
+    "sieve_iv_word_carried": 140,
+    "collision_census": {
+     "expected_pairs_L8": 3566.69,
+     "expected_pairs_L10": 114.36,
+     "distinct_repeats_L8plus": 6657
+    },
+    "survivors": [
+     {
+      "phrase": "DCAACCFCB",
+      "length": 9,
+      "occurrences": 36,
+      "first_source": "Block 1 — evaṃ vidvān",
+      "hybrid": {
+       "verbatim_share": "34/36 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 638.66,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 25
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DCAACCFC",
+      "length": 8,
+      "occurrences": 37,
+      "first_source": "Block 1 — evaṃ vidvān",
+      "hybrid": {
+       "verbatim_share": "34/37 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3566.69,
+        "letter_shuffle_max": 11,
+        "word_shuffle_max": 35
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AEAEACFCCCCCEBFACDCBEBGA",
+      "length": 24,
+      "occurrences": 7,
+      "first_source": "Block 110 — satyaṃ bhagavo jijijñāsa iti ChUp_7,16.1 yadā",
+      "hybrid": {
+       "verbatim_share": "1/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AEAEACFCCCCCEBFACDCBEBG",
+      "length": 23,
+      "occurrences": 8,
+      "first_source": "Block 110 — satyaṃ bhagavo jijijñāsa iti ChUp_7,16.1 yadā",
+      "hybrid": {
+       "verbatim_share": "1/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BEBAEAGAF",
+      "length": 9,
+      "occurrences": 31,
+      "first_source": "Block 3 — ChUp_1,2.5 atha ha mana",
+      "hybrid": {
+       "verbatim_share": "1/31 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 638.66,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 25
+       },
+       "residue_occurrences": 30,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BEBAEAGA",
+      "length": 8,
+      "occurrences": 62,
+      "first_source": "Block 2 — ChUp_1,2.2 atha ha",
+      "hybrid": {
+       "verbatim_share": "1/62 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3566.69,
+        "letter_shuffle_max": 11,
+        "word_shuffle_max": 35
+       },
+       "residue_occurrences": 61,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAFADGAAABAGDAAAAFBGEABFBGEAAGGFAGACE",
+      "length": 39,
+      "occurrences": 3,
+      "first_source": "Block 100 — cādharmaṃ ca satyaṃ cānṛtaṃ ca sādhu cāsādhu ca hṛdayajñaṃ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DCBEBAEA",
+      "length": 8,
+      "occurrences": 42,
+      "first_source": "Block 6 — iti ChUp_1,3.7 atha",
+      "hybrid": {
+       "verbatim_share": "1/42 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3566.69,
+        "letter_shuffle_max": 11,
+        "word_shuffle_max": 35
+       },
+       "residue_occurrences": 41,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DDGEBBFDDA",
+      "length": 10,
+      "occurrences": 23,
+      "first_source": "Block 7 — upasaraṇānīty upāsīta",
+      "hybrid": {
+       "verbatim_share": "17/23 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 114.36,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 21
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DDGEBBFDD",
+      "length": 9,
+      "occurrences": 35,
+      "first_source": "Block 7 — upasaraṇānīty upāsīta",
+      "hybrid": {
+       "verbatim_share": "29/35 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 638.66,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 25
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DGEBBFDDA",
+      "length": 9,
+      "occurrences": 26,
+      "first_source": "Block 7 — upasaraṇānīty upāsīta",
+      "hybrid": {
+       "verbatim_share": "18/26 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 638.66,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 25
+       },
+       "residue_occurrences": 8,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DGEBBFDD",
+      "length": 8,
+      "occurrences": 44,
+      "first_source": "Block 7 — upasaraṇānīty upāsīta",
+      "hybrid": {
+       "verbatim_share": "36/44 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3566.69,
+        "letter_shuffle_max": 11,
+        "word_shuffle_max": 35
+       },
+       "residue_occurrences": 8,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DAFAFGDAFAEAGAF",
+      "length": 15,
+      "occurrences": 8,
+      "first_source": "Block 7 — etad amṛtam abhayam",
+      "hybrid": {
+       "verbatim_share": "7/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ABEBFAGADDAFDCAACCFCBA",
+      "length": 22,
+      "occurrences": 5,
+      "first_source": "Block 7 — abhavan ChUp_1,4.4 sa ya etad evaṃ vidvān",
+      "hybrid": {
+       "verbatim_share": "1/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AGADDAFDCA",
+      "length": 10,
+      "occurrences": 24,
+      "first_source": "Block 7 — sa ya etad evaṃ",
+      "hybrid": {
+       "verbatim_share": "12/24 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 114.36,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 21
+       },
+       "residue_occurrences": 12,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FBGGAAFCAAAFACAAA",
+      "length": 17,
+      "occurrences": 6,
+      "first_source": "Block 36 — mādhyaṃdinaṃ savanam",
+      "hybrid": {
+       "verbatim_share": "5/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DDCBEBFAG",
+      "length": 9,
+      "occurrences": 28,
+      "first_source": "Block 13 — śroṣyāmīti ChUp_1,8.2 sa ha",
+      "hybrid": {
+       "verbatim_share": "1/28 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 638.66,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 25
+       },
+       "residue_occurrences": 27,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DCBEBFAGADDAFDCA",
+      "length": 16,
+      "occurrences": 8,
+      "first_source": "Block 41 — udyanti ChUp_3,6.2 sa ya etad evam",
+      "hybrid": {
+       "verbatim_share": "1/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DCBEBFAGA",
+      "length": 9,
+      "occurrences": 30,
+      "first_source": "Block 13 — śroṣyāmīti ChUp_1,8.2 sa ha",
+      "hybrid": {
+       "verbatim_share": "1/30 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 638.66,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 25
+       },
+       "residue_occurrences": 29,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DCBEBFAG",
+      "length": 8,
+      "occurrences": 47,
+      "first_source": "Block 13 — śroṣyāmīti ChUp_1,8.2 sa ha",
+      "hybrid": {
+       "verbatim_share": "1/47 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3566.69,
+        "letter_shuffle_max": 11,
+        "word_shuffle_max": 35
+       },
+       "residue_occurrences": 46,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FGDDCGFCBAABEB",
+      "length": 14,
+      "occurrences": 12,
+      "first_source": "Block 15 — viddhīti hovāca ChUp_1,8.8",
+      "hybrid": {
+       "verbatim_share": "1/12 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.12,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 11,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FDDGEBBFDD",
+      "length": 10,
+      "occurrences": 30,
+      "first_source": "Block 20 — sāmety upāste",
+      "hybrid": {
+       "verbatim_share": "29/30 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 114.36,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 21
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ADAAGFACAAAAFGAAABFFEACADC",
+      "length": 26,
+      "occurrences": 2,
+      "first_source": "Block 27 — veda brahmavarcasy: annādo bhavati",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DAAGFACAAAA",
+      "length": 11,
+      "occurrences": 20,
+      "first_source": "Block 27 — brahmavarcasy:",
+      "hybrid": {
+       "verbatim_share": "0/20 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 20.48,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 19
+       },
+       "residue_occurrences": 20,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DAAGFACA",
+      "length": 8,
+      "occurrences": 36,
+      "first_source": "Block 27 — brahmavarcasy:",
+      "hybrid": {
+       "verbatim_share": "0/36 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3566.69,
+        "letter_shuffle_max": 11,
+        "word_shuffle_max": 35
+       },
+       "residue_occurrences": 36,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "CBBAFBAGBCDFABADAGEABCBDBACA",
+      "length": 28,
+      "occurrences": 4,
+      "first_source": "Block 100 — śvāpadāny ākīṭapataṅgapipīlakaṃ",
+      "hybrid": {
+       "verbatim_share": "0/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GAFACAAAFGFBBCAAACBCCAFAADAB",
+      "length": 28,
+      "occurrences": 2,
+      "first_source": "Block 37 — mādhyandinasya savanasyopākaraṇāj jaghanenāgnīdhrīyasyodaṅmukha",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BFCAFCBAAFABBCBACFBADGDFADCBCAGAA",
+      "length": 33,
+      "occurrences": 3,
+      "first_source": "Block 36 — lo kadvāram apāvā rṇū paśyema tvā vayaṃ",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DAEDAAGGDCAFDEAEACAFFGDDEGA",
+      "length": 27,
+      "occurrences": 2,
+      "first_source": "Block 61 — śrutaṃ hy eva me bhagavaddṛśebhya",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AAEAEACFCCCCCEBFACDCBEBGAFBCE",
+      "length": 29,
+      "occurrences": 2,
+      "first_source": "Block 110 — satyaṃ bhagavo jijijñāsa iti ChUp_7,16.1 yadā vai",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AAEAEACFCCCCCEBFACDCBEBGA",
+      "length": 25,
+      "occurrences": 3,
+      "first_source": "Block 110 — satyaṃ bhagavo jijijñāsa iti ChUp_7,16.1 yadā",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAEAEACFCCCCCEBFACDCBEBG",
+      "length": 24,
+      "occurrences": 4,
+      "first_source": "Block 110 — satyaṃ bhagavo jijijñāsa iti ChUp_7,16.1 yadā",
+      "hybrid": {
+       "verbatim_share": "1/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BBFFCDDCBEBFAGF",
+      "length": 15,
+      "occurrences": 8,
+      "first_source": "Block 99 — nāmopāssveti ChUp_7,1.4 sa yo",
+      "hybrid": {
+       "verbatim_share": "1/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BBFFCDDCBEBFAG",
+      "length": 14,
+      "occurrences": 14,
+      "first_source": "Block 99 — nāmopāssveti ChUp_7,1.4 sa yo",
+      "hybrid": {
+       "verbatim_share": "1/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.12,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 13,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "CACCCCCEBFCDACGA",
+      "length": 16,
+      "occurrences": 6,
+      "first_source": "Block 110 — eva vijijñāsitavyam",
+      "hybrid": {
+       "verbatim_share": "0/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ACCCCCEBFCDACGA",
+      "length": 15,
+      "occurrences": 8,
+      "first_source": "Block 110 — eva vijijñāsitavyam",
+      "hybrid": {
+       "verbatim_share": "0/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 8,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "notes": 102921,
+   "distribution": {
+    "notes": 102921,
+    "counts": {
+     "A": 34289,
+     "B": 12828,
+     "C": 14362,
+     "D": 14653,
+     "E": 6009,
+     "F": 12520,
+     "G": 8260
+    },
+    "pct": {
+     "A": 33.3,
+     "B": 12.5,
+     "C": 14.0,
+     "D": 14.2,
+     "E": 5.8,
+     "F": 12.2,
+     "G": 8.0
+    },
+    "chi2": 2067.64,
+    "chi2_p": 0.0,
+    "tvd": 0.0535,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 33.3,
+    "segments": 153,
+    "segment_agreement_pct": 80.4,
+    "tonal_concentration_pct": 14.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0535
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 13232,
+    "sieve_i_identical_core": 2405,
+    "sieve_ii_formula_coverage": 60,
+    "testable_after_i_ii": 5329,
+    "sieve_iii_control_survivors": 83,
+    "sieve_iv_word_carried": 33,
+    "collision_census": {
+     "expected_pairs_L8": 9347.87,
+     "expected_pairs_L10": 340.72,
+     "distinct_repeats_L8plus": 13232
+    },
+    "survivors": [
+     {
+      "phrase": "AADAAGFAC",
+      "length": 9,
+      "occurrences": 47,
+      "first_source": "Vallī 1 ¶ 1 — tvāmevapratyakṣaṃ brahma vadiṣyāmi",
+      "hybrid": {
+       "verbatim_share": "0/47 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 1784.65,
+        "letter_shuffle_max": 9,
+        "word_shuffle_max": 41
+       },
+       "residue_occurrences": 47,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AADAAGFA",
+      "length": 8,
+      "occurrences": 95,
+      "first_source": "Vallī 1 ¶ 1 — tvāmevapratyakṣaṃ brahma",
+      "hybrid": {
+       "verbatim_share": "52/95 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 9347.87,
+        "letter_shuffle_max": 23,
+        "word_shuffle_max": 81
+       },
+       "residue_occurrences": 43,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ADAAGFACABBAACFAAACDGEBBFDDABAAGD",
+      "length": 33,
+      "occurrences": 2,
+      "first_source": "Vallī 3 ¶ 33 — tadabrahmaṇaḥ parimara ityupāsīta paryeṇaṃ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ADAAGFAC",
+      "length": 8,
+      "occurrences": 95,
+      "first_source": "Vallī 1 ¶ 1 — tvāmevapratyakṣaṃ brahma vadiṣyāmi",
+      "hybrid": {
+       "verbatim_share": "0/95 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 9347.87,
+        "letter_shuffle_max": 23,
+        "word_shuffle_max": 81
+       },
+       "residue_occurrences": 95,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BAADCDAAGACEAGBFDCACCFGFDBAFGADDA",
+      "length": 33,
+      "occurrences": 2,
+      "first_source": "Vallī 1 ¶ 60 — pūrvopacitaduritapratibandhakṣayād eva vidyotpadyate cet",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AEACACBGEABFCDGADAAAFAAFBAACEADABC",
+      "length": 34,
+      "occurrences": 2,
+      "first_source": "Vallī 1 ¶ 36 — agnirvāyurādityaścandramā nakṣatrāṇi",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BFAAGCBBAACAAAAAAFAAGBAAFCDGAGC",
+      "length": 31,
+      "occurrences": 2,
+      "first_source": "Vallī 1 ¶ 10 — vidyā sandhiḥ pravacanaṃ sandhānam ityadhividyam",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DDAFBAAAFAFAGAFBDFBAAFEBAFAGCABFADCD",
+      "length": 36,
+      "occurrences": 2,
+      "first_source": "Vallī 2 ¶ 42 — etamānandamayamātmānamupasaṅkrāmati tadapyeṣa",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DDAFBAAAFAFAGAFBDFBAAFEBAFAGCABFAD",
+      "length": 34,
+      "occurrences": 3,
+      "first_source": "Vallī 2 ¶ 8 — etam ānandamayam ātmānam upasaṅkrāmatīti",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DDAFBAAAFAFAGAFBDFBAAFEBAFAGCA",
+      "length": 30,
+      "occurrences": 4,
+      "first_source": "Vallī 2 ¶ 8 — etam ānandamayam ātmānam upasaṅkrāmatīti",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GCCGGDCEAFAGCCCFGAFAGCBAACAFAGGBDFAF",
+      "length": 36,
+      "occurrences": 2,
+      "first_source": "Vallī 1 ¶ 7 — adhilokamadhijyautiṣamadhividyamadhiprajamadhyātmam",
+      "hybrid": {
+       "verbatim_share": "0/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BGECCGAADAACCEAAFGGAFCDFCBADAAAFCD",
+      "length": 34,
+      "occurrences": 2,
+      "first_source": "Vallī 1 ¶ 36 — pṛthivyantarikṣaṃ dyaurdiśo 'vāntaradiśāḥ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AGAFAAAAFAGAFAAAAFAGAFAAAAFAGAFAAABFFGAFAA",
+      "length": 42,
+      "occurrences": 2,
+      "first_source": "Vallī 3 ¶ 37 — ahamannamahamannamahamannam ahamannādo3 'hamannādo3",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AFBAAAFAFAGAFBDFBAAFEBAFAGCA",
+      "length": 28,
+      "occurrences": 5,
+      "first_source": "Vallī 2 ¶ 8 — etam ānandamayam ātmānam upasaṅkrāmatīti",
+      "hybrid": {
+       "verbatim_share": "3/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AFAGAFBDFBAAFEBAFAGCABFADDDC",
+      "length": 28,
+      "occurrences": 3,
+      "first_source": "Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FAGAFBDFBAAFEBAFAGCABFADCDDA",
+      "length": 28,
+      "occurrences": 4,
+      "first_source": "Vallī 2 ¶ 42 — etamannamayamātmānamupasaṅkrāmati etaṃ",
+      "hybrid": {
+       "verbatim_share": "0/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FAGAFBDFBAAFEBAFAGCABFADCD",
+      "length": 26,
+      "occurrences": 7,
+      "first_source": "Vallī 2 ¶ 25 — ānandamayam ātmānam upasaṅkrāmati (TaittU",
+      "hybrid": {
+       "verbatim_share": "0/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FAGAFBDFBAAFEBAFAGCABFADC",
+      "length": 25,
+      "occurrences": 8,
+      "first_source": "Vallī 2 ¶ 25 — ānandamayam ātmānam upasaṅkrāmati",
+      "hybrid": {
+       "verbatim_share": "0/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 8,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FAGAFBDFBAAFEBAFAGCABFAD",
+      "length": 24,
+      "occurrences": 11,
+      "first_source": "Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti",
+      "hybrid": {
+       "verbatim_share": "6/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FAGAFBDFBAAFEBAFAGCAAFGADDAA",
+      "length": 28,
+      "occurrences": 3,
+      "first_source": "Vallī 3 ¶ 35 — etamannamayamātmānamupasaṅkramya /etaṃ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FAGAFBDFBAAFEBAFAGCAAFGADDA",
+      "length": 27,
+      "occurrences": 4,
+      "first_source": "Vallī 3 ¶ 35 — etamannamayamātmānamupasaṅkramya /etaṃ",
+      "hybrid": {
+       "verbatim_share": "0/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FAGAFBDFBAAFEBAFAGCA",
+      "length": 20,
+      "occurrences": 17,
+      "first_source": "Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti",
+      "hybrid": {
+       "verbatim_share": "0/17 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 17,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DDAFAAAAFAAADBAADCEGCDAACDFABAADCDCEGAD",
+      "length": 39,
+      "occurrences": 4,
+      "first_source": "Vallī 3 ¶ 18 — etadannamanne pratiṣṭhitaṃ veda pratitiṣṭhati",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BFFBFCBDABBACADDEDEFFDDCFFAGABEDEBFFBFAEACDADAFAADAAFGDGEAGBCADCBA",
+      "length": 66,
+      "occurrences": 2,
+      "first_source": "Vallī 2 ¶ 37 — bhīṣāsmādvātaḥ pavate bhīṣodeti sūryaḥ bhīṣāsmādagniścendraśca mṛtyurdhāvati pañcama",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FAGADABGAABEAEEDGADABFBCBFCDGDFADCABD",
+      "length": 37,
+      "occurrences": 2,
+      "first_source": "Vallī 3 ¶ 33 — sa yaścāyaṃ puruṣe yaścāsāvāditye sa ekaḥ tannama",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FAGADABGAABEAEEDGADABFBCBFCDGDFADCAB",
+      "length": 36,
+      "occurrences": 3,
+      "first_source": "Vallī 2 ¶ 42 — sa yaścāyaṃ puruṣe yaścāsāvāditye sa ekaḥ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BGECCGBFEAGAGABFEAGDEGFAAAFAAAB",
+      "length": 31,
+      "occurrences": 2,
+      "first_source": "Vallī 2 ¶ 2 — pṛthivyā oṣadhayaḥ oṣadhībhyonnam annātpuruṣaḥ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FADGAACEBAAFAAAADAADAAGFA",
+      "length": 25,
+      "occurrences": 6,
+      "first_source": "Vallī 2 ¶ 2 — satyaṃ jñānamanantaṃ brahma",
+      "hybrid": {
+       "verbatim_share": "5/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FADGAACEBAAFAAAADAADAAGF",
+      "length": 24,
+      "occurrences": 10,
+      "first_source": "Vallī 2 ¶ 2 — satyaṃ jñānamanantaṃ brahma",
+      "hybrid": {
+       "verbatim_share": "9/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FADGAACEBAAFAAAADA",
+      "length": 18,
+      "occurrences": 12,
+      "first_source": "Vallī 2 ¶ 2 — satyaṃ jñānamanantaṃ",
+      "hybrid": {
+       "verbatim_share": "11/12 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AAABFEFDBACCBGAADDCBDBAGAAADAACAAGAAD",
+      "length": 37,
+      "occurrences": 2,
+      "first_source": "Vallī 2 ¶ 13 — annādbhūtāni jāyante jātānyannena vardhante",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DADFGEFCBDAFDCBAEBABCCDADD",
+      "length": 26,
+      "occurrences": 6,
+      "first_source": "Vallī 1 ¶ 58 — tat sṛṣṭvā tad evānuprāviśat (TaittU",
+      "hybrid": {
+       "verbatim_share": "3/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AADADFGEFCBDAFDCBAEBABCCDADD",
+      "length": 28,
+      "occurrences": 4,
+      "first_source": "Vallī 1 ¶ 58 — ca, tat sṛṣṭvā tad evānuprāviśat (TaittU",
+      "hybrid": {
+       "verbatim_share": "1/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AADADFGEFCBDAFDCBAEBABCCDA",
+      "length": 26,
+      "occurrences": 5,
+      "first_source": "Vallī 1 ¶ 58 — ca, tat sṛṣṭvā tad evānuprāviśat",
+      "hybrid": {
+       "verbatim_share": "1/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DADFGEFCBDAFDCBAEBABCCDA",
+      "length": 24,
+      "occurrences": 7,
+      "first_source": "Vallī 1 ¶ 58 — tat sṛṣṭvā tad evānuprāviśat",
+      "hybrid": {
+       "verbatim_share": "4/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BAAAFAFAGAFBDFBAAFEBAFAGCABFADDDC",
+      "length": 33,
+      "occurrences": 2,
+      "first_source": "Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BAAAFAFAGAFBDFBAAFEBAFAGCABFADCD",
+      "length": 32,
+      "occurrences": 3,
+      "first_source": "Vallī 2 ¶ 25 — ānandamayam ātmānam upasaṅkrāmati (TaittU",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BAAAFAFAGAFBDFBAAFEBAFAGCABFAD",
+      "length": 30,
+      "occurrences": 5,
+      "first_source": "Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti",
+      "hybrid": {
+       "verbatim_share": "3/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BAAAFAFAGAFBDFBAAFEBAFAGCA",
+      "length": 26,
+      "occurrences": 7,
+      "first_source": "Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti",
+      "hybrid": {
+       "verbatim_share": "4/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DAFAAAAFAGAFBDFBAAFEBAFAGCABFADC",
+      "length": 32,
+      "occurrences": 2,
+      "first_source": "Vallī 2 ¶ 42 — etamannamayamātmānamupasaṅkrāmati",
+      "hybrid": {
+       "verbatim_share": "0/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ADDAFBAAAFAFAGAFBDFBAAFEBAFAGCA",
+      "length": 31,
+      "occurrences": 2,
+      "first_source": "Vallī 2 ¶ 8 — brahma etam ānandamayam ātmānam upasaṅkrāmatīti",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AFAGAFBDFBAAFEBAFAGCABFADCDDA",
+      "length": 29,
+      "occurrences": 3,
+      "first_source": "Vallī 2 ¶ 42 — etamannamayamātmānamupasaṅkrāmati etaṃ",
+      "hybrid": {
+       "verbatim_share": "0/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AFAGAFBDFBAAFEBAFAGCABFADCD",
+      "length": 27,
+      "occurrences": 6,
+      "first_source": "Vallī 2 ¶ 25 — ānandamayam ātmānam upasaṅkrāmati (TaittU",
+      "hybrid": {
+       "verbatim_share": "0/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AFAGAFBDFBAAFEBAFAGCABFADC",
+      "length": 26,
+      "occurrences": 7,
+      "first_source": "Vallī 2 ¶ 25 — ānandamayam ātmānam upasaṅkrāmati",
+      "hybrid": {
+       "verbatim_share": "0/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AFAGAFBDFBAAFEBAFAGCABFAD",
+      "length": 25,
+      "occurrences": 10,
+      "first_source": "Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti",
+      "hybrid": {
+       "verbatim_share": "6/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AFAGAFBDFBAAFEBAFAGCAAFGADDA",
+      "length": 28,
+      "occurrences": 3,
+      "first_source": "Vallī 3 ¶ 35 — etamannamayamātmānamupasaṅkramya /etaṃ",
+      "hybrid": {
+       "verbatim_share": "0/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AFAGAFBDFBAAFEBAFAGCA",
+      "length": 21,
+      "occurrences": 15,
+      "first_source": "Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti",
+      "hybrid": {
+       "verbatim_share": "0/15 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 8
+       },
+       "residue_occurrences": 15,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BFAGADABGAABEAEEDGADABFBCBFCDGDFADCA",
+      "length": 36,
+      "occurrences": 2,
+      "first_source": "Vallī 2 ¶ 44 — nirdeśaḥ sa yaś cāyaṃ puruṣe yaś cāsāv āditye sa eka",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GGDCADABCCFBACEFDBACCBGAADD",
+      "length": 27,
+      "occurrences": 5,
+      "first_source": "Vallī 3 ¶ 8 — dhy eva khalv imāni bhūtāni jāyante",
+      "hybrid": {
+       "verbatim_share": "3/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EADCACDCBBFAGFBCCFECDCACDCBBGGCD",
+      "length": 32,
+      "occurrences": 2,
+      "first_source": "Vallī 3 ¶ 29 — gatiriti pādayoḥ vimuktiriti pāyau iti",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Aitareya Upaniṣad",
+   "notes": 4438,
+   "distribution": {
+    "notes": 4438,
+    "counts": {
+     "A": 1372,
+     "B": 598,
+     "C": 569,
+     "D": 611,
+     "E": 405,
+     "F": 556,
+     "G": 327
+    },
+    "pct": {
+     "A": 30.9,
+     "B": 13.5,
+     "C": 12.8,
+     "D": 13.8,
+     "E": 9.1,
+     "F": 12.5,
+     "G": 7.4
+    },
+    "chi2": 100.31,
+    "chi2_p": 2.16421211889456e-19,
+    "tvd": 0.066,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 30.9,
+    "segments": 8,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 22.3,
+    "stability_criteria_met": true,
+    "tvd": 0.066
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 145,
+    "sieve_i_identical_core": 58,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 45,
+    "sieve_iii_control_survivors": 17,
+    "sieve_iv_word_carried": 13,
+    "collision_census": {
+     "expected_pairs_L8": 10.15,
+     "expected_pairs_L10": 0.32,
+     "distinct_repeats_L8plus": 145
+    },
+    "survivors": [
+     {
+      "phrase": "ADEDEBDA",
+      "length": 8,
+      "occurrences": 9,
+      "first_source": "Block 1 — samuddhṛtyāmūrcchayat AitUp_1,1.3 tam",
+      "hybrid": {
+       "verbatim_share": "1/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 10.15,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 8
+       },
+       "residue_occurrences": 8,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ABCCFGCEADDA",
+      "length": 12,
+      "occurrences": 5,
+      "first_source": "Block 4 — vācājighṛkṣat tan",
+      "hybrid": {
+       "verbatim_share": "0/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.01,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BCCFGCEADDAAABDACAFA",
+      "length": 20,
+      "occurrences": 4,
+      "first_source": "Block 4 — cakṣuṣājighṛkṣat tan nāśaknoc",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BCCFGCEADDA",
+      "length": 11,
+      "occurrences": 8,
+      "first_source": "Block 4 — vācājighṛkṣat tan",
+      "hybrid": {
+       "verbatim_share": "0/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.06,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 8,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Īśā Upaniṣad",
+   "notes": 1597,
+   "distribution": {
+    "notes": 1597,
+    "counts": {
+     "A": 495,
+     "B": 174,
+     "C": 216,
+     "D": 221,
+     "E": 115,
+     "F": 241,
+     "G": 135
+    },
+    "pct": {
+     "A": 31.0,
+     "B": 10.9,
+     "C": 13.5,
+     "D": 13.8,
+     "E": 7.2,
+     "F": 15.1,
+     "G": 8.5
+    },
+    "chi2": 10.62,
+    "chi2_p": 0.100963637703171,
+    "tvd": 0.0267,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 31.0,
+    "segments": 2,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0267
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 20,
+    "sieve_i_identical_core": 5,
+    "sieve_ii_formula_coverage": 3,
+    "testable_after_i_ii": 3,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.42,
+     "expected_pairs_L10": 0.05,
+     "distinct_repeats_L8plus": 20
+    },
+    "survivors": [
+     {
+      "phrase": "GBAAADBBCFEBAAGAFDCBGE",
+      "length": 22,
+      "occurrences": 2,
+      "first_source": "Block 1 — uvidyāyāṃ ratāḥ IsUp_9 anyad evāhur",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GBFGDAFADAEDDCFEB",
+      "length": 17,
+      "occurrences": 2,
+      "first_source": "Block 2 — vidyayāmṛtam aśnute IsUp_11",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Śvetāśvatara Upaniṣad",
+   "notes": 11932,
+   "distribution": {
+    "notes": 11932,
+    "counts": {
+     "A": 3628,
+     "B": 1424,
+     "C": 1724,
+     "D": 1809,
+     "E": 924,
+     "F": 1535,
+     "G": 888
+    },
+    "pct": {
+     "A": 30.4,
+     "B": 11.9,
+     "C": 14.4,
+     "D": 15.2,
+     "E": 7.7,
+     "F": 12.9,
+     "G": 7.4
+    },
+    "chi2": 233.39,
+    "chi2_p": 1.4443706053390528e-47,
+    "tvd": 0.0527,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 30.4,
+    "segments": 12,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 1.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0527
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 477,
+    "sieve_i_identical_core": 90,
+    "sieve_ii_formula_coverage": 6,
+    "testable_after_i_ii": 153,
+    "sieve_iii_control_survivors": 9,
+    "sieve_iv_word_carried": 7,
+    "collision_census": {
+     "expected_pairs_L8": 73.73,
+     "expected_pairs_L10": 2.35,
+     "distinct_repeats_L8plus": 477
+    },
+    "survivors": [
+     {
+      "phrase": "ABFCDDEB",
+      "length": 8,
+      "occurrences": 25,
+      "first_source": "Block 1 — ekaḥ SvetUp_1.3",
+      "hybrid": {
+       "verbatim_share": "1/25 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 73.73,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 20
+       },
+       "residue_occurrences": 24,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FCDDEBGFGFACAGFACFAGCDCEGADGDCF",
+      "length": 31,
+      "occurrences": 2,
+      "first_source": "Block 7 — SvetUp_4.10 yo yoniṃ-yonim adhitiṣṭhaty eko",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Praśna Upaniṣad",
+   "notes": 8717,
+   "distribution": {
+    "notes": 8717,
+    "counts": {
+     "A": 3060,
+     "B": 1206,
+     "C": 1045,
+     "D": 1159,
+     "E": 655,
+     "F": 972,
+     "G": 620
+    },
+    "pct": {
+     "A": 35.1,
+     "B": 13.8,
+     "C": 12.0,
+     "D": 13.3,
+     "E": 7.5,
+     "F": 11.2,
+     "G": 7.1
+    },
+    "chi2": 260.18,
+    "chi2_p": 2.7385517065526166e-53,
+    "tvd": 0.0757,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 35.1,
+    "segments": 13,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 34.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0757
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 370,
+    "sieve_i_identical_core": 112,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 98,
+    "sieve_iii_control_survivors": 16,
+    "sieve_iv_word_carried": 13,
+    "collision_census": {
+     "expected_pairs_L8": 88.0,
+     "expected_pairs_L10": 3.43,
+     "distinct_repeats_L8plus": 370
+    },
+    "survivors": [
+     {
+      "phrase": "DAFDEADBFCABBAEB",
+      "length": 16,
+      "occurrences": 4,
+      "first_source": "Block 2 — tad eṣa ślokaḥ PrUp_1.10",
+      "hybrid": {
+       "verbatim_share": "1/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DAFDBCAFACAEFAEGACCGBAAGBF",
+      "length": 26,
+      "occurrences": 2,
+      "first_source": "Block 3 — etad bāṇam avaṣṭabhya vidhārayāmaḥ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ABBABAAABAEAEACAA",
+      "length": 17,
+      "occurrences": 3,
+      "first_source": "Block 5 — cāśvalāyanaḥ papraccha bhagavan",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Māṇḍūkya Upaniṣad",
+   "notes": 1323,
+   "distribution": {
+    "notes": 1323,
+    "counts": {
+     "A": 462,
+     "B": 191,
+     "C": 155,
+     "D": 155,
+     "E": 107,
+     "F": 183,
+     "G": 70
+    },
+    "pct": {
+     "A": 34.9,
+     "B": 14.4,
+     "C": 11.7,
+     "D": 11.7,
+     "E": 8.1,
+     "F": 13.8,
+     "G": 5.3
+    },
+    "chi2": 41.86,
+    "chi2_p": 1.9624494660955359e-07,
+    "tvd": 0.0688,
+    "test3": "SANSKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 34.9,
+    "segments": 2,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 41.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0688
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 39,
+    "sieve_i_identical_core": 9,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 14,
+    "sieve_iii_control_survivors": 6,
+    "sieve_iv_word_carried": 5,
+    "collision_census": {
+     "expected_pairs_L8": 2.1,
+     "expected_pairs_L10": 0.08,
+     "distinct_repeats_L8plus": 39
+    },
+    "survivors": [
+     {
+      "phrase": "ABBBFABFAAFEB",
+      "length": 13,
+      "occurrences": 3,
+      "first_source": "Block 1 — prathamaḥ pādaḥ MandUp_3",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [],
+ "notfreq_units": [],
+ "musical_units": [
+  "Ṛgveda Maṇḍala 1",
+  "Ṛgveda Maṇḍala 2",
+  "Ṛgveda Maṇḍala 3",
+  "Ṛgveda Maṇḍala 4",
+  "Ṛgveda Maṇḍala 5",
+  "Ṛgveda Maṇḍala 8",
+  "Ṛgveda Maṇḍala 9",
+  "Ṛgveda Maṇḍala 10",
+  "Bṛhadāraṇyaka Upaniṣad",
+  "Chāndogya Upaniṣad",
+  "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+  "Aitareya Upaniṣad",
+  "Īśā Upaniṣad",
+  "Śvetāśvatara Upaniṣad",
+  "Praśna Upaniṣad",
+  "Māṇḍūkya Upaniṣad"
+ ],
+ "survivors": [
+  {
+   "unit": "Ṛgveda Maṇḍala 1",
+   "phrase": "ECAADCCABE",
+   "length": 10,
+   "occurrences": 24,
+   "first_source": "Sūkta 1.035 — bhuvane virāṣāṭ",
+   "hybrid": {
+    "verbatim_share": "23/24 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 750.8,
+     "letter_shuffle_max": 10,
+     "word_shuffle_max": 21
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 1",
+   "phrase": "ECAADCCAB",
+   "length": 9,
+   "occurrences": 26,
+   "first_source": "Sūkta 1.035 — bhuvane virāṣāṭ",
+   "hybrid": {
+    "verbatim_share": "25/26 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 4040.52,
+     "letter_shuffle_max": 22,
+     "word_shuffle_max": 22
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 2",
+   "phrase": "DAAGFACAFBADD",
+   "length": 13,
+   "occurrences": 9,
+   "first_source": "Sūkta 2.001 — brahmaṇas pate",
+   "hybrid": {
+    "verbatim_share": "6/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.28,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 2",
+   "phrase": "BDAAGFACAFBAD",
+   "length": 13,
+   "occurrences": 8,
+   "first_source": "Sūkta 2.023 — suvṛdhā brahmaṇas pate",
+   "hybrid": {
+    "verbatim_share": "7/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.28,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 3",
+   "phrase": "AGACAFBABGA",
+   "length": 11,
+   "occurrences": 8,
+   "first_source": "Sūkta 3.001 — śaśvattamaṁ havamānāya",
+   "hybrid": {
+    "verbatim_share": "7/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 13.84,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 3",
+   "phrase": "FAACBCAFBD",
+   "length": 10,
+   "occurrences": 13,
+   "first_source": "Sūkta 3.002 — atyo na vājasātaye",
+   "hybrid": {
+    "verbatim_share": "0/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 74.53,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 13,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 3",
+   "phrase": "AFCAFAAFAF",
+   "length": 10,
+   "occurrences": 14,
+   "first_source": "Sūkta 3.030 — ahastam indra sam",
+   "hybrid": {
+    "verbatim_share": "12/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 74.53,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 3",
+   "phrase": "CDAAGAABAB",
+   "length": 10,
+   "occurrences": 13,
+   "first_source": "Sūkta 3.018 — susanitar dhanānāṁ",
+   "hybrid": {
+    "verbatim_share": "0/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 74.53,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 13,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 3",
+   "phrase": "FAFEAADCAF",
+   "length": 10,
+   "occurrences": 23,
+   "first_source": "Sūkta 3.031 — sam airat indro",
+   "hybrid": {
+    "verbatim_share": "22/23 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 74.53,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 3",
+   "phrase": "BAAFACABFAAEADACDABC",
+   "length": 20,
+   "occurrences": 2,
+   "first_source": "Sūkta 3.033 — prasavaḥ sargataktaḥ kiṁyur",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 4",
+   "phrase": "DCAACCAACAAAAFAFAAAADEA",
+   "length": 23,
+   "occurrences": 2,
+   "first_source": "Sūkta 4.035 — ekaṁ vicakra camasaṁ caturdhā",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 5",
+   "phrase": "AFGAGCFCAGADAFDAAA",
+   "length": 18,
+   "occurrences": 2,
+   "first_source": "Sūkta 5.017 — asya hi svayaśastara",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 8",
+   "phrase": "DAFADCCA",
+   "length": 8,
+   "occurrences": 39,
+   "first_source": "Sūkta 8.005 — gomantam aśvinā",
+   "hybrid": {
+    "verbatim_share": "0/39 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 9856.09,
+     "letter_shuffle_max": 20,
+     "word_shuffle_max": 38
+    },
+    "residue_occurrences": 39,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 9",
+   "phrase": "BACAFCAFAGEFADDAFA",
+   "length": 18,
+   "occurrences": 3,
+   "first_source": "Sūkta 9.064 — pavasva madhumattamaḥ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 9",
+   "phrase": "AFABGDAFFBA",
+   "length": 11,
+   "occurrences": 21,
+   "first_source": "Sūkta 9.096 — indrāyendo pavamāno",
+   "hybrid": {
+    "verbatim_share": "0/21 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 38.26,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 21,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Ṛgveda Maṇḍala 10",
+   "phrase": "FDCDEGFGACGACBGAAA",
+   "length": 18,
+   "occurrences": 3,
+   "first_source": "Sūkta 10.118 — devebhyo havyavāhana",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "ADCAACDFADAGEB",
+   "length": 14,
+   "occurrences": 29,
+   "first_source": "Block 2 — arkyasyārkatvaṃ veda BrhUp_1,2.1",
+   "hybrid": {
+    "verbatim_share": "1/29 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.17,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 18
+    },
+    "residue_occurrences": 28,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "DCAACDFADAGEB",
+   "length": 13,
+   "occurrences": 30,
+   "first_source": "Block 2 — arkyasyārkatvaṃ veda BrhUp_1,2.1",
+   "hybrid": {
+    "verbatim_share": "1/30 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.96,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 26
+    },
+    "residue_occurrences": 29,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "CAGADCGADCAACDFADAGEB",
+   "length": 21,
+   "occurrences": 6,
+   "first_source": "Block 8 — ativahati ya evaṃ veda BrhUp_1,3.16",
+   "hybrid": {
+    "verbatim_share": "1/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "FBFEDAFFCAFAACAFCEGBBA",
+   "length": 22,
+   "occurrences": 3,
+   "first_source": "Block 29 — mā maitasminsaṃvadiṣṭhāḥ atiṣṭhāḥ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Bṛhadāraṇyaka Upaniṣad",
+   "phrase": "AGFCBAAGBCEACABCGA",
+   "length": 18,
+   "occurrences": 9,
+   "first_source": "Block 38 — sa hovāca yājñavalkyaḥ",
+   "hybrid": {
+    "verbatim_share": "8/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "DCAACCFCB",
+   "length": 9,
+   "occurrences": 36,
+   "first_source": "Block 1 — evaṃ vidvān",
+   "hybrid": {
+    "verbatim_share": "34/36 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 638.66,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 25
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "DCAACCFC",
+   "length": 8,
+   "occurrences": 37,
+   "first_source": "Block 1 — evaṃ vidvān",
+   "hybrid": {
+    "verbatim_share": "34/37 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3566.69,
+     "letter_shuffle_max": 11,
+     "word_shuffle_max": 35
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "AEAEACFCCCCCEBFACDCBEBGA",
+   "length": 24,
+   "occurrences": 7,
+   "first_source": "Block 110 — satyaṃ bhagavo jijijñāsa iti ChUp_7,16.1 yadā",
+   "hybrid": {
+    "verbatim_share": "1/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "AEAEACFCCCCCEBFACDCBEBG",
+   "length": 23,
+   "occurrences": 8,
+   "first_source": "Block 110 — satyaṃ bhagavo jijijñāsa iti ChUp_7,16.1 yadā",
+   "hybrid": {
+    "verbatim_share": "1/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "BEBAEAGAF",
+   "length": 9,
+   "occurrences": 31,
+   "first_source": "Block 3 — ChUp_1,2.5 atha ha mana",
+   "hybrid": {
+    "verbatim_share": "1/31 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 638.66,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 25
+    },
+    "residue_occurrences": 30,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "BEBAEAGA",
+   "length": 8,
+   "occurrences": 62,
+   "first_source": "Block 2 — ChUp_1,2.2 atha ha",
+   "hybrid": {
+    "verbatim_share": "1/62 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3566.69,
+     "letter_shuffle_max": 11,
+     "word_shuffle_max": 35
+    },
+    "residue_occurrences": 61,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "AAAAFADGAAABAGDAAAAFBGEABFBGEAAGGFAGACE",
+   "length": 39,
+   "occurrences": 3,
+   "first_source": "Block 100 — cādharmaṃ ca satyaṃ cānṛtaṃ ca sādhu cāsādhu ca hṛdayajñaṃ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "DCBEBAEA",
+   "length": 8,
+   "occurrences": 42,
+   "first_source": "Block 6 — iti ChUp_1,3.7 atha",
+   "hybrid": {
+    "verbatim_share": "1/42 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3566.69,
+     "letter_shuffle_max": 11,
+     "word_shuffle_max": 35
+    },
+    "residue_occurrences": 41,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "DDGEBBFDDA",
+   "length": 10,
+   "occurrences": 23,
+   "first_source": "Block 7 — upasaraṇānīty upāsīta",
+   "hybrid": {
+    "verbatim_share": "17/23 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 114.36,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 21
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "DDGEBBFDD",
+   "length": 9,
+   "occurrences": 35,
+   "first_source": "Block 7 — upasaraṇānīty upāsīta",
+   "hybrid": {
+    "verbatim_share": "29/35 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 638.66,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 25
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "DGEBBFDDA",
+   "length": 9,
+   "occurrences": 26,
+   "first_source": "Block 7 — upasaraṇānīty upāsīta",
+   "hybrid": {
+    "verbatim_share": "18/26 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 638.66,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 25
+    },
+    "residue_occurrences": 8,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "DGEBBFDD",
+   "length": 8,
+   "occurrences": 44,
+   "first_source": "Block 7 — upasaraṇānīty upāsīta",
+   "hybrid": {
+    "verbatim_share": "36/44 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3566.69,
+     "letter_shuffle_max": 11,
+     "word_shuffle_max": 35
+    },
+    "residue_occurrences": 8,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "DAFAFGDAFAEAGAF",
+   "length": 15,
+   "occurrences": 8,
+   "first_source": "Block 7 — etad amṛtam abhayam",
+   "hybrid": {
+    "verbatim_share": "7/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "ABEBFAGADDAFDCAACCFCBA",
+   "length": 22,
+   "occurrences": 5,
+   "first_source": "Block 7 — abhavan ChUp_1,4.4 sa ya etad evaṃ vidvān",
+   "hybrid": {
+    "verbatim_share": "1/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "AGADDAFDCA",
+   "length": 10,
+   "occurrences": 24,
+   "first_source": "Block 7 — sa ya etad evaṃ",
+   "hybrid": {
+    "verbatim_share": "12/24 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 114.36,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 21
+    },
+    "residue_occurrences": 12,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "FBGGAAFCAAAFACAAA",
+   "length": 17,
+   "occurrences": 6,
+   "first_source": "Block 36 — mādhyaṃdinaṃ savanam",
+   "hybrid": {
+    "verbatim_share": "5/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "DDCBEBFAG",
+   "length": 9,
+   "occurrences": 28,
+   "first_source": "Block 13 — śroṣyāmīti ChUp_1,8.2 sa ha",
+   "hybrid": {
+    "verbatim_share": "1/28 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 638.66,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 25
+    },
+    "residue_occurrences": 27,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "DCBEBFAGADDAFDCA",
+   "length": 16,
+   "occurrences": 8,
+   "first_source": "Block 41 — udyanti ChUp_3,6.2 sa ya etad evam",
+   "hybrid": {
+    "verbatim_share": "1/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "DCBEBFAGA",
+   "length": 9,
+   "occurrences": 30,
+   "first_source": "Block 13 — śroṣyāmīti ChUp_1,8.2 sa ha",
+   "hybrid": {
+    "verbatim_share": "1/30 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 638.66,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 25
+    },
+    "residue_occurrences": 29,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "DCBEBFAG",
+   "length": 8,
+   "occurrences": 47,
+   "first_source": "Block 13 — śroṣyāmīti ChUp_1,8.2 sa ha",
+   "hybrid": {
+    "verbatim_share": "1/47 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3566.69,
+     "letter_shuffle_max": 11,
+     "word_shuffle_max": 35
+    },
+    "residue_occurrences": 46,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "FGDDCGFCBAABEB",
+   "length": 14,
+   "occurrences": 12,
+   "first_source": "Block 15 — viddhīti hovāca ChUp_1,8.8",
+   "hybrid": {
+    "verbatim_share": "1/12 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.12,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 11,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "FDDGEBBFDD",
+   "length": 10,
+   "occurrences": 30,
+   "first_source": "Block 20 — sāmety upāste",
+   "hybrid": {
+    "verbatim_share": "29/30 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 114.36,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 21
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "ADAAGFACAAAAFGAAABFFEACADC",
+   "length": 26,
+   "occurrences": 2,
+   "first_source": "Block 27 — veda brahmavarcasy: annādo bhavati",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "DAAGFACAAAA",
+   "length": 11,
+   "occurrences": 20,
+   "first_source": "Block 27 — brahmavarcasy:",
+   "hybrid": {
+    "verbatim_share": "0/20 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 20.48,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 19
+    },
+    "residue_occurrences": 20,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "DAAGFACA",
+   "length": 8,
+   "occurrences": 36,
+   "first_source": "Block 27 — brahmavarcasy:",
+   "hybrid": {
+    "verbatim_share": "0/36 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3566.69,
+     "letter_shuffle_max": 11,
+     "word_shuffle_max": 35
+    },
+    "residue_occurrences": 36,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "CBBAFBAGBCDFABADAGEABCBDBACA",
+   "length": 28,
+   "occurrences": 4,
+   "first_source": "Block 100 — śvāpadāny ākīṭapataṅgapipīlakaṃ",
+   "hybrid": {
+    "verbatim_share": "0/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "GAFACAAAFGFBBCAAACBCCAFAADAB",
+   "length": 28,
+   "occurrences": 2,
+   "first_source": "Block 37 — mādhyandinasya savanasyopākaraṇāj jaghanenāgnīdhrīyasyodaṅmukha",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "BFCAFCBAAFABBCBACFBADGDFADCBCAGAA",
+   "length": 33,
+   "occurrences": 3,
+   "first_source": "Block 36 — lo kadvāram apāvā rṇū paśyema tvā vayaṃ",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "DAEDAAGGDCAFDEAEACAFFGDDEGA",
+   "length": 27,
+   "occurrences": 2,
+   "first_source": "Block 61 — śrutaṃ hy eva me bhagavaddṛśebhya",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "AAEAEACFCCCCCEBFACDCBEBGAFBCE",
+   "length": 29,
+   "occurrences": 2,
+   "first_source": "Block 110 — satyaṃ bhagavo jijijñāsa iti ChUp_7,16.1 yadā vai",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "AAEAEACFCCCCCEBFACDCBEBGA",
+   "length": 25,
+   "occurrences": 3,
+   "first_source": "Block 110 — satyaṃ bhagavo jijijñāsa iti ChUp_7,16.1 yadā",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "AAEAEACFCCCCCEBFACDCBEBG",
+   "length": 24,
+   "occurrences": 4,
+   "first_source": "Block 110 — satyaṃ bhagavo jijijñāsa iti ChUp_7,16.1 yadā",
+   "hybrid": {
+    "verbatim_share": "1/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "BBFFCDDCBEBFAGF",
+   "length": 15,
+   "occurrences": 8,
+   "first_source": "Block 99 — nāmopāssveti ChUp_7,1.4 sa yo",
+   "hybrid": {
+    "verbatim_share": "1/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "BBFFCDDCBEBFAG",
+   "length": 14,
+   "occurrences": 14,
+   "first_source": "Block 99 — nāmopāssveti ChUp_7,1.4 sa yo",
+   "hybrid": {
+    "verbatim_share": "1/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.12,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 13,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "CACCCCCEBFCDACGA",
+   "length": 16,
+   "occurrences": 6,
+   "first_source": "Block 110 — eva vijijñāsitavyam",
+   "hybrid": {
+    "verbatim_share": "0/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Chāndogya Upaniṣad",
+   "phrase": "ACCCCCEBFCDACGA",
+   "length": 15,
+   "occurrences": 8,
+   "first_source": "Block 110 — eva vijijñāsitavyam",
+   "hybrid": {
+    "verbatim_share": "0/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 8,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "AADAAGFAC",
+   "length": 9,
+   "occurrences": 47,
+   "first_source": "Vallī 1 ¶ 1 — tvāmevapratyakṣaṃ brahma vadiṣyāmi",
+   "hybrid": {
+    "verbatim_share": "0/47 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 1784.65,
+     "letter_shuffle_max": 9,
+     "word_shuffle_max": 41
+    },
+    "residue_occurrences": 47,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "AADAAGFA",
+   "length": 8,
+   "occurrences": 95,
+   "first_source": "Vallī 1 ¶ 1 — tvāmevapratyakṣaṃ brahma",
+   "hybrid": {
+    "verbatim_share": "52/95 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 9347.87,
+     "letter_shuffle_max": 23,
+     "word_shuffle_max": 81
+    },
+    "residue_occurrences": 43,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "ADAAGFACABBAACFAAACDGEBBFDDABAAGD",
+   "length": 33,
+   "occurrences": 2,
+   "first_source": "Vallī 3 ¶ 33 — tadabrahmaṇaḥ parimara ityupāsīta paryeṇaṃ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "ADAAGFAC",
+   "length": 8,
+   "occurrences": 95,
+   "first_source": "Vallī 1 ¶ 1 — tvāmevapratyakṣaṃ brahma vadiṣyāmi",
+   "hybrid": {
+    "verbatim_share": "0/95 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 9347.87,
+     "letter_shuffle_max": 23,
+     "word_shuffle_max": 81
+    },
+    "residue_occurrences": 95,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "BAADCDAAGACEAGBFDCACCFGFDBAFGADDA",
+   "length": 33,
+   "occurrences": 2,
+   "first_source": "Vallī 1 ¶ 60 — pūrvopacitaduritapratibandhakṣayād eva vidyotpadyate cet",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "AEACACBGEABFCDGADAAAFAAFBAACEADABC",
+   "length": 34,
+   "occurrences": 2,
+   "first_source": "Vallī 1 ¶ 36 — agnirvāyurādityaścandramā nakṣatrāṇi",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "BFAAGCBBAACAAAAAAFAAGBAAFCDGAGC",
+   "length": 31,
+   "occurrences": 2,
+   "first_source": "Vallī 1 ¶ 10 — vidyā sandhiḥ pravacanaṃ sandhānam ityadhividyam",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "DDAFBAAAFAFAGAFBDFBAAFEBAFAGCABFADCD",
+   "length": 36,
+   "occurrences": 2,
+   "first_source": "Vallī 2 ¶ 42 — etamānandamayamātmānamupasaṅkrāmati tadapyeṣa",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "DDAFBAAAFAFAGAFBDFBAAFEBAFAGCABFAD",
+   "length": 34,
+   "occurrences": 3,
+   "first_source": "Vallī 2 ¶ 8 — etam ānandamayam ātmānam upasaṅkrāmatīti",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "DDAFBAAAFAFAGAFBDFBAAFEBAFAGCA",
+   "length": 30,
+   "occurrences": 4,
+   "first_source": "Vallī 2 ¶ 8 — etam ānandamayam ātmānam upasaṅkrāmatīti",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "GCCGGDCEAFAGCCCFGAFAGCBAACAFAGGBDFAF",
+   "length": 36,
+   "occurrences": 2,
+   "first_source": "Vallī 1 ¶ 7 — adhilokamadhijyautiṣamadhividyamadhiprajamadhyātmam",
+   "hybrid": {
+    "verbatim_share": "0/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "BGECCGAADAACCEAAFGGAFCDFCBADAAAFCD",
+   "length": 34,
+   "occurrences": 2,
+   "first_source": "Vallī 1 ¶ 36 — pṛthivyantarikṣaṃ dyaurdiśo 'vāntaradiśāḥ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "AGAFAAAAFAGAFAAAAFAGAFAAAAFAGAFAAABFFGAFAA",
+   "length": 42,
+   "occurrences": 2,
+   "first_source": "Vallī 3 ¶ 37 — ahamannamahamannamahamannam ahamannādo3 'hamannādo3",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "AFBAAAFAFAGAFBDFBAAFEBAFAGCA",
+   "length": 28,
+   "occurrences": 5,
+   "first_source": "Vallī 2 ¶ 8 — etam ānandamayam ātmānam upasaṅkrāmatīti",
+   "hybrid": {
+    "verbatim_share": "3/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "AFAGAFBDFBAAFEBAFAGCABFADDDC",
+   "length": 28,
+   "occurrences": 3,
+   "first_source": "Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "FAGAFBDFBAAFEBAFAGCABFADCDDA",
+   "length": 28,
+   "occurrences": 4,
+   "first_source": "Vallī 2 ¶ 42 — etamannamayamātmānamupasaṅkrāmati etaṃ",
+   "hybrid": {
+    "verbatim_share": "0/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "FAGAFBDFBAAFEBAFAGCABFADCD",
+   "length": 26,
+   "occurrences": 7,
+   "first_source": "Vallī 2 ¶ 25 — ānandamayam ātmānam upasaṅkrāmati (TaittU",
+   "hybrid": {
+    "verbatim_share": "0/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "FAGAFBDFBAAFEBAFAGCABFADC",
+   "length": 25,
+   "occurrences": 8,
+   "first_source": "Vallī 2 ¶ 25 — ānandamayam ātmānam upasaṅkrāmati",
+   "hybrid": {
+    "verbatim_share": "0/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 8,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "FAGAFBDFBAAFEBAFAGCABFAD",
+   "length": 24,
+   "occurrences": 11,
+   "first_source": "Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti",
+   "hybrid": {
+    "verbatim_share": "6/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "FAGAFBDFBAAFEBAFAGCAAFGADDAA",
+   "length": 28,
+   "occurrences": 3,
+   "first_source": "Vallī 3 ¶ 35 — etamannamayamātmānamupasaṅkramya /etaṃ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "FAGAFBDFBAAFEBAFAGCAAFGADDA",
+   "length": 27,
+   "occurrences": 4,
+   "first_source": "Vallī 3 ¶ 35 — etamannamayamātmānamupasaṅkramya /etaṃ",
+   "hybrid": {
+    "verbatim_share": "0/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "FAGAFBDFBAAFEBAFAGCA",
+   "length": 20,
+   "occurrences": 17,
+   "first_source": "Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti",
+   "hybrid": {
+    "verbatim_share": "0/17 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 17,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "DDAFAAAAFAAADBAADCEGCDAACDFABAADCDCEGAD",
+   "length": 39,
+   "occurrences": 4,
+   "first_source": "Vallī 3 ¶ 18 — etadannamanne pratiṣṭhitaṃ veda pratitiṣṭhati",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "BFFBFCBDABBACADDEDEFFDDCFFAGABEDEBFFBFAEACDADAFAADAAFGDGEAGBCADCBA",
+   "length": 66,
+   "occurrences": 2,
+   "first_source": "Vallī 2 ¶ 37 — bhīṣāsmādvātaḥ pavate bhīṣodeti sūryaḥ bhīṣāsmādagniścendraśca mṛtyurdhāvati pañcama",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "FAGADABGAABEAEEDGADABFBCBFCDGDFADCABD",
+   "length": 37,
+   "occurrences": 2,
+   "first_source": "Vallī 3 ¶ 33 — sa yaścāyaṃ puruṣe yaścāsāvāditye sa ekaḥ tannama",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "FAGADABGAABEAEEDGADABFBCBFCDGDFADCAB",
+   "length": 36,
+   "occurrences": 3,
+   "first_source": "Vallī 2 ¶ 42 — sa yaścāyaṃ puruṣe yaścāsāvāditye sa ekaḥ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "BGECCGBFEAGAGABFEAGDEGFAAAFAAAB",
+   "length": 31,
+   "occurrences": 2,
+   "first_source": "Vallī 2 ¶ 2 — pṛthivyā oṣadhayaḥ oṣadhībhyonnam annātpuruṣaḥ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "FADGAACEBAAFAAAADAADAAGFA",
+   "length": 25,
+   "occurrences": 6,
+   "first_source": "Vallī 2 ¶ 2 — satyaṃ jñānamanantaṃ brahma",
+   "hybrid": {
+    "verbatim_share": "5/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "FADGAACEBAAFAAAADAADAAGF",
+   "length": 24,
+   "occurrences": 10,
+   "first_source": "Vallī 2 ¶ 2 — satyaṃ jñānamanantaṃ brahma",
+   "hybrid": {
+    "verbatim_share": "9/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "FADGAACEBAAFAAAADA",
+   "length": 18,
+   "occurrences": 12,
+   "first_source": "Vallī 2 ¶ 2 — satyaṃ jñānamanantaṃ",
+   "hybrid": {
+    "verbatim_share": "11/12 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "AAABFEFDBACCBGAADDCBDBAGAAADAACAAGAAD",
+   "length": 37,
+   "occurrences": 2,
+   "first_source": "Vallī 2 ¶ 13 — annādbhūtāni jāyante jātānyannena vardhante",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "DADFGEFCBDAFDCBAEBABCCDADD",
+   "length": 26,
+   "occurrences": 6,
+   "first_source": "Vallī 1 ¶ 58 — tat sṛṣṭvā tad evānuprāviśat (TaittU",
+   "hybrid": {
+    "verbatim_share": "3/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "AADADFGEFCBDAFDCBAEBABCCDADD",
+   "length": 28,
+   "occurrences": 4,
+   "first_source": "Vallī 1 ¶ 58 — ca, tat sṛṣṭvā tad evānuprāviśat (TaittU",
+   "hybrid": {
+    "verbatim_share": "1/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "AADADFGEFCBDAFDCBAEBABCCDA",
+   "length": 26,
+   "occurrences": 5,
+   "first_source": "Vallī 1 ¶ 58 — ca, tat sṛṣṭvā tad evānuprāviśat",
+   "hybrid": {
+    "verbatim_share": "1/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "DADFGEFCBDAFDCBAEBABCCDA",
+   "length": 24,
+   "occurrences": 7,
+   "first_source": "Vallī 1 ¶ 58 — tat sṛṣṭvā tad evānuprāviśat",
+   "hybrid": {
+    "verbatim_share": "4/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "BAAAFAFAGAFBDFBAAFEBAFAGCABFADDDC",
+   "length": 33,
+   "occurrences": 2,
+   "first_source": "Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "BAAAFAFAGAFBDFBAAFEBAFAGCABFADCD",
+   "length": 32,
+   "occurrences": 3,
+   "first_source": "Vallī 2 ¶ 25 — ānandamayam ātmānam upasaṅkrāmati (TaittU",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "BAAAFAFAGAFBDFBAAFEBAFAGCABFAD",
+   "length": 30,
+   "occurrences": 5,
+   "first_source": "Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti",
+   "hybrid": {
+    "verbatim_share": "3/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "BAAAFAFAGAFBDFBAAFEBAFAGCA",
+   "length": 26,
+   "occurrences": 7,
+   "first_source": "Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti",
+   "hybrid": {
+    "verbatim_share": "4/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "DAFAAAAFAGAFBDFBAAFEBAFAGCABFADC",
+   "length": 32,
+   "occurrences": 2,
+   "first_source": "Vallī 2 ¶ 42 — etamannamayamātmānamupasaṅkrāmati",
+   "hybrid": {
+    "verbatim_share": "0/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "ADDAFBAAAFAFAGAFBDFBAAFEBAFAGCA",
+   "length": 31,
+   "occurrences": 2,
+   "first_source": "Vallī 2 ¶ 8 — brahma etam ānandamayam ātmānam upasaṅkrāmatīti",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "AFAGAFBDFBAAFEBAFAGCABFADCDDA",
+   "length": 29,
+   "occurrences": 3,
+   "first_source": "Vallī 2 ¶ 42 — etamannamayamātmānamupasaṅkrāmati etaṃ",
+   "hybrid": {
+    "verbatim_share": "0/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "AFAGAFBDFBAAFEBAFAGCABFADCD",
+   "length": 27,
+   "occurrences": 6,
+   "first_source": "Vallī 2 ¶ 25 — ānandamayam ātmānam upasaṅkrāmati (TaittU",
+   "hybrid": {
+    "verbatim_share": "0/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "AFAGAFBDFBAAFEBAFAGCABFADC",
+   "length": 26,
+   "occurrences": 7,
+   "first_source": "Vallī 2 ¶ 25 — ānandamayam ātmānam upasaṅkrāmati",
+   "hybrid": {
+    "verbatim_share": "0/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "AFAGAFBDFBAAFEBAFAGCABFAD",
+   "length": 25,
+   "occurrences": 10,
+   "first_source": "Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti",
+   "hybrid": {
+    "verbatim_share": "6/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "AFAGAFBDFBAAFEBAFAGCAAFGADDA",
+   "length": 28,
+   "occurrences": 3,
+   "first_source": "Vallī 3 ¶ 35 — etamannamayamātmānamupasaṅkramya /etaṃ",
+   "hybrid": {
+    "verbatim_share": "0/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "AFAGAFBDFBAAFEBAFAGCA",
+   "length": 21,
+   "occurrences": 15,
+   "first_source": "Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti",
+   "hybrid": {
+    "verbatim_share": "0/15 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 8
+    },
+    "residue_occurrences": 15,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "BFAGADABGAABEAEEDGADABFBCBFCDGDFADCA",
+   "length": 36,
+   "occurrences": 2,
+   "first_source": "Vallī 2 ¶ 44 — nirdeśaḥ sa yaś cāyaṃ puruṣe yaś cāsāv āditye sa eka",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "GGDCADABCCFBACEFDBACCBGAADD",
+   "length": 27,
+   "occurrences": 5,
+   "first_source": "Vallī 3 ¶ 8 — dhy eva khalv imāni bhūtāni jāyante",
+   "hybrid": {
+    "verbatim_share": "3/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Taittirīya Upaniṣad (mūla, bhāṣya excluded)",
+   "phrase": "EADCACDCBBFAGFBCCFECDCACDCBBGGCD",
+   "length": 32,
+   "occurrences": 2,
+   "first_source": "Vallī 3 ¶ 29 — gatiriti pādayoḥ vimuktiriti pāyau iti",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Aitareya Upaniṣad",
+   "phrase": "ADEDEBDA",
+   "length": 8,
+   "occurrences": 9,
+   "first_source": "Block 1 — samuddhṛtyāmūrcchayat AitUp_1,1.3 tam",
+   "hybrid": {
+    "verbatim_share": "1/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 10.15,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 8
+    },
+    "residue_occurrences": 8,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Aitareya Upaniṣad",
+   "phrase": "ABCCFGCEADDA",
+   "length": 12,
+   "occurrences": 5,
+   "first_source": "Block 4 — vācājighṛkṣat tan",
+   "hybrid": {
+    "verbatim_share": "0/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.01,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Aitareya Upaniṣad",
+   "phrase": "BCCFGCEADDAAABDACAFA",
+   "length": 20,
+   "occurrences": 4,
+   "first_source": "Block 4 — cakṣuṣājighṛkṣat tan nāśaknoc",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Aitareya Upaniṣad",
+   "phrase": "BCCFGCEADDA",
+   "length": 11,
+   "occurrences": 8,
+   "first_source": "Block 4 — vācājighṛkṣat tan",
+   "hybrid": {
+    "verbatim_share": "0/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.06,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 8,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Īśā Upaniṣad",
+   "phrase": "GBAAADBBCFEBAAGAFDCBGE",
+   "length": 22,
+   "occurrences": 2,
+   "first_source": "Block 1 — uvidyāyāṃ ratāḥ IsUp_9 anyad evāhur",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Īśā Upaniṣad",
+   "phrase": "GBFGDAFADAEDDCFEB",
+   "length": 17,
+   "occurrences": 2,
+   "first_source": "Block 2 — vidyayāmṛtam aśnute IsUp_11",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Śvetāśvatara Upaniṣad",
+   "phrase": "ABFCDDEB",
+   "length": 8,
+   "occurrences": 25,
+   "first_source": "Block 1 — ekaḥ SvetUp_1.3",
+   "hybrid": {
+    "verbatim_share": "1/25 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 73.73,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 20
+    },
+    "residue_occurrences": 24,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Śvetāśvatara Upaniṣad",
+   "phrase": "FCDDEBGFGFACAGFACFAGCDCEGADGDCF",
+   "length": 31,
+   "occurrences": 2,
+   "first_source": "Block 7 — SvetUp_4.10 yo yoniṃ-yonim adhitiṣṭhaty eko",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Praśna Upaniṣad",
+   "phrase": "DAFDEADBFCABBAEB",
+   "length": 16,
+   "occurrences": 4,
+   "first_source": "Block 2 — tad eṣa ślokaḥ PrUp_1.10",
+   "hybrid": {
+    "verbatim_share": "1/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Praśna Upaniṣad",
+   "phrase": "DAFDBCAFACAEFAEGACCGBAAGBF",
+   "length": 26,
+   "occurrences": 2,
+   "first_source": "Block 3 — etad bāṇam avaṣṭabhya vidhārayāmaḥ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Praśna Upaniṣad",
+   "phrase": "ABBABAAABAEAEACAA",
+   "length": 17,
+   "occurrences": 3,
+   "first_source": "Block 5 — cāśvalāyanaḥ papraccha bhagavan",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Māṇḍūkya Upaniṣad",
+   "phrase": "ABBBFABFAAFEB",
+   "length": 13,
+   "occurrences": 3,
+   "first_source": "Block 1 — prathamaḥ pādaḥ MandUp_3",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (arm1_order)"
+}

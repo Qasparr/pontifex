@@ -1,0 +1,267 @@
+VEDAS & UPANISHADS — ABC BATTERY (three readings)
+================================================================
+Units: 18 (10 Rigveda mandalas, 8 Upanishad texts). NOT REACHED at their coordinates: Kausitaki, Kena, Katha, Mundaka (GRETIL legacy unicode seat probed, 404 — printed in CORPUS-SEAT.md).
+Chi-square witness threshold p < 2.78e-03 (Bonferroni 0.05/18); TVD floor 0.1; controls seed 777.
+Frequency Court seat: the companion corpus of record (Rigveda units vs pooled Upanishad frequencies; Upanishad units vs pooled Rigveda frequencies), pushed through the same reading.
+
+#### ARM 1 · ORDER (varnamala) ####
+Pooled rv: 885518 notes · A 32.5% · B 10.8% · C 14.3% · D 11.4% · E 7.6% · F 15.1% · G 8.4%
+Pooled upa: 309341 notes · A 31.8% · B 12.9% · C 13.5% · D 14.1% · E 6.8% · F 12.7% · G 8.2%
+- Ṛgveda Maṇḍala 1: 174920 notes · TVD 0.0473 SANSKRIT FREQUENCY · NO KEY (conc 37.2%) · MUSICAL PHRASE (reps 20001, survivors 2)
+- Ṛgveda Maṇḍala 2: 41573 notes · TVD 0.0547 SANSKRIT FREQUENCY · NO KEY (conc 28.3%) · MUSICAL PHRASE (reps 1917, survivors 2)
+- Ṛgveda Maṇḍala 3: 55231 notes · TVD 0.0477 SANSKRIT FREQUENCY · NO KEY (conc 26.7%) · MUSICAL PHRASE (reps 3408, survivors 6)
+- Ṛgveda Maṇḍala 4: 51891 notes · TVD 0.0501 SANSKRIT FREQUENCY · NO KEY (conc 32.4%) · MUSICAL PHRASE (reps 2813, survivors 1)
+- Ṛgveda Maṇḍala 5: 62697 notes · TVD 0.0488 SANSKRIT FREQUENCY · NO KEY (conc 39.9%) · MUSICAL PHRASE (reps 3882, survivors 1)
+- Ṛgveda Maṇḍala 6: 66932 notes · TVD 0.0521 SANSKRIT FREQUENCY · NO KEY (conc 29.9%) · PROSE REPEATS ONLY (reps 4359, survivors 0)
+- Ṛgveda Maṇḍala 7: 75970 notes · TVD 0.0445 SANSKRIT FREQUENCY · NO KEY (conc 26.2%) · PROSE REPEATS ONLY (reps 5435, survivors 0)
+- Ṛgveda Maṇḍala 8: 116706 notes · TVD 0.0512 SANSKRIT FREQUENCY · NO KEY (conc 26.1%) · MUSICAL PHRASE (reps 11363, survivors 1)
+- Ṛgveda Maṇḍala 9: 77932 notes · TVD 0.0599 SANSKRIT FREQUENCY · NO KEY (conc 22.5%) · MUSICAL PHRASE (reps 8177, survivors 2)
+- Ṛgveda Maṇḍala 10: 161666 notes · TVD 0.0435 SANSKRIT FREQUENCY · NO KEY (conc 33.1%) · MUSICAL PHRASE (reps 17175, survivors 1)
+- Bṛhadāraṇyaka Upaniṣad: 96258 notes · TVD 0.0527 SANSKRIT FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 8123, survivors 5)
+- Chāndogya Upaniṣad: 82155 notes · TVD 0.0548 SANSKRIT FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 6657, survivors 36)
+- Taittirīya Upaniṣad (mūla, bhāṣya excluded): 102921 notes · TVD 0.0535 SANSKRIT FREQUENCY · NO KEY (conc 14.6%) · MUSICAL PHRASE (reps 13232, survivors 50)
+- Aitareya Upaniṣad: 4438 notes · TVD 0.066 SANSKRIT FREQUENCY · NO KEY (conc 22.3%) · MUSICAL PHRASE (reps 145, survivors 4)
+- Īśā Upaniṣad: 1597 notes · TVD 0.0267 SANSKRIT FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 20, survivors 2)
+- Śvetāśvatara Upaniṣad: 11932 notes · TVD 0.0527 SANSKRIT FREQUENCY · NO KEY (conc 1.5%) · MUSICAL PHRASE (reps 477, survivors 2)
+- Praśna Upaniṣad: 8717 notes · TVD 0.0757 SANSKRIT FREQUENCY · NO KEY (conc 34.2%) · MUSICAL PHRASE (reps 370, survivors 3)
+- Māṇḍūkya Upaniṣad: 1323 notes · TVD 0.0688 SANSKRIT FREQUENCY · NO KEY (conc 41.9%) · MUSICAL PHRASE (reps 39, survivors 1)
+READING VERDICT: UNBUILT as a hidden ABC tune (arm1_order)
+  key-holds: 0; not-frequency: 0; musical-phrase units: 16; survivors total: 119
+  SURVIVOR [Ṛgveda Maṇḍala 1] ECAADCCABE len 10 x24 — Sūkta 1.035 — bhuvane virāṣāṭ
+    HYBRID — verbatim share: 23/24 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 750.8 (baseline: letter-shuffle max 10, word-shuffle max 21, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Ṛgveda Maṇḍala 1] ECAADCCAB len 9 x26 — Sūkta 1.035 — bhuvane virāṣāṭ
+    HYBRID — verbatim share: 25/26 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 4040.52 (baseline: letter-shuffle max 22, word-shuffle max 22, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Ṛgveda Maṇḍala 2] DAAGFACAFBADD len 13 x9 — Sūkta 2.001 — brahmaṇas pate
+    HYBRID — verbatim share: 6/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.28 (baseline: letter-shuffle max 2, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Ṛgveda Maṇḍala 2] BDAAGFACAFBAD len 13 x8 — Sūkta 2.023 — suvṛdhā brahmaṇas pate
+    HYBRID — verbatim share: 7/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.28 (baseline: letter-shuffle max 2, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Ṛgveda Maṇḍala 3] AGACAFBABGA len 11 x8 — Sūkta 3.001 — śaśvattamaṁ havamānāya
+    HYBRID — verbatim share: 7/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 13.84 (baseline: letter-shuffle max 2, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Ṛgveda Maṇḍala 3] FAACBCAFBD len 10 x13 — Sūkta 3.002 — atyo na vājasātaye
+    HYBRID — verbatim share: 0/13 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 74.53 (baseline: letter-shuffle max 3, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 13 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Ṛgveda Maṇḍala 3] AFCAFAAFAF len 10 x14 — Sūkta 3.030 — ahastam indra sam
+    HYBRID — verbatim share: 12/14 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 74.53 (baseline: letter-shuffle max 3, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Ṛgveda Maṇḍala 3] CDAAGAABAB len 10 x13 — Sūkta 3.018 — susanitar dhanānāṁ
+    HYBRID — verbatim share: 0/13 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 74.53 (baseline: letter-shuffle max 3, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 13 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Ṛgveda Maṇḍala 3] FAFEAADCAF len 10 x23 — Sūkta 3.031 — sam airat indro
+    HYBRID — verbatim share: 22/23 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 74.53 (baseline: letter-shuffle max 3, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Ṛgveda Maṇḍala 3] BAAFACABFAAEADACDABC len 20 x2 — Sūkta 3.033 — prasavaḥ sargataktaḥ kiṁyur
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Ṛgveda Maṇḍala 4] DCAACCAACAAAAFAFAAAADEA len 23 x2 — Sūkta 4.035 — ekaṁ vicakra camasaṁ caturdhā
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Ṛgveda Maṇḍala 5] AFGAGCFCAGADAFDAAA len 18 x2 — Sūkta 5.017 — asya hi svayaśastara
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Ṛgveda Maṇḍala 8] DAFADCCA len 8 x39 — Sūkta 8.005 — gomantam aśvinā
+    HYBRID — verbatim share: 0/39 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 9856.09 (baseline: letter-shuffle max 20, word-shuffle max 38, controls seed 777, 10+10) · RESIDUE: 39 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Ṛgveda Maṇḍala 9] BACAFCAFAGEFADDAFA len 18 x3 — Sūkta 9.064 — pavasva madhumattamaḥ
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Ṛgveda Maṇḍala 9] AFABGDAFFBA len 11 x21 — Sūkta 9.096 — indrāyendo pavamāno
+    HYBRID — verbatim share: 0/21 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 38.26 (baseline: letter-shuffle max 3, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 21 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Ṛgveda Maṇḍala 10] FDCDEGFGACGACBGAAA len 18 x3 — Sūkta 10.118 — devebhyo havyavāhana
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Bṛhadāraṇyaka Upaniṣad] ADCAACDFADAGEB len 14 x29 — Block 2 — arkyasyārkatvaṃ veda BrhUp_1,2.1
+    HYBRID — verbatim share: 1/29 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.17 (baseline: letter-shuffle max 2, word-shuffle max 18, controls seed 777, 10+10) · RESIDUE: 28 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Bṛhadāraṇyaka Upaniṣad] DCAACDFADAGEB len 13 x30 — Block 2 — arkyasyārkatvaṃ veda BrhUp_1,2.1
+    HYBRID — verbatim share: 1/30 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.96 (baseline: letter-shuffle max 2, word-shuffle max 26, controls seed 777, 10+10) · RESIDUE: 29 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Bṛhadāraṇyaka Upaniṣad] CAGADCGADCAACDFADAGEB len 21 x6 — Block 8 — ativahati ya evaṃ veda BrhUp_1,3.16
+    HYBRID — verbatim share: 1/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Bṛhadāraṇyaka Upaniṣad] FBFEDAFFCAFAACAFCEGBBA len 22 x3 — Block 29 — mā maitasminsaṃvadiṣṭhāḥ atiṣṭhāḥ
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Bṛhadāraṇyaka Upaniṣad] AGFCBAAGBCEACABCGA len 18 x9 — Block 38 — sa hovāca yājñavalkyaḥ
+    HYBRID — verbatim share: 8/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] DCAACCFCB len 9 x36 — Block 1 — evaṃ vidvān
+    HYBRID — verbatim share: 34/36 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 638.66 (baseline: letter-shuffle max 5, word-shuffle max 25, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] DCAACCFC len 8 x37 — Block 1 — evaṃ vidvān
+    HYBRID — verbatim share: 34/37 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 3566.69 (baseline: letter-shuffle max 11, word-shuffle max 35, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] AEAEACFCCCCCEBFACDCBEBGA len 24 x7 — Block 110 — satyaṃ bhagavo jijijñāsa iti ChUp_7,16.1 yadā
+    HYBRID — verbatim share: 1/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=24: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] AEAEACFCCCCCEBFACDCBEBG len 23 x8 — Block 110 — satyaṃ bhagavo jijijñāsa iti ChUp_7,16.1 yadā
+    HYBRID — verbatim share: 1/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] BEBAEAGAF len 9 x31 — Block 3 — ChUp_1,2.5 atha ha mana
+    HYBRID — verbatim share: 1/31 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 638.66 (baseline: letter-shuffle max 5, word-shuffle max 25, controls seed 777, 10+10) · RESIDUE: 30 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] BEBAEAGA len 8 x62 — Block 2 — ChUp_1,2.2 atha ha
+    HYBRID — verbatim share: 1/62 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 3566.69 (baseline: letter-shuffle max 11, word-shuffle max 35, controls seed 777, 10+10) · RESIDUE: 61 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] AAAAFADGAAABAGDAAAAFBGEABFBGEAAGGFAGACE len 39 x3 — Block 100 — cādharmaṃ ca satyaṃ cānṛtaṃ ca sādhu cāsādhu ca hṛdayajñaṃ
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=39: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] DCBEBAEA len 8 x42 — Block 6 — iti ChUp_1,3.7 atha
+    HYBRID — verbatim share: 1/42 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 3566.69 (baseline: letter-shuffle max 11, word-shuffle max 35, controls seed 777, 10+10) · RESIDUE: 41 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] DDGEBBFDDA len 10 x23 — Block 7 — upasaraṇānīty upāsīta
+    HYBRID — verbatim share: 17/23 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 114.36 (baseline: letter-shuffle max 3, word-shuffle max 21, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] DDGEBBFDD len 9 x35 — Block 7 — upasaraṇānīty upāsīta
+    HYBRID — verbatim share: 29/35 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 638.66 (baseline: letter-shuffle max 5, word-shuffle max 25, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] DGEBBFDDA len 9 x26 — Block 7 — upasaraṇānīty upāsīta
+    HYBRID — verbatim share: 18/26 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 638.66 (baseline: letter-shuffle max 5, word-shuffle max 25, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] DGEBBFDD len 8 x44 — Block 7 — upasaraṇānīty upāsīta
+    HYBRID — verbatim share: 36/44 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 3566.69 (baseline: letter-shuffle max 11, word-shuffle max 35, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] DAFAFGDAFAEAGAF len 15 x8 — Block 7 — etad amṛtam abhayam
+    HYBRID — verbatim share: 7/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] ABEBFAGADDAFDCAACCFCBA len 22 x5 — Block 7 — abhavan ChUp_1,4.4 sa ya etad evaṃ vidvān
+    HYBRID — verbatim share: 1/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] AGADDAFDCA len 10 x24 — Block 7 — sa ya etad evaṃ
+    HYBRID — verbatim share: 12/24 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 114.36 (baseline: letter-shuffle max 3, word-shuffle max 21, controls seed 777, 10+10) · RESIDUE: 12 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] FBGGAAFCAAAFACAAA len 17 x6 — Block 36 — mādhyaṃdinaṃ savanam
+    HYBRID — verbatim share: 5/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] DDCBEBFAG len 9 x28 — Block 13 — śroṣyāmīti ChUp_1,8.2 sa ha
+    HYBRID — verbatim share: 1/28 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 638.66 (baseline: letter-shuffle max 5, word-shuffle max 25, controls seed 777, 10+10) · RESIDUE: 27 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] DCBEBFAGADDAFDCA len 16 x8 — Block 41 — udyanti ChUp_3,6.2 sa ya etad evam
+    HYBRID — verbatim share: 1/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] DCBEBFAGA len 9 x30 — Block 13 — śroṣyāmīti ChUp_1,8.2 sa ha
+    HYBRID — verbatim share: 1/30 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 638.66 (baseline: letter-shuffle max 5, word-shuffle max 25, controls seed 777, 10+10) · RESIDUE: 29 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] DCBEBFAG len 8 x47 — Block 13 — śroṣyāmīti ChUp_1,8.2 sa ha
+    HYBRID — verbatim share: 1/47 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 3566.69 (baseline: letter-shuffle max 11, word-shuffle max 35, controls seed 777, 10+10) · RESIDUE: 46 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] FGDDCGFCBAABEB len 14 x12 — Block 15 — viddhīti hovāca ChUp_1,8.8
+    HYBRID — verbatim share: 1/12 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.12 (baseline: letter-shuffle max 0, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 11 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] FDDGEBBFDD len 10 x30 — Block 20 — sāmety upāste
+    HYBRID — verbatim share: 29/30 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 114.36 (baseline: letter-shuffle max 3, word-shuffle max 21, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] ADAAGFACAAAAFGAAABFFEACADC len 26 x2 — Block 27 — veda brahmavarcasy: annādo bhavati
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=26: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] DAAGFACAAAA len 11 x20 — Block 27 — brahmavarcasy:
+    HYBRID — verbatim share: 0/20 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 20.48 (baseline: letter-shuffle max 3, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 20 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] DAAGFACA len 8 x36 — Block 27 — brahmavarcasy:
+    HYBRID — verbatim share: 0/36 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 3566.69 (baseline: letter-shuffle max 11, word-shuffle max 35, controls seed 777, 10+10) · RESIDUE: 36 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] CBBAFBAGBCDFABADAGEABCBDBACA len 28 x4 — Block 100 — śvāpadāny ākīṭapataṅgapipīlakaṃ
+    HYBRID — verbatim share: 0/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=28: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] GAFACAAAFGFBBCAAACBCCAFAADAB len 28 x2 — Block 37 — mādhyandinasya savanasyopākaraṇāj jaghanenāgnīdhrīyasyodaṅmukha
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=28: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] BFCAFCBAAFABBCBACFBADGDFADCBCAGAA len 33 x3 — Block 36 — lo kadvāram apāvā rṇū paśyema tvā vayaṃ
+    HYBRID — verbatim share: 1/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=33: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] DAEDAAGGDCAFDEAEACAFFGDDEGA len 27 x2 — Block 61 — śrutaṃ hy eva me bhagavaddṛśebhya
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=27: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] AAEAEACFCCCCCEBFACDCBEBGAFBCE len 29 x2 — Block 110 — satyaṃ bhagavo jijijñāsa iti ChUp_7,16.1 yadā vai
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=29: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] AAEAEACFCCCCCEBFACDCBEBGA len 25 x3 — Block 110 — satyaṃ bhagavo jijijñāsa iti ChUp_7,16.1 yadā
+    HYBRID — verbatim share: 1/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=25: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] AAEAEACFCCCCCEBFACDCBEBG len 24 x4 — Block 110 — satyaṃ bhagavo jijijñāsa iti ChUp_7,16.1 yadā
+    HYBRID — verbatim share: 1/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=24: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] BBFFCDDCBEBFAGF len 15 x8 — Block 99 — nāmopāssveti ChUp_7,1.4 sa yo
+    HYBRID — verbatim share: 1/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] BBFFCDDCBEBFAG len 14 x14 — Block 99 — nāmopāssveti ChUp_7,1.4 sa yo
+    HYBRID — verbatim share: 1/14 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.12 (baseline: letter-shuffle max 0, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 13 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] CACCCCCEBFCDACGA len 16 x6 — Block 110 — eva vijijñāsitavyam
+    HYBRID — verbatim share: 0/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Chāndogya Upaniṣad] ACCCCCEBFCDACGA len 15 x8 — Block 110 — eva vijijñāsitavyam
+    HYBRID — verbatim share: 0/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] AADAAGFAC len 9 x47 — Vallī 1 ¶ 1 — tvāmevapratyakṣaṃ brahma vadiṣyāmi
+    HYBRID — verbatim share: 0/47 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 1784.65 (baseline: letter-shuffle max 9, word-shuffle max 41, controls seed 777, 10+10) · RESIDUE: 47 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] AADAAGFA len 8 x95 — Vallī 1 ¶ 1 — tvāmevapratyakṣaṃ brahma
+    HYBRID — verbatim share: 52/95 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 9347.87 (baseline: letter-shuffle max 23, word-shuffle max 81, controls seed 777, 10+10) · RESIDUE: 43 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] ADAAGFACABBAACFAAACDGEBBFDDABAAGD len 33 x2 — Vallī 3 ¶ 33 — tadabrahmaṇaḥ parimara ityupāsīta paryeṇaṃ
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=33: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] ADAAGFAC len 8 x95 — Vallī 1 ¶ 1 — tvāmevapratyakṣaṃ brahma vadiṣyāmi
+    HYBRID — verbatim share: 0/95 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 9347.87 (baseline: letter-shuffle max 23, word-shuffle max 81, controls seed 777, 10+10) · RESIDUE: 95 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] BAADCDAAGACEAGBFDCACCFGFDBAFGADDA len 33 x2 — Vallī 1 ¶ 60 — pūrvopacitaduritapratibandhakṣayād eva vidyotpadyate cet
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=33: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] AEACACBGEABFCDGADAAAFAAFBAACEADABC len 34 x2 — Vallī 1 ¶ 36 — agnirvāyurādityaścandramā nakṣatrāṇi
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=34: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] BFAAGCBBAACAAAAAAFAAGBAAFCDGAGC len 31 x2 — Vallī 1 ¶ 10 — vidyā sandhiḥ pravacanaṃ sandhānam ityadhividyam
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=31: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] DDAFBAAAFAFAGAFBDFBAAFEBAFAGCABFADCD len 36 x2 — Vallī 2 ¶ 42 — etamānandamayamātmānamupasaṅkrāmati tadapyeṣa
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=36: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] DDAFBAAAFAFAGAFBDFBAAFEBAFAGCABFAD len 34 x3 — Vallī 2 ¶ 8 — etam ānandamayam ātmānam upasaṅkrāmatīti
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=34: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] DDAFBAAAFAFAGAFBDFBAAFEBAFAGCA len 30 x4 — Vallī 2 ¶ 8 — etam ānandamayam ātmānam upasaṅkrāmatīti
+    HYBRID — verbatim share: 2/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=30: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] GCCGGDCEAFAGCCCFGAFAGCBAACAFAGGBDFAF len 36 x2 — Vallī 1 ¶ 7 — adhilokamadhijyautiṣamadhividyamadhiprajamadhyātmam
+    HYBRID — verbatim share: 0/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=36: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] BGECCGAADAACCEAAFGGAFCDFCBADAAAFCD len 34 x2 — Vallī 1 ¶ 36 — pṛthivyantarikṣaṃ dyaurdiśo 'vāntaradiśāḥ
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=34: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] AGAFAAAAFAGAFAAAAFAGAFAAAAFAGAFAAABFFGAFAA len 42 x2 — Vallī 3 ¶ 37 — ahamannamahamannamahamannam ahamannādo3 'hamannādo3
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=42: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] AFBAAAFAFAGAFBDFBAAFEBAFAGCA len 28 x5 — Vallī 2 ¶ 8 — etam ānandamayam ātmānam upasaṅkrāmatīti
+    HYBRID — verbatim share: 3/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=28: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] AFAGAFBDFBAAFEBAFAGCABFADDDC len 28 x3 — Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=28: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] FAGAFBDFBAAFEBAFAGCABFADCDDA len 28 x4 — Vallī 2 ¶ 42 — etamannamayamātmānamupasaṅkrāmati etaṃ
+    HYBRID — verbatim share: 0/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=28: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] FAGAFBDFBAAFEBAFAGCABFADCD len 26 x7 — Vallī 2 ¶ 25 — ānandamayam ātmānam upasaṅkrāmati (TaittU
+    HYBRID — verbatim share: 0/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=26: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] FAGAFBDFBAAFEBAFAGCABFADC len 25 x8 — Vallī 2 ¶ 25 — ānandamayam ātmānam upasaṅkrāmati
+    HYBRID — verbatim share: 0/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=25: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] FAGAFBDFBAAFEBAFAGCABFAD len 24 x11 — Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti
+    HYBRID — verbatim share: 6/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=24: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] FAGAFBDFBAAFEBAFAGCAAFGADDAA len 28 x3 — Vallī 3 ¶ 35 — etamannamayamātmānamupasaṅkramya /etaṃ
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=28: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] FAGAFBDFBAAFEBAFAGCAAFGADDA len 27 x4 — Vallī 3 ¶ 35 — etamannamayamātmānamupasaṅkramya /etaṃ
+    HYBRID — verbatim share: 0/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=27: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] FAGAFBDFBAAFEBAFAGCA len 20 x17 — Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti
+    HYBRID — verbatim share: 0/17 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 17 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] DDAFAAAAFAAADBAADCEGCDAACDFABAADCDCEGAD len 39 x4 — Vallī 3 ¶ 18 — etadannamanne pratiṣṭhitaṃ veda pratitiṣṭhati
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=39: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] BFFBFCBDABBACADDEDEFFDDCFFAGABEDEBFFBFAEACDADAFAADAAFGDGEAGBCADCBA len 66 x2 — Vallī 2 ¶ 37 — bhīṣāsmādvātaḥ pavate bhīṣodeti sūryaḥ bhīṣāsmādagniścendraśca mṛtyurdhāvati pañcama
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=66: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] FAGADABGAABEAEEDGADABFBCBFCDGDFADCABD len 37 x2 — Vallī 3 ¶ 33 — sa yaścāyaṃ puruṣe yaścāsāvāditye sa ekaḥ tannama
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=37: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] FAGADABGAABEAEEDGADABFBCBFCDGDFADCAB len 36 x3 — Vallī 2 ¶ 42 — sa yaścāyaṃ puruṣe yaścāsāvāditye sa ekaḥ
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=36: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] BGECCGBFEAGAGABFEAGDEGFAAAFAAAB len 31 x2 — Vallī 2 ¶ 2 — pṛthivyā oṣadhayaḥ oṣadhībhyonnam annātpuruṣaḥ
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=31: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] FADGAACEBAAFAAAADAADAAGFA len 25 x6 — Vallī 2 ¶ 2 — satyaṃ jñānamanantaṃ brahma
+    HYBRID — verbatim share: 5/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=25: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] FADGAACEBAAFAAAADAADAAGF len 24 x10 — Vallī 2 ¶ 2 — satyaṃ jñānamanantaṃ brahma
+    HYBRID — verbatim share: 9/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=24: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] FADGAACEBAAFAAAADA len 18 x12 — Vallī 2 ¶ 2 — satyaṃ jñānamanantaṃ
+    HYBRID — verbatim share: 11/12 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] AAABFEFDBACCBGAADDCBDBAGAAADAACAAGAAD len 37 x2 — Vallī 2 ¶ 13 — annādbhūtāni jāyante jātānyannena vardhante
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=37: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] DADFGEFCBDAFDCBAEBABCCDADD len 26 x6 — Vallī 1 ¶ 58 — tat sṛṣṭvā tad evānuprāviśat (TaittU
+    HYBRID — verbatim share: 3/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=26: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] AADADFGEFCBDAFDCBAEBABCCDADD len 28 x4 — Vallī 1 ¶ 58 — ca, tat sṛṣṭvā tad evānuprāviśat (TaittU
+    HYBRID — verbatim share: 1/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=28: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] AADADFGEFCBDAFDCBAEBABCCDA len 26 x5 — Vallī 1 ¶ 58 — ca, tat sṛṣṭvā tad evānuprāviśat
+    HYBRID — verbatim share: 1/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=26: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] DADFGEFCBDAFDCBAEBABCCDA len 24 x7 — Vallī 1 ¶ 58 — tat sṛṣṭvā tad evānuprāviśat
+    HYBRID — verbatim share: 4/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=24: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] BAAAFAFAGAFBDFBAAFEBAFAGCABFADDDC len 33 x2 — Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=33: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] BAAAFAFAGAFBDFBAAFEBAFAGCABFADCD len 32 x3 — Vallī 2 ¶ 25 — ānandamayam ātmānam upasaṅkrāmati (TaittU
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=32: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] BAAAFAFAGAFBDFBAAFEBAFAGCABFAD len 30 x5 — Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti
+    HYBRID — verbatim share: 3/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=30: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] BAAAFAFAGAFBDFBAAFEBAFAGCA len 26 x7 — Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti
+    HYBRID — verbatim share: 4/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=26: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] DAFAAAAFAGAFBDFBAAFEBAFAGCABFADC len 32 x2 — Vallī 2 ¶ 42 — etamannamayamātmānamupasaṅkrāmati
+    HYBRID — verbatim share: 0/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=32: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] ADDAFBAAAFAFAGAFBDFBAAFEBAFAGCA len 31 x2 — Vallī 2 ¶ 8 — brahma etam ānandamayam ātmānam upasaṅkrāmatīti
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=31: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] AFAGAFBDFBAAFEBAFAGCABFADCDDA len 29 x3 — Vallī 2 ¶ 42 — etamannamayamātmānamupasaṅkrāmati etaṃ
+    HYBRID — verbatim share: 0/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=29: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] AFAGAFBDFBAAFEBAFAGCABFADCD len 27 x6 — Vallī 2 ¶ 25 — ānandamayam ātmānam upasaṅkrāmati (TaittU
+    HYBRID — verbatim share: 0/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=27: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] AFAGAFBDFBAAFEBAFAGCABFADC len 26 x7 — Vallī 2 ¶ 25 — ānandamayam ātmānam upasaṅkrāmati
+    HYBRID — verbatim share: 0/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=26: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] AFAGAFBDFBAAFEBAFAGCABFAD len 25 x10 — Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti
+    HYBRID — verbatim share: 6/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=25: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] AFAGAFBDFBAAFEBAFAGCAAFGADDA len 28 x3 — Vallī 3 ¶ 35 — etamannamayamātmānamupasaṅkramya /etaṃ
+    HYBRID — verbatim share: 0/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=28: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] AFAGAFBDFBAAFEBAFAGCA len 21 x15 — Vallī 2 ¶ 8 — ānandamayam ātmānam upasaṅkrāmatīti
+    HYBRID — verbatim share: 0/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 8, controls seed 777, 10+10) · RESIDUE: 15 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] BFAGADABGAABEAEEDGADABFBCBFCDGDFADCA len 36 x2 — Vallī 2 ¶ 44 — nirdeśaḥ sa yaś cāyaṃ puruṣe yaś cāsāv āditye sa eka
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=36: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] GGDCADABCCFBACEFDBACCBGAADD len 27 x5 — Vallī 3 ¶ 8 — dhy eva khalv imāni bhūtāni jāyante
+    HYBRID — verbatim share: 3/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=27: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Taittirīya Upaniṣad (mūla, bhāṣya excluded)] EADCACDCBBFAGFBCCFECDCACDCBBGGCD len 32 x2 — Vallī 3 ¶ 29 — gatiriti pādayoḥ vimuktiriti pāyau iti
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=32: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Aitareya Upaniṣad] ADEDEBDA len 8 x9 — Block 1 — samuddhṛtyāmūrcchayat AitUp_1,1.3 tam
+    HYBRID — verbatim share: 1/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 10.15 (baseline: letter-shuffle max 2, word-shuffle max 8, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Aitareya Upaniṣad] ABCCFGCEADDA len 12 x5 — Block 4 — vācājighṛkṣat tan
+    HYBRID — verbatim share: 0/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Aitareya Upaniṣad] BCCFGCEADDAAABDACAFA len 20 x4 — Block 4 — cakṣuṣājighṛkṣat tan nāśaknoc
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Aitareya Upaniṣad] BCCFGCEADDA len 11 x8 — Block 4 — vācājighṛkṣat tan
+    HYBRID — verbatim share: 0/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 0.06 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Īśā Upaniṣad] GBAAADBBCFEBAAGAFDCBGE len 22 x2 — Block 1 — uvidyāyāṃ ratāḥ IsUp_9 anyad evāhur
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Īśā Upaniṣad] GBFGDAFADAEDDCFEB len 17 x2 — Block 2 — vidyayāmṛtam aśnute IsUp_11
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Śvetāśvatara Upaniṣad] ABFCDDEB len 8 x25 — Block 1 — ekaḥ SvetUp_1.3
+    HYBRID — verbatim share: 1/25 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 73.73 (baseline: letter-shuffle max 3, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 24 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Śvetāśvatara Upaniṣad] FCDDEBGFGFACAGFACFAGCDCEGADGDCF len 31 x2 — Block 7 — SvetUp_4.10 yo yoniṃ-yonim adhitiṣṭhaty eko
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=31: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Praśna Upaniṣad] DAFDEADBFCABBAEB len 16 x4 — Block 2 — tad eṣa ślokaḥ PrUp_1.10
+    HYBRID — verbatim share: 1/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Praśna Upaniṣad] DAFDBCAFACAEFAEGACCGBAAGBF len 26 x2 — Block 3 — etad bāṇam avaṣṭabhya vidhārayāmaḥ
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=26: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Praśna Upaniṣad] ABBABAAABAEAEACAA len 17 x3 — Block 5 — cāśvalāyanaḥ papraccha bhagavan
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Māṇḍūkya Upaniṣad] ABBBFABFAAFEB len 13 x3 — Block 1 — prathamaḥ pādaḥ MandUp_3
+    HYBRID — verbatim share: 1/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.

@@ -1,0 +1,74 @@
+PONTIFEX WEIGHING — THE VEDAS & UPANISHADS (Sanskrit)
+================================================================
+Engine: house pontifex.katapayadi, imported entire.
+Module self-checks (the door proves itself first):
+  [PASS] bhavati == 644 (the form example): 644
+  [PASS] naṭanara == 2010 (Sarma's example): 2010
+  [PASS] the bhadrāmbudhi line == π to 17 places: 314159265358979324
+  [PASS] āyurārogyasaukhyam == 1712210 (the colophon): 1712210
+  [PASS] round-trip: decode∘encode == identity, 0..999, three representative sets: True
+  [PASS] encoding is free: three distinct strings, one number (2010): (3, {2010})
+  [PASS] the conjunct rule: ktya counts only y (digit 1): [1]
+  [PASS] the halant rule: a vowelless consonant counts nothing (BABALON's final n): 333
+  [PASS] ḷa fails closed (its row stands OPEN in the audit): fails closed
+  [PASS] a nukta loan letter fails closed (OZ is unmappable): fails closed
+
+VARNAMALA (ATTESTED) — 49 seats:
+  1.a 2.ā 3.i 4.ī 5.u 6.ū 7.ṛ 8.ṝ 9.ḷ 10.ḹ 11.e 12.ai 13.o 14.au 15.ṃ 16.ḥ 17.ka 18.kha 19.ga 20.gha 21.ṅa 22.ca 23.cha 24.ja 25.jha 26.ña 27.ṭa 28.ṭha 29.ḍa 30.ḍha 31.ṇa 32.ta 33.tha 34.da 35.dha 36.na 37.pa 38.pha 39.ba 40.bha 41.ma 42.ya 43.ra 44.la 45.va 46.śa 47.ṣa 48.sa 49.ha
+
+KATAPAYADI TABLE (ATTESTED for its own domain) — consonant -> digit:
+  0: ña na
+  1: ka ṭa pa ya
+  2: kha ṭha pha ra
+  3: ga ḍa ba la
+  4: gha ḍha bha va
+  5: ṅa ṇa ma śa
+  6: ca ta ṣa
+  7: cha tha sa
+  8: ja da ha
+  9: jha dha
+  Reading rule: aṅkānāṃ vāmato gatiḥ — digits read right-to-left; the first akṣara is the units digit.
+  Standalone vowel = 0; conjunct counts its last consonant only; a vowelless consonant counts nothing.
+
+SEAT-WORDS — decoded letter by letter (table ATTESTED; the weighing extension CONSTRUCTED, see fence):
+  VEDA (वेद): digits units-first [4, 8] -> 84  [English ordinal of the roman name: 32]
+      Reasoning: the corpus's own name for knowledge itself; the fourfold seat of this audit
+  ṚGVEDA (ऋग्वेद): digits units-first [0, 4, 8] -> 840  [English ordinal of the roman name: 57]
+      Reasoning: the first Veda; the seated corpus of record in this strand
+  SĀMAN (सामन्): digits units-first [7, 5] -> 57  [English ordinal of the roman name: 48]
+      Reasoning: the sung Veda; its final n is halant — by the system's own rule it counts nothing, printed so
+  YAJUS (यजुस्): digits units-first [1, 8] -> 81  [English ordinal of the roman name: 76]
+      Reasoning: the sacrificial-formula Veda; final s halant, counts nothing
+  ATHARVA (अथर्व): digits units-first [0, 7, 4] -> 470  [English ordinal of the roman name: 71]
+      Reasoning: the fourth Veda's name (Atharvaveda)
+  UPANIṢAD (उपनिषद्): digits units-first [0, 1, 0, 6] -> 6010  [English ordinal of the roman name: 85]
+      Reasoning: the second half of this source's seat; final d halant, counts nothing
+  ŚRUTI (श्रुति): digits units-first [2, 6] -> 62  [English ordinal of the roman name: 87]
+      Reasoning: 'that which is heard' — the tradition's own class-name for the Veda entire
+  OM (ओम्): digits units-first [0] -> 0  [English ordinal of the roman name: 28]
+      Reasoning: the praṇava as written o + anusvāra-bearing m: the m is halant and counts nothing; the standalone o denotes 0 — the decoding prints the system's own seat
+  AUM (औम्): digits units-first [0] -> 0  [English ordinal of the roman name: 35]
+      Reasoning: the praṇava spelled with the diphthong au: same seat-shape as OM, printed beside it, not merged
+  BRAHMAN (ब्रह्मन्): digits units-first [2, 5] -> 52  [English ordinal of the roman name: 57]
+      Reasoning: the Upanishads' absolute; final n halant, counts nothing
+  ĀTMAN (आत्मन्): digits units-first [0, 5] -> 50  [English ordinal of the roman name: 49]
+      Reasoning: the self; final n halant, counts nothing
+  YAJÑA (यज्ञ): digits units-first [1, 0] -> 1  [English ordinal of the roman name: 37]
+      Reasoning: the sacrifice — the Ṛgveda's own central act, seated prominently by the corpus itself (RV 1.1.1)
+  AGNI (अग्नि): digits units-first [0, 0] -> 0  [English ordinal of the roman name: 31]
+      Reasoning: the first word of the Ṛgveda entire (agnim īḷe, RV 1.1.1) — the corpus's own first seat-word
+  SOMA (सोम): digits units-first [7, 5] -> 57  [English ordinal of the roman name: 48]
+      Reasoning: the pressed plant and god of Maṇḍala 9 entire — the corpus seats him a book of his own
+
+THE DEMONSTRATION SEAT — the pi verse (Sadratnamala tradition):
+  गोपीभाग्यमधुव्रातशृङ्गिशोदधिसन्धिग । खलजीवितखाताव गलहालारसंधर ॥
+  digits in akṣara order: [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5, 8, 9, 7, 9, 3, 2, 3, 8, 4, 6, 2, 6, 4, 3, 3, 8, 3, 2, 7, 9, 2]
+  decoded integer (aṅkānāṃ vāmato gatiḥ — read leftward): 29723833462648323979853562951413
+  pi seat of record: 314159265358979323846264338327950288419716939937510
+  agreement: the akṣara-order digits spell 31415926535897932384626433832792 — identical with pi for the first 31 digits (the integer part and 30 decimal places), PARTING at digit 32: the verse seats 2 where pi seats 5. The parting is printed at its coordinate, not smoothed: the verse is exact to 30 decimal places and parts at the 31st.
+  Cross-check, the house module's bhadra line: 314159265358979324 (module exhibit: 314159265358979324)
+
+BRIDGES — exact agreement only; near misses at their distance:
+  No seat-word's decoded value agrees exactly with a named seat of record (77 / 93 / 441 / 666 / 777).
+
+DONE.

@@ -1,0 +1,9 @@
+[PASS] C1 Strand A tally recomputed — frozen IDs=38; tally lists total=38; counts={'VERIFIED': 20, 'PARTED': 11, 'DESCRIBED': 5, 'NOT-SEATED': 0, 'FAILS': 2}; every frozen ID listed exactly once=True
+[PASS] C2 corpus hashes/sizes vs CORPUS-SEAT.md — sa_Rgveda-edAufrecht.xml: 5075116B sha256[:16]=14197d9c1dcced64 OK; brup___u.htm: 170841B sha256[:16]=2ca225941bed601f OK; chup___u.htm: 156299B sha256[:16]=dfa72268d05eb290 OK; sa_taittirIyopaniSad-zaMkarabhASya.xml: 178913B sha256[:16]=cd4be84057fba6a6 OK; aitup__u.htm: 12801B sha256[:16]=310e7eaeedbe9c21 OK; isup___u.htm: 7876B sha256[:16]=ef05c51ad4b072b6 OK; svetu_pu.htm: 25728B sha256[:16]=109a6b572fc0845c OK; prasup_u.htm: 19979B sha256[:16]=2a39522d873661c0 OK; mandup_u.htm: 7063B sha256[:16]=98a2efa10106209d OK
+[PASS] C3 RAW == RECONSTRUCTED (streams vs JSON counts) — latin_filter: 18 units, 445730 notes, mismatched units=0; arm1_order: 18 units, 1194859 notes, mismatched units=0; arm2_value: 18 units, 516149 notes, mismatched units=0
+[PASS] C4 Katapayadi seat-word SOMA recomputed — katapayadi_decode('सोम') = 57 (seated: 57; digits units-first [7, 5])
+[PASS] C5 pi-verse decode recomputed — akṣara-order digits=31415926535897932384626433832792; identical with pi for the first 31 digits; first parting at digit 32: verse seats 2 where pi seats 5 (seated: parting at digit 32, verse 2 vs pi 5)
+[PASS] C6 HYBRID survivor accounting — latin_filter=22 + arm1_order=119 + arm2_value=105 = 246 (seated: 22 + 119 + 105 = 246)
+[PASS] C7 date face on Strand A/B documents — face 'Dies Martis, Sol in Sagittario, Anno V:xii e.n.' present in 5/5 documents
+
+VESTIGATOR CHECKS: 7/7 PASS

@@ -301,6 +301,170 @@ seating: double strike, hashes agreeing.*
 
 ---
 
+## VIII. THE FORWARD BLOB LEDGER — the layer law's column of record
+
+**The law.** The founder, 2026-12-08 18:38 EST, verbatim: *"For
+each layer may lead to more blobs."* Seated the same evening,
+while Source 1 strikes: **each source/layer keeps a forward blob
+ledger** — this section is that ledger for the whole program,
+the handed-forward column of record. Every text or corpus a
+source's strike reveals that lies **beyond the eight seats** —
+commentarial corpora, sister canons, the carriers' further
+books — is entered here **by name, with provenance**: the source
+that revealed it · its tongue · the seat it would take if it is
+ever struck. **Queued seats print in each source's report** as
+its closing section; they are **never silently absorbed into the
+current strike and never auto-executed**. The continent circuit
+that follows this program reads these ledgers as its first
+input. An entry is a queueing, not a commission; a blob leaves
+this ledger only by the founder's word or a later program's
+charter naming it.
+
+**Form of entry:** — *blob name* · revealed by (source · bench)
+· tongue · seat it would take · one line of provenance (how the
+strike met it). Entries accumulate per source, in strike order.
+
+### Source 1 — The Vedas & Upanishads (V-07)
+
+*Entered 2026-12-08 from Strand A's QUEUED SEATS ledger
+(MAGVS-AUDIT.md §IX) on its landing; Strand B's entries join
+them when its report lands. Queued only — none audited, none
+absorbed into Source 1's strike.*
+
+- **QV-1 · Sāyaṇa's bhāṣya corpus** · revealed by Source 1,
+  Strand A · Sanskrit (14th-c. commentarial) · seat it would
+  take: a commentarial-corpus audit beside Source 1 · met as
+  the commentary layer the edition seats rest on.
+- **QV-2 · The Brāhmaṇa corpora (Śatapatha foremost)** ·
+  Source 1, Strand A · Sanskrit · seat: a layer audit of the
+  second stratum · met as a named layer, audited only as a seat.
+- **QV-3 · The Āraṇyaka corpora** · Source 1, Strand A ·
+  Sanskrit · seat: a layer audit of the third stratum · met as
+  a named layer, audited only as a seat.
+- **QV-4 · The later ~95 Muktikā Upanishads** · Source 1,
+  Strand A · Sanskrit · seat: an extension of Source 1's
+  Upanishad census · met in the V-27/V-28 weighing (the 108
+  list against the 200+ name-bearers).
+- **QV-5 · Post-Muktikā Upanishads (incl. the Allah
+  Upanishad)** · Source 1, Strand A · Sanskrit · seat: with
+  QV-4 · met as the exhibit that failed V-28's closed census.
+- **QV-6 · The six Vedāṅgas (Nirukta, Prātiśākhyas)** ·
+  Source 1, Strand A · Sanskrit · seat: an auxiliary-sciences
+  audit · met as the transmission machinery behind V-18/V-20.
+- **QV-7 · The Anukramaṇī corpus** · Source 1, Strand A ·
+  Sanskrit · seat: with QV-6 · met as the index layer the
+  census claims rest on.
+- **QV-8 · Bāṣkala recension + khila material** · Source 1,
+  Strand A · Sanskrit · seat: a recension audit · met inside
+  V-18's failure (1,025 against Śākala's 1,028).
+- **QV-9 · Paippalāda Atharvaveda** · Source 1, Strand A ·
+  Sanskrit · seat: a recension audit beside QV-8 · met as the
+  surviving second Atharvan line.
+- **QV-10 · Individual Yajurveda Saṃhitās** · Source 1,
+  Strand A · Sanskrit · seat: a per-Saṃhitā census audit ·
+  met in the branch/count claims (V-11/V-12 seats).
+- **QV-11 · Sāmaveda chant-books / Gāna corpus** · Source 1,
+  Strand A · Sanskrit · seat: a sung-corpus audit · met behind
+  the Sāmaveda count claims.
+- **QV-12 · Sirr-i-Akbar / Oupnek'hat relay corpus** ·
+  Source 1, Strand A · Persian · Latin · seat: a translation-
+  relay audit · met in V-32's parting (50 against 52).
+- **QV-13 · The Mitanni Indo-Aryan corpus** · Source 1,
+  Strand A · Indo-Aryan in cuneiform transmission · seat: the
+  nearest neighbour to Source 8 (the Avesta) — a bridge blob
+  between this program's first and last seats · met at V-15's
+  anchor.
+- **QV-14 · Geldner and Witzel–Gotō German translation
+  corpora** · Source 1, Strand A · German over Sanskrit · seat:
+  a translation-corpus audit · met as edition seats of record.
+- **QV-15 · The lost-śākhā / Caraṇavyūha loss register** ·
+  Source 1, Strand A · Sanskrit · seat: a loss-register audit
+  (a canon read back from what survives — kin to Source 7's
+  remnant shape) · met in the śākhā-attrition claims, its cause
+  carried OPEN in the audit.
+
+*Strand B's entries (from ABC-ANALYSIS.md's closing ledger,
+entered 2026-12-08 on its landing; queued only, none run):*
+
+- **QB-1 · Ṛgveda Padapāṭha** · Source 1, Strand B · Sanskrit ·
+  seat: a separate-stream battery seat · met as the word-by-word
+  recitation stream beside the seated Saṃhitāpāṭha.
+- **QB-2 · Ṛgveda REE-encoding witness** · Source 1, Strand B ·
+  Sanskrit · seat: a witness-collation seat · met in the corpus
+  fetch.
+- **QB-3 · Bṛhadāraṇyaka-Śaṅkarabhāṣya commented version** ·
+  Source 1, Strand B · Sanskrit · seat: a commentarial-corpus
+  seat (kin to QV-1) · met as the bhāṣya-bearing TEI beside the
+  seated mūla.
+- **QB-4 · Chāndogya-comm TEI** · Source 1, Strand B ·
+  Sanskrit · seat: with QB-3 · met in the corpus fetch.
+- **QB-5 · The Taittirīya bhāṣya layer inside the seated TEI**
+  · Source 1, Strand B · Sanskrit · seat: an in-corpus layer
+  seat · met when the bhāṣya was excluded by element from the
+  seated mūla.
+- **QB-6 · Śvetāśvatara alternate edition + pada index** ·
+  Source 1, Strand B · Sanskrit · seat: a recension-variant
+  seat · met in the corpus fetch.
+- **QB-7 · TITUS collation versions** · Source 1, Strand B ·
+  Sanskrit · seat: a witness-collation seat · met as the second
+  machine-readable road.
+- **QB-8 · The four unseated principal Upanishads (Kauṣītaki,
+  Kena, Kaṭha, Muṇḍaka)** · Source 1, Strand B · Sanskrit ·
+  seat: completion of Source 1's own census under a new strike
+  · met as NOT REACHED (404 under six filename forms each) —
+  the ledger's first entries that are also a failure mark,
+  printed as both.
+- **QB-9 · The Devanagari streams** · Source 1, Strand B ·
+  Sanskrit · seat: the native-script battery seat · met as NOT
+  REACHED (GRETIL serves roman only); the native arms ran over
+  the IAST↔varnamala mapping, CONSTRUCTED, in their place.
+- **QB-10 · The sibling Saṃhitās (Sāmaveda · Yajurveda ·
+  Atharvaveda)** · Source 1, Strand B · Sanskrit · seat:
+  per-Saṃhitā battery seats (kin to QV-10/QV-11) · met as
+  weighed in Strand A, unrun in Strand B.
+- **QB-11 · The remainder of GRETIL's 4_upa directory** ·
+  Source 1, Strand B · Sanskrit · seat: a directory-census seat
+  · met in the corpus fetch.
+
+*Strand B bloom, logged by the Heart (V-01) on receipt: the 57
+FIND (SĀMAN = SOMA = 57 in Katapayadi decoding; ṚGVEDA =
+BRAHMAN = 57 in English ordinal) stands entered under
+ARITHMETICA in this register's §IV by cross-reference — a find
+at its tier (Sanskrit side CONSTRUCTED extension), bloomed
+upward, no doctrine seated. Source 1 ABC: UNBUILT in all three
+readings; 246 survivors, every one HYBRID-decomposed; NO CATCH —
+the Deep Dive does not fire for Source 1.*
+
+### Source 2 — The Pali Canon / Tipitaka (V-08)
+
+— *open.*
+
+### Source 3 — The Daodejing & Zhuangzi (V-04)
+
+— *open.*
+
+### Source 4 — The Confucian Analects (V-05)
+
+— *open.*
+
+### Source 5 — The Kojiki & Nihon Shoki (V-06 + V-26)
+
+— *open.*
+
+### Source 6 — The Guru Granth Sahib (V-09)
+
+— *open.*
+
+### Source 7 — The Jain Agamas (V-27)
+
+— *open.*
+
+### Source 8 — The Avesta (V-10)
+
+— *open.*
+
+---
+
 Colophon: opened by the desk at the founder's orders of
 2026-12-08 (17:43 and 17:44 EST, the research-group law and the
 seven-arts framework; 18:30 EST, the commission; 18:33 EST, the
