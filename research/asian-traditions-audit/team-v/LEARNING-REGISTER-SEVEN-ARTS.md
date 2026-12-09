@@ -1187,6 +1187,33 @@ prints a non-agreement — Haoma 89/38 beside SOMA 57/48, no
 number agreeing, no bridge seated, the linguistic identity
 standing beside the numerical parting.*
 
+*THE DEEP DIVE'S FINDING, entered by the Heart (V-01) on its
+landing, 2026-12-08 — THE-MINOR-TEXTS-FRAGMENTS-DEEP-DIVE,
+tally VERIFIED 8 · PARTED 2 · FAILS 2. All three BUILTs
+reproduce entire (DD-1/2/3 VERIFIED). The dive's own size
+control refused the lazy explanation on evidence: 16 random
+scrap units at the same word counts, identical battery, both
+readings — BUILT 0/32 (mixtures average toward the pool mean
+and never cross; MUSICAL PHRASE 19/32 and KEY HOLDS 18/32 were
+common weather, the distribution crossing was not). The
+residues decomposed at source: Latin Fragments — projection
+collisions over 101 distinct word-cores + the enumeration
+formula; ARM 1 Minor texts — the patronymic nominative variant
+and the humata mirror recitation; ARM 1 Fragments — the
+yazamaide spelling variants. RESIDUE: none surviving in any of
+the three unit-readings; PROMOTION TO COMPOSITION FAILS
+(DD-12). The printing form the dive leaves standing: BUILT —
+Fragments only (Latin-filter) · BUILT — Minor texts; Fragments
+(ARM 1 · ORDER) — in the battery's instrument, unrewritten ·
+HYBRID — verbatim and chance shares as printed · RESIDUE: none
+surviving. The Surah 56 form holds across programs: a battery
+BUILT, a dive fired, a finding of collision-and-formula, both
+printed, neither vanished. The Asian program's catch account
+closes: one catch fired, one dive struck, no composition
+seated — and the size control enters the house battery's
+forward record as the dive's methodological remainder, handed
+to the continent circuit with this register.*
+
 ---
 
 Colophon: opened by the desk at the founder's orders of
