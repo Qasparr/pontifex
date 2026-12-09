@@ -1,0 +1,84 @@
+PONTIFEX WEIGHING — THE PALI CANON / TIPITAKA (Pali)
+================================================================
+TABLE (a) — PALI VARNAMALA ORDER (ATTESTED as order), 41 seats:
+  1.a 2.ā 3.i 4.ī 5.u 6.ū 7.e 8.o 9.k 10.kh 11.g 12.gh 13.ṅ 14.c 15.ch 16.j 17.jh 18.ñ 19.ṭ 20.ṭh 21.ḍ 22.ḍh 23.ṇ 24.t 25.th 26.d 27.dh 28.n 29.p 30.ph 31.b 32.bh 33.m 34.y 35.r 36.l 37.v 38.s 39.h 40.ḷ 41.ṃ
+TABLE (b) — POSITION BANK (DERIVED from Table (a) at every appearance): value = 1-based position, summed.
+Pali seats NO attested letter-value system at this desk (Assignment SSV): ARM 2 prints NOT-SEATED.
+Katapayadi lines are a SANSKRIT-bank comparison, labelled, never Pali's own.
+
+  BUDDHA (buddha): tokens ['b', 'u', 'd', 'dh', 'a']
+      position bank (DERIVED): [31, 5, 26, 27, 1] = 90 · English ordinal: 40
+      Katapayadi (Sanskrit-bank comparison): digits units-first [3, 9] -> 93
+      Reasoning: the Awakened One — the canon's centre
+  DHAMMA (dhamma): tokens ['dh', 'a', 'm', 'm', 'a']
+      position bank (DERIVED): [27, 1, 33, 33, 1] = 95 · English ordinal: 40
+      Katapayadi (Sanskrit-bank comparison): digits units-first [9, 5] -> 59
+      Reasoning: the teaching; second refuge
+  SANGHA (saṅgha): tokens ['s', 'a', 'ṅ', 'gh', 'a']
+      position bank (DERIVED): [38, 1, 13, 12, 1] = 65 · English ordinal: 50
+      Katapayadi (Sanskrit-bank comparison): digits units-first [7, 4] -> 47
+      Reasoning: the community; third refuge — printed in the Pali spelling sangha (niggahita before gh)
+  NIBBANA (nibbāna): tokens ['n', 'i', 'b', 'b', 'ā', 'n', 'a']
+      position bank (DERIVED): [28, 3, 31, 31, 2, 28, 1] = 124 · English ordinal: 43
+      Katapayadi (Sanskrit-bank comparison): digits units-first [0, 3, 0] -> 30
+      Reasoning: the goal; the Sanskrit cognate NIRVANA is weighed beside it as a labelled comparison only
+  TIPITAKA (tipiṭaka): tokens ['t', 'i', 'p', 'i', 'ṭ', 'a', 'k', 'a']
+      position bank (DERIVED): [24, 3, 29, 3, 19, 1, 9, 1] = 89 · English ordinal: 87
+      Katapayadi (Sanskrit-bank comparison): digits units-first [6, 1, 1, 1] -> 1116
+      Reasoning: the canon's own name — 'three baskets' — the corpus of record itself
+  SUTTA (sutta): tokens ['s', 'u', 't', 't', 'a']
+      position bank (DERIVED): [38, 5, 24, 24, 1] = 92 · English ordinal: 81
+      Katapayadi (Sanskrit-bank comparison): digits units-first [7, 6] -> 67
+      Reasoning: the discourse basket's unit; the seated corpus is the Sutta Pitaka entire
+  VINAYA (vinaya): tokens ['v', 'i', 'n', 'a', 'y', 'a']
+      position bank (DERIVED): [37, 3, 28, 1, 34, 1] = 104 · English ordinal: 72
+      Katapayadi (Sanskrit-bank comparison): digits units-first [4, 0, 1] -> 104
+      Reasoning: the discipline basket — met in the bilara tree, NOT seated as corpus (Queued Seats)
+  ABHIDHAMMA (abhidhamma): tokens ['a', 'bh', 'i', 'dh', 'a', 'm', 'm', 'a']
+      position bank (DERIVED): [1, 32, 3, 27, 1, 33, 33, 1] = 131 · English ordinal: 60
+      Katapayadi (Sanskrit-bank comparison): digits units-first [0, 4, 9, 5] -> 5940
+      Reasoning: the higher-teaching basket — met, NOT seated as corpus (Queued Seats)
+  ARAHANT (arahant): tokens ['a', 'r', 'a', 'h', 'a', 'n', 't']
+      position bank (DERIVED): [1, 35, 1, 39, 1, 28, 24] = 129 · English ordinal: 63
+      Katapayadi (Sanskrit-bank comparison): digits units-first [0, 2, 8] -> 820
+      Reasoning: the worthy one, in the Pali form; the stem ARHAT is weighed beside it, labelled
+  ARHAT (arhat): tokens ['a', 'r', 'h', 'a', 't']
+      position bank (DERIVED): [1, 35, 39, 1, 24] = 100 · English ordinal: 48
+      Katapayadi (Sanskrit-bank comparison): digits units-first [0, 8] -> 80
+      Reasoning: the stem form, printed beside ARAHANT, not merged with it
+  KAMMA (kamma): tokens ['k', 'a', 'm', 'm', 'a']
+      position bank (DERIVED): [9, 1, 33, 33, 1] = 77 · English ordinal: 39
+      Katapayadi (Sanskrit-bank comparison): digits units-first [1, 5] -> 51
+      Reasoning: action — Pali form of the word the Sanskrit seat spells karma
+  SAMSARA (saṃsāra): tokens ['s', 'a', 'ṃ', 's', 'ā', 'r', 'a']
+      position bank (DERIVED): [38, 1, 41, 38, 2, 35, 1] = 156 · English ordinal: 72
+      Katapayadi (Sanskrit-bank comparison): digits units-first [7, 7, 2] -> 277
+      Reasoning: the wandering-on; printed in the Pali stream's own glyph seat (samsara with niggahita)
+  ANATTA (anattā): tokens ['a', 'n', 'a', 't', 't', 'ā']
+      position bank (DERIVED): [1, 28, 1, 24, 24, 2] = 80 · English ordinal: 57
+      Katapayadi (Sanskrit-bank comparison): digits units-first [0, 0, 6] -> 600
+      Reasoning: not-self — the doctrine's signature teaching
+  PATICCA-SAMUPPADA (paṭicca-samuppāda): tokens ['p', 'a', 'ṭ', 'i', 'c', 'c', 'a', 's', 'a', 'm', 'u', 'p', 'p', 'ā', 'd', 'a']
+      position bank (DERIVED): [29, 1, 19, 3, 14, 14, 1, 38, 1, 33, 5, 29, 29, 2, 26, 1] = 245 · English ordinal: 145
+      Katapayadi (Sanskrit-bank comparison): digits units-first [1, 1, 6, 7, 5, 1, 8] -> 8157611
+      Reasoning: dependent origination; hyphen handling printed at tokenize(): the hyphen is dropped, the compound weighed continuous, and its members weighed separately below
+  PATICCA (member 1) (paṭicca): tokens ['p', 'a', 'ṭ', 'i', 'c', 'c', 'a']
+      position bank (DERIVED): [29, 1, 19, 3, 14, 14, 1] = 81 · English ordinal: 53
+      Katapayadi (Sanskrit-bank comparison): digits units-first [1, 1, 6] -> 611
+      Reasoning: first member of the compound, weighed on its own for the hyphen accounting
+  SAMUPPADA (member 2) (samuppāda): tokens ['s', 'a', 'm', 'u', 'p', 'p', 'ā', 'd', 'a']
+      position bank (DERIVED): [38, 1, 33, 5, 29, 29, 2, 26, 1] = 164 · English ordinal: 92
+      Katapayadi (Sanskrit-bank comparison): digits units-first [7, 5, 1, 8] -> 8157
+      Reasoning: second member of the compound, weighed on its own for the hyphen accounting
+  NIRVANA (Sanskrit spelling) (nirvāṇa): tokens ['n', 'i', 'r', 'v', 'ā', 'ṇ', 'a']
+      position bank (DERIVED): [28, 3, 35, 37, 2, 23, 1] = 129 · English ordinal: 79
+      Katapayadi (Sanskrit-bank comparison): digits units-first [0, 4, 5] -> 540
+      Reasoning: the Sanskrit cognate of NIBBANA — a comparison seat, labelled; its position-bank line uses the PALI order over the shared letters and prints as comparison only
+
+BRIDGES — exact agreement only; near misses at their distance:
+  FIND: KAMMA = 77 in the DERIVED Pali position bank agrees with AXONEME = 77 English ordinal = Hebrew = 77 mispar hechrechi (house bridge doctrine, 2026-10-07) — both banks named; the Pali side is DERIVED, printed at that tier.
+  FIND (Sanskrit-bank comparison): BUDDHA Katapayadi = 93 agrees with thelema = 93 Greek isopsephy (Quran audit, ATTESTED in its court) — the comparison bank is Sanskrit, labelled, never Pali's own.
+  NEAR MISS: DHAMMA position bank (DERIVED) = 95, distance 2 from 93 — printed as a near miss, never smoothed into a bridge.
+  NEAR MISS: SUTTA position bank (DERIVED) = 92, distance 1 from 93 — printed as a near miss, never smoothed into a bridge.
+
+DONE.

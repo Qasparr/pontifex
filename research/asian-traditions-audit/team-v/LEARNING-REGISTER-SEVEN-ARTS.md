@@ -437,7 +437,115 @@ the Deep Dive does not fire for Source 1.*
 
 ### Source 2 — The Pali Canon / Tipitaka (V-08)
 
-— *open.*
+*Strand A's entries, entered 2026-12-08 from MAGVS-AUDIT.md
+§VIII on its landing (tally of record: 36 claims — VERIFIED 20 ·
+PARTED 10 · DESCRIBED 5 · FAILS 1, the one failure the absolute
+"closed and unchanged since Aluvihāra"). Strand B's entries join
+them when its report lands. Queued only.*
+
+- **QP-1 · The Aṭṭhakathā commentarial corpus entire** ·
+  Source 2, Strand A · Pali (from Sinhala sources) · seat: a
+  commentary-corpus audit beside V-08 · met as a layer (P-13)
+  and as the attribution record at P-06/P-25.
+- **QP-2 · The Ṭīkā sub-commentaries** · Source 2, Strand A ·
+  Pali · seat: a sub-commentary seat under QP-1 · met at P-13's
+  binding coordinate and the Sixth Council's editing tail.
+- **QP-3 · The Chinese Āgama parallels as corpora** · Source 2,
+  Strand A · Classical Chinese (from lost Indian originals) ·
+  seat: comparative-corpus seats — nearest neighbour to this
+  program's Chinese benches (Sources 3/4) · met only as the
+  comparative witness at P-22/P-30.
+- **QP-4 · The Tibetan canon (Kangyur/Tengyur) as witness** ·
+  Source 2, Strand A · Classical Tibetan · seat: a
+  witness-corpus seat (cross-program) · met at P-30 as the
+  Vinaya witness surviving where Pali's sisters are fragmentary.
+- **QP-5 · The Gandhāran fragments entire** · Source 2,
+  Strand A · Gāndhārī (Kharoṣṭhī) · seat: a manuscript-corpus
+  seat · met as the oldest-manuscript witness at P-34.
+- **QP-6 · The Milindapañha as a corpus** · Source 2, Strand A
+  · Pali · seat: a Khuddaka-variant seat under V-08 · met as
+  the closure exhibit at P-11.
+- **QP-7 · Nettippakaraṇa and Peṭakopadesa as corpora** ·
+  Source 2, Strand A · Pali · seat: Khuddaka-variant seats
+  beside QP-6 · met as Burmese-seat additions (P-10) and
+  Sixth-Council canon-making (P-31).
+- **QP-8 · The Suttasaṅgaha** · Source 2, Strand A · Pali ·
+  seat: a Burmese-corpus seat · met as P-10's sub-parting — its
+  exact seat NOT REACHED in the audit's wells, printed as both
+  queue entry and unreached mark.
+- **QP-9 · The Sarvāstivāda Abhidharma's seven books (a
+  different seven) and the schools' Abhidharma corpora** ·
+  Source 2, Strand A · Sanskrit (in Chinese/Tibetan witness in
+  part) · seat: a comparative Abhidharma seat · met as P-05's
+  boundary — the parallel seven that is not the Pali seven.
+- **QP-10 · The CSCD, PTS, and Bilara edition corpora as
+  separate seats** · Source 2, Strand A · Pali (Burmese script ·
+  roman · digital segmented) · seat: edition-corpus seats · met
+  as seats and scope facts at P-15–P-18/P-36; no edition was
+  collated by this strike.
+- **QP-11 · The Visuddhimagga as a corpus** · Source 2,
+  Strand A · Pali · seat: a commentary-corpus seat beside QP-1
+  · met as Buddhaghosa's seat-fact at P-12.
+- **QP-12 · The chronicles as corpora (Dīpavaṃsa, Mahāvaṃsa,
+  the vaṃsa literature)** · Source 2, Strand A · Pali · seat: a
+  chronicle-corpus seat · met as wells — the writing-down
+  verses, the 218-year interval, Buddhaghosa's biography all
+  rest on them (P-09/P-12/P-19).
+- **QP-13 · The Fifth Council / Mandalay marble canon (729
+  Kuthodaw slabs)** · Source 2, Strand A · Pali (Burmese
+  script, in stone) · seat: an edition seat beside QP-10 · met
+  as the Fifth in P-14's count.
+- **QP-14 · The Pyu Pali fragments (gold-plate, 5th–6th c.
+  CE)** · Source 2, Strand A · Pali (Brahmi-derived script) ·
+  seat: a manuscript-witness seat beside QP-5 · met as P-35's
+  parting exhibit.
+- **QP-15 · The lost island recensions — Abhayagiri and
+  Jetavana canons** · Source 2, Strand A · Pali (lost) · seat:
+  a loss-register seat (a census of the vanished, marked never
+  vanished — kin to QV-15) · met as the audit's OPEN Why: their
+  contents are the named unrecoverable.
+
+*Strand B's entries (from ABC-ANALYSIS.md §V, entered
+2026-12-08 on its landing; queued only, none run):*
+
+- **QB2-1 · The Vinaya bilara tree** · Source 2, Strand B ·
+  Pali · seat: a basket-completion battery seat · met in the
+  corpus fetch (422 files, 6,788,863 B — met, unseated; the
+  Sutta Piṭaka entire was the seated spine).
+- **QB2-2 · The Abhidhamma bilara tree** · Source 2, Strand B ·
+  Pali · seat: with QB2-1 · met in the corpus fetch (1,102
+  files, 11,192,917 B — met, unseated).
+- **QB2-3 · The commentarial comment/pli seats** · Source 2,
+  Strand B · Pali · seat: the battery's commentarial seat (kin
+  to QP-1) · met in the bilara tree.
+- **QB2-4 · The script-stream corpora (Sinhala · Burmese ·
+  Thai · Khmer · Devanagari)** · Source 2, Strand B · Pali in
+  five scripts · seat: native-script battery seats · met as NOT
+  REACHED (roman is the seated stream; no substitution).
+- **QB2-5 · The CSCD corpus as a separate seat** · Source 2,
+  Strand B · Pali (Burmese-script edition) · seat: an
+  edition-witness seat (kin to QP-10) · met as NOT REACHED —
+  the bilara road seated the corpus first.
+- **QB2-6 · The parallel witness trees (root/san · root/lzh ·
+  translation/en)** · Source 2, Strand B · Sanskrit · Classical
+  Chinese · English · seat: witness-corpus battery seats (kin
+  to QP-3/QP-4) · met in the bilara repository's own tree.
+- **QB2-7 · The variant/pli tree** · Source 2, Strand B · Pali
+  · seat: a variant-apparatus seat · met in the bilara tree.
+
+*Strand B blooms, logged by the Heart (V-01) on receipt: two
+FINDs at their tiers, no doctrine seated — (1) KAMMA = 77 in
+the DERIVED Pali letter-position bank, agreeing with AXONEME
+77 English ordinal and עז 77 Hebrew, both banks named, Pali
+side DERIVED; (2) BUDDHA = 93 in the labelled Sanskrit-bank
+Katapayadi comparison (never Pali's own), agreeing with
+θέλημα 93 Greek isopsephy, CONSTRUCTED extension tier. Near
+misses printed: SUTTA 92 (distance 1 from 93), DHAMMA 95
+(distance 2). Source 2 ABC: Latin-filter UNBUILT (4,623,148
+notes) · ARM 1 ORDER UNBUILT (11,621,193 notes) · ARM 2 VALUE
+NOT-SEATED at its coordinate per §V — 1,181 survivors, every
+one HYBRID-decomposed, RESIDUE: none surviving; NO CATCH — the
+Deep Dive does not fire for Source 2.*
 
 ### Source 3 — The Daodejing & Zhuangzi (V-04)
 
