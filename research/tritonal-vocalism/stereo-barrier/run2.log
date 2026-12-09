@@ -1,0 +1,9 @@
+source: /home/hatch/workspace/resonance/studio-runs/kagami-ketto-run1/final-strike/01-full-render-kagami-kettou-final-strike.wav (48000 Hz, 12240001 samples/channel)
+A delivered: /home/hatch/workspace/your_files/stereo-barrier-A-master-as-is.wav /home/hatch/workspace/your_files/stereo-barrier-A-master-as-is.mp3
+stage 1+2 done: M/S + freq-dependent widening
+stage 3 done: near-field cross-feed
+stage 4 done: gentle side allpass decorrelation
+stage 5 done: sparse early reflections
+stage 6: pre-norm -12.68 LUFS; limiter ceiling 0.32 dBTP; post-limit -12.66 LUFS -> gain -1.34 dB
+stage 6: residue trim -0.887 dB (TP was -0.113)
+B delivered: /home/hatch/workspace/your_files/stereo-barrier-B-tritonal-chain.wav /home/hatch/workspace/your_files/stereo-barrier-B-tritonal-chain.mp3
