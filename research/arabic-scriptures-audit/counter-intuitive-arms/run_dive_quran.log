@@ -1,0 +1,11 @@
+JOINTS DEEP DIVE — QURAN
+================================================================
+Line-crossers: 8; weighed (top 6): 6
+[ST7-JNT-O] Surah 5 المائدة: maximal len 27 x2 frame-cov 74.1% controls 0/0 residue '' seats ['5:46']
+[ST8-JNTR-O] Surah 5 المائدة: maximal len 27 x2 frame-cov 74.1% controls 0/0 residue '' seats ['5:46']
+[ST7-JNT-V] Surah 5 المائدة: maximal len 26 x2 frame-cov 76.9% controls 0/0 residue '' seats ['5:46']
+[ST7-JNT-V] Surah 33 الأحزاب: maximal len 26 x2 frame-cov 65.4% controls 0/0 residue 'AAEFAAEAA' seats ['33:55']
+[ST8-JNTR-V] Surah 5 المائدة: maximal len 26 x2 frame-cov 76.9% controls 0/0 residue '' seats ['5:46']
+[ST7-JNT-V] Surah 24 النور: maximal len 24 x2 frame-cov 50.0% controls 0/0 residue 'AAFEAEFAAFEA' seats ['24:61']
+DD-6 sets: forward 5 · retro-reversed 3 · shared 3
+WROTE results/quran_joints_dd_results.json

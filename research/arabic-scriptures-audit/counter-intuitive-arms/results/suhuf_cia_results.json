@@ -1,0 +1,2246 @@
+{
+ "source": "suhuf",
+ "tongue": "arabic",
+ "scope": "The attestation micro-corpus (Q 87:18–19, 53:36–37, 20:133, 98:2) as seated by the Suhuf audit. SMALL-CORPUS WARNING: at ~150 notes the calibrated tests are DESCRIPTIVE, not probative. For the Suhuf themselves the native verdict stands NO CORPUS, as in the sibling audit — no text is extant to test",
+ "cross": {
+  "order_ranking": [
+   "A",
+   "F",
+   "E",
+   "C",
+   "B",
+   "D",
+   "G"
+  ],
+  "value_ranking": [
+   "A",
+   "B",
+   "E",
+   "F",
+   "C",
+   "D",
+   "G"
+  ],
+  "pi_OV": {
+   "A": "A",
+   "F": "B",
+   "E": "E",
+   "C": "F",
+   "B": "C",
+   "D": "D",
+   "G": "G"
+  },
+  "pi_VO": {
+   "A": "A",
+   "B": "F",
+   "E": "E",
+   "F": "C",
+   "C": "B",
+   "D": "D",
+   "G": "G"
+  }
+ },
+ "paths": {
+  "ST2-RETRO-O": {
+   "path": "ST2-RETRO-O",
+   "station": "II",
+   "definition": "RETRO: the base stream read backwards; segments, words and notes reversed; provenance rides reversed",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "distribution": {
+      "notes": 152,
+      "counts": {
+       "A": 55,
+       "B": 8,
+       "C": 17,
+       "D": 7,
+       "E": 28,
+       "F": 31,
+       "G": 6
+      },
+      "pct": {
+       "A": 36.2,
+       "B": 5.3,
+       "C": 11.2,
+       "D": 4.6,
+       "E": 18.4,
+       "F": 20.4,
+       "G": 3.9
+      },
+      "chi2": 17.69,
+      "chi2_p": 0.007042919663850436,
+      "tvd": 0.149,
+      "test3": "NOT ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "E",
+      "modal_share_pct": 36.2,
+      "segments": 6,
+      "segment_agreement_pct": 83.3,
+      "tonal_concentration_pct": 76.1,
+      "stability_criteria_met": true,
+      "tvd": 0.149
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "PROSE REPEATS ONLY",
+     "built": false,
+     "phrases": {
+      "distinct_maximal_repeats": 1,
+      "sieve_i_identical_core": 0,
+      "sieve_ii_formula_coverage": 1,
+      "testable_after_i_ii": 0,
+      "sieve_iii_control_survivors": 0,
+      "sieve_iv_word_carried": 0,
+      "survivors": []
+     }
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Attestation micro-corpus"
+   ],
+   "notfreq_units": [
+    "Attestation micro-corpus"
+   ],
+   "musical_units": [],
+   "survivors": [],
+   "stage_b_units": [
+    "Attestation micro-corpus"
+   ],
+   "pooled": {
+    "notes": 152,
+    "distribution": {
+     "notes": 152,
+     "counts": {
+      "A": 55,
+      "B": 8,
+      "C": 17,
+      "D": 7,
+      "E": 28,
+      "F": 31,
+      "G": 6
+     },
+     "pct": {
+      "A": 36.2,
+      "B": 5.3,
+      "C": 11.2,
+      "D": 4.6,
+      "E": 18.4,
+      "F": 20.4,
+      "G": 3.9
+     },
+     "chi2": 17.69,
+     "chi2_p": 0.007042919663850436,
+     "tvd": 0.149,
+     "test3": "NOT ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "E",
+     "modal_share_pct": 36.2,
+     "segments": 6,
+     "segment_agreement_pct": 83.3,
+     "tonal_concentration_pct": 76.1,
+     "stability_criteria_met": true,
+     "tvd": 0.149
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (ST2-RETRO-O)"
+  },
+  "ST3-INVA-O": {
+   "path": "ST3-INVA-O",
+   "station": "III",
+   "definition": "INVERSE-A: every seat s -> (-s) mod 7 over the base stream (A fixed; B<->G, C<->F, D<->E)",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "distribution": {
+      "notes": 152,
+      "counts": {
+       "A": 55,
+       "B": 6,
+       "C": 31,
+       "D": 28,
+       "E": 7,
+       "F": 17,
+       "G": 8
+      },
+      "pct": {
+       "A": 36.2,
+       "B": 3.9,
+       "C": 20.4,
+       "D": 18.4,
+       "E": 4.6,
+       "F": 11.2,
+       "G": 5.3
+      },
+      "chi2": 17.69,
+      "chi2_p": 0.007042919663850436,
+      "tvd": 0.149,
+      "test3": "NOT ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "E",
+      "modal_share_pct": 36.2,
+      "segments": 6,
+      "segment_agreement_pct": 83.3,
+      "tonal_concentration_pct": 76.1,
+      "stability_criteria_met": true,
+      "tvd": 0.149
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "PROSE REPEATS ONLY",
+     "built": false,
+     "phrases": {
+      "distinct_maximal_repeats": 1,
+      "sieve_i_identical_core": 0,
+      "sieve_ii_formula_coverage": 1,
+      "testable_after_i_ii": 0,
+      "sieve_iii_control_survivors": 0,
+      "sieve_iv_word_carried": 0,
+      "survivors": []
+     }
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Attestation micro-corpus"
+   ],
+   "notfreq_units": [
+    "Attestation micro-corpus"
+   ],
+   "musical_units": [],
+   "survivors": [],
+   "stage_b_units": [
+    "Attestation micro-corpus"
+   ],
+   "pooled": {
+    "notes": 152,
+    "distribution": {
+     "notes": 152,
+     "counts": {
+      "A": 55,
+      "B": 6,
+      "C": 31,
+      "D": 28,
+      "E": 7,
+      "F": 17,
+      "G": 8
+     },
+     "pct": {
+      "A": 36.2,
+      "B": 3.9,
+      "C": 20.4,
+      "D": 18.4,
+      "E": 4.6,
+      "F": 11.2,
+      "G": 5.3
+     },
+     "chi2": 17.69,
+     "chi2_p": 0.007042919663850436,
+     "tvd": 0.149,
+     "test3": "NOT ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "E",
+     "modal_share_pct": 36.2,
+     "segments": 6,
+     "segment_agreement_pct": 83.3,
+     "tonal_concentration_pct": 76.1,
+     "stability_criteria_met": true,
+     "tvd": 0.149
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (ST3-INVA-O)"
+  },
+  "ST4-RINV-O": {
+   "path": "ST4-RINV-O",
+   "station": "IV",
+   "definition": "RETRO-INVERSE: INVERSE-A laid over RETRO — both turns together",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "distribution": {
+      "notes": 152,
+      "counts": {
+       "A": 55,
+       "B": 6,
+       "C": 31,
+       "D": 28,
+       "E": 7,
+       "F": 17,
+       "G": 8
+      },
+      "pct": {
+       "A": 36.2,
+       "B": 3.9,
+       "C": 20.4,
+       "D": 18.4,
+       "E": 4.6,
+       "F": 11.2,
+       "G": 5.3
+      },
+      "chi2": 17.69,
+      "chi2_p": 0.007042919663850436,
+      "tvd": 0.149,
+      "test3": "NOT ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "E",
+      "modal_share_pct": 36.2,
+      "segments": 6,
+      "segment_agreement_pct": 83.3,
+      "tonal_concentration_pct": 76.1,
+      "stability_criteria_met": true,
+      "tvd": 0.149
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "PROSE REPEATS ONLY",
+     "built": false,
+     "phrases": {
+      "distinct_maximal_repeats": 1,
+      "sieve_i_identical_core": 0,
+      "sieve_ii_formula_coverage": 1,
+      "testable_after_i_ii": 0,
+      "sieve_iii_control_survivors": 0,
+      "sieve_iv_word_carried": 0,
+      "survivors": []
+     }
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Attestation micro-corpus"
+   ],
+   "notfreq_units": [
+    "Attestation micro-corpus"
+   ],
+   "musical_units": [],
+   "survivors": [],
+   "stage_b_units": [
+    "Attestation micro-corpus"
+   ],
+   "pooled": {
+    "notes": 152,
+    "distribution": {
+     "notes": 152,
+     "counts": {
+      "A": 55,
+      "B": 6,
+      "C": 31,
+      "D": 28,
+      "E": 7,
+      "F": 17,
+      "G": 8
+     },
+     "pct": {
+      "A": 36.2,
+      "B": 3.9,
+      "C": 20.4,
+      "D": 18.4,
+      "E": 4.6,
+      "F": 11.2,
+      "G": 5.3
+     },
+     "chi2": 17.69,
+     "chi2_p": 0.007042919663850436,
+     "tvd": 0.149,
+     "test3": "NOT ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "E",
+     "modal_share_pct": 36.2,
+     "segments": 6,
+     "segment_agreement_pct": 83.3,
+     "tonal_concentration_pct": 76.1,
+     "stability_criteria_met": true,
+     "tvd": 0.149
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (ST4-RINV-O)"
+  },
+  "ST7-JNT-O": {
+   "path": "ST7-JNT-O",
+   "station": "VII",
+   "definition": "JOINTS (three-family court): seat-to-seat bigram phrases sieved against the symbol-shuffle, joint-shuffle and WORD-shuffle courts, seed 777; testable at length >= 10 joints, or 8-9 at >= 5 occurrences",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "joints_verdict": "NO JOINT RECURRENCE ABOVE BASELINE",
+     "census": {
+      "bigram_notes": 146,
+      "distinct_joint_phrases_ge8": 0,
+      "recurrences": []
+     },
+     "witness": {
+      "bigrams": 146,
+      "chi2": 61.59,
+      "tvd": 0.2549
+     }
+    }
+   ],
+   "recurrence_units": [],
+   "survivors": [],
+   "prose_carried": [],
+   "verdict": "NO JOINT RECURRENCE ABOVE BASELINE (ST7-JNT-O)"
+  },
+  "ST8-JNTR-O": {
+   "path": "ST8-JNTR-O",
+   "station": "VIII",
+   "definition": "JOINTS-RETRO (three-family court): the JOINTS census over the RETRO stream",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "joints_verdict": "NO JOINT RECURRENCE ABOVE BASELINE",
+     "census": {
+      "bigram_notes": 146,
+      "distinct_joint_phrases_ge8": 0,
+      "recurrences": []
+     },
+     "witness": {
+      "bigrams": 146,
+      "chi2": 61.59,
+      "tvd": 0.2549
+     }
+    }
+   ],
+   "recurrence_units": [],
+   "survivors": [],
+   "prose_carried": [],
+   "verdict": "NO JOINT RECURRENCE ABOVE BASELINE (ST8-JNTR-O)"
+  },
+  "ST2-RETRO-V": {
+   "path": "ST2-RETRO-V",
+   "station": "II",
+   "definition": "RETRO: the base stream read backwards; segments, words and notes reversed; provenance rides reversed",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "distribution": {
+      "notes": 152,
+      "counts": {
+       "A": 58,
+       "B": 26,
+       "C": 17,
+       "D": 8,
+       "E": 23,
+       "F": 18,
+       "G": 2
+      },
+      "pct": {
+       "A": 38.2,
+       "B": 17.1,
+       "C": 11.2,
+       "D": 5.3,
+       "E": 15.1,
+       "F": 11.8,
+       "G": 1.3
+      },
+      "chi2": 13.68,
+      "chi2_p": 0.03343947198124546,
+      "tvd": 0.1223,
+      "test3": "NOT ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "E",
+      "modal_share_pct": 38.2,
+      "segments": 6,
+      "segment_agreement_pct": 100.0,
+      "tonal_concentration_pct": 85.7,
+      "stability_criteria_met": true,
+      "tvd": 0.1223
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "PROSE REPEATS ONLY",
+     "built": false,
+     "phrases": {
+      "distinct_maximal_repeats": 1,
+      "sieve_i_identical_core": 0,
+      "sieve_ii_formula_coverage": 1,
+      "testable_after_i_ii": 0,
+      "sieve_iii_control_survivors": 0,
+      "sieve_iv_word_carried": 0,
+      "survivors": []
+     }
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Attestation micro-corpus"
+   ],
+   "notfreq_units": [
+    "Attestation micro-corpus"
+   ],
+   "musical_units": [],
+   "survivors": [],
+   "stage_b_units": [
+    "Attestation micro-corpus"
+   ],
+   "pooled": {
+    "notes": 152,
+    "distribution": {
+     "notes": 152,
+     "counts": {
+      "A": 58,
+      "B": 26,
+      "C": 17,
+      "D": 8,
+      "E": 23,
+      "F": 18,
+      "G": 2
+     },
+     "pct": {
+      "A": 38.2,
+      "B": 17.1,
+      "C": 11.2,
+      "D": 5.3,
+      "E": 15.1,
+      "F": 11.8,
+      "G": 1.3
+     },
+     "chi2": 13.68,
+     "chi2_p": 0.03343947198124546,
+     "tvd": 0.1223,
+     "test3": "NOT ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "E",
+     "modal_share_pct": 38.2,
+     "segments": 6,
+     "segment_agreement_pct": 100.0,
+     "tonal_concentration_pct": 85.7,
+     "stability_criteria_met": true,
+     "tvd": 0.1223
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (ST2-RETRO-V)"
+  },
+  "ST3-INVA-V": {
+   "path": "ST3-INVA-V",
+   "station": "III",
+   "definition": "INVERSE-A: every seat s -> (-s) mod 7 over the base stream (A fixed; B<->G, C<->F, D<->E)",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "distribution": {
+      "notes": 152,
+      "counts": {
+       "A": 58,
+       "B": 2,
+       "C": 18,
+       "D": 23,
+       "E": 8,
+       "F": 17,
+       "G": 26
+      },
+      "pct": {
+       "A": 38.2,
+       "B": 1.3,
+       "C": 11.8,
+       "D": 15.1,
+       "E": 5.3,
+       "F": 11.2,
+       "G": 17.1
+      },
+      "chi2": 13.68,
+      "chi2_p": 0.03343947198124546,
+      "tvd": 0.1223,
+      "test3": "NOT ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "E",
+      "modal_share_pct": 38.2,
+      "segments": 6,
+      "segment_agreement_pct": 100.0,
+      "tonal_concentration_pct": 75.5,
+      "stability_criteria_met": true,
+      "tvd": 0.1223
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "PROSE REPEATS ONLY",
+     "built": false,
+     "phrases": {
+      "distinct_maximal_repeats": 1,
+      "sieve_i_identical_core": 0,
+      "sieve_ii_formula_coverage": 1,
+      "testable_after_i_ii": 0,
+      "sieve_iii_control_survivors": 0,
+      "sieve_iv_word_carried": 0,
+      "survivors": []
+     }
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Attestation micro-corpus"
+   ],
+   "notfreq_units": [
+    "Attestation micro-corpus"
+   ],
+   "musical_units": [],
+   "survivors": [],
+   "stage_b_units": [
+    "Attestation micro-corpus"
+   ],
+   "pooled": {
+    "notes": 152,
+    "distribution": {
+     "notes": 152,
+     "counts": {
+      "A": 58,
+      "B": 2,
+      "C": 18,
+      "D": 23,
+      "E": 8,
+      "F": 17,
+      "G": 26
+     },
+     "pct": {
+      "A": 38.2,
+      "B": 1.3,
+      "C": 11.8,
+      "D": 15.1,
+      "E": 5.3,
+      "F": 11.2,
+      "G": 17.1
+     },
+     "chi2": 13.68,
+     "chi2_p": 0.03343947198124546,
+     "tvd": 0.1223,
+     "test3": "NOT ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "E",
+     "modal_share_pct": 38.2,
+     "segments": 6,
+     "segment_agreement_pct": 100.0,
+     "tonal_concentration_pct": 75.5,
+     "stability_criteria_met": true,
+     "tvd": 0.1223
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (ST3-INVA-V)"
+  },
+  "ST4-RINV-V": {
+   "path": "ST4-RINV-V",
+   "station": "IV",
+   "definition": "RETRO-INVERSE: INVERSE-A laid over RETRO — both turns together",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "distribution": {
+      "notes": 152,
+      "counts": {
+       "A": 58,
+       "B": 2,
+       "C": 18,
+       "D": 23,
+       "E": 8,
+       "F": 17,
+       "G": 26
+      },
+      "pct": {
+       "A": 38.2,
+       "B": 1.3,
+       "C": 11.8,
+       "D": 15.1,
+       "E": 5.3,
+       "F": 11.2,
+       "G": 17.1
+      },
+      "chi2": 13.68,
+      "chi2_p": 0.03343947198124546,
+      "tvd": 0.1223,
+      "test3": "NOT ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "E",
+      "modal_share_pct": 38.2,
+      "segments": 6,
+      "segment_agreement_pct": 100.0,
+      "tonal_concentration_pct": 75.5,
+      "stability_criteria_met": true,
+      "tvd": 0.1223
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "PROSE REPEATS ONLY",
+     "built": false,
+     "phrases": {
+      "distinct_maximal_repeats": 1,
+      "sieve_i_identical_core": 0,
+      "sieve_ii_formula_coverage": 1,
+      "testable_after_i_ii": 0,
+      "sieve_iii_control_survivors": 0,
+      "sieve_iv_word_carried": 0,
+      "survivors": []
+     }
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Attestation micro-corpus"
+   ],
+   "notfreq_units": [
+    "Attestation micro-corpus"
+   ],
+   "musical_units": [],
+   "survivors": [],
+   "stage_b_units": [
+    "Attestation micro-corpus"
+   ],
+   "pooled": {
+    "notes": 152,
+    "distribution": {
+     "notes": 152,
+     "counts": {
+      "A": 58,
+      "B": 2,
+      "C": 18,
+      "D": 23,
+      "E": 8,
+      "F": 17,
+      "G": 26
+     },
+     "pct": {
+      "A": 38.2,
+      "B": 1.3,
+      "C": 11.8,
+      "D": 15.1,
+      "E": 5.3,
+      "F": 11.2,
+      "G": 17.1
+     },
+     "chi2": 13.68,
+     "chi2_p": 0.03343947198124546,
+     "tvd": 0.1223,
+     "test3": "NOT ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "E",
+     "modal_share_pct": 38.2,
+     "segments": 6,
+     "segment_agreement_pct": 100.0,
+     "tonal_concentration_pct": 75.5,
+     "stability_criteria_met": true,
+     "tvd": 0.1223
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (ST4-RINV-V)"
+  },
+  "ST7-JNT-V": {
+   "path": "ST7-JNT-V",
+   "station": "VII",
+   "definition": "JOINTS (three-family court): seat-to-seat bigram phrases sieved against the symbol-shuffle, joint-shuffle and WORD-shuffle courts, seed 777; testable at length >= 10 joints, or 8-9 at >= 5 occurrences",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "joints_verdict": "NO JOINT RECURRENCE ABOVE BASELINE",
+     "census": {
+      "bigram_notes": 146,
+      "distinct_joint_phrases_ge8": 0,
+      "recurrences": []
+     },
+     "witness": {
+      "bigrams": 146,
+      "chi2": 50.79,
+      "tvd": 0.239
+     }
+    }
+   ],
+   "recurrence_units": [],
+   "survivors": [],
+   "prose_carried": [],
+   "verdict": "NO JOINT RECURRENCE ABOVE BASELINE (ST7-JNT-V)"
+  },
+  "ST8-JNTR-V": {
+   "path": "ST8-JNTR-V",
+   "station": "VIII",
+   "definition": "JOINTS-RETRO (three-family court): the JOINTS census over the RETRO stream",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "joints_verdict": "NO JOINT RECURRENCE ABOVE BASELINE",
+     "census": {
+      "bigram_notes": 146,
+      "distinct_joint_phrases_ge8": 0,
+      "recurrences": []
+     },
+     "witness": {
+      "bigrams": 146,
+      "chi2": 50.79,
+      "tvd": 0.239
+     }
+    }
+   ],
+   "recurrence_units": [],
+   "survivors": [],
+   "prose_carried": [],
+   "verdict": "NO JOINT RECURRENCE ABOVE BASELINE (ST8-JNTR-V)"
+  },
+  "ST3-INVC-O": {
+   "path": "ST3-INVC-O",
+   "station": "III",
+   "definition": "INVERSE-C: the tongue's canonical order reversed, then dealt cyclically onto the seven seats as ORDER is dealt",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "distribution": {
+      "notes": 152,
+      "counts": {
+       "A": 6,
+       "B": 31,
+       "C": 28,
+       "D": 7,
+       "E": 17,
+       "F": 8,
+       "G": 55
+      },
+      "pct": {
+       "A": 3.9,
+       "B": 20.4,
+       "C": 18.4,
+       "D": 4.6,
+       "E": 11.2,
+       "F": 5.3,
+       "G": 36.2
+      },
+      "chi2": 17.69,
+      "chi2_p": 0.007042919663850438,
+      "tvd": 0.149,
+      "test3": "NOT ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "G",
+      "fifth": "D",
+      "modal_share_pct": 36.2,
+      "segments": 6,
+      "segment_agreement_pct": 83.3,
+      "tonal_concentration_pct": 76.1,
+      "stability_criteria_met": true,
+      "tvd": 0.149
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "PROSE REPEATS ONLY",
+     "built": false,
+     "phrases": {
+      "distinct_maximal_repeats": 1,
+      "sieve_i_identical_core": 0,
+      "sieve_ii_formula_coverage": 1,
+      "testable_after_i_ii": 0,
+      "sieve_iii_control_survivors": 0,
+      "sieve_iv_word_carried": 0,
+      "survivors": []
+     }
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Attestation micro-corpus"
+   ],
+   "notfreq_units": [
+    "Attestation micro-corpus"
+   ],
+   "musical_units": [],
+   "survivors": [],
+   "stage_b_units": [
+    "Attestation micro-corpus"
+   ],
+   "pooled": {
+    "notes": 152,
+    "distribution": {
+     "notes": 152,
+     "counts": {
+      "A": 6,
+      "B": 31,
+      "C": 28,
+      "D": 7,
+      "E": 17,
+      "F": 8,
+      "G": 55
+     },
+     "pct": {
+      "A": 3.9,
+      "B": 20.4,
+      "C": 18.4,
+      "D": 4.6,
+      "E": 11.2,
+      "F": 5.3,
+      "G": 36.2
+     },
+     "chi2": 17.69,
+     "chi2_p": 0.007042919663850438,
+     "tvd": 0.149,
+     "test3": "NOT ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "G",
+     "fifth": "D",
+     "modal_share_pct": 36.2,
+     "segments": 6,
+     "segment_agreement_pct": 83.3,
+     "tonal_concentration_pct": 76.1,
+     "stability_criteria_met": true,
+     "tvd": 0.149
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (ST3-INVC-O)"
+  },
+  "ST5-X-OV": {
+   "path": "ST5-X-OV",
+   "station": "V",
+   "definition": "CROSS: the base stream's seats replaced by the sibling arm's seat of the same pooled-frequency rank (ORDER stream, VALUE ranking)",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "distribution": {
+      "notes": 152,
+      "counts": {
+       "A": 55,
+       "B": 31,
+       "C": 8,
+       "D": 7,
+       "E": 28,
+       "F": 17,
+       "G": 6
+      },
+      "pct": {
+       "A": 36.2,
+       "B": 20.4,
+       "C": 5.3,
+       "D": 4.6,
+       "E": 18.4,
+       "F": 11.2,
+       "G": 3.9
+      },
+      "chi2": 17.69,
+      "chi2_p": 0.007042919663850436,
+      "tvd": 0.149,
+      "test3": "NOT ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "E",
+      "modal_share_pct": 36.2,
+      "segments": 6,
+      "segment_agreement_pct": 83.3,
+      "tonal_concentration_pct": 76.1,
+      "stability_criteria_met": true,
+      "tvd": 0.149
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "PROSE REPEATS ONLY",
+     "built": false,
+     "phrases": {
+      "distinct_maximal_repeats": 1,
+      "sieve_i_identical_core": 0,
+      "sieve_ii_formula_coverage": 1,
+      "testable_after_i_ii": 0,
+      "sieve_iii_control_survivors": 0,
+      "sieve_iv_word_carried": 0,
+      "survivors": []
+     }
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Attestation micro-corpus"
+   ],
+   "notfreq_units": [
+    "Attestation micro-corpus"
+   ],
+   "musical_units": [],
+   "survivors": [],
+   "stage_b_units": [
+    "Attestation micro-corpus"
+   ],
+   "pooled": {
+    "notes": 152,
+    "distribution": {
+     "notes": 152,
+     "counts": {
+      "A": 55,
+      "B": 31,
+      "C": 8,
+      "D": 7,
+      "E": 28,
+      "F": 17,
+      "G": 6
+     },
+     "pct": {
+      "A": 36.2,
+      "B": 20.4,
+      "C": 5.3,
+      "D": 4.6,
+      "E": 18.4,
+      "F": 11.2,
+      "G": 3.9
+     },
+     "chi2": 17.69,
+     "chi2_p": 0.007042919663850436,
+     "tvd": 0.149,
+     "test3": "NOT ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "E",
+     "modal_share_pct": 36.2,
+     "segments": 6,
+     "segment_agreement_pct": 83.3,
+     "tonal_concentration_pct": 76.1,
+     "stability_criteria_met": true,
+     "tvd": 0.149
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (ST5-X-OV)"
+  },
+  "ST5-X-VO": {
+   "path": "ST5-X-VO",
+   "station": "V",
+   "definition": "CROSS: the base stream's seats replaced by the sibling arm's seat of the same pooled-frequency rank (VALUE stream, ORDER ranking)",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "distribution": {
+      "notes": 152,
+      "counts": {
+       "A": 58,
+       "B": 17,
+       "C": 18,
+       "D": 8,
+       "E": 23,
+       "F": 26,
+       "G": 2
+      },
+      "pct": {
+       "A": 38.2,
+       "B": 11.2,
+       "C": 11.8,
+       "D": 5.3,
+       "E": 15.1,
+       "F": 17.1,
+       "G": 1.3
+      },
+      "chi2": 13.68,
+      "chi2_p": 0.03343947198124546,
+      "tvd": 0.1223,
+      "test3": "NOT ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "E",
+      "modal_share_pct": 38.2,
+      "segments": 6,
+      "segment_agreement_pct": 100.0,
+      "tonal_concentration_pct": 85.7,
+      "stability_criteria_met": true,
+      "tvd": 0.1223
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "PROSE REPEATS ONLY",
+     "built": false,
+     "phrases": {
+      "distinct_maximal_repeats": 1,
+      "sieve_i_identical_core": 0,
+      "sieve_ii_formula_coverage": 1,
+      "testable_after_i_ii": 0,
+      "sieve_iii_control_survivors": 0,
+      "sieve_iv_word_carried": 0,
+      "survivors": []
+     }
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Attestation micro-corpus"
+   ],
+   "notfreq_units": [
+    "Attestation micro-corpus"
+   ],
+   "musical_units": [],
+   "survivors": [],
+   "stage_b_units": [
+    "Attestation micro-corpus"
+   ],
+   "pooled": {
+    "notes": 152,
+    "distribution": {
+     "notes": 152,
+     "counts": {
+      "A": 58,
+      "B": 17,
+      "C": 18,
+      "D": 8,
+      "E": 23,
+      "F": 26,
+      "G": 2
+     },
+     "pct": {
+      "A": 38.2,
+      "B": 11.2,
+      "C": 11.8,
+      "D": 5.3,
+      "E": 15.1,
+      "F": 17.1,
+      "G": 1.3
+     },
+     "chi2": 13.68,
+     "chi2_p": 0.03343947198124546,
+     "tvd": 0.1223,
+     "test3": "NOT ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "E",
+     "modal_share_pct": 38.2,
+     "segments": 6,
+     "segment_agreement_pct": 100.0,
+     "tonal_concentration_pct": 85.7,
+     "stability_criteria_met": true,
+     "tvd": 0.1223
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (ST5-X-VO)"
+  },
+  "ST6-XR-OV": {
+   "path": "ST6-XR-OV",
+   "station": "VI",
+   "definition": "CROSS-RETRO: the CROSS stream read backwards",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "distribution": {
+      "notes": 152,
+      "counts": {
+       "A": 55,
+       "B": 31,
+       "C": 8,
+       "D": 7,
+       "E": 28,
+       "F": 17,
+       "G": 6
+      },
+      "pct": {
+       "A": 36.2,
+       "B": 20.4,
+       "C": 5.3,
+       "D": 4.6,
+       "E": 18.4,
+       "F": 11.2,
+       "G": 3.9
+      },
+      "chi2": 17.69,
+      "chi2_p": 0.007042919663850436,
+      "tvd": 0.149,
+      "test3": "NOT ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "E",
+      "modal_share_pct": 36.2,
+      "segments": 6,
+      "segment_agreement_pct": 83.3,
+      "tonal_concentration_pct": 76.1,
+      "stability_criteria_met": true,
+      "tvd": 0.149
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "PROSE REPEATS ONLY",
+     "built": false,
+     "phrases": {
+      "distinct_maximal_repeats": 1,
+      "sieve_i_identical_core": 0,
+      "sieve_ii_formula_coverage": 1,
+      "testable_after_i_ii": 0,
+      "sieve_iii_control_survivors": 0,
+      "sieve_iv_word_carried": 0,
+      "survivors": []
+     }
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Attestation micro-corpus"
+   ],
+   "notfreq_units": [
+    "Attestation micro-corpus"
+   ],
+   "musical_units": [],
+   "survivors": [],
+   "stage_b_units": [
+    "Attestation micro-corpus"
+   ],
+   "pooled": {
+    "notes": 152,
+    "distribution": {
+     "notes": 152,
+     "counts": {
+      "A": 55,
+      "B": 31,
+      "C": 8,
+      "D": 7,
+      "E": 28,
+      "F": 17,
+      "G": 6
+     },
+     "pct": {
+      "A": 36.2,
+      "B": 20.4,
+      "C": 5.3,
+      "D": 4.6,
+      "E": 18.4,
+      "F": 11.2,
+      "G": 3.9
+     },
+     "chi2": 17.69,
+     "chi2_p": 0.007042919663850436,
+     "tvd": 0.149,
+     "test3": "NOT ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "E",
+     "modal_share_pct": 36.2,
+     "segments": 6,
+     "segment_agreement_pct": 83.3,
+     "tonal_concentration_pct": 76.1,
+     "stability_criteria_met": true,
+     "tvd": 0.149
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (ST6-XR-OV)"
+  },
+  "ST6-XR-VO": {
+   "path": "ST6-XR-VO",
+   "station": "VI",
+   "definition": "CROSS-RETRO: the CROSS stream read backwards",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "distribution": {
+      "notes": 152,
+      "counts": {
+       "A": 58,
+       "B": 17,
+       "C": 18,
+       "D": 8,
+       "E": 23,
+       "F": 26,
+       "G": 2
+      },
+      "pct": {
+       "A": 38.2,
+       "B": 11.2,
+       "C": 11.8,
+       "D": 5.3,
+       "E": 15.1,
+       "F": 17.1,
+       "G": 1.3
+      },
+      "chi2": 13.68,
+      "chi2_p": 0.03343947198124546,
+      "tvd": 0.1223,
+      "test3": "NOT ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "E",
+      "modal_share_pct": 38.2,
+      "segments": 6,
+      "segment_agreement_pct": 100.0,
+      "tonal_concentration_pct": 85.7,
+      "stability_criteria_met": true,
+      "tvd": 0.1223
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "PROSE REPEATS ONLY",
+     "built": false,
+     "phrases": {
+      "distinct_maximal_repeats": 1,
+      "sieve_i_identical_core": 0,
+      "sieve_ii_formula_coverage": 1,
+      "testable_after_i_ii": 0,
+      "sieve_iii_control_survivors": 0,
+      "sieve_iv_word_carried": 0,
+      "survivors": []
+     }
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Attestation micro-corpus"
+   ],
+   "notfreq_units": [
+    "Attestation micro-corpus"
+   ],
+   "musical_units": [],
+   "survivors": [],
+   "stage_b_units": [
+    "Attestation micro-corpus"
+   ],
+   "pooled": {
+    "notes": 152,
+    "distribution": {
+     "notes": 152,
+     "counts": {
+      "A": 58,
+      "B": 17,
+      "C": 18,
+      "D": 8,
+      "E": 23,
+      "F": 26,
+      "G": 2
+     },
+     "pct": {
+      "A": 38.2,
+      "B": 11.2,
+      "C": 11.8,
+      "D": 5.3,
+      "E": 15.1,
+      "F": 17.1,
+      "G": 1.3
+     },
+     "chi2": 13.68,
+     "chi2_p": 0.03343947198124546,
+     "tvd": 0.1223,
+     "test3": "NOT ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "E",
+     "modal_share_pct": 38.2,
+     "segments": 6,
+     "segment_agreement_pct": 100.0,
+     "tonal_concentration_pct": 85.7,
+     "stability_criteria_met": true,
+     "tvd": 0.1223
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (ST6-XR-VO)"
+  },
+  "ST9-MP12-O": {
+   "path": "ST9-MP12-O",
+   "station": "IX",
+   "definition": "MORE PARTS: the partition widened to twelve seats (ORDER-12 / VALUE-12); chi-square at 11 d.o.f.; the key test's fifth at +7 in the 12-cycle",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "distribution": {
+      "notes": 152,
+      "counts": {
+       "A": 58,
+       "B": 13,
+       "C": 3,
+       "D": 0,
+       "E": 19,
+       "F": 18,
+       "G": 1,
+       "H": 10,
+       "I": 1,
+       "J": 12,
+       "K": 0,
+       "L": 17
+      },
+      "pct": {
+       "A": 38.2,
+       "B": 8.6,
+       "C": 2.0,
+       "D": 0.0,
+       "E": 12.5,
+       "F": 11.8,
+       "G": 0.7,
+       "H": 6.6,
+       "I": 0.7,
+       "J": 7.9,
+       "K": 0.0,
+       "L": 11.2
+      },
+      "chi2": 38.71,
+      "chi2_p": 5.933622149885969e-05,
+      "tvd": 0.213,
+      "test3": "NOT ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "H",
+      "modal_share_pct": 38.2,
+      "segments": 6,
+      "segment_agreement_pct": 100.0,
+      "tonal_concentration_pct": 62.6,
+      "stability_criteria_met": true,
+      "tvd": 0.213
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "PROSE REPEATS ONLY",
+     "built": false,
+     "phrases": {
+      "distinct_maximal_repeats": 1,
+      "sieve_i_identical_core": 0,
+      "sieve_ii_formula_coverage": 1,
+      "testable_after_i_ii": 0,
+      "sieve_iii_control_survivors": 0,
+      "sieve_iv_word_carried": 0,
+      "survivors": []
+     }
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Attestation micro-corpus"
+   ],
+   "notfreq_units": [
+    "Attestation micro-corpus"
+   ],
+   "musical_units": [],
+   "survivors": [],
+   "stage_b_units": [
+    "Attestation micro-corpus"
+   ],
+   "pooled": {
+    "notes": 152,
+    "distribution": {
+     "notes": 152,
+     "counts": {
+      "A": 58,
+      "B": 13,
+      "C": 3,
+      "D": 0,
+      "E": 19,
+      "F": 18,
+      "G": 1,
+      "H": 10,
+      "I": 1,
+      "J": 12,
+      "K": 0,
+      "L": 17
+     },
+     "pct": {
+      "A": 38.2,
+      "B": 8.6,
+      "C": 2.0,
+      "D": 0.0,
+      "E": 12.5,
+      "F": 11.8,
+      "G": 0.7,
+      "H": 6.6,
+      "I": 0.7,
+      "J": 7.9,
+      "K": 0.0,
+      "L": 11.2
+     },
+     "chi2": 38.71,
+     "chi2_p": 5.933622149885969e-05,
+     "tvd": 0.213,
+     "test3": "NOT ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "H",
+     "modal_share_pct": 38.2,
+     "segments": 6,
+     "segment_agreement_pct": 100.0,
+     "tonal_concentration_pct": 62.6,
+     "stability_criteria_met": true,
+     "tvd": 0.213
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (ST9-MP12-O)"
+  },
+  "ST10-MP12R-O": {
+   "path": "ST10-MP12R-O",
+   "station": "X",
+   "definition": "MORE PARTS RETRO: the 12-seat stream read backwards",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "distribution": {
+      "notes": 152,
+      "counts": {
+       "A": 58,
+       "B": 13,
+       "C": 3,
+       "D": 0,
+       "E": 19,
+       "F": 18,
+       "G": 1,
+       "H": 10,
+       "I": 1,
+       "J": 12,
+       "K": 0,
+       "L": 17
+      },
+      "pct": {
+       "A": 38.2,
+       "B": 8.6,
+       "C": 2.0,
+       "D": 0.0,
+       "E": 12.5,
+       "F": 11.8,
+       "G": 0.7,
+       "H": 6.6,
+       "I": 0.7,
+       "J": 7.9,
+       "K": 0.0,
+       "L": 11.2
+      },
+      "chi2": 38.71,
+      "chi2_p": 5.933622149885969e-05,
+      "tvd": 0.213,
+      "test3": "NOT ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "H",
+      "modal_share_pct": 38.2,
+      "segments": 6,
+      "segment_agreement_pct": 100.0,
+      "tonal_concentration_pct": 62.6,
+      "stability_criteria_met": true,
+      "tvd": 0.213
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "PROSE REPEATS ONLY",
+     "built": false,
+     "phrases": {
+      "distinct_maximal_repeats": 1,
+      "sieve_i_identical_core": 0,
+      "sieve_ii_formula_coverage": 1,
+      "testable_after_i_ii": 0,
+      "sieve_iii_control_survivors": 0,
+      "sieve_iv_word_carried": 0,
+      "survivors": []
+     }
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Attestation micro-corpus"
+   ],
+   "notfreq_units": [
+    "Attestation micro-corpus"
+   ],
+   "musical_units": [],
+   "survivors": [],
+   "stage_b_units": [
+    "Attestation micro-corpus"
+   ],
+   "pooled": {
+    "notes": 152,
+    "distribution": {
+     "notes": 152,
+     "counts": {
+      "A": 58,
+      "B": 13,
+      "C": 3,
+      "D": 0,
+      "E": 19,
+      "F": 18,
+      "G": 1,
+      "H": 10,
+      "I": 1,
+      "J": 12,
+      "K": 0,
+      "L": 17
+     },
+     "pct": {
+      "A": 38.2,
+      "B": 8.6,
+      "C": 2.0,
+      "D": 0.0,
+      "E": 12.5,
+      "F": 11.8,
+      "G": 0.7,
+      "H": 6.6,
+      "I": 0.7,
+      "J": 7.9,
+      "K": 0.0,
+      "L": 11.2
+     },
+     "chi2": 38.71,
+     "chi2_p": 5.933622149885969e-05,
+     "tvd": 0.213,
+     "test3": "NOT ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "H",
+     "modal_share_pct": 38.2,
+     "segments": 6,
+     "segment_agreement_pct": 100.0,
+     "tonal_concentration_pct": 62.6,
+     "stability_criteria_met": true,
+     "tvd": 0.213
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (ST10-MP12R-O)"
+  },
+  "ST11-MP12I-O": {
+   "path": "ST11-MP12I-O",
+   "station": "XI",
+   "definition": "MORE PARTS INVERSE: every seat s -> (-s) mod 12 over the 12-seat stream",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 137,
+     "distribution": {
+      "notes": 137,
+      "counts": {
+       "A": 58,
+       "B": 17,
+       "C": 0,
+       "D": 0,
+       "E": 1,
+       "F": 10,
+       "G": 1,
+       "H": 18,
+       "I": 19,
+       "J": 0,
+       "K": 0,
+       "L": 13
+      },
+      "pct": {
+       "A": 42.3,
+       "B": 12.4,
+       "C": 0.0,
+       "D": 0.0,
+       "E": 0.7,
+       "F": 7.3,
+       "G": 0.7,
+       "H": 13.1,
+       "I": 13.9,
+       "J": 0.0,
+       "K": 0.0,
+       "L": 9.5
+      },
+      "chi2": 61.57,
+      "chi2_p": 4.726846386991988e-09,
+      "tvd": 0.2886,
+      "test3": "NOT ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "H",
+      "modal_share_pct": 42.3,
+      "segments": 6,
+      "segment_agreement_pct": 100.0,
+      "tonal_concentration_pct": 80.0,
+      "stability_criteria_met": true,
+      "tvd": 0.2886
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "PROSE REPEATS ONLY",
+     "built": false,
+     "phrases": {
+      "distinct_maximal_repeats": 1,
+      "sieve_i_identical_core": 0,
+      "sieve_ii_formula_coverage": 1,
+      "testable_after_i_ii": 0,
+      "sieve_iii_control_survivors": 0,
+      "sieve_iv_word_carried": 0,
+      "survivors": []
+     }
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Attestation micro-corpus"
+   ],
+   "notfreq_units": [
+    "Attestation micro-corpus"
+   ],
+   "musical_units": [],
+   "survivors": [],
+   "stage_b_units": [
+    "Attestation micro-corpus"
+   ],
+   "pooled": {
+    "notes": 137,
+    "distribution": {
+     "notes": 137,
+     "counts": {
+      "A": 58,
+      "B": 17,
+      "C": 0,
+      "D": 0,
+      "E": 1,
+      "F": 10,
+      "G": 1,
+      "H": 18,
+      "I": 19,
+      "J": 0,
+      "K": 0,
+      "L": 13
+     },
+     "pct": {
+      "A": 42.3,
+      "B": 12.4,
+      "C": 0.0,
+      "D": 0.0,
+      "E": 0.7,
+      "F": 7.3,
+      "G": 0.7,
+      "H": 13.1,
+      "I": 13.9,
+      "J": 0.0,
+      "K": 0.0,
+      "L": 9.5
+     },
+     "chi2": 61.57,
+     "chi2_p": 4.726846386991988e-09,
+     "tvd": 0.2886,
+     "test3": "NOT ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "H",
+     "modal_share_pct": 42.3,
+     "segments": 6,
+     "segment_agreement_pct": 100.0,
+     "tonal_concentration_pct": 80.0,
+     "stability_criteria_met": true,
+     "tvd": 0.2886
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (ST11-MP12I-O)"
+  },
+  "ST9-MP12-V": {
+   "path": "ST9-MP12-V",
+   "station": "IX",
+   "definition": "MORE PARTS: the partition widened to twelve seats (ORDER-12 / VALUE-12); chi-square at 11 d.o.f.; the key test's fifth at +7 in the 12-cycle",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "distribution": {
+      "notes": 152,
+      "counts": {
+       "A": 43,
+       "B": 13,
+       "C": 0,
+       "D": 20,
+       "E": 10,
+       "F": 35,
+       "G": 0,
+       "H": 19,
+       "I": 1,
+       "J": 8,
+       "K": 0,
+       "L": 3
+      },
+      "pct": {
+       "A": 28.3,
+       "B": 8.6,
+       "C": 0.0,
+       "D": 13.2,
+       "E": 6.6,
+       "F": 23.0,
+       "G": 0.0,
+       "H": 12.5,
+       "I": 0.7,
+       "J": 5.3,
+       "K": 0.0,
+       "L": 2.0
+      },
+      "chi2": 20.87,
+      "chi2_p": 0.03473498916896326,
+      "tvd": 0.1481,
+      "test3": "NOT ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "H",
+      "modal_share_pct": 28.3,
+      "segments": 6,
+      "segment_agreement_pct": 83.3,
+      "tonal_concentration_pct": 71.6,
+      "stability_criteria_met": true,
+      "tvd": 0.1481
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "PROSE REPEATS ONLY",
+     "built": false,
+     "phrases": {
+      "distinct_maximal_repeats": 1,
+      "sieve_i_identical_core": 0,
+      "sieve_ii_formula_coverage": 1,
+      "testable_after_i_ii": 0,
+      "sieve_iii_control_survivors": 0,
+      "sieve_iv_word_carried": 0,
+      "survivors": []
+     }
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Attestation micro-corpus"
+   ],
+   "notfreq_units": [
+    "Attestation micro-corpus"
+   ],
+   "musical_units": [],
+   "survivors": [],
+   "stage_b_units": [
+    "Attestation micro-corpus"
+   ],
+   "pooled": {
+    "notes": 152,
+    "distribution": {
+     "notes": 152,
+     "counts": {
+      "A": 43,
+      "B": 13,
+      "C": 0,
+      "D": 20,
+      "E": 10,
+      "F": 35,
+      "G": 0,
+      "H": 19,
+      "I": 1,
+      "J": 8,
+      "K": 0,
+      "L": 3
+     },
+     "pct": {
+      "A": 28.3,
+      "B": 8.6,
+      "C": 0.0,
+      "D": 13.2,
+      "E": 6.6,
+      "F": 23.0,
+      "G": 0.0,
+      "H": 12.5,
+      "I": 0.7,
+      "J": 5.3,
+      "K": 0.0,
+      "L": 2.0
+     },
+     "chi2": 20.87,
+     "chi2_p": 0.03473498916896326,
+     "tvd": 0.1481,
+     "test3": "NOT ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "H",
+     "modal_share_pct": 28.3,
+     "segments": 6,
+     "segment_agreement_pct": 83.3,
+     "tonal_concentration_pct": 71.6,
+     "stability_criteria_met": true,
+     "tvd": 0.1481
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (ST9-MP12-V)"
+  },
+  "ST10-MP12R-V": {
+   "path": "ST10-MP12R-V",
+   "station": "X",
+   "definition": "MORE PARTS RETRO: the 12-seat stream read backwards",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "distribution": {
+      "notes": 152,
+      "counts": {
+       "A": 43,
+       "B": 13,
+       "C": 0,
+       "D": 20,
+       "E": 10,
+       "F": 35,
+       "G": 0,
+       "H": 19,
+       "I": 1,
+       "J": 8,
+       "K": 0,
+       "L": 3
+      },
+      "pct": {
+       "A": 28.3,
+       "B": 8.6,
+       "C": 0.0,
+       "D": 13.2,
+       "E": 6.6,
+       "F": 23.0,
+       "G": 0.0,
+       "H": 12.5,
+       "I": 0.7,
+       "J": 5.3,
+       "K": 0.0,
+       "L": 2.0
+      },
+      "chi2": 20.87,
+      "chi2_p": 0.03473498916896326,
+      "tvd": 0.1481,
+      "test3": "NOT ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "H",
+      "modal_share_pct": 28.3,
+      "segments": 6,
+      "segment_agreement_pct": 83.3,
+      "tonal_concentration_pct": 71.6,
+      "stability_criteria_met": true,
+      "tvd": 0.1481
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "PROSE REPEATS ONLY",
+     "built": false,
+     "phrases": {
+      "distinct_maximal_repeats": 1,
+      "sieve_i_identical_core": 0,
+      "sieve_ii_formula_coverage": 1,
+      "testable_after_i_ii": 0,
+      "sieve_iii_control_survivors": 0,
+      "sieve_iv_word_carried": 0,
+      "survivors": []
+     }
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Attestation micro-corpus"
+   ],
+   "notfreq_units": [
+    "Attestation micro-corpus"
+   ],
+   "musical_units": [],
+   "survivors": [],
+   "stage_b_units": [
+    "Attestation micro-corpus"
+   ],
+   "pooled": {
+    "notes": 152,
+    "distribution": {
+     "notes": 152,
+     "counts": {
+      "A": 43,
+      "B": 13,
+      "C": 0,
+      "D": 20,
+      "E": 10,
+      "F": 35,
+      "G": 0,
+      "H": 19,
+      "I": 1,
+      "J": 8,
+      "K": 0,
+      "L": 3
+     },
+     "pct": {
+      "A": 28.3,
+      "B": 8.6,
+      "C": 0.0,
+      "D": 13.2,
+      "E": 6.6,
+      "F": 23.0,
+      "G": 0.0,
+      "H": 12.5,
+      "I": 0.7,
+      "J": 5.3,
+      "K": 0.0,
+      "L": 2.0
+     },
+     "chi2": 20.87,
+     "chi2_p": 0.03473498916896326,
+     "tvd": 0.1481,
+     "test3": "NOT ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "H",
+     "modal_share_pct": 28.3,
+     "segments": 6,
+     "segment_agreement_pct": 83.3,
+     "tonal_concentration_pct": 71.6,
+     "stability_criteria_met": true,
+     "tvd": 0.1481
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (ST10-MP12R-V)"
+  },
+  "ST11-MP12I-V": {
+   "path": "ST11-MP12I-V",
+   "station": "XI",
+   "definition": "MORE PARTS INVERSE: every seat s -> (-s) mod 12 over the 12-seat stream",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "distribution": {
+      "notes": 152,
+      "counts": {
+       "A": 43,
+       "B": 3,
+       "C": 0,
+       "D": 8,
+       "E": 1,
+       "F": 19,
+       "G": 0,
+       "H": 35,
+       "I": 10,
+       "J": 20,
+       "K": 0,
+       "L": 13
+      },
+      "pct": {
+       "A": 28.3,
+       "B": 2.0,
+       "C": 0.0,
+       "D": 5.3,
+       "E": 0.7,
+       "F": 12.5,
+       "G": 0.0,
+       "H": 23.0,
+       "I": 6.6,
+       "J": 13.2,
+       "K": 0.0,
+       "L": 8.6
+      },
+      "chi2": 20.87,
+      "chi2_p": 0.03473498916896312,
+      "tvd": 0.1481,
+      "test3": "NOT ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "H",
+      "modal_share_pct": 28.3,
+      "segments": 6,
+      "segment_agreement_pct": 83.3,
+      "tonal_concentration_pct": 96.7,
+      "stability_criteria_met": true,
+      "tvd": 0.1481
+     },
+     "key_verdict": "KEY HOLDS",
+     "phrases_verdict": "PROSE REPEATS ONLY",
+     "built": false,
+     "phrases": {
+      "distinct_maximal_repeats": 1,
+      "sieve_i_identical_core": 0,
+      "sieve_ii_formula_coverage": 1,
+      "testable_after_i_ii": 0,
+      "sieve_iii_control_survivors": 0,
+      "sieve_iv_word_carried": 0,
+      "survivors": []
+     }
+    }
+   ],
+   "built_units": [],
+   "key_units": [
+    "Attestation micro-corpus"
+   ],
+   "notfreq_units": [
+    "Attestation micro-corpus"
+   ],
+   "musical_units": [],
+   "survivors": [],
+   "stage_b_units": [
+    "Attestation micro-corpus"
+   ],
+   "pooled": {
+    "notes": 152,
+    "distribution": {
+     "notes": 152,
+     "counts": {
+      "A": 43,
+      "B": 3,
+      "C": 0,
+      "D": 8,
+      "E": 1,
+      "F": 19,
+      "G": 0,
+      "H": 35,
+      "I": 10,
+      "J": 20,
+      "K": 0,
+      "L": 13
+     },
+     "pct": {
+      "A": 28.3,
+      "B": 2.0,
+      "C": 0.0,
+      "D": 5.3,
+      "E": 0.7,
+      "F": 12.5,
+      "G": 0.0,
+      "H": 23.0,
+      "I": 6.6,
+      "J": 13.2,
+      "K": 0.0,
+      "L": 8.6
+     },
+     "chi2": 20.87,
+     "chi2_p": 0.03473498916896312,
+     "tvd": 0.1481,
+     "test3": "NOT ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "H",
+     "modal_share_pct": 28.3,
+     "segments": 6,
+     "segment_agreement_pct": 83.3,
+     "tonal_concentration_pct": 96.7,
+     "stability_criteria_met": true,
+     "tvd": 0.1481
+    },
+    "key_verdict": "KEY HOLDS"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (ST11-MP12I-V)"
+  }
+ },
+ "superseded_joints_arms": {
+  "ST7-JNT-O": {
+   "path": "ST7-JNT-O",
+   "station": "VII",
+   "definition": "JOINTS: seat-to-seat bigram phrases (length >= 8 joints) sieved against the symbol-shuffle and joint-shuffle courts, seed 777",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "joints_verdict": "NO JOINT RECURRENCE ABOVE BASELINE",
+     "census": {
+      "bigram_notes": 146,
+      "distinct_joint_phrases_ge8": 0,
+      "recurrences": []
+     },
+     "witness": {
+      "bigrams": 146,
+      "chi2": 61.59,
+      "tvd": 0.2549
+     }
+    }
+   ],
+   "recurrence_units": [],
+   "survivors": [],
+   "prose_carried": [],
+   "verdict": "NO JOINT RECURRENCE ABOVE BASELINE (ST7-JNT-O)"
+  },
+  "ST8-JNTR-O": {
+   "path": "ST8-JNTR-O",
+   "station": "VIII",
+   "definition": "JOINTS-RETRO: the JOINTS census over the RETRO stream",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "joints_verdict": "NO JOINT RECURRENCE ABOVE BASELINE",
+     "census": {
+      "bigram_notes": 146,
+      "distinct_joint_phrases_ge8": 0,
+      "recurrences": []
+     },
+     "witness": {
+      "bigrams": 146,
+      "chi2": 61.59,
+      "tvd": 0.2549
+     }
+    }
+   ],
+   "recurrence_units": [],
+   "survivors": [],
+   "prose_carried": [],
+   "verdict": "NO JOINT RECURRENCE ABOVE BASELINE (ST8-JNTR-O)"
+  },
+  "ST7-JNT-V": {
+   "path": "ST7-JNT-V",
+   "station": "VII",
+   "definition": "JOINTS: seat-to-seat bigram phrases (length >= 8 joints) sieved against the symbol-shuffle and joint-shuffle courts, seed 777",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "joints_verdict": "NO JOINT RECURRENCE ABOVE BASELINE",
+     "census": {
+      "bigram_notes": 146,
+      "distinct_joint_phrases_ge8": 0,
+      "recurrences": []
+     },
+     "witness": {
+      "bigrams": 146,
+      "chi2": 50.79,
+      "tvd": 0.239
+     }
+    }
+   ],
+   "recurrence_units": [],
+   "survivors": [],
+   "prose_carried": [],
+   "verdict": "NO JOINT RECURRENCE ABOVE BASELINE (ST7-JNT-V)"
+  },
+  "ST8-JNTR-V": {
+   "path": "ST8-JNTR-V",
+   "station": "VIII",
+   "definition": "JOINTS-RETRO: the JOINTS census over the RETRO stream",
+   "units": [
+    {
+     "unit": "Attestation micro-corpus",
+     "notes": 152,
+     "joints_verdict": "NO JOINT RECURRENCE ABOVE BASELINE",
+     "census": {
+      "bigram_notes": 146,
+      "distinct_joint_phrases_ge8": 0,
+      "recurrences": []
+     },
+     "witness": {
+      "bigrams": 146,
+      "chi2": 50.79,
+      "tvd": 0.239
+     }
+    }
+   ],
+   "recurrence_units": [],
+   "survivors": [],
+   "prose_carried": [],
+   "verdict": "NO JOINT RECURRENCE ABOVE BASELINE (ST8-JNTR-V)"
+  }
+ },
+ "joints_court": "three-family (symbol / joint / WORD shuffle), testable >= 10 joints or 8-9 at >= 5 — re-run under the WORD COURT correction; the two-family arms stand superseded in this same record, marked"
+}

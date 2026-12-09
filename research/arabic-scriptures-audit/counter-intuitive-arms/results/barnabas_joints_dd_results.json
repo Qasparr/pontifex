@@ -1,0 +1,105 @@
+{
+ "source": "barnabas",
+ "line_crossers": 3,
+ "weighed": [
+  {
+   "path": "ST8-JNTR-L",
+   "unit": "Gospel of Barnabas (Ragg 1907)",
+   "joint_phrase": "F>E E>E E>B B>D D>B B>A A>G G>B B>A A>E E>A A>F",
+   "note_phrase": "FEEBDBAGBAEAF",
+   "maximal_span": "FEEBDBAGBAEAF",
+   "maximal_length": 13,
+   "occurrences": 48,
+   "seats": [
+    "Chapter 126",
+    "Chapter 142",
+    "Chapter 147",
+    "Chapter 155",
+    "Chapter 156",
+    "Chapter 157",
+    "Chapter 161",
+    "Chapter 194",
+    "Chapter 205",
+    "Chapter 206",
+    "Chapter 208",
+    "Chapter 210",
+    "Chapter 213",
+    "Chapter 217",
+    "Chapter 219",
+    "Chapter 45",
+    "Chapter 91",
+    "Chapter 92",
+    "Chapter 93"
+   ],
+   "frame_words": [
+    "AGBA",
+    "EAF"
+   ],
+   "min_frame_coverage_pct": 53.8,
+   "letter_shuffle_max": 2,
+   "word_shuffle_max": 15,
+   "common_residue": "",
+   "first_source": [
+    "Chapter 219",
+    "FEEBDB AGBA EAF"
+   ]
+  },
+  {
+   "path": "ST7-JNT-L",
+   "unit": "Gospel of Barnabas (Ragg 1907)",
+   "joint_phrase": "F>A A>E E>B B>A A>A A>D D>F F>A A>A A>F F>F F>A A>A A>G G>G G>A A>A A>E E>E E>F F>F",
+   "note_phrase": "FAEBAADFAAFFAAGGAAEEFF",
+   "maximal_span": "FAEBAADFAAFFAAGGAAEEFF",
+   "maximal_length": 22,
+   "occurrences": 4,
+   "seats": [
+    "Chapter 55"
+   ],
+   "frame_words": [
+    "THE",
+    "BOOK",
+    "THAT",
+    "THOU"
+   ],
+   "min_frame_coverage_pct": 68.2,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 2,
+   "common_residue": "",
+   "first_source": [
+    "Chapter 55",
+    "THE BOOK THAT THOU GAVEST TO"
+   ]
+  },
+  {
+   "path": "ST8-JNTR-L",
+   "unit": "Gospel of Barnabas (Ragg 1907)",
+   "joint_phrase": "F>F F>E E>E E>A A>A A>G G>G G>A A>A A>F F>F F>A A>A A>F F>D D>A A>A A>B B>E E>A A>F",
+   "note_phrase": "FFEEAAGGAAFFAAFDAABEAF",
+   "maximal_span": "FFEEAAGGAAFFAAFDAABEAF",
+   "maximal_length": 22,
+   "occurrences": 4,
+   "seats": [
+    "Chapter 55"
+   ],
+   "frame_words": [
+    "GAAF",
+    "FAAF",
+    "DAAB",
+    "EAF"
+   ],
+   "min_frame_coverage_pct": 68.2,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 2,
+   "common_residue": "",
+   "first_source": [
+    "Chapter 55",
+    "EF FEEAAG GAAF FAAF DAAB EAF"
+   ]
+  }
+ ],
+ "dd6": {
+  "forward": 1,
+  "retro_reversed": 2,
+  "shared": 1
+ }
+}

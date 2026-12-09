@@ -1,0 +1,214 @@
+{
+ "catch": "Surah 32 as-Sajda — BUILT at MORE PARTS (ORDER, 12 seats), three paths",
+ "phrase": "AFGFADAABAL",
+ "occurrences": [
+  {
+   "note_index": 686,
+   "ayahs": [
+    "32:14"
+   ],
+   "words": [
+    "وذوقوا",
+    "عذاب",
+    "الخلد"
+   ],
+   "word_note_spans": [
+    [
+     "وذوقوا",
+     5
+    ],
+    [
+     "عذاب",
+     4
+    ],
+    [
+     "الخلد",
+     2
+    ]
+   ]
+  },
+  {
+   "note_index": 1037,
+   "ayahs": [
+    "32:20"
+   ],
+   "words": [
+    "ذوقوا",
+    "عذاب",
+    "النار"
+   ],
+   "word_note_spans": [
+    [
+     "ذوقوا",
+     5
+    ],
+    [
+     "عذاب",
+     4
+    ],
+    [
+     "النار",
+     2
+    ]
+   ]
+  }
+ ],
+ "shared_words": [
+  "عذاب"
+ ],
+ "formula_windows": [
+  {
+   "unit": "Surah 3 آل عمران",
+   "ref": "3:106",
+   "window": "EAFGFAALDAA",
+   "text": "فذوقوا العذاب بما"
+  },
+  {
+   "unit": "Surah 3 آل عمران",
+   "ref": "3:181",
+   "window": "AFGFADAABAL",
+   "text": "ذوقوا عذاب الحريق"
+  },
+  {
+   "unit": "Surah 4 النساء",
+   "ref": "4:56",
+   "window": "LJAFGFAALDA",
+   "text": "ليذوقوا العذاب ان"
+  },
+  {
+   "unit": "Surah 6 الأنعام",
+   "ref": "6:30",
+   "window": "EAFGFAALDAA",
+   "text": "فذوقوا العذاب بما"
+  },
+  {
+   "unit": "Surah 7 الأعراف",
+   "ref": "7:39",
+   "window": "EAFGFAALDAA",
+   "text": "فذوقوا العذاب بما"
+  },
+  {
+   "unit": "Surah 8 الأنفال",
+   "ref": "8:35",
+   "window": "EAFGFAALDAA",
+   "text": "فذوقوا العذاب بما"
+  },
+  {
+   "unit": "Surah 8 الأنفال",
+   "ref": "8:50",
+   "window": "FAFGFADAABA",
+   "text": "وذوقوا عذاب الحريق"
+  },
+  {
+   "unit": "Surah 10 يونس",
+   "ref": "10:52",
+   "window": "AFGFADAABAL",
+   "text": "ذوقوا عذاب الخلد"
+  },
+  {
+   "unit": "Surah 22 الحج",
+   "ref": "22:22",
+   "window": "FAFGFADAABA",
+   "text": "وذوقوا عذاب الحريق"
+  },
+  {
+   "unit": "Surah 32 السجدة",
+   "ref": "32:14",
+   "window": "FAFGFADAABA",
+   "text": "وذوقوا عذاب الخلد"
+  },
+  {
+   "unit": "Surah 32 السجدة",
+   "ref": "32:20",
+   "window": "AFGFADAABAL",
+   "text": "ذوقوا عذاب النار"
+  },
+  {
+   "unit": "Surah 34 سبإ",
+   "ref": "34:42",
+   "window": "AFGFADAABAL",
+   "text": "ذوقوا عذاب النار"
+  },
+  {
+   "unit": "Surah 38 ص",
+   "ref": "38:8",
+   "window": "JAFGFADAABA",
+   "text": "يذوقوا عذاب"
+  },
+  {
+   "unit": "Surah 46 الأحقاف",
+   "ref": "46:34",
+   "window": "EAFGFAALDAA",
+   "text": "فذوقوا العذاب بما"
+  },
+  {
+   "unit": "Surah 54 القمر",
+   "ref": "54:37",
+   "window": "EAFGFADAABA",
+   "text": "فذوقوا عذابا ونذر"
+  },
+  {
+   "unit": "Surah 54 القمر",
+   "ref": "54:39",
+   "window": "EAFGFADAABA",
+   "text": "فذوقوا عذابا ونذر"
+  }
+ ],
+ "formula_collisions": {
+  "EAFGFAALDAA": 5,
+  "AFGFADAABAL": 4,
+  "FAFGFADAABA": 3,
+  "EAFGFADAABA": 2
+ },
+ "legs12": {
+  "ST9-MP12-O": {
+   "verdict": "BUILT — Surah 32 السجدة",
+   "built": true,
+   "test3": "NOT ARABIC FREQUENCY",
+   "tvd": 0.1055,
+   "key": "KEY HOLDS",
+   "phrases": "MUSICAL PHRASE"
+  },
+  "ST10-MP12R-O": {
+   "verdict": "BUILT — Surah 32 السجدة",
+   "built": true,
+   "test3": "NOT ARABIC FREQUENCY",
+   "tvd": 0.1055,
+   "key": "KEY HOLDS",
+   "phrases": "MUSICAL PHRASE"
+  },
+  "ST11-MP12I-O": {
+   "verdict": "BUILT — Surah 32 السجدة",
+   "built": true,
+   "test3": "NOT ARABIC FREQUENCY",
+   "tvd": 0.1055,
+   "key": "KEY HOLDS",
+   "phrases": "MUSICAL PHRASE"
+  }
+ },
+ "legs7": {
+  "arm1": {
+   "test3": "ARABIC FREQUENCY",
+   "tvd": 0.0941,
+   "key": "NO KEY",
+   "phrases": "MUSICAL PHRASE",
+   "built": false
+  },
+  "arm2": {
+   "test3": "ARABIC FREQUENCY",
+   "tvd": 0.0841,
+   "key": "KEY HOLDS",
+   "phrases": "PROSE REPEATS ONLY",
+   "built": false
+  }
+ },
+ "ledger": {
+  "distribution_passing": 22,
+  "key_units": 78,
+  "stage_b_units": 13,
+  "built_units": [
+   "Surah 32 السجدة"
+  ],
+  "units": 114
+ }
+}

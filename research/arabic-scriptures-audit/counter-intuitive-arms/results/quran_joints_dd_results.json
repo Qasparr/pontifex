@@ -1,0 +1,171 @@
+{
+ "source": "quran",
+ "line_crossers": 8,
+ "weighed": [
+  {
+   "path": "ST7-JNT-O",
+   "unit": "Surah 5 المائدة",
+   "joint_phrase": "F>F F>D D>D D>E E>A A>E E>F F>A A>B B>C C>G G>C C>D D>C C>E E>F F>G G>A A>E E>A A>F F>F F>A A>A A>E E>F",
+   "note_phrase": "FFDDEAEFABCGCDCEFGAEAFFAAEF",
+   "maximal_span": "FFDDEAEFABCGCDCEFGAEAFFAAEF",
+   "maximal_length": 27,
+   "occurrences": 2,
+   "seats": [
+    "5:46"
+   ],
+   "frame_words": [
+    "لما",
+    "بين",
+    "يديه",
+    "من",
+    "التورااه"
+   ],
+   "min_frame_coverage_pct": 74.1,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 0,
+   "common_residue": "",
+   "first_source": [
+    "5:46",
+    "مريم مصدقا لما بين يديه من التورااه واتيناه"
+   ]
+  },
+  {
+   "path": "ST8-JNTR-O",
+   "unit": "Surah 5 المائدة",
+   "joint_phrase": "F>E E>A A>A A>F F>F F>A A>E E>A A>G G>F F>E E>C C>D D>C C>G G>C C>B B>A A>F F>E E>A A>E E>D D>D D>F F>F",
+   "note_phrase": "FEAAFFAEAGFECDCGCBAFEAEDDFF",
+   "maximal_span": "FEAAFFAEAGFECDCGCBAFEAEDDFF",
+   "maximal_length": 27,
+   "occurrences": 2,
+   "seats": [
+    "5:46"
+   ],
+   "frame_words": [
+    "EAAFFAEA",
+    "GF",
+    "ECDC",
+    "GCB",
+    "AFE"
+   ],
+   "min_frame_coverage_pct": 74.1,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 0,
+   "common_residue": "",
+   "first_source": [
+    "5:46",
+    "ADEF EAAFFAEA GF ECDC GCB AFE AEDDFF"
+   ]
+  },
+  {
+   "path": "ST7-JNT-V",
+   "unit": "Surah 5 المائدة",
+   "joint_phrase": "E>F F>D D>B B>A A>B B>E E>A A>B B>C C>A A>C C>D D>C C>E E>E E>A A>A A>B B>A A>F F>D D>A A>A A>E E>F",
+   "note_phrase": "EFDBABEABCACDCEEAABAFDAAEF",
+   "maximal_span": "EFDBABEABCACDCEEAABAFDAAEF",
+   "maximal_length": 26,
+   "occurrences": 2,
+   "seats": [
+    "5:46"
+   ],
+   "frame_words": [
+    "لما",
+    "بين",
+    "يديه",
+    "من",
+    "التورااه"
+   ],
+   "min_frame_coverage_pct": 76.9,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 0,
+   "common_residue": "",
+   "first_source": [
+    "5:46",
+    "مصدقا لما بين يديه من التورااه واتيناه"
+   ]
+  },
+  {
+   "path": "ST7-JNT-V",
+   "unit": "Surah 33 الأحزاب",
+   "joint_phrase": "A>A A>E E>F F>A A>A A>E E>A A>F F>B B>A A>A A>B B>A A>A A>A A>E E>F F>A A>A A>E E>A A>F F>B B>A A>A",
+   "note_phrase": "AAEFAAEAFBAABAAAEFAAEAFBAA",
+   "maximal_span": "AAEFAAEAFBAABAAAEFAAEAFBAA",
+   "maximal_length": 26,
+   "occurrences": 2,
+   "seats": [
+    "33:55"
+   ],
+   "frame_words": [
+    "اخوانهن",
+    "ولا",
+    "ابنا",
+    "ولا"
+   ],
+   "min_frame_coverage_pct": 65.4,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 0,
+   "common_residue": "AAEFAAEAA",
+   "first_source": [
+    "33:55",
+    "ولا اخوانهن ولا ابنا اخوانهن ولا ابنا"
+   ]
+  },
+  {
+   "path": "ST8-JNTR-V",
+   "unit": "Surah 5 المائدة",
+   "joint_phrase": "F>E E>A A>A A>D D>F F>A A>B B>A A>A A>E E>E E>C C>D D>C C>A A>C C>B B>A A>E E>B B>A A>B B>D D>F F>E",
+   "note_phrase": "FEAADFABAAEECDCACBAEBABDFE",
+   "maximal_span": "FEAADFABAAEECDCACBAEBABDFE",
+   "maximal_length": 26,
+   "occurrences": 2,
+   "seats": [
+    "5:46"
+   ],
+   "frame_words": [
+    "EAADFABA",
+    "AE",
+    "ECDC",
+    "ACB",
+    "AEB"
+   ],
+   "min_frame_coverage_pct": 76.9,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 0,
+   "common_residue": "",
+   "first_source": [
+    "5:46",
+    "ADEF EAADFABA AE ECDC ACB AEB ABDFEF"
+   ]
+  },
+  {
+   "path": "ST7-JNT-V",
+   "unit": "Surah 24 النور",
+   "joint_phrase": "A>A A>F F>E E>A A>F F>B B>C C>F F>A A>A A>E E>F F>A A>A A>F F>E E>A A>F F>B B>C C>F F>A A>A",
+   "note_phrase": "AAFEAFBCFAAEFAAFEAFBCFAA",
+   "maximal_span": "AAFEAFBCFAAEFAAFEAFBCFAA",
+   "maximal_length": 24,
+   "occurrences": 2,
+   "seats": [
+    "24:61"
+   ],
+   "frame_words": [
+    "او",
+    "بيوت",
+    "او",
+    "بيوت"
+   ],
+   "min_frame_coverage_pct": 50.0,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 0,
+   "common_residue": "AAFEAEFAAFEA",
+   "first_source": [
+    "24:61",
+    "امهاتكم او بيوت اخوانكم او بيوت اخواتكم"
+   ]
+  }
+ ],
+ "dd6": {
+  "forward": 5,
+  "retro_reversed": 3,
+  "shared": 3
+ }
+}

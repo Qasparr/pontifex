@@ -1,0 +1,177 @@
+{
+ "source": "nag-hammadi",
+ "line_crossers": 8,
+ "weighed": [
+  {
+   "path": "ST7-JNT-O",
+   "unit": "Gospel of Thomas (Coptic)",
+   "joint_phrase": "B>E E>A A>A A>E E>F F>A A>E E>A A>E E>B B>A A>A A>A A>E E>B B>D D>E E>C C>F F>E E>E E>E E>A A>C C>B B>E E>A A>A A>E",
+   "note_phrase": "BEAAEFAEAEBAAAEBDECFEEEACBEAAE",
+   "maximal_span": "BEAAEFAEAEBAAAEBDECFEEEACBEAAE",
+   "maximal_length": 30,
+   "occurrences": 3,
+   "seats": [
+    "Logion 64"
+   ],
+   "frame_words": [
+    "ⲡⲉϫⲁϥ",
+    "ⲛⲁϥ",
+    "ϫⲉ",
+    "ⲧⲱϩⲙ",
+    "ⲙⲙⲟⲕ",
+    "ⲡⲉϫⲁϥ"
+   ],
+   "min_frame_coverage_pct": 76.7,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 0,
+   "common_residue": "",
+   "first_source": [
+    "Logion 64",
+    "ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ⲡⲁ ϫⲟⲉⲓⲥ ⲧⲱϩⲙ ⲙⲙⲟⲕ ⲡⲉϫⲁϥ"
+   ]
+  },
+  {
+   "path": "ST8-JNTR-O",
+   "unit": "Gospel of Thomas (Coptic)",
+   "joint_phrase": "E>A A>A A>E E>B B>C C>A A>E E>E E>E E>F F>C C>E E>D D>B B>E E>A A>A A>A A>B B>E E>A A>E E>A A>F F>E E>A A>A A>E E>B",
+   "note_phrase": "EAAEBCAEEEFCEDBEAAABEAEAFEAAEB",
+   "maximal_span": "EAAEBCAEEEFCEDBEAAABEAEAFEAAEB",
+   "maximal_length": 30,
+   "occurrences": 3,
+   "seats": [
+    "Logion 64"
+   ],
+   "frame_words": [
+    "EAAEB",
+    "CAEE",
+    "EFCE",
+    "EA",
+    "EAF",
+    "EAAEB"
+   ],
+   "min_frame_coverage_pct": 76.7,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 0,
+   "common_residue": "",
+   "first_source": [
+    "Logion 64",
+    "EAAEB CAEE EFCE DBEAAAB EA EAF EAAEB"
+   ]
+  },
+  {
+   "path": "ST7-JNT-O",
+   "unit": "Gospel of Thomas (Coptic)",
+   "joint_phrase": "B>A A>A A>A A>E E>B B>D D>E E>C C>F F>E E>E E>E E>A A>C C>B B>E E>A A>A A>E E>F F>A A>E E>A A>E",
+   "note_phrase": "BAAAEBDECFEEEACBEAAEFAEAE",
+   "maximal_span": "BAAAEBDECFEEEACBEAAEFAEAE",
+   "maximal_length": 25,
+   "occurrences": 3,
+   "seats": [
+    "Logion 64"
+   ],
+   "frame_words": [
+    "ⲧⲱϩⲙ",
+    "ⲙⲙⲟⲕ",
+    "ⲡⲉϫⲁϥ",
+    "ⲛⲁϥ",
+    "ϫⲉ"
+   ],
+   "min_frame_coverage_pct": 72.0,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 0,
+   "common_residue": "",
+   "first_source": [
+    "Logion 64",
+    "ⲁⲡⲁϫⲟⲉⲓⲥ ⲧⲱϩⲙ ⲙⲙⲟⲕ ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ"
+   ]
+  },
+  {
+   "path": "ST8-JNTR-O",
+   "unit": "Gospel of Thomas (Coptic)",
+   "joint_phrase": "E>A A>E E>A A>F F>E E>A A>A A>E E>B B>C C>A A>E E>E E>E E>F F>C C>E E>D D>B B>E E>A A>A A>A A>B",
+   "note_phrase": "EAEAFEAAEBCAEEEFCEDBEAAAB",
+   "maximal_span": "EAEAFEAAEBCAEEEFCEDBEAAAB",
+   "maximal_length": 25,
+   "occurrences": 3,
+   "seats": [
+    "Logion 64"
+   ],
+   "frame_words": [
+    "EA",
+    "EAF",
+    "EAAEB",
+    "CAEE",
+    "EFCE"
+   ],
+   "min_frame_coverage_pct": 72.0,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 0,
+   "common_residue": "",
+   "first_source": [
+    "Logion 64",
+    "EA EAF EAAEB CAEE EFCE DBEAAAB"
+   ]
+  },
+  {
+   "path": "ST7-JNT-V",
+   "unit": "Gospel of Thomas (Coptic)",
+   "joint_phrase": "C>E E>A A>A A>A A>E E>C C>A A>G G>E E>C C>D D>F F>B B>E E>E E>E E>G G>F F>C C>E E>A",
+   "note_phrase": "CEAAAECAGECDFBEEEGFCEA",
+   "maximal_span": "CEAAAECAGECDFBEEEGFCEA",
+   "maximal_length": 22,
+   "occurrences": 3,
+   "seats": [
+    "Logion 64"
+   ],
+   "frame_words": [
+    "ⲡⲉϫⲁϥ",
+    "ⲛⲁϥ",
+    "ϫⲉ",
+    "ⲧⲱϩⲙ",
+    "ⲙⲙⲟⲕ",
+    "ⲡⲉϫⲁϥ"
+   ],
+   "min_frame_coverage_pct": 72.7,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 0,
+   "common_residue": "",
+   "first_source": [
+    "Logion 64",
+    "ⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ⲡⲁ ϫⲟⲉⲓⲥ ⲧⲱϩⲙ ⲙⲙⲟⲕ ⲡⲉϫⲁϥ"
+   ]
+  },
+  {
+   "path": "ST8-JNTR-V",
+   "unit": "Gospel of Thomas (Coptic)",
+   "joint_phrase": "A>E E>C C>F F>G G>E E>E E>E E>B B>F F>D D>C C>E E>G G>A A>C C>E E>A A>A A>A A>E E>C",
+   "note_phrase": "AECFGEEEBFDCEGACEAAAEC",
+   "maximal_span": "AECFGEEEBFDCEGACEAAAEC",
+   "maximal_length": 22,
+   "occurrences": 3,
+   "seats": [
+    "Logion 64"
+   ],
+   "frame_words": [
+    "AEC",
+    "FGEE",
+    "EBF",
+    "E",
+    "AA",
+    "AEC"
+   ],
+   "min_frame_coverage_pct": 72.7,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 0,
+   "common_residue": "",
+   "first_source": [
+    "Logion 64",
+    "AEC FGEE EBF DCEGAC E AA AEC"
+   ]
+  }
+ ],
+ "dd6": {
+  "forward": 4,
+  "retro_reversed": 4,
+  "shared": 4
+ }
+}

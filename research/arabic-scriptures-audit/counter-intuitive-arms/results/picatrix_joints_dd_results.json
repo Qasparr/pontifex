@@ -1,0 +1,174 @@
+{
+ "source": "picatrix",
+ "line_crossers": 98,
+ "weighed": [
+  {
+   "path": "ST7-JNT-L",
+   "unit": "Attrell & Porreca (English from Pingree's Latin)",
+   "joint_phrase": "B>G G>F F>A A>B B>E E>F F>A A>G G>E E>B B>A A>G G>F F>A A>D D>E E>B B>F F>A A>G G>E E>E E>F F>A",
+   "note_phrase": "BGFABEFAGEBAGFADEBFAGEEFA",
+   "maximal_span": "BGFABEFAGEBAGFADEBFAGEEFA",
+   "maximal_length": 25,
+   "occurrences": 20,
+   "seats": [
+    "Block 3",
+    "Block 4"
+   ],
+   "frame_words": [
+    "IN",
+    "THIS",
+    "MAKE",
+    "IMAGES"
+   ],
+   "min_frame_coverage_pct": 64.0,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 2,
+   "common_residue": "FAGEBAGFA",
+   "first_source": [
+    "Block 3",
+    "IN THIS MANSION MAKE IMAGES TO"
+   ]
+  },
+  {
+   "path": "ST8-JNTR-L",
+   "unit": "Attrell & Porreca (English from Pingree's Latin)",
+   "joint_phrase": "A>F F>E E>E E>G G>A A>F F>B B>E E>D D>A A>F F>G G>A A>B B>E E>G G>A A>F F>E E>B B>A A>F F>G G>B",
+   "note_phrase": "AFEEGAFBEDAFGABEGAFEBAFGB",
+   "maximal_span": "AFEEGAFBEDAFGABEGAFEBAFGB",
+   "maximal_length": 25,
+   "occurrences": 20,
+   "seats": [
+    "Block 3",
+    "Block 4"
+   ],
+   "frame_words": [
+    "EEGAFB",
+    "EDAF",
+    "EBAF",
+    "GB"
+   ],
+   "min_frame_coverage_pct": 64.0,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 2,
+   "common_residue": "AFGABEGAF",
+   "first_source": [
+    "Block 4",
+    "AF EEGAFB EDAF GABEGAF EBAF GB"
+   ]
+  },
+  {
+   "path": "ST8-JNTR-L",
+   "unit": "Attrell & Porreca (English from Pingree's Latin)",
+   "joint_phrase": "D>E E>G G>E E>E E>E E>E E>B B>D D>G G>A A>D D>E E>F F>F F>B B>D",
+   "note_phrase": "DEGEEEEBDGADEFFBD",
+   "maximal_span": "DEGEEEEBDGADEFFBD",
+   "maximal_length": 17,
+   "occurrences": 40,
+   "seats": [
+    "Block 21",
+    "Block 22"
+   ],
+   "frame_words": [
+    "DGA",
+    "DEFFBD"
+   ],
+   "min_frame_coverage_pct": 52.9,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 11,
+   "common_residue": "DEGEEEEB",
+   "first_source": [
+    "Block 22",
+    "DEGEEEEB DGA DEFFBD"
+   ]
+  },
+  {
+   "path": "ST8-JNTR-L",
+   "unit": "Attrell & Porreca (English from Pingree's Latin)",
+   "joint_phrase": "A>F F>E E>E E>G G>A A>F F>B B>E E>D D>A A>F F>G G>A A>B B>E E>G G>A A>F",
+   "note_phrase": "AFEEGAFBEDAFGABEGAF",
+   "maximal_span": "AFEEGAFBEDAFGABEGAF",
+   "maximal_length": 19,
+   "occurrences": 25,
+   "seats": [
+    "Block 3",
+    "Block 4"
+   ],
+   "frame_words": [
+    "AF",
+    "EEGAFB",
+    "EDAF"
+   ],
+   "min_frame_coverage_pct": 63.2,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 4,
+   "common_residue": "",
+   "first_source": [
+    "Block 4",
+    "AF EEGAFB EDAF GABEGAF"
+   ]
+  },
+  {
+   "path": "ST7-JNT-L",
+   "unit": "Attrell & Porreca (English from Pingree's Latin)",
+   "joint_phrase": "F>A A>D D>F F>G G>G G>A A>F F>E E>B B>E E>A A>G G>E E>F",
+   "note_phrase": "FADFGGAFEBEAGEF",
+   "maximal_span": "FADFGGAFEBEAGEF",
+   "maximal_length": 15,
+   "occurrences": 91,
+   "seats": [
+    "Block 10",
+    "Block 11",
+    "Block 12",
+    "Block 13",
+    "Block 18",
+    "Block 19",
+    "Block 4",
+    "Block 5",
+    "Block 6",
+    "Block 7",
+    "Block 8"
+   ],
+   "frame_words": [],
+   "min_frame_coverage_pct": 0.0,
+   "letter_shuffle_max": 2,
+   "word_shuffle_max": 36,
+   "common_residue": "FADFGGAFEBEAGEF",
+   "first_source": [
+    "Block 4",
+    "FORTUNATE PLANET"
+   ]
+  },
+  {
+   "path": "ST7-JNT-L",
+   "unit": "Attrell & Porreca (English from Pingree's Latin)",
+   "joint_phrase": "B>G G>F F>A A>B B>E E>F F>A A>G G>E E>B B>A A>G G>F F>A A>D D>E",
+   "note_phrase": "BGFABEFAGEBAGFADE",
+   "maximal_span": "BGFABEFAGEBAGFADE",
+   "maximal_length": 17,
+   "occurrences": 34,
+   "seats": [
+    "Block 21",
+    "Block 3",
+    "Block 4"
+   ],
+   "frame_words": [
+    "IN",
+    "THIS",
+    "MAKE"
+   ],
+   "min_frame_coverage_pct": 58.8,
+   "letter_shuffle_max": 0,
+   "word_shuffle_max": 11,
+   "common_residue": "",
+   "first_source": [
+    "Block 3",
+    "IN THIS MAN SION MAKE"
+   ]
+  }
+ ],
+ "dd6": {
+  "forward": 41,
+  "retro_reversed": 45,
+  "shared": 28
+ }
+}
