@@ -549,7 +549,112 @@ Deep Dive does not fire for Source 2.*
 
 ### Source 3 — The Daodejing & Zhuangzi (V-04)
 
-— *open.*
+*Strand A's entries, entered 2026-12-08 from MAGVS-AUDIT.md
+§X on its landing (tally of record: 37 claims — VERIFIED 18 ·
+PARTED 15 · DESCRIBED 3 · FAILS 1, the one failure D-01, the
+single historical 6th-century Laozi as author — its first
+witness the tradition's own: Sima Qian seats three candidates
+and declines to choose). Strand B's entries join them when its
+report lands. Queued only.*
+
+- **QD-1 · The Guodian corpus entire** · Source 3, Strand A ·
+  Chinese (Chu script) · seat: a Guodian-corpus seat · met as
+  the tomb's contents at D-09/D-11 (the Confucian neighbours are
+  evidence in D-11's parting, never audited as texts).
+- **QD-2 · Taiyi sheng shui 太一生水** · Source 3, Strand A ·
+  Chinese · seat: a cosmogony-text seat, neighbour to Source 3
+  · met at D-10 as Guodian bundle C's riding text.
+- **QD-3 · The Mawangdui silk texts as a corpus** · Source 3,
+  Strand A · Chinese · seat: a Mawangdui-corpus seat · met as
+  the find's extent at D-12; only its two Laozi copies and the
+  Sijing were weighed.
+- **QD-4 · The Huangdi Sijing 黃帝四經 as a corpus** · Source
+  3, Strand A · Chinese · seat: a Huang-Lao source seat · met
+  as an identification at D-15.
+- **QD-5 · The Peking University Han bamboo Laozi** · Source
+  3, Strand A · Chinese · seat: a third excavated-witness seat
+  · met at D-14 as corroboration of the De-first order; NOT
+  REACHED as an edition.
+- **QD-6 · The Liezi 列子** · Source 3, Strand A · Chinese ·
+  seat: a Daoist-corpus source seat · met as the third member
+  of the received Daoist triad; never opened by this strike.
+- **QD-7 · The Wenzi 文子** · Source 3, Strand A · Chinese ·
+  seat: a Daoist-corpus source seat · met in the Huang-Lao /
+  Hanshu bibliographic neighbourhood of D-15/D-30.
+- **QD-8 · The Heshang Gong commentary corpus entire** ·
+  Source 3, Strand A · Chinese · seat: a commentary-corpus seat
+  · weighed only as a recension/dating problem (D-17/D-19).
+- **QD-9 · The Xiang'er commentary corpus** · Source 3,
+  Strand A · Chinese · seat: a commentary-corpus / Celestial
+  Masters seat · weighed only as a described reading at D-32.
+- **QD-10 · The Zhuangzi's lost 19 chapters** · Source 3,
+  Strand A · Chinese · seat: a loss-register seat (52 of the
+  Hanshu census minus Guo Xiang's 33 — kin to QV-15/QP-15) ·
+  met as arithmetic and absence at D-22.
+- **QD-11 · The Chuci 楚辭** · Source 3, Strand A · Chinese ·
+  seat: a neighbour-corpus seat (Chu literary corpus) · met as
+  the Zhuang Zhou contemporary-corpus neighbour in the
+  biographical wells.
+- **QD-12 · The Han Feizi's Jie Lao / Yu Lao as a corpus** ·
+  Source 3, Strand A · Chinese · seat: a commentary-corpus seat
+  (the Legalist reading of Laozi) · met as a dating witness at
+  D-07.
+- **QD-13 · The Yan Zun recension (Laozi zhigui)** · Source 3,
+  Strand A · Chinese · seat: a recension seat beside Wang Bi /
+  Heshang Gong · met in the recension record (NOT REACHED); its
+  lost Daojing is a second, smaller loss inside this source's
+  own house.
+
+*Strand B's entries (from ABC-ANALYSIS.md §V, entered
+2026-12-08 on its landing; queued only, none run):*
+
+- **QB3-1 · The ctext seats of both books** · Source 3,
+  Strand B · Chinese · seat: the first-road corpus seat · met
+  as NOT REACHED (API authentication wall; plaintext bot check
+  not bypassed) — the corpus seated instead on the Wikisource
+  fallback road; entry stands as both queue and road-mark.
+- **QB3-2 · The Mawangdui silk Laozi** · Source 3, Strand B ·
+  Chinese · seat: an excavated-witness battery seat (kin to
+  QD-3) · met as NOT REACHED (transcluded scanned plates, not
+  machine-readable text; never reconstructed).
+- **QB3-3 · The Guodian Chu-slip Laozi** · Source 3, Strand B
+  · Chinese (Chu script) · seat: with QB3-2 (kin to QD-1) · met
+  as NOT REACHED on the same coordinate.
+- **QB3-4 · The Peking University Han-slip Laozi** · Source 3,
+  Strand B · Chinese · seat: with QB3-2 (kin to QD-5) · met in
+  Strand A's weighing, unseated as text.
+- **QB3-5 · The Wang Bi / Guo Xiang commentaries** · Source 3,
+  Strand B · Chinese · seat: commentary-corpus battery seats
+  (kin to QD-8) · met as the recensions' own voices, unrun.
+- **QB3-6 · The 經典釋文 sound-gloss appendix + the two
+  colophons** · Source 3, Strand B · Chinese · seat: a
+  paratext seat · met in the extraction (the colophon
+  characters the stop-rule excluded from the 5,297 count).
+- **QB3-7 · Unihan as a seated instrument-blob** · Source 3,
+  Strand B · the dictionary itself · seat: an instrument seat
+  for the continent circuit's Chinese benches · met as the
+  ATTESTED radical/stroke authority (SHA-256 `4c93ea9c…`).
+- **QB3-8 · Liezi / Wenzi corpora** · Source 3, Strand B ·
+  Chinese · seat: with QD-6/QD-7 · met as the triad's
+  remainder.
+- **QB3-9 · Dunhuang Daodejing + Daozang seats** · Source 3,
+  Strand B · Chinese · seat: manuscript/collection seats · met
+  in the recension record.
+
+*Strand B bloom, logged by the Heart (V-01) on receipt: the
+Daodejing's counted characters — 5,297 Han (Wang Bi text) —
+print beside Strand A's D-18 coordinate (五千言 PARTED; the
+counted number stands 297 over the round name). Pontifex:
+no bridge to any named seat and nothing within distance 2 —
+printed where the numbers fall (道德經 41 · 老子 9 · 莊子 14 ·
+無為 21 · 自然 18 · 天下 7 · 萬物 21, DERIVED stroke bank;
+無為 = 萬物 = 21 an internal agreement of its own species;
+物 filed under Kangxi radical 93 printed as a dictionary fact,
+fenced, NOT a bridge). Source 3 ABC: Latin-filter UNBUILT
+(50,723 notes) · ARM 1 ORDER UNBUILT (70,450 notes — every Han
+character seated, 0 dropped) · ARM 2 VALUE NOT-SEATED per §V —
+4 survivors, all HYBRID-decomposed, RESIDUE: none surviving;
+NO CATCH — the Deep Dive does not fire for Source 3.*
 
 ### Source 4 — The Confucian Analects (V-05)
 

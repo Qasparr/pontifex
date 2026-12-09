@@ -1,0 +1,1956 @@
+{
+ "reading": "arm1_order",
+ "units": [
+  {
+   "unit": "Daodejing (Wang Bi, 81 chapters)",
+   "notes": 5297,
+   "distribution": {
+    "notes": 5297,
+    "counts": {
+     "A": 935,
+     "B": 1505,
+     "C": 402,
+     "D": 868,
+     "E": 618,
+     "F": 446,
+     "G": 523
+    },
+    "pct": {
+     "A": 17.7,
+     "B": 28.4,
+     "C": 7.6,
+     "D": 16.4,
+     "E": 11.7,
+     "F": 8.4,
+     "G": 9.9
+    },
+    "chi2": 146.2,
+    "chi2_p": 4.927440091563667e-29,
+    "tvd": 0.0747,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 28.4,
+    "segments": 81,
+    "segment_agreement_pct": 75.3,
+    "tonal_concentration_pct": 85.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0747
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 42,
+    "sieve_i_identical_core": 5,
+    "sieve_ii_formula_coverage": 7,
+    "testable_after_i_ii": 3,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 12.27,
+     "expected_pairs_L10": 0.38,
+     "distinct_repeats_L8plus": 42
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 內篇 · 逍遙遊",
+   "notes": 1464,
+   "distribution": {
+    "notes": 1464,
+    "counts": {
+     "A": 256,
+     "B": 280,
+     "C": 135,
+     "D": 257,
+     "E": 206,
+     "F": 120,
+     "G": 210
+    },
+    "pct": {
+     "A": 17.5,
+     "B": 19.1,
+     "C": 9.2,
+     "D": 17.6,
+     "E": 14.1,
+     "F": 8.2,
+     "G": 14.3
+    },
+    "chi2": 18.16,
+    "chi2_p": 0.005850280229590207,
+    "tvd": 0.0469,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 19.1,
+    "segments": 85,
+    "segment_agreement_pct": 32.9,
+    "tonal_concentration_pct": 6.6,
+    "stability_criteria_met": false,
+    "tvd": 0.0469
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "NO 8+ REPEATS",
+   "phrases": {
+    "distinct_maximal_repeats": 0,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.33,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 0
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 內篇 · 齊物論",
+   "notes": 2997,
+   "distribution": {
+    "notes": 2997,
+    "counts": {
+     "A": 472,
+     "B": 712,
+     "C": 219,
+     "D": 553,
+     "E": 408,
+     "F": 270,
+     "G": 363
+    },
+    "pct": {
+     "A": 15.7,
+     "B": 23.8,
+     "C": 7.3,
+     "D": 18.5,
+     "E": 13.6,
+     "F": 9.0,
+     "G": 12.1
+    },
+    "chi2": 18.01,
+    "chi2_p": 0.006203818650744323,
+    "tvd": 0.0279,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 23.8,
+    "segments": 208,
+    "segment_agreement_pct": 36.1,
+    "tonal_concentration_pct": 68.9,
+    "stability_criteria_met": false,
+    "tvd": 0.0279
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 14,
+    "sieve_i_identical_core": 7,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 1,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 2.11,
+     "expected_pairs_L10": 0.06,
+     "distinct_repeats_L8plus": 14
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 內篇 · 養生主",
+   "notes": 569,
+   "distribution": {
+    "notes": 569,
+    "counts": {
+     "A": 85,
+     "B": 140,
+     "C": 53,
+     "D": 108,
+     "E": 72,
+     "F": 35,
+     "G": 76
+    },
+    "pct": {
+     "A": 14.9,
+     "B": 24.6,
+     "C": 9.3,
+     "D": 19.0,
+     "E": 12.7,
+     "F": 6.2,
+     "G": 13.4
+    },
+    "chi2": 4.78,
+    "chi2_p": 0.5724754787053661,
+    "tvd": 0.0384,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 24.6,
+    "segments": 36,
+    "segment_agreement_pct": 41.7,
+    "tonal_concentration_pct": 41.1,
+    "stability_criteria_met": false,
+    "tvd": 0.0384
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.09,
+     "expected_pairs_L10": 0.0,
+     "distinct_repeats_L8plus": 1
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 內篇 · 人間世",
+   "notes": 2796,
+   "distribution": {
+    "notes": 2796,
+    "counts": {
+     "A": 449,
+     "B": 617,
+     "C": 269,
+     "D": 500,
+     "E": 400,
+     "F": 249,
+     "G": 312
+    },
+    "pct": {
+     "A": 16.1,
+     "B": 22.1,
+     "C": 9.6,
+     "D": 17.9,
+     "E": 14.3,
+     "F": 8.9,
+     "G": 11.2
+    },
+    "chi2": 14.74,
+    "chi2_p": 0.0223359014663644,
+    "tvd": 0.0315,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 22.1,
+    "segments": 175,
+    "segment_agreement_pct": 34.9,
+    "tonal_concentration_pct": 33.4,
+    "stability_criteria_met": false,
+    "tvd": 0.0315
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 2,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.4,
+     "expected_pairs_L10": 0.03,
+     "distinct_repeats_L8plus": 2
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 內篇 · 德充符",
+   "notes": 1862,
+   "distribution": {
+    "notes": 1862,
+    "counts": {
+     "A": 274,
+     "B": 446,
+     "C": 192,
+     "D": 366,
+     "E": 257,
+     "F": 131,
+     "G": 196
+    },
+    "pct": {
+     "A": 14.7,
+     "B": 24.0,
+     "C": 10.3,
+     "D": 19.7,
+     "E": 13.8,
+     "F": 7.0,
+     "G": 10.5
+    },
+    "chi2": 19.29,
+    "chi2_p": 0.003695826277342233,
+    "tvd": 0.0467,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 24.0,
+    "segments": 116,
+    "segment_agreement_pct": 38.8,
+    "tonal_concentration_pct": 21.3,
+    "stability_criteria_met": false,
+    "tvd": 0.0467
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 3,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.87,
+     "expected_pairs_L10": 0.02,
+     "distinct_repeats_L8plus": 5
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 內篇 · 大宗師",
+   "notes": 2993,
+   "distribution": {
+    "notes": 2993,
+    "counts": {
+     "A": 495,
+     "B": 685,
+     "C": 253,
+     "D": 595,
+     "E": 350,
+     "F": 262,
+     "G": 353
+    },
+    "pct": {
+     "A": 16.5,
+     "B": 22.9,
+     "C": 8.5,
+     "D": 19.9,
+     "E": 11.7,
+     "F": 8.8,
+     "G": 11.8
+    },
+    "chi2": 13.39,
+    "chi2_p": 0.03728863917057667,
+    "tvd": 0.0259,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 22.9,
+    "segments": 178,
+    "segment_agreement_pct": 41.6,
+    "tonal_concentration_pct": 35.4,
+    "stability_criteria_met": false,
+    "tvd": 0.0259
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 10,
+    "sieve_i_identical_core": 4,
+    "sieve_ii_formula_coverage": 4,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2.08,
+     "expected_pairs_L10": 0.05,
+     "distinct_repeats_L8plus": 10
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 內篇 · 應帝王",
+   "notes": 1089,
+   "distribution": {
+    "notes": 1089,
+    "counts": {
+     "A": 217,
+     "B": 258,
+     "C": 102,
+     "D": 190,
+     "E": 124,
+     "F": 70,
+     "G": 128
+    },
+    "pct": {
+     "A": 19.9,
+     "B": 23.7,
+     "C": 9.4,
+     "D": 17.4,
+     "E": 11.4,
+     "F": 6.4,
+     "G": 11.8
+    },
+    "chi2": 13.64,
+    "chi2_p": 0.0338916436437307,
+    "tvd": 0.0447,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 23.7,
+    "segments": 80,
+    "segment_agreement_pct": 45.0,
+    "tonal_concentration_pct": 15.5,
+    "stability_criteria_met": false,
+    "tvd": 0.0447
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 8,
+    "sieve_i_identical_core": 4,
+    "sieve_ii_formula_coverage": 4,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.34,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 8
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 外篇 · 駢拇",
+   "notes": 1044,
+   "distribution": {
+    "notes": 1044,
+    "counts": {
+     "A": 176,
+     "B": 251,
+     "C": 65,
+     "D": 161,
+     "E": 151,
+     "F": 80,
+     "G": 160
+    },
+    "pct": {
+     "A": 16.9,
+     "B": 24.0,
+     "C": 6.2,
+     "D": 15.4,
+     "E": 14.5,
+     "F": 7.7,
+     "G": 15.3
+    },
+    "chi2": 24.04,
+    "chi2_p": 0.0005135679482179271,
+    "tvd": 0.0585,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 24.0,
+    "segments": 48,
+    "segment_agreement_pct": 47.9,
+    "tonal_concentration_pct": 17.1,
+    "stability_criteria_met": false,
+    "tvd": 0.0585
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.28,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 5
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 外篇 · 馬蹄",
+   "notes": 559,
+   "distribution": {
+    "notes": 559,
+    "counts": {
+     "A": 97,
+     "B": 117,
+     "C": 56,
+     "D": 105,
+     "E": 79,
+     "F": 49,
+     "G": 56
+    },
+    "pct": {
+     "A": 17.4,
+     "B": 20.9,
+     "C": 10.0,
+     "D": 18.8,
+     "E": 14.1,
+     "F": 8.8,
+     "G": 10.0
+    },
+    "chi2": 5.54,
+    "chi2_p": 0.476056842070241,
+    "tvd": 0.0437,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 20.9,
+    "segments": 27,
+    "segment_agreement_pct": 29.6,
+    "tonal_concentration_pct": 20.6,
+    "stability_criteria_met": false,
+    "tvd": 0.0437
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "NO 8+ REPEATS",
+   "phrases": {
+    "distinct_maximal_repeats": 0,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.06,
+     "expected_pairs_L10": 0.0,
+     "distinct_repeats_L8plus": 0
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 外篇 · 胠篋",
+   "notes": 1280,
+   "distribution": {
+    "notes": 1280,
+    "counts": {
+     "A": 191,
+     "B": 291,
+     "C": 137,
+     "D": 242,
+     "E": 142,
+     "F": 138,
+     "G": 139
+    },
+    "pct": {
+     "A": 14.9,
+     "B": 22.7,
+     "C": 10.7,
+     "D": 18.9,
+     "E": 11.1,
+     "F": 10.8,
+     "G": 10.9
+    },
+    "chi2": 27.41,
+    "chi2_p": 0.00012142179692054552,
+    "tvd": 0.0542,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 22.7,
+    "segments": 52,
+    "segment_agreement_pct": 50.0,
+    "tonal_concentration_pct": 54.4,
+    "stability_criteria_met": false,
+    "tvd": 0.0542
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 6,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.3,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 6
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 外篇 · 在宥",
+   "notes": 2301,
+   "distribution": {
+    "notes": 2301,
+    "counts": {
+     "A": 434,
+     "B": 525,
+     "C": 193,
+     "D": 343,
+     "E": 312,
+     "F": 198,
+     "G": 296
+    },
+    "pct": {
+     "A": 18.9,
+     "B": 22.8,
+     "C": 8.4,
+     "D": 14.9,
+     "E": 13.6,
+     "F": 8.6,
+     "G": 12.9
+    },
+    "chi2": 25.91,
+    "chi2_p": 0.00023145252095371711,
+    "tvd": 0.0421,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 22.8,
+    "segments": 162,
+    "segment_agreement_pct": 37.7,
+    "tonal_concentration_pct": 16.8,
+    "stability_criteria_met": false,
+    "tvd": 0.0421
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 11,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 4,
+    "testable_after_i_ii": 2,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 1.09,
+     "expected_pairs_L10": 0.03,
+     "distinct_repeats_L8plus": 11
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 外篇 · 天地",
+   "notes": 3149,
+   "distribution": {
+    "notes": 3149,
+    "counts": {
+     "A": 550,
+     "B": 712,
+     "C": 265,
+     "D": 590,
+     "E": 389,
+     "F": 244,
+     "G": 399
+    },
+    "pct": {
+     "A": 17.5,
+     "B": 22.6,
+     "C": 8.4,
+     "D": 18.7,
+     "E": 12.4,
+     "F": 7.7,
+     "G": 12.7
+    },
+    "chi2": 4.64,
+    "chi2_p": 0.5911790781483115,
+    "tvd": 0.0177,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 22.6,
+    "segments": 186,
+    "segment_agreement_pct": 38.7,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": false,
+    "tvd": 0.0177
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 7,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2.24,
+     "expected_pairs_L10": 0.06,
+     "distinct_repeats_L8plus": 7
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 外篇 · 天道",
+   "notes": 2302,
+   "distribution": {
+    "notes": 2302,
+    "counts": {
+     "A": 345,
+     "B": 531,
+     "C": 224,
+     "D": 417,
+     "E": 313,
+     "F": 178,
+     "G": 294
+    },
+    "pct": {
+     "A": 15.0,
+     "B": 23.1,
+     "C": 9.7,
+     "D": 18.1,
+     "E": 13.6,
+     "F": 7.7,
+     "G": 12.8
+    },
+    "chi2": 7.29,
+    "chi2_p": 0.29461502879352297,
+    "tvd": 0.0205,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 23.1,
+    "segments": 139,
+    "segment_agreement_pct": 39.6,
+    "tonal_concentration_pct": 4.1,
+    "stability_criteria_met": false,
+    "tvd": 0.0205
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 11,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 4,
+    "testable_after_i_ii": 1,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 1.06,
+     "expected_pairs_L10": 0.03,
+     "distinct_repeats_L8plus": 11
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 外篇 · 天運",
+   "notes": 2530,
+   "distribution": {
+    "notes": 2530,
+    "counts": {
+     "A": 455,
+     "B": 592,
+     "C": 217,
+     "D": 456,
+     "E": 296,
+     "F": 166,
+     "G": 348
+    },
+    "pct": {
+     "A": 18.0,
+     "B": 23.4,
+     "C": 8.6,
+     "D": 18.0,
+     "E": 11.7,
+     "F": 6.6,
+     "G": 13.8
+    },
+    "chi2": 18.05,
+    "chi2_p": 0.006105421457805756,
+    "tvd": 0.0332,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 23.4,
+    "segments": 160,
+    "segment_agreement_pct": 40.0,
+    "tonal_concentration_pct": 11.8,
+    "stability_criteria_met": false,
+    "tvd": 0.0332
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 11,
+    "sieve_i_identical_core": 5,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 1,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.65,
+     "expected_pairs_L10": 0.04,
+     "distinct_repeats_L8plus": 11
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 外篇 · 刻意",
+   "notes": 658,
+   "distribution": {
+    "notes": 658,
+    "counts": {
+     "A": 150,
+     "B": 113,
+     "C": 55,
+     "D": 101,
+     "E": 109,
+     "F": 34,
+     "G": 96
+    },
+    "pct": {
+     "A": 22.8,
+     "B": 17.2,
+     "C": 8.4,
+     "D": 15.3,
+     "E": 16.6,
+     "F": 5.2,
+     "G": 14.6
+    },
+    "chi2": 44.35,
+    "chi2_p": 6.301579899077605e-08,
+    "tvd": 0.1215,
+    "test3": "NOT CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 22.8,
+    "segments": 22,
+    "segment_agreement_pct": 50.0,
+    "tonal_concentration_pct": 80.7,
+    "stability_criteria_met": false,
+    "tvd": 0.1215
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "NO 8+ REPEATS",
+   "phrases": {
+    "distinct_maximal_repeats": 0,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.11,
+     "expected_pairs_L10": 0.0,
+     "distinct_repeats_L8plus": 0
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 外篇 · 繕性",
+   "notes": 639,
+   "distribution": {
+    "notes": 639,
+    "counts": {
+     "A": 124,
+     "B": 145,
+     "C": 37,
+     "D": 114,
+     "E": 101,
+     "F": 43,
+     "G": 75
+    },
+    "pct": {
+     "A": 19.4,
+     "B": 22.7,
+     "C": 5.8,
+     "D": 17.8,
+     "E": 15.8,
+     "F": 6.7,
+     "G": 11.7
+    },
+    "chi2": 15.39,
+    "chi2_p": 0.01745990414580529,
+    "tvd": 0.0561,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 22.7,
+    "segments": 36,
+    "segment_agreement_pct": 27.8,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": false,
+    "tvd": 0.0561
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 2,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.12,
+     "expected_pairs_L10": 0.0,
+     "distinct_repeats_L8plus": 2
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 外篇 · 秋水",
+   "notes": 2821,
+   "distribution": {
+    "notes": 2821,
+    "counts": {
+     "A": 498,
+     "B": 641,
+     "C": 244,
+     "D": 494,
+     "E": 310,
+     "F": 203,
+     "G": 431
+    },
+    "pct": {
+     "A": 17.7,
+     "B": 22.7,
+     "C": 8.6,
+     "D": 17.5,
+     "E": 11.0,
+     "F": 7.2,
+     "G": 15.3
+    },
+    "chi2": 37.32,
+    "chi2_p": 1.523067610970746e-06,
+    "tvd": 0.0418,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 22.7,
+    "segments": 157,
+    "segment_agreement_pct": 38.9,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": false,
+    "tvd": 0.0418
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 11,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 4,
+    "testable_after_i_ii": 1,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 1.84,
+     "expected_pairs_L10": 0.05,
+     "distinct_repeats_L8plus": 11
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 外篇 · 至樂",
+   "notes": 1419,
+   "distribution": {
+    "notes": 1419,
+    "counts": {
+     "A": 231,
+     "B": 317,
+     "C": 155,
+     "D": 264,
+     "E": 183,
+     "F": 106,
+     "G": 163
+    },
+    "pct": {
+     "A": 16.3,
+     "B": 22.3,
+     "C": 10.9,
+     "D": 18.6,
+     "E": 12.9,
+     "F": 7.5,
+     "G": 11.5
+    },
+    "chi2": 8.33,
+    "chi2_p": 0.21459046099215126,
+    "tvd": 0.0241,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 22.3,
+    "segments": 86,
+    "segment_agreement_pct": 36.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": false,
+    "tvd": 0.0241
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 3,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.39,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 3
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 外篇 · 達生",
+   "notes": 2344,
+   "distribution": {
+    "notes": 2344,
+    "counts": {
+     "A": 384,
+     "B": 525,
+     "C": 228,
+     "D": 450,
+     "E": 301,
+     "F": 181,
+     "G": 275
+    },
+    "pct": {
+     "A": 16.4,
+     "B": 22.4,
+     "C": 9.7,
+     "D": 19.2,
+     "E": 12.8,
+     "F": 7.7,
+     "G": 11.7
+    },
+    "chi2": 4.34,
+    "chi2_p": 0.6302766061037047,
+    "tvd": 0.0182,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 22.4,
+    "segments": 152,
+    "segment_agreement_pct": 33.6,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": false,
+    "tvd": 0.0182
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 1,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 1.15,
+     "expected_pairs_L10": 0.03,
+     "distinct_repeats_L8plus": 4
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 外篇 · 山木",
+   "notes": 2193,
+   "distribution": {
+    "notes": 2193,
+    "counts": {
+     "A": 395,
+     "B": 453,
+     "C": 193,
+     "D": 417,
+     "E": 332,
+     "F": 115,
+     "G": 288
+    },
+    "pct": {
+     "A": 18.0,
+     "B": 20.7,
+     "C": 8.8,
+     "D": 19.0,
+     "E": 15.1,
+     "F": 5.2,
+     "G": 13.1
+    },
+    "chi2": 39.38,
+    "chi2_p": 6.032381597526835e-07,
+    "tvd": 0.0529,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 20.7,
+    "segments": 130,
+    "segment_agreement_pct": 31.5,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": false,
+    "tvd": 0.0529
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 8,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 3,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.13,
+     "expected_pairs_L10": 0.03,
+     "distinct_repeats_L8plus": 8
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 外篇 · 田子方",
+   "notes": 2179,
+   "distribution": {
+    "notes": 2179,
+    "counts": {
+     "A": 343,
+     "B": 506,
+     "C": 203,
+     "D": 403,
+     "E": 263,
+     "F": 178,
+     "G": 283
+    },
+    "pct": {
+     "A": 15.7,
+     "B": 23.2,
+     "C": 9.3,
+     "D": 18.5,
+     "E": 12.1,
+     "F": 8.2,
+     "G": 13.0
+    },
+    "chi2": 4.43,
+    "chi2_p": 0.6184609044944511,
+    "tvd": 0.019,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 23.2,
+    "segments": 146,
+    "segment_agreement_pct": 42.5,
+    "tonal_concentration_pct": 26.2,
+    "stability_criteria_met": false,
+    "tvd": 0.019
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 7,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 3,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.0,
+     "expected_pairs_L10": 0.03,
+     "distinct_repeats_L8plus": 7
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 外篇 · 知北遊",
+   "notes": 2614,
+   "distribution": {
+    "notes": 2614,
+    "counts": {
+     "A": 515,
+     "B": 605,
+     "C": 236,
+     "D": 452,
+     "E": 282,
+     "F": 205,
+     "G": 319
+    },
+    "pct": {
+     "A": 19.7,
+     "B": 23.1,
+     "C": 9.0,
+     "D": 17.3,
+     "E": 10.8,
+     "F": 7.8,
+     "G": 12.2
+    },
+    "chi2": 27.78,
+    "chi2_p": 0.00010358097689790535,
+    "tvd": 0.0341,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 23.1,
+    "segments": 184,
+    "segment_agreement_pct": 40.8,
+    "tonal_concentration_pct": 2.7,
+    "stability_criteria_met": false,
+    "tvd": 0.0341
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 10,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 4,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.7,
+     "expected_pairs_L10": 0.05,
+     "distinct_repeats_L8plus": 10
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 雜篇 · 庚桑楚",
+   "notes": 2450,
+   "distribution": {
+    "notes": 2450,
+    "counts": {
+     "A": 351,
+     "B": 531,
+     "C": 219,
+     "D": 529,
+     "E": 290,
+     "F": 250,
+     "G": 280
+    },
+    "pct": {
+     "A": 14.3,
+     "B": 21.7,
+     "C": 8.9,
+     "D": 21.6,
+     "E": 11.8,
+     "F": 10.2,
+     "G": 11.4
+    },
+    "chi2": 48.79,
+    "chi2_p": 8.228160396440788e-09,
+    "tvd": 0.0587,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 21.7,
+    "segments": 160,
+    "segment_agreement_pct": 32.5,
+    "tonal_concentration_pct": 40.8,
+    "stability_criteria_met": false,
+    "tvd": 0.0587
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.26,
+     "expected_pairs_L10": 0.03,
+     "distinct_repeats_L8plus": 5
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 雜篇 · 徐無鬼",
+   "notes": 3440,
+   "distribution": {
+    "notes": 3440,
+    "counts": {
+     "A": 492,
+     "B": 806,
+     "C": 295,
+     "D": 647,
+     "E": 492,
+     "F": 316,
+     "G": 392
+    },
+    "pct": {
+     "A": 14.3,
+     "B": 23.4,
+     "C": 8.6,
+     "D": 18.8,
+     "E": 14.3,
+     "F": 9.2,
+     "G": 11.4
+    },
+    "chi2": 29.4,
+    "chi2_p": 5.108662701799191e-05,
+    "tvd": 0.0374,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 23.4,
+    "segments": 218,
+    "segment_agreement_pct": 40.4,
+    "tonal_concentration_pct": 47.7,
+    "stability_criteria_met": false,
+    "tvd": 0.0374
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 8,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 4,
+    "testable_after_i_ii": 1,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2.53,
+     "expected_pairs_L10": 0.06,
+     "distinct_repeats_L8plus": 8
+    },
+    "survivors": [
+     {
+      "phrase": "ECDEBEEBDE",
+      "length": 10,
+      "occurrences": 2,
+      "first_source": "s70 — 勇敢之士奮患兵革之士",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.06,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 雜篇 · 則陽",
+   "notes": 2533,
+   "distribution": {
+    "notes": 2533,
+    "counts": {
+     "A": 358,
+     "B": 600,
+     "C": 257,
+     "D": 433,
+     "E": 354,
+     "F": 178,
+     "G": 353
+    },
+    "pct": {
+     "A": 14.1,
+     "B": 23.7,
+     "C": 10.1,
+     "D": 17.1,
+     "E": 14.0,
+     "F": 7.0,
+     "G": 13.9
+    },
+    "chi2": 28.49,
+    "chi2_p": 7.602958770508226e-05,
+    "tvd": 0.0473,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 23.7,
+    "segments": 143,
+    "segment_agreement_pct": 49.0,
+    "tonal_concentration_pct": 15.1,
+    "stability_criteria_met": false,
+    "tvd": 0.0473
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 3,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.34,
+     "expected_pairs_L10": 0.03,
+     "distinct_repeats_L8plus": 3
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 雜篇 · 外物",
+   "notes": 1519,
+   "distribution": {
+    "notes": 1519,
+    "counts": {
+     "A": 271,
+     "B": 359,
+     "C": 146,
+     "D": 260,
+     "E": 168,
+     "F": 139,
+     "G": 176
+    },
+    "pct": {
+     "A": 17.8,
+     "B": 23.6,
+     "C": 9.6,
+     "D": 17.1,
+     "E": 11.1,
+     "F": 9.2,
+     "G": 11.6
+    },
+    "chi2": 11.89,
+    "chi2_p": 0.06444287435438417,
+    "tvd": 0.0383,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 23.6,
+    "segments": 100,
+    "segment_agreement_pct": 35.0,
+    "tonal_concentration_pct": 50.7,
+    "stability_criteria_met": false,
+    "tvd": 0.0383
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.5,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 4
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 雜篇 · 寓言",
+   "notes": 933,
+   "distribution": {
+    "notes": 933,
+    "counts": {
+     "A": 135,
+     "B": 249,
+     "C": 76,
+     "D": 162,
+     "E": 124,
+     "F": 57,
+     "G": 130
+    },
+    "pct": {
+     "A": 14.5,
+     "B": 26.7,
+     "C": 8.1,
+     "D": 17.4,
+     "E": 13.3,
+     "F": 6.1,
+     "G": 13.9
+    },
+    "chi2": 15.55,
+    "chi2_p": 0.01639083776470682,
+    "tvd": 0.0572,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 26.7,
+    "segments": 69,
+    "segment_agreement_pct": 40.6,
+    "tonal_concentration_pct": 65.5,
+    "stability_criteria_met": false,
+    "tvd": 0.0572
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 2,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 0.3,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 5
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 雜篇 · 讓王",
+   "notes": 2707,
+   "distribution": {
+    "notes": 2707,
+    "counts": {
+     "A": 420,
+     "B": 619,
+     "C": 240,
+     "D": 530,
+     "E": 386,
+     "F": 200,
+     "G": 312
+    },
+    "pct": {
+     "A": 15.5,
+     "B": 22.9,
+     "C": 8.9,
+     "D": 19.6,
+     "E": 14.3,
+     "F": 7.4,
+     "G": 11.5
+    },
+    "chi2": 11.03,
+    "chi2_p": 0.0873681428718019,
+    "tvd": 0.0269,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 22.9,
+    "segments": 177,
+    "segment_agreement_pct": 35.6,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": false,
+    "tvd": 0.0269
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.7,
+     "expected_pairs_L10": 0.04,
+     "distinct_repeats_L8plus": 5
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 雜篇 · 盜跖",
+   "notes": 3106,
+   "distribution": {
+    "notes": 3106,
+    "counts": {
+     "A": 519,
+     "B": 612,
+     "C": 326,
+     "D": 585,
+     "E": 436,
+     "F": 239,
+     "G": 389
+    },
+    "pct": {
+     "A": 16.7,
+     "B": 19.7,
+     "C": 10.5,
+     "D": 18.8,
+     "E": 14.0,
+     "F": 7.7,
+     "G": 12.5
+    },
+    "chi2": 29.6,
+    "chi2_p": 4.68534231688597e-05,
+    "tvd": 0.0368,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 19.7,
+    "segments": 158,
+    "segment_agreement_pct": 25.3,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": false,
+    "tvd": 0.0368
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 7,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 3,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.56,
+     "expected_pairs_L10": 0.04,
+     "distinct_repeats_L8plus": 7
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 雜篇 · 說劍",
+   "notes": 869,
+   "distribution": {
+    "notes": 869,
+    "counts": {
+     "A": 115,
+     "B": 207,
+     "C": 90,
+     "D": 221,
+     "E": 102,
+     "F": 54,
+     "G": 80
+    },
+    "pct": {
+     "A": 13.2,
+     "B": 23.8,
+     "C": 10.4,
+     "D": 25.4,
+     "E": 11.7,
+     "F": 6.2,
+     "G": 9.2
+    },
+    "chi2": 44.88,
+    "chi2_p": 4.9426339120914206e-08,
+    "tvd": 0.0954,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 25.4,
+    "segments": 55,
+    "segment_agreement_pct": 36.4,
+    "tonal_concentration_pct": 75.9,
+    "stability_criteria_met": false,
+    "tvd": 0.0954
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 2,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.34,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 2
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 雜篇 · 漁父",
+   "notes": 1545,
+   "distribution": {
+    "notes": 1545,
+    "counts": {
+     "A": 277,
+     "B": 333,
+     "C": 121,
+     "D": 304,
+     "E": 199,
+     "F": 130,
+     "G": 181
+    },
+    "pct": {
+     "A": 17.9,
+     "B": 21.6,
+     "C": 7.8,
+     "D": 19.7,
+     "E": 12.9,
+     "F": 8.4,
+     "G": 11.7
+    },
+    "chi2": 7.92,
+    "chi2_p": 0.2441252386492262,
+    "tvd": 0.0328,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 21.6,
+    "segments": 100,
+    "segment_agreement_pct": 26.0,
+    "tonal_concentration_pct": 15.7,
+    "stability_criteria_met": false,
+    "tvd": 0.0328
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.53,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 1
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 雜篇 · 列禦寇",
+   "notes": 1592,
+   "distribution": {
+    "notes": 1592,
+    "counts": {
+     "A": 237,
+     "B": 331,
+     "C": 130,
+     "D": 299,
+     "E": 248,
+     "F": 136,
+     "G": 211
+    },
+    "pct": {
+     "A": 14.9,
+     "B": 20.8,
+     "C": 8.2,
+     "D": 18.8,
+     "E": 15.6,
+     "F": 8.5,
+     "G": 13.3
+    },
+    "chi2": 18.82,
+    "chi2_p": 0.0044701210486525885,
+    "tvd": 0.0485,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 20.8,
+    "segments": 103,
+    "segment_agreement_pct": 35.0,
+    "tonal_concentration_pct": 12.6,
+    "stability_criteria_met": false,
+    "tvd": 0.0485
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.45,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 1
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Zhuangzi · 雜篇 · 天下",
+   "notes": 2657,
+   "distribution": {
+    "notes": 2657,
+    "counts": {
+     "A": 490,
+     "B": 601,
+     "C": 246,
+     "D": 446,
+     "E": 356,
+     "F": 165,
+     "G": 353
+    },
+    "pct": {
+     "A": 18.4,
+     "B": 22.6,
+     "C": 9.3,
+     "D": 16.8,
+     "E": 13.4,
+     "F": 6.2,
+     "G": 13.3
+    },
+    "chi2": 22.57,
+    "chi2_p": 0.0009554469113026824,
+    "tvd": 0.037,
+    "test3": "CHINESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "B",
+    "fifth": "F",
+    "modal_share_pct": 22.6,
+    "segments": 162,
+    "segment_agreement_pct": 29.6,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": false,
+    "tvd": 0.037
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 1,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 1.61,
+     "expected_pairs_L10": 0.04,
+     "distinct_repeats_L8plus": 5
+    },
+    "survivors": []
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [
+  "Daodejing (Wang Bi, 81 chapters)"
+ ],
+ "notfreq_units": [
+  "Zhuangzi · 外篇 · 刻意"
+ ],
+ "musical_units": [
+  "Zhuangzi · 雜篇 · 徐無鬼"
+ ],
+ "survivors": [
+  {
+   "unit": "Zhuangzi · 雜篇 · 徐無鬼",
+   "phrase": "ECDEBEEBDE",
+   "length": 10,
+   "occurrences": 2,
+   "first_source": "s70 — 勇敢之士奮患兵革之士",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.06,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (arm1_order)"
+}
