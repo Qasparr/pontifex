@@ -1,0 +1,1324 @@
+{
+ "reading": "latin_filter",
+ "units": [
+  {
+   "unit": "Acaranga (Anga 1)",
+   "notes": 18615,
+   "distribution": {
+    "notes": 18615,
+    "counts": {
+     "A": 12419,
+     "B": 691,
+     "C": 683,
+     "D": 936,
+     "E": 3187,
+     "F": 0,
+     "G": 699
+    },
+    "pct": {
+     "A": 66.7,
+     "B": 3.7,
+     "C": 3.7,
+     "D": 5.0,
+     "E": 17.1,
+     "F": 0.0,
+     "G": 3.8
+    },
+    "chi2": 467.97,
+    "chi2_p": 6.646943784246559e-98,
+    "tvd": 0.0492,
+    "test3": "PRAKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 66.7,
+    "segments": 1016,
+    "segment_agreement_pct": 97.3,
+    "tonal_concentration_pct": 100.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0492
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 5590,
+    "sieve_i_identical_core": 33,
+    "sieve_ii_formula_coverage": 30,
+    "testable_after_i_ii": 4587,
+    "sieve_iii_control_survivors": 21,
+    "sieve_iv_word_carried": 13,
+    "collision_census": {
+     "expected_pairs_L8": 496550.92,
+     "expected_pairs_L10": 114888.05,
+     "distinct_repeats_L8plus": 5590
+    },
+    "survivors": [
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "length": 26,
+      "occurrences": 4,
+      "first_source": "ayarangu#549 — jaṃ sammaṃ pāsahā, taṃ moṇaṃ||*23.23|| pāsahā; jaṃ moṇaṃ pāsahā, taṃ sammaṃ pāsahā. na imaṃ sakkaṃ",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.94,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAAAAAAA",
+      "length": 24,
+      "occurrences": 9,
+      "first_source": "ayarangu#549 — jaṃ sammaṃ pāsahā, taṃ moṇaṃ||*23.23|| pāsahā; jaṃ moṇaṃ pāsahā, taṃ sammaṃ pāsahā. na imaṃ",
+      "hybrid": {
+       "verbatim_share": "2/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 4.08,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAAAAA",
+      "length": 22,
+      "occurrences": 15,
+      "first_source": "ayarangu#549 — jaṃ sammaṃ pāsahā, taṃ moṇaṃ||*23.23|| pāsahā; jaṃ moṇaṃ pāsahā, taṃ sammaṃ pāsahā.",
+      "hybrid": {
+       "verbatim_share": "2/15 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 17.63,
+        "letter_shuffle_max": 9,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 13,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAA",
+      "length": 19,
+      "occurrences": 30,
+      "first_source": "ayarangu#383 — daṃsaṇaṃ, uvaraya-satthassa paliyanta-karassa āyāṇaṃ||*16.24|| sagaḍa-bbhi.",
+      "hybrid": {
+       "verbatim_share": "3/30 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 158.37,
+        "letter_shuffle_max": 18,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 27,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAA",
+      "length": 18,
+      "occurrences": 38,
+      "first_source": "ayarangu#383 — daṃsaṇaṃ, uvaraya-satthassa paliyanta-karassa āyāṇaṃ||*16.24||",
+      "hybrid": {
+       "verbatim_share": "2/38 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 329.24,
+        "letter_shuffle_max": 25,
+        "word_shuffle_max": 18
+       },
+       "residue_occurrences": 36,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAA",
+      "length": 17,
+      "occurrences": 46,
+      "first_source": "ayarangu#383 — daṃsaṇaṃ, uvaraya-satthassa paliyanta-karassa āyāṇaṃ||*16.24||",
+      "hybrid": {
+       "verbatim_share": "2/46 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 684.48,
+        "letter_shuffle_max": 34,
+        "word_shuffle_max": 23
+       },
+       "residue_occurrences": 44,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAA",
+      "length": 16,
+      "occurrences": 57,
+      "first_source": "ayarangu#78 — gomaya-nissiyā kayavara-nissiyā, `santi saṃpāimā pāṇā,||*4.9|| āhacca",
+      "hybrid": {
+       "verbatim_share": "3/57 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 1423.01,
+        "letter_shuffle_max": 47,
+        "word_shuffle_max": 29
+       },
+       "residue_occurrences": 54,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAA",
+      "length": 14,
+      "occurrences": 90,
+      "first_source": "ayarangu#78 — gomaya-nissiyā kayavara-nissiyā, `santi saṃpāimā pāṇā,||*4.9||",
+      "hybrid": {
+       "verbatim_share": "4/90 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 6150.31,
+        "letter_shuffle_max": 84,
+        "word_shuffle_max": 58
+       },
+       "residue_occurrences": 86,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Sutrakrtanga 1 (Anga 2)",
+   "notes": 21231,
+   "distribution": {
+    "notes": 21231,
+    "counts": {
+     "A": 14597,
+     "B": 728,
+     "C": 837,
+     "D": 1326,
+     "E": 2872,
+     "F": 0,
+     "G": 871
+    },
+    "pct": {
+     "A": 68.8,
+     "B": 3.4,
+     "C": 3.9,
+     "D": 6.2,
+     "E": 13.5,
+     "F": 0.0,
+     "G": 4.1
+    },
+    "chi2": 56.44,
+    "chi2_p": 2.3755942360884044e-10,
+    "tvd": 0.0132,
+    "test3": "PRAKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 68.8,
+    "segments": 675,
+    "segment_agreement_pct": 99.9,
+    "tonal_concentration_pct": 100.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0132
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 6578,
+    "sieve_i_identical_core": 31,
+    "sieve_ii_formula_coverage": 23,
+    "testable_after_i_ii": 5455,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 870143.51,
+     "expected_pairs_L10": 216898.1,
+     "distinct_repeats_L8plus": 6578
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Uttaradhyayana (Mulasutra)",
+   "notes": 56693,
+   "distribution": {
+    "notes": 56693,
+    "counts": {
+     "A": 38930,
+     "B": 2277,
+     "C": 2503,
+     "D": 3291,
+     "E": 7087,
+     "F": 0,
+     "G": 2605
+    },
+    "pct": {
+     "A": 68.7,
+     "B": 4.0,
+     "C": 4.4,
+     "D": 5.8,
+     "E": 12.5,
+     "F": 0.0,
+     "G": 4.6
+    },
+    "chi2": 429.03,
+    "chi2_p": 1.5986363074475643e-89,
+    "tvd": 0.0271,
+    "test3": "PRAKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 68.7,
+    "segments": 2039,
+    "segment_agreement_pct": 99.9,
+    "tonal_concentration_pct": 33.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0271
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 17577,
+    "sieve_i_identical_core": 174,
+    "sieve_ii_formula_coverage": 255,
+    "testable_after_i_ii": 15033,
+    "sieve_iii_control_survivors": 66,
+    "sieve_iv_word_carried": 54,
+    "collision_census": {
+     "expected_pairs_L8": 5904364.71,
+     "expected_pairs_L10": 1453641.56,
+     "distinct_repeats_L8plus": 17577
+    },
+    "survivors": [
+     {
+      "phrase": "AAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "length": 34,
+      "occurrences": 2,
+      "first_source": "uttaraju#459 — puttāvi ya nāyao ya dāyāram annaṃ aṇusaṃkamanti uvaṇijjaī jīviyam appamāyaṃ vaṇṇaṃ jarā harai narassa rāya paṃcālarāyā",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.07,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAEABAEAAAAAAAAAAAA",
+      "length": 31,
+      "occurrences": 3,
+      "first_source": "uttaraju#1955 — antomuhuttaṃ jahanniyā kāyaṭhiī thalayarāṇaṃ antaraṃ tesimaṃ bhave kālam aṇantam ukkosaṃ antomuhuttaṃ jahannayaṃ",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.59,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAA",
+      "length": 43,
+      "occurrences": 3,
+      "first_source": "uttaraju#459 — dāyāram annaṃ aṇusaṃkamanti uvaṇijjaī jīviyam appamāyaṃ vaṇṇaṃ jarā harai narassa rāya paṃcālarāyā vayaṇaṃ suṇāhi mā kāsi kammāi mahālayāiṃ",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "length": 27,
+      "occurrences": 14,
+      "first_source": "uttaraju#459 — dāyāram annaṃ aṇusaṃkamanti uvaṇijjaī jīviyam appamāyaṃ vaṇṇaṃ jarā harai narassa rāya",
+      "hybrid": {
+       "verbatim_share": "3/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 9.74,
+        "letter_shuffle_max": 10,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 11,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAAAAAAA",
+      "length": 24,
+      "occurrences": 33,
+      "first_source": "uttaraju#137 — kaḍāṇa kammāṇa na mukkha atthi saṃsāram āvanna parassa aṭhā sāhāraṇaṃ jaṃ",
+      "hybrid": {
+       "verbatim_share": "2/33 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 79.7,
+        "letter_shuffle_max": 19,
+        "word_shuffle_max": 20
+       },
+       "residue_occurrences": 31,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAAA",
+      "length": 20,
+      "occurrences": 88,
+      "first_source": "uttaraju#137 — kaḍāṇa kammāṇa na mukkha atthi saṃsāram āvanna parassa aṭhā sāhāraṇaṃ",
+      "hybrid": {
+       "verbatim_share": "5/88 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 1314.86,
+        "letter_shuffle_max": 58,
+        "word_shuffle_max": 49
+       },
+       "residue_occurrences": 83,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAA",
+      "length": 19,
+      "occurrences": 113,
+      "first_source": "uttaraju#25 — lavejja sāvajjaṃ na niraṭhaṃ na mammayaṃ appaṇaṭhā paraṭhā vā",
+      "hybrid": {
+       "verbatim_share": "3/113 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2649.94,
+        "letter_shuffle_max": 77,
+        "word_shuffle_max": 65
+       },
+       "residue_occurrences": 110,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAA",
+      "length": 15,
+      "occurrences": 310,
+      "first_source": "uttaraju#25 — lavejja sāvajjaṃ na niraṭhaṃ na mammayaṃ appaṇaṭhā",
+      "hybrid": {
+       "verbatim_share": "10/310 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 43718.75,
+        "letter_shuffle_max": 244,
+        "word_shuffle_max": 246
+       },
+       "residue_occurrences": 300,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAA",
+      "length": 13,
+      "occurrences": 583,
+      "first_source": "uttaraju#6 — bhāvaṃ sāṇassa sūyarassa narassa ya viṇae",
+      "hybrid": {
+       "verbatim_share": "26/583 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 177575.71,
+        "letter_shuffle_max": 467,
+        "word_shuffle_max": 500
+       },
+       "residue_occurrences": 557,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAA",
+      "length": 10,
+      "occurrences": 1533,
+      "first_source": "uttaraju#6 — bhāvaṃ sāṇassa sūyarassa narassa",
+      "hybrid": {
+       "verbatim_share": "36/1533 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 1453641.56,
+        "letter_shuffle_max": 1426,
+        "word_shuffle_max": 1397
+       },
+       "residue_occurrences": 1497,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAA",
+      "length": 9,
+      "occurrences": 2129,
+      "first_source": "uttaraju#6 — bhāvaṃ sāṇassa sūyarassa narassa",
+      "hybrid": {
+       "verbatim_share": "0/2129 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2929646.73,
+        "letter_shuffle_max": 2053,
+        "word_shuffle_max": 1994
+       },
+       "residue_occurrences": 2129,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAA",
+      "length": 8,
+      "occurrences": 2977,
+      "first_source": "uttaraju#3 — vuccaī jahā pūikaṇṇī nikkasijjai savvaso",
+      "hybrid": {
+       "verbatim_share": "0/2977 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 5904364.71,
+        "letter_shuffle_max": 2935,
+        "word_shuffle_max": 2912
+       },
+       "residue_occurrences": 2977,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Dasavaikalika (Mulasutra)",
+   "notes": 19653,
+   "distribution": {
+    "notes": 19653,
+    "counts": {
+     "A": 13798,
+     "B": 721,
+     "C": 799,
+     "D": 1104,
+     "E": 2429,
+     "F": 0,
+     "G": 802
+    },
+    "pct": {
+     "A": 70.2,
+     "B": 3.7,
+     "C": 4.1,
+     "D": 5.6,
+     "E": 12.4,
+     "F": 0.0,
+     "G": 4.1
+    },
+    "chi2": 126.51,
+    "chi2_p": 6.970988062594874e-25,
+    "tvd": 0.0291,
+    "test3": "PRAKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 70.2,
+    "segments": 757,
+    "segment_agreement_pct": 99.6,
+    "tonal_concentration_pct": 80.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0291
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 5538,
+    "sieve_i_identical_core": 59,
+    "sieve_ii_formula_coverage": 74,
+    "testable_after_i_ii": 4578,
+    "sieve_iii_control_survivors": 9,
+    "sieve_iv_word_carried": 8,
+    "collision_census": {
+     "expected_pairs_L8": 970022.77,
+     "expected_pairs_L10": 258234.9,
+     "distinct_repeats_L8plus": 5538
+    },
+    "survivors": [
+     {
+      "phrase": "AAACAEAACEAAAEAAAEAABABAAAAAAABADAAA",
+      "length": 36,
+      "occurrences": 2,
+      "first_source": "dasaveyu#214 — phalaṃ kahaṃ care? kahaṃ ciṭhe? kahaṃ āse? kahaṃ sae? kahaṃ bhuñjanto bhāsanto pāvaṃ kammaṃ na bandhaī? jayaṃ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.01,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Rsibhasita",
+   "notes": 23217,
+   "distribution": {
+    "notes": 23217,
+    "counts": {
+     "A": 15830,
+     "B": 889,
+     "C": 1115,
+     "D": 1875,
+     "E": 2635,
+     "F": 0,
+     "G": 873
+    },
+    "pct": {
+     "A": 68.2,
+     "B": 3.8,
+     "C": 4.8,
+     "D": 8.1,
+     "E": 11.3,
+     "F": 0.0,
+     "G": 3.8
+    },
+    "chi2": 528.96,
+    "chi2_p": 4.828019712803767e-111,
+    "tvd": 0.0404,
+    "test3": "PRAKRIT FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 68.2,
+    "segments": 941,
+    "segment_agreement_pct": 99.8,
+    "tonal_concentration_pct": 9.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0404
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 6561,
+    "sieve_i_identical_core": 30,
+    "sieve_ii_formula_coverage": 90,
+    "testable_after_i_ii": 5456,
+    "sieve_iii_control_survivors": 74,
+    "sieve_iv_word_carried": 64,
+    "collision_census": {
+     "expected_pairs_L8": 887511.85,
+     "expected_pairs_L10": 212602.05,
+     "distinct_repeats_L8plus": 6561
+    },
+    "survivors": [
+     {
+      "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA",
+      "length": 32,
+      "occurrences": 2,
+      "first_source": "isibhasu#119 — aṭhamaṃ. mahākāsav' ajjhayaṇaṃ. jāva jāva jammaṃ tāva tāva kammaṃ. kammuṇā khalu bho payā siyā, samiyaṃ uvanicijjai",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.03,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAAAA",
+      "length": 17,
+      "occurrences": 149,
+      "first_source": "isibhasu#80 — angarisi-nām' ajjhayaṇaṃ. pupphasāla-nām' ajjhayaṇaṃ. māṇā paccotarittāṇaṃ",
+      "hybrid": {
+       "verbatim_share": "3/149 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 1430.36,
+        "letter_shuffle_max": 68,
+        "word_shuffle_max": 67
+       },
+       "residue_occurrences": 146,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAAA",
+      "length": 15,
+      "occurrences": 233,
+      "first_source": "isibhasu#55 — buitaṃ. saṃvasituṃ sakkā sīlaṃ jāṇittu māṇavā paramaṃ khalu paḍicchannā",
+      "hybrid": {
+       "verbatim_share": "4/233 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 5971.05,
+        "letter_shuffle_max": 120,
+        "word_shuffle_max": 119
+       },
+       "residue_occurrences": 229,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAAA",
+      "length": 14,
+      "occurrences": 292,
+      "first_source": "isibhasu#55 — buitaṃ. saṃvasituṃ sakkā sīlaṃ jāṇittu māṇavā paramaṃ khalu",
+      "hybrid": {
+       "verbatim_share": "4/292 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 12199.84,
+        "letter_shuffle_max": 166,
+        "word_shuffle_max": 160
+       },
+       "residue_occurrences": 288,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAA",
+      "length": 13,
+      "occurrences": 378,
+      "first_source": "isibhasu#17 — ajjhyaṇaṃ samattaṃ. vajjiputt' ajjhayaṇaṃ. jassa",
+      "hybrid": {
+       "verbatim_share": "4/378 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 24926.28,
+        "letter_shuffle_max": 231,
+        "word_shuffle_max": 216
+       },
+       "residue_occurrences": 374,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAA",
+      "length": 11,
+      "occurrences": 630,
+      "first_source": "isibhasu#17 — ajjhyaṇaṃ samattaṃ. vajjiputt' ajjhayaṇaṃ.",
+      "hybrid": {
+       "verbatim_share": "6/630 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 104055.27,
+        "letter_shuffle_max": 439,
+        "word_shuffle_max": 433
+       },
+       "residue_occurrences": 624,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAA",
+      "length": 9,
+      "occurrences": 1101,
+      "first_source": "isibhasu#1 — ajjhayaṇaṃ samattaṃ. soyavvam",
+      "hybrid": {
+       "verbatim_share": "25/1101 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 434380.99,
+        "letter_shuffle_max": 851,
+        "word_shuffle_max": 880
+       },
+       "residue_occurrences": 1076,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAADAGGADAADDACAAAAAAAGAAAAAAAAA",
+      "length": 33,
+      "occurrences": 2,
+      "first_source": "isibhasu#30 — aṇādīyaṃ aṇavadaggaṃ dīha- m-addhaṃ cāturantaṃ saṃsāra-sāgaraṃ vītīkantā sivam atul' amalam",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AAAADAGGADAADDACAAAAAAAGAAAAAAAA",
+      "length": 32,
+      "occurrences": 3,
+      "first_source": "isibhasu#30 — aṇādīyaṃ aṇavadaggaṃ dīha- m-addhaṃ cāturantaṃ saṃsāra-sāgaraṃ vītīkantā sivam atul' amalam",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.03,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EDDAAAAAAEEAGGAAAAEAAAAAEAEAAAAEE",
+      "length": 33,
+      "occurrences": 2,
+      "first_source": "isibhasu#356 — ukkale. uḍḍhaṃ pāya-talā ahe kes' agga-matthakā, esa ātā-pajjave kasiṇe taya-pariyante jīve,",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [],
+ "notfreq_units": [],
+ "musical_units": [
+  "Acaranga (Anga 1)",
+  "Uttaradhyayana (Mulasutra)",
+  "Dasavaikalika (Mulasutra)",
+  "Rsibhasita"
+ ],
+ "survivors": [
+  {
+   "unit": "Acaranga (Anga 1)",
+   "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "length": 26,
+   "occurrences": 4,
+   "first_source": "ayarangu#549 — jaṃ sammaṃ pāsahā, taṃ moṇaṃ||*23.23|| pāsahā; jaṃ moṇaṃ pāsahā, taṃ sammaṃ pāsahā. na imaṃ sakkaṃ",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.94,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Acaranga (Anga 1)",
+   "phrase": "AAAAAAAAAAAAAAAAAAAAAAAA",
+   "length": 24,
+   "occurrences": 9,
+   "first_source": "ayarangu#549 — jaṃ sammaṃ pāsahā, taṃ moṇaṃ||*23.23|| pāsahā; jaṃ moṇaṃ pāsahā, taṃ sammaṃ pāsahā. na imaṃ",
+   "hybrid": {
+    "verbatim_share": "2/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 4.08,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Acaranga (Anga 1)",
+   "phrase": "AAAAAAAAAAAAAAAAAAAAAA",
+   "length": 22,
+   "occurrences": 15,
+   "first_source": "ayarangu#549 — jaṃ sammaṃ pāsahā, taṃ moṇaṃ||*23.23|| pāsahā; jaṃ moṇaṃ pāsahā, taṃ sammaṃ pāsahā.",
+   "hybrid": {
+    "verbatim_share": "2/15 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 17.63,
+     "letter_shuffle_max": 9,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 13,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Acaranga (Anga 1)",
+   "phrase": "AAAAAAAAAAAAAAAAAAA",
+   "length": 19,
+   "occurrences": 30,
+   "first_source": "ayarangu#383 — daṃsaṇaṃ, uvaraya-satthassa paliyanta-karassa āyāṇaṃ||*16.24|| sagaḍa-bbhi.",
+   "hybrid": {
+    "verbatim_share": "3/30 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 158.37,
+     "letter_shuffle_max": 18,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 27,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Acaranga (Anga 1)",
+   "phrase": "AAAAAAAAAAAAAAAAAA",
+   "length": 18,
+   "occurrences": 38,
+   "first_source": "ayarangu#383 — daṃsaṇaṃ, uvaraya-satthassa paliyanta-karassa āyāṇaṃ||*16.24||",
+   "hybrid": {
+    "verbatim_share": "2/38 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 329.24,
+     "letter_shuffle_max": 25,
+     "word_shuffle_max": 18
+    },
+    "residue_occurrences": 36,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Acaranga (Anga 1)",
+   "phrase": "AAAAAAAAAAAAAAAAA",
+   "length": 17,
+   "occurrences": 46,
+   "first_source": "ayarangu#383 — daṃsaṇaṃ, uvaraya-satthassa paliyanta-karassa āyāṇaṃ||*16.24||",
+   "hybrid": {
+    "verbatim_share": "2/46 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 684.48,
+     "letter_shuffle_max": 34,
+     "word_shuffle_max": 23
+    },
+    "residue_occurrences": 44,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Acaranga (Anga 1)",
+   "phrase": "AAAAAAAAAAAAAAAA",
+   "length": 16,
+   "occurrences": 57,
+   "first_source": "ayarangu#78 — gomaya-nissiyā kayavara-nissiyā, `santi saṃpāimā pāṇā,||*4.9|| āhacca",
+   "hybrid": {
+    "verbatim_share": "3/57 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 1423.01,
+     "letter_shuffle_max": 47,
+     "word_shuffle_max": 29
+    },
+    "residue_occurrences": 54,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Acaranga (Anga 1)",
+   "phrase": "AAAAAAAAAAAAAA",
+   "length": 14,
+   "occurrences": 90,
+   "first_source": "ayarangu#78 — gomaya-nissiyā kayavara-nissiyā, `santi saṃpāimā pāṇā,||*4.9||",
+   "hybrid": {
+    "verbatim_share": "4/90 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 6150.31,
+     "letter_shuffle_max": 84,
+     "word_shuffle_max": 58
+    },
+    "residue_occurrences": 86,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Uttaradhyayana (Mulasutra)",
+   "phrase": "AAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "length": 34,
+   "occurrences": 2,
+   "first_source": "uttaraju#459 — puttāvi ya nāyao ya dāyāram annaṃ aṇusaṃkamanti uvaṇijjaī jīviyam appamāyaṃ vaṇṇaṃ jarā harai narassa rāya paṃcālarāyā",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.07,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Uttaradhyayana (Mulasutra)",
+   "phrase": "AAAAAAAAAAAAAAEABAEAAAAAAAAAAAA",
+   "length": 31,
+   "occurrences": 3,
+   "first_source": "uttaraju#1955 — antomuhuttaṃ jahanniyā kāyaṭhiī thalayarāṇaṃ antaraṃ tesimaṃ bhave kālam aṇantam ukkosaṃ antomuhuttaṃ jahannayaṃ",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.59,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Uttaradhyayana (Mulasutra)",
+   "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAA",
+   "length": 43,
+   "occurrences": 3,
+   "first_source": "uttaraju#459 — dāyāram annaṃ aṇusaṃkamanti uvaṇijjaī jīviyam appamāyaṃ vaṇṇaṃ jarā harai narassa rāya paṃcālarāyā vayaṇaṃ suṇāhi mā kāsi kammāi mahālayāiṃ",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Uttaradhyayana (Mulasutra)",
+   "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAAAA",
+   "length": 27,
+   "occurrences": 14,
+   "first_source": "uttaraju#459 — dāyāram annaṃ aṇusaṃkamanti uvaṇijjaī jīviyam appamāyaṃ vaṇṇaṃ jarā harai narassa rāya",
+   "hybrid": {
+    "verbatim_share": "3/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 9.74,
+     "letter_shuffle_max": 10,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 11,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Uttaradhyayana (Mulasutra)",
+   "phrase": "AAAAAAAAAAAAAAAAAAAAAAAA",
+   "length": 24,
+   "occurrences": 33,
+   "first_source": "uttaraju#137 — kaḍāṇa kammāṇa na mukkha atthi saṃsāram āvanna parassa aṭhā sāhāraṇaṃ jaṃ",
+   "hybrid": {
+    "verbatim_share": "2/33 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 79.7,
+     "letter_shuffle_max": 19,
+     "word_shuffle_max": 20
+    },
+    "residue_occurrences": 31,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Uttaradhyayana (Mulasutra)",
+   "phrase": "AAAAAAAAAAAAAAAAAAAA",
+   "length": 20,
+   "occurrences": 88,
+   "first_source": "uttaraju#137 — kaḍāṇa kammāṇa na mukkha atthi saṃsāram āvanna parassa aṭhā sāhāraṇaṃ",
+   "hybrid": {
+    "verbatim_share": "5/88 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 1314.86,
+     "letter_shuffle_max": 58,
+     "word_shuffle_max": 49
+    },
+    "residue_occurrences": 83,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Uttaradhyayana (Mulasutra)",
+   "phrase": "AAAAAAAAAAAAAAAAAAA",
+   "length": 19,
+   "occurrences": 113,
+   "first_source": "uttaraju#25 — lavejja sāvajjaṃ na niraṭhaṃ na mammayaṃ appaṇaṭhā paraṭhā vā",
+   "hybrid": {
+    "verbatim_share": "3/113 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2649.94,
+     "letter_shuffle_max": 77,
+     "word_shuffle_max": 65
+    },
+    "residue_occurrences": 110,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Uttaradhyayana (Mulasutra)",
+   "phrase": "AAAAAAAAAAAAAAA",
+   "length": 15,
+   "occurrences": 310,
+   "first_source": "uttaraju#25 — lavejja sāvajjaṃ na niraṭhaṃ na mammayaṃ appaṇaṭhā",
+   "hybrid": {
+    "verbatim_share": "10/310 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 43718.75,
+     "letter_shuffle_max": 244,
+     "word_shuffle_max": 246
+    },
+    "residue_occurrences": 300,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Uttaradhyayana (Mulasutra)",
+   "phrase": "AAAAAAAAAAAAA",
+   "length": 13,
+   "occurrences": 583,
+   "first_source": "uttaraju#6 — bhāvaṃ sāṇassa sūyarassa narassa ya viṇae",
+   "hybrid": {
+    "verbatim_share": "26/583 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 177575.71,
+     "letter_shuffle_max": 467,
+     "word_shuffle_max": 500
+    },
+    "residue_occurrences": 557,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Uttaradhyayana (Mulasutra)",
+   "phrase": "AAAAAAAAAA",
+   "length": 10,
+   "occurrences": 1533,
+   "first_source": "uttaraju#6 — bhāvaṃ sāṇassa sūyarassa narassa",
+   "hybrid": {
+    "verbatim_share": "36/1533 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 1453641.56,
+     "letter_shuffle_max": 1426,
+     "word_shuffle_max": 1397
+    },
+    "residue_occurrences": 1497,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Uttaradhyayana (Mulasutra)",
+   "phrase": "AAAAAAAAA",
+   "length": 9,
+   "occurrences": 2129,
+   "first_source": "uttaraju#6 — bhāvaṃ sāṇassa sūyarassa narassa",
+   "hybrid": {
+    "verbatim_share": "0/2129 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2929646.73,
+     "letter_shuffle_max": 2053,
+     "word_shuffle_max": 1994
+    },
+    "residue_occurrences": 2129,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Uttaradhyayana (Mulasutra)",
+   "phrase": "AAAAAAAA",
+   "length": 8,
+   "occurrences": 2977,
+   "first_source": "uttaraju#3 — vuccaī jahā pūikaṇṇī nikkasijjai savvaso",
+   "hybrid": {
+    "verbatim_share": "0/2977 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 5904364.71,
+     "letter_shuffle_max": 2935,
+     "word_shuffle_max": 2912
+    },
+    "residue_occurrences": 2977,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Dasavaikalika (Mulasutra)",
+   "phrase": "AAACAEAACEAAAEAAAEAABABAAAAAAABADAAA",
+   "length": 36,
+   "occurrences": 2,
+   "first_source": "dasaveyu#214 — phalaṃ kahaṃ care? kahaṃ ciṭhe? kahaṃ āse? kahaṃ sae? kahaṃ bhuñjanto bhāsanto pāvaṃ kammaṃ na bandhaī? jayaṃ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.01,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Rsibhasita",
+   "phrase": "AAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA",
+   "length": 32,
+   "occurrences": 2,
+   "first_source": "isibhasu#119 — aṭhamaṃ. mahākāsav' ajjhayaṇaṃ. jāva jāva jammaṃ tāva tāva kammaṃ. kammuṇā khalu bho payā siyā, samiyaṃ uvanicijjai",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.03,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Rsibhasita",
+   "phrase": "AAAAAAAAAAAAAAAAA",
+   "length": 17,
+   "occurrences": 149,
+   "first_source": "isibhasu#80 — angarisi-nām' ajjhayaṇaṃ. pupphasāla-nām' ajjhayaṇaṃ. māṇā paccotarittāṇaṃ",
+   "hybrid": {
+    "verbatim_share": "3/149 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 1430.36,
+     "letter_shuffle_max": 68,
+     "word_shuffle_max": 67
+    },
+    "residue_occurrences": 146,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Rsibhasita",
+   "phrase": "AAAAAAAAAAAAAAA",
+   "length": 15,
+   "occurrences": 233,
+   "first_source": "isibhasu#55 — buitaṃ. saṃvasituṃ sakkā sīlaṃ jāṇittu māṇavā paramaṃ khalu paḍicchannā",
+   "hybrid": {
+    "verbatim_share": "4/233 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 5971.05,
+     "letter_shuffle_max": 120,
+     "word_shuffle_max": 119
+    },
+    "residue_occurrences": 229,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Rsibhasita",
+   "phrase": "AAAAAAAAAAAAAA",
+   "length": 14,
+   "occurrences": 292,
+   "first_source": "isibhasu#55 — buitaṃ. saṃvasituṃ sakkā sīlaṃ jāṇittu māṇavā paramaṃ khalu",
+   "hybrid": {
+    "verbatim_share": "4/292 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 12199.84,
+     "letter_shuffle_max": 166,
+     "word_shuffle_max": 160
+    },
+    "residue_occurrences": 288,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Rsibhasita",
+   "phrase": "AAAAAAAAAAAAA",
+   "length": 13,
+   "occurrences": 378,
+   "first_source": "isibhasu#17 — ajjhyaṇaṃ samattaṃ. vajjiputt' ajjhayaṇaṃ. jassa",
+   "hybrid": {
+    "verbatim_share": "4/378 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 24926.28,
+     "letter_shuffle_max": 231,
+     "word_shuffle_max": 216
+    },
+    "residue_occurrences": 374,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Rsibhasita",
+   "phrase": "AAAAAAAAAAA",
+   "length": 11,
+   "occurrences": 630,
+   "first_source": "isibhasu#17 — ajjhyaṇaṃ samattaṃ. vajjiputt' ajjhayaṇaṃ.",
+   "hybrid": {
+    "verbatim_share": "6/630 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 104055.27,
+     "letter_shuffle_max": 439,
+     "word_shuffle_max": 433
+    },
+    "residue_occurrences": 624,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Rsibhasita",
+   "phrase": "AAAAAAAAA",
+   "length": 9,
+   "occurrences": 1101,
+   "first_source": "isibhasu#1 — ajjhayaṇaṃ samattaṃ. soyavvam",
+   "hybrid": {
+    "verbatim_share": "25/1101 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 434380.99,
+     "letter_shuffle_max": 851,
+     "word_shuffle_max": 880
+    },
+    "residue_occurrences": 1076,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Rsibhasita",
+   "phrase": "AAAADAGGADAADDACAAAAAAAGAAAAAAAAA",
+   "length": 33,
+   "occurrences": 2,
+   "first_source": "isibhasu#30 — aṇādīyaṃ aṇavadaggaṃ dīha- m-addhaṃ cāturantaṃ saṃsāra-sāgaraṃ vītīkantā sivam atul' amalam",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Rsibhasita",
+   "phrase": "AAAADAGGADAADDACAAAAAAAGAAAAAAAA",
+   "length": 32,
+   "occurrences": 3,
+   "first_source": "isibhasu#30 — aṇādīyaṃ aṇavadaggaṃ dīha- m-addhaṃ cāturantaṃ saṃsāra-sāgaraṃ vītīkantā sivam atul' amalam",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.03,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Rsibhasita",
+   "phrase": "EDDAAAAAAEEAGGAAAAEAAAAAEAEAAAAEE",
+   "length": 33,
+   "occurrences": 2,
+   "first_source": "isibhasu#356 — ukkale. uḍḍhaṃ pāya-talā ahe kes' agga-matthakā, esa ātā-pajjave kasiṇe taya-pariyante jīve,",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (latin_filter)"
+}

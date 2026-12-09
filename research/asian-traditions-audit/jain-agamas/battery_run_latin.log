@@ -1,0 +1,83 @@
+JAIN AGAMAS — ABC BATTERY (three readings; ARM 2 NOT-SEATED)
+================================================================
+Units: 5 (2 Anga, 3 non-Anga). Corpus: the five GRETIL Prakrit Agama texts as seated in CORPUS-SEAT.md.
+Chi-square witness threshold p < 1.00e-02 (Bonferroni 0.05/5); TVD floor 0.1; controls seed 777.
+Frequency Court seat: the companion corpus of record (Anga units vs pooled non-Anga frequencies; non-Anga units vs pooled Anga frequencies), pushed through the same reading.
+
+#### ARM 2 · VALUE ####
+NOT-SEATED — Assignment SSV: no value system of Prakrit's own seat attests at this desk, as Pali. The DERIVED position bank of the Pontifex weighing is a desk derivation from the attested order, not an attested Prakrit value system, and does not seat this arm. The arm is printed at its coordinate, never run, never forced.
+
+#### LATIN-FILTER (form of record) ####
+Pooled anga: 39846 notes · A 67.8% · B 3.6% · C 3.8% · D 5.7% · E 15.2% · F 0.0% · G 3.9%
+Pooled other: 99563 notes · A 68.9% · B 3.9% · C 4.4% · D 6.3% · E 12.2% · F 0.0% · G 4.3%
+- Acaranga (Anga 1): 18615 notes · TVD 0.0492 PRAKRIT FREQUENCY · NO KEY (conc 100.0%) · MUSICAL PHRASE (reps 5590, survivors 8)
+- Sutrakrtanga 1 (Anga 2): 21231 notes · TVD 0.0132 PRAKRIT FREQUENCY · NO KEY (conc 100.0%) · PROSE REPEATS ONLY (reps 6578, survivors 0)
+- Uttaradhyayana (Mulasutra): 56693 notes · TVD 0.0271 PRAKRIT FREQUENCY · NO KEY (conc 33.2%) · MUSICAL PHRASE (reps 17577, survivors 12)
+- Dasavaikalika (Mulasutra): 19653 notes · TVD 0.0291 PRAKRIT FREQUENCY · NO KEY (conc 80.4%) · MUSICAL PHRASE (reps 5538, survivors 1)
+- Rsibhasita: 23217 notes · TVD 0.0404 PRAKRIT FREQUENCY · NO KEY (conc 9.9%) · MUSICAL PHRASE (reps 6561, survivors 10)
+READING VERDICT: UNBUILT as a hidden ABC tune (latin_filter)
+  key-holds: 0; not-frequency: 0; musical-phrase units: 4; survivors total: 31
+  SURVIVOR [Acaranga (Anga 1)] AAAAAAAAAAAAAAAAAAAAAAAAAA len 26 x4 — ayarangu#549 — jaṃ sammaṃ pāsahā, taṃ moṇaṃ||*23.23|| pāsahā; jaṃ moṇaṃ pāsahā, taṃ sammaṃ pāsahā. na imaṃ sakkaṃ
+    HYBRID — verbatim share: 2/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=26: 0.94 (baseline: letter-shuffle max 3, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Acaranga (Anga 1)] AAAAAAAAAAAAAAAAAAAAAAAA len 24 x9 — ayarangu#549 — jaṃ sammaṃ pāsahā, taṃ moṇaṃ||*23.23|| pāsahā; jaṃ moṇaṃ pāsahā, taṃ sammaṃ pāsahā. na imaṃ
+    HYBRID — verbatim share: 2/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=24: 4.08 (baseline: letter-shuffle max 5, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Acaranga (Anga 1)] AAAAAAAAAAAAAAAAAAAAAA len 22 x15 — ayarangu#549 — jaṃ sammaṃ pāsahā, taṃ moṇaṃ||*23.23|| pāsahā; jaṃ moṇaṃ pāsahā, taṃ sammaṃ pāsahā.
+    HYBRID — verbatim share: 2/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 17.63 (baseline: letter-shuffle max 9, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 13 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Acaranga (Anga 1)] AAAAAAAAAAAAAAAAAAA len 19 x30 — ayarangu#383 — daṃsaṇaṃ, uvaraya-satthassa paliyanta-karassa āyāṇaṃ||*16.24|| sagaḍa-bbhi.
+    HYBRID — verbatim share: 3/30 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 158.37 (baseline: letter-shuffle max 18, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 27 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Acaranga (Anga 1)] AAAAAAAAAAAAAAAAAA len 18 x38 — ayarangu#383 — daṃsaṇaṃ, uvaraya-satthassa paliyanta-karassa āyāṇaṃ||*16.24||
+    HYBRID — verbatim share: 2/38 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 329.24 (baseline: letter-shuffle max 25, word-shuffle max 18, controls seed 777, 10+10) · RESIDUE: 36 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Acaranga (Anga 1)] AAAAAAAAAAAAAAAAA len 17 x46 — ayarangu#383 — daṃsaṇaṃ, uvaraya-satthassa paliyanta-karassa āyāṇaṃ||*16.24||
+    HYBRID — verbatim share: 2/46 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 684.48 (baseline: letter-shuffle max 34, word-shuffle max 23, controls seed 777, 10+10) · RESIDUE: 44 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Acaranga (Anga 1)] AAAAAAAAAAAAAAAA len 16 x57 — ayarangu#78 — gomaya-nissiyā kayavara-nissiyā, `santi saṃpāimā pāṇā,||*4.9|| āhacca
+    HYBRID — verbatim share: 3/57 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 1423.01 (baseline: letter-shuffle max 47, word-shuffle max 29, controls seed 777, 10+10) · RESIDUE: 54 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Acaranga (Anga 1)] AAAAAAAAAAAAAA len 14 x90 — ayarangu#78 — gomaya-nissiyā kayavara-nissiyā, `santi saṃpāimā pāṇā,||*4.9||
+    HYBRID — verbatim share: 4/90 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 6150.31 (baseline: letter-shuffle max 84, word-shuffle max 58, controls seed 777, 10+10) · RESIDUE: 86 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Uttaradhyayana (Mulasutra)] AAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAA len 34 x2 — uttaraju#459 — puttāvi ya nāyao ya dāyāram annaṃ aṇusaṃkamanti uvaṇijjaī jīviyam appamāyaṃ vaṇṇaṃ jarā harai narassa rāya paṃcālarāyā
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=34: 0.07 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Uttaradhyayana (Mulasutra)] AAAAAAAAAAAAAAEABAEAAAAAAAAAAAA len 31 x3 — uttaraju#1955 — antomuhuttaṃ jahanniyā kāyaṭhiī thalayarāṇaṃ antaraṃ tesimaṃ bhave kālam aṇantam ukkosaṃ antomuhuttaṃ jahannayaṃ
+    HYBRID — verbatim share: 1/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=31: 0.59 (baseline: letter-shuffle max 2, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Uttaradhyayana (Mulasutra)] AAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAA len 43 x3 — uttaraju#459 — dāyāram annaṃ aṇusaṃkamanti uvaṇijjaī jīviyam appamāyaṃ vaṇṇaṃ jarā harai narassa rāya paṃcālarāyā vayaṇaṃ suṇāhi mā kāsi kammāi mahālayāiṃ
+    HYBRID — verbatim share: 1/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=43: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Uttaradhyayana (Mulasutra)] AAAAAAAAAAAAAAAAAAAAAAAAAAA len 27 x14 — uttaraju#459 — dāyāram annaṃ aṇusaṃkamanti uvaṇijjaī jīviyam appamāyaṃ vaṇṇaṃ jarā harai narassa rāya
+    HYBRID — verbatim share: 3/14 occurrences on one identical word-core · chance share: expected colliding pairs at L=27: 9.74 (baseline: letter-shuffle max 10, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 11 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Uttaradhyayana (Mulasutra)] AAAAAAAAAAAAAAAAAAAAAAAA len 24 x33 — uttaraju#137 — kaḍāṇa kammāṇa na mukkha atthi saṃsāram āvanna parassa aṭhā sāhāraṇaṃ jaṃ
+    HYBRID — verbatim share: 2/33 occurrences on one identical word-core · chance share: expected colliding pairs at L=24: 79.7 (baseline: letter-shuffle max 19, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 31 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Uttaradhyayana (Mulasutra)] AAAAAAAAAAAAAAAAAAAA len 20 x88 — uttaraju#137 — kaḍāṇa kammāṇa na mukkha atthi saṃsāram āvanna parassa aṭhā sāhāraṇaṃ
+    HYBRID — verbatim share: 5/88 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 1314.86 (baseline: letter-shuffle max 58, word-shuffle max 49, controls seed 777, 10+10) · RESIDUE: 83 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Uttaradhyayana (Mulasutra)] AAAAAAAAAAAAAAAAAAA len 19 x113 — uttaraju#25 — lavejja sāvajjaṃ na niraṭhaṃ na mammayaṃ appaṇaṭhā paraṭhā vā
+    HYBRID — verbatim share: 3/113 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 2649.94 (baseline: letter-shuffle max 77, word-shuffle max 65, controls seed 777, 10+10) · RESIDUE: 110 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Uttaradhyayana (Mulasutra)] AAAAAAAAAAAAAAA len 15 x310 — uttaraju#25 — lavejja sāvajjaṃ na niraṭhaṃ na mammayaṃ appaṇaṭhā
+    HYBRID — verbatim share: 10/310 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 43718.75 (baseline: letter-shuffle max 244, word-shuffle max 246, controls seed 777, 10+10) · RESIDUE: 300 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Uttaradhyayana (Mulasutra)] AAAAAAAAAAAAA len 13 x583 — uttaraju#6 — bhāvaṃ sāṇassa sūyarassa narassa ya viṇae
+    HYBRID — verbatim share: 26/583 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 177575.71 (baseline: letter-shuffle max 467, word-shuffle max 500, controls seed 777, 10+10) · RESIDUE: 557 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Uttaradhyayana (Mulasutra)] AAAAAAAAAA len 10 x1533 — uttaraju#6 — bhāvaṃ sāṇassa sūyarassa narassa
+    HYBRID — verbatim share: 36/1533 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 1453641.56 (baseline: letter-shuffle max 1426, word-shuffle max 1397, controls seed 777, 10+10) · RESIDUE: 1497 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Uttaradhyayana (Mulasutra)] AAAAAAAAA len 9 x2129 — uttaraju#6 — bhāvaṃ sāṇassa sūyarassa narassa
+    HYBRID — verbatim share: 0/2129 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 2929646.73 (baseline: letter-shuffle max 2053, word-shuffle max 1994, controls seed 777, 10+10) · RESIDUE: 2129 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Uttaradhyayana (Mulasutra)] AAAAAAAA len 8 x2977 — uttaraju#3 — vuccaī jahā pūikaṇṇī nikkasijjai savvaso
+    HYBRID — verbatim share: 0/2977 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 5904364.71 (baseline: letter-shuffle max 2935, word-shuffle max 2912, controls seed 777, 10+10) · RESIDUE: 2977 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Dasavaikalika (Mulasutra)] AAACAEAACEAAAEAAAEAABABAAAAAAABADAAA len 36 x2 — dasaveyu#214 — phalaṃ kahaṃ care? kahaṃ ciṭhe? kahaṃ āse? kahaṃ sae? kahaṃ bhuñjanto bhāsanto pāvaṃ kammaṃ na bandhaī? jayaṃ
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=36: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Rsibhasita] AAAAAAAAAAAAAAAAAAAAAAAAABAAAAAA len 32 x2 — isibhasu#119 — aṭhamaṃ. mahākāsav' ajjhayaṇaṃ. jāva jāva jammaṃ tāva tāva kammaṃ. kammuṇā khalu bho payā siyā, samiyaṃ uvanicijjai
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=32: 0.03 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Rsibhasita] AAAAAAAAAAAAAAAAA len 17 x149 — isibhasu#80 — angarisi-nām' ajjhayaṇaṃ. pupphasāla-nām' ajjhayaṇaṃ. māṇā paccotarittāṇaṃ
+    HYBRID — verbatim share: 3/149 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 1430.36 (baseline: letter-shuffle max 68, word-shuffle max 67, controls seed 777, 10+10) · RESIDUE: 146 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Rsibhasita] AAAAAAAAAAAAAAA len 15 x233 — isibhasu#55 — buitaṃ. saṃvasituṃ sakkā sīlaṃ jāṇittu māṇavā paramaṃ khalu paḍicchannā
+    HYBRID — verbatim share: 4/233 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 5971.05 (baseline: letter-shuffle max 120, word-shuffle max 119, controls seed 777, 10+10) · RESIDUE: 229 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Rsibhasita] AAAAAAAAAAAAAA len 14 x292 — isibhasu#55 — buitaṃ. saṃvasituṃ sakkā sīlaṃ jāṇittu māṇavā paramaṃ khalu
+    HYBRID — verbatim share: 4/292 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 12199.84 (baseline: letter-shuffle max 166, word-shuffle max 160, controls seed 777, 10+10) · RESIDUE: 288 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Rsibhasita] AAAAAAAAAAAAA len 13 x378 — isibhasu#17 — ajjhyaṇaṃ samattaṃ. vajjiputt' ajjhayaṇaṃ. jassa
+    HYBRID — verbatim share: 4/378 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 24926.28 (baseline: letter-shuffle max 231, word-shuffle max 216, controls seed 777, 10+10) · RESIDUE: 374 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Rsibhasita] AAAAAAAAAAA len 11 x630 — isibhasu#17 — ajjhyaṇaṃ samattaṃ. vajjiputt' ajjhayaṇaṃ.
+    HYBRID — verbatim share: 6/630 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 104055.27 (baseline: letter-shuffle max 439, word-shuffle max 433, controls seed 777, 10+10) · RESIDUE: 624 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Rsibhasita] AAAAAAAAA len 9 x1101 — isibhasu#1 — ajjhayaṇaṃ samattaṃ. soyavvam
+    HYBRID — verbatim share: 25/1101 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 434380.99 (baseline: letter-shuffle max 851, word-shuffle max 880, controls seed 777, 10+10) · RESIDUE: 1076 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Rsibhasita] AAAADAGGADAADDACAAAAAAAGAAAAAAAAA len 33 x2 — isibhasu#30 — aṇādīyaṃ aṇavadaggaṃ dīha- m-addhaṃ cāturantaṃ saṃsāra-sāgaraṃ vītīkantā sivam atul' amalam
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=33: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Rsibhasita] AAAADAGGADAADDACAAAAAAAGAAAAAAAA len 32 x3 — isibhasu#30 — aṇādīyaṃ aṇavadaggaṃ dīha- m-addhaṃ cāturantaṃ saṃsāra-sāgaraṃ vītīkantā sivam atul' amalam
+    HYBRID — verbatim share: 1/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=32: 0.03 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Rsibhasita] EDDAAAAAAEEAGGAAAAEAAAAAEAEAAAAEE len 33 x2 — isibhasu#356 — ukkale. uḍḍhaṃ pāya-talā ahe kes' agga-matthakā, esa ātā-pajjave kasiṇe taya-pariyante jīve,
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=33: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+
+WROTE abc_battery_output_latin_filter.txt + per-reading JSON + data/streams/ (RAW == RECONSTRUCTED)

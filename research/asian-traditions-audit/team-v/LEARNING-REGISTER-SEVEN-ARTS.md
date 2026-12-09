@@ -991,7 +991,96 @@ Source 6.*
 
 ### Source 7 — The Jain Agamas (V-27)
 
-— *open.*
+*Strand B's entries entered first (its report landed before
+Strand A's, 2026-12-08); Strand A's join them on its landing.
+Queued only.*
+
+- **QB7-1 · The unseated 40 of the 45 (named, incl. the
+  Kalpa Sūtra's seat)** · Source 7, Strand B · Prakrit · seat:
+  canon-completion battery seats · met as the corpus's printed
+  fraction: 5 of 45 texts seated (≈11%) over a canon that is
+  itself a remnant.
+- **QB7-2 · The Dṛṣṭivāda / Pūrva empty seat** · Source 7,
+  Strand B · Prakrit (lost) · seat: the empty seat itself,
+  printed as a seat in CORPUS-SEAT.md (0 files / 0 bytes /
+  nothing to hash) · met as the corpus's defining absence.
+- **QB7-3 · The Ṣaṭkhaṇḍāgama corpus** · Source 7, Strand B ·
+  Prakrit · seat: the Digambara survival corpus's own seat ·
+  met as the counter-canon's first name.
+- **QB7-4 · The Digambara corpora entire** · Source 7, Strand
+  B · Prakrit/Sanskrit · seat: a counter-canon seat · met as
+  the tradition that holds the Aṅgas lost.
+- **QB7-5 · The Niryukti–Ṭīkā commentarial seats** · Source
+  7, Strand B · Prakrit/Sanskrit · seat: commentarial seats ·
+  met as the strata names over the seated texts.
+- **QB7-6 · The Jain eLibrary scanned seats** · Source 7,
+  Strand B · seat: scanned-corpus seats · met as NOT REACHED
+  as machine text (scanned seats, no honest text layer).
+- **QB7-7 · GRETIL's met non-Āgama Prakrit seats (Sattasaī ·
+  Dhūrtākhyāna · Paumacariu)** · Source 7, Strand B · Prakrit
+  · seat: neighbouring Prakrit corpus seats · met in the
+  GRETIL road's own directory.
+
+*Strand B bloom, logged by the Heart (V-01) on receipt:
+THREE 77 FINDs at their tiers, no doctrine seated — (1)
+USABHA = 77 in the DERIVED Prakrit position bank: the 1st
+Tīrthaṅkara weighs 77 only in Prakrit's own form of his name
+(the Sanskrit citation spelling ṚṢABHA fails closed in the
+bank — unseated letters), agreeing with AXONEME 77 English
+ordinal and עז 77 Hebrew; (2) SYĀDVĀDA = 77 English ordinal;
+(3) PĀRŚVA = 77 English ordinal — Pāsa, the 23rd of 24, the
+tradition's own historical hinge, at the same named seat.
+Internal agreements: JINA = ĀGAMA = 48; ANEKĀNTAVĀDA =
+SYĀDVĀDA = 166 (DERIVED bank). Source 7 ABC: Latin-filter
+UNBUILT (139,409 notes) · ARM 1 ORDER UNBUILT (344,722 notes)
+· ARM 2 VALUE NOT-SEATED per §V — 101 survivors, all
+HYBRID-decomposed, RESIDUE: none surviving; NO CATCH — the
+Deep Dive does not fire for Source 7.*
+
+*Strand A's entries (from MAGVS-AUDIT.md §XVI, entered
+2026-12-08 on its landing; tally of record: 36 claims —
+VERIFIED 16 · PARTED 16 · DESCRIBED 3 · FAILS 1, J-31 the
+absolute "Mahavira's very words, unchanged" beside J-32
+VERIFIED. The audit's LOSS REGISTER (§XII, seats L-01–L-20 —
+the Dṛṣṭivāda, the fourteen Pūrvas by name, Mahāpariṇṇā, the
+Digambara Aṅga line kept separate, the original
+Praśnavyākaraṇa, the severed fifth Cūlā) stands in the audit
+itself as this source's own ledger of the vanished, marked
+never vanished; it is not duplicated here. Queued only:*
+
+- **QJ-1 · The Ṣaṭkhaṇḍāgama corpus** · Source 7, Strand A ·
+  Prakrit · seat: the Digambara survival corpus's audit seat
+  (kin to QB7-3) · met as the one-Pūrva-worth written down at
+  Girnar against Valabhī's eleven Aṅgas.
+- **QJ-2 · The Kaṣāyapāhuḍa corpus** · Source 7, Strand A ·
+  Prakrit · seat: with QJ-1 · met as the second survival seat.
+- **QJ-3 · The Digambara canon-substitute corpora entire
+  (Kundakunda + the Anuyogas)** · Source 7, Strand A ·
+  Prakrit/Sanskrit · seat: a counter-canon audit seat (kin to
+  QB7-4) · met as the corpus the Digambara line built where
+  the Aṅgas were lost.
+- **QJ-4 · The commentarial strata as corpora (incl. the
+  Dhavala trilogy)** · Source 7, Strand A · Prakrit/Sanskrit ·
+  seat: commentarial audit seats (kin to QB7-5) · met as
+  strata names over the survival corpora.
+- **QJ-5 · The Tattvārtha Sūtra** · Source 7, Strand A ·
+  Sanskrit · seat: a bridge corpus of the first rank — the one
+  text both traditions accept · met at margin grade,
+  deliberately not frozen as a claim.
+- **QJ-6 · The bhaṇḍār manuscript corpora (Jaisalmer ·
+  Patan)** · Source 7, Strand A · Prakrit (manuscript) · seat:
+  manuscript-corpus seats · met as the canon's keeping places.
+- **QJ-7 · The Mudbidri Siddhānta manuscripts** · Source 7,
+  Strand A · Prakrit (manuscript) · seat: the Digambara
+  parallel to Source 6's Kartarpur seat · met as a named
+  custody seat; NOT REACHED at first hand.
+- **QJ-8 · The Pariśiṣṭaparvan as witness-corpus** · Source
+  7, Strand A · Sanskrit · seat: a witness-corpus seat · met
+  as Hemacandra's appendix-history in the wells.
+- **QJ-9 · The illustrated Kalpa Sūtra manuscript corpus** ·
+  Source 7, Strand A · Prakrit (manuscript) · seat: a
+  manuscript-art corpus seat · met as the canon's most-copied
+  book in its material form.
 
 ### Source 8 — The Avesta (V-10)
 

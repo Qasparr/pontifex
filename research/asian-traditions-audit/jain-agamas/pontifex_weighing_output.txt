@@ -1,0 +1,67 @@
+PONTIFEX WEIGHING — THE JAIN AGAMAS (Prakrit / Ardhamagadhi)
+================================================================
+TABLE (a) — PRAKRIT VARNAMALA ORDER (ATTESTED as order), 40 seats:
+  1.a 2.ā 3.i 4.ī 5.u 6.ū 7.e 8.o 9.k 10.kh 11.g 12.gh 13.ṅ 14.c 15.ch 16.j 17.jh 18.ñ 19.ṭ 20.ṭh 21.ḍ 22.ḍh 23.ṇ 24.t 25.th 26.d 27.dh 28.n 29.p 30.ph 31.b 32.bh 33.m 34.y 35.r 36.l 37.v 38.s 39.h 40.ṃ
+PARTINGS, printed: vs Sanskrit — no vocalic r/l seats, no ai/au seats, s+s merged into the single sibilant s, no visarga seat; vs Pali (41) — no l seat (0 tokens in the seated corpus), the same single-sibilant merger.
+TABLE (b) — POSITION BANK (DERIVED from Table (a) at every appearance): value = 1-based position, summed.
+Prakrit seats NO attested letter-value system at this desk (Assignment SSV): ARM 2 prints NOT-SEATED.
+Katapayadi lines are a SANSKRIT-bank comparison, labelled, never Prakrit's own.
+
+  MAHAVIRA (mahāvīra): tokens ['m', 'a', 'h', 'ā', 'v', 'ī', 'r', 'a']
+      position bank (DERIVED): [33, 1, 39, 2, 37, 4, 35, 1] = 152 · English ordinal: 73
+      Katapayadi (Sanskrit-bank comparison): digits units-first [5, 8, 4, 2] -> 2485
+      Reasoning: the 24th Tirthankara, the canon's framer — census seat 24 of 24, printed as the tradition's number
+  JINA (jina): tokens ['j', 'i', 'n', 'a']
+      position bank (DERIVED): [16, 3, 28, 1] = 48 · English ordinal: 34
+      Katapayadi (Sanskrit-bank comparison): digits units-first [8, 0] -> 8
+      Reasoning: the Conqueror — the title every Tirthankara carries; the tradition's own name for itself rides on this word
+  AGAMA (āgama): tokens ['ā', 'g', 'a', 'm', 'a']
+      position bank (DERIVED): [2, 11, 1, 33, 1] = 48 · English ordinal: 23
+      Katapayadi (Sanskrit-bank comparison): digits units-first [0, 3, 5] -> 530
+      Reasoning: the canon's own name — what has come down; the corpus of record itself
+  SUTRA (sūtra): tokens ['s', 'ū', 't', 'r', 'a']
+      position bank (DERIVED): [38, 6, 24, 35, 1] = 104 · English ordinal: 79
+      Katapayadi (Sanskrit-bank comparison): digits units-first [7, 2] -> 27
+      Reasoning: the thread — the Agama texts' own form name
+  AHIMSA (ahiṃsā): tokens ['a', 'h', 'i', 'ṃ', 's', 'ā']
+      position bank (DERIVED): [1, 39, 3, 40, 38, 2] = 123 · English ordinal: 51
+      Katapayadi (Sanskrit-bank comparison): digits units-first [0, 8, 7] -> 780
+      Reasoning: non-harming — the first vow; Parsva's fourfold restraint and Mahavira's five vows both seat it first
+  ANEKANTAVADA (anekāntavāda): tokens ['a', 'n', 'e', 'k', 'ā', 'n', 't', 'a', 'v', 'ā', 'd', 'a']
+      position bank (DERIVED): [1, 28, 7, 9, 2, 28, 24, 1, 37, 2, 26, 1] = 166 · English ordinal: 95
+      Katapayadi (Sanskrit-bank comparison): digits units-first [0, 0, 1, 6, 4, 8] -> 846100
+      Reasoning: the many-sidedness doctrine — the tradition's signature epistemology
+  SYADVADA (syādvāda): tokens ['s', 'y', 'ā', 'd', 'v', 'ā', 'd', 'a']
+      position bank (DERIVED): [38, 34, 2, 26, 37, 2, 26, 1] = 166 · English ordinal: 77
+      Katapayadi (Sanskrit-bank comparison): digits units-first [1, 4, 8] -> 841
+      Reasoning: the doctrine of conditioned predication — anekantavada's logical arm
+  TIRTHANKARA (tīrthaṅkara): tokens ['t', 'ī', 'r', 'th', 'a', 'ṅ', 'k', 'a', 'r', 'a']
+      position bank (DERIVED): [24, 4, 35, 25, 1, 13, 9, 1, 35, 1] = 148 · English ordinal: 121
+      Katapayadi (Sanskrit-bank comparison): digits units-first [6, 7, 1, 2] -> 2176
+      Reasoning: the ford-maker — the census word itself: 24 seats in the present cycle
+  RSABHA (citation spelling) (ṛṣabha): position bank (DERIVED): FAILS CLOSED — a letter of the citation spelling stands outside the Prakrit order (the parting, printed) · English ordinal: 49
+      Katapayadi (Sanskrit-bank comparison): digits units-first [0, 6, 4] -> 460
+      Reasoning: the 1st Tirthankara — census seat 1 of 24. Its citation spelling carries r and s, letters the Prakrit order does NOT seat: the position bank fails closed, and the Prakrit form stands below
+  USABHA (Prakrit form) (usabha): tokens ['u', 's', 'a', 'bh', 'a']
+      position bank (DERIVED): [5, 38, 1, 32, 1] = 77 · English ordinal: 52
+      Katapayadi (Sanskrit-bank comparison): digits units-first [0, 7, 4] -> 470
+      Reasoning: Rsabha as Prakrit itself speaks him — the form the seated corpus carries
+  PARSVA (citation spelling) (pārśva): position bank (DERIVED): FAILS CLOSED — a letter of the citation spelling stands outside the Prakrit order (the parting, printed) · English ordinal: 77
+      Katapayadi (Sanskrit-bank comparison): digits units-first [1, 4] -> 41
+      Reasoning: the 23rd Tirthankara — census seat 23 of 24, the tradition's own historical hinge: his fourfold restraint (caturyama) stands against Mahavira's five vows (pancamahavrata) in the canon's own telling (Uttaradhyayana 23, seated in this corpus). His citation spelling carries s, unseated in Prakrit; the Prakrit form stands below
+  PASA (Prakrit form) (pāsa): tokens ['p', 'ā', 's', 'a']
+      position bank (DERIVED): [29, 2, 38, 1] = 70 · English ordinal: 37
+      Katapayadi (Sanskrit-bank comparison): digits units-first [1, 7] -> 71
+      Reasoning: Parsva as Prakrit itself speaks him — Lord Pasa of the seated texts
+  KEVALIN (kevalin): tokens ['k', 'e', 'v', 'a', 'l', 'i', 'n']
+      position bank (DERIVED): [9, 7, 37, 1, 36, 3, 28] = 121 · English ordinal: 74
+      Katapayadi (Sanskrit-bank comparison): digits units-first [1, 4, 3] -> 341
+      Reasoning: the omniscient one — the state the ford-makers attain; kevala-jnana's bearer
+
+BRIDGES — exact agreement only; near misses at their distance:
+  FIND: USABHA (Prakrit form) = 77 in the DERIVED Prakrit position bank agrees with AXONEME = 77 English ordinal = Hebrew = 77 mispar hechrechi (house bridge doctrine, 2026-10-07) — both banks named; the Prakrit side is DERIVED, printed at that tier.
+  FIND: SYADVADA English ordinal = 77 agrees with AXONEME = 77 English ordinal = Hebrew = 77 mispar hechrechi (house bridge doctrine, 2026-10-07) — both banks named.
+  FIND: PARSVA (citation spelling) English ordinal = 77 agrees with AXONEME = 77 English ordinal = Hebrew = 77 mispar hechrechi (house bridge doctrine, 2026-10-07) — both banks named.
+
+CENSUS SEATS, printed as the tradition's own numbers: USABHA seat 1 · PASA seat 23 · MAHAVIRA seat 24 of 24 Tirthankaras — weighed as seats above; no doctrine taken from the numbers.
+DONE.
