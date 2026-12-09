@@ -1,0 +1,723 @@
+{
+ "plate": "THE 66-TONGVES PLATE OF THE COVENANT STRUCTURE",
+ "credit": "The Covenant Structure — Washington Melvin",
+ "source": "Facebook post by Washington Melvin, 2026-12-07 21:56:07 UTC, story_fbid 3044461292586450; the structure from the post's carousel image, 'The complete covenant structure', headed 'Foundational principle for Royal Publishing'",
+ "authority": "Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice.",
+ "oz_formal_expression": {
+  "expression": "Oz×Duty + TRVVTH",
+  "coordinate": "IDENTITY.md office (commissioned 2026-09-27); Gazetteer of Oz §III — every right asserted is multiplied by its duty (Oz×Duty, not Oz+Duty); all work plotted on the alethic axis (TRVVTH)"
+ },
+ "seal": {
+  "seated": "TVRRIS VERITATIS — ~/workspace/templates/doctrine-logo.png",
+  "coordinate": "the doctrine seal of record in templates/; the same seal heads the Liber Sphingis showcase. Other seals of record (the Bleat rim-legend seal) belong to other lines and were not seated."
+ },
+ "format": {
+  "master": "PLATE-66-TONGVES-MASTER-7680x3291.png — 7680 × 3291 px, 21:9, 8K UHD, drawn natively at this size, no upscale",
+  "chat_render": "PLATE-66-TONGVES-CHAT.png — 1920 × 823 px, Lanczos-derived FROM the master",
+  "precedent": "the Oz etching master at 15360×6583, same 21:9 family"
+ },
+ "english_seats": {
+  "01": [
+   "ENDOWMENT",
+   "Dedicated resources"
+  ],
+  "02": [
+   "ENSHRINEMENT",
+   "Protected principles and rights"
+  ],
+  "03": [
+   "ARK",
+   "Safekeeping of entrusted property"
+  ],
+  "04": [
+   "TOKEN",
+   "Evidence of a recorded right"
+  ],
+  "05": [
+   "COVENANT",
+   "Binding and lawful obligations"
+  ],
+  "06": [
+   "OATH",
+   "Faithful performance of office"
+  ],
+  "07": [
+   "ACCOUNTING",
+   "Verification of principal and proceeds"
+  ],
+  "08": [
+   "DISCHARGE",
+   "Lawful satisfaction of obligations"
+  ],
+  "09": [
+   "SETTLEMENT",
+   "Documented resolution"
+  ]
+ },
+ "thesis": "The essential distinction is that custody does not necessarily confer ownership, and delegated authority does not confer unrestricted beneficial entitlement.",
+ "numbering_correction": "The post's image numbers ENDOWMENT as 01 and ACCOUNTING as 07 (carousel visual read, 2026-12-08). The audit's frozen C-38 seating (ENDOWMENT as unnumbered header; 07 garbled in OCR) and the desk's brief to the benches (01 ENSHRINEMENT … 07 VERIFICATION) are corrected at this coordinate, marked not vanished. The benches' VERIFICATION strings, struck under the superseded numbering, are NOT seated; they are preserved in font-audit.json (struck_working_strings).",
+ "the_66": "The Familia's sixty-six branches — C(12,2) unordered pairings of the twelve tongues (lex-stellarrvm-family-66-CORRECTED.json; Familia Coverage Deep Dive A2 VERIFIED). The plate renders the twelve tongues entire and seats the sixty-six as their matrix, each cell carrying the COVENANT word in both tongues of the pairing. Parting printed: the seated manifests pair the prior twelve; the upgrade's Plate VII counts the new twelve's pairings — the number 66 carries, the pairings are two sets; this plate roads the manifested set (Yellow-Brick Ledger of the Sixty-Six, §I).",
+ "tongues": {
+  "Greek": {
+   "label": "GREEK",
+   "native_name": "Ἑλληνική",
+   "script": "Greek",
+   "road": "Bench B — house bench rendering, coordinator-reconciled; no machine-translation service used; no native-speaker court sat",
+   "status": "RENDERED",
+   "covenant_word": "διαθήκη",
+   "seats": {
+    "01": {
+     "name": "Ἀφιερωμένη Περιουσία",
+     "office": "Ἀφιερωμένοι πόροι"
+    },
+    "02": {
+     "name": "Καθιέρωσις",
+     "office": "Προστατευόμεναι ἀρχαὶ καὶ δικαιώματα"
+    },
+    "03": {
+     "name": "Κιβωτός",
+     "office": "Φύλαξις ἐμπιστευθείσης περιουσίας"
+    },
+    "04": {
+     "name": "Σημεῖον",
+     "office": "Ἀπόδειξις καταγεγραμμένου δικαιώματος"
+    },
+    "05": {
+     "name": "Διαθήκη",
+     "office": "Δεσμευτικαὶ καὶ ἔννομοι ὑποχρεώσεις"
+    },
+    "06": {
+     "name": "Ὅρκος",
+     "office": "Πιστὴ ἐκτέλεσις τοῦ λειτουργήματος"
+    },
+    "07": {
+     "name": "Λογισμός",
+     "office": "Ἐπαλήθευσις τοῦ κεφαλαίου καὶ τῶν προσόδων"
+    },
+    "08": {
+     "name": "Ἐκπλήρωσις",
+     "office": "Ἔννομος ἐκπλήρωσις τῶν ὑποχρεώσεων"
+    },
+    "09": {
+     "name": "Διακανονισμός",
+     "office": "Τεκμηριωμένη ἐπίλυσις"
+    }
+   },
+   "thesis": "Ἡ οὐσιώδης διαφορά ἐστιν ὅτι ἡ φυλακὴ οὐκ ἐξ ἀνάγκης παρέχει κυριότητα, καὶ ἡ παραχωρηθεῖσα ἐξουσία οὐ παρέχει ἀπεριόριστον δικαίωμα ἐπὶ τῷ ὠφελεῖσθαι.",
+   "bench_notes": [
+    "TOKEN given as σημεῖον per instruction, the Gen 9:13 LXX word; ARK given as κιβωτός per instruction.",
+    "COVENANT as διαθήκη, the biblical-covenantal term; συνθήκη would be the more purely contractual treaty term.",
+    "Seat 08: ἐκπλήρωσις stresses lawful fulfilment/discharge; office rephrased with the same root for coherence.",
+    "Seat 07 name rendered ἐπαλήθευσις as working name, per instruction that the seat name is not fully confirmed."
+   ],
+   "chain_gaps": []
+  },
+  "Hebrew": {
+   "label": "HEBREW",
+   "native_name": "עברית",
+   "script": "Hebrew script",
+   "road": "Bench A — house bench rendering, coordinator-reconciled; no machine-translation service used; no native-speaker court sat",
+   "status": "RENDERED",
+   "covenant_word": "ברית",
+   "seats": {
+    "01": {
+     "name": "הקדש",
+     "office": "משאבים מוקדשים"
+    },
+    "02": {
+     "name": "עיגון",
+     "office": "עקרונות וזכויות מוגנים"
+    },
+    "03": {
+     "name": "תבה",
+     "office": "שמירה על רכוש מופקד"
+    },
+    "04": {
+     "name": "אות",
+     "office": "ראיה לזכות רשומה"
+    },
+    "05": {
+     "name": "ברית",
+     "office": "התחייבויות מחייבות וחוקיות"
+    },
+    "06": {
+     "name": "שבועה",
+     "office": "ביצוע נאמן של תפקיד"
+    },
+    "07": {
+     "name": "דין וחשבון",
+     "office": "אימות הקרן והתמורה"
+    },
+    "08": {
+     "name": "סילוק",
+     "office": "קיום חוקי של התחייבויות"
+    },
+    "09": {
+     "name": "הסדר",
+     "office": "יישוב מתועד"
+    }
+   },
+   "thesis": "ההבחנה המהותית היא כי משמורת אינה מקנה בהכרח בעלות, וסמכות מואצלת אינה מקנה זכאות בלתי מוגבלת להנאה.",
+   "bench_notes": [
+    "ARK: תבה is Noah's ark (Gen 6) and is used here for the post's merged safekeeping sense; ארון exists and is the word for the Ark of the Covenant / a chest or coffin.",
+    "TOKEN: אות is the Gen 9:13 word for the sign/token of the covenant.",
+    "ENDOWMENT: הקדש is the established term for property consecrated/dedicated to a sacred or charitable purpose; no exact modern financial-endowment equivalent exists in classical Hebrew."
+   ],
+   "chain_gaps": []
+  },
+  "Arabic": {
+   "label": "ARABIC",
+   "native_name": "العربية",
+   "script": "Arabic script",
+   "road": "Bench A — house bench rendering, coordinator-reconciled; no machine-translation service used; no native-speaker court sat",
+   "status": "RENDERED — face seat: Noto Sans Arabic (libraqm); Familia Arabic face display-style, not seated for body",
+   "covenant_word": "ميثاق",
+   "seats": {
+    "01": {
+     "name": "وقف",
+     "office": "موارد مخصصة"
+    },
+    "02": {
+     "name": "التكريس",
+     "office": "مبادئ وحقوق محمية"
+    },
+    "03": {
+     "name": "التابوت",
+     "office": "حفظ الأموال المؤتمنة"
+    },
+    "04": {
+     "name": "العلامة",
+     "office": "دليل على حق مسجل"
+    },
+    "05": {
+     "name": "ميثاق",
+     "office": "التزامات ملزمة ومشروعة"
+    },
+    "06": {
+     "name": "القسم",
+     "office": "الأداء الأمين للمنصب"
+    },
+    "07": {
+     "name": "المحاسبة",
+     "office": "التحقق من الأصل والعائدات"
+    },
+    "08": {
+     "name": "الإبراء",
+     "office": "الوفاء المشروع بالالتزامات"
+    },
+    "09": {
+     "name": "التسوية",
+     "office": "تسوية موثقة"
+    }
+   },
+   "thesis": "التمييز الجوهري هو أن الحفظ لا يمنح الملكية بالضرورة، وأن السلطة المفوضة لا تمنح استحقاقا انتفاعيا غير مقيد.",
+   "bench_notes": [
+    "ENDOWMENT: وقف (waqf) is the classical Islamic-law endowment — dedicated property whose proceeds serve a designated purpose; it is the closest established term.",
+    "ARK: التابوت is the ark/chest (including the Ark of the Covenant); Noah's ark is الفلك or السفينة — التابوت is used here for the safekeeping sense.",
+    "COVENANT: ميثاق is the solemn/formal covenant; عهد is also common and slightly less formal."
+   ],
+   "chain_gaps": []
+  },
+  "Latin": {
+   "label": "LATIN",
+   "native_name": "Lingua Latina",
+   "script": "Latin",
+   "road": "Bench B — house bench rendering, coordinator-reconciled; no machine-translation service used; no native-speaker court sat",
+   "status": "RENDERED",
+   "covenant_word": "FOEDVS",
+   "seats": {
+    "01": {
+     "name": "DOTATIO",
+     "office": "Opes dedicatae"
+    },
+    "02": {
+     "name": "CONSECRATIO",
+     "office": "Principia et iura protecta"
+    },
+    "03": {
+     "name": "ARCA",
+     "office": "Custodia bonorum commissorum"
+    },
+    "04": {
+     "name": "SIGNVM",
+     "office": "Probatio iuris adnotati"
+    },
+    "05": {
+     "name": "FOEDVS",
+     "office": "Obligationes vinculantes et legitimae"
+    },
+    "06": {
+     "name": "IVSIVRANDVM",
+     "office": "Fidelis muneris exsecutio"
+    },
+    "07": {
+     "name": "RATIONES",
+     "office": "Recognitio sortis et fructuum"
+    },
+    "08": {
+     "name": "EXSOLVTIO",
+     "office": "Satisfactio legitima obligationum"
+    },
+    "09": {
+     "name": "TRANSACTIO",
+     "office": "Resolutio documentis comprobata"
+    }
+   },
+   "thesis": "Distinctio essentialis est quod custodia non necessario dominium confert, neque auctoritas delegata ius illimitatum ad beneficium confert.",
+   "bench_notes": [
+    "Inscriptional V-for-U applied in the seat NAMES and covenant_word only, where natural: SIGNVM, FOEDVS, IVSIVRANDVM, EXSOLVTIO. All other seat names contain no U. Offices and thesis are in plain classical Latin spelling, as instructed.",
+    "Seat 06: sors = principal (capital sum) in classical legal/financial Latin; fructus = proceeds/yield.",
+    "Seat 07: RECOGNITIO used for VERIFICATION as the classical legal term for formal examination/recognition of a record; VERIFICATIO is post-classical.",
+    "Seat 09: TRANSACTIO is the classical legal term for a documented settlement/compromise; COMPOSITIO is a viable alternative.",
+    "ENDOWMENT as DOTATIO (act/endowment of endowing); the dedicated fund itself could also be rendered fundus dotatus — flagged as less certain as a single header word."
+   ],
+   "chain_gaps": []
+  },
+  "Japanese": {
+   "label": "JAPANESE",
+   "native_name": "日本語",
+   "script": "Japanese (kanji and kana)",
+   "road": "Bench B — house bench rendering, coordinator-reconciled; no machine-translation service used; no native-speaker court sat",
+   "status": "RENDERED (seat 02 name is a constructed compound — bench-flagged)",
+   "covenant_word": "盟約",
+   "seats": {
+    "01": {
+     "name": "基金",
+     "office": "目的専用資源"
+    },
+    "02": {
+     "name": "奉定",
+     "office": "保護される原則及び権利"
+    },
+    "03": {
+     "name": "聖櫃",
+     "office": "委託財産の保管"
+    },
+    "04": {
+     "name": "証票",
+     "office": "記録された権利の証拠"
+    },
+    "05": {
+     "name": "盟約",
+     "office": "拘束力ある適法な義務"
+    },
+    "06": {
+     "name": "宣誓",
+     "office": "職務の忠実な遂行"
+    },
+    "07": {
+     "name": "会計",
+     "office": "元本及び収益の検証"
+    },
+    "08": {
+     "name": "債務履行",
+     "office": "義務の適法な履行による充足"
+    },
+    "09": {
+     "name": "決済",
+     "office": "文書化された解決"
+    }
+   },
+   "thesis": "本質的な区別は、保管が必ずしも所有権を付与するものではなく、委任された権限が無制限の受益的権利を付与するものではないことである。",
+   "bench_notes": [
+    "Formal written style with である close on the thesis, per instruction.",
+    "Seat 01 奉定 is a constructed formal compound for ENSHRINEMENT (enshrining/securing in solemn form) — flagged as uncertain; no single established Japanese legal term covers this exact sense. Alternatives: 明定, 聖別.",
+    "Seat 02 聖櫃 (せいひつ) is the biblical ark term; 方舟 is the Noah's-ark term specifically.",
+    "Seat 04 盟約 chosen over plain 契約 for the solemn covenantal register.",
+    "Seat 09 決済 covers settlement in the financial/legal discharge sense; 和解 would stress compromise between parties."
+   ],
+   "chain_gaps": []
+  },
+  "Geez": {
+   "label": "GE'EZ",
+   "native_name": "ግእዝ",
+   "script": "Ethiopic (Ge'ez) script",
+   "road": "Bench A — house bench rendering, coordinator-reconciled; no machine-translation service used; no native-speaker court sat",
+   "status": "RENDERED — BENCH-FLAGGED (lexicon check owed)",
+   "covenant_word": "ኪዳን",
+   "seats": {
+    "01": {
+     "name": "ቅዱስ ውህበት",
+     "office": "ተሰይሞም ሀብታት"
+    },
+    "02": {
+     "name": "ምጽናዕ",
+     "office": "የተጠበቁ ሥርዓታት ወመብታት"
+    },
+    "03": {
+     "name": "ታቦት",
+     "office": "መጠበቅ ንዋየ ተአምኖ"
+    },
+    "04": {
+     "name": "ምልክት",
+     "office": "ምስክር የተመዘገበ መብት"
+    },
+    "05": {
+     "name": "ኪዳን",
+     "office": "አስራሪ ወሕጋዊ ግዴታታት"
+    },
+    "06": {
+     "name": "መሐላ",
+     "office": "ታማኝ አፈጻጸም ሥልጣን"
+    },
+    "07": {
+     "name": "ሒሳብ",
+     "office": "ማረጋገጫ ርእሰ ማል ወፍሬ"
+    },
+    "08": {
+     "name": "መፈጸም",
+     "office": "ሕጋዊ ፍጻሜ ግዴታታት"
+    },
+    "09": {
+     "name": "ዕርቅ",
+     "office": "የተመዘገበ ፍጻሜ"
+    }
+   },
+   "thesis": "ዋናው ልዩነት፡ ጥበቃ ባለቤትነትን የግድ አይሰጥም፥ የተሰጠ ሥልጣንም ያልተገደበ የጥቅም መብት አይሰጥም።",
+   "bench_notes": [
+    "FLAGGED UNSURE: Ge'ez renderings, especially ENDOWMENT, 01, 06, 08, 09 and the THESIS sentence, use classical vocabulary in Ethiopic script but the phrasing leans on later Ethiopic usage — classical Ge'ez has no exact equivalents for financial endowment, accounting-verification, discharge, or settlement in the modern legal sense; verify against a Ge'ez lexicon before engraving.",
+    "ARK: ታቦት is the Ark of the Covenant / tabot; Noah's vessel is መርከብ.",
+    "COVENANT: ኪዳን is the classical form as specified."
+   ],
+   "chain_gaps": []
+  },
+  "Armenian": {
+   "label": "ARMENIAN",
+   "native_name": "Հայերեն",
+   "script": "Armenian script",
+   "road": "Bench A — house bench rendering, coordinator-reconciled; no machine-translation service used; no native-speaker court sat",
+   "status": "RENDERED",
+   "covenant_word": "Ուխտ",
+   "seats": {
+    "01": {
+     "name": "Նվիրատվություն",
+     "office": "Նվիրված միջոցներ"
+    },
+    "02": {
+     "name": "Ամրագրում",
+     "office": "Պաշտպանված սկզբունքներ և իրավունքներ"
+    },
+    "03": {
+     "name": "Տապան",
+     "office": "Վստահված գույքի պահպանություն"
+    },
+    "04": {
+     "name": "Նշան",
+     "office": "Գրանցված իրավունքի ապացույց"
+    },
+    "05": {
+     "name": "Ուխտ",
+     "office": "Պարտադիր և օրինական պարտավորություններ"
+    },
+    "06": {
+     "name": "Երդում",
+     "office": "Պաշտոնի հավատարմորեն կատարում"
+    },
+    "07": {
+     "name": "Հաշվապահություն",
+     "office": "Հիմնական գումարի և եկամուտների ստուգում"
+    },
+    "08": {
+     "name": "Մարում",
+     "office": "Պարտավորությունների օրինական կատարում"
+    },
+    "09": {
+     "name": "Կարգավորում",
+     "office": "Փաստաթղթավորված լուծում"
+    }
+   },
+   "thesis": "Էական տարբերությունն այն է, որ պահապանությունը պարտադիր չէ, որ սեփականություն շնորհի, իսկ պատվիրակված լիազորությունը չի շնորհում անսահմանափակ օգտագործման իրավունք։",
+   "bench_notes": [
+    "COVENANT: Ուխտ is the classical-leaning word for a solemn covenant/vow; դաշինք is the modern political-alliance alternative.",
+    "ARK: Տապան covers both Noah's ark and the Ark of the Covenant in Armenian biblical usage.",
+    "ENDOWMENT: Նվիրատվություն = a dedicated donation/endowment gift; հիմնադրամ is 'foundation/fund' if a fund sense is preferred."
+   ],
+   "chain_gaps": []
+  },
+  "Coptic": {
+   "label": "COPTIC",
+   "native_name": "ⲙⲉⲧⲣⲉⲙⲛⲭⲏⲙⲓ",
+   "script": "Coptic script",
+   "road": "Bench A — house bench rendering, coordinator-reconciled; no machine-translation service used; no native-speaker court sat",
+   "status": "RENDERED — BENCH-FLAGGED (constructed Sahidic; Coptologist check owed)",
+   "covenant_word": "ⲇⲓⲁⲑⲏⲕⲏ",
+   "seats": {
+    "01": {
+     "name": "ⲧⲁⲁⲥ ⲉⲧⲟⲩⲁⲁⲃ",
+     "office": "ⲛⲉϩⲩⲡⲁⲣⲭⲟⲛⲧⲁ ⲉⲧⲟⲩⲁⲁⲃ"
+    },
+    "02": {
+     "name": "ⲁⲣⲉϩ ⲉⲧⲟⲩⲁⲁⲃ",
+     "office": "ⲁⲣⲭⲏ ⲁⲩⲱ ⲇⲓⲕⲁⲓⲱⲙⲁ ⲉⲩⲁⲣⲉϩ ⲉⲣⲟⲟⲩ"
+    },
+    "03": {
+     "name": "ϯⲕⲓⲃⲱⲧⲟⲥ",
+     "office": "ⲁⲣⲉϩ ⲉⲛⲉϩⲩⲡⲁⲣⲭⲟⲛⲧⲁ ⲉⲧⲧⲟϣ"
+    },
+    "04": {
+     "name": "ⲙⲁⲉⲓⲛ",
+     "office": "ⲙⲉⲧⲙⲛⲧⲣⲉ ⲛⲟⲩⲇⲓⲕⲁⲓⲱⲙⲁ ⲉⲥⲥⲏϩ"
+    },
+    "05": {
+     "name": "ⲇⲓⲁⲑⲏⲕⲏ",
+     "office": "ⲁⲛⲁⲅⲕⲏ ⲉⲩⲙⲟⲩⲣ ⲁⲩⲱ ⲛⲛⲟⲙⲓⲕⲟⲛ"
+    },
+    "06": {
+     "name": "ⲁⲛⲁϣ",
+     "office": "ϫⲱⲕ ⲉⲃⲟⲗ ϩⲛ ⲟⲩⲡⲓⲥⲧⲓⲥ ⲛⲧⲉ ⲧⲁⲣⲭⲏ"
+    },
+    "07": {
+     "name": "ⲱⲡ",
+     "office": "ⲧⲁϫⲣⲟ ⲛⲧⲕⲉⲫⲁⲗⲁⲓⲟⲛ ⲁⲩⲱ ⲛⲉⲡⲣⲟⲥⲟⲇⲟⲥ"
+    },
+    "08": {
+     "name": "ϫⲱⲕ ⲉⲃⲟⲗ",
+     "office": "ϫⲱⲕ ⲉⲃⲟⲗ ϩⲓⲧⲛ ⲡⲛⲟⲙⲟⲥ ⲛⲛⲁⲛⲁⲅⲕⲏ"
+    },
+    "09": {
+     "name": "ⲥⲙⲛⲧ",
+     "office": "ⲥⲙⲛⲧ ⲉⲥⲥⲏϩ"
+    }
+   },
+   "thesis": "ⲡϣⲓⲃⲉ ⲉⲧⲟⲩⲟⲧϥ ⲡⲉ ϫⲉ ⲡⲁⲣⲉϩ ⲛⲁⲧⲁⲁⲥ ⲁⲛ ⲛⲧⲙⲉⲧϫⲟⲉⲓⲥ ϩⲛ ⲟⲩⲁⲛⲁⲅⲕⲏ, ⲁⲩⲱ ⲧⲉⲝⲟⲩⲥⲓⲁ ⲉⲧⲧⲟϣ ⲛⲁⲧⲁⲁⲥ ⲁⲛ ⲛⲟⲩⲇⲓⲕⲁⲓⲱⲙⲁ ⲛⲁⲡⲟⲗⲁⲩⲥⲓⲥ ⲁⲧϩⲓⲕⲟⲛ.",
+   "bench_notes": [
+    "FLAGGED UNSURE: All Coptic is Sahidic in form but several legal-financial concepts have no classical Coptic equivalent; established Greek loanwords are used where Coptic itself uses them (ⲇⲓⲁⲑⲏⲕⲏ covenant/testament, ϯⲕⲓⲃⲱⲧⲟⲥ ark, ⲕⲉⲫⲁⲗⲁⲓⲟⲛ principal, ⲡⲣⲟⲥⲟⲇⲟⲥ proceeds). Office phrases and the THESIS are constructed Sahidic and should be checked by a Coptologist before engraving.",
+    "ENDOWMENT: no classical equivalent; ⲧⲁⲁⲥ ⲉⲧⲟⲩⲁⲁⲃ = 'a dedicated/consecrated giving' is a descriptive rendering.",
+    "TOKEN: ⲙⲁⲉⲓⲛ is the Sahidic word for sign/token."
+   ],
+   "chain_gaps": []
+  },
+  "Georgian": {
+   "label": "GEORGIAN",
+   "native_name": "ქართული",
+   "script": "Georgian Mkhedruli script",
+   "road": "Bench A — house bench rendering, coordinator-reconciled; no machine-translation service used; no native-speaker court sat",
+   "status": "RENDERED",
+   "covenant_word": "აღთქმა",
+   "seats": {
+    "01": {
+     "name": "შემოწირულობა",
+     "office": "გამოყოფილი რესურსები"
+    },
+    "02": {
+     "name": "განმტკიცება",
+     "office": "დაცული პრინციპები და უფლებები"
+    },
+    "03": {
+     "name": "კიდობანი",
+     "office": "მინდობილი ქონების დაცვა"
+    },
+    "04": {
+     "name": "ნიშანი",
+     "office": "ჩაწერილი უფლების მტკიცებულება"
+    },
+    "05": {
+     "name": "აღთქმა",
+     "office": "სავალდებულო და კანონიერი ვალდებულებები"
+    },
+    "06": {
+     "name": "ფიცი",
+     "office": "თანამდებობის ერთგული შესრულება"
+    },
+    "07": {
+     "name": "აღრიცხვა",
+     "office": "ძირითადი თანხისა და შემოსავლების შემოწმება"
+    },
+    "08": {
+     "name": "შესრულება",
+     "office": "ვალდებულებების კანონიერი შესრულება"
+    },
+    "09": {
+     "name": "მოგვარება",
+     "office": "დოკუმენტირებული გადაწყვეტა"
+    }
+   },
+   "thesis": "არსებითი განსხვავება ისაა, რომ მეურვეობა აუცილებლად არ ანიჭებს საკუთრებას, ხოლო დელეგირებული უფლებამოსილება არ ანიჭებს შეუზღუდავ სარგებლობის უფლებას.",
+   "bench_notes": [
+    "ARK: კიდობანი is the Georgian biblical word for both Noah's ark and the Ark of the Covenant.",
+    "ENDOWMENT: no exact classical equivalent; შემოწირულობა = a dedicated donation/endowment gift is the closest established term.",
+    "THESIS: მეურვეობა is used for custody/guardianship in the legal sense; სარგებლობის უფლება renders beneficial entitlement as a right of use/benefit."
+   ],
+   "chain_gaps": []
+  },
+  "Russian": {
+   "label": "CYRILLIC",
+   "native_name": "Русский язык",
+   "script": "Cyrillic",
+   "road": "Bench B — house bench rendering, coordinator-reconciled; no machine-translation service used; no native-speaker court sat",
+   "status": "RENDERED — Cyrillic family seated as Russian, its living tongue",
+   "covenant_word": "Завет",
+   "seats": {
+    "01": {
+     "name": "Целевой капитал",
+     "office": "Выделенные ресурсы"
+    },
+    "02": {
+     "name": "Закрепление",
+     "office": "Защищённые принципы и права"
+    },
+    "03": {
+     "name": "Ковчег",
+     "office": "Хранение вверенного имущества"
+    },
+    "04": {
+     "name": "Знак",
+     "office": "Доказательство зафиксированного права"
+    },
+    "05": {
+     "name": "Завет",
+     "office": "Обязывающие и законные обязательства"
+    },
+    "06": {
+     "name": "Присяга",
+     "office": "Добросовестное исполнение должности"
+    },
+    "07": {
+     "name": "Учёт",
+     "office": "Проверка основного капитала и поступлений"
+    },
+    "08": {
+     "name": "Исполнение",
+     "office": "Законное удовлетворение обязательств"
+    },
+    "09": {
+     "name": "Урегулирование",
+     "office": "Документально оформленное разрешение"
+    }
+   },
+   "thesis": "Существенное различие состоит в том, что хранение не обязательно предоставляет право собственности, а делегированные полномочия не предоставляют неограниченного права на получение выгоды.",
+   "bench_notes": [
+    "Formal legal register throughout, per instruction.",
+    "Seat 01 Закрепление = formal securing/entrenchment of principles; Освящение would be the purely sacral rendering — flagged, Закрепление chosen for the legal-covenantal register.",
+    "Seat 03 Знак chosen for TOKEN as sign/evidence; Свидетельство would name the evidence itself rather than the token.",
+    "Seat 04 Завет is the biblical-covenantal term; Договор is the ordinary contract term.",
+    "Seat 06 Учёт = accounting/record-keeping; Отчётность would stress reporting."
+   ],
+   "chain_gaps": []
+  },
+  "Glagolitic": {
+   "label": "GLAGOLITIC",
+   "native_name": "ⱄⰾⱁⰲⱑⱀⱐⱄⰽⱏ ⩩ⰸⱏⰹⰽⱏ",
+   "script": "Glagolitic for seat names and covenant word; Old Church Slavonic in Cyrillic transcription for offices and thesis (see notes)",
+   "road": "Bench B — house bench rendering, coordinator-reconciled; no machine-translation service used; no native-speaker court sat",
+   "status": "RENDERED — PARTIAL SCRIPT (names in Glagolitic; offices & thesis Church Slavonic in Cyrillic transcription, marked on the plate); one glyph gap: U+2A69 in the native name, logged",
+   "covenant_word": "ⰸⰰⰲⱑⱅⱏ",
+   "seats": {
+    "01": {
+     "name": "ⰲⱏⰽⰾⰰⰴⱏ",
+     "office": "Выделенныя средства [Church Slavonic in Cyrillic transcription]"
+    },
+    "02": {
+     "name": "ⱁⱄⰲⱔⱋⰵⱀⰹⰵ",
+     "office": "Хранимая начала и права [Church Slavonic in Cyrillic transcription]"
+    },
+    "03": {
+     "name": "ⰽⱁⰲⱍⰵⰳⱏ",
+     "office": "Хранение ввереннаго имения [Church Slavonic in Cyrillic transcription]"
+    },
+    "04": {
+     "name": "ⰸⱀⰰⰿⰵⱀⰹⰵ",
+     "office": "Доказательство записаннаго права [Church Slavonic in Cyrillic transcription]"
+    },
+    "05": {
+     "name": "ⰸⰰⰲⱑⱅⱏ",
+     "office": "Обязующия и законныя обязательства [Church Slavonic in Cyrillic transcription]"
+    },
+    "06": {
+     "name": "ⱂⱃⰹⱄⱔⰳⰰ",
+     "office": "Верное исполнение службы [Church Slavonic in Cyrillic transcription]"
+    },
+    "07": {
+     "name": "ⱄⱐⱍⰵⱅⱏ",
+     "office": "Проверка основнаго капитала и доходов [Church Slavonic in Cyrillic transcription]"
+    },
+    "08": {
+     "name": "ⰹⱄⱂⱁⰾⱀⰵⱀⰹⰵ",
+     "office": "Законное удовлетворение обязательств [Church Slavonic in Cyrillic transcription]"
+    },
+    "09": {
+     "name": "ⱆⱃⰵⰳⱆⰾⰹⱃⱁⰲⰰⱀⰹⰵ",
+     "office": "Документально оформленное разрешение [Church Slavonic in Cyrillic transcription]"
+    }
+   },
+   "thesis": "Существенно различие есть: хранение не убо обязательно подаетъ собственность, и порученная власть не подаетъ неограниченнаго права пользования выгодами. [Church Slavonic in Cyrillic transcription]",
+   "bench_notes": [
+    "Per instruction: seat names, endowment, native_name, and covenant_word are given in Glagolitic script; all offices and the thesis are given in Church Slavonic in Cyrillic transcription and marked as such, to avoid glyph error in long Glagolitic renderings.",
+    "covenant_word ⰸⰰⰲⱑⱅⱏ = Завѣтъ. Seat 02 ⰽⱁⰲⱍⰵⰳⱏ = Ковчегъ. Seat 03 ⰸⱀⰰⰿⰵⱀⰹⰵ = Знамение.",
+    "FLAGGED AS UNCERTAIN — Glagolitic transliterations are letter-by-letter from the Cyrillic Church Slavonic forms and should be glyph-checked before engraving: native_name (Словѣньскъ ѩзыкъ — the yat, yus, and izhitsa-adjacent glyphs are the highest-risk characters), endowment ⰲⱏⰽⰾⰰⰴⱏ = Вкладъ (an approximation for ENDOWMENT; Church Slavonic has no exact endowment term), seat 01 ⱁⱄⰲⱔⱋⰵⱀⰹⰵ = Освящение, seat 06 ⱄⱐⱍⰵⱅⱏ = Сьчетъ (account/reckoning), seat 07 ⱂⱃⱁⰲⱑⱃⰽⰰ = Провѣрка (a later Slavonic form, used as the working VERIFICATION name), and seat 09 (Урегулирование — a modern formation with no attested Church Slavonic equivalent; the concept would classically be expressed periphrastically).",
+    "Offices and thesis in the Cyrillic transcription use Church Slavonic-leaning forms (ввереннаго, записаннаго, неограниченнаго, подаетъ) but are not a critical-edition OCS text — flagged as transcription-register, not attested OCS."
+   ],
+   "chain_gaps": [
+    {
+     "string": "native_name",
+     "familia_gaps": [
+      "⩩"
+     ],
+     "chain_gaps": [
+      "⩩"
+     ]
+    }
+   ]
+  },
+  "Korean": {
+   "label": "KOREAN",
+   "native_name": "한국어",
+   "script": "Korean (Hangul)",
+   "road": "Bench B — house bench rendering, coordinator-reconciled; no machine-translation service used; no native-speaker court sat",
+   "status": "RENDERED",
+   "covenant_word": "언약",
+   "seats": {
+    "01": {
+     "name": "출연재산",
+     "office": "전용 자원"
+    },
+    "02": {
+     "name": "봉안",
+     "office": "보호받는 원칙과 권리"
+    },
+    "03": {
+     "name": "방주",
+     "office": "위탁 재산의 보관"
+    },
+    "04": {
+     "name": "증표",
+     "office": "기록된 권리의 증거"
+    },
+    "05": {
+     "name": "언약",
+     "office": "구속력 있고 적법한 의무"
+    },
+    "06": {
+     "name": "서약",
+     "office": "직책의 충실한 수행"
+    },
+    "07": {
+     "name": "회계",
+     "office": "원금 및 수익의 검증"
+    },
+    "08": {
+     "name": "변제",
+     "office": "의무의 적법한 만족"
+    },
+    "09": {
+     "name": "정산",
+     "office": "문서화된 해결"
+    }
+   },
+   "thesis": "본질적인 구별은, 보관이 반드시 소유권을 부여하는 것은 아니며, 위임된 권한이 무제한의 수익적 권리를 부여하는 것도 아니라는 점에 있습니다.",
+   "bench_notes": [
+    "Formal written register (문어체) with 합쇼체-style formal declarative close (있습니다) on the thesis, per instruction; offices are in formal noun-phrase style.",
+    "Seat 01 봉안 (奉安, solemn enshrining/installation) — flagged as approximate; Korean has no exact legal term for ENSHRINEMENT in this abstract sense. 명문화 would stress codification instead.",
+    "Seat 04 언약 is the biblical/solemn covenant term; 계약 is the ordinary contract term.",
+    "Seat 09 정산 stresses settlement as final accounting/settling-up; 합의 would stress agreed resolution."
+   ],
+   "chain_gaps": []
+  }
+ },
+ "branches_seated": 66,
+ "counts": {
+  "tongues_rendered": 12,
+  "tongues_not_rendered": 0,
+  "branches": 66
+ }
+}
