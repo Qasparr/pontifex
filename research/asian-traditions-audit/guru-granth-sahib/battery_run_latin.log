@@ -1,0 +1,48 @@
+GURU GRANTH SAHIB — ABC BATTERY (three readings; ARM 2 RUNS on the DERIVED Painti bank)
+================================================================
+Units: 15 grouped ang-ranges. Corpus: the Granth entire, 1,430 angs, as seated in CORPUS-SEAT.md (BaniDB API, source G, Unicode Gurmukhi).
+Chi-square witness threshold p < 3.33e-03 (Bonferroni 0.05/15); TVD floor 0.1; controls seed 777.
+Frequency Court seat: the companion corpus of record (first-half units vs pooled second-half frequencies; second-half units vs pooled first-half), pushed through the same reading.
+
+#### LATIN-FILTER (form of record; desk-generated transliteration stream) ####
+Pooled first: 205596 notes · A 52.5% · B 10.5% · C 4.5% · D 11.2% · E 11.5% · F 0.0% · G 9.7%
+Pooled second: 210498 notes · A 51.0% · B 11.4% · C 4.6% · D 11.7% · E 11.3% · F 0.0% · G 10.1%
+- Angs 1-100: 29506 notes · TVD 0.0304 GURMUKHI FREQUENCY · NO KEY (conc 78.9%) · PROSE REPEATS ONLY (reps 5185, survivors 0)
+- Angs 101-200: 29684 notes · TVD 0.0296 GURMUKHI FREQUENCY · NO KEY (conc 98.7%) · PROSE REPEATS ONLY (reps 5315, survivors 0)
+- Angs 201-300: 28821 notes · TVD 0.0154 GURMUKHI FREQUENCY · NO KEY (conc 11.9%) · PROSE REPEATS ONLY (reps 4665, survivors 0)
+- Angs 301-400: 29148 notes · TVD 0.0113 GURMUKHI FREQUENCY · NO KEY (conc 96.6%) · MUSICAL PHRASE (reps 4735, survivors 1)
+- Angs 401-500: 29902 notes · TVD 0.0235 GURMUKHI FREQUENCY · NO KEY (conc 85.7%) · MUSICAL PHRASE (reps 5060, survivors 4)
+- Angs 501-600: 29348 notes · TVD 0.0225 GURMUKHI FREQUENCY · NO KEY (conc 99.2%) · MUSICAL PHRASE (reps 5086, survivors 5)
+- Angs 601-700: 29187 notes · TVD 0.0177 GURMUKHI FREQUENCY · NO KEY (conc 99.9%) · PROSE REPEATS ONLY (reps 5211, survivors 0)
+- Angs 701-800: 28455 notes · TVD 0.0056 GURMUKHI FREQUENCY · NO KEY (conc 53.1%) · PROSE REPEATS ONLY (reps 4709, survivors 0)
+- Angs 801-900: 28247 notes · TVD 0.0244 GURMUKHI FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 4481, survivors 0)
+- Angs 901-1000: 29038 notes · TVD 0.0088 GURMUKHI FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 4714, survivors 0)
+- Angs 1001-1100: 31947 notes · TVD 0.026 GURMUKHI FREQUENCY · NO KEY (conc 70.4%) · PROSE REPEATS ONLY (reps 5401, survivors 0)
+- Angs 1101-1200: 28499 notes · TVD 0.0282 GURMUKHI FREQUENCY · NO KEY (conc 3.9%) · PROSE REPEATS ONLY (reps 4196, survivors 0)
+- Angs 1201-1300: 28402 notes · TVD 0.0148 GURMUKHI FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 4687, survivors 0)
+- Angs 1301-1400: 27640 notes · TVD 0.057 GURMUKHI FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 3875, survivors 0)
+- Angs 1401-1430: 8270 notes · TVD 0.0531 GURMUKHI FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 661, survivors 0)
+READING VERDICT: UNBUILT as a hidden ABC tune (latin_filter)
+  key-holds: 0; not-frequency: 0; musical-phrase units: 3; survivors total: 10
+  SURVIVOR [Angs 301-400] AAAAAAAA len 8 x192 — ang-0302 — ਸਦਾ ਨਮਸਕਾਰੁ ਨਾਨਕ ਵਾਰਿਆ ਜਪਿਆ ਸਿਰਜਣਹਾਰੁ ਆਪੇ
+    HYBRID — verbatim share: 2/192 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 45803.61 (baseline: letter-shuffle max 191, word-shuffle max 108, controls seed 777, 10+10) · RESIDUE: 190 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Angs 401-500] AAAAAAAAAAA len 11 x40 — ang-0408 — ਗਾਇਆ ਮਾਨੁ ਤਾਨੁ ਸਿਆਨਪ ਨਾਨਕੁ ਆਇਆ ਆਸਾ ਮਹਲਾ
+    HYBRID — verbatim share: 1/40 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 1888.26 (baseline: letter-shuffle max 38, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 39 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Angs 401-500] AAAAAAAAAA len 10 x63 — ang-0402 — ਆਇਓ ਰਾਖੁ ਲਾਜ ਅਪਨਾਇਆ ਆਸਾ ਮਹਲਾ ਮਿਥਿਆ
+    HYBRID — verbatim share: 2/63 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 5816.17 (baseline: letter-shuffle max 61, word-shuffle max 40, controls seed 777, 10+10) · RESIDUE: 61 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Angs 401-500] AAAAAAAAA len 9 x115 — ang-0402 — ਆਇਓ ਰਾਖੁ ਲਾਜ ਅਪਨਾਇਆ ਆਸਾ ਮਹਲਾ
+    HYBRID — verbatim share: 2/115 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 17914.81 (baseline: letter-shuffle max 100, word-shuffle max 75, controls seed 777, 10+10) · RESIDUE: 113 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Angs 401-500] AAAAAAAA len 8 x207 — ang-0402 — ਆਇਓ ਰਾਖੁ ਲਾਜ ਅਪਨਾਇਆ ਆਸਾ
+    HYBRID — verbatim share: 2/207 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 55180.66 (baseline: letter-shuffle max 180, word-shuffle max 136, controls seed 777, 10+10) · RESIDUE: 205 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Angs 501-600] AAAAAAAAAAAAAAAA len 16 x4 — ang-0583 — ਆਪਿ ਉਪਾਇਓਨੁ ਆਵਣੁ ਜਾਣੁ ਸੰਸਾਰਾ ਮਾਇਆ ਖੁਆਇਅਨੁ ਜੰਮੈ ਵਾਰੋ ਵਾਰਾ ਜੰਮੈ ਵਾਰੋ
+    HYBRID — verbatim share: 1/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 6.4 (baseline: letter-shuffle max 3, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Angs 501-600] AAAAAAAAAAAAA len 13 x16 — ang-0513 — ਜਾਇ ਹੋਵੈ ਉਜਲਾ ਨਾਮੁ ਵਸੈ ਆਇ ਨਾਨਕ ਮਾਇਆ ਕਾ ਮਾਰਣੁ ਨਾਮੁ ਹੈ
+    HYBRID — verbatim share: 2/16 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 188.02 (baseline: letter-shuffle max 12, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 14 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Angs 501-600] AAAAAAAAAAAA len 12 x27 — ang-0511 — ਜਾਇ ਤਾ ਮਾਇਆ ਮੋਹਿਆ ਆਵਾ ਜਾਇ ਨਾਨਕ ਜਾਤੋ ਕਾ ਰਹਾ
+    HYBRID — verbatim share: 1/27 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 580.0 (baseline: letter-shuffle max 20, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 26 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Angs 501-600] AAAAAAAAAAA len 11 x43 — ang-0511 — ਜਾਇ ਤਾ ਮਾਇਆ ਮੋਹਿਆ ਆਵਾ ਜਾਇ ਨਾਨਕ ਜਾਤੋ ਕਾ
+    HYBRID — verbatim share: 2/43 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 1789.17 (baseline: letter-shuffle max 33, word-shuffle max 21, controls seed 777, 10+10) · RESIDUE: 41 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Angs 501-600] AAAAAAAAAA len 10 x66 — ang-0509 — ਸੇਵੀਐ ਜੰਮੈ ਤੈ ਜਾਇ ਕਾ ਜੀਵਿਆ ਜਾਣਹਿ ਆਪਣਾ ਅਵਰੀ
+    HYBRID — verbatim share: 2/66 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 5519.22 (baseline: letter-shuffle max 60, word-shuffle max 37, controls seed 777, 10+10) · RESIDUE: 64 occurrence(s) — the residue faces the composition test on its own.
+
+WROTE abc_battery_output_latin_filter.txt + per-reading JSON + data/streams/ (RAW == RECONSTRUCTED) + survivor_appendix.md

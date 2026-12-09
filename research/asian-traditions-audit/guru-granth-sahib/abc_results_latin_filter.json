@@ -1,0 +1,1189 @@
+{
+ "reading": "latin_filter",
+ "units": [
+  {
+   "unit": "Angs 1-100",
+   "notes": 29506,
+   "distribution": {
+    "notes": 29506,
+    "counts": {
+     "A": 15770,
+     "B": 2763,
+     "C": 1527,
+     "D": 3304,
+     "E": 3298,
+     "F": 0,
+     "G": 2844
+    },
+    "pct": {
+     "A": 53.4,
+     "B": 9.4,
+     "C": 5.2,
+     "D": 11.2,
+     "E": 11.2,
+     "F": 0.0,
+     "G": 9.6
+    },
+    "chi2": 176.7,
+    "chi2_p": 1.7000486092086212e-35,
+    "tvd": 0.0304,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 53.4,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 78.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0304
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5185,
+    "sieve_i_identical_core": 8,
+    "sieve_ii_formula_coverage": 27,
+    "testable_after_i_ii": 2357,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 63336.92,
+     "expected_pairs_L10": 6956.16,
+     "distinct_repeats_L8plus": 5185
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 101-200",
+   "notes": 29684,
+   "distribution": {
+    "notes": 29684,
+    "counts": {
+     "A": 15760,
+     "B": 2832,
+     "C": 1328,
+     "D": 3169,
+     "E": 3591,
+     "F": 0,
+     "G": 3004
+    },
+    "pct": {
+     "A": 53.1,
+     "B": 9.5,
+     "C": 4.5,
+     "D": 10.7,
+     "E": 12.1,
+     "F": 0.0,
+     "G": 10.1
+    },
+    "chi2": 159.17,
+    "chi2_p": 8.895397906882594e-32,
+    "tvd": 0.0296,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 53.1,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 98.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0296
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5315,
+    "sieve_i_identical_core": 8,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 2335,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 60827.09,
+     "expected_pairs_L10": 6593.47,
+     "distinct_repeats_L8plus": 5315
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 201-300",
+   "notes": 28821,
+   "distribution": {
+    "notes": 28821,
+    "counts": {
+     "A": 14766,
+     "B": 3605,
+     "C": 1108,
+     "D": 3264,
+     "E": 3115,
+     "F": 0,
+     "G": 2963
+    },
+    "pct": {
+     "A": 51.2,
+     "B": 12.5,
+     "C": 3.8,
+     "D": 11.3,
+     "E": 10.8,
+     "F": 0.0,
+     "G": 10.3
+    },
+    "chi2": 74.2,
+    "chi2_p": 5.59902638741913e-14,
+    "tvd": 0.0154,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 51.2,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 11.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0154
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4665,
+    "sieve_i_identical_core": 4,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 1720,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 39920.13,
+     "expected_pairs_L10": 3952.66,
+     "distinct_repeats_L8plus": 4665
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 301-400",
+   "notes": 29148,
+   "distribution": {
+    "notes": 29148,
+    "counts": {
+     "A": 15138,
+     "B": 3203,
+     "C": 1344,
+     "D": 3292,
+     "E": 3336,
+     "F": 0,
+     "G": 2835
+    },
+    "pct": {
+     "A": 51.9,
+     "B": 11.0,
+     "C": 4.6,
+     "D": 11.3,
+     "E": 11.4,
+     "F": 0.0,
+     "G": 9.7
+    },
+    "chi2": 17.0,
+    "chi2_p": 0.009290421082098151,
+    "tvd": 0.0113,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 51.9,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 96.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0113
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4735,
+    "sieve_i_identical_core": 8,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 2045,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 45803.61,
+     "expected_pairs_L10": 4667.39,
+     "distinct_repeats_L8plus": 4735
+    },
+    "survivors": [
+     {
+      "phrase": "AAAAAAAA",
+      "length": 8,
+      "occurrences": 192,
+      "first_source": "ang-0302 — ਸਦਾ ਨਮਸਕਾਰੁ ਨਾਨਕ ਵਾਰਿਆ ਜਪਿਆ ਸਿਰਜਣਹਾਰੁ ਆਪੇ",
+      "hybrid": {
+       "verbatim_share": "2/192 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 45803.61,
+        "letter_shuffle_max": 191,
+        "word_shuffle_max": 108
+       },
+       "residue_occurrences": 190,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 401-500",
+   "notes": 29902,
+   "distribution": {
+    "notes": 29902,
+    "counts": {
+     "A": 15733,
+     "B": 3100,
+     "C": 1456,
+     "D": 3289,
+     "E": 3504,
+     "F": 0,
+     "G": 2820
+    },
+    "pct": {
+     "A": 52.6,
+     "B": 10.4,
+     "C": 4.9,
+     "D": 11.0,
+     "E": 11.7,
+     "F": 0.0,
+     "G": 9.4
+    },
+    "chi2": 77.91,
+    "chi2_p": 9.627360928668604e-15,
+    "tvd": 0.0235,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 52.6,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 85.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0235
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 5060,
+    "sieve_i_identical_core": 12,
+    "sieve_ii_formula_coverage": 28,
+    "testable_after_i_ii": 2149,
+    "sieve_iii_control_survivors": 4,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 55180.66,
+     "expected_pairs_L10": 5816.17,
+     "distinct_repeats_L8plus": 5060
+    },
+    "survivors": [
+     {
+      "phrase": "AAAAAAAAAAA",
+      "length": 11,
+      "occurrences": 40,
+      "first_source": "ang-0408 — ਗਾਇਆ ਮਾਨੁ ਤਾਨੁ ਸਿਆਨਪ ਨਾਨਕੁ ਆਇਆ ਆਸਾ ਮਹਲਾ",
+      "hybrid": {
+       "verbatim_share": "1/40 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 1888.26,
+        "letter_shuffle_max": 38,
+        "word_shuffle_max": 20
+       },
+       "residue_occurrences": 39,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAA",
+      "length": 10,
+      "occurrences": 63,
+      "first_source": "ang-0402 — ਆਇਓ ਰਾਖੁ ਲਾਜ ਅਪਨਾਇਆ ਆਸਾ ਮਹਲਾ ਮਿਥਿਆ",
+      "hybrid": {
+       "verbatim_share": "2/63 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 5816.17,
+        "letter_shuffle_max": 61,
+        "word_shuffle_max": 40
+       },
+       "residue_occurrences": 61,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAA",
+      "length": 9,
+      "occurrences": 115,
+      "first_source": "ang-0402 — ਆਇਓ ਰਾਖੁ ਲਾਜ ਅਪਨਾਇਆ ਆਸਾ ਮਹਲਾ",
+      "hybrid": {
+       "verbatim_share": "2/115 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 17914.81,
+        "letter_shuffle_max": 100,
+        "word_shuffle_max": 75
+       },
+       "residue_occurrences": 113,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAA",
+      "length": 8,
+      "occurrences": 207,
+      "first_source": "ang-0402 — ਆਇਓ ਰਾਖੁ ਲਾਜ ਅਪਨਾਇਆ ਆਸਾ",
+      "hybrid": {
+       "verbatim_share": "2/207 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 55180.66,
+        "letter_shuffle_max": 180,
+        "word_shuffle_max": 136
+       },
+       "residue_occurrences": 205,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 501-600",
+   "notes": 29348,
+   "distribution": {
+    "notes": 29348,
+    "counts": {
+     "A": 15401,
+     "B": 2862,
+     "C": 1320,
+     "D": 3443,
+     "E": 3526,
+     "F": 0,
+     "G": 2796
+    },
+    "pct": {
+     "A": 52.5,
+     "B": 9.8,
+     "C": 4.5,
+     "D": 11.7,
+     "E": 12.0,
+     "F": 0.0,
+     "G": 9.5
+    },
+    "chi2": 105.04,
+    "chi2_p": 2.2259521861595547e-20,
+    "tvd": 0.0225,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 52.5,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 99.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0225
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 5086,
+    "sieve_i_identical_core": 15,
+    "sieve_ii_formula_coverage": 26,
+    "testable_after_i_ii": 2140,
+    "sieve_iii_control_survivors": 5,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 52520.68,
+     "expected_pairs_L10": 5519.22,
+     "distinct_repeats_L8plus": 5086
+    },
+    "survivors": [
+     {
+      "phrase": "AAAAAAAAAAAAAAAA",
+      "length": 16,
+      "occurrences": 4,
+      "first_source": "ang-0583 — ਆਪਿ ਉਪਾਇਓਨੁ ਆਵਣੁ ਜਾਣੁ ਸੰਸਾਰਾ ਮਾਇਆ ਖੁਆਇਅਨੁ ਜੰਮੈ ਵਾਰੋ ਵਾਰਾ ਜੰਮੈ ਵਾਰੋ",
+      "hybrid": {
+       "verbatim_share": "1/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 6.4,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAAA",
+      "length": 13,
+      "occurrences": 16,
+      "first_source": "ang-0513 — ਜਾਇ ਹੋਵੈ ਉਜਲਾ ਨਾਮੁ ਵਸੈ ਆਇ ਨਾਨਕ ਮਾਇਆ ਕਾ ਮਾਰਣੁ ਨਾਮੁ ਹੈ",
+      "hybrid": {
+       "verbatim_share": "2/16 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 188.02,
+        "letter_shuffle_max": 12,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 14,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAA",
+      "length": 12,
+      "occurrences": 27,
+      "first_source": "ang-0511 — ਜਾਇ ਤਾ ਮਾਇਆ ਮੋਹਿਆ ਆਵਾ ਜਾਇ ਨਾਨਕ ਜਾਤੋ ਕਾ ਰਹਾ",
+      "hybrid": {
+       "verbatim_share": "1/27 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 580.0,
+        "letter_shuffle_max": 20,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 26,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAA",
+      "length": 11,
+      "occurrences": 43,
+      "first_source": "ang-0511 — ਜਾਇ ਤਾ ਮਾਇਆ ਮੋਹਿਆ ਆਵਾ ਜਾਇ ਨਾਨਕ ਜਾਤੋ ਕਾ",
+      "hybrid": {
+       "verbatim_share": "2/43 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 1789.17,
+        "letter_shuffle_max": 33,
+        "word_shuffle_max": 21
+       },
+       "residue_occurrences": 41,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAA",
+      "length": 10,
+      "occurrences": 66,
+      "first_source": "ang-0509 — ਸੇਵੀਐ ਜੰਮੈ ਤੈ ਜਾਇ ਕਾ ਜੀਵਿਆ ਜਾਣਹਿ ਆਪਣਾ ਅਵਰੀ",
+      "hybrid": {
+       "verbatim_share": "2/66 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 5519.22,
+        "letter_shuffle_max": 60,
+        "word_shuffle_max": 37
+       },
+       "residue_occurrences": 64,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 601-700",
+   "notes": 29187,
+   "distribution": {
+    "notes": 29187,
+    "counts": {
+     "A": 15407,
+     "B": 3320,
+     "C": 1197,
+     "D": 3317,
+     "E": 3246,
+     "F": 0,
+     "G": 2700
+    },
+    "pct": {
+     "A": 52.8,
+     "B": 11.4,
+     "C": 4.1,
+     "D": 11.4,
+     "E": 11.1,
+     "F": 0.0,
+     "G": 9.3
+    },
+    "chi2": 53.84,
+    "chi2_p": 7.951857685938945e-10,
+    "tvd": 0.0177,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 52.8,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 99.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0177
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5211,
+    "sieve_i_identical_core": 7,
+    "sieve_ii_formula_coverage": 16,
+    "testable_after_i_ii": 2089,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 55807.13,
+     "expected_pairs_L10": 5970.64,
+     "distinct_repeats_L8plus": 5211
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 701-800",
+   "notes": 28455,
+   "distribution": {
+    "notes": 28455,
+    "counts": {
+     "A": 14839,
+     "B": 2986,
+     "C": 1323,
+     "D": 3156,
+     "E": 3344,
+     "F": 0,
+     "G": 2807
+    },
+    "pct": {
+     "A": 52.1,
+     "B": 10.5,
+     "C": 4.6,
+     "D": 11.1,
+     "E": 11.8,
+     "F": 0.0,
+     "G": 9.9
+    },
+    "chi2": 4.88,
+    "chi2_p": 0.5591429028131467,
+    "tvd": 0.0056,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 52.1,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 53.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0056
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4709,
+    "sieve_i_identical_core": 10,
+    "sieve_ii_formula_coverage": 20,
+    "testable_after_i_ii": 1845,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 45578.71,
+     "expected_pairs_L10": 4694.91,
+     "distinct_repeats_L8plus": 4709
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 801-900",
+   "notes": 28247,
+   "distribution": {
+    "notes": 28247,
+    "counts": {
+     "A": 14420,
+     "B": 3394,
+     "C": 1107,
+     "D": 3339,
+     "E": 3139,
+     "F": 0,
+     "G": 2848
+    },
+    "pct": {
+     "A": 51.0,
+     "B": 12.0,
+     "C": 3.9,
+     "D": 11.8,
+     "E": 11.1,
+     "F": 0.0,
+     "G": 10.1
+    },
+    "chi2": 107.87,
+    "chi2_p": 5.69085489528994e-21,
+    "tvd": 0.0244,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 51.0,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0244
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4481,
+    "sieve_i_identical_core": 5,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 1776,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 36794.99,
+     "expected_pairs_L10": 3605.81,
+     "distinct_repeats_L8plus": 4481
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 901-1000",
+   "notes": 29038,
+   "distribution": {
+    "notes": 29038,
+    "counts": {
+     "A": 15046,
+     "B": 3172,
+     "C": 1446,
+     "D": 3257,
+     "E": 3288,
+     "F": 0,
+     "G": 2829
+    },
+    "pct": {
+     "A": 51.8,
+     "B": 10.9,
+     "C": 5.0,
+     "D": 11.2,
+     "E": 11.3,
+     "F": 0.0,
+     "G": 9.7
+    },
+    "chi2": 21.31,
+    "chi2_p": 0.0016132963394074509,
+    "tvd": 0.0088,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 51.8,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0088
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4714,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 13,
+    "testable_after_i_ii": 1823,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 43825.89,
+     "expected_pairs_L10": 4425.21,
+     "distinct_repeats_L8plus": 4714
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "notes": 31947,
+   "distribution": {
+    "notes": 31947,
+    "counts": {
+     "A": 16471,
+     "B": 3124,
+     "C": 1638,
+     "D": 3644,
+     "E": 4247,
+     "F": 0,
+     "G": 2823
+    },
+    "pct": {
+     "A": 51.6,
+     "B": 9.8,
+     "C": 5.1,
+     "D": 11.4,
+     "E": 13.3,
+     "F": 0.0,
+     "G": 8.8
+    },
+    "chi2": 167.0,
+    "chi2_p": 1.9441201597676613e-33,
+    "tvd": 0.026,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 51.6,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 70.4,
+    "stability_criteria_met": true,
+    "tvd": 0.026
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5401,
+    "sieve_i_identical_core": 11,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 2004,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 51356.4,
+     "expected_pairs_L10": 5143.78,
+     "distinct_repeats_L8plus": 5401
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 1101-1200",
+   "notes": 28499,
+   "distribution": {
+    "notes": 28499,
+    "counts": {
+     "A": 14223,
+     "B": 3532,
+     "C": 1226,
+     "D": 3352,
+     "E": 3294,
+     "F": 0,
+     "G": 2872
+    },
+    "pct": {
+     "A": 49.9,
+     "B": 12.4,
+     "C": 4.3,
+     "D": 11.8,
+     "E": 11.6,
+     "F": 0.0,
+     "G": 10.1
+    },
+    "chi2": 143.33,
+    "chi2_p": 1.983351389130903e-28,
+    "tvd": 0.0282,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 49.9,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 3.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0282
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4196,
+    "sieve_i_identical_core": 9,
+    "sieve_ii_formula_coverage": 18,
+    "testable_after_i_ii": 1430,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 29319.97,
+     "expected_pairs_L10": 2702.67,
+     "distinct_repeats_L8plus": 4196
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 1201-1300",
+   "notes": 28402,
+   "distribution": {
+    "notes": 28402,
+    "counts": {
+     "A": 14778,
+     "B": 3223,
+     "C": 1236,
+     "D": 3292,
+     "E": 3026,
+     "F": 0,
+     "G": 2847
+    },
+    "pct": {
+     "A": 52.0,
+     "B": 11.3,
+     "C": 4.4,
+     "D": 11.6,
+     "E": 10.7,
+     "F": 0.0,
+     "G": 10.0
+    },
+    "chi2": 43.6,
+    "chi2_p": 8.89041504276083e-08,
+    "tvd": 0.0148,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 52.0,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0148
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4687,
+    "sieve_i_identical_core": 10,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 1795,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 44694.11,
+     "expected_pairs_L10": 4585.56,
+     "distinct_repeats_L8plus": 4687
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "notes": 27640,
+   "distribution": {
+    "notes": 27640,
+    "counts": {
+     "A": 13454,
+     "B": 3624,
+     "C": 1207,
+     "D": 3524,
+     "E": 2702,
+     "F": 0,
+     "G": 3129
+    },
+    "pct": {
+     "A": 48.7,
+     "B": 13.1,
+     "C": 4.4,
+     "D": 12.7,
+     "E": 9.8,
+     "F": 0.0,
+     "G": 11.3
+    },
+    "chi2": 452.88,
+    "chi2_p": 1.1758383348100718e-94,
+    "tvd": 0.057,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 48.7,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.057
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 3875,
+    "sieve_i_identical_core": 4,
+    "sieve_ii_formula_coverage": 16,
+    "testable_after_i_ii": 1222,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 21695.3,
+     "expected_pairs_L10": 1883.4,
+     "distinct_repeats_L8plus": 3875
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 1401-1430",
+   "notes": 8270,
+   "distribution": {
+    "notes": 8270,
+    "counts": {
+     "A": 4164,
+     "B": 939,
+     "C": 426,
+     "D": 1026,
+     "E": 690,
+     "F": 0,
+     "G": 1025
+    },
+    "pct": {
+     "A": 50.4,
+     "B": 11.4,
+     "C": 5.2,
+     "D": 12.4,
+     "E": 8.3,
+     "F": 0.0,
+     "G": 12.4
+    },
+    "chi2": 162.76,
+    "chi2_p": 1.5418153666233998e-32,
+    "tvd": 0.0531,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 50.4,
+    "segments": 30,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0531
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 661,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 14,
+    "testable_after_i_ii": 167,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2677.91,
+     "expected_pairs_L10": 251.9,
+     "distinct_repeats_L8plus": 661
+    },
+    "survivors": []
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [],
+ "notfreq_units": [],
+ "musical_units": [
+  "Angs 301-400",
+  "Angs 401-500",
+  "Angs 501-600"
+ ],
+ "survivors": [
+  {
+   "unit": "Angs 301-400",
+   "phrase": "AAAAAAAA",
+   "length": 8,
+   "occurrences": 192,
+   "first_source": "ang-0302 — ਸਦਾ ਨਮਸਕਾਰੁ ਨਾਨਕ ਵਾਰਿਆ ਜਪਿਆ ਸਿਰਜਣਹਾਰੁ ਆਪੇ",
+   "hybrid": {
+    "verbatim_share": "2/192 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 45803.61,
+     "letter_shuffle_max": 191,
+     "word_shuffle_max": 108
+    },
+    "residue_occurrences": 190,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "AAAAAAAAAAA",
+   "length": 11,
+   "occurrences": 40,
+   "first_source": "ang-0408 — ਗਾਇਆ ਮਾਨੁ ਤਾਨੁ ਸਿਆਨਪ ਨਾਨਕੁ ਆਇਆ ਆਸਾ ਮਹਲਾ",
+   "hybrid": {
+    "verbatim_share": "1/40 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 1888.26,
+     "letter_shuffle_max": 38,
+     "word_shuffle_max": 20
+    },
+    "residue_occurrences": 39,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "AAAAAAAAAA",
+   "length": 10,
+   "occurrences": 63,
+   "first_source": "ang-0402 — ਆਇਓ ਰਾਖੁ ਲਾਜ ਅਪਨਾਇਆ ਆਸਾ ਮਹਲਾ ਮਿਥਿਆ",
+   "hybrid": {
+    "verbatim_share": "2/63 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 5816.17,
+     "letter_shuffle_max": 61,
+     "word_shuffle_max": 40
+    },
+    "residue_occurrences": 61,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "AAAAAAAAA",
+   "length": 9,
+   "occurrences": 115,
+   "first_source": "ang-0402 — ਆਇਓ ਰਾਖੁ ਲਾਜ ਅਪਨਾਇਆ ਆਸਾ ਮਹਲਾ",
+   "hybrid": {
+    "verbatim_share": "2/115 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 17914.81,
+     "letter_shuffle_max": 100,
+     "word_shuffle_max": 75
+    },
+    "residue_occurrences": 113,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "AAAAAAAA",
+   "length": 8,
+   "occurrences": 207,
+   "first_source": "ang-0402 — ਆਇਓ ਰਾਖੁ ਲਾਜ ਅਪਨਾਇਆ ਆਸਾ",
+   "hybrid": {
+    "verbatim_share": "2/207 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 55180.66,
+     "letter_shuffle_max": 180,
+     "word_shuffle_max": 136
+    },
+    "residue_occurrences": 205,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 501-600",
+   "phrase": "AAAAAAAAAAAAAAAA",
+   "length": 16,
+   "occurrences": 4,
+   "first_source": "ang-0583 — ਆਪਿ ਉਪਾਇਓਨੁ ਆਵਣੁ ਜਾਣੁ ਸੰਸਾਰਾ ਮਾਇਆ ਖੁਆਇਅਨੁ ਜੰਮੈ ਵਾਰੋ ਵਾਰਾ ਜੰਮੈ ਵਾਰੋ",
+   "hybrid": {
+    "verbatim_share": "1/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 6.4,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 501-600",
+   "phrase": "AAAAAAAAAAAAA",
+   "length": 13,
+   "occurrences": 16,
+   "first_source": "ang-0513 — ਜਾਇ ਹੋਵੈ ਉਜਲਾ ਨਾਮੁ ਵਸੈ ਆਇ ਨਾਨਕ ਮਾਇਆ ਕਾ ਮਾਰਣੁ ਨਾਮੁ ਹੈ",
+   "hybrid": {
+    "verbatim_share": "2/16 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 188.02,
+     "letter_shuffle_max": 12,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 14,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 501-600",
+   "phrase": "AAAAAAAAAAAA",
+   "length": 12,
+   "occurrences": 27,
+   "first_source": "ang-0511 — ਜਾਇ ਤਾ ਮਾਇਆ ਮੋਹਿਆ ਆਵਾ ਜਾਇ ਨਾਨਕ ਜਾਤੋ ਕਾ ਰਹਾ",
+   "hybrid": {
+    "verbatim_share": "1/27 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 580.0,
+     "letter_shuffle_max": 20,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 26,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 501-600",
+   "phrase": "AAAAAAAAAAA",
+   "length": 11,
+   "occurrences": 43,
+   "first_source": "ang-0511 — ਜਾਇ ਤਾ ਮਾਇਆ ਮੋਹਿਆ ਆਵਾ ਜਾਇ ਨਾਨਕ ਜਾਤੋ ਕਾ",
+   "hybrid": {
+    "verbatim_share": "2/43 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 1789.17,
+     "letter_shuffle_max": 33,
+     "word_shuffle_max": 21
+    },
+    "residue_occurrences": 41,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 501-600",
+   "phrase": "AAAAAAAAAA",
+   "length": 10,
+   "occurrences": 66,
+   "first_source": "ang-0509 — ਸੇਵੀਐ ਜੰਮੈ ਤੈ ਜਾਇ ਕਾ ਜੀਵਿਆ ਜਾਣਹਿ ਆਪਣਾ ਅਵਰੀ",
+   "hybrid": {
+    "verbatim_share": "2/66 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 5519.22,
+     "letter_shuffle_max": 60,
+     "word_shuffle_max": 37
+    },
+    "residue_occurrences": 64,
+    "residue_faces": true
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (latin_filter)"
+}

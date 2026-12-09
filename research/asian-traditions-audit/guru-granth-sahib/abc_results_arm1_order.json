@@ -1,0 +1,6656 @@
+{
+ "reading": "arm1_order",
+ "units": [
+  {
+   "unit": "Angs 1-100",
+   "notes": 68452,
+   "distribution": {
+    "notes": 68452,
+    "counts": {
+     "A": 5783,
+     "B": 11321,
+     "C": 3650,
+     "D": 19978,
+     "E": 10114,
+     "F": 10257,
+     "G": 7349
+    },
+    "pct": {
+     "A": 8.4,
+     "B": 16.5,
+     "C": 5.3,
+     "D": 29.2,
+     "E": 14.8,
+     "F": 15.0,
+     "G": 10.7
+    },
+    "chi2": 147.04,
+    "chi2_p": 3.2633623573089223e-29,
+    "tvd": 0.0169,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 29.2,
+    "segments": 100,
+    "segment_agreement_pct": 99.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0169
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3660,
+    "sieve_i_identical_core": 601,
+    "sieve_ii_formula_coverage": 127,
+    "testable_after_i_ii": 498,
+    "sieve_iii_control_survivors": 111,
+    "sieve_iv_word_carried": 87,
+    "collision_census": {
+     "expected_pairs_L8": 2394.87,
+     "expected_pairs_L10": 76.15,
+     "distinct_repeats_L8plus": 3660
+    },
+    "survivors": [
+     {
+      "phrase": "BEDDDABEE",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-0006 — ਮੋਹਨਿ ਸੁਰਗਾ ਮਛ ਪਇਆਲੇ",
+      "hybrid": {
+       "verbatim_share": "2/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 427.04,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EDDDABEE",
+      "length": 8,
+      "occurrences": 11,
+      "first_source": "ang-0006 — ਮੋਹਨਿ ਸੁਰਗਾ ਮਛ ਪਇਆਲੇ",
+      "hybrid": {
+       "verbatim_share": "9/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2394.87,
+        "letter_shuffle_max": 7,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DDDABEEC",
+      "length": 8,
+      "occurrences": 8,
+      "first_source": "ang-0006 — ਮੋਹਨਿ ਸੁਰਗਾ ਮਛ ਪਇਆਲੇ",
+      "hybrid": {
+       "verbatim_share": "5/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2394.87,
+        "letter_shuffle_max": 7,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DGADEDDBD",
+      "length": 9,
+      "occurrences": 11,
+      "first_source": "ang-0008 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਸੋ",
+      "hybrid": {
+       "verbatim_share": "7/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 427.04,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEDEDDBDB",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-0013 — ਜਨ ਹਰਿ ਹਰਿ ਨਾਮਿ ਸਮਾਣੇ",
+      "hybrid": {
+       "verbatim_share": "2/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 427.04,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEDEDDBD",
+      "length": 8,
+      "occurrences": 8,
+      "first_source": "ang-0013 — ਜਨ ਹਰਿ ਹਰਿ ਨਾਮਿ ਸਮਾਣੇ",
+      "hybrid": {
+       "verbatim_share": "2/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2394.87,
+        "letter_shuffle_max": 7,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DDDDABEEBDB",
+      "length": 11,
+      "occurrences": 5,
+      "first_source": "ang-0023 — ਬੰਨਿ ਸਿਰੀਰਾਗੁ ਮਹਲਾ ਘਰੁ ਦੂਜਾ",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 13.58,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DDDDABEED",
+      "length": 9,
+      "occurrences": 9,
+      "first_source": "ang-0019 — ਪਿਆਰੁ ਸਿਰੀਰਾਗੁ ਮਹਲਾ ਸੁੰਞੀ",
+      "hybrid": {
+       "verbatim_share": "7/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 427.04,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "CDDDABEEGD",
+      "length": 10,
+      "occurrences": 4,
+      "first_source": "ang-0019 — ਜਾਇ ਸਿਰੀਰਾਗੁ ਮਹਲ ਤਨੁ",
+      "hybrid": {
+       "verbatim_share": "1/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 76.15,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DDDABEEBDB",
+      "length": 10,
+      "occurrences": 12,
+      "first_source": "ang-0023 — ਸਿਰੀਰਾਗੁ ਮਹਲਾ ਘਰੁ ਦੂਜਾ",
+      "hybrid": {
+       "verbatim_share": "8/12 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 76.15,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DFDGECBDDDBAFGDAD",
+      "length": 17,
+      "occurrences": 2,
+      "first_source": "ang-0053 — ਨਦਰਿ ਕਰੇ ਤਾ ਪਾਈਐ ਸਚੁ ਨਾਮੁ ਗੁਣਤਾਸਿ ਗੁਰੁ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DDDABEEGD",
+      "length": 9,
+      "occurrences": 7,
+      "first_source": "ang-0019 — ਸਿਰੀਰਾਗੁ ਮਹਲ ਤਨੁ",
+      "hybrid": {
+       "verbatim_share": "2/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 427.04,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DDDABEEG",
+      "length": 8,
+      "occurrences": 8,
+      "first_source": "ang-0019 — ਸਿਰੀਰਾਗੁ ਮਹਲ ਤਨੁ",
+      "hybrid": {
+       "verbatim_share": "6/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2394.87,
+        "letter_shuffle_max": 7,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DDGADDFBGD",
+      "length": 10,
+      "occurrences": 4,
+      "first_source": "ang-0026 — ਜਿਨੀ ਸਤਿਗੁਰੁ ਸੇਵਿਆ ਤਿਨੀ",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 76.15,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DFDBDFDD",
+      "length": 8,
+      "occurrences": 8,
+      "first_source": "ang-0021 — ਨਾਨਕ ਨਾਮੁ ਨ ਵੀਸਰੈ",
+      "hybrid": {
+       "verbatim_share": "5/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2394.87,
+        "letter_shuffle_max": 7,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DBFDBDBCD",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-0024 — ਘਰੁ ਏਕੁ ਸੁਆਨੁ ਦੁਇ ਸੁਆਨੀ",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 427.04,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CFDFAEDGEGBGDDGAD",
+      "length": 17,
+      "occurrences": 2,
+      "first_source": "ang-0027 — ਸਮਾਇ ਜਿਨ ਕਉ ਪੂਰਬਿ ਲਿਖਿਆ ਤਿਨ ਸਤਗੁਰੁ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BDGDDDBEE",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-0027 — ਸਬਦਿ ਰਤੇ ਸੇ ਨਿਰਮਲੇ ਹਉ",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 427.04,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BDGDDDBE",
+      "length": 8,
+      "occurrences": 8,
+      "first_source": "ang-0027 — ਸਬਦਿ ਰਤੇ ਸੇ ਨਿਰਮਲੇ",
+      "hybrid": {
+       "verbatim_share": "4/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2394.87,
+        "letter_shuffle_max": 7,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DADBGDBCBC",
+      "length": 10,
+      "occurrences": 4,
+      "first_source": "ang-0028 — ਜਿਨੀ ਗੁਰਮੁਖਿ ਨਾਮੁ ਧਿਆਇਆ",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 76.15,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GECDDDABEE",
+      "length": 10,
+      "occurrences": 7,
+      "first_source": "ang-0036 — ਗੁਰਮੁਖਿ ਪਾਇ ਸ੍ਰੀਰਾਗੁ ਮਹਲਾ",
+      "hybrid": {
+       "verbatim_share": "6/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 76.15,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FFDBBGDED",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-0037 — ਸਲਾਹਣਾ ਜਿਸ ਦਾ ਅੰਤੁ ਨ ਪਾਰਾਵਾਰੁ",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 427.04,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FFDBBGDE",
+      "length": 8,
+      "occurrences": 8,
+      "first_source": "ang-0037 — ਸਲਾਹਣਾ ਜਿਸ ਦਾ ਅੰਤੁ ਨ ਪਾਰਾਵਾਰੁ",
+      "hybrid": {
+       "verbatim_share": "6/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2394.87,
+        "letter_shuffle_max": 7,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ADEDDBDDD",
+      "length": 9,
+      "occurrences": 7,
+      "first_source": "ang-0053 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਸਿਰੀਰਾਗੁ",
+      "hybrid": {
+       "verbatim_share": "5/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 427.04,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 101-200",
+   "notes": 67861,
+   "distribution": {
+    "notes": 67861,
+    "counts": {
+     "A": 6087,
+     "B": 11591,
+     "C": 3040,
+     "D": 19369,
+     "E": 10094,
+     "F": 10287,
+     "G": 7393
+    },
+    "pct": {
+     "A": 9.0,
+     "B": 17.1,
+     "C": 4.5,
+     "D": 28.5,
+     "E": 14.9,
+     "F": 15.2,
+     "G": 10.9
+    },
+    "chi2": 133.99,
+    "chi2_p": 1.8558947459401565e-26,
+    "tvd": 0.0202,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 28.5,
+    "segments": 100,
+    "segment_agreement_pct": 99.0,
+    "tonal_concentration_pct": 15.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0202
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3730,
+    "sieve_i_identical_core": 577,
+    "sieve_ii_formula_coverage": 105,
+    "testable_after_i_ii": 481,
+    "sieve_iii_control_survivors": 108,
+    "sieve_iv_word_carried": 89,
+    "collision_census": {
+     "expected_pairs_L8": 2285.28,
+     "expected_pairs_L10": 72.13,
+     "distinct_repeats_L8plus": 3730
+    },
+    "survivors": [
+     {
+      "phrase": "ADEDDBFD",
+      "length": 8,
+      "occurrences": 9,
+      "first_source": "ang-0102 — ਗੁਰ ਪਰਸਾਦੀ ਜਿਨੀ",
+      "hybrid": {
+       "verbatim_share": "2/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2285.28,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ECBFDFDEEDA",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "ang-0104 — ਉਪਾਇਆ ਕਰਿ ਕਿਰਪਾ ਪ੍ਰਭਿ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 12.81,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EDGDEBEDA",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-0105 — ਪਾਰਬ੍ਰਹਮ ਪ੍ਰਭ",
+      "hybrid": {
+       "verbatim_share": "3/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 406.0,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EDGDEBED",
+      "length": 8,
+      "occurrences": 9,
+      "first_source": "ang-0105 — ਪਾਰਬ੍ਰਹਮ ਪ੍ਰਭ",
+      "hybrid": {
+       "verbatim_share": "6/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2285.28,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DGADEDDB",
+      "length": 8,
+      "occurrences": 11,
+      "first_source": "ang-0109 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+      "hybrid": {
+       "verbatim_share": "9/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2285.28,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FFBBGBEEBBDG",
+      "length": 12,
+      "occurrences": 3,
+      "first_source": "ang-0113 — ਪਾਵਣਿਆ ਮਾਝ ਮਹਲਾ ਅੰਮ੍ਰਿਤ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2.28,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FFBBGBEEBBD",
+      "length": 11,
+      "occurrences": 4,
+      "first_source": "ang-0112 — ਕਰਾਵਣਿਆ ਮਾਝ ਮਹਲਾ ਅੰਦਰਿ",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 12.81,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GEFFBBGBEED",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "ang-0111 — ਤਾੜੀ ਲਾਵਣਿਆ ਮਾਝ ਮਹਲਾ ਸਬਦਿ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 12.81,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DGECBADBGDEFDBFFB",
+      "length": 17,
+      "occurrences": 2,
+      "first_source": "ang-0111 — ਚਿਤੁ ਲਾਇਆ ਗੁਰਮਤੀ ਸਹਜਿ ਸਮਾਵਣਿਆ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ECBADBGDEFDBF",
+      "length": 13,
+      "occurrences": 3,
+      "first_source": "ang-0111 — ਲਾਇਆ ਗੁਰਮਤੀ ਸਹਜਿ ਸਮਾਵਣਿਆ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.4,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BADBGDEFDB",
+      "length": 10,
+      "occurrences": 5,
+      "first_source": "ang-0111 — ਲਾਇਆ ਗੁਰਮਤੀ ਸਹਜਿ ਸਮਾਵਣਿਆ",
+      "hybrid": {
+       "verbatim_share": "3/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 72.13,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EFDBFFBDE",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-0111 — ਸਹਜਿ ਸਮਾਵਣਿਆ ਰਹਾਉ",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 406.0,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DFDFFBBGBEE",
+      "length": 11,
+      "occurrences": 4,
+      "first_source": "ang-0112 — ਕਾਰ ਕਰਾਵਣਿਆ ਮਾਝ ਮਹਲਾ",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 12.81,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DGEFFBBGBEE",
+      "length": 11,
+      "occurrences": 7,
+      "first_source": "ang-0113 — ਸੋਝੀ ਪਾਵਣਿਆ ਮਾਝ ਮਹਲਾ",
+      "hybrid": {
+       "verbatim_share": "3/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 12.81,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DGEFFBBG",
+      "length": 8,
+      "occurrences": 8,
+      "first_source": "ang-0113 — ਸੋਝੀ ਪਾਵਣਿਆ ਮਾਝ",
+      "hybrid": {
+       "verbatim_share": "3/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2285.28,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DDFADBGDB",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-0117 — ਨਾਨਕ ਗੁਰਮੁਖਿ ਨਾਮੁ",
+      "hybrid": {
+       "verbatim_share": "2/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 406.0,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BDGADEDDB",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-0118 — ਅੰਮ੍ਰਿਤੁ ਗੁਰ ਪਰਸਾਦੀ",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 406.0,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ECBBDAFB",
+      "length": 8,
+      "occurrences": 8,
+      "first_source": "ang-0132 — ਪਾਇਆ ਮਨਿ ਭਾਵੰਦਾ",
+      "hybrid": {
+       "verbatim_share": "3/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2285.28,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FABDBDGDED",
+      "length": 10,
+      "occurrences": 4,
+      "first_source": "ang-0173 — ਜੀਉ ਮੇਰਾ ਮਨੁ ਤਨੁ ਹਰਿ",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 72.13,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 201-300",
+   "notes": 70328,
+   "distribution": {
+    "notes": 70328,
+    "counts": {
+     "A": 6367,
+     "B": 11062,
+     "C": 3154,
+     "D": 21672,
+     "E": 10399,
+     "F": 9565,
+     "G": 8109
+    },
+    "pct": {
+     "A": 9.1,
+     "B": 15.7,
+     "C": 4.5,
+     "D": 30.8,
+     "E": 14.8,
+     "F": 13.6,
+     "G": 11.5
+    },
+    "chi2": 86.64,
+    "chi2_p": 1.5079793774325725e-16,
+    "tvd": 0.0172,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 30.8,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 83.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0172
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3735,
+    "sieve_i_identical_core": 410,
+    "sieve_ii_formula_coverage": 59,
+    "testable_after_i_ii": 439,
+    "sieve_iii_control_survivors": 46,
+    "sieve_iv_word_carried": 40,
+    "collision_census": {
+     "expected_pairs_L8": 3187.42,
+     "expected_pairs_L10": 107.4,
+     "distinct_repeats_L8plus": 3735
+    },
+    "survivors": [
+     {
+      "phrase": "DEDGDEBEDBDDADB",
+      "length": 15,
+      "occurrences": 3,
+      "first_source": "ang-0210 — ਪੂਰਨ ਪਾਰਬ੍ਰਹਮ ਪਰਮੇਸੁਰ ਊਚਾ ਅਗਮ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DGADEDDBDAAAG",
+      "length": 13,
+      "occurrences": 3,
+      "first_source": "ang-0219 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਰਾਗੁ ਗਉੜੀ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.66,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DGADEDDBD",
+      "length": 9,
+      "occurrences": 10,
+      "first_source": "ang-0202 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਰਾਮ",
+      "hybrid": {
+       "verbatim_share": "6/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 585.08,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DGDEBEDBDD",
+      "length": 10,
+      "occurrences": 7,
+      "first_source": "ang-0210 — ਪਾਰਬ੍ਰਹਮ ਪਰਮੇਸੁਰ",
+      "hybrid": {
+       "verbatim_share": "3/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 107.4,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DAFADBDED",
+      "length": 9,
+      "occurrences": 11,
+      "first_source": "ang-0230 — ਤ੍ਰੈ ਗੁਣ ਭਰਮੇ ਨਾਹੀ ਨਿਜ",
+      "hybrid": {
+       "verbatim_share": "7/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 585.08,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DAFADBDE",
+      "length": 8,
+      "occurrences": 17,
+      "first_source": "ang-0230 — ਤ੍ਰੈ ਗੁਣ ਭਰਮੇ ਨਾਹੀ",
+      "hybrid": {
+       "verbatim_share": "16/17 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3187.42,
+        "letter_shuffle_max": 13,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 301-400",
+   "notes": 67466,
+   "distribution": {
+    "notes": 67466,
+    "counts": {
+     "A": 5952,
+     "B": 10922,
+     "C": 3291,
+     "D": 19858,
+     "E": 10041,
+     "F": 9668,
+     "G": 7734
+    },
+    "pct": {
+     "A": 8.8,
+     "B": 16.2,
+     "C": 4.9,
+     "D": 29.4,
+     "E": 14.9,
+     "F": 14.3,
+     "G": 11.5
+    },
+    "chi2": 27.27,
+    "chi2_p": 0.0001289531608609299,
+    "tvd": 0.0093,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 29.4,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 12.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0093
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2890,
+    "sieve_i_identical_core": 254,
+    "sieve_ii_formula_coverage": 63,
+    "testable_after_i_ii": 262,
+    "sieve_iii_control_survivors": 14,
+    "sieve_iv_word_carried": 11,
+    "collision_census": {
+     "expected_pairs_L8": 2380.42,
+     "expected_pairs_L10": 76.13,
+     "distinct_repeats_L8plus": 2890
+    },
+    "survivors": [
+     {
+      "phrase": "EDGADEDDBB",
+      "length": 10,
+      "occurrences": 4,
+      "first_source": "ang-0345 — ਪੁਰਖੁ ਗੁਰਪ੍ਰਸਾਦਿ ਮੇਰੀ",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 76.13,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FEFGDAFDDAED",
+      "length": 12,
+      "occurrences": 3,
+      "first_source": "ang-0323 — ਕਹਿ ਕਬੀਰ ਭਜੁ ਸਾਰਿੰਗਪਾਨੀ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2.43,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DDDDFDDAFDFDBAGD",
+      "length": 16,
+      "occurrences": 2,
+      "first_source": "ang-0385 — ਵੀਚਾਰ ਨਰਕਿ ਸੁਰਗਿ ਫਿਰਿ ਫਿਰਿ ਅਉਤਾਰ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 401-500",
+   "notes": 68310,
+   "distribution": {
+    "notes": 68310,
+    "counts": {
+     "A": 5666,
+     "B": 11716,
+     "C": 3422,
+     "D": 19992,
+     "E": 10217,
+     "F": 9826,
+     "G": 7471
+    },
+    "pct": {
+     "A": 8.3,
+     "B": 17.2,
+     "C": 5.0,
+     "D": 29.3,
+     "E": 15.0,
+     "F": 14.4,
+     "G": 10.9
+    },
+    "chi2": 67.57,
+    "chi2_p": 1.28751284249693e-12,
+    "tvd": 0.0138,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 29.3,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0138
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3050,
+    "sieve_i_identical_core": 357,
+    "sieve_ii_formula_coverage": 66,
+    "testable_after_i_ii": 304,
+    "sieve_iii_control_survivors": 53,
+    "sieve_iv_word_carried": 30,
+    "collision_census": {
+     "expected_pairs_L8": 2512.01,
+     "expected_pairs_L10": 80.92,
+     "distinct_repeats_L8plus": 3050
+    },
+    "survivors": [
+     {
+      "phrase": "DDGADEDDBD",
+      "length": 10,
+      "occurrences": 7,
+      "first_source": "ang-0406 — ਘਰੁ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਸਤਿਗੁਰ",
+      "hybrid": {
+       "verbatim_share": "5/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 80.92,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ADEDDBBDBD",
+      "length": 10,
+      "occurrences": 5,
+      "first_source": "ang-0401 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਆਸਾ ਘਰੁ",
+      "hybrid": {
+       "verbatim_share": "2/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 80.92,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ADEDDBBDB",
+      "length": 9,
+      "occurrences": 10,
+      "first_source": "ang-0401 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਆਸਾ ਘਰੁ",
+      "hybrid": {
+       "verbatim_share": "5/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 450.85,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ADEDDBBD",
+      "length": 8,
+      "occurrences": 16,
+      "first_source": "ang-0401 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਆਸਾ",
+      "hybrid": {
+       "verbatim_share": "9/16 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2512.01,
+        "letter_shuffle_max": 11,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DBEEBDDGA",
+      "length": 9,
+      "occurrences": 6,
+      "first_source": "ang-0405 — ਆਸਾ ਮਹਲਾ ਘਰੁ ਸਤਿਗੁਰ",
+      "hybrid": {
+       "verbatim_share": "5/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 450.85,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BEFDEEFDEEDACD",
+      "length": 14,
+      "occurrences": 2,
+      "first_source": "ang-0406 — ਆਪਿ ਕ੍ਰਿਪਾਲਿ ਕ੍ਰਿਪਾ ਪ੍ਰਭਿ ਧਾਰੀ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.08,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ADEDDBDABD",
+      "length": 10,
+      "occurrences": 4,
+      "first_source": "ang-0411 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਰਾਗੁ ਆਸਾ",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 80.92,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EDBDBEEEGBD",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "ang-0412 — ਸਵਾਰਣਹਾਰਾ ਆਸਾ ਮਹਲਾ ਲੇਖ ਅਸੰਖ",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 14.52,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BDBDBDBDBDBD",
+      "length": 12,
+      "occurrences": 3,
+      "first_source": "ang-0437 — ਮੇਰਾ ਮਨੋ ਮੇਰਾ ਮਨੁ ਮਾਨਿਆ ਨਾਮੁ",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2.61,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BDBDBDBDBDB",
+      "length": 11,
+      "occurrences": 4,
+      "first_source": "ang-0437 — ਮੇਰਾ ਮਨੋ ਮੇਰਾ ਮਨੁ ਮਾਨਿਆ",
+      "hybrid": {
+       "verbatim_share": "1/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 14.52,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BDBDBDBDBD",
+      "length": 10,
+      "occurrences": 6,
+      "first_source": "ang-0437 — ਮੇਰਾ ਮਨੋ ਮੇਰਾ ਮਨੁ ਮਾਨਿਆ",
+      "hybrid": {
+       "verbatim_share": "1/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 80.92,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BDBDBDBDB",
+      "length": 9,
+      "occurrences": 8,
+      "first_source": "ang-0437 — ਮੇਰਾ ਮਨੋ ਮੇਰਾ ਮਨੁ ਮਾਨਿਆ",
+      "hybrid": {
+       "verbatim_share": "1/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 450.85,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BDBDBDBD",
+      "length": 8,
+      "occurrences": 15,
+      "first_source": "ang-0412 — ਮਾਨੁ ਮਨਿ ਮਾਨਿਐ ਸਚੁ",
+      "hybrid": {
+       "verbatim_share": "4/15 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2512.01,
+        "letter_shuffle_max": 11,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 11,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEDEDEDED",
+      "length": 9,
+      "occurrences": 6,
+      "first_source": "ang-0417 — ਸੋਹਨਿ ਪਾਸਿ ਹੀਡੋਲੀ ਚੜਿ",
+      "hybrid": {
+       "verbatim_share": "3/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 450.85,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DDFDBDFDD",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-0419 — ਨਾਨਕ ਨਾਮੁ ਨ ਵੀਸਰੈ",
+      "hybrid": {
+       "verbatim_share": "3/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 450.85,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DBDBDBDBDB",
+      "length": 10,
+      "occurrences": 5,
+      "first_source": "ang-0437 — ਮੇਰਾ ਮਨੋ ਮੇਰਾ ਮਨੁ ਮਾਨਿਆ",
+      "hybrid": {
+       "verbatim_share": "1/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 80.92,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DBDBDBDBD",
+      "length": 9,
+      "occurrences": 8,
+      "first_source": "ang-0437 — ਮੇਰਾ ਮਨੋ ਮੇਰਾ ਮਨੁ ਮਾਨਿਆ",
+      "hybrid": {
+       "verbatim_share": "1/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 450.85,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DFEEDBEFDDD",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "ang-0426 — ਰਾਵਹਿ ਪਿਰੁ ਆਪਣਾ ਸਚੀ ਸੇਜ",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 14.52,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GBBEDGBEDED",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "ang-0437 — ਸਾਹਿਬੋ ਆਦਿ ਪੁਰਖੁ ਅਪਰੰਪਰੋ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 14.52,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BDGADBEBD",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-0441 — ਮੈ ਸਤਿਗੁਰੁ ਮਿਲਿਆ ਸੋ",
+      "hybrid": {
+       "verbatim_share": "2/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 450.85,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DDGDDEAADBG",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "ang-0447 — ਬਿਨਸਿ ਬਿਨਾਸੈ ਲਗਿ ਗੁਰਮੁਖਿ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 14.52,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FEGFGDDDED",
+      "length": 10,
+      "occurrences": 5,
+      "first_source": "ang-0477 — ਕਹਤ ਕਬੀਰ ਸੁਨਹੁ ਰੇ",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 80.92,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CFEGFGDDDED",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "ang-0478 — ਜਾਈ ਕਹਤ ਕਬੀਰ ਸੁਨਹੁ ਰੇ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 14.52,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 501-600",
+   "notes": 68139,
+   "distribution": {
+    "notes": 68139,
+    "counts": {
+     "A": 5441,
+     "B": 12008,
+     "C": 3311,
+     "D": 20278,
+     "E": 10142,
+     "F": 9814,
+     "G": 7145
+    },
+    "pct": {
+     "A": 8.0,
+     "B": 17.6,
+     "C": 4.9,
+     "D": 29.8,
+     "E": 14.9,
+     "F": 14.4,
+     "G": 10.5
+    },
+    "chi2": 139.97,
+    "chi2_p": 1.0174288451453066e-27,
+    "tvd": 0.0172,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 29.8,
+    "segments": 100,
+    "segment_agreement_pct": 99.0,
+    "tonal_concentration_pct": 0.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0172
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3764,
+    "sieve_i_identical_core": 546,
+    "sieve_ii_formula_coverage": 104,
+    "testable_after_i_ii": 499,
+    "sieve_iii_control_survivors": 68,
+    "sieve_iv_word_carried": 57,
+    "collision_census": {
+     "expected_pairs_L8": 2825.18,
+     "expected_pairs_L10": 93.83,
+     "distinct_repeats_L8plus": 3764
+    },
+    "survivors": [
+     {
+      "phrase": "DGADEDDBE",
+      "length": 9,
+      "occurrences": 7,
+      "first_source": "ang-0501 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਛਾਡਿ",
+      "hybrid": {
+       "verbatim_share": "6/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 514.88,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EDGDEBEDBDD",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "ang-0501 — ਪਾਰਬ੍ਰਹਮ ਪਰਮੇਸਰੋ",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 17.1,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EDGDEBEDBD",
+      "length": 10,
+      "occurrences": 4,
+      "first_source": "ang-0501 — ਪਾਰਬ੍ਰਹਮ ਪਰਮੇਸਰੋ",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 93.83,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FDFDEEDGDEBDBB",
+      "length": 14,
+      "occurrences": 2,
+      "first_source": "ang-0502 — ਕਰਿ ਕਿਰਪਾ ਪਾਰਬ੍ਰਹਮ ਸੁਆਮੀ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.1,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BDDGADEDDBE",
+      "length": 11,
+      "occurrences": 5,
+      "first_source": "ang-0506 — ਘਰੁ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਹਰਿ",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 17.1,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DDEEBFDGADB",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "ang-0515 — ਕਰਿ ਸਾਲਾਹੀਐ ਜਿ ਸਤਿਗੁਰ ਦੀਆ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 17.1,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DEDGDEBEDBD",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "ang-0522 — ਗੁਰ ਪਾਰਬ੍ਰਹਮ ਪਰਮੇਸੁਰ",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 17.1,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DDFEDBECBBDFBGB",
+      "length": 15,
+      "occurrences": 2,
+      "first_source": "ang-0538 — ਮਨੁ ਸੁਕਾ ਹਰਿਆ ਹੋਇਆ ਮੇਰੀ ਜਿੰਦੁੜੀਏ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BEDGDFGDDFD",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "ang-0544 — ਅਪਾਰੀ ਬਿਨਵੰਤਿ ਨਾਨਕੁ ਸਿਮਰਿ",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 17.1,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BEDGDFGDDF",
+      "length": 10,
+      "occurrences": 4,
+      "first_source": "ang-0544 — ਅਪਾਰੀ ਬਿਨਵੰਤਿ ਨਾਨਕੁ",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 93.83,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FDEGDBEEDEGDBE",
+      "length": 14,
+      "occurrences": 2,
+      "first_source": "ang-0554 — ਕੈ ਸਾਹਿਬੁ ਸੰਮਾਲੇਹੁ ਸਾਹਿਬੁ ਸਦਾ ਹਜੂਰਿ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.1,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 601-700",
+   "notes": 67122,
+   "distribution": {
+    "notes": 67122,
+    "counts": {
+     "A": 5921,
+     "B": 10976,
+     "C": 3684,
+     "D": 20223,
+     "E": 10445,
+     "F": 8858,
+     "G": 7015
+    },
+    "pct": {
+     "A": 8.8,
+     "B": 16.4,
+     "C": 5.5,
+     "D": 30.1,
+     "E": 15.6,
+     "F": 13.2,
+     "G": 10.5
+    },
+    "chi2": 179.14,
+    "chi2_p": 5.177683318660368e-36,
+    "tvd": 0.0172,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 30.1,
+    "segments": 100,
+    "segment_agreement_pct": 98.0,
+    "tonal_concentration_pct": 25.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0172
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3549,
+    "sieve_i_identical_core": 438,
+    "sieve_ii_formula_coverage": 61,
+    "testable_after_i_ii": 502,
+    "sieve_iii_control_survivors": 88,
+    "sieve_iv_word_carried": 74,
+    "collision_census": {
+     "expected_pairs_L8": 2578.48,
+     "expected_pairs_L10": 84.34,
+     "distinct_repeats_L8plus": 3549
+    },
+    "survivors": [
+     {
+      "phrase": "DDCBEEBDDAEBD",
+      "length": 13,
+      "occurrences": 3,
+      "first_source": "ang-0611 — ਸੋਰਠਿ ਮਹਲਾ ਘਰੁ ਚਉਪਦੇ ਸਤਿਗੁਰ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.5,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BDDGADED",
+      "length": 8,
+      "occurrences": 13,
+      "first_source": "ang-0604 — ਘਰੁ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+      "hybrid": {
+       "verbatim_share": "11/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2578.48,
+        "letter_shuffle_max": 8,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DDGADEDD",
+      "length": 8,
+      "occurrences": 13,
+      "first_source": "ang-0604 — ਘਰੁ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+      "hybrid": {
+       "verbatim_share": "12/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2578.48,
+        "letter_shuffle_max": 8,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DFDEDABEDGDBDBD",
+      "length": 15,
+      "occurrences": 2,
+      "first_source": "ang-0622 — ਸਵਾਰੀ ਪ੍ਰਭਿ ਅਪਨਾ ਬਿਰਦੁ ਸਮਾਰਿਆ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FDGADEDDBF",
+      "length": 10,
+      "occurrences": 4,
+      "first_source": "ang-0608 — ਤਿਤੁਕੇ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਕਿਸ",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 84.34,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DGDEFBDB",
+      "length": 8,
+      "occurrences": 9,
+      "first_source": "ang-0609 — ਸੁਖ ਸਹਜਾ ਘਰਿ ਆਨੰਦੁ",
+      "hybrid": {
+       "verbatim_share": "3/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2578.48,
+        "letter_shuffle_max": 8,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EDGDEBEDBDD",
+      "length": 11,
+      "occurrences": 4,
+      "first_source": "ang-0611 — ਪਾਰਬ੍ਰਹਮ ਪਰਮੇਸੁਰ",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 15.25,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BEEBDDAEBD",
+      "length": 10,
+      "occurrences": 9,
+      "first_source": "ang-0611 — ਮਹਲਾ ਘਰੁ ਚਉਪਦੇ ਸਤਿਗੁਰ",
+      "hybrid": {
+       "verbatim_share": "8/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 84.34,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BDBCBEFDE",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-0612 — ਦੀਨ ਦਇਆਲ ਕ੍ਰਿਪਾਲ",
+      "hybrid": {
+       "verbatim_share": "2/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 466.33,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FFBGFEFDF",
+      "length": 9,
+      "occurrences": 6,
+      "first_source": "ang-0614 — ਕੀ ਕੀਮਤਿ ਕਹਣੁ ਨ ਜਾਈ",
+      "hybrid": {
+       "verbatim_share": "3/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 466.33,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FDDDFDBCB",
+      "length": 9,
+      "occurrences": 8,
+      "first_source": "ang-0624 — ਜਨ ਨਾਨਕ ਨਾਮੁ ਧਿਆਇਆ",
+      "hybrid": {
+       "verbatim_share": "6/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 466.33,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BEBBDGADED",
+      "length": 10,
+      "occurrences": 4,
+      "first_source": "ang-0639 — ਅਸਟਪਦੀਆ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 84.34,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CCDDDBEE",
+      "length": 8,
+      "occurrences": 13,
+      "first_source": "ang-0659 — ਸੋਈ ਧਨਾਸਰੀ ਮਹਲਾ",
+      "hybrid": {
+       "verbatim_share": "12/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2578.48,
+        "letter_shuffle_max": 8,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DCDDDBEEB",
+      "length": 9,
+      "occurrences": 13,
+      "first_source": "ang-0663 — ਦਾਸੁ ਧਨਾਸਰੀ ਮਹਲਾ ਆਰਤੀ",
+      "hybrid": {
+       "verbatim_share": "12/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 466.33,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 701-800",
+   "notes": 66432,
+   "distribution": {
+    "notes": 66432,
+    "counts": {
+     "A": 5691,
+     "B": 11171,
+     "C": 3164,
+     "D": 19866,
+     "E": 10179,
+     "F": 9387,
+     "G": 6974
+    },
+    "pct": {
+     "A": 8.6,
+     "B": 16.8,
+     "C": 4.8,
+     "D": 29.9,
+     "E": 15.3,
+     "F": 14.1,
+     "G": 10.5
+    },
+    "chi2": 25.69,
+    "chi2_p": 0.0002540847856224942,
+    "tvd": 0.0083,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 29.9,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 38.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0083
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3343,
+    "sieve_i_identical_core": 448,
+    "sieve_ii_formula_coverage": 86,
+    "testable_after_i_ii": 289,
+    "sieve_iii_control_survivors": 39,
+    "sieve_iv_word_carried": 35,
+    "collision_census": {
+     "expected_pairs_L8": 2629.68,
+     "expected_pairs_L10": 86.89,
+     "distinct_repeats_L8plus": 3343
+    },
+    "survivors": [
+     {
+      "phrase": "BEFDFDEBED",
+      "length": 10,
+      "occurrences": 4,
+      "first_source": "ang-0716 — ਨਿਰਮਲ ਕਰਿ ਕਿਰਪਾ ਅਪੁਨੇ",
+      "hybrid": {
+       "verbatim_share": "1/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 86.89,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ADEDDBDDF",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-0715 — ਗੁਰ ਪ੍ਰਸਾਦਿ ਨਾਨਕ",
+      "hybrid": {
+       "verbatim_share": "3/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 478.0,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GADEDDBFD",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-0724 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਜਿਨਿ",
+      "hybrid": {
+       "verbatim_share": "1/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 478.0,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DDFCDEBEEBD",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "ang-0743 — ਸਰਣਾਇ ਸੂਹੀ ਮਹਲਾ ਦੀਨੁ",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 15.79,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 801-900",
+   "notes": 67053,
+   "distribution": {
+    "notes": 67053,
+    "counts": {
+     "A": 5857,
+     "B": 11021,
+     "C": 3028,
+     "D": 20115,
+     "E": 10678,
+     "F": 9182,
+     "G": 7172
+    },
+    "pct": {
+     "A": 8.7,
+     "B": 16.4,
+     "C": 4.5,
+     "D": 30.0,
+     "E": 15.9,
+     "F": 13.7,
+     "G": 10.7
+    },
+    "chi2": 92.15,
+    "chi2_p": 1.0834344197219454e-17,
+    "tvd": 0.0148,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 30.0,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 33.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0148
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3517,
+    "sieve_i_identical_core": 338,
+    "sieve_ii_formula_coverage": 68,
+    "testable_after_i_ii": 502,
+    "sieve_iii_control_survivors": 52,
+    "sieve_iv_word_carried": 46,
+    "collision_census": {
+     "expected_pairs_L8": 2732.92,
+     "expected_pairs_L10": 90.75,
+     "distinct_repeats_L8plus": 3517
+    },
+    "survivors": [
+     {
+      "phrase": "BDDGADED",
+      "length": 8,
+      "occurrences": 25,
+      "first_source": "ang-0801 — ਘਰੁ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+      "hybrid": {
+       "verbatim_share": "23/25 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2732.92,
+        "letter_shuffle_max": 13,
+        "word_shuffle_max": 15
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DDGADEDD",
+      "length": 8,
+      "occurrences": 24,
+      "first_source": "ang-0801 — ਘਰੁ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+      "hybrid": {
+       "verbatim_share": "23/24 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2732.92,
+        "letter_shuffle_max": 13,
+        "word_shuffle_max": 15
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DGADEDDBD",
+      "length": 9,
+      "occurrences": 14,
+      "first_source": "ang-0801 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਨਦਰੀ",
+      "hybrid": {
+       "verbatim_share": "12/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 498.0,
+        "letter_shuffle_max": 7,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DGADEDDBBD",
+      "length": 10,
+      "occurrences": 7,
+      "first_source": "ang-0808 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਮ੍ਰਿਤ",
+      "hybrid": {
+       "verbatim_share": "3/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 90.75,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EDGDEBEDBDDD",
+      "length": 12,
+      "occurrences": 3,
+      "first_source": "ang-0802 — ਪਾਰਬ੍ਰਹਮੁ ਪਰਮੇਸਰੁ ਸਦਾ",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3.01,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEDGDEBEDBDD",
+      "length": 12,
+      "occurrences": 3,
+      "first_source": "ang-0802 — ਗੁਰੁ ਪਾਰਬ੍ਰਹਮੁ ਪਰਮੇਸਰੁ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3.01,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 901-1000",
+   "notes": 68204,
+   "distribution": {
+    "notes": 68204,
+    "counts": {
+     "A": 5641,
+     "B": 11118,
+     "C": 3232,
+     "D": 20172,
+     "E": 10062,
+     "F": 10098,
+     "G": 7881
+    },
+    "pct": {
+     "A": 8.3,
+     "B": 16.3,
+     "C": 4.7,
+     "D": 29.6,
+     "E": 14.8,
+     "F": 14.8,
+     "G": 11.6
+    },
+    "chi2": 59.32,
+    "chi2_p": 6.185899286588524e-11,
+    "tvd": 0.0114,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 29.6,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0114
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 3047,
+    "sieve_i_identical_core": 365,
+    "sieve_ii_formula_coverage": 68,
+    "testable_after_i_ii": 258,
+    "sieve_iii_control_survivors": 9,
+    "sieve_iv_word_carried": 9,
+    "collision_census": {
+     "expected_pairs_L8": 2581.93,
+     "expected_pairs_L10": 83.81,
+     "distinct_repeats_L8plus": 3047
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "notes": 68360,
+   "distribution": {
+    "notes": 68360,
+    "counts": {
+     "A": 5451,
+     "B": 11928,
+     "C": 3258,
+     "D": 19729,
+     "E": 10372,
+     "F": 9738,
+     "G": 7884
+    },
+    "pct": {
+     "A": 8.0,
+     "B": 17.4,
+     "C": 4.8,
+     "D": 28.9,
+     "E": 15.2,
+     "F": 14.2,
+     "G": 11.5
+    },
+    "chi2": 100.37,
+    "chi2_p": 2.1021365982089184e-19,
+    "tvd": 0.016,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 28.9,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.016
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3474,
+    "sieve_i_identical_core": 391,
+    "sieve_ii_formula_coverage": 71,
+    "testable_after_i_ii": 364,
+    "sieve_iii_control_survivors": 44,
+    "sieve_iv_word_carried": 24,
+    "collision_census": {
+     "expected_pairs_L8": 2460.2,
+     "expected_pairs_L10": 78.81,
+     "distinct_repeats_L8plus": 3474
+    },
+    "survivors": [
+     {
+      "phrase": "ECBBDBEEDDF",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "ang-1037 — ਪਾਇਦਾ ਮਾਰੂ ਮਹਲਾ ਸੁੰਨ ਕਲਾ",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 14.1,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DGADEDDBE",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-1001 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਪ੍ਰਾਨ",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 440.32,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DGADEDDBD",
+      "length": 9,
+      "occurrences": 9,
+      "first_source": "ang-1007 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਸੰਜੋਗੁ",
+      "hybrid": {
+       "verbatim_share": "8/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 440.32,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ADEDDBEDBEBE",
+      "length": 12,
+      "occurrences": 3,
+      "first_source": "ang-1016 — ਗੁਰ ਪਰਸਾਦਿ ਪਰਮ ਪਦੁ ਪਾਏ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2.52,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ADEDDBEDAB",
+      "length": 10,
+      "occurrences": 5,
+      "first_source": "ang-1017 — ਗੁਰ ਪ੍ਰਸਾਦੀ ਪ੍ਰਭੁ ਅਰਾਧੇ",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 78.81,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ADEDDBED",
+      "length": 8,
+      "occurrences": 11,
+      "first_source": "ang-1001 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਪ੍ਰਾਨ",
+      "hybrid": {
+       "verbatim_share": "4/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2460.2,
+        "letter_shuffle_max": 8,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BADDFEDFE",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-1001 — ਤਿਆਗਿ ਨੀਚ ਕੁਲ ਸੇਵਹਿ",
+      "hybrid": {
+       "verbatim_share": "3/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 440.32,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DGECBBDBEEBD",
+      "length": 12,
+      "occurrences": 3,
+      "first_source": "ang-1006 — ਗੁਰ ਤੇ ਪਾਇਆ ਮਾਰੂ ਮਹਲਾ ਘਰੁ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2.52,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DGECBBDBEEB",
+      "length": 11,
+      "occurrences": 5,
+      "first_source": "ang-1006 — ਗੁਰ ਤੇ ਪਾਇਆ ਮਾਰੂ ਮਹਲਾ ਘਰੁ",
+      "hybrid": {
+       "verbatim_share": "3/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 14.1,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BDGADEDD",
+      "length": 8,
+      "occurrences": 9,
+      "first_source": "ang-1006 — ਦੁਪਦੇ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+      "hybrid": {
+       "verbatim_share": "5/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2460.2,
+        "letter_shuffle_max": 8,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GADEDDBD",
+      "length": 8,
+      "occurrences": 10,
+      "first_source": "ang-1007 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਸੰਜੋਗੁ",
+      "hybrid": {
+       "verbatim_share": "8/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2460.2,
+        "letter_shuffle_max": 8,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DGADGGGGC",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-1012 — ਸਤਿਗੁਰਿ ਬੂਝ ਬੁਝਾਈ",
+      "hybrid": {
+       "verbatim_share": "3/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 440.32,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GDEBGDDBEDD",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "ang-1013 — ਬ੍ਰਹਮਾ ਬਿਸਨੁ ਮਹੇਸੁ ਸਰੇਸਟ",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 14.1,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EGDEBGDDBED",
+      "length": 11,
+      "occurrences": 4,
+      "first_source": "ang-1022 — ਹੇ ਬ੍ਰਹਮਾ ਬਿਸਨੁ ਮਹੇਸੁ",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 14.1,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DGADDFEDFD",
+      "length": 10,
+      "occurrences": 5,
+      "first_source": "ang-1043 — ਸਤਿਗੁਰ ਸੇਵਹੁ ਸੰਕ ਨ",
+      "hybrid": {
+       "verbatim_share": "3/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 78.81,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BEFDGFDFD",
+      "length": 9,
+      "occurrences": 6,
+      "first_source": "ang-1032 — ਆਪੇ ਕਰਤਾ ਕਰਿ ਕਰਿ",
+      "hybrid": {
+       "verbatim_share": "4/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 440.32,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BDGADDFEDFD",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "ang-1043 — ਪਾਇਆ ਸਤਿਗੁਰ ਸੇਵਹੁ ਸੰਕ ਨ",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 14.1,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BABBADDFEDFE",
+      "length": 12,
+      "occurrences": 4,
+      "first_source": "ang-1055 — ਅਗਮ ਅਗੋਚਰ ਵੇਪਰਵਾਹੇ",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2.52,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EEBABBADDF",
+      "length": 10,
+      "occurrences": 4,
+      "first_source": "ang-1053 — ਕਾਹਾ ਹੇ ਅਗਮ ਅਗੋਚਰੁ ਕੀਮਤਿ",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 78.81,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EDGDEBEDBDD",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "ang-1082 — ਪਾਰਬ੍ਰਹਮ ਪਰਮੇਸੁਰ",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 14.1,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 1101-1200",
+   "notes": 65831,
+   "distribution": {
+    "notes": 65831,
+    "counts": {
+     "A": 6069,
+     "B": 10927,
+     "C": 2817,
+     "D": 19692,
+     "E": 9960,
+     "F": 8853,
+     "G": 7513
+    },
+    "pct": {
+     "A": 9.2,
+     "B": 16.6,
+     "C": 4.3,
+     "D": 29.9,
+     "E": 15.1,
+     "F": 13.4,
+     "G": 11.4
+    },
+    "chi2": 133.79,
+    "chi2_p": 2.0404190615432092e-26,
+    "tvd": 0.0156,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 29.9,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 58.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0156
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3163,
+    "sieve_i_identical_core": 362,
+    "sieve_ii_formula_coverage": 67,
+    "testable_after_i_ii": 357,
+    "sieve_iii_control_survivors": 51,
+    "sieve_iv_word_carried": 36,
+    "collision_census": {
+     "expected_pairs_L8": 2535.53,
+     "expected_pairs_L10": 83.39,
+     "distinct_repeats_L8plus": 3163
+    },
+    "survivors": [
+     {
+      "phrase": "GADEDDBED",
+      "length": 9,
+      "occurrences": 7,
+      "first_source": "ang-1102 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਪਡੀਆ",
+      "hybrid": {
+       "verbatim_share": "4/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 459.83,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GADEDDBE",
+      "length": 8,
+      "occurrences": 8,
+      "first_source": "ang-1102 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਪਡੀਆ",
+      "hybrid": {
+       "verbatim_share": "7/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2535.53,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ADEDDBED",
+      "length": 8,
+      "occurrences": 14,
+      "first_source": "ang-1102 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਪਡੀਆ",
+      "hybrid": {
+       "verbatim_share": "4/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2535.53,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 10,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DDDDFBDD",
+      "length": 8,
+      "occurrences": 7,
+      "first_source": "ang-1104 — ਕਿਰਸਾਨਾ ਨੈਨੂ ਨਕਟੂ ਸ੍ਰਵਨੂ",
+      "hybrid": {
+       "verbatim_share": "1/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2535.53,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GADEDDBBD",
+      "length": 9,
+      "occurrences": 6,
+      "first_source": "ang-1104 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਅਨਭਉ",
+      "hybrid": {
+       "verbatim_share": "2/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 459.83,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EDDBDBDB",
+      "length": 8,
+      "occurrences": 7,
+      "first_source": "ang-1105 — ਕਬਹੂ ਨ ਸਿਮਰਿਓ ਰਾਮੁ",
+      "hybrid": {
+       "verbatim_share": "1/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2535.53,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEDDBDBD",
+      "length": 8,
+      "occurrences": 7,
+      "first_source": "ang-1106 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਚੰਦ ਸਤ",
+      "hybrid": {
+       "verbatim_share": "1/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2535.53,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DABEEBDB",
+      "length": 8,
+      "occurrences": 8,
+      "first_source": "ang-1111 — ਪ੍ਰਭ ਮਿਲਾ ਪਿਆਰੇ ਮਾਰਗੁ",
+      "hybrid": {
+       "verbatim_share": "3/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2535.53,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EDBEBECB",
+      "length": 8,
+      "occurrences": 7,
+      "first_source": "ang-1114 — ਹਰਿ ਆਪਿ ਮਿਲਾਇਆ",
+      "hybrid": {
+       "verbatim_share": "6/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2535.53,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FBFDCEAB",
+      "length": 8,
+      "occurrences": 7,
+      "first_source": "ang-1118 — ਕਾਮੁ ਕ੍ਰੋਧੁ ਲੋਭੁ ਮੋਹੁ",
+      "hybrid": {
+       "verbatim_share": "3/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2535.53,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DFDDBDBGD",
+      "length": 9,
+      "occurrences": 6,
+      "first_source": "ang-1127 — ਭ੍ਰਮਨੁ ਕਰੈ ਰਾਮ ਨਾਮ ਬਿਨੁ",
+      "hybrid": {
+       "verbatim_share": "5/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 459.83,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FDDBDBGDD",
+      "length": 9,
+      "occurrences": 6,
+      "first_source": "ang-1127 — ਕਰੈ ਰਾਮ ਨਾਮ ਬਿਨੁ ਸਾਂਤਿ",
+      "hybrid": {
+       "verbatim_share": "4/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 459.83,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FDDBDBGD",
+      "length": 8,
+      "occurrences": 13,
+      "first_source": "ang-1127 — ਕਰੈ ਰਾਮ ਨਾਮ ਬਿਨੁ",
+      "hybrid": {
+       "verbatim_share": "10/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2535.53,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BBDDGADED",
+      "length": 9,
+      "occurrences": 6,
+      "first_source": "ang-1127 — ਚਉਪਦੇ ਘਰੁ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+      "hybrid": {
+       "verbatim_share": "5/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 459.83,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EDEDDBFE",
+      "length": 8,
+      "occurrences": 7,
+      "first_source": "ang-1134 — ਹਰਿ ਹਰਿ ਨਾਮੁ ਜਪਹੁ",
+      "hybrid": {
+       "verbatim_share": "2/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2535.53,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 1201-1300",
+   "notes": 67255,
+   "distribution": {
+    "notes": 67255,
+    "counts": {
+     "A": 5847,
+     "B": 11166,
+     "C": 3329,
+     "D": 20140,
+     "E": 10329,
+     "F": 8969,
+     "G": 7475
+    },
+    "pct": {
+     "A": 8.7,
+     "B": 16.6,
+     "C": 4.9,
+     "D": 29.9,
+     "E": 15.4,
+     "F": 13.3,
+     "G": 11.1
+    },
+    "chi2": 55.69,
+    "chi2_p": 3.358344073538108e-10,
+    "tvd": 0.0102,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 29.9,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 38.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0102
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3314,
+    "sieve_i_identical_core": 369,
+    "sieve_ii_formula_coverage": 63,
+    "testable_after_i_ii": 433,
+    "sieve_iii_control_survivors": 57,
+    "sieve_iv_word_carried": 51,
+    "collision_census": {
+     "expected_pairs_L8": 2601.35,
+     "expected_pairs_L10": 85.19,
+     "distinct_repeats_L8plus": 3314
+    },
+    "survivors": [
+     {
+      "phrase": "DGADEDDB",
+      "length": 8,
+      "occurrences": 40,
+      "first_source": "ang-1202 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+      "hybrid": {
+       "verbatim_share": "39/40 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2601.35,
+        "letter_shuffle_max": 13,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DAFDDDFBDBDBDD",
+      "length": 14,
+      "occurrences": 2,
+      "first_source": "ang-1205 — ਪ੍ਰਭ ਜਨ ਨਾਨਕ ਦਾਸ ਦਸਾਏ ਸਾਰਗ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.09,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DDFDFDDDFFEDAD",
+      "length": 14,
+      "occurrences": 2,
+      "first_source": "ang-1216 — ਕਰਨ ਕਰਾਵਨ ਨਾਨਕ ਕੇ ਪ੍ਰਭ ਸੰਤਨ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.09,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BEEBDBEBB",
+      "length": 9,
+      "occurrences": 7,
+      "first_source": "ang-1233 — ਮਹਲਾ ਅਸਟਪਦੀਆ",
+      "hybrid": {
+       "verbatim_share": "5/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 470.76,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DAFDFFDGFD",
+      "length": 10,
+      "occurrences": 4,
+      "first_source": "ang-1238 — ਸਭੁ ਕਰਣਾ ਕਿਰਤੁ ਕਰਿ",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 85.19,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FDBGDDEEBFDADB",
+      "length": 14,
+      "occurrences": 2,
+      "first_source": "ang-1239 — ਆਕਾਰੁ ਦਾਤਾ ਸੋ ਸਾਲਾਹੀਐ ਜਿ ਸਭਸੈ ਦੇ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.09,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "notes": 67725,
+   "distribution": {
+    "notes": 67725,
+    "counts": {
+     "A": 6111,
+     "B": 10548,
+     "C": 3035,
+     "D": 20298,
+     "E": 10087,
+     "F": 9651,
+     "G": 7995
+    },
+    "pct": {
+     "A": 9.0,
+     "B": 15.6,
+     "C": 4.5,
+     "D": 30.0,
+     "E": 14.9,
+     "F": 14.3,
+     "G": 11.8
+    },
+    "chi2": 138.9,
+    "chi2_p": 1.7105474670706146e-27,
+    "tvd": 0.0164,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 30.0,
+    "segments": 100,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 47.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0164
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2922,
+    "sieve_i_identical_core": 281,
+    "sieve_ii_formula_coverage": 60,
+    "testable_after_i_ii": 314,
+    "sieve_iii_control_survivors": 60,
+    "sieve_iv_word_carried": 39,
+    "collision_census": {
+     "expected_pairs_L8": 2601.9,
+     "expected_pairs_L10": 84.92,
+     "distinct_repeats_L8plus": 2922
+    },
+    "survivors": [
+     {
+      "phrase": "BDBDBDBD",
+      "length": 8,
+      "occurrences": 10,
+      "first_source": "ang-1301 — ਮੇਰਾ ਦੀਨ ਦਰਦ ਨਿਵਾਰਿ",
+      "hybrid": {
+       "verbatim_share": "1/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2601.9,
+        "letter_shuffle_max": 9,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 9,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DFDBDDEDF",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-1301 — ਨਾਨਕ ਨਦਰਿ ਨਿਹਾਰਿ ਕਾਨੜਾ",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 470.05,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BDDGADEDDBE",
+      "length": 11,
+      "occurrences": 4,
+      "first_source": "ang-1304 — ਘਰੁ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਪ੍ਰਭ",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 15.34,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DGADEDDBE",
+      "length": 9,
+      "occurrences": 6,
+      "first_source": "ang-1304 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਪ੍ਰਭ",
+      "hybrid": {
+       "verbatim_share": "5/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 470.05,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DGADEDDBF",
+      "length": 9,
+      "occurrences": 8,
+      "first_source": "ang-1304 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਜਗਤ",
+      "hybrid": {
+       "verbatim_share": "7/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 470.05,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DGADEDDBB",
+      "length": 9,
+      "occurrences": 9,
+      "first_source": "ang-1307 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਐਸੋ",
+      "hybrid": {
+       "verbatim_share": "8/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 470.05,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DBDBDBDBD",
+      "length": 9,
+      "occurrences": 7,
+      "first_source": "ang-1323 — ਪ੍ਰਸਾਦਿ ਰਾਮਾ ਰਮ ਰਾਮੋ ਸੁਨਿ",
+      "hybrid": {
+       "verbatim_share": "1/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 470.05,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DBDBDBDB",
+      "length": 8,
+      "occurrences": 13,
+      "first_source": "ang-1308 — ਸਦਾ ਸਦਾ ਸਦਾ ਸਦਾ",
+      "hybrid": {
+       "verbatim_share": "1/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2601.9,
+        "letter_shuffle_max": 9,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 12,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BEEDGADEDDB",
+      "length": 11,
+      "occurrences": 7,
+      "first_source": "ang-1312 — ਮਹਲਾ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+      "hybrid": {
+       "verbatim_share": "6/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 15.34,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BEEDGADED",
+      "length": 9,
+      "occurrences": 8,
+      "first_source": "ang-1312 — ਮਹਲਾ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+      "hybrid": {
+       "verbatim_share": "6/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 470.05,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EDGADEDDB",
+      "length": 9,
+      "occurrences": 8,
+      "first_source": "ang-1312 — ਮਹਲਾ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+      "hybrid": {
+       "verbatim_share": "7/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 470.05,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ADDGADEDD",
+      "length": 9,
+      "occurrences": 6,
+      "first_source": "ang-1335 — ਬਿਭਾਸ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+      "hybrid": {
+       "verbatim_share": "5/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 470.05,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DAFEBDBEEBD",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "ang-1320 — ਸਮਰਥੇ ਕਲਿਆਨ ਮਹਲਾ ਮੇਰੇ",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 15.34,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DFDBFEBDG",
+      "length": 9,
+      "occurrences": 7,
+      "first_source": "ang-1319 — ਨਿਰਵੈਰੁ ਅਕਾਲ ਮੂਰਤਿ",
+      "hybrid": {
+       "verbatim_share": "6/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 470.05,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DGBFDDAAD",
+      "length": 9,
+      "occurrences": 7,
+      "first_source": "ang-1319 — ਮੂਰਤਿ ਅਜੂਨੀ ਸੈਭੰ ਗੁਰ",
+      "hybrid": {
+       "verbatim_share": "6/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 470.05,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GGDEFGEGE",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-1331 — ਬਖਸਹਿ ਜਾਤਿ ਪਤਿ ਹੋਇ",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 470.05,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FGDEDFDBD",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-1334 — ਵਖਾਨੈ ਹਰਿ ਕਾ ਨਾਮੁ ਸਦਾ",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 470.05,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GADDGADED",
+      "length": 9,
+      "occurrences": 6,
+      "first_source": "ang-1335 — ਬਿਭਾਸ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+      "hybrid": {
+       "verbatim_share": "5/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 470.05,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DADEDDBDD",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "ang-1346 — ਗਵਾਰ ਗੁਰ ਪਰਸਾਦੀ ਚੀਨਿੑਆ",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 470.05,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EFDGFEDEDD",
+      "length": 10,
+      "occurrences": 5,
+      "first_source": "ang-1365 — ਪਵਨੁ ਝਕੋਲਨਹਾਰੁ ਸੰਤਹੁ",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 84.92,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DADADADAD",
+      "length": 9,
+      "occurrences": 6,
+      "first_source": "ang-1371 — ਚਿਤਾਰੈ ਭੀ ਚੁਗੈ ਚੁਗਿ ਚੁਗਿ ਚਿਤਾਰੇ",
+      "hybrid": {
+       "verbatim_share": "4/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 470.05,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Angs 1401-1430",
+   "notes": 20841,
+   "distribution": {
+    "notes": 20841,
+    "counts": {
+     "A": 2022,
+     "B": 3230,
+     "C": 1027,
+     "D": 6438,
+     "E": 2856,
+     "F": 3009,
+     "G": 2259
+    },
+    "pct": {
+     "A": 9.7,
+     "B": 15.5,
+     "C": 4.9,
+     "D": 30.9,
+     "E": 13.7,
+     "F": 14.4,
+     "G": 10.8
+    },
+    "chi2": 79.02,
+    "chi2_p": 5.705255526603457e-15,
+    "tvd": 0.0251,
+    "test3": "GURMUKHI FREQUENCY"
+   },
+   "key": {
+    "modal_note": "D",
+    "fifth": "A",
+    "modal_share_pct": 30.9,
+    "segments": 30,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 95.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0251
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 447,
+    "sieve_i_identical_core": 92,
+    "sieve_ii_formula_coverage": 14,
+    "testable_after_i_ii": 50,
+    "sieve_iii_control_survivors": 20,
+    "sieve_iv_word_carried": 17,
+    "collision_census": {
+     "expected_pairs_L8": 268.93,
+     "expected_pairs_L10": 8.97,
+     "distinct_repeats_L8plus": 447
+    },
+    "survivors": [
+     {
+      "phrase": "DDFDDDBD",
+      "length": 8,
+      "occurrences": 13,
+      "first_source": "ang-1420 — ਵੀਸਰੈ ਜਿਨਿ ਸਿਰਿਆ ਸਭੁ",
+      "hybrid": {
+       "verbatim_share": "7/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 268.93,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FEDDFDDD",
+      "length": 8,
+      "occurrences": 13,
+      "first_source": "ang-1424 — ਜੋਹਿ ਨ ਸਕੈ ਸਚੈ ਨਾਇ",
+      "hybrid": {
+       "verbatim_share": "7/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 268.93,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BFDAFDFEDDFEDAF",
+      "length": 15,
+      "occurrences": 2,
+      "first_source": "ang-1426 — ਅਕਾਰਥ ਕੀਨੁ ਕਹੁ ਨਾਨਕ ਹਰਿ ਭਜੁ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [],
+ "notfreq_units": [],
+ "musical_units": [
+  "Angs 1-100",
+  "Angs 101-200",
+  "Angs 201-300",
+  "Angs 301-400",
+  "Angs 401-500",
+  "Angs 501-600",
+  "Angs 601-700",
+  "Angs 701-800",
+  "Angs 801-900",
+  "Angs 1001-1100",
+  "Angs 1101-1200",
+  "Angs 1201-1300",
+  "Angs 1301-1400",
+  "Angs 1401-1430"
+ ],
+ "survivors": [
+  {
+   "unit": "Angs 1-100",
+   "phrase": "BEDDDABEE",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-0006 — ਮੋਹਨਿ ਸੁਰਗਾ ਮਛ ਪਇਆਲੇ",
+   "hybrid": {
+    "verbatim_share": "2/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 427.04,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "EDDDABEE",
+   "length": 8,
+   "occurrences": 11,
+   "first_source": "ang-0006 — ਮੋਹਨਿ ਸੁਰਗਾ ਮਛ ਪਇਆਲੇ",
+   "hybrid": {
+    "verbatim_share": "9/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2394.87,
+     "letter_shuffle_max": 7,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "DDDABEEC",
+   "length": 8,
+   "occurrences": 8,
+   "first_source": "ang-0006 — ਮੋਹਨਿ ਸੁਰਗਾ ਮਛ ਪਇਆਲੇ",
+   "hybrid": {
+    "verbatim_share": "5/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2394.87,
+     "letter_shuffle_max": 7,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "DGADEDDBD",
+   "length": 9,
+   "occurrences": 11,
+   "first_source": "ang-0008 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਸੋ",
+   "hybrid": {
+    "verbatim_share": "7/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 427.04,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "DEDEDDBDB",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-0013 — ਜਨ ਹਰਿ ਹਰਿ ਨਾਮਿ ਸਮਾਣੇ",
+   "hybrid": {
+    "verbatim_share": "2/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 427.04,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "DEDEDDBD",
+   "length": 8,
+   "occurrences": 8,
+   "first_source": "ang-0013 — ਜਨ ਹਰਿ ਹਰਿ ਨਾਮਿ ਸਮਾਣੇ",
+   "hybrid": {
+    "verbatim_share": "2/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2394.87,
+     "letter_shuffle_max": 7,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "DDDDABEEBDB",
+   "length": 11,
+   "occurrences": 5,
+   "first_source": "ang-0023 — ਬੰਨਿ ਸਿਰੀਰਾਗੁ ਮਹਲਾ ਘਰੁ ਦੂਜਾ",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 13.58,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "DDDDABEED",
+   "length": 9,
+   "occurrences": 9,
+   "first_source": "ang-0019 — ਪਿਆਰੁ ਸਿਰੀਰਾਗੁ ਮਹਲਾ ਸੁੰਞੀ",
+   "hybrid": {
+    "verbatim_share": "7/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 427.04,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "CDDDABEEGD",
+   "length": 10,
+   "occurrences": 4,
+   "first_source": "ang-0019 — ਜਾਇ ਸਿਰੀਰਾਗੁ ਮਹਲ ਤਨੁ",
+   "hybrid": {
+    "verbatim_share": "1/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 76.15,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "DDDABEEBDB",
+   "length": 10,
+   "occurrences": 12,
+   "first_source": "ang-0023 — ਸਿਰੀਰਾਗੁ ਮਹਲਾ ਘਰੁ ਦੂਜਾ",
+   "hybrid": {
+    "verbatim_share": "8/12 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 76.15,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "DFDGECBDDDBAFGDAD",
+   "length": 17,
+   "occurrences": 2,
+   "first_source": "ang-0053 — ਨਦਰਿ ਕਰੇ ਤਾ ਪਾਈਐ ਸਚੁ ਨਾਮੁ ਗੁਣਤਾਸਿ ਗੁਰੁ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "DDDABEEGD",
+   "length": 9,
+   "occurrences": 7,
+   "first_source": "ang-0019 — ਸਿਰੀਰਾਗੁ ਮਹਲ ਤਨੁ",
+   "hybrid": {
+    "verbatim_share": "2/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 427.04,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "DDDABEEG",
+   "length": 8,
+   "occurrences": 8,
+   "first_source": "ang-0019 — ਸਿਰੀਰਾਗੁ ਮਹਲ ਤਨੁ",
+   "hybrid": {
+    "verbatim_share": "6/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2394.87,
+     "letter_shuffle_max": 7,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "DDGADDFBGD",
+   "length": 10,
+   "occurrences": 4,
+   "first_source": "ang-0026 — ਜਿਨੀ ਸਤਿਗੁਰੁ ਸੇਵਿਆ ਤਿਨੀ",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 76.15,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "DFDBDFDD",
+   "length": 8,
+   "occurrences": 8,
+   "first_source": "ang-0021 — ਨਾਨਕ ਨਾਮੁ ਨ ਵੀਸਰੈ",
+   "hybrid": {
+    "verbatim_share": "5/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2394.87,
+     "letter_shuffle_max": 7,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "DBFDBDBCD",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-0024 — ਘਰੁ ਏਕੁ ਸੁਆਨੁ ਦੁਇ ਸੁਆਨੀ",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 427.04,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "CFDFAEDGEGBGDDGAD",
+   "length": 17,
+   "occurrences": 2,
+   "first_source": "ang-0027 — ਸਮਾਇ ਜਿਨ ਕਉ ਪੂਰਬਿ ਲਿਖਿਆ ਤਿਨ ਸਤਗੁਰੁ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "BDGDDDBEE",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-0027 — ਸਬਦਿ ਰਤੇ ਸੇ ਨਿਰਮਲੇ ਹਉ",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 427.04,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "BDGDDDBE",
+   "length": 8,
+   "occurrences": 8,
+   "first_source": "ang-0027 — ਸਬਦਿ ਰਤੇ ਸੇ ਨਿਰਮਲੇ",
+   "hybrid": {
+    "verbatim_share": "4/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2394.87,
+     "letter_shuffle_max": 7,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "DADBGDBCBC",
+   "length": 10,
+   "occurrences": 4,
+   "first_source": "ang-0028 — ਜਿਨੀ ਗੁਰਮੁਖਿ ਨਾਮੁ ਧਿਆਇਆ",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 76.15,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "GECDDDABEE",
+   "length": 10,
+   "occurrences": 7,
+   "first_source": "ang-0036 — ਗੁਰਮੁਖਿ ਪਾਇ ਸ੍ਰੀਰਾਗੁ ਮਹਲਾ",
+   "hybrid": {
+    "verbatim_share": "6/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 76.15,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "FFDBBGDED",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-0037 — ਸਲਾਹਣਾ ਜਿਸ ਦਾ ਅੰਤੁ ਨ ਪਾਰਾਵਾਰੁ",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 427.04,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "FFDBBGDE",
+   "length": 8,
+   "occurrences": 8,
+   "first_source": "ang-0037 — ਸਲਾਹਣਾ ਜਿਸ ਦਾ ਅੰਤੁ ਨ ਪਾਰਾਵਾਰੁ",
+   "hybrid": {
+    "verbatim_share": "6/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2394.87,
+     "letter_shuffle_max": 7,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1-100",
+   "phrase": "ADEDDBDDD",
+   "length": 9,
+   "occurrences": 7,
+   "first_source": "ang-0053 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਸਿਰੀਰਾਗੁ",
+   "hybrid": {
+    "verbatim_share": "5/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 427.04,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "ADEDDBFD",
+   "length": 8,
+   "occurrences": 9,
+   "first_source": "ang-0102 — ਗੁਰ ਪਰਸਾਦੀ ਜਿਨੀ",
+   "hybrid": {
+    "verbatim_share": "2/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2285.28,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "ECBFDFDEEDA",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "ang-0104 — ਉਪਾਇਆ ਕਰਿ ਕਿਰਪਾ ਪ੍ਰਭਿ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 12.81,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "EDGDEBEDA",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-0105 — ਪਾਰਬ੍ਰਹਮ ਪ੍ਰਭ",
+   "hybrid": {
+    "verbatim_share": "3/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 406.0,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "EDGDEBED",
+   "length": 8,
+   "occurrences": 9,
+   "first_source": "ang-0105 — ਪਾਰਬ੍ਰਹਮ ਪ੍ਰਭ",
+   "hybrid": {
+    "verbatim_share": "6/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2285.28,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "DGADEDDB",
+   "length": 8,
+   "occurrences": 11,
+   "first_source": "ang-0109 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+   "hybrid": {
+    "verbatim_share": "9/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2285.28,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "FFBBGBEEBBDG",
+   "length": 12,
+   "occurrences": 3,
+   "first_source": "ang-0113 — ਪਾਵਣਿਆ ਮਾਝ ਮਹਲਾ ਅੰਮ੍ਰਿਤ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2.28,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "FFBBGBEEBBD",
+   "length": 11,
+   "occurrences": 4,
+   "first_source": "ang-0112 — ਕਰਾਵਣਿਆ ਮਾਝ ਮਹਲਾ ਅੰਦਰਿ",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 12.81,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "GEFFBBGBEED",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "ang-0111 — ਤਾੜੀ ਲਾਵਣਿਆ ਮਾਝ ਮਹਲਾ ਸਬਦਿ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 12.81,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "DGECBADBGDEFDBFFB",
+   "length": 17,
+   "occurrences": 2,
+   "first_source": "ang-0111 — ਚਿਤੁ ਲਾਇਆ ਗੁਰਮਤੀ ਸਹਜਿ ਸਮਾਵਣਿਆ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "ECBADBGDEFDBF",
+   "length": 13,
+   "occurrences": 3,
+   "first_source": "ang-0111 — ਲਾਇਆ ਗੁਰਮਤੀ ਸਹਜਿ ਸਮਾਵਣਿਆ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.4,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "BADBGDEFDB",
+   "length": 10,
+   "occurrences": 5,
+   "first_source": "ang-0111 — ਲਾਇਆ ਗੁਰਮਤੀ ਸਹਜਿ ਸਮਾਵਣਿਆ",
+   "hybrid": {
+    "verbatim_share": "3/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 72.13,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "EFDBFFBDE",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-0111 — ਸਹਜਿ ਸਮਾਵਣਿਆ ਰਹਾਉ",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 406.0,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "DFDFFBBGBEE",
+   "length": 11,
+   "occurrences": 4,
+   "first_source": "ang-0112 — ਕਾਰ ਕਰਾਵਣਿਆ ਮਾਝ ਮਹਲਾ",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 12.81,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "DGEFFBBGBEE",
+   "length": 11,
+   "occurrences": 7,
+   "first_source": "ang-0113 — ਸੋਝੀ ਪਾਵਣਿਆ ਮਾਝ ਮਹਲਾ",
+   "hybrid": {
+    "verbatim_share": "3/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 12.81,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "DGEFFBBG",
+   "length": 8,
+   "occurrences": 8,
+   "first_source": "ang-0113 — ਸੋਝੀ ਪਾਵਣਿਆ ਮਾਝ",
+   "hybrid": {
+    "verbatim_share": "3/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2285.28,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "DDFADBGDB",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-0117 — ਨਾਨਕ ਗੁਰਮੁਖਿ ਨਾਮੁ",
+   "hybrid": {
+    "verbatim_share": "2/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 406.0,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "BDGADEDDB",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-0118 — ਅੰਮ੍ਰਿਤੁ ਗੁਰ ਪਰਸਾਦੀ",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 406.0,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "ECBBDAFB",
+   "length": 8,
+   "occurrences": 8,
+   "first_source": "ang-0132 — ਪਾਇਆ ਮਨਿ ਭਾਵੰਦਾ",
+   "hybrid": {
+    "verbatim_share": "3/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2285.28,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 101-200",
+   "phrase": "FABDBDGDED",
+   "length": 10,
+   "occurrences": 4,
+   "first_source": "ang-0173 — ਜੀਉ ਮੇਰਾ ਮਨੁ ਤਨੁ ਹਰਿ",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 72.13,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 201-300",
+   "phrase": "DEDGDEBEDBDDADB",
+   "length": 15,
+   "occurrences": 3,
+   "first_source": "ang-0210 — ਪੂਰਨ ਪਾਰਬ੍ਰਹਮ ਪਰਮੇਸੁਰ ਊਚਾ ਅਗਮ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 201-300",
+   "phrase": "DGADEDDBDAAAG",
+   "length": 13,
+   "occurrences": 3,
+   "first_source": "ang-0219 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਰਾਗੁ ਗਉੜੀ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.66,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 201-300",
+   "phrase": "DGADEDDBD",
+   "length": 9,
+   "occurrences": 10,
+   "first_source": "ang-0202 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਰਾਮ",
+   "hybrid": {
+    "verbatim_share": "6/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 585.08,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 201-300",
+   "phrase": "DGDEBEDBDD",
+   "length": 10,
+   "occurrences": 7,
+   "first_source": "ang-0210 — ਪਾਰਬ੍ਰਹਮ ਪਰਮੇਸੁਰ",
+   "hybrid": {
+    "verbatim_share": "3/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 107.4,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 201-300",
+   "phrase": "DAFADBDED",
+   "length": 9,
+   "occurrences": 11,
+   "first_source": "ang-0230 — ਤ੍ਰੈ ਗੁਣ ਭਰਮੇ ਨਾਹੀ ਨਿਜ",
+   "hybrid": {
+    "verbatim_share": "7/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 585.08,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 201-300",
+   "phrase": "DAFADBDE",
+   "length": 8,
+   "occurrences": 17,
+   "first_source": "ang-0230 — ਤ੍ਰੈ ਗੁਣ ਭਰਮੇ ਨਾਹੀ",
+   "hybrid": {
+    "verbatim_share": "16/17 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3187.42,
+     "letter_shuffle_max": 13,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 301-400",
+   "phrase": "EDGADEDDBB",
+   "length": 10,
+   "occurrences": 4,
+   "first_source": "ang-0345 — ਪੁਰਖੁ ਗੁਰਪ੍ਰਸਾਦਿ ਮੇਰੀ",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 76.13,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 301-400",
+   "phrase": "FEFGDAFDDAED",
+   "length": 12,
+   "occurrences": 3,
+   "first_source": "ang-0323 — ਕਹਿ ਕਬੀਰ ਭਜੁ ਸਾਰਿੰਗਪਾਨੀ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2.43,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 301-400",
+   "phrase": "DDDDFDDAFDFDBAGD",
+   "length": 16,
+   "occurrences": 2,
+   "first_source": "ang-0385 — ਵੀਚਾਰ ਨਰਕਿ ਸੁਰਗਿ ਫਿਰਿ ਫਿਰਿ ਅਉਤਾਰ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "DDGADEDDBD",
+   "length": 10,
+   "occurrences": 7,
+   "first_source": "ang-0406 — ਘਰੁ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਸਤਿਗੁਰ",
+   "hybrid": {
+    "verbatim_share": "5/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 80.92,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "ADEDDBBDBD",
+   "length": 10,
+   "occurrences": 5,
+   "first_source": "ang-0401 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਆਸਾ ਘਰੁ",
+   "hybrid": {
+    "verbatim_share": "2/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 80.92,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "ADEDDBBDB",
+   "length": 9,
+   "occurrences": 10,
+   "first_source": "ang-0401 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਆਸਾ ਘਰੁ",
+   "hybrid": {
+    "verbatim_share": "5/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 450.85,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "ADEDDBBD",
+   "length": 8,
+   "occurrences": 16,
+   "first_source": "ang-0401 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਆਸਾ",
+   "hybrid": {
+    "verbatim_share": "9/16 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2512.01,
+     "letter_shuffle_max": 11,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "DBEEBDDGA",
+   "length": 9,
+   "occurrences": 6,
+   "first_source": "ang-0405 — ਆਸਾ ਮਹਲਾ ਘਰੁ ਸਤਿਗੁਰ",
+   "hybrid": {
+    "verbatim_share": "5/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 450.85,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "BEFDEEFDEEDACD",
+   "length": 14,
+   "occurrences": 2,
+   "first_source": "ang-0406 — ਆਪਿ ਕ੍ਰਿਪਾਲਿ ਕ੍ਰਿਪਾ ਪ੍ਰਭਿ ਧਾਰੀ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.08,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "ADEDDBDABD",
+   "length": 10,
+   "occurrences": 4,
+   "first_source": "ang-0411 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਰਾਗੁ ਆਸਾ",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 80.92,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "EDBDBEEEGBD",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "ang-0412 — ਸਵਾਰਣਹਾਰਾ ਆਸਾ ਮਹਲਾ ਲੇਖ ਅਸੰਖ",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 14.52,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "BDBDBDBDBDBD",
+   "length": 12,
+   "occurrences": 3,
+   "first_source": "ang-0437 — ਮੇਰਾ ਮਨੋ ਮੇਰਾ ਮਨੁ ਮਾਨਿਆ ਨਾਮੁ",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2.61,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "BDBDBDBDBDB",
+   "length": 11,
+   "occurrences": 4,
+   "first_source": "ang-0437 — ਮੇਰਾ ਮਨੋ ਮੇਰਾ ਮਨੁ ਮਾਨਿਆ",
+   "hybrid": {
+    "verbatim_share": "1/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 14.52,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "BDBDBDBDBD",
+   "length": 10,
+   "occurrences": 6,
+   "first_source": "ang-0437 — ਮੇਰਾ ਮਨੋ ਮੇਰਾ ਮਨੁ ਮਾਨਿਆ",
+   "hybrid": {
+    "verbatim_share": "1/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 80.92,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "BDBDBDBDB",
+   "length": 9,
+   "occurrences": 8,
+   "first_source": "ang-0437 — ਮੇਰਾ ਮਨੋ ਮੇਰਾ ਮਨੁ ਮਾਨਿਆ",
+   "hybrid": {
+    "verbatim_share": "1/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 450.85,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "BDBDBDBD",
+   "length": 8,
+   "occurrences": 15,
+   "first_source": "ang-0412 — ਮਾਨੁ ਮਨਿ ਮਾਨਿਐ ਸਚੁ",
+   "hybrid": {
+    "verbatim_share": "4/15 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2512.01,
+     "letter_shuffle_max": 11,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 11,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "DEDEDEDED",
+   "length": 9,
+   "occurrences": 6,
+   "first_source": "ang-0417 — ਸੋਹਨਿ ਪਾਸਿ ਹੀਡੋਲੀ ਚੜਿ",
+   "hybrid": {
+    "verbatim_share": "3/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 450.85,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "DDFDBDFDD",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-0419 — ਨਾਨਕ ਨਾਮੁ ਨ ਵੀਸਰੈ",
+   "hybrid": {
+    "verbatim_share": "3/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 450.85,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "DBDBDBDBDB",
+   "length": 10,
+   "occurrences": 5,
+   "first_source": "ang-0437 — ਮੇਰਾ ਮਨੋ ਮੇਰਾ ਮਨੁ ਮਾਨਿਆ",
+   "hybrid": {
+    "verbatim_share": "1/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 80.92,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "DBDBDBDBD",
+   "length": 9,
+   "occurrences": 8,
+   "first_source": "ang-0437 — ਮੇਰਾ ਮਨੋ ਮੇਰਾ ਮਨੁ ਮਾਨਿਆ",
+   "hybrid": {
+    "verbatim_share": "1/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 450.85,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "DFEEDBEFDDD",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "ang-0426 — ਰਾਵਹਿ ਪਿਰੁ ਆਪਣਾ ਸਚੀ ਸੇਜ",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 14.52,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "GBBEDGBEDED",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "ang-0437 — ਸਾਹਿਬੋ ਆਦਿ ਪੁਰਖੁ ਅਪਰੰਪਰੋ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 14.52,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "BDGADBEBD",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-0441 — ਮੈ ਸਤਿਗੁਰੁ ਮਿਲਿਆ ਸੋ",
+   "hybrid": {
+    "verbatim_share": "2/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 450.85,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "DDGDDEAADBG",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "ang-0447 — ਬਿਨਸਿ ਬਿਨਾਸੈ ਲਗਿ ਗੁਰਮੁਖਿ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 14.52,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "FEGFGDDDED",
+   "length": 10,
+   "occurrences": 5,
+   "first_source": "ang-0477 — ਕਹਤ ਕਬੀਰ ਸੁਨਹੁ ਰੇ",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 80.92,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 401-500",
+   "phrase": "CFEGFGDDDED",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "ang-0478 — ਜਾਈ ਕਹਤ ਕਬੀਰ ਸੁਨਹੁ ਰੇ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 14.52,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 501-600",
+   "phrase": "DGADEDDBE",
+   "length": 9,
+   "occurrences": 7,
+   "first_source": "ang-0501 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਛਾਡਿ",
+   "hybrid": {
+    "verbatim_share": "6/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 514.88,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 501-600",
+   "phrase": "EDGDEBEDBDD",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "ang-0501 — ਪਾਰਬ੍ਰਹਮ ਪਰਮੇਸਰੋ",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 17.1,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 501-600",
+   "phrase": "EDGDEBEDBD",
+   "length": 10,
+   "occurrences": 4,
+   "first_source": "ang-0501 — ਪਾਰਬ੍ਰਹਮ ਪਰਮੇਸਰੋ",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 93.83,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 501-600",
+   "phrase": "FDFDEEDGDEBDBB",
+   "length": 14,
+   "occurrences": 2,
+   "first_source": "ang-0502 — ਕਰਿ ਕਿਰਪਾ ਪਾਰਬ੍ਰਹਮ ਸੁਆਮੀ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.1,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 501-600",
+   "phrase": "BDDGADEDDBE",
+   "length": 11,
+   "occurrences": 5,
+   "first_source": "ang-0506 — ਘਰੁ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਹਰਿ",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 17.1,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 501-600",
+   "phrase": "DDEEBFDGADB",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "ang-0515 — ਕਰਿ ਸਾਲਾਹੀਐ ਜਿ ਸਤਿਗੁਰ ਦੀਆ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 17.1,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 501-600",
+   "phrase": "DEDGDEBEDBD",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "ang-0522 — ਗੁਰ ਪਾਰਬ੍ਰਹਮ ਪਰਮੇਸੁਰ",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 17.1,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 501-600",
+   "phrase": "DDFEDBECBBDFBGB",
+   "length": 15,
+   "occurrences": 2,
+   "first_source": "ang-0538 — ਮਨੁ ਸੁਕਾ ਹਰਿਆ ਹੋਇਆ ਮੇਰੀ ਜਿੰਦੁੜੀਏ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 501-600",
+   "phrase": "BEDGDFGDDFD",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "ang-0544 — ਅਪਾਰੀ ਬਿਨਵੰਤਿ ਨਾਨਕੁ ਸਿਮਰਿ",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 17.1,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 501-600",
+   "phrase": "BEDGDFGDDF",
+   "length": 10,
+   "occurrences": 4,
+   "first_source": "ang-0544 — ਅਪਾਰੀ ਬਿਨਵੰਤਿ ਨਾਨਕੁ",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 93.83,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 501-600",
+   "phrase": "FDEGDBEEDEGDBE",
+   "length": 14,
+   "occurrences": 2,
+   "first_source": "ang-0554 — ਕੈ ਸਾਹਿਬੁ ਸੰਮਾਲੇਹੁ ਸਾਹਿਬੁ ਸਦਾ ਹਜੂਰਿ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.1,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 601-700",
+   "phrase": "DDCBEEBDDAEBD",
+   "length": 13,
+   "occurrences": 3,
+   "first_source": "ang-0611 — ਸੋਰਠਿ ਮਹਲਾ ਘਰੁ ਚਉਪਦੇ ਸਤਿਗੁਰ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.5,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 601-700",
+   "phrase": "BDDGADED",
+   "length": 8,
+   "occurrences": 13,
+   "first_source": "ang-0604 — ਘਰੁ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+   "hybrid": {
+    "verbatim_share": "11/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2578.48,
+     "letter_shuffle_max": 8,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 601-700",
+   "phrase": "DDGADEDD",
+   "length": 8,
+   "occurrences": 13,
+   "first_source": "ang-0604 — ਘਰੁ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+   "hybrid": {
+    "verbatim_share": "12/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2578.48,
+     "letter_shuffle_max": 8,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 601-700",
+   "phrase": "DFDEDABEDGDBDBD",
+   "length": 15,
+   "occurrences": 2,
+   "first_source": "ang-0622 — ਸਵਾਰੀ ਪ੍ਰਭਿ ਅਪਨਾ ਬਿਰਦੁ ਸਮਾਰਿਆ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 601-700",
+   "phrase": "FDGADEDDBF",
+   "length": 10,
+   "occurrences": 4,
+   "first_source": "ang-0608 — ਤਿਤੁਕੇ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਕਿਸ",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 84.34,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 601-700",
+   "phrase": "DGDEFBDB",
+   "length": 8,
+   "occurrences": 9,
+   "first_source": "ang-0609 — ਸੁਖ ਸਹਜਾ ਘਰਿ ਆਨੰਦੁ",
+   "hybrid": {
+    "verbatim_share": "3/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2578.48,
+     "letter_shuffle_max": 8,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 601-700",
+   "phrase": "EDGDEBEDBDD",
+   "length": 11,
+   "occurrences": 4,
+   "first_source": "ang-0611 — ਪਾਰਬ੍ਰਹਮ ਪਰਮੇਸੁਰ",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 15.25,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 601-700",
+   "phrase": "BEEBDDAEBD",
+   "length": 10,
+   "occurrences": 9,
+   "first_source": "ang-0611 — ਮਹਲਾ ਘਰੁ ਚਉਪਦੇ ਸਤਿਗੁਰ",
+   "hybrid": {
+    "verbatim_share": "8/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 84.34,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 601-700",
+   "phrase": "BDBCBEFDE",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-0612 — ਦੀਨ ਦਇਆਲ ਕ੍ਰਿਪਾਲ",
+   "hybrid": {
+    "verbatim_share": "2/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 466.33,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 601-700",
+   "phrase": "FFBGFEFDF",
+   "length": 9,
+   "occurrences": 6,
+   "first_source": "ang-0614 — ਕੀ ਕੀਮਤਿ ਕਹਣੁ ਨ ਜਾਈ",
+   "hybrid": {
+    "verbatim_share": "3/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 466.33,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 601-700",
+   "phrase": "FDDDFDBCB",
+   "length": 9,
+   "occurrences": 8,
+   "first_source": "ang-0624 — ਜਨ ਨਾਨਕ ਨਾਮੁ ਧਿਆਇਆ",
+   "hybrid": {
+    "verbatim_share": "6/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 466.33,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 601-700",
+   "phrase": "BEBBDGADED",
+   "length": 10,
+   "occurrences": 4,
+   "first_source": "ang-0639 — ਅਸਟਪਦੀਆ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 84.34,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 601-700",
+   "phrase": "CCDDDBEE",
+   "length": 8,
+   "occurrences": 13,
+   "first_source": "ang-0659 — ਸੋਈ ਧਨਾਸਰੀ ਮਹਲਾ",
+   "hybrid": {
+    "verbatim_share": "12/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2578.48,
+     "letter_shuffle_max": 8,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 601-700",
+   "phrase": "DCDDDBEEB",
+   "length": 9,
+   "occurrences": 13,
+   "first_source": "ang-0663 — ਦਾਸੁ ਧਨਾਸਰੀ ਮਹਲਾ ਆਰਤੀ",
+   "hybrid": {
+    "verbatim_share": "12/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 466.33,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 701-800",
+   "phrase": "BEFDFDEBED",
+   "length": 10,
+   "occurrences": 4,
+   "first_source": "ang-0716 — ਨਿਰਮਲ ਕਰਿ ਕਿਰਪਾ ਅਪੁਨੇ",
+   "hybrid": {
+    "verbatim_share": "1/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 86.89,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 701-800",
+   "phrase": "ADEDDBDDF",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-0715 — ਗੁਰ ਪ੍ਰਸਾਦਿ ਨਾਨਕ",
+   "hybrid": {
+    "verbatim_share": "3/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 478.0,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 701-800",
+   "phrase": "GADEDDBFD",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-0724 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਜਿਨਿ",
+   "hybrid": {
+    "verbatim_share": "1/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 478.0,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 701-800",
+   "phrase": "DDFCDEBEEBD",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "ang-0743 — ਸਰਣਾਇ ਸੂਹੀ ਮਹਲਾ ਦੀਨੁ",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 15.79,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 801-900",
+   "phrase": "BDDGADED",
+   "length": 8,
+   "occurrences": 25,
+   "first_source": "ang-0801 — ਘਰੁ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+   "hybrid": {
+    "verbatim_share": "23/25 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2732.92,
+     "letter_shuffle_max": 13,
+     "word_shuffle_max": 15
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 801-900",
+   "phrase": "DDGADEDD",
+   "length": 8,
+   "occurrences": 24,
+   "first_source": "ang-0801 — ਘਰੁ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+   "hybrid": {
+    "verbatim_share": "23/24 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2732.92,
+     "letter_shuffle_max": 13,
+     "word_shuffle_max": 15
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 801-900",
+   "phrase": "DGADEDDBD",
+   "length": 9,
+   "occurrences": 14,
+   "first_source": "ang-0801 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਨਦਰੀ",
+   "hybrid": {
+    "verbatim_share": "12/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 498.0,
+     "letter_shuffle_max": 7,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 801-900",
+   "phrase": "DGADEDDBBD",
+   "length": 10,
+   "occurrences": 7,
+   "first_source": "ang-0808 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਮ੍ਰਿਤ",
+   "hybrid": {
+    "verbatim_share": "3/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 90.75,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 801-900",
+   "phrase": "EDGDEBEDBDDD",
+   "length": 12,
+   "occurrences": 3,
+   "first_source": "ang-0802 — ਪਾਰਬ੍ਰਹਮੁ ਪਰਮੇਸਰੁ ਸਦਾ",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3.01,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 801-900",
+   "phrase": "DEDGDEBEDBDD",
+   "length": 12,
+   "occurrences": 3,
+   "first_source": "ang-0802 — ਗੁਰੁ ਪਾਰਬ੍ਰਹਮੁ ਪਰਮੇਸਰੁ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3.01,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "ECBBDBEEDDF",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "ang-1037 — ਪਾਇਦਾ ਮਾਰੂ ਮਹਲਾ ਸੁੰਨ ਕਲਾ",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 14.1,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "DGADEDDBE",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-1001 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਪ੍ਰਾਨ",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 440.32,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "DGADEDDBD",
+   "length": 9,
+   "occurrences": 9,
+   "first_source": "ang-1007 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਸੰਜੋਗੁ",
+   "hybrid": {
+    "verbatim_share": "8/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 440.32,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "ADEDDBEDBEBE",
+   "length": 12,
+   "occurrences": 3,
+   "first_source": "ang-1016 — ਗੁਰ ਪਰਸਾਦਿ ਪਰਮ ਪਦੁ ਪਾਏ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2.52,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "ADEDDBEDAB",
+   "length": 10,
+   "occurrences": 5,
+   "first_source": "ang-1017 — ਗੁਰ ਪ੍ਰਸਾਦੀ ਪ੍ਰਭੁ ਅਰਾਧੇ",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 78.81,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "ADEDDBED",
+   "length": 8,
+   "occurrences": 11,
+   "first_source": "ang-1001 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਪ੍ਰਾਨ",
+   "hybrid": {
+    "verbatim_share": "4/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2460.2,
+     "letter_shuffle_max": 8,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "BADDFEDFE",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-1001 — ਤਿਆਗਿ ਨੀਚ ਕੁਲ ਸੇਵਹਿ",
+   "hybrid": {
+    "verbatim_share": "3/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 440.32,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "DGECBBDBEEBD",
+   "length": 12,
+   "occurrences": 3,
+   "first_source": "ang-1006 — ਗੁਰ ਤੇ ਪਾਇਆ ਮਾਰੂ ਮਹਲਾ ਘਰੁ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2.52,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "DGECBBDBEEB",
+   "length": 11,
+   "occurrences": 5,
+   "first_source": "ang-1006 — ਗੁਰ ਤੇ ਪਾਇਆ ਮਾਰੂ ਮਹਲਾ ਘਰੁ",
+   "hybrid": {
+    "verbatim_share": "3/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 14.1,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "BDGADEDD",
+   "length": 8,
+   "occurrences": 9,
+   "first_source": "ang-1006 — ਦੁਪਦੇ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+   "hybrid": {
+    "verbatim_share": "5/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2460.2,
+     "letter_shuffle_max": 8,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "GADEDDBD",
+   "length": 8,
+   "occurrences": 10,
+   "first_source": "ang-1007 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਸੰਜੋਗੁ",
+   "hybrid": {
+    "verbatim_share": "8/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2460.2,
+     "letter_shuffle_max": 8,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "DGADGGGGC",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-1012 — ਸਤਿਗੁਰਿ ਬੂਝ ਬੁਝਾਈ",
+   "hybrid": {
+    "verbatim_share": "3/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 440.32,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "GDEBGDDBEDD",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "ang-1013 — ਬ੍ਰਹਮਾ ਬਿਸਨੁ ਮਹੇਸੁ ਸਰੇਸਟ",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 14.1,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "EGDEBGDDBED",
+   "length": 11,
+   "occurrences": 4,
+   "first_source": "ang-1022 — ਹੇ ਬ੍ਰਹਮਾ ਬਿਸਨੁ ਮਹੇਸੁ",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 14.1,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "DGADDFEDFD",
+   "length": 10,
+   "occurrences": 5,
+   "first_source": "ang-1043 — ਸਤਿਗੁਰ ਸੇਵਹੁ ਸੰਕ ਨ",
+   "hybrid": {
+    "verbatim_share": "3/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 78.81,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "BEFDGFDFD",
+   "length": 9,
+   "occurrences": 6,
+   "first_source": "ang-1032 — ਆਪੇ ਕਰਤਾ ਕਰਿ ਕਰਿ",
+   "hybrid": {
+    "verbatim_share": "4/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 440.32,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "BDGADDFEDFD",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "ang-1043 — ਪਾਇਆ ਸਤਿਗੁਰ ਸੇਵਹੁ ਸੰਕ ਨ",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 14.1,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "BABBADDFEDFE",
+   "length": 12,
+   "occurrences": 4,
+   "first_source": "ang-1055 — ਅਗਮ ਅਗੋਚਰ ਵੇਪਰਵਾਹੇ",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2.52,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "EEBABBADDF",
+   "length": 10,
+   "occurrences": 4,
+   "first_source": "ang-1053 — ਕਾਹਾ ਹੇ ਅਗਮ ਅਗੋਚਰੁ ਕੀਮਤਿ",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 78.81,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1001-1100",
+   "phrase": "EDGDEBEDBDD",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "ang-1082 — ਪਾਰਬ੍ਰਹਮ ਪਰਮੇਸੁਰ",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 14.1,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1101-1200",
+   "phrase": "GADEDDBED",
+   "length": 9,
+   "occurrences": 7,
+   "first_source": "ang-1102 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਪਡੀਆ",
+   "hybrid": {
+    "verbatim_share": "4/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 459.83,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1101-1200",
+   "phrase": "GADEDDBE",
+   "length": 8,
+   "occurrences": 8,
+   "first_source": "ang-1102 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਪਡੀਆ",
+   "hybrid": {
+    "verbatim_share": "7/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2535.53,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1101-1200",
+   "phrase": "ADEDDBED",
+   "length": 8,
+   "occurrences": 14,
+   "first_source": "ang-1102 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਪਡੀਆ",
+   "hybrid": {
+    "verbatim_share": "4/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2535.53,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 10,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1101-1200",
+   "phrase": "DDDDFBDD",
+   "length": 8,
+   "occurrences": 7,
+   "first_source": "ang-1104 — ਕਿਰਸਾਨਾ ਨੈਨੂ ਨਕਟੂ ਸ੍ਰਵਨੂ",
+   "hybrid": {
+    "verbatim_share": "1/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2535.53,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1101-1200",
+   "phrase": "GADEDDBBD",
+   "length": 9,
+   "occurrences": 6,
+   "first_source": "ang-1104 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਅਨਭਉ",
+   "hybrid": {
+    "verbatim_share": "2/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 459.83,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1101-1200",
+   "phrase": "EDDBDBDB",
+   "length": 8,
+   "occurrences": 7,
+   "first_source": "ang-1105 — ਕਬਹੂ ਨ ਸਿਮਰਿਓ ਰਾਮੁ",
+   "hybrid": {
+    "verbatim_share": "1/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2535.53,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1101-1200",
+   "phrase": "DEDDBDBD",
+   "length": 8,
+   "occurrences": 7,
+   "first_source": "ang-1106 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਚੰਦ ਸਤ",
+   "hybrid": {
+    "verbatim_share": "1/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2535.53,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1101-1200",
+   "phrase": "DABEEBDB",
+   "length": 8,
+   "occurrences": 8,
+   "first_source": "ang-1111 — ਪ੍ਰਭ ਮਿਲਾ ਪਿਆਰੇ ਮਾਰਗੁ",
+   "hybrid": {
+    "verbatim_share": "3/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2535.53,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1101-1200",
+   "phrase": "EDBEBECB",
+   "length": 8,
+   "occurrences": 7,
+   "first_source": "ang-1114 — ਹਰਿ ਆਪਿ ਮਿਲਾਇਆ",
+   "hybrid": {
+    "verbatim_share": "6/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2535.53,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1101-1200",
+   "phrase": "FBFDCEAB",
+   "length": 8,
+   "occurrences": 7,
+   "first_source": "ang-1118 — ਕਾਮੁ ਕ੍ਰੋਧੁ ਲੋਭੁ ਮੋਹੁ",
+   "hybrid": {
+    "verbatim_share": "3/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2535.53,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1101-1200",
+   "phrase": "DFDDBDBGD",
+   "length": 9,
+   "occurrences": 6,
+   "first_source": "ang-1127 — ਭ੍ਰਮਨੁ ਕਰੈ ਰਾਮ ਨਾਮ ਬਿਨੁ",
+   "hybrid": {
+    "verbatim_share": "5/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 459.83,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1101-1200",
+   "phrase": "FDDBDBGDD",
+   "length": 9,
+   "occurrences": 6,
+   "first_source": "ang-1127 — ਕਰੈ ਰਾਮ ਨਾਮ ਬਿਨੁ ਸਾਂਤਿ",
+   "hybrid": {
+    "verbatim_share": "4/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 459.83,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1101-1200",
+   "phrase": "FDDBDBGD",
+   "length": 8,
+   "occurrences": 13,
+   "first_source": "ang-1127 — ਕਰੈ ਰਾਮ ਨਾਮ ਬਿਨੁ",
+   "hybrid": {
+    "verbatim_share": "10/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2535.53,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1101-1200",
+   "phrase": "BBDDGADED",
+   "length": 9,
+   "occurrences": 6,
+   "first_source": "ang-1127 — ਚਉਪਦੇ ਘਰੁ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+   "hybrid": {
+    "verbatim_share": "5/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 459.83,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1101-1200",
+   "phrase": "EDEDDBFE",
+   "length": 8,
+   "occurrences": 7,
+   "first_source": "ang-1134 — ਹਰਿ ਹਰਿ ਨਾਮੁ ਜਪਹੁ",
+   "hybrid": {
+    "verbatim_share": "2/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2535.53,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1201-1300",
+   "phrase": "DGADEDDB",
+   "length": 8,
+   "occurrences": 40,
+   "first_source": "ang-1202 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+   "hybrid": {
+    "verbatim_share": "39/40 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2601.35,
+     "letter_shuffle_max": 13,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1201-1300",
+   "phrase": "DAFDDDFBDBDBDD",
+   "length": 14,
+   "occurrences": 2,
+   "first_source": "ang-1205 — ਪ੍ਰਭ ਜਨ ਨਾਨਕ ਦਾਸ ਦਸਾਏ ਸਾਰਗ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.09,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1201-1300",
+   "phrase": "DDFDFDDDFFEDAD",
+   "length": 14,
+   "occurrences": 2,
+   "first_source": "ang-1216 — ਕਰਨ ਕਰਾਵਨ ਨਾਨਕ ਕੇ ਪ੍ਰਭ ਸੰਤਨ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.09,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1201-1300",
+   "phrase": "BEEBDBEBB",
+   "length": 9,
+   "occurrences": 7,
+   "first_source": "ang-1233 — ਮਹਲਾ ਅਸਟਪਦੀਆ",
+   "hybrid": {
+    "verbatim_share": "5/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 470.76,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1201-1300",
+   "phrase": "DAFDFFDGFD",
+   "length": 10,
+   "occurrences": 4,
+   "first_source": "ang-1238 — ਸਭੁ ਕਰਣਾ ਕਿਰਤੁ ਕਰਿ",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 85.19,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1201-1300",
+   "phrase": "FDBGDDEEBFDADB",
+   "length": 14,
+   "occurrences": 2,
+   "first_source": "ang-1239 — ਆਕਾਰੁ ਦਾਤਾ ਸੋ ਸਾਲਾਹੀਐ ਜਿ ਸਭਸੈ ਦੇ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.09,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "BDBDBDBD",
+   "length": 8,
+   "occurrences": 10,
+   "first_source": "ang-1301 — ਮੇਰਾ ਦੀਨ ਦਰਦ ਨਿਵਾਰਿ",
+   "hybrid": {
+    "verbatim_share": "1/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2601.9,
+     "letter_shuffle_max": 9,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 9,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "DFDBDDEDF",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-1301 — ਨਾਨਕ ਨਦਰਿ ਨਿਹਾਰਿ ਕਾਨੜਾ",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 470.05,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "BDDGADEDDBE",
+   "length": 11,
+   "occurrences": 4,
+   "first_source": "ang-1304 — ਘਰੁ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਪ੍ਰਭ",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 15.34,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "DGADEDDBE",
+   "length": 9,
+   "occurrences": 6,
+   "first_source": "ang-1304 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਪ੍ਰਭ",
+   "hybrid": {
+    "verbatim_share": "5/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 470.05,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "DGADEDDBF",
+   "length": 9,
+   "occurrences": 8,
+   "first_source": "ang-1304 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਜਗਤ",
+   "hybrid": {
+    "verbatim_share": "7/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 470.05,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "DGADEDDBB",
+   "length": 9,
+   "occurrences": 9,
+   "first_source": "ang-1307 — ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ ਐਸੋ",
+   "hybrid": {
+    "verbatim_share": "8/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 470.05,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "DBDBDBDBD",
+   "length": 9,
+   "occurrences": 7,
+   "first_source": "ang-1323 — ਪ੍ਰਸਾਦਿ ਰਾਮਾ ਰਮ ਰਾਮੋ ਸੁਨਿ",
+   "hybrid": {
+    "verbatim_share": "1/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 470.05,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "DBDBDBDB",
+   "length": 8,
+   "occurrences": 13,
+   "first_source": "ang-1308 — ਸਦਾ ਸਦਾ ਸਦਾ ਸਦਾ",
+   "hybrid": {
+    "verbatim_share": "1/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2601.9,
+     "letter_shuffle_max": 9,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 12,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "BEEDGADEDDB",
+   "length": 11,
+   "occurrences": 7,
+   "first_source": "ang-1312 — ਮਹਲਾ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+   "hybrid": {
+    "verbatim_share": "6/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 15.34,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "BEEDGADED",
+   "length": 9,
+   "occurrences": 8,
+   "first_source": "ang-1312 — ਮਹਲਾ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+   "hybrid": {
+    "verbatim_share": "6/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 470.05,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "EDGADEDDB",
+   "length": 9,
+   "occurrences": 8,
+   "first_source": "ang-1312 — ਮਹਲਾ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+   "hybrid": {
+    "verbatim_share": "7/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 470.05,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "ADDGADEDD",
+   "length": 9,
+   "occurrences": 6,
+   "first_source": "ang-1335 — ਬਿਭਾਸ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+   "hybrid": {
+    "verbatim_share": "5/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 470.05,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "DAFEBDBEEBD",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "ang-1320 — ਸਮਰਥੇ ਕਲਿਆਨ ਮਹਲਾ ਮੇਰੇ",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 15.34,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "DFDBFEBDG",
+   "length": 9,
+   "occurrences": 7,
+   "first_source": "ang-1319 — ਨਿਰਵੈਰੁ ਅਕਾਲ ਮੂਰਤਿ",
+   "hybrid": {
+    "verbatim_share": "6/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 470.05,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "DGBFDDAAD",
+   "length": 9,
+   "occurrences": 7,
+   "first_source": "ang-1319 — ਮੂਰਤਿ ਅਜੂਨੀ ਸੈਭੰ ਗੁਰ",
+   "hybrid": {
+    "verbatim_share": "6/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 470.05,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "GGDEFGEGE",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-1331 — ਬਖਸਹਿ ਜਾਤਿ ਪਤਿ ਹੋਇ",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 470.05,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "FGDEDFDBD",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-1334 — ਵਖਾਨੈ ਹਰਿ ਕਾ ਨਾਮੁ ਸਦਾ",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 470.05,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "GADDGADED",
+   "length": 9,
+   "occurrences": 6,
+   "first_source": "ang-1335 — ਬਿਭਾਸ ਸਤਿਗੁਰ ਪ੍ਰਸਾਦਿ",
+   "hybrid": {
+    "verbatim_share": "5/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 470.05,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "DADEDDBDD",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "ang-1346 — ਗਵਾਰ ਗੁਰ ਪਰਸਾਦੀ ਚੀਨਿੑਆ",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 470.05,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "EFDGFEDEDD",
+   "length": 10,
+   "occurrences": 5,
+   "first_source": "ang-1365 — ਪਵਨੁ ਝਕੋਲਨਹਾਰੁ ਸੰਤਹੁ",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 84.92,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Angs 1301-1400",
+   "phrase": "DADADADAD",
+   "length": 9,
+   "occurrences": 6,
+   "first_source": "ang-1371 — ਚਿਤਾਰੈ ਭੀ ਚੁਗੈ ਚੁਗਿ ਚੁਗਿ ਚਿਤਾਰੇ",
+   "hybrid": {
+    "verbatim_share": "4/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 470.05,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1401-1430",
+   "phrase": "DDFDDDBD",
+   "length": 8,
+   "occurrences": 13,
+   "first_source": "ang-1420 — ਵੀਸਰੈ ਜਿਨਿ ਸਿਰਿਆ ਸਭੁ",
+   "hybrid": {
+    "verbatim_share": "7/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 268.93,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1401-1430",
+   "phrase": "FEDDFDDD",
+   "length": 8,
+   "occurrences": 13,
+   "first_source": "ang-1424 — ਜੋਹਿ ਨ ਸਕੈ ਸਚੈ ਨਾਇ",
+   "hybrid": {
+    "verbatim_share": "7/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 268.93,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Angs 1401-1430",
+   "phrase": "BFDAFDFEDDFEDAF",
+   "length": 15,
+   "occurrences": 2,
+   "first_source": "ang-1426 — ਅਕਾਰਥ ਕੀਨੁ ਕਹੁ ਨਾਨਕ ਹਰਿ ਭਜੁ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (arm1_order)"
+}

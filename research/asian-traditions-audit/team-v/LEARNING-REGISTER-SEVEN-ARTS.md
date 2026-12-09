@@ -886,7 +886,108 @@ Deep Dive does not fire for Source 5.*
 
 ### Source 6 — The Guru Granth Sahib (V-09)
 
-— *open.*
+*Strand A's entries, entered 2026-12-08 from MAGVS-AUDIT.md
+§XIII on its landing (tally of record: 38 claims — VERIFIED 21
+· PARTED 15 · DESCRIBED 1 · FAILS 1; the zero-point pair
+G-33/G-34: the absolute "unchanged since 1708" FAILS on the
+recension evidence while the bounded Damdama-line form
+VERIFIES entire). Strand B's entries join them when its report
+lands. Queued only.*
+
+- **QG-1 · The Dasam Granth as a corpus** · Source 6, Strand A
+  · Punjabi/Gurmukhi · seat: a corpus seat with its own
+  authorship-question seat · met beside the Granth's own
+  canonical boundary.
+- **QG-2 · The Sarbloh Granth** · Source 6, Strand A ·
+  Punjabi/Gurmukhi · seat: a corpus seat · met at margin grade
+  only, printed as such.
+- **QG-3 · The Janamsakhi corpus** · Source 6, Strand A ·
+  Punjabi · seat: a hagiography-corpus seat · met as the
+  biography wells' own corpus.
+- **QG-4 · The Vars of Bhai Gurdas** · Source 6, Strand A ·
+  Punjabi · seat: the scribe's own corpus seat · met at the
+  Gurdas seats in the weighing.
+- **QG-5 · The Kartarpur Bir as a manuscript corpus** · Source
+  6, Strand A · Gurmukhi (manuscript) · seat: a manuscript
+  seat · met at G-03/G-04/G-05 — custody VERIFIED, identity
+  PARTED, access restricted and unpublished in photographs.
+- **QG-6 · The Damdama-line birs as manuscript corpora** ·
+  Source 6, Strand A · Gurmukhi (manuscript) · seat: with
+  QG-5 · met as the recension line G-34 verifies.
+- **QG-7 · The Banno-Khari Bir as a manuscript corpus** ·
+  Source 6, Strand A · Gurmukhi (manuscript) · seat: with
+  QG-5 · met as the recension carrying the extras whose
+  per-item authorship stands OPEN.
+- **QG-8 · The Bhatt Vahis** · Source 6, Strand A · Punjabi ·
+  seat: a bardic-register corpus seat · met as wells for the
+  contributor census.
+- **QG-9 · The rahit-nama literature** · Source 6, Strand A ·
+  Punjabi · seat: a code-literature seat · met at the
+  tradition's conduct boundary.
+- **QG-10 · The Goindval/Mohan pothis + the MS 1245 line** ·
+  Source 6, Strand A · Gurmukhi (manuscript) · seat:
+  pre-canonical witness seats · met in the compilation's
+  source record.
+- **QG-11 · The Gurbilas literature incl. the Suraj Granth**
+  · Source 6, Strand A · Punjabi (Braj) · seat: an
+  epic-hagiography corpus seat · met as wells (the Ragmala's
+  author seat is Santokh Singh's, not a colophon's).
+
+*Strand B's entries (from ABC-ANALYSIS.md's closing ledger,
+entered 2026-12-08 on its landing; queued only, none run):*
+
+- **QB6-1 · The Dasam Granth corpus** · Source 6, Strand B ·
+  Punjabi/Gurmukhi · seat: with QG-1 · met as the neighbouring
+  canon text, unseated.
+- **QB6-2 · The Open Granth corpus + its CC0 transliteration
+  layer as separate seats** · Source 6, Strand B ·
+  Gurmukhi + roman · seat: corpus/transliteration seats · met
+  in scouting (a scratch clone was NOT used as the seat — the
+  disposition printed in CORPUS-SEAT.md; the seated corpus
+  derives solely from the BaniDB API road).
+- **QB6-3 · The Shabad OS database** · Source 6, Strand B ·
+  seat: an instrument seat · met in scouting.
+- **QB6-4 · The GurbaniDB (Sikher) transliteration sets** ·
+  Source 6, Strand B · roman · seat: transliteration seats ·
+  met as the parallel-stream road not taken (the seated corpus
+  carries no transliteration; the Latin-filter ran over a
+  desk-generated transliteration, tier CONSTRUCTED, printed on
+  the reading's face).
+- **QB6-5 · The Banno witness as a distinct text** · Source
+  6, Strand B · Gurmukhi · seat: a recension-witness battery
+  seat (kin to QG-7) · met as a named witness, unseated.
+- **QB6-6 · The Damdama witness as a distinct text** · Source
+  6, Strand B · Gurmukhi · seat: with QB6-5 (kin to QG-6) ·
+  met as a named witness, unseated.
+- **QB6-7 · The Kartarpur witness** · Source 6, Strand B ·
+  Gurmukhi · seat: with QB6-5 (kin to QG-5) · met as a named
+  witness, unseated.
+- **QB6-8 · The gated SikhLibrary dataset** · Source 6,
+  Strand B · seat: a dataset seat · met as gated in scouting.
+
+*Strand B bloom, logged by the Heart (V-01) on receipt: the
+program's FIRST VALUE ARM TO RUN — ARM 2 (Painti-derived,
+DERIVED) ran for Gurmukhi, with its honest coordinate printed
+rather than hidden: because the derived bank's values ARE the
+order's positions, ARM 2's mod-7 partition is ARM 1's under a
+one-seat relabeling (identical TVDs and survivor counts,
+strings relabeled) — not independent evidence, stated on the
+arm's face. The ੴ exhibit stands at first rank: the Granth's
+first glyph is the digit ੧ (weighs 1 as a numeral) fused with
+ਓ — and ਓ is not one of the 35 Painti letters, so the fused
+glyph prints NOT-SEATED in the Painti bank; no sum seated, no
+doctrine seated. Pontifex: no exact bridge in any bank
+(VĀHIGURŪ 79 · SATINĀMU 80 · NĀNAK 56 · GRANTH 62 · SĀHIB 37 ·
+KHĀLSĀ 44 · SIKH 11 · MŪL 63 · MANTRA 83; near miss VĀHIGURŪ
+at distance 2 from 77). The Painti bank's full 35-letter table
+stands printed in PONTIFEX-WEIGHING.md — the same table Team
+IV's DOWAP weighing reads against; the cross-seat is the
+coordinator's to align when Team IV's number lands. Source 6
+ABC: Latin-filter UNBUILT (416,094 notes) · ARM 1 ORDER
+UNBUILT (969,379 notes) · ARM 2 VALUE UNBUILT (runs, DERIVED)
+— 360 survivors, all HYBRID-decomposed, RESIDUE: none
+surviving; NO CATCH — the Deep Dive does not fire for
+Source 6.*
 
 ### Source 7 — The Jain Agamas (V-27)
 
