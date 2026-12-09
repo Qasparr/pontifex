@@ -1,0 +1,918 @@
+{
+ "reading": "latin_filter",
+ "units": [
+  {
+   "unit": "Kojiki vol. 1 (upper)",
+   "notes": 10196,
+   "distribution": {
+    "notes": 10196,
+    "counts": {
+     "A": 5628,
+     "B": 298,
+     "C": 566,
+     "D": 331,
+     "E": 2443,
+     "F": 191,
+     "G": 739
+    },
+    "pct": {
+     "A": 55.2,
+     "B": 2.9,
+     "C": 5.6,
+     "D": 3.2,
+     "E": 24.0,
+     "F": 1.9,
+     "G": 7.2
+    },
+    "chi2": 145.56,
+    "chi2_p": 6.715597148967447e-29,
+    "tvd": 0.0469,
+    "test3": "JAPANESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 55.2,
+    "segments": 168,
+    "segment_agreement_pct": 78.6,
+    "tonal_concentration_pct": 100.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0469
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1851,
+    "sieve_i_identical_core": 13,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 1008,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 19317.24,
+     "expected_pairs_L10": 2682.03,
+     "distinct_repeats_L8plus": 1851
+    },
+    "survivors": [
+     {
+      "phrase": "AAAAECAAEEAAGEAAGGAAGCAAACAAAAEEAAAAGGAEACGAAAEEFAFAEAAEFAAGAAACEAAEEAAAAAAEGAAEAEEAAAAAEAEEAGAAAAEAA",
+      "length": 101,
+      "occurrences": 2,
+      "first_source": "para91 — 爾著其御刀前之血 走就湯津石村 所成神名石拆神 次根拆神 次石筒之男神 三神次著御刀本血亦走就湯津石村 所成神名 甕速日神 次樋速日神 次建御雷之男神 亦名建布都神 布都二字以音 下效此亦名豐布都神 三神次集御刀之手上血 自手俣漏出 所成神名 訓漏云久伎闇淤加美神 淤以下三字以音 下效此次闇御津羽神 上件自石拆神以下 闇御津羽神以前 并八神者 因御刀所生之神者也",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      },
+      "family_accounting": {
+       "occurrences_found": 2,
+       "in_variant_segments": 0,
+       "in_song_frame_segments": 0
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Kojiki vol. 2 (middle)",
+   "notes": 11158,
+   "distribution": {
+    "notes": 11158,
+    "counts": {
+     "A": 6035,
+     "B": 470,
+     "C": 764,
+     "D": 380,
+     "E": 2553,
+     "F": 199,
+     "G": 757
+    },
+    "pct": {
+     "A": 54.1,
+     "B": 4.2,
+     "C": 6.8,
+     "D": 3.4,
+     "E": 22.9,
+     "F": 1.8,
+     "G": 6.8
+    },
+    "chi2": 127.84,
+    "chi2_p": 3.663362524655941e-25,
+    "tvd": 0.035,
+    "test3": "JAPANESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 54.1,
+    "segments": 138,
+    "segment_agreement_pct": 87.7,
+    "tonal_concentration_pct": 72.9,
+    "stability_criteria_met": true,
+    "tvd": 0.035
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1842,
+    "sieve_i_identical_core": 7,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 919,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 16561.9,
+     "expected_pairs_L10": 2115.16,
+     "distinct_repeats_L8plus": 1842
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Kojiki vol. 3 (lower)",
+   "notes": 7323,
+   "distribution": {
+    "notes": 7323,
+    "counts": {
+     "A": 4203,
+     "B": 310,
+     "C": 334,
+     "D": 294,
+     "E": 1643,
+     "F": 104,
+     "G": 435
+    },
+    "pct": {
+     "A": 57.4,
+     "B": 4.2,
+     "C": 4.6,
+     "D": 4.0,
+     "E": 22.4,
+     "F": 1.4,
+     "G": 5.9
+    },
+    "chi2": 182.81,
+    "chi2_p": 8.572133574482578e-37,
+    "tvd": 0.0608,
+    "test3": "JAPANESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 57.4,
+    "segments": 163,
+    "segment_agreement_pct": 89.0,
+    "tonal_concentration_pct": 95.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0608
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1276,
+    "sieve_i_identical_core": 5,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 706,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 14019.95,
+     "expected_pairs_L10": 2119.98,
+     "distinct_repeats_L8plus": 1276
+    },
+    "survivors": [
+     {
+      "phrase": "AAAAAAAAA",
+      "length": 9,
+      "occurrences": 67,
+      "first_source": "para6 — 又役秦人 作茨田堤 及茨田三宅",
+      "hybrid": {
+       "verbatim_share": "3/67 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 5451.79,
+        "letter_shuffle_max": 62,
+        "word_shuffle_max": 63
+       },
+       "residue_occurrences": 64,
+       "residue_faces": true
+      },
+      "family_accounting": {
+       "occurrences_found": 67,
+       "in_variant_segments": 0,
+       "in_song_frame_segments": 24
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Nihon Shoki vols. 1–5",
+   "notes": 21561,
+   "distribution": {
+    "notes": 21561,
+    "counts": {
+     "A": 11200,
+     "B": 679,
+     "C": 1496,
+     "D": 620,
+     "E": 5347,
+     "F": 553,
+     "G": 1666
+    },
+    "pct": {
+     "A": 51.9,
+     "B": 3.1,
+     "C": 6.9,
+     "D": 2.9,
+     "E": 24.8,
+     "F": 2.6,
+     "G": 7.7
+    },
+    "chi2": 283.84,
+    "chi2_p": 2.3683511633679076e-58,
+    "tvd": 0.0462,
+    "test3": "JAPANESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 51.9,
+    "segments": 212,
+    "segment_agreement_pct": 93.4,
+    "tonal_concentration_pct": 35.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0462
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4350,
+    "sieve_i_identical_core": 20,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 2232,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 46184.89,
+     "expected_pairs_L10": 5483.31,
+     "distinct_repeats_L8plus": 4350
+    },
+    "survivors": [
+     {
+      "phrase": "GAAAAEACACCEEGECGACGA",
+      "length": 21,
+      "occurrences": 2,
+      "first_source": "para80 — 號正哉吾勝勝速日天忍骨尊 次天津彥根命 次活津彥根命 次天穂日命",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.04,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      },
+      "family_accounting": {
+       "occurrences_found": 2,
+       "in_variant_segments": 2,
+       "in_song_frame_segments": 0
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Nihon Shoki vols. 6–10",
+   "notes": 15118,
+   "distribution": {
+    "notes": 15118,
+    "counts": {
+     "A": 7742,
+     "B": 617,
+     "C": 923,
+     "D": 515,
+     "E": 3638,
+     "F": 433,
+     "G": 1250
+    },
+    "pct": {
+     "A": 51.2,
+     "B": 4.1,
+     "C": 6.1,
+     "D": 3.4,
+     "E": 24.1,
+     "F": 2.9,
+     "G": 8.3
+    },
+    "chi2": 225.95,
+    "chi2_p": 5.609041898676882e-46,
+    "tvd": 0.0421,
+    "test3": "JAPANESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 51.2,
+    "segments": 218,
+    "segment_agreement_pct": 93.6,
+    "tonal_concentration_pct": 21.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0421
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2285,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 1057,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 17837.75,
+     "expected_pairs_L10": 1993.78,
+     "distinct_repeats_L8plus": 2285
+    },
+    "survivors": [
+     {
+      "phrase": "AAAAAAAAAAEAAA",
+      "length": 14,
+      "occurrences": 5,
+      "first_source": "para68 — 新羅王子天日槍初來之時 將來寶物今有但馬 元爲國人見貴 則爲神寶也",
+      "hybrid": {
+       "verbatim_share": "1/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 24.91,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      },
+      "family_accounting": {
+       "occurrences_found": 5,
+       "in_variant_segments": 0,
+       "in_song_frame_segments": 2
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAEAAA",
+      "length": 15,
+      "occurrences": 4,
+      "first_source": "para68 — 新羅王子天日槍初來之時 將來寶物今有但馬 元爲國人見貴 則爲神寶也",
+      "hybrid": {
+       "verbatim_share": "1/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 8.33,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      },
+      "family_accounting": {
+       "occurrences_found": 4,
+       "in_variant_segments": 0,
+       "in_song_frame_segments": 1
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Nihon Shoki vols. 11–15",
+   "notes": 17835,
+   "distribution": {
+    "notes": 17835,
+    "counts": {
+     "A": 9060,
+     "B": 824,
+     "C": 956,
+     "D": 796,
+     "E": 4185,
+     "F": 579,
+     "G": 1435
+    },
+    "pct": {
+     "A": 50.8,
+     "B": 4.6,
+     "C": 5.4,
+     "D": 4.5,
+     "E": 23.5,
+     "F": 3.2,
+     "G": 8.0
+    },
+    "chi2": 440.8,
+    "chi2_p": 4.6748948314818456e-92,
+    "tvd": 0.0497,
+    "test3": "JAPANESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 50.8,
+    "segments": 244,
+    "segment_agreement_pct": 86.9,
+    "tonal_concentration_pct": 7.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0497
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2660,
+    "sieve_i_identical_core": 6,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 1043,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 21103.29,
+     "expected_pairs_L10": 2264.92,
+     "distinct_repeats_L8plus": 2660
+    },
+    "survivors": [
+     {
+      "phrase": "AAEAAAAAAAEAAAAAAAAAAAB",
+      "length": 23,
+      "occurrences": 2,
+      "first_source": "para50 — 阿珥豫區望阿羅儒 天皇又歌曰 阿佐豆磨能 避箇能烏瑳箇烏 箇多那耆珥 瀰致喩區茂能茂",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      },
+      "family_accounting": {
+       "occurrences_found": 2,
+       "in_variant_segments": 0,
+       "in_song_frame_segments": 1
+      }
+     },
+     {
+      "phrase": "AAAAAAAEAAAAAAAAA",
+      "length": 17,
+      "occurrences": 3,
+      "first_source": "para42 — 自南門直指之至丹比邑 又掘大溝於感玖 乃引石河水而潤上鈴鹿 下鈴鹿 上豐浦 下豐浦 四處郊原",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.92,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      },
+      "family_accounting": {
+       "occurrences_found": 3,
+       "in_variant_segments": 0,
+       "in_song_frame_segments": 1
+      }
+     },
+     {
+      "phrase": "AAAAAEAAAAAAAAAAA",
+      "length": 17,
+      "occurrences": 3,
+      "first_source": "para50 — 天皇又歌曰 阿佐豆磨能 避箇能烏瑳箇烏 箇多那耆珥",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.92,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      },
+      "family_accounting": {
+       "occurrences_found": 3,
+       "in_variant_segments": 0,
+       "in_song_frame_segments": 1
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Nihon Shoki vols. 16–20",
+   "notes": 17299,
+   "distribution": {
+    "notes": 17299,
+    "counts": {
+     "A": 8735,
+     "B": 823,
+     "C": 944,
+     "D": 923,
+     "E": 3912,
+     "F": 598,
+     "G": 1364
+    },
+    "pct": {
+     "A": 50.5,
+     "B": 4.8,
+     "C": 5.5,
+     "D": 5.3,
+     "E": 22.6,
+     "F": 3.5,
+     "G": 7.9
+    },
+    "chi2": 626.16,
+    "chi2_p": 5.310571489724045e-132,
+    "tvd": 0.0571,
+    "test3": "JAPANESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 50.5,
+    "segments": 259,
+    "segment_agreement_pct": 91.9,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0571
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2381,
+    "sieve_i_identical_core": 5,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 878,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 17109.34,
+     "expected_pairs_L10": 1769.22,
+     "distinct_repeats_L8plus": 2381
+    },
+    "survivors": [
+     {
+      "phrase": "AAAADAEDAEBEAAADAEDAEAE",
+      "length": 23,
+      "occurrences": 2,
+      "first_source": "para4 — 是月 以大伴金村大連爲大連 物部麁鹿火大連爲大連並如故",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      },
+      "family_accounting": {
+       "occurrences_found": 2,
+       "in_variant_segments": 0,
+       "in_song_frame_segments": 0
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Nihon Shoki vols. 21–25",
+   "notes": 20668,
+   "distribution": {
+    "notes": 20668,
+    "counts": {
+     "A": 10542,
+     "B": 847,
+     "C": 1203,
+     "D": 1107,
+     "E": 4616,
+     "F": 674,
+     "G": 1679
+    },
+    "pct": {
+     "A": 51.0,
+     "B": 4.1,
+     "C": 5.8,
+     "D": 5.4,
+     "E": 22.3,
+     "F": 3.3,
+     "G": 8.1
+    },
+    "chi2": 627.47,
+    "chi2_p": 2.7687947884178784e-132,
+    "tvd": 0.0514,
+    "test3": "JAPANESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 51.0,
+    "segments": 604,
+    "segment_agreement_pct": 87.3,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0514
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 3054,
+    "sieve_i_identical_core": 4,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 1196,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 26990.35,
+     "expected_pairs_L10": 2861.63,
+     "distinct_repeats_L8plus": 3054
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Nihon Shoki vols. 26–30",
+   "notes": 25153,
+   "distribution": {
+    "notes": 25153,
+    "counts": {
+     "A": 13447,
+     "B": 831,
+     "C": 1689,
+     "D": 1247,
+     "E": 5177,
+     "F": 682,
+     "G": 2080
+    },
+    "pct": {
+     "A": 53.5,
+     "B": 3.3,
+     "C": 6.7,
+     "D": 5.0,
+     "E": 20.6,
+     "F": 2.7,
+     "G": 8.3
+    },
+    "chi2": 519.89,
+    "chi2_p": 4.364614455173928e-109,
+    "tvd": 0.0489,
+    "test3": "JAPANESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 53.5,
+    "segments": 1466,
+    "segment_agreement_pct": 85.3,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0489
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4661,
+    "sieve_i_identical_core": 22,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 2267,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 61707.07,
+     "expected_pairs_L10": 7292.51,
+     "distinct_repeats_L8plus": 4661
+    },
+    "survivors": []
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [
+  "Kojiki vol. 3 (lower)"
+ ],
+ "notfreq_units": [],
+ "musical_units": [
+  "Kojiki vol. 1 (upper)",
+  "Kojiki vol. 3 (lower)",
+  "Nihon Shoki vols. 1–5",
+  "Nihon Shoki vols. 6–10",
+  "Nihon Shoki vols. 11–15",
+  "Nihon Shoki vols. 16–20"
+ ],
+ "survivors": [
+  {
+   "unit": "Kojiki vol. 1 (upper)",
+   "phrase": "AAAAECAAEEAAGEAAGGAAGCAAACAAAAEEAAAAGGAEACGAAAEEFAFAEAAEFAAGAAACEAAEEAAAAAAEGAAEAEEAAAAAEAEEAGAAAAEAA",
+   "length": 101,
+   "occurrences": 2,
+   "first_source": "para91 — 爾著其御刀前之血 走就湯津石村 所成神名石拆神 次根拆神 次石筒之男神 三神次著御刀本血亦走就湯津石村 所成神名 甕速日神 次樋速日神 次建御雷之男神 亦名建布都神 布都二字以音 下效此亦名豐布都神 三神次集御刀之手上血 自手俣漏出 所成神名 訓漏云久伎闇淤加美神 淤以下三字以音 下效此次闇御津羽神 上件自石拆神以下 闇御津羽神以前 并八神者 因御刀所生之神者也",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   },
+   "family_accounting": {
+    "occurrences_found": 2,
+    "in_variant_segments": 0,
+    "in_song_frame_segments": 0
+   }
+  },
+  {
+   "unit": "Kojiki vol. 3 (lower)",
+   "phrase": "AAAAAAAAA",
+   "length": 9,
+   "occurrences": 67,
+   "first_source": "para6 — 又役秦人 作茨田堤 及茨田三宅",
+   "hybrid": {
+    "verbatim_share": "3/67 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 5451.79,
+     "letter_shuffle_max": 62,
+     "word_shuffle_max": 63
+    },
+    "residue_occurrences": 64,
+    "residue_faces": true
+   },
+   "family_accounting": {
+    "occurrences_found": 67,
+    "in_variant_segments": 0,
+    "in_song_frame_segments": 24
+   }
+  },
+  {
+   "unit": "Nihon Shoki vols. 1–5",
+   "phrase": "GAAAAEACACCEEGECGACGA",
+   "length": 21,
+   "occurrences": 2,
+   "first_source": "para80 — 號正哉吾勝勝速日天忍骨尊 次天津彥根命 次活津彥根命 次天穂日命",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.04,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   },
+   "family_accounting": {
+    "occurrences_found": 2,
+    "in_variant_segments": 2,
+    "in_song_frame_segments": 0
+   }
+  },
+  {
+   "unit": "Nihon Shoki vols. 6–10",
+   "phrase": "AAAAAAAAAAEAAA",
+   "length": 14,
+   "occurrences": 5,
+   "first_source": "para68 — 新羅王子天日槍初來之時 將來寶物今有但馬 元爲國人見貴 則爲神寶也",
+   "hybrid": {
+    "verbatim_share": "1/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 24.91,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   },
+   "family_accounting": {
+    "occurrences_found": 5,
+    "in_variant_segments": 0,
+    "in_song_frame_segments": 2
+   }
+  },
+  {
+   "unit": "Nihon Shoki vols. 6–10",
+   "phrase": "AAAAAAAAAAAEAAA",
+   "length": 15,
+   "occurrences": 4,
+   "first_source": "para68 — 新羅王子天日槍初來之時 將來寶物今有但馬 元爲國人見貴 則爲神寶也",
+   "hybrid": {
+    "verbatim_share": "1/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 8.33,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   },
+   "family_accounting": {
+    "occurrences_found": 4,
+    "in_variant_segments": 0,
+    "in_song_frame_segments": 1
+   }
+  },
+  {
+   "unit": "Nihon Shoki vols. 11–15",
+   "phrase": "AAEAAAAAAAEAAAAAAAAAAAB",
+   "length": 23,
+   "occurrences": 2,
+   "first_source": "para50 — 阿珥豫區望阿羅儒 天皇又歌曰 阿佐豆磨能 避箇能烏瑳箇烏 箇多那耆珥 瀰致喩區茂能茂",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   },
+   "family_accounting": {
+    "occurrences_found": 2,
+    "in_variant_segments": 0,
+    "in_song_frame_segments": 1
+   }
+  },
+  {
+   "unit": "Nihon Shoki vols. 11–15",
+   "phrase": "AAAAAAAEAAAAAAAAA",
+   "length": 17,
+   "occurrences": 3,
+   "first_source": "para42 — 自南門直指之至丹比邑 又掘大溝於感玖 乃引石河水而潤上鈴鹿 下鈴鹿 上豐浦 下豐浦 四處郊原",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.92,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   },
+   "family_accounting": {
+    "occurrences_found": 3,
+    "in_variant_segments": 0,
+    "in_song_frame_segments": 1
+   }
+  },
+  {
+   "unit": "Nihon Shoki vols. 11–15",
+   "phrase": "AAAAAEAAAAAAAAAAA",
+   "length": 17,
+   "occurrences": 3,
+   "first_source": "para50 — 天皇又歌曰 阿佐豆磨能 避箇能烏瑳箇烏 箇多那耆珥",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.92,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   },
+   "family_accounting": {
+    "occurrences_found": 3,
+    "in_variant_segments": 0,
+    "in_song_frame_segments": 1
+   }
+  },
+  {
+   "unit": "Nihon Shoki vols. 16–20",
+   "phrase": "AAAADAEDAEBEAAADAEDAEAE",
+   "length": 23,
+   "occurrences": 2,
+   "first_source": "para4 — 是月 以大伴金村大連爲大連 物部麁鹿火大連爲大連並如故",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   },
+   "family_accounting": {
+    "occurrences_found": 2,
+    "in_variant_segments": 0,
+    "in_song_frame_segments": 0
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (latin_filter)"
+}

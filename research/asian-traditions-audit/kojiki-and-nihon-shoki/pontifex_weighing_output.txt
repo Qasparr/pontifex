@@ -1,0 +1,48 @@
+PONTIFEX WEIGHING — KOJIKI & NIHON SHOKI (Japanese)
+================================================================
+
+I. THE IROHA PANGRAM VERIFICATION (mechanical)
+Poem as seated: いろはにほへとちりぬるをわかよたれそつねならむうゐのおくやまけふこえてあさきゆめみしゑひもせす
+Poem length: 47 kana
+Distinct kana: 47
+Every kana used exactly once: True
+Counts other than 1: none
+VERDICT: the seated iroha is a TRUE PANGRAM — 47 kana, each exactly once.
+
+II. THE TWO ORDERS, AND THEIR PARTING (coordinate)
+Iroha (47): い ろ は に ほ へ と ち り ぬ る を わ か よ た れ そ つ ね な ら む う ゐ の お く や ま け ふ こ え て あ さ き ゆ め み し ゑ ひ も せ す
+Gojuon (46): あ い う え お か き く け こ さ し す せ そ た ち つ て と な に ぬ ね の は ひ ふ へ ほ ま み む め も や ゆ よ ら り る れ ろ わ を ん
+In iroha, not in gojuon basic table: ['ゐ', 'ゑ']
+In gojuon, not in iroha: ['ん']
+Shared kana: 45; seated at the SAME position in both orders: 2 ['た', 'な']; at DIFFERENT positions: 43
+First parting kana (in iroha sequence): い — iroha 1 vs gojuon 2
+The parting is total in substance: the iroha is a poem that happens to order the kana; the gojuon is a grid (vowel rows x consonant rows). They agree on the inventory (less wi/we vs n) and on almost no seat.
+
+III. THE SEAT-WORDS (iroha-position bank DERIVED; English ordinal companion)
+コジキ (KOJIKI) — the Kojiki's own name in kana
+  iroha-position (DERIVED): 33+42+38 = 113
+  English ordinal: 11+15+10+9+11+9 = 65
+ニホンショキ (NIHONSHOKI) — the Nihon Shoki's own name in kana
+  iroha-position (DERIVED): 4+5+—+42+—+38 = 89 PARTIAL — ['ん', 'ょ'] carries NO iroha seat (the syllabic nasal stands outside the classical 47); the sum is the seated letters' sum, printed partial, never completed by force
+  English ordinal: 14+9+8+15+14+19+8+15+11+9 = 122
+アマテラス (AMATERASU) — Amaterasu — the sun goddess at both works' head
+  iroha-position (DERIVED): 36+30+35+22+47 = 170
+  English ordinal: 1+13+1+20+5+18+1+19+21 = 99
+スサノオ (SUSANOO) — Susanoo — the storm god, her brother
+  iroha-position (DERIVED): 47+37+26+27 = 137
+  English ordinal: 19+21+19+1+14+15+15 = 104
+カミ (KAMI) — kami — the gods themselves, the works' subject
+  iroha-position (DERIVED): 14+41 = 55
+  English ordinal: 11+1+13+9 = 34
+タマ (TAMA) — tama — spirit / jewel, the seat-word of the soul
+  iroha-position (DERIVED): 16+30 = 46
+  English ordinal: 20+1+13+1 = 35
+
+IV. THE KANJI SEATS — CHINESE-BANK COMPARISON ONLY (labelled; never Japanese's own value system)
+古事記 (KOJIKI) — 古: radical 30, residual 2, total strokes 5; 事: radical 6, residual 7, total strokes 8; 記: radical 149, residual 3, total strokes 10
+  stroke-count bank (DERIVED, Chinese-bank comparison): 23
+日本書紀 (NIHONSHOKI) — 日: radical 72, residual 0, total strokes 4; 本: radical 75, residual 1, total strokes 5; 書: radical 73, residual 6, total strokes 10; 紀: radical 120, residual 3, total strokes 9
+  stroke-count bank (DERIVED, Chinese-bank comparison): 28
+
+V. BRIDGES AND FINDS (exact agreement only)
+No exact bridge and no near miss within distance 2, in any bank printed.

@@ -792,7 +792,97 @@ none; NO CATCH — the Deep Dive does not fire for Source 4.*
 
 ### Source 5 — The Kojiki & Nihon Shoki (V-06 + V-26)
 
-— *open.*
+*Strand A's entries, entered 2026-12-08 from MAGVS-AUDIT.md
+§XIII on its landing (tally of record: 38 claims — VERIFIED 25
+· PARTED 7 · DESCRIBED 5 · FAILS 1; the pair K-21/K-22 the
+audit's zero-point exhibit: the texts' own Jinmu arithmetic
+DESCRIBED complete as arithmetic, FAILS as history at three
+coordinates). Strand B's entries join them when its report
+lands. Queued only.*
+
+- **QK-1 · The Fudoki corpus (Izumo Fudoki entire + the
+  Harima/Hizen/Bungo/Hitachi fragments)** · Source 5, Strand A
+  · Japanese · seat: a gazetteer-corpus seat · met as the 713
+  edict's surviving yield beside the two chronicles.
+- **QK-2 · The Shoku Nihongi** · Source 5, Strand A · Japanese
+  (kanbun) · seat: the second national history's own seat ·
+  met as the Shoki's successor and its 720 attestation well.
+- **QK-3 · The Rikkokushi line beyond the first** · Source 5,
+  Strand A · Japanese (kanbun) · seat: a chronicle-line seat ·
+  met as the series the Shoki opens.
+- **QK-4 · The Man'yōshū as a corpus** · Source 5, Strand A ·
+  Japanese · seat: a poetry-corpus seat (the man'yōgana
+  instrument's own book) · met as the Kojiki's first external
+  attestation and the script seat's witness.
+- **QK-5 · The Engishiki** · Source 5, Strand A · Japanese ·
+  seat: a ritual-code corpus seat · met as the Norito's
+  container (see QK-7).
+- **QK-6 · The Kogo Shūi** · Source 5, Strand A · Japanese ·
+  seat: a rival-tradition corpus seat (the Imbe house's
+  answer) · met in the common-pool weighing at K-24.
+- **QK-7 · The Norito corpus inside the Engishiki** · Source
+  5, Strand A · Japanese · seat: a liturgy-corpus seat ·
+  entered separately from its container QK-5, the double entry
+  printed as such.
+- **QK-8 · The Sendai Kuji Hongi** · Source 5, Strand A ·
+  Japanese · seat: a hard forgery-question seat of its own ·
+  met at K-25 — the Heian forgery that outranked the Kojiki in
+  its own house for centuries.
+- **QK-9 · The Baekje source records surviving only in Shoki
+  quotation** · Source 5, Strand A · Korean records in kanbun
+  quotation · seat: a quoted-corpus seat (texts surviving only
+  inside another text) · met in the Shoki's source record.
+- **QK-10 · The lost-source seat entire (Teiki · Kyūji ·
+  Tennōki · Kokki + the Shoki's lost genealogy volume)** ·
+  Source 5, Strand A · Japanese (lost) · seat: a marked seat,
+  no corpus — a loss-register seat of the program's purest
+  form (kin to QV-15/QP-15/QD-10) · met at K-08/K-09, parted
+  in the weighing, contents unrecoverable.
+
+*Strand B's entries (from ABC-ANALYSIS.md's closing ledger,
+entered 2026-12-08 on its landing; queued only, none run):*
+
+- **QB5-1 · The Fudoki texts as battery seats** · Source 5,
+  Strand B · Japanese · seat: with QK-1 · met as the
+  gazetteer corpus beside the seated chronicles.
+- **QB5-2 · The Man'yōshū corpus** · Source 5, Strand B ·
+  Japanese · seat: with QK-4 · met as the man'yōgana
+  instrument's own book, unrun.
+- **QB5-3 · Kana-bearing editions as separate seats** ·
+  Source 5, Strand B · Japanese · seat: the ARM 1 completion
+  seats — above all a kana-bearing Nihon Shoki, whose absence
+  is ARM 1's printed NOT REACHED coordinate for that work ·
+  met as the Aozora ruby Kojiki's counterpart-need.
+- **QB5-4 · The JTI corpus entire** · Source 5, Strand B ·
+  Japanese texts in digital seats · seat: a digital-corpus
+  seat · met as NOT REACHED (site live; its texts index
+  carries no Nihon Shoki; probe path 404).
+- **QB5-5 · The Kokushi Taikei transcriptions (NDL seats)** ·
+  Source 5, Strand B · Japanese · seat: edition seats · met
+  as NOT REACHED — the ja.wikisource pages under that name
+  are stubs (214/220 chars, no text).
+- **QB5-6 · The Nihon Shoki Shiki commentary** · Source 5,
+  Strand B · Japanese · seat: a commentary-corpus seat · met
+  in the Shoki's transmission record.
+- **QB5-7 · The standalone preface pages as independent
+  witnesses** · Source 5, Strand B · Japanese · seat:
+  witness seats · met as two files seated beside the Kojiki's
+  three volumes in the corpus fetch.
+
+*Strand B bloom, logged by the Heart (V-01) on receipt: the
+IROHA PANGRAM verifies mechanically — 47 kana, 47 distinct,
+each exactly once (Pontifex exhibit of the first rank, printed
+in PONTIFEX-WEIGHING.md). Pontifex otherwise: no bridge and no
+near miss within distance 2 in any bank （コジキ 113 · ニホン
+ショキ 89 PARTIAL — ん and ょ carry no iroha seat, printed
+partial, never forced · アマテラス 170 · スサノオ 137 · カミ
+55 · タマ 46, DERIVED iroha-position bank). Source 5 ABC:
+Latin-filter UNBUILT (146,311 notes, 9 survivors) · ARM 1
+ORDER UNBUILT over the Aozora kana stream (71,156 notes, 0
+survivors; the Nihon Shoki kana seat NOT REACHED, printed) ·
+ARM 2 VALUE NOT-SEATED per §V — all 9 survivors
+HYBRID-decomposed, RESIDUE: none surviving; NO CATCH — the
+Deep Dive does not fire for Source 5.*
 
 ### Source 6 — The Guru Granth Sahib (V-09)
 

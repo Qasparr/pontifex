@@ -1,0 +1,179 @@
+{
+ "reading": "arm1_order",
+ "units": [
+  {
+   "unit": "Kojiki (Aozora kana seat) vol. 1 (upper)",
+   "notes": 25981,
+   "distribution": {
+    "notes": 25981,
+    "counts": {
+     "A": 2181,
+     "B": 4718,
+     "C": 3174,
+     "D": 3076,
+     "E": 6281,
+     "F": 1212,
+     "G": 5339
+    },
+    "pct": {
+     "A": 8.4,
+     "B": 18.2,
+     "C": 12.2,
+     "D": 11.8,
+     "E": 24.2,
+     "F": 4.7,
+     "G": 20.5
+    },
+    "chi2": 20.39,
+    "chi2_p": 0.0023594918696139603,
+    "tvd": 0.0109,
+    "test3": "JAPANESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 24.2,
+    "segments": 606,
+    "segment_agreement_pct": 52.3,
+    "tonal_concentration_pct": 51.5,
+    "stability_criteria_met": false,
+    "tvd": 0.0109
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 939,
+    "sieve_i_identical_core": 6,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 341,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 256.16,
+     "expected_pairs_L10": 7.56,
+     "distinct_repeats_L8plus": 939
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Kojiki (Aozora kana seat) vol. 2 (middle)",
+   "notes": 27714,
+   "distribution": {
+    "notes": 27714,
+    "counts": {
+     "A": 2318,
+     "B": 5026,
+     "C": 3291,
+     "D": 3208,
+     "E": 6659,
+     "F": 1471,
+     "G": 5741
+    },
+    "pct": {
+     "A": 8.4,
+     "B": 18.1,
+     "C": 11.9,
+     "D": 11.6,
+     "E": 24.0,
+     "F": 5.3,
+     "G": 20.7
+    },
+    "chi2": 23.91,
+    "chi2_p": 0.0005420665403020001,
+    "tvd": 0.009,
+    "test3": "JAPANESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 24.0,
+    "segments": 747,
+    "segment_agreement_pct": 42.6,
+    "tonal_concentration_pct": 30.4,
+    "stability_criteria_met": false,
+    "tvd": 0.009
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1193,
+    "sieve_i_identical_core": 13,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 481,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 278.59,
+     "expected_pairs_L10": 8.13,
+     "distinct_repeats_L8plus": 1193
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Kojiki (Aozora kana seat) vol. 3 (lower)",
+   "notes": 17461,
+   "distribution": {
+    "notes": 17461,
+    "counts": {
+     "A": 1438,
+     "B": 3223,
+     "C": 2110,
+     "D": 2039,
+     "E": 4026,
+     "F": 848,
+     "G": 3777
+    },
+    "pct": {
+     "A": 8.2,
+     "B": 18.5,
+     "C": 12.1,
+     "D": 11.7,
+     "E": 23.1,
+     "F": 4.9,
+     "G": 21.6
+    },
+    "chi2": 18.35,
+    "chi2_p": 0.005423128422978857,
+    "tvd": 0.0135,
+    "test3": "JAPANESE FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 23.1,
+    "segments": 714,
+    "segment_agreement_pct": 37.4,
+    "tonal_concentration_pct": 25.6,
+    "stability_criteria_met": false,
+    "tvd": 0.0135
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 572,
+    "sieve_i_identical_core": 9,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 233,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 113.47,
+     "expected_pairs_L10": 3.33,
+     "distinct_repeats_L8plus": 572
+    },
+    "survivors": []
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [],
+ "notfreq_units": [],
+ "musical_units": [],
+ "survivors": [],
+ "verdict": "UNBUILT as a hidden ABC tune (arm1_order)"
+}

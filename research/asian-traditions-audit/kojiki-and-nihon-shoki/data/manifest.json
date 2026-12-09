@@ -1,0 +1,281 @@
+{
+ "roads": {
+  "ja_kojiki": {
+   "host": "ja.wikisource.org",
+   "title": "古事記 (国史大系)",
+   "wikitext_chars": 214,
+   "outcome": "STUB — header templates only, no text; NOT REACHED as a text road"
+  },
+  "ja_nihonshoki": {
+   "host": "ja.wikisource.org",
+   "title": "日本書紀 (国史大系)",
+   "wikitext_chars": 220,
+   "outcome": "STUB — header templates only, no text; NOT REACHED as a text road"
+  },
+  "jti_nihonshoki": {
+   "url": "https://jti.lib.virginia.edu/japanese/nihonshoki/nihonshoki.html",
+   "fetched_chars": 236,
+   "outcome": "fetched — see CORPUS-SEAT.md"
+  },
+  "aozora_kojiki": {
+   "url": "https://www.aozora.gr.jp/cards/001518/files/51731_ruby_50520.zip",
+   "zip_bytes": 129120,
+   "zip_sha256": "dce26e328da0598728dbfbf0baf76e4640212320da46fe2df78fc3c21afb2dc1"
+  }
+ },
+ "files": [
+  {
+   "file": "corpus/kojiki/preface.wikitext.txt",
+   "bytes": 3714,
+   "sha256": "28f04c269e02abbcba28ba2dd81b52633ef0497c5f3cadb3d2d5ab69535d9f8e",
+   "chars": 1254,
+   "title": "古事記/序"
+  },
+  {
+   "file": "corpus/kojiki/preface_b.wikitext.txt",
+   "bytes": 3338,
+   "sha256": "25088414b1e9ff2aa65e370758266bd936dd4b4af36c5ec78f099d842a334a1b",
+   "chars": 1126,
+   "title": "古事記/序文"
+  },
+  {
+   "file": "corpus/kojiki/vol1.wikitext.txt",
+   "bytes": 64383,
+   "sha256": "6004008aa837ff864e307dd99f02add25664243027aee48c5023f2e12f81f325",
+   "chars": 23708,
+   "title": "古事記/上卷"
+  },
+  {
+   "file": "corpus/kojiki/vol2.wikitext.txt",
+   "bytes": 68200,
+   "sha256": "0fe6fbc4758044f810f7439435f888995d1f6befdfdcf06b7d01711a74db277b",
+   "chars": 24720,
+   "title": "古事記/中卷"
+  },
+  {
+   "file": "corpus/kojiki/vol3.wikitext.txt",
+   "bytes": 43107,
+   "sha256": "d033e8c6afb3d327ddfdb072d742306cc825196bbb58f3602ebd63f054aaf8db",
+   "chars": 15873,
+   "title": "古事記/下卷"
+  },
+  {
+   "file": "corpus/nihonshoki/vol01.wikitext.txt",
+   "bytes": 40575,
+   "sha256": "4d23756e9d87bcc6d5fc9153185a4b4f95ee901b6f83a368ebad4e5765d19b2a",
+   "chars": 13873,
+   "title": "日本書紀/卷第一"
+  },
+  {
+   "file": "corpus/nihonshoki/vol02.wikitext.txt",
+   "bytes": 35933,
+   "sha256": "01554e746a626440f834153a2b8626b7cd62a3968be0c968fb5e989bbbe195df",
+   "chars": 12178,
+   "title": "日本書紀/卷第二"
+  },
+  {
+   "file": "corpus/nihonshoki/vol03.wikitext.txt",
+   "bytes": 20268,
+   "sha256": "c1a04f91fc9fe2887ef719f63f924df5dd3aef9f208cf78106937dbde6c8c9ea",
+   "chars": 6908,
+   "title": "日本書紀/卷第三"
+  },
+  {
+   "file": "corpus/nihonshoki/vol04.wikitext.txt",
+   "bytes": 10500,
+   "sha256": "7c6ff402b4ca0bcfef212d8461c304bb64a5ddd0358a3f98c73b796b20dd928a",
+   "chars": 3666,
+   "title": "日本書紀/卷第四"
+  },
+  {
+   "file": "corpus/nihonshoki/vol05.wikitext.txt",
+   "bytes": 12575,
+   "sha256": "371c487cf90f649ad813060cb8759494f6c13039b906ab97fb24ede7f7220cd5",
+   "chars": 4303,
+   "title": "日本書紀/卷第五"
+  },
+  {
+   "file": "corpus/nihonshoki/vol06.wikitext.txt",
+   "bytes": 18131,
+   "sha256": "35137f990df8401f92eebe4efe975d00c0d018a26cf9eb949cba1b2442acf534",
+   "chars": 6159,
+   "title": "日本書紀/卷第六"
+  },
+  {
+   "file": "corpus/nihonshoki/vol07.wikitext.txt",
+   "bytes": 25054,
+   "sha256": "2896a562bfc7aa71e26ee8f4ed5610bc5ceb5095414a26a4ee8cee5e68ce1294",
+   "chars": 8502,
+   "title": "日本書紀/卷第七"
+  },
+  {
+   "file": "corpus/nihonshoki/vol08.wikitext.txt",
+   "bytes": 6041,
+   "sha256": "bf8312082d03d299bc5764d599350519c21e7f8d719ca3b19bc5c6edc522f07c",
+   "chars": 2105,
+   "title": "日本書紀/卷第八"
+  },
+  {
+   "file": "corpus/nihonshoki/vol09.wikitext.txt",
+   "bytes": 22778,
+   "sha256": "6b43e66369cb407acd1ec77ed2df919860b1a3fc1241b01f592c3da5cb4ced64",
+   "chars": 7720,
+   "title": "日本書紀/卷第九"
+  },
+  {
+   "file": "corpus/nihonshoki/vol10.wikitext.txt",
+   "bytes": 14298,
+   "sha256": "c019eee1e56296387a598e5fe54514b2c0445969fdeda2aaf2c2327923063465",
+   "chars": 5181,
+   "title": "日本書紀/卷第十"
+  },
+  {
+   "file": "corpus/nihonshoki/vol11.wikitext.txt",
+   "bytes": 22994,
+   "sha256": "3e3c47fc56080d8b041b3dacd2d301708dcf950580f9d9037df60d77d421f31f",
+   "chars": 7800,
+   "title": "日本書紀/卷第十一"
+  },
+  {
+   "file": "corpus/nihonshoki/vol12.wikitext.txt",
+   "bytes": 8609,
+   "sha256": "ed92fbdcedbed3991542cbc4cdfdfbb6c23712db099be0fbd53d02e3897fde6c",
+   "chars": 2971,
+   "title": "日本書紀/卷第十二"
+  },
+  {
+   "file": "corpus/nihonshoki/vol13.wikitext.txt",
+   "bytes": 15199,
+   "sha256": "a2833fe0bc97d3b0772bc3c3262bc5527e4be0dc2123602d752f2db621d32fd8",
+   "chars": 5169,
+   "title": "日本書紀/卷第十三"
+  },
+  {
+   "file": "corpus/nihonshoki/vol14.wikitext.txt",
+   "bytes": 31141,
+   "sha256": "8d51333d18537c4f22eac55db6152d9d407923cc384d92fdd58e840556ec1855",
+   "chars": 10599,
+   "title": "日本書紀/卷第十四"
+  },
+  {
+   "file": "corpus/nihonshoki/vol15.wikitext.txt",
+   "bytes": 20548,
+   "sha256": "305ae64c7293b7f22f9eb8e115429e45803c2811a638aa49926a499d2f96d482",
+   "chars": 7004,
+   "title": "日本書紀/卷第十五"
+  },
+  {
+   "file": "corpus/nihonshoki/vol16.wikitext.txt",
+   "bytes": 6290,
+   "sha256": "6c2df99b5fb84ecdfb74167de69a93d3e30605bb6132148a38e3ef7d3e790057",
+   "chars": 2233,
+   "title": "日本書紀/卷第十六"
+  },
+  {
+   "file": "corpus/nihonshoki/vol17.wikitext.txt",
+   "bytes": 20511,
+   "sha256": "0344b6e70332fee3519de47a3094fb88dd896a9720cdb707ce5c7c365ef6a6af",
+   "chars": 7010,
+   "title": "日本書紀/卷第十七"
+  },
+  {
+   "file": "corpus/nihonshoki/vol18.wikitext.txt",
+   "bytes": 8286,
+   "sha256": "93762cd80c2e53d87b794dd1fbf3e96371ff747957214c5d2ec3dd78b308951c",
+   "chars": 2866,
+   "title": "日本書紀/卷第十八"
+  },
+  {
+   "file": "corpus/nihonshoki/vol19.wikitext.txt",
+   "bytes": 45997,
+   "sha256": "bb833aca1c1c390a676cebfddcc1fb214f85df2e18c8b9206883d5bf33a74c5b",
+   "chars": 15529,
+   "title": "日本書紀/卷第十九"
+  },
+  {
+   "file": "corpus/nihonshoki/vol20.wikitext.txt",
+   "bytes": 13842,
+   "sha256": "1f8cf4d566abe40b83538aea5745d8a9e4ad2449e5d5fffa6962736f788d6056",
+   "chars": 4740,
+   "title": "日本書紀/卷第二十"
+  },
+  {
+   "file": "corpus/nihonshoki/vol21.wikitext.txt",
+   "bytes": 12191,
+   "sha256": "4dfeef08d432f660e197997455ee9de132216cbda9d4c65b7da8c22535500365",
+   "chars": 4175,
+   "title": "日本書紀/卷第廿一"
+  },
+  {
+   "file": "corpus/nihonshoki/vol22.wikitext.txt",
+   "bytes": 31931,
+   "sha256": "1c3497f00cb8fb4238e749a3b1bb05ac39c2d65cba6cf1758dd63ebcc4ece619",
+   "chars": 12535,
+   "title": "日本書紀/卷第廿二"
+  },
+  {
+   "file": "corpus/nihonshoki/vol23.wikitext.txt",
+   "bytes": 13073,
+   "sha256": "17efc23c6d510ab86127f3eb8478e688fd0ccb9d68204166ac3ad9f8d8bac1c5",
+   "chars": 4583,
+   "title": "日本書紀/卷第廿三"
+  },
+  {
+   "file": "corpus/nihonshoki/vol24.wikitext.txt",
+   "bytes": 20961,
+   "sha256": "73110f3cee657ad79e9e12b2334a50bd12b074ec3cf086e826c3ae9fed9856d3",
+   "chars": 7305,
+   "title": "日本書紀/卷第廿四"
+  },
+  {
+   "file": "corpus/nihonshoki/vol25.wikitext.txt",
+   "bytes": 45281,
+   "sha256": "ce64aaf6c57a9172212c5a46b0a72ed5759d12c62492057b7ac9b69c6b5dc324",
+   "chars": 15639,
+   "title": "日本書紀/卷第廿五"
+  },
+  {
+   "file": "corpus/nihonshoki/vol26.wikitext.txt",
+   "bytes": 19860,
+   "sha256": "9fe305ef4c2863928f59e58c07e3cda06be060e01776afecf6f0a8c930f74f8e",
+   "chars": 7000,
+   "title": "日本書紀/卷第廿六"
+  },
+  {
+   "file": "corpus/nihonshoki/vol27.wikitext.txt",
+   "bytes": 21431,
+   "sha256": "86011ea5659ca0b6f166bbd51ffafae5fdf3b168c1a436f53da7483098d87187",
+   "chars": 7583,
+   "title": "日本書紀/卷第廿七"
+  },
+  {
+   "file": "corpus/nihonshoki/vol28.wikitext.txt",
+   "bytes": 18725,
+   "sha256": "108d3932be26ac5fdc96f88b2a54a67f6a3794691ec09beacec83b4ab4d678bb",
+   "chars": 6399,
+   "title": "日本書紀/卷第廿八"
+  },
+  {
+   "file": "corpus/nihonshoki/vol29.wikitext.txt",
+   "bytes": 52651,
+   "sha256": "25d6c3e78131f27a8f3d1189c5c8ef335dec35ea226347345f855c5c5cf6cc92",
+   "chars": 18179,
+   "title": "日本書紀/卷第廿九"
+  },
+  {
+   "file": "corpus/nihonshoki/vol30.wikitext.txt",
+   "bytes": 35050,
+   "sha256": "256476f4f6b2af616f5af47bef1edad53ca5b964b059867813c9d4b404260100",
+   "chars": 12182,
+   "title": "日本書紀/卷第三十"
+  },
+  {
+   "file": "aozora/02kochu_kojiki.txt",
+   "bytes": 524105,
+   "sha256": "7f9f7a7d68789d34c284cedba96717800947b2baa395462ff9679abb205dc593",
+   "chars": 179725,
+   "source_name_in_zip": "02kochu_kojiki.txt",
+   "decoded_from": "Shift_JIS (the Aozora seat's form)"
+  }
+ ]
+}
