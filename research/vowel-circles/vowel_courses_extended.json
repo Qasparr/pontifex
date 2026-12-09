@@ -1,0 +1,1524 @@
+{
+  "title": "THE VOWEL COURSES EXTENDED — courses 14–31 beyond the Vowel Circles, around the Cleopatra 5",
+  "commissioned": "2026-12-08 19:55 EST (founder's order: go out further)",
+  "extends": "vowel_circles.json (courses 6–13) — read, never re-derived, never rewritten",
+  "counting_law": [
+    {
+      "head": "THE BASE LAW",
+      "text": "A course seats ORAL MONOPHTHONG QUALITIES and their seated extensions — nothing else. Diphthongs are never seated on any course: the one exception of record stands where it stood (course 13's ai and au, seated by the Sanskrit grammarians' own derivation as HYBRID seats), and it opens no door. Tone and stød are prosodies of the syllable, not vowel seats, and are never counted."
+    },
+    {
+      "head": "THE EXTENSION KINDS",
+      "text": "Beyond the qualities, a course may seat extensions of the kinds the ladder already knows, each printed on the course's face: LENGTH (courses 6, 10), QUALITY splits and pairings (courses 8, 12), the CENTRAL reduction seats (courses 11, 12), HYBRID seats (course 9, 13) — and, new in the far country, NASALIZATION and PHONATION / REGISTER, seated only where the carrier's own attested analysis seats them as vowel phonemes."
+    },
+    {
+      "head": "A NUMBER IS A CLAIM ABOUT A COUNTING",
+      "text": "Two carriers may reach the same number by different extension kinds: both print, neither blurs. One carrier may hold two courses under two countings (German at 14 and 15; French at 11 and 16): both print, the laws apart. A counting that parts between its own sources prints PARTED with the parting at its coordinate (course 26, as course 12 before it)."
+    },
+    {
+      "head": "THE COURTS COUNT DIFFERENTLY, AND THE DIFFERENCE PRINTS",
+      "text": "PHOIBLE 2.0 counts SEGMENTS as its sources list them — long, nasalized and phonation-marked vowels as segments, diphthongs entered as unitary segments where the source so enters them, and some donor collections (UZ) entering allophones beside phonemes. UPSID counts PHONEMES as Maddieson analysed them, with length, nasalization and phonation creating phonemes where the source analysis treats them as contrastive. WALS Chapter 2A counts QUALITIES only, length and nasalization ignored. A PHOIBLE segment total is never seated as a phoneme course; the courts' totals print in the survey (§IV) as coordinates, and courses seat only on a carrier's seat list or exact multiplication, attested in a fetched source."
+    },
+    {
+      "head": "GAPS",
+      "text": "A size no attested monophthong inventory lands on prints as a GAP course: empty, named, its coordinates printed — the near counts that fail to seat it, and why. A gap is a finding about the world's vowel systems, printed with the same care as a seat."
+    },
+    {
+      "head": "WEIGHTS",
+      "text": "NOT-SEATED unless a real vowel bank attests for the carrier. No letter-value bank weighs any inventory out here; the house's German essay weighed German words in foreign banks, a different office, and it is not borrowed for these seats."
+    }
+  ],
+  "courses": [
+    {
+      "n": 14,
+      "carrier": "German",
+      "law": "QUALITY — oral monophthong qualities, length folded into the tense/lax pairing; diphthongs separate; the reduction seats (ə, ɐ) in the penumbra.",
+      "tier": "ATTESTED",
+      "verdict": "VERIFIED",
+      "verdict_note": "House record first: the Familia Coverage Deep Dive, claim P13 — German 14 VERIFIED ('seven tense/lax quality pairs = 14, schwa the reduction vowel, diphthongs separate; standard counts run 14–15'). The world's court corroborates at the ceiling: WALS Chapter 2A (Maddieson, 564-language sample) — 'Only one language in the sample, German, uses 14 vowel qualities': the maximum quality count attested anywhere in that sample, and unique. Course 14 is therefore not one rung among many: under the base law it is the highest course the world's tongues reach — everything above it is extension-kind country.",
+      "order_ground": "The standard German chart order: quality pair by quality pair (front unrounded, front rounded, back), the tense seat before its lax partner.",
+      "seats": [
+        {
+          "glyph": "iː",
+          "class": "MOTHER",
+          "note": "tense close front; mother I in her long dress"
+        },
+        {
+          "glyph": "ɪ",
+          "class": "EXTENSION",
+          "note": "the lax of I — QUALITY extension"
+        },
+        {
+          "glyph": "yː",
+          "class": "EXTENSION",
+          "note": "tense close front rounded — I's rounded twin; no mother holds it"
+        },
+        {
+          "glyph": "ʏ",
+          "class": "EXTENSION",
+          "note": "the lax of yː"
+        },
+        {
+          "glyph": "eː",
+          "class": "MOTHER",
+          "note": "tense close-mid front; mother E in her long dress"
+        },
+        {
+          "glyph": "ɛ",
+          "class": "EXTENSION",
+          "note": "the opened partner of the E pair — in this counting ɛː folds here (see course 15)"
+        },
+        {
+          "glyph": "øː",
+          "class": "EXTENSION",
+          "note": "tense close-mid front rounded — E's rounded twin"
+        },
+        {
+          "glyph": "œ",
+          "class": "EXTENSION",
+          "note": "the lax of øː"
+        },
+        {
+          "glyph": "aː",
+          "class": "MOTHER",
+          "note": "tense open; mother A in her long dress"
+        },
+        {
+          "glyph": "a",
+          "class": "EXTENSION",
+          "note": "the short partner of the A pair"
+        },
+        {
+          "glyph": "oː",
+          "class": "MOTHER",
+          "note": "tense close-mid back; mother O in her long dress"
+        },
+        {
+          "glyph": "ɔ",
+          "class": "EXTENSION",
+          "note": "the lax of oː"
+        },
+        {
+          "glyph": "uː",
+          "class": "MOTHER",
+          "note": "tense close back; mother U in her long dress"
+        },
+        {
+          "glyph": "ʊ",
+          "class": "EXTENSION",
+          "note": "the lax of uː"
+        }
+      ],
+      "mothers_unseated": "None — all five mothers hold seats.",
+      "extensions_summary": "9 extensions, all QUALITY kind: the whole lax series (ɪ ʏ ɛ œ a ɔ ʊ) — German's doubling is by tenseness, which lands on quality, not on the clock — and the tense front-rounded pair (yː øː) the mothers do not hold. The reduction seats ə and ɐ stand in the penumbra by this counting, named, not seated (they enter at courses 16–17 under wider countings).",
+      "weight": [
+        "NOT-SEATED",
+        "No German vowel bank attests; the house's German essay weighed German words in the Greek and Latin banks — a different office, not borrowed here."
+      ],
+      "witnesses": [
+        "Danish broad qualities also count 14 (the chart's broad qualities, length collapsed) — same number, a chart counting; printed here, seated nowhere twice.",
+        "French, modern Parisian counting, also reaches 14 — by the NASALIZATION road (11 oral + 3 nasal, /ɑ/ and /œ̃/ merged away): a different law to the same number, printed at course 16's family where the nasal road is weighed entire."
+      ]
+    },
+    {
+      "n": 15,
+      "carrier": "German (the wider seat)",
+      "law": "QUALITY × LENGTH where the long partner's quality splits — the standard counts' upper end (14–15, claim P13): /ɛː/ and /ɑː/ seated as their own qualities, not folded into their pairs.",
+      "tier": "ATTESTED",
+      "verdict": "VERIFIED",
+      "verdict_note": "The fifteen pure vowels as listed in the standard descriptions (Willi 2004's list, fetched): ɪ iː ʏ yː ɛ ɛː eː œ øː a ɑː ʊ uː ɔ oː — the course-14 pairs with the two folded long seats unfolded. One tongue, two courses, two countings: the laws print apart and neither is corrected into the other.",
+      "order_ground": "The standard chart order as at course 14, with the two split seats standing beside their pairs.",
+      "seats": [
+        {
+          "glyph": "iː",
+          "class": "MOTHER",
+          "note": "mother I, long"
+        },
+        {
+          "glyph": "ɪ",
+          "class": "EXTENSION",
+          "note": "lax of I"
+        },
+        {
+          "glyph": "yː",
+          "class": "EXTENSION",
+          "note": "front rounded tense"
+        },
+        {
+          "glyph": "ʏ",
+          "class": "EXTENSION",
+          "note": "lax of yː"
+        },
+        {
+          "glyph": "eː",
+          "class": "MOTHER",
+          "note": "mother E, long"
+        },
+        {
+          "glyph": "ɛ",
+          "class": "EXTENSION",
+          "note": "the opened E seat, short"
+        },
+        {
+          "glyph": "ɛː",
+          "class": "LENGTH",
+          "note": "the long of ɛ, seated as its own quality — folded at course 14, seated here"
+        },
+        {
+          "glyph": "øː",
+          "class": "EXTENSION",
+          "note": "front rounded tense"
+        },
+        {
+          "glyph": "œ",
+          "class": "EXTENSION",
+          "note": "lax of øː"
+        },
+        {
+          "glyph": "a",
+          "class": "MOTHER",
+          "note": "mother A, short"
+        },
+        {
+          "glyph": "ɑː",
+          "class": "LENGTH",
+          "note": "the long of A, backed — folded into the a-pair at course 14, seated here"
+        },
+        {
+          "glyph": "oː",
+          "class": "MOTHER",
+          "note": "mother O, long"
+        },
+        {
+          "glyph": "ɔ",
+          "class": "EXTENSION",
+          "note": "lax of oː"
+        },
+        {
+          "glyph": "uː",
+          "class": "MOTHER",
+          "note": "mother U, long"
+        },
+        {
+          "glyph": "ʊ",
+          "class": "EXTENSION",
+          "note": "lax of uː"
+        }
+      ],
+      "mothers_unseated": "None.",
+      "extensions_summary": "10 extensions: course 14's nine QUALITY seats, plus the two LENGTH-split seats (ɛː, ɑː) whose admission is this counting's whole difference from course 14 — printed, not smoothed.",
+      "weight": [
+        "NOT-SEATED",
+        "As at course 14."
+      ],
+      "witnesses": [
+        "French reaches 15 in two courts — PHOIBLE inventory French (UZ 2182): 15 vowel segments of 36; UPSID's French likewise 15 vowel phonemes. The seat list behind those totals is not text-readable in the fetched record, so French-15 prints as a court total here and seats no course; French seats its own course at 16, where its list is entire.",
+        "German + schwa alone counts 16 (15 + ə, ɐ still in the penumbra) — a counting printed at course 16 as witness; it seats no German course there because French's 16 is the fuller attested list."
+      ]
+    },
+    {
+      "n": 16,
+      "carrier": "French (the traditional seat)",
+      "law": "NASALIZATION — the conservative reference-book inventory: 12 oral qualities + 4 nasal vowels; the nasals seated in the ring, not the penumbra (the inverse of course 11's convention, and the course's law states it).",
+      "tier": "ATTESTED",
+      "verdict": "VERIFIED",
+      "verdict_note": "The reference books 'almost invariably give a 16-vowel inventory of twelve oral and four nasal vowels' (French phonology descriptions, fetched). The 12 orals are course 11's eleven plus the conservative /ɑ/ — the seat modern Parisian speech has merged into /a/ — and the four nasals include /œ̃/, likewise merged in the modern city. This course seats the inventory the books carry, in the books' own terms; the modern countings print as witnesses.",
+      "order_ground": "Course 11's own chart order for the orals, /ɑ/ seated beside /a/ (its minimal-pair partner), the reduction seat last of the orals as at course 11, then the nasal series in their oral partners' order.",
+      "seats": [
+        {
+          "glyph": "i",
+          "class": "MOTHER",
+          "note": "mother I"
+        },
+        {
+          "glyph": "y",
+          "class": "EXTENSION",
+          "note": "front rounded — I's rounded twin"
+        },
+        {
+          "glyph": "u",
+          "class": "MOTHER",
+          "note": "mother U"
+        },
+        {
+          "glyph": "e",
+          "class": "MOTHER",
+          "note": "mother E, close dress"
+        },
+        {
+          "glyph": "ø",
+          "class": "EXTENSION",
+          "note": "E's rounded twin"
+        },
+        {
+          "glyph": "o",
+          "class": "MOTHER",
+          "note": "mother O, close dress"
+        },
+        {
+          "glyph": "ɛ",
+          "class": "EXTENSION",
+          "note": "E's opened seat"
+        },
+        {
+          "glyph": "œ",
+          "class": "EXTENSION",
+          "note": "the opened twin of ø"
+        },
+        {
+          "glyph": "ɔ",
+          "class": "EXTENSION",
+          "note": "O's opened seat"
+        },
+        {
+          "glyph": "a",
+          "class": "MOTHER",
+          "note": "mother A"
+        },
+        {
+          "glyph": "ɑ",
+          "class": "EXTENSION",
+          "note": "the backed low seat — A's back twin; merged into /a/ in modern Parisian speech, seated in the conservative inventory"
+        },
+        {
+          "glyph": "ə",
+          "class": "CENTRAL",
+          "note": "the reduction seat — the ring's centre-echo, as at course 11"
+        },
+        {
+          "glyph": "ɛ̃",
+          "class": "NASALIZATION",
+          "note": "the nasal of ɛ"
+        },
+        {
+          "glyph": "œ̃",
+          "class": "NASALIZATION",
+          "note": "the nasal of œ — merged into /ɛ̃/ in modern northern speech, seated here"
+        },
+        {
+          "glyph": "ɑ̃",
+          "class": "NASALIZATION",
+          "note": "the nasal of ɑ"
+        },
+        {
+          "glyph": "ɔ̃",
+          "class": "NASALIZATION",
+          "note": "the nasal of ɔ"
+        }
+      ],
+      "mothers_unseated": "None — all five mothers hold oral seats.",
+      "extensions_summary": "11 extensions: the five QUALITY seats carried from course 11 (y ø ɛ œ ɔ), the backed ɑ, the CENTRAL ə, and this course's signature kind — NASALIZATION, four seats (ɛ̃ œ̃ ɑ̃ ɔ̃): the penumbra of course 11 brought into the ring under a law that says so.",
+      "weight": [
+        "NOT-SEATED",
+        "No French letter-value bank weighs a phonemic ring, at 11 or at 16."
+      ],
+      "witnesses": [
+        "Modern Parisian counting: 14 (11 oral + 3 nasal; /ɑ/ merged, /œ̃/ merged) — verified from the fetched Parisian table (Collins & Mees 2013 chart); a schwa-excluded variant counts 13 (Kamiyama 2011) — the difference is exactly the /ə/ seat, printed.",
+        "Maximal standard contrast: up to 13 oral (with /ɛː/) + 4 nasal = 17 — printed at course 17 as witness.",
+        "German's wider countings reach into this family's numbers too (16 with ə alone; 17 with ə and ɐ): one number, several laws — the counting law's §III case, printed at each course."
+      ]
+    },
+    {
+      "n": 17,
+      "carrier": "Swedish (the merged-short seat)",
+      "law": "QUALITY × LENGTH — nine long seats and eight short: the short e/ɛ merger counting (Glottopedia's note: short e and ä often coincide — sett ~ sätt — 'which sometimes leads to the assumption that there are only eight short vowels').",
+      "tier": "ATTESTED",
+      "verdict": "VERIFIED",
+      "verdict_note": "Both Swedish totals verify, and the joint between them is located exactly: 18 with the short e seat distinct (course 18), 17 where it merges into ɛ. The 17-course is not a lesser inventory; it is the same system under the merger analysis, and its seat list is the 18-list with that one fold — printed as a fold, not a disappearance.",
+      "order_ground": "The Swedish chart's own pairing order (close to open), long seat before its short partner.",
+      "seats": [
+        {
+          "glyph": "iː",
+          "class": "MOTHER",
+          "note": "mother I, long"
+        },
+        {
+          "glyph": "ɪ",
+          "class": "EXTENSION",
+          "note": "short of I — the pair crosses quality, as Swedish pairs do"
+        },
+        {
+          "glyph": "yː",
+          "class": "EXTENSION",
+          "note": "front rounded long"
+        },
+        {
+          "glyph": "ʏ",
+          "class": "EXTENSION",
+          "note": "short of yː"
+        },
+        {
+          "glyph": "ʉː",
+          "class": "EXTENSION",
+          "note": "the long central rounded seat (compressed rounding) — no mother holds it"
+        },
+        {
+          "glyph": "ɵ",
+          "class": "EXTENSION",
+          "note": "short of ʉː — the only short central seat"
+        },
+        {
+          "glyph": "uː",
+          "class": "MOTHER",
+          "note": "mother U, long"
+        },
+        {
+          "glyph": "ʊ",
+          "class": "EXTENSION",
+          "note": "short of uː"
+        },
+        {
+          "glyph": "eː",
+          "class": "MOTHER",
+          "note": "mother E, long — its short partner is the folded seat of this counting"
+        },
+        {
+          "glyph": "øː",
+          "class": "EXTENSION",
+          "note": "front rounded long"
+        },
+        {
+          "glyph": "œ",
+          "class": "EXTENSION",
+          "note": "short of øː"
+        },
+        {
+          "glyph": "oː",
+          "class": "MOTHER",
+          "note": "mother O, long"
+        },
+        {
+          "glyph": "ɔ",
+          "class": "EXTENSION",
+          "note": "short of oː"
+        },
+        {
+          "glyph": "ɛː",
+          "class": "EXTENSION",
+          "note": "the long opened E seat"
+        },
+        {
+          "glyph": "ɛ",
+          "class": "EXTENSION",
+          "note": "short opened seat — carries the merged short e of this counting"
+        },
+        {
+          "glyph": "ɑː",
+          "class": "MOTHER",
+          "note": "mother A in her backed long dress (described mapping)"
+        },
+        {
+          "glyph": "a",
+          "class": "EXTENSION",
+          "note": "short of ɑː"
+        }
+      ],
+      "mothers_unseated": "None (mother-mapping by nearest quality, DESCRIBED, as throughout the phonemic courses).",
+      "extensions_summary": "12 extensions: the short series as QUALITY seats (Swedish long/short pairs differ in quality, so length here lands on quality — the course prints the kind as the system wears it), the front rounded series, and the central pair ʉː/ɵ. One seat fewer than course 18: the fold is the analysis, printed.",
+      "weight": [
+        "NOT-SEATED",
+        "No Swedish vowel bank attests."
+      ],
+      "witnesses": [
+        "German's fullest standard counting also reaches 17: the 15 pure vowels + ə + ɐ, both reduction seats seated. A QUALITY road and a LENGTH road arriving at the same number by different kinds — printed, unblurred.",
+        "French maximal contrast reaches 17 the NASALIZATION way (13 oral incl. /ɛː/ + 4 nasal).",
+        "UPSID seats Korean at 17 vowel phonemes (court total; seat list not in hand) — printed as a coordinate."
+      ]
+    },
+    {
+      "n": 18,
+      "carrier": "Swedish",
+      "law": "QUALITY × LENGTH — nine long and nine short vowel phonemes, diphthongs outside the count.",
+      "tier": "ATTESTED",
+      "verdict": "VERIFIED",
+      "verdict_note": "'Making 18 vowel phonemes in most dialects' (Swedish phonology descriptions, fetched; chart from Engstrand 1990/1999). The pairings cross quality boundaries — ʉː pairs with ɵ, eː with e, ɑː with a — and the course prints the system's own pairings, not a tidied grid.",
+      "order_ground": "The chart's pairing order, close to open, long before short within each pair.",
+      "seats": [
+        {
+          "glyph": "iː",
+          "class": "MOTHER",
+          "note": "mother I, long"
+        },
+        {
+          "glyph": "ɪ",
+          "class": "EXTENSION",
+          "note": "short partner of iː"
+        },
+        {
+          "glyph": "yː",
+          "class": "EXTENSION",
+          "note": "front rounded long"
+        },
+        {
+          "glyph": "ʏ",
+          "class": "EXTENSION",
+          "note": "short partner of yː"
+        },
+        {
+          "glyph": "ʉː",
+          "class": "EXTENSION",
+          "note": "long central rounded (compressed)"
+        },
+        {
+          "glyph": "ɵ",
+          "class": "EXTENSION",
+          "note": "short partner of ʉː"
+        },
+        {
+          "glyph": "uː",
+          "class": "MOTHER",
+          "note": "mother U, long"
+        },
+        {
+          "glyph": "ʊ",
+          "class": "EXTENSION",
+          "note": "short partner of uː"
+        },
+        {
+          "glyph": "eː",
+          "class": "MOTHER",
+          "note": "mother E, long"
+        },
+        {
+          "glyph": "e",
+          "class": "EXTENSION",
+          "note": "short partner of eː — the seat whose merger makes course 17"
+        },
+        {
+          "glyph": "øː",
+          "class": "EXTENSION",
+          "note": "front rounded long"
+        },
+        {
+          "glyph": "œ",
+          "class": "EXTENSION",
+          "note": "short partner of øː"
+        },
+        {
+          "glyph": "oː",
+          "class": "MOTHER",
+          "note": "mother O, long"
+        },
+        {
+          "glyph": "ɔ",
+          "class": "EXTENSION",
+          "note": "short partner of oː"
+        },
+        {
+          "glyph": "ɛː",
+          "class": "EXTENSION",
+          "note": "long opened seat"
+        },
+        {
+          "glyph": "ɛ",
+          "class": "EXTENSION",
+          "note": "short partner of ɛː"
+        },
+        {
+          "glyph": "ɑː",
+          "class": "MOTHER",
+          "note": "mother A, backed long dress (described)"
+        },
+        {
+          "glyph": "a",
+          "class": "EXTENSION",
+          "note": "short partner of ɑː"
+        }
+      ],
+      "mothers_unseated": "None (described mapping, as at 17).",
+      "extensions_summary": "13 extensions: the nine short partners (QUALITY seats born of the length pairing), the front-rounded series, and the central pair. Swedish's kind is the pair that will not sit still: length and quality move together, and the course prints both motions in the pairings.",
+      "weight": [
+        "NOT-SEATED",
+        "No Swedish vowel bank attests."
+      ],
+      "witnesses": [
+        "CO-SEAT, printed entire — KHMER, 18 by a different law: Huffman's analysis seats 18 monophthongs (8 short + 10 long) over some ten qualities. Khmer's register is NOT a live doubling: the old clear/breathy register transphonologised — when consonant voicing was lost, the distinction passed into the vowels as quality and diphthong seats, and the phonation itself then disappeared (the fetched record states it plainly). Khmer's 18 is therefore a QUALITY × LENGTH count whose qualities were born of register — the register kind wearing quality's dress, printed as such. Seats — short: i ɨ u e ə o a ɑ; long: iː ɨː uː eː əː oː ɛː ɔː aː ɑː (ɛː and ɔː long-only in this table; ɨ and ɑ the seats no mother holds; ə the central seat). UPSID codes Khmer at 18 vowel phonemes; a PHOIBLE segment list (21, incl. three diphthong segments) prints as a coordinate, not a course.",
+        "Norwegian's traditional count is also 18 — printed at course 19, where the same tongue's fuller counting seats."
+      ]
+    },
+    {
+      "n": 19,
+      "carrier": "Norwegian (Urban East Norwegian)",
+      "law": "QUALITY × LENGTH (the traditional nine pair-qualities, both lengths) + the CENTRAL reduction seat — 18 + ə = 19, the seat ə admitted as a phoneme though it occurs only unstressed.",
+      "tier": "ATTESTED",
+      "verdict": "VERIFIED",
+      "verdict_note": "The joints verify one by one (Kristoffersen 2000 and the fetched descriptions): traditionally 18 vowel phonemes — nine orthographic vowels each contrastively short or long; the chart as printed yields 17 because short æ stands parenthesised (its phonemic status unclear: [æ] and [æː] pattern as allophones of /ɛ, eː/ before the retroflex flap); with æ seated by the traditional counting and ə admitted, the count is 19. UPSID's index likewise seats Norwegian at 19 vowel phonemes — two roads to the same total, printed together.",
+      "order_ground": "Kristoffersen's chart order, pair by pair, the æ pair seated (traditional counting), ə last — the reduction seat's place, as at courses 11 and 16.",
+      "seats": [
+        {
+          "glyph": "iː",
+          "class": "MOTHER",
+          "note": "mother I, long"
+        },
+        {
+          "glyph": "ɪ",
+          "class": "EXTENSION",
+          "note": "short partner"
+        },
+        {
+          "glyph": "yː",
+          "class": "EXTENSION",
+          "note": "front rounded long"
+        },
+        {
+          "glyph": "ʏ",
+          "class": "EXTENSION",
+          "note": "short partner"
+        },
+        {
+          "glyph": "ʉː",
+          "class": "EXTENSION",
+          "note": "central rounded long"
+        },
+        {
+          "glyph": "ʉ",
+          "class": "EXTENSION",
+          "note": "short partner — same symbol in Kristoffersen's dress"
+        },
+        {
+          "glyph": "uː",
+          "class": "MOTHER",
+          "note": "mother U, long"
+        },
+        {
+          "glyph": "ʊ",
+          "class": "EXTENSION",
+          "note": "short partner"
+        },
+        {
+          "glyph": "eː",
+          "class": "MOTHER",
+          "note": "mother E, long"
+        },
+        {
+          "glyph": "ɛ",
+          "class": "EXTENSION",
+          "note": "short partner"
+        },
+        {
+          "glyph": "øː",
+          "class": "EXTENSION",
+          "note": "front rounded long"
+        },
+        {
+          "glyph": "œ",
+          "class": "EXTENSION",
+          "note": "short partner"
+        },
+        {
+          "glyph": "oː",
+          "class": "MOTHER",
+          "note": "mother O, long"
+        },
+        {
+          "glyph": "ɔ",
+          "class": "EXTENSION",
+          "note": "short partner"
+        },
+        {
+          "glyph": "æː",
+          "class": "EXTENSION",
+          "note": "the long fronted low seat — before the retroflex flap it is /eː/'s allophone country; the traditional counting seats it"
+        },
+        {
+          "glyph": "æ",
+          "class": "EXTENSION",
+          "note": "short partner — parenthesised in Kristoffersen's chart, seated by the traditional counting; the parenthesis prints in this note, not in silence"
+        },
+        {
+          "glyph": "ɑː",
+          "class": "MOTHER",
+          "note": "mother A, backed long dress (described)"
+        },
+        {
+          "glyph": "ɑ",
+          "class": "EXTENSION",
+          "note": "short partner"
+        },
+        {
+          "glyph": "ə",
+          "class": "CENTRAL",
+          "note": "the reduction seat — unstressed only; an allophone of /ɛ/ in Kristoffersen's analysis, treated as a phoneme in the counting this course seats"
+        }
+      ],
+      "mothers_unseated": "None (described mapping).",
+      "extensions_summary": "14 extensions: nine short partners (QUALITY seats of the length pairing), the front-rounded and central series, the æ pair at its allophony coordinate, and the CENTRAL ə — the seat whose admission carries the course from 18 to 19.",
+      "weight": [
+        "NOT-SEATED",
+        "No Norwegian vowel bank attests."
+      ],
+      "witnesses": [
+        "Vanvik's analysis, as coded in UPSID and carried in PHOIBLE (SPA 159 / UPSID 499), reaches 24 Norwegian vowel segments — the lowered long seats (o̞ː, ø̞ː, e̞) coded apart. A segment counting, printed at course 24's witnesses; it seats no course here.",
+        "UPSID seats Hindi-Urdu likewise at 19 vowel phonemes (court total; seat list not in hand)."
+      ]
+    },
+    {
+      "n": 20,
+      "carrier": "GAP — no attested carrier seats",
+      "tier": "GAP",
+      "verdict": "GAP",
+      "gap_coordinates": [
+        "Danish narrow qualities: 'Modern Standard Danish has around 20 different vowel qualities' in narrow transcription (fetched) — a count of record, but its seat list (the r-coloured and lowered splits itemised) is not in the fetched record, and a course seats a list, not a headline.",
+        "Mon (Mon-Khmer register): 10 qualities fetched (i u e ə o ɛ ɐ ɔ æ a) under two live registers — clear and breathy. The product reaches toward 20 but the fetched record carries exceptions (two qualities and the diphthongs first-register only, per the Huffman line in a partly garbled snippet), and a second study's 9-quality count parts from the fetched 10 — the register product prints as a coordinate, not a seat list. The Mon register strike is queued in this layer's ledger.",
+        "West ǃXoon (!Xóõ's western variety): a 20 total is stated (DoBeS 2008, via the fetched Taa record) but the series as listed there — plain, nasalised, epiglottalised, strident, glottalised, five qualities each — sum past the stated total; the parting prints, unresolved by the desk."
+      ],
+      "weight": [
+        "NOT-SEATED",
+        "An empty course has no bank."
+      ]
+    },
+    {
+      "n": 21,
+      "carrier": "Zurich German (High Alemannic)",
+      "law": "QUALITY × LENGTH — the monophthong inventory of Fleischer & Schmid (2006): 18 core seats + 3 marginal seats, the marginals printed as marginal on the course's face.",
+      "tier": "ATTESTED",
+      "verdict": "VERIFIED",
+      "verdict_note": "Fleischer & Schmid (2006), 'Zurich German', JIPA 36(2) — the fetched table lists the core eighteen, with (ə), (ɛ), (œ) parenthesised as marginal; a secondary summary states the total outright: 21 monophthongs. The dialect outruns its standard: Standard German seats at 14–17 by counting, Zurich at 21 — the far country's first Germanic seat beyond the standard tongues. A traditional near-close series (ɪ ɪː ʏ ʏː ʊ ʊː) is reported disappearing; it is NOT added — the course seats the 2006 table as published.",
+      "order_ground": "The JIPA table's own order: quality by quality, short before long; the marginal seats last, in their parentheses.",
+      "seats": [
+        {
+          "glyph": "i",
+          "class": "MOTHER",
+          "note": "mother I, short"
+        },
+        {
+          "glyph": "iː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "y",
+          "class": "EXTENSION",
+          "note": "front rounded short"
+        },
+        {
+          "glyph": "yː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "u",
+          "class": "MOTHER",
+          "note": "mother U, short"
+        },
+        {
+          "glyph": "uː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "e",
+          "class": "MOTHER",
+          "note": "mother E, short"
+        },
+        {
+          "glyph": "eː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "ø",
+          "class": "EXTENSION",
+          "note": "front rounded short — core here, though its partner below is marginal: the asymmetry prints"
+        },
+        {
+          "glyph": "øː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "o",
+          "class": "MOTHER",
+          "note": "mother O, short"
+        },
+        {
+          "glyph": "oː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "ɛː",
+          "class": "EXTENSION",
+          "note": "the long opened seat — long-only in the core; its short partner stands marginal below"
+        },
+        {
+          "glyph": "œː",
+          "class": "EXTENSION",
+          "note": "the long opened rounded seat — long-only in the core"
+        },
+        {
+          "glyph": "æ",
+          "class": "EXTENSION",
+          "note": "the fronted low seat, short"
+        },
+        {
+          "glyph": "æː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "ɒ",
+          "class": "EXTENSION",
+          "note": "the backed rounded low seat, short — no mother holds it"
+        },
+        {
+          "glyph": "ɒː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "ə",
+          "class": "MARGINAL",
+          "note": "the reduction seat — marginal in the source table, parentheses printed"
+        },
+        {
+          "glyph": "ɛ",
+          "class": "MARGINAL",
+          "note": "short opened seat — marginal; its long partner ɛː stands core above"
+        },
+        {
+          "glyph": "œ",
+          "class": "MARGINAL",
+          "note": "short opened rounded seat — marginal; its long partner œː stands core above"
+        }
+      ],
+      "mothers_unseated": "None.",
+      "extensions_summary": "16 extensions: the long partners (LENGTH landing on quality, as in the Scandinavian courses), the front-rounded and fronted/backed low series (QUALITY), and three MARGINAL seats — a class the ladder meets here for the first time: attested, parenthesised by their own describers, seated with the parenthesis on.",
+      "weight": [
+        "NOT-SEATED",
+        "No Alemannic vowel bank attests."
+      ],
+      "witnesses": [
+        "Danish morphophonemes count 21 (Basbøll: the 26 phonemes correspond to 21 morphophonemes, 11 short + 10 long) — a different object from a phoneme inventory, printed as a witness and never blurred into this course's seats.",
+        "Khmer's PHOIBLE segment list counts 21 incl. three diphthong segments — a segment coordinate (see course 18's co-seat)."
+      ]
+    },
+    {
+      "n": 22,
+      "carrier": "GAP — no attested carrier seats",
+      "tier": "GAP",
+      "verdict": "GAP",
+      "gap_coordinates": [
+        "The one 22 in the record is a mirror index's line for !Xu (Ju): 22 vowel phonemes. The PHOIBLE-coded UPSID count for the same tongue computes 46 vowel-class segments (length × nasalization × phonation, sequence-segments included) — the two do not corroborate one phoneme list, no seat list is in hand, and the mirror is flagged unreliable where it can be checked (its Ga line is impossible). The seat-list strike is queued in this layer's ledger."
+      ],
+      "weight": [
+        "NOT-SEATED",
+        "An empty course has no bank."
+      ]
+    },
+    {
+      "n": 23,
+      "carrier": "GAP — no attested carrier seats",
+      "tier": "GAP",
+      "verdict": "GAP",
+      "gap_coordinates": [
+        "No court searched — PHOIBLE's computed tail, the UPSID index, the WALS quality sample, the language-specific literature on three benches — returns an attested monophthong count of 23 for any tongue. The survey's emptiest seat: printed empty, named, and left standing for a future attestation."
+      ],
+      "weight": [
+        "NOT-SEATED",
+        "An empty course has no bank."
+      ]
+    },
+    {
+      "n": 24,
+      "carrier": "Sedang (North Bahnaric, Mon-Khmer)",
+      "law": "PHONATION × NASALIZATION over 7 qualities — three full series (plain, nasalized, creaky) + the nasal-creaky series for three qualities only. No length: Sedang has no length distinction, unlike its Bahnaric neighbours — printed on the course's face.",
+      "tier": "ATTESTED",
+      "verdict": "VERIFIED",
+      "verdict_note": "Smith (1975), the describer's own analysis, fetched entire: 'Sedang itself has 24 pure vowels: 7 vowel qualities, all of which may be plain, nasalized, and creaky, and three of which /i a o/ may be both nasal and creaky.' The famous '55 vowels of Sedang' is REFUTED as stated in §IV: 55 is the UPSID total segment count (consonants + vowels) of the same tongue, and the 33–55 range in the literature counts diphthongs in. The monophthong seat is 24, and it is the largest single clean multiplication on the ladder.",
+      "order_ground": "Series by series (plain, nasalized, creaky, nasal-creaky); within each series the quality chart's reading order (high to low, front before back). The arrangement is the desk's (DERIVED); the membership and the multiplication are Smith's (ATTESTED).",
+      "seats": [
+        {
+          "glyph": "i",
+          "class": "MOTHER",
+          "note": "plain series — mother I"
+        },
+        {
+          "glyph": "u",
+          "class": "MOTHER",
+          "note": "plain — mother U"
+        },
+        {
+          "glyph": "e",
+          "class": "MOTHER",
+          "note": "plain — mother E"
+        },
+        {
+          "glyph": "o",
+          "class": "MOTHER",
+          "note": "plain — mother O"
+        },
+        {
+          "glyph": "ɛ",
+          "class": "EXTENSION",
+          "note": "plain — the opened E seat"
+        },
+        {
+          "glyph": "ɔ",
+          "class": "EXTENSION",
+          "note": "plain — the opened O seat"
+        },
+        {
+          "glyph": "a",
+          "class": "MOTHER",
+          "note": "plain — mother A"
+        },
+        {
+          "glyph": "ĩ",
+          "class": "NASALIZATION",
+          "note": "nasalized series — I"
+        },
+        {
+          "glyph": "ũ",
+          "class": "NASALIZATION",
+          "note": "nasalized — U"
+        },
+        {
+          "glyph": "ẽ",
+          "class": "NASALIZATION",
+          "note": "nasalized — E"
+        },
+        {
+          "glyph": "õ",
+          "class": "NASALIZATION",
+          "note": "nasalized — O"
+        },
+        {
+          "glyph": "ɛ̃",
+          "class": "NASALIZATION",
+          "note": "nasalized — ɛ"
+        },
+        {
+          "glyph": "ɔ̃",
+          "class": "NASALIZATION",
+          "note": "nasalized — ɔ"
+        },
+        {
+          "glyph": "ã",
+          "class": "NASALIZATION",
+          "note": "nasalized — A"
+        },
+        {
+          "glyph": "ḭ",
+          "class": "PHONATION",
+          "note": "creaky (laryngealized) series — I"
+        },
+        {
+          "glyph": "ṵ",
+          "class": "PHONATION",
+          "note": "creaky — U"
+        },
+        {
+          "glyph": "ḛ",
+          "class": "PHONATION",
+          "note": "creaky — E"
+        },
+        {
+          "glyph": "o̰",
+          "class": "PHONATION",
+          "note": "creaky — O"
+        },
+        {
+          "glyph": "ɛ̰",
+          "class": "PHONATION",
+          "note": "creaky — ɛ"
+        },
+        {
+          "glyph": "ɔ̰",
+          "class": "PHONATION",
+          "note": "creaky — ɔ"
+        },
+        {
+          "glyph": "a̰",
+          "class": "PHONATION",
+          "note": "creaky — A"
+        },
+        {
+          "glyph": "ḭ̃",
+          "class": "PHONATION",
+          "note": "nasal-creaky — I: one of the three qualities (/i a o/) that carry both marks"
+        },
+        {
+          "glyph": "ã̰",
+          "class": "PHONATION",
+          "note": "nasal-creaky — A"
+        },
+        {
+          "glyph": "õ̰",
+          "class": "PHONATION",
+          "note": "nasal-creaky — O"
+        }
+      ],
+      "mothers_unseated": "None — all five mothers hold plain seats, and each is then multiplied by the series.",
+      "extensions_summary": "17 extensions in two kinds over the 7 plain qualities: NASALIZATION (the full second series, 7) and PHONATION (the creaky series, 7, plus the partial nasal-creaky series, 3 — a series that stops at three qualities, printed as partial). The ladder's first PHONATION course: the voice itself, not the vowel's shape or length, is what multiplies.",
+      "weight": [
+        "NOT-SEATED",
+        "No Sedang vowel bank attests."
+      ],
+      "witnesses": [
+        "UPSID's own coding of this same tongue seats only 14 vowel phonemes (7 plain + 7 creaky): Smith reports the nasalized vowels as highly restricted (after /h, ʔ/ only), so the court does not enter them as independent phonemes (Frankfurt UPSID comment, fetched). One tongue, 14 in the court's coding and 24 in its describer's analysis — both print; the course seats the describer's monophthong list entire, and the parting stands here, not smoothed.",
+        "UPSID's index seats Lak at 24 vowel phonemes, and Irish and Nyah Kur likewise (court totals; seat lists not in hand).",
+        "Norwegian under Vanvik's coding reaches 24 segments (see course 19) — a segment counting, coordinate only."
+      ]
+    },
+    {
+      "n": 25,
+      "carrier": "GAP — no attested carrier seats",
+      "tier": "GAP",
+      "verdict": "GAP",
+      "gap_coordinates": [
+        "Basbøll (2005:50) counts 25 Danish 'full vowels' — but that is course 26's inventory under full-vowel bookkeeping (the two central seats held outside), not a second inventory of 25. It stands in course 26's parting, at its coordinate; no tongue attests a distinct 25 here."
+      ],
+      "weight": [
+        "NOT-SEATED",
+        "An empty course has no bank."
+      ]
+    },
+    {
+      "n": 26,
+      "carrier": "Danish (Modern Standard Danish)",
+      "law": "QUALITY × LENGTH over the full chart — 14 short + 12 long phonemes (the chart of Grønnum 1998 as the descriptions print it), the two central seats inside the short count; stød NOT counted (a syllable prosody, not a vowel seat).",
+      "tier": "PARTED",
+      "verdict": "PARTED",
+      "verdict_note": "The inventory is one; its totals part three ways, and the parting is located exactly — in the two central seats' bookkeeping and one short corner. Basbøll counts 25 'full vowels' with ə and ɐ held outside (his total, centrals in, is 27). The chart article counts 26 (14 short + 12 long, centrals inside the shorts). Grønnum's headline counts 27 (12 long + 13 short + the two centrals booked as a third class). Membership below is printed by the fetched chart grid entire; the three totals stand beside it, unsmoothed — the RP-12 treatment, one course, verdict PARTED. With stød distinguished, 30 vowel distinctions arise in stressed syllables — printed as a coordinate only: stød sits on the syllable rhyme (Basbøll: a 'laryngeal syllable rhyme prosody'), and this ladder seats vowels.",
+      "order_ground": "The fetched chart's reading order: row by row (close, close-mid, open-mid, open), within a row front unrounded, front rounded, central, back; short before long within each cell.",
+      "seats": [
+        {
+          "glyph": "i",
+          "class": "MOTHER",
+          "note": "close front unrounded, short — mother I"
+        },
+        {
+          "glyph": "iː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "y",
+          "class": "EXTENSION",
+          "note": "close front rounded, short"
+        },
+        {
+          "glyph": "yː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "u",
+          "class": "MOTHER",
+          "note": "close back, short — mother U"
+        },
+        {
+          "glyph": "uː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "e",
+          "class": "MOTHER",
+          "note": "close-mid front, short — mother E"
+        },
+        {
+          "glyph": "eː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "ø",
+          "class": "EXTENSION",
+          "note": "close-mid front rounded, short"
+        },
+        {
+          "glyph": "øː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "ə",
+          "class": "CENTRAL",
+          "note": "close-mid central — unstressed only; one of the two seats whose bookkeeping parts the totals"
+        },
+        {
+          "glyph": "o",
+          "class": "MOTHER",
+          "note": "close-mid back, short — mother O"
+        },
+        {
+          "glyph": "oː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "ɛ",
+          "class": "EXTENSION",
+          "note": "open-mid front, short"
+        },
+        {
+          "glyph": "ɛː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "œ",
+          "class": "EXTENSION",
+          "note": "open-mid front rounded, short"
+        },
+        {
+          "glyph": "œː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "ɐ",
+          "class": "CENTRAL",
+          "note": "open-mid central — unstressed only; the second bookkeeping seat"
+        },
+        {
+          "glyph": "ɔ",
+          "class": "EXTENSION",
+          "note": "open-mid back, short"
+        },
+        {
+          "glyph": "ɔː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "a",
+          "class": "MOTHER",
+          "note": "open front, short — mother A"
+        },
+        {
+          "glyph": "aː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "ɑ",
+          "class": "EXTENSION",
+          "note": "open central, short — the backed A seat"
+        },
+        {
+          "glyph": "ɑː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        },
+        {
+          "glyph": "ɒ",
+          "class": "EXTENSION",
+          "note": "open back rounded, short — the corner where the countings also part"
+        },
+        {
+          "glyph": "ɒː",
+          "class": "EXTENSION",
+          "note": "long partner"
+        }
+      ],
+      "mothers_unseated": "None (described mapping).",
+      "extensions_summary": "21 extensions: twelve long partners (LENGTH landing on quality, the Scandinavian manner), the front-rounded series, the backed and rounded low seats (QUALITY), and the two CENTRAL seats whose bookkeeping is the course's parting. Danish is the quality-richest system on the ladder — some 20 narrow qualities stand behind this grid (see course 20's gap) — and the course prints the grid, not the narrow cloud.",
+      "weight": [
+        "NOT-SEATED",
+        "No Danish vowel bank attests."
+      ],
+      "witnesses": [
+        "PHOIBLE's Danish (UZ 2167, Grønnum 1998) counts 49 vowel-class segments of 69 — diphthongs and narrow variants entered as segments by an allophone-inclusive donor. A segment ceiling coordinate (§IV), never a monophthong course.",
+        "The 'more vowel phonemes than any other European language' superlative: UNVERIFIED in that form in any fetched source — the record supports 'a very large number among the world's languages' and the counts above; the superlative prints as not-seated."
+      ]
+    },
+    {
+      "n": 27,
+      "carrier": "GAP — no attested carrier seats",
+      "tier": "GAP",
+      "verdict": "GAP",
+      "gap_coordinates": [
+        "Grønnum's headline 27 (12 long + 13 short + 2 central) is course 26's inventory with the central pair booked on top of the short count — the same seats under the third bookkeeping. It stands in course 26's parting; no distinct 27-inventory attests."
+      ],
+      "weight": [
+        "NOT-SEATED",
+        "An empty course has no bank."
+      ]
+    },
+    {
+      "n": 28,
+      "carrier": "GAP — no attested carrier seats",
+      "tier": "GAP",
+      "verdict": "GAP",
+      "gap_coordinates": [
+        "UPSID, as coded in PHOIBLE, computes 28 vowel-class segments for Kashmiri (qualities × length × nasalization) — a segment-coded total whose phoneme seat list is not in the fetched record. The seat-list strike is queued in this layer's ledger; the course stands empty until it lands."
+      ],
+      "weight": [
+        "NOT-SEATED",
+        "An empty course has no bank."
+      ]
+    },
+    {
+      "n": 29,
+      "carrier": "GAP — no attested carrier seats",
+      "tier": "GAP",
+      "verdict": "GAP",
+      "gap_coordinates": [
+        "PHOIBLE's Swiss German (UZ 2185) counts 29 vowel-class segments — from an allophone-inclusive donor, diphthongs entered as unitary segments. Zurich's monophthong inventory seats at course 21; the 29 is a segment coordinate, and no monophthong analysis attests 29 for any tongue in the record."
+      ],
+      "weight": [
+        "NOT-SEATED",
+        "An empty course has no bank."
+      ]
+    },
+    {
+      "n": 30,
+      "carrier": "Jalapa Mazatec",
+      "law": "PHONATION × NASALIZATION, the full product — 5 qualities × 3 phonations (modal, breathy, creaky) × 2 nasalization states (oral, nasal) = 30. Length and tone stand outside the count (the tongue has both; neither is a vowel seat here).",
+      "tier": "ATTESTED",
+      "verdict": "VERIFIED",
+      "verdict_note": "Silverman, Blankenship, Kirk & Ladefoged (1995), Phonetic Structures in Jalapa Mazatec, as the fetched record prints it: 'five primary vowels /i æ a o u/; three phonation types: modal, breathy, creaky; all combinations may also occur with nasalization, resulting in a total of 30 discrete qualities.' The ladder's only full Cartesian product — every cell of the multiplication attested, no partial series. (The neighbour variety, Chiquihuitlán Mazatec, runs a different system — 6 qualities, no such phonation analysis — and is not merged into this seat.)",
+      "order_ground": "Series by series as the describers' table prints them (modal oral, modal nasal, breathy oral, breathy nasal, creaky oral, creaky nasal); the five qualities in the system's own order within each series.",
+      "seats": [
+        {
+          "glyph": "i",
+          "class": "MOTHER",
+          "note": "modal oral — mother I"
+        },
+        {
+          "glyph": "æ",
+          "class": "EXTENSION",
+          "note": "modal oral — the fronted low seat; no mother holds it"
+        },
+        {
+          "glyph": "a",
+          "class": "MOTHER",
+          "note": "modal oral — mother A"
+        },
+        {
+          "glyph": "o",
+          "class": "MOTHER",
+          "note": "modal oral — mother O"
+        },
+        {
+          "glyph": "u",
+          "class": "MOTHER",
+          "note": "modal oral — mother U"
+        },
+        {
+          "glyph": "ĩ",
+          "class": "NASALIZATION",
+          "note": "modal nasal — I"
+        },
+        {
+          "glyph": "æ̃",
+          "class": "NASALIZATION",
+          "note": "modal nasal — æ"
+        },
+        {
+          "glyph": "ã",
+          "class": "NASALIZATION",
+          "note": "modal nasal — A"
+        },
+        {
+          "glyph": "õ",
+          "class": "NASALIZATION",
+          "note": "modal nasal — O"
+        },
+        {
+          "glyph": "ũ",
+          "class": "NASALIZATION",
+          "note": "modal nasal — U"
+        },
+        {
+          "glyph": "i̤",
+          "class": "PHONATION",
+          "note": "breathy oral — I"
+        },
+        {
+          "glyph": "æ̤",
+          "class": "PHONATION",
+          "note": "breathy oral — æ"
+        },
+        {
+          "glyph": "a̤",
+          "class": "PHONATION",
+          "note": "breathy oral — A"
+        },
+        {
+          "glyph": "o̤",
+          "class": "PHONATION",
+          "note": "breathy oral — O"
+        },
+        {
+          "glyph": "ṳ",
+          "class": "PHONATION",
+          "note": "breathy oral — U"
+        },
+        {
+          "glyph": "ĩ̤",
+          "class": "PHONATION",
+          "note": "breathy nasal — I (phonation × nasalization)"
+        },
+        {
+          "glyph": "æ̤̃",
+          "class": "PHONATION",
+          "note": "breathy nasal — æ"
+        },
+        {
+          "glyph": "ã̤",
+          "class": "PHONATION",
+          "note": "breathy nasal — A"
+        },
+        {
+          "glyph": "õ̤",
+          "class": "PHONATION",
+          "note": "breathy nasal — O"
+        },
+        {
+          "glyph": "ṳ̃",
+          "class": "PHONATION",
+          "note": "breathy nasal — U"
+        },
+        {
+          "glyph": "ḭ",
+          "class": "PHONATION",
+          "note": "creaky oral — I"
+        },
+        {
+          "glyph": "æ̰",
+          "class": "PHONATION",
+          "note": "creaky oral — æ"
+        },
+        {
+          "glyph": "a̰",
+          "class": "PHONATION",
+          "note": "creaky oral — A"
+        },
+        {
+          "glyph": "o̰",
+          "class": "PHONATION",
+          "note": "creaky oral — O"
+        },
+        {
+          "glyph": "ṵ",
+          "class": "PHONATION",
+          "note": "creaky oral — U"
+        },
+        {
+          "glyph": "ḭ̃",
+          "class": "PHONATION",
+          "note": "creaky nasal — I"
+        },
+        {
+          "glyph": "æ̰̃",
+          "class": "PHONATION",
+          "note": "creaky nasal — æ"
+        },
+        {
+          "glyph": "ã̰",
+          "class": "PHONATION",
+          "note": "creaky nasal — A"
+        },
+        {
+          "glyph": "õ̰",
+          "class": "PHONATION",
+          "note": "creaky nasal — O"
+        },
+        {
+          "glyph": "ṵ̃",
+          "class": "PHONATION",
+          "note": "creaky nasal — U"
+        }
+      ],
+      "mothers_unseated": "E — Mazatec holds no e-quality: the front series runs i and æ, and æ is its own seat, not mother E in a low dress. The mother stands at the heart unvoiced by this carrier — printed, not smoothed.",
+      "extensions_summary": "25 extensions in two kinds, fully crossed: PHONATION (the breathy and creaky series, 10 oral seats) and NASALIZATION (the nasal series, 5), and their product (the 10 phonated-nasal seats). Against Sedang's partial grid at 24, Mazatec's grid has no missing cell — the difference between the two phonation courses is itself printed in their shapes.",
+      "weight": [
+        "NOT-SEATED",
+        "No Mazatec vowel bank attests."
+      ],
+      "witnesses": [
+        "Dan (Mande): PHOIBLE's PH inventory computes 40 vowel-class segments (oral/nasal × length, tones apart) — a larger multiplied total whose seat list is not in the fetched record; printed as a survey coordinate (§IV) and queued as a seat-list strike, not seated as a course."
+      ]
+    },
+    {
+      "n": 31,
+      "carrier": "!Xóõ (Taa — East ǃXoon)",
+      "law": "PHONATION, a partial grid, + NASALIZATION of the plain series only — Traill's count: 26 vowel phonemes before nasalization and length, + the 5 nasalized plain vowels = at least 31. Long vowels are sequences in Traill's analysis, not seats — printed on the course's face.",
+      "tier": "ATTESTED",
+      "verdict": "VERIFIED",
+      "verdict_note": "Traill (1985, 1994) on East ǃXoon, as the fetched record prints it: five qualities /i e a o u/ under a phonation grid that is NOT a clean product — plain, murmured and glottalised for the base set; pharyngealised and strident seats only for /a o u/; the combined seats partial — 'yielding 26 vowels not counting nasalization or length'; and 'all plain vowels may be nasalized; no other phonation may be nasalized' as a single vowel, whence 'Taa has at least 31 vowels'. The count is a FLOOR and prints as one: the course seats the 31 attested seats, and the 'at least' stands on its face. The ladder's highest seated course.",
+      "order_ground": "Series by series as Traill's grid is described in the fetched record (plain, murmured, glottalised, pharyngealised, strident, the combined series, nasalised plain); the qualities in the system's order (i e a o u) within each series. The arrangement and the strident seats' diacritic dress are the desk's (DERIVED); the membership, the restrictions, and the totals are Traill's (ATTESTED).",
+      "seats": [
+        {
+          "glyph": "i",
+          "class": "MOTHER",
+          "note": "plain — mother I"
+        },
+        {
+          "glyph": "e",
+          "class": "MOTHER",
+          "note": "plain — mother E"
+        },
+        {
+          "glyph": "a",
+          "class": "MOTHER",
+          "note": "plain — mother A"
+        },
+        {
+          "glyph": "o",
+          "class": "MOTHER",
+          "note": "plain — mother O"
+        },
+        {
+          "glyph": "u",
+          "class": "MOTHER",
+          "note": "plain — mother U"
+        },
+        {
+          "glyph": "i̤",
+          "class": "PHONATION",
+          "note": "murmured (breathy) — I"
+        },
+        {
+          "glyph": "e̤",
+          "class": "PHONATION",
+          "note": "murmured — E"
+        },
+        {
+          "glyph": "a̤",
+          "class": "PHONATION",
+          "note": "murmured — A"
+        },
+        {
+          "glyph": "o̤",
+          "class": "PHONATION",
+          "note": "murmured — O"
+        },
+        {
+          "glyph": "ṳ",
+          "class": "PHONATION",
+          "note": "murmured — U"
+        },
+        {
+          "glyph": "ḭ",
+          "class": "PHONATION",
+          "note": "glottalised (creaky) — I"
+        },
+        {
+          "glyph": "ḛ",
+          "class": "PHONATION",
+          "note": "glottalised — E"
+        },
+        {
+          "glyph": "a̰",
+          "class": "PHONATION",
+          "note": "glottalised — A"
+        },
+        {
+          "glyph": "o̰",
+          "class": "PHONATION",
+          "note": "glottalised — O"
+        },
+        {
+          "glyph": "ṵ",
+          "class": "PHONATION",
+          "note": "glottalised — U"
+        },
+        {
+          "glyph": "aˤ",
+          "class": "PHONATION",
+          "note": "pharyngealised — A: the back/low qualities only (a o u) carry this series"
+        },
+        {
+          "glyph": "oˤ",
+          "class": "PHONATION",
+          "note": "pharyngealised — O"
+        },
+        {
+          "glyph": "uˤ",
+          "class": "PHONATION",
+          "note": "pharyngealised — U"
+        },
+        {
+          "glyph": "a̤ˤ",
+          "class": "PHONATION",
+          "note": "strident (sphincteric — pharyngealised murmur in Traill's analysis) — A; dress DERIVED, seat ATTESTED"
+        },
+        {
+          "glyph": "o̤ˤ",
+          "class": "PHONATION",
+          "note": "strident — O"
+        },
+        {
+          "glyph": "ṳˤ",
+          "class": "PHONATION",
+          "note": "strident — U"
+        },
+        {
+          "glyph": "a̰̤",
+          "class": "PHONATION",
+          "note": "glottalised + murmured — A: the combined seats open only off the high qualities"
+        },
+        {
+          "glyph": "o̰̤",
+          "class": "PHONATION",
+          "note": "glottalised + murmured — O"
+        },
+        {
+          "glyph": "ṵ̤",
+          "class": "PHONATION",
+          "note": "glottalised + murmured — U"
+        },
+        {
+          "glyph": "a̰ˤ",
+          "class": "PHONATION",
+          "note": "glottalised + strident — A: only two seats in this series (a, u)"
+        },
+        {
+          "glyph": "ṵˤ",
+          "class": "PHONATION",
+          "note": "glottalised + strident — U"
+        },
+        {
+          "glyph": "ĩ",
+          "class": "NASALIZATION",
+          "note": "nasalised plain — I: the plain series alone nasalises"
+        },
+        {
+          "glyph": "ẽ",
+          "class": "NASALIZATION",
+          "note": "nasalised plain — E"
+        },
+        {
+          "glyph": "ã",
+          "class": "NASALIZATION",
+          "note": "nasalised plain — A"
+        },
+        {
+          "glyph": "õ",
+          "class": "NASALIZATION",
+          "note": "nasalised plain — O"
+        },
+        {
+          "glyph": "ũ",
+          "class": "NASALIZATION",
+          "note": "nasalised plain — U"
+        }
+      ],
+      "mothers_unseated": "None — the five plain seats are the mothers entire, and the whole grid grows from them.",
+      "extensions_summary": "26 extensions, all PHONATION-born save the last series: murmured (5), glottalised (5), pharyngealised (3 — a, o, u only), strident (3), the combined glottalised series (3 + 2), and NASALIZATION confined to the plain series (5). Where Mazatec's grid is a full product, !Xóõ's is a coastline — seats exist where the mouth allows them, and the missing cells (no pharyngealised /i/, no nasalised murmured vowel) are part of the attested shape, printed in the notes rather than filled.",
+      "weight": [
+        "NOT-SEATED",
+        "No !Xóõ vowel bank attests."
+      ],
+      "witnesses": [
+        "The same tongue under other analyses: 28 vowels (Traill 2009 line, as the record books print it) and 46 vowel-class segments in the UPSID coding carried by PHOIBLE (sequences and phonation products coded as segments) — three totals for one tongue, each under its own law, printed apart. The course seats Traill's phonemic 31.",
+        "West ǃXoon's stated 20 stands at course 20's gap, its listing's parting printed there."
+      ]
+    }
+  ],
+  "highest_seated_course": 31,
+  "gap_courses": [
+    20,
+    22,
+    23,
+    25,
+    27,
+    28,
+    29
+  ]
+}
