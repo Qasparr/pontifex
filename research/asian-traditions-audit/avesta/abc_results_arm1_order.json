@@ -1,0 +1,1527 @@
+{
+ "reading": "arm1_order",
+ "units": [
+  {
+   "unit": "Gathas (Y 28-34, 43-51, 53)",
+   "notes": 45188,
+   "distribution": {
+    "notes": 45188,
+    "counts": {
+     "A": 10595,
+     "B": 7544,
+     "C": 7016,
+     "D": 5605,
+     "E": 4833,
+     "F": 4248,
+     "G": 5347
+    },
+    "pct": {
+     "A": 23.4,
+     "B": 16.7,
+     "C": 15.5,
+     "D": 12.4,
+     "E": 10.7,
+     "F": 9.4,
+     "G": 11.8
+    },
+    "chi2": 1826.18,
+    "chi2_p": 0.0,
+    "tvd": 0.0763,
+    "test3": "AVESTAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 23.4,
+    "segments": 287,
+    "segment_agreement_pct": 78.7,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0763
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2130,
+    "sieve_i_identical_core": 1141,
+    "sieve_ii_formula_coverage": 44,
+    "testable_after_i_ii": 405,
+    "sieve_iii_control_survivors": 10,
+    "sieve_iv_word_carried": 8,
+    "collision_census": {
+     "expected_pairs_L8": 369.43,
+     "expected_pairs_L10": 9.06,
+     "distinct_repeats_L8plus": 2130
+    },
+    "survivors": [
+     {
+      "phrase": "ACCDFGGAF",
+      "length": 9,
+      "occurrences": 48,
+      "first_source": "u0#11 — vaŋhə̄uš manaŋhō",
+      "hybrid": {
+       "verbatim_share": "28/48 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 57.86,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 44
+       },
+       "residue_occurrences": 20,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ACCAGAFCBACFDACA",
+      "length": 16,
+      "occurrences": 18,
+      "first_source": "u0#15 — vaŋhō mazdā ahurō vaēϑā",
+      "hybrid": {
+       "verbatim_share": "17/18 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Yasna Haptanghaiti (Y 35-42)",
+   "notes": 8877,
+   "distribution": {
+    "notes": 8877,
+    "counts": {
+     "A": 2052,
+     "B": 1262,
+     "C": 1428,
+     "D": 1022,
+     "E": 1083,
+     "F": 993,
+     "G": 1037
+    },
+    "pct": {
+     "A": 23.1,
+     "B": 14.2,
+     "C": 16.1,
+     "D": 11.5,
+     "E": 12.2,
+     "F": 11.2,
+     "G": 11.7
+    },
+    "chi2": 226.01,
+    "chi2_p": 5.449073852733422e-46,
+    "tvd": 0.0709,
+    "test3": "AVESTAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 23.1,
+    "segments": 58,
+    "segment_agreement_pct": 74.1,
+    "tonal_concentration_pct": 15.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0709
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 248,
+    "sieve_i_identical_core": 159,
+    "sieve_ii_formula_coverage": 6,
+    "testable_after_i_ii": 44,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 12.33,
+     "expected_pairs_L10": 0.29,
+     "distinct_repeats_L8plus": 248
+    },
+    "survivors": [
+     {
+      "phrase": "EBEBAAFAGADC",
+      "length": 12,
+      "occurrences": 13,
+      "first_source": "u1#16 — tā scā yazamaide",
+      "hybrid": {
+       "verbatim_share": "12/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.01,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Yasna early (Y 0-27)",
+   "notes": 92097,
+   "distribution": {
+    "notes": 92097,
+    "counts": {
+     "A": 25830,
+     "B": 10942,
+     "C": 12177,
+     "D": 11494,
+     "E": 11486,
+     "F": 9425,
+     "G": 10743
+    },
+    "pct": {
+     "A": 28.0,
+     "B": 11.9,
+     "C": 13.2,
+     "D": 12.5,
+     "E": 12.5,
+     "F": 10.2,
+     "G": 11.7
+    },
+    "chi2": 2519.43,
+    "chi2_p": 0.0,
+    "tvd": 0.0695,
+    "test3": "AVESTAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 28.0,
+    "segments": 456,
+    "segment_agreement_pct": 91.7,
+    "tonal_concentration_pct": 89.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0695
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4067,
+    "sieve_i_identical_core": 2629,
+    "sieve_ii_formula_coverage": 157,
+    "testable_after_i_ii": 826,
+    "sieve_iii_control_survivors": 20,
+    "sieve_iv_word_carried": 20,
+    "collision_census": {
+     "expected_pairs_L8": 2382.92,
+     "expected_pairs_L10": 65.24,
+     "distinct_repeats_L8plus": 4067
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Yasna late (Y 52, 54-72)",
+   "notes": 63220,
+   "distribution": {
+    "notes": 63220,
+    "counts": {
+     "A": 17712,
+     "B": 7433,
+     "C": 9363,
+     "D": 7637,
+     "E": 7230,
+     "F": 6448,
+     "G": 7397
+    },
+    "pct": {
+     "A": 28.0,
+     "B": 11.8,
+     "C": 14.8,
+     "D": 12.1,
+     "E": 11.4,
+     "F": 10.2,
+     "G": 11.7
+    },
+    "chi2": 1434.0,
+    "chi2_p": 1.0516373942817473e-306,
+    "tvd": 0.0562,
+    "test3": "AVESTAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 28.0,
+    "segments": 277,
+    "segment_agreement_pct": 89.2,
+    "tonal_concentration_pct": 90.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0562
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2859,
+    "sieve_i_identical_core": 1414,
+    "sieve_ii_formula_coverage": 177,
+    "testable_after_i_ii": 722,
+    "sieve_iii_control_survivors": 12,
+    "sieve_iv_word_carried": 11,
+    "collision_census": {
+     "expected_pairs_L8": 1152.74,
+     "expected_pairs_L10": 31.77,
+     "distinct_repeats_L8plus": 2859
+    },
+    "survivors": [
+     {
+      "phrase": "CGAAEFCGACACGCGACFACDCEEGAFGEAACDCEEGACAEAACDCEEGAB",
+      "length": 51,
+      "occurrences": 2,
+      "first_source": "u3#106 — vohū yasnəmca vahməmca hubərətīmca uštabərətīmca vaṇtabərətīmca ā",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Yasts (Yt 1-21)",
+   "notes": 300417,
+   "distribution": {
+    "notes": 300417,
+    "counts": {
+     "A": 89860,
+     "B": 33608,
+     "C": 42012,
+     "D": 39109,
+     "E": 30929,
+     "F": 31739,
+     "G": 33160
+    },
+    "pct": {
+     "A": 29.9,
+     "B": 11.2,
+     "C": 14.0,
+     "D": 13.0,
+     "E": 10.3,
+     "F": 10.6,
+     "G": 11.0
+    },
+    "chi2": 11413.49,
+    "chi2_p": 0.0,
+    "tvd": 0.0815,
+    "test3": "AVESTAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 29.9,
+    "segments": 1033,
+    "segment_agreement_pct": 98.6,
+    "tonal_concentration_pct": 79.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0815
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 14145,
+    "sieve_i_identical_core": 6530,
+    "sieve_ii_formula_coverage": 367,
+    "testable_after_i_ii": 4118,
+    "sieve_iii_control_survivors": 91,
+    "sieve_iv_word_carried": 84,
+    "collision_census": {
+     "expected_pairs_L8": 35270.86,
+     "expected_pairs_L10": 1048.73,
+     "distinct_repeats_L8plus": 14145
+    },
+    "survivors": [
+     {
+      "phrase": "AAADCADCFAC",
+      "length": 11,
+      "occurrences": 178,
+      "first_source": "u4#3 — kat̰ x v arənaŋuhastəməm",
+      "hybrid": {
+       "verbatim_share": "177/178 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 180.84,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 175
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FAGDABABEGA",
+      "length": 11,
+      "occurrences": 252,
+      "first_source": "u4#32 — aṣ̌aonō frauuaṣ̌īm yazamaide",
+      "hybrid": {
+       "verbatim_share": "251/252 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 180.84,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 175
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AGDABABEGAA",
+      "length": 11,
+      "occurrences": 256,
+      "first_source": "u4#32 — aṣ̌aonō frauuaṣ̌īm yazamaide",
+      "hybrid": {
+       "verbatim_share": "251/256 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 180.84,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 175
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GDABABEGAAF",
+      "length": 11,
+      "occurrences": 275,
+      "first_source": "u4#32 — frauuaṣ̌īm yazamaide",
+      "hybrid": {
+       "verbatim_share": "274/275 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 180.84,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 175
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FCGEGDCGGAFCADBECGA",
+      "length": 19,
+      "occurrences": 26,
+      "first_source": "u4#32 — gaokərənəm sūrəm mazdaδātəm yazamaide",
+      "hybrid": {
+       "verbatim_share": "21/26 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 12
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ADEEGADDDGFDAAACCACGFDFAABACE",
+      "length": 29,
+      "occurrences": 2,
+      "first_source": "u4#133 — vazaite maiδim zraiiaŋhō vouru kaṣ̌ahe",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ADCECGACGCADCCCGFABAGDBBBCDCE",
+      "length": 29,
+      "occurrences": 2,
+      "first_source": "u4#141 — arətąm yąm darəγąm nauua frāϑβərəsām",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Videvdad (Vd 1-22)",
+   "notes": 167208,
+   "distribution": {
+    "notes": 167208,
+    "counts": {
+     "A": 48568,
+     "B": 18431,
+     "C": 21446,
+     "D": 23137,
+     "E": 17905,
+     "F": 20713,
+     "G": 17008
+    },
+    "pct": {
+     "A": 29.0,
+     "B": 11.0,
+     "C": 12.8,
+     "D": 13.8,
+     "E": 10.7,
+     "F": 12.4,
+     "G": 10.2
+    },
+    "chi2": 7945.22,
+    "chi2_p": 0.0,
+    "tvd": 0.0993,
+    "test3": "AVESTAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 29.0,
+    "segments": 919,
+    "segment_agreement_pct": 96.6,
+    "tonal_concentration_pct": 56.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0993
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 10202,
+    "sieve_i_identical_core": 5688,
+    "sieve_ii_formula_coverage": 410,
+    "testable_after_i_ii": 2475,
+    "sieve_iii_control_survivors": 59,
+    "sieve_iv_word_carried": 59,
+    "collision_census": {
+     "expected_pairs_L8": 9423.22,
+     "expected_pairs_L10": 270.01,
+     "distinct_repeats_L8plus": 10202
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Visperad (Vr 1-24 + prayers)",
+   "notes": 61463,
+   "distribution": {
+    "notes": 61463,
+    "counts": {
+     "A": 17748,
+     "B": 6693,
+     "C": 8405,
+     "D": 7288,
+     "E": 7416,
+     "F": 6082,
+     "G": 7831
+    },
+    "pct": {
+     "A": 28.9,
+     "B": 10.9,
+     "C": 13.7,
+     "D": 11.9,
+     "E": 12.1,
+     "F": 9.9,
+     "G": 12.7
+    },
+    "chi2": 2165.21,
+    "chi2_p": 0.0,
+    "tvd": 0.0774,
+    "test3": "AVESTAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 28.9,
+    "segments": 215,
+    "segment_agreement_pct": 92.1,
+    "tonal_concentration_pct": 85.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0774
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2485,
+    "sieve_i_identical_core": 1417,
+    "sieve_ii_formula_coverage": 134,
+    "testable_after_i_ii": 651,
+    "sieve_iii_control_survivors": 16,
+    "sieve_iv_word_carried": 14,
+    "collision_census": {
+     "expected_pairs_L8": 1232.02,
+     "expected_pairs_L10": 35.01,
+     "distinct_repeats_L8plus": 2485
+    },
+    "survivors": [
+     {
+      "phrase": "BEEBAAGDBAACFGAECGGDBAACGDECGGDBAACBADGECGC",
+      "length": 43,
+      "occurrences": 2,
+      "first_source": "u6#25 — āstāiia frāiiō humatąm frāiiō hūxtąm frāiiō huuarštąm huš",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EDBDAFAGDDAAAAFAGADCEAFAFAGDDAAFAFDBGEAEDBDA",
+      "length": 44,
+      "occurrences": 3,
+      "first_source": "u6#82 — tiṣ̌rō paoiriiō yazamaide anapiiūxδō anapiṣ̌ūtō tiṣ̌ra",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Khordeh Avesta (NkB, SrB, Hb, Ny, G, S, A)",
+   "notes": 99480,
+   "distribution": {
+    "notes": 99480,
+    "counts": {
+     "A": 26730,
+     "B": 12203,
+     "C": 15797,
+     "D": 11831,
+     "E": 10740,
+     "F": 9650,
+     "G": 12529
+    },
+    "pct": {
+     "A": 26.9,
+     "B": 12.3,
+     "C": 15.9,
+     "D": 11.9,
+     "E": 10.8,
+     "F": 9.7,
+     "G": 12.6
+    },
+    "chi2": 1571.0,
+    "chi2_p": 0.0,
+    "tvd": 0.0453,
+    "test3": "AVESTAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.9,
+    "segments": 284,
+    "segment_agreement_pct": 88.7,
+    "tonal_concentration_pct": 76.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0453
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3122,
+    "sieve_i_identical_core": 1886,
+    "sieve_ii_formula_coverage": 196,
+    "testable_after_i_ii": 708,
+    "sieve_iii_control_survivors": 23,
+    "sieve_iv_word_carried": 22,
+    "collision_census": {
+     "expected_pairs_L8": 2530.61,
+     "expected_pairs_L10": 67.67,
+     "distinct_repeats_L8plus": 3122
+    },
+    "survivors": [
+     {
+      "phrase": "AAEFCGACACGCGACFACDCEEGAFGEAACDCEEGACAEAACDCEEGAB",
+      "length": 49,
+      "occurrences": 2,
+      "first_source": "u7#92 — yasnəmca vahməmca hubərətīmca ušta bərətīmca vaṇta bərətīmca āfrīnāmi",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "notes": 25098,
+   "distribution": {
+    "notes": 25098,
+    "counts": {
+     "A": 7297,
+     "B": 2486,
+     "C": 3093,
+     "D": 3536,
+     "E": 3148,
+     "F": 2762,
+     "G": 2776
+    },
+    "pct": {
+     "A": 29.1,
+     "B": 9.9,
+     "C": 12.3,
+     "D": 14.1,
+     "E": 12.5,
+     "F": 11.0,
+     "G": 11.1
+    },
+    "chi2": 1332.31,
+    "chi2_p": 1.0937241722342572e-284,
+    "tvd": 0.1042,
+    "test3": "NOT AVESTAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 29.1,
+    "segments": 158,
+    "segment_agreement_pct": 91.8,
+    "tonal_concentration_pct": 69.8,
+    "stability_criteria_met": true,
+    "tvd": 0.1042
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1051,
+    "sieve_i_identical_core": 575,
+    "sieve_ii_formula_coverage": 18,
+    "testable_after_i_ii": 236,
+    "sieve_iii_control_survivors": 42,
+    "sieve_iv_word_carried": 34,
+    "collision_census": {
+     "expected_pairs_L8": 214.0,
+     "expected_pairs_L10": 6.14,
+     "distinct_repeats_L8plus": 1051
+    },
+    "survivors": [
+     {
+      "phrase": "FADABFGEDAFF",
+      "length": 12,
+      "occurrences": 11,
+      "first_source": "u8#94 — zaraϑuštra puϑra",
+      "hybrid": {
+       "verbatim_share": "7/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.18,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 9
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ACFAAGDDDEAACCDCBDACEEAAFADEDCBAF",
+      "length": 33,
+      "occurrences": 3,
+      "first_source": "u8#29 — sraiianaca hubaoiδitaca vərəϑrają̇staca paiti duuaēšaiiaṇtaca",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DBDAABFAACAEAABDAGDAF",
+      "length": 21,
+      "occurrences": 3,
+      "first_source": "u8#27 — raēuuasciϑraiiā paṇcadasaiiā raoδaēšuua",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AFGCFGAFACBAACFGAAGB",
+      "length": 20,
+      "occurrences": 3,
+      "first_source": "u8#30 — yum humanō huuaca huš́iiaoϑana",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DAEADCGGDAEADDEBBEBABCCAFCGGDAEADAEAD",
+      "length": 37,
+      "occurrences": 3,
+      "first_source": "u8#32 — bərəxδōtarą̇m frataire gātuuō ā ŋhaną̇m fratarō taire",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DCADCBAFCGCEACDCEAFCG",
+      "length": 21,
+      "occurrences": 3,
+      "first_source": "u8#36 — x v arəϑaną̇m he bərətaną̇m",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BADGEAABDCFGCCGEBEEAABD",
+      "length": 23,
+      "occurrences": 3,
+      "first_source": "u8#36 — huuarštaiiāi huš hą̇m sāstaiiāi",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GEDACAFECEADAAEDEDAAFAD",
+      "length": 23,
+      "occurrences": 2,
+      "first_source": "u8#43 — zaraϑuštra viiusą̇ saδaiieiti yō narš",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": true
+  },
+  {
+   "unit": "Fragments (Fr seats + scraps)",
+   "notes": 18457,
+   "distribution": {
+    "notes": 18457,
+    "counts": {
+     "A": 4592,
+     "B": 1463,
+     "C": 2261,
+     "D": 2810,
+     "E": 3010,
+     "F": 2190,
+     "G": 2131
+    },
+    "pct": {
+     "A": 24.9,
+     "B": 7.9,
+     "C": 12.3,
+     "D": 15.2,
+     "E": 16.3,
+     "F": 11.9,
+     "G": 11.5
+    },
+    "chi2": 1652.8,
+    "chi2_p": 0.0,
+    "tvd": 0.1199,
+    "test3": "NOT AVESTAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 24.9,
+    "segments": 205,
+    "segment_agreement_pct": 79.0,
+    "tonal_concentration_pct": 57.1,
+    "stability_criteria_met": true,
+    "tvd": 0.1199
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 665,
+    "sieve_i_identical_core": 371,
+    "sieve_ii_formula_coverage": 16,
+    "testable_after_i_ii": 123,
+    "sieve_iii_control_survivors": 10,
+    "sieve_iv_word_carried": 4,
+    "collision_census": {
+     "expected_pairs_L8": 74.47,
+     "expected_pairs_L10": 1.91,
+     "distinct_repeats_L8plus": 665
+    },
+    "survivors": [
+     {
+      "phrase": "AAADEDCFGAEADAAAEBCGDEA",
+      "length": 23,
+      "occurrences": 2,
+      "first_source": "u9#4 — darəṇjaiiaiti humatōi biiascā hūxtō",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FCDCBCDCFEAABABAAFADCGCDBA",
+      "length": 26,
+      "occurrences": 2,
+      "first_source": "u9#35 — pərəgərə ptaiiāt̰ āat̰ narəm druuaṇtąm",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ABDDAAFCGAEADCDAFCGAA",
+      "length": 21,
+      "occurrences": 3,
+      "first_source": "u9#139 — māhiianą̇mca ẏāiriianą̇mca sarəδaną̇mca ẏazamaide",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GAAFAGADCE",
+      "length": 10,
+      "occurrences": 23,
+      "first_source": "u9#118 — ratūm yazamaide",
+      "hybrid": {
+       "verbatim_share": "22/23 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 1.91,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 21
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AAADAFCGAAEFAAFCGAGBCAAFCGA",
+      "length": 27,
+      "occurrences": 3,
+      "first_source": "u9#139 — aiiaraną̇mca asniianą̇mca māhiianą̇mca",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CGAAFAGADCE",
+      "length": 11,
+      "occurrences": 14,
+      "first_source": "u9#139 — sarəδaną̇mca ẏazamaide",
+      "hybrid": {
+       "verbatim_share": "13/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.31,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 12
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": true
+  }
+ ],
+ "built_units": [
+  "Minor texts (H, Aog, AZ, Vyt)",
+  "Fragments (Fr seats + scraps)"
+ ],
+ "key_units": [
+  "Yasna early (Y 0-27)",
+  "Yasna late (Y 52, 54-72)",
+  "Yasts (Yt 1-21)",
+  "Videvdad (Vd 1-22)",
+  "Visperad (Vr 1-24 + prayers)",
+  "Minor texts (H, Aog, AZ, Vyt)",
+  "Fragments (Fr seats + scraps)"
+ ],
+ "notfreq_units": [
+  "Minor texts (H, Aog, AZ, Vyt)",
+  "Fragments (Fr seats + scraps)"
+ ],
+ "musical_units": [
+  "Gathas (Y 28-34, 43-51, 53)",
+  "Yasna Haptanghaiti (Y 35-42)",
+  "Yasna late (Y 52, 54-72)",
+  "Yasts (Yt 1-21)",
+  "Visperad (Vr 1-24 + prayers)",
+  "Khordeh Avesta (NkB, SrB, Hb, Ny, G, S, A)",
+  "Minor texts (H, Aog, AZ, Vyt)",
+  "Fragments (Fr seats + scraps)"
+ ],
+ "survivors": [
+  {
+   "unit": "Gathas (Y 28-34, 43-51, 53)",
+   "phrase": "ACCDFGGAF",
+   "length": 9,
+   "occurrences": 48,
+   "first_source": "u0#11 — vaŋhə̄uš manaŋhō",
+   "hybrid": {
+    "verbatim_share": "28/48 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 57.86,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 44
+    },
+    "residue_occurrences": 20,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Gathas (Y 28-34, 43-51, 53)",
+   "phrase": "ACCAGAFCBACFDACA",
+   "length": 16,
+   "occurrences": 18,
+   "first_source": "u0#15 — vaŋhō mazdā ahurō vaēϑā",
+   "hybrid": {
+    "verbatim_share": "17/18 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Yasna Haptanghaiti (Y 35-42)",
+   "phrase": "EBEBAAFAGADC",
+   "length": 12,
+   "occurrences": 13,
+   "first_source": "u1#16 — tā scā yazamaide",
+   "hybrid": {
+    "verbatim_share": "12/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.01,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Yasna late (Y 52, 54-72)",
+   "phrase": "CGAAEFCGACACGCGACFACDCEEGAFGEAACDCEEGACAEAACDCEEGAB",
+   "length": 51,
+   "occurrences": 2,
+   "first_source": "u3#106 — vohū yasnəmca vahməmca hubərətīmca uštabərətīmca vaṇtabərətīmca ā",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Yasts (Yt 1-21)",
+   "phrase": "AAADCADCFAC",
+   "length": 11,
+   "occurrences": 178,
+   "first_source": "u4#3 — kat̰ x v arənaŋuhastəməm",
+   "hybrid": {
+    "verbatim_share": "177/178 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 180.84,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 175
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Yasts (Yt 1-21)",
+   "phrase": "FAGDABABEGA",
+   "length": 11,
+   "occurrences": 252,
+   "first_source": "u4#32 — aṣ̌aonō frauuaṣ̌īm yazamaide",
+   "hybrid": {
+    "verbatim_share": "251/252 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 180.84,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 175
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Yasts (Yt 1-21)",
+   "phrase": "AGDABABEGAA",
+   "length": 11,
+   "occurrences": 256,
+   "first_source": "u4#32 — aṣ̌aonō frauuaṣ̌īm yazamaide",
+   "hybrid": {
+    "verbatim_share": "251/256 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 180.84,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 175
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Yasts (Yt 1-21)",
+   "phrase": "GDABABEGAAF",
+   "length": 11,
+   "occurrences": 275,
+   "first_source": "u4#32 — frauuaṣ̌īm yazamaide",
+   "hybrid": {
+    "verbatim_share": "274/275 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 180.84,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 175
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Yasts (Yt 1-21)",
+   "phrase": "FCGEGDCGGAFCADBECGA",
+   "length": 19,
+   "occurrences": 26,
+   "first_source": "u4#32 — gaokərənəm sūrəm mazdaδātəm yazamaide",
+   "hybrid": {
+    "verbatim_share": "21/26 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 12
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Yasts (Yt 1-21)",
+   "phrase": "ADEEGADDDGFDAAACCACGFDFAABACE",
+   "length": 29,
+   "occurrences": 2,
+   "first_source": "u4#133 — vazaite maiδim zraiiaŋhō vouru kaṣ̌ahe",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Yasts (Yt 1-21)",
+   "phrase": "ADCECGACGCADCCCGFABAGDBBBCDCE",
+   "length": 29,
+   "occurrences": 2,
+   "first_source": "u4#141 — arətąm yąm darəγąm nauua frāϑβərəsām",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Visperad (Vr 1-24 + prayers)",
+   "phrase": "BEEBAAGDBAACFGAECGGDBAACGDECGGDBAACBADGECGC",
+   "length": 43,
+   "occurrences": 2,
+   "first_source": "u6#25 — āstāiia frāiiō humatąm frāiiō hūxtąm frāiiō huuarštąm huš",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Visperad (Vr 1-24 + prayers)",
+   "phrase": "EDBDAFAGDDAAAAFAGADCEAFAFAGDDAAFAFDBGEAEDBDA",
+   "length": 44,
+   "occurrences": 3,
+   "first_source": "u6#82 — tiṣ̌rō paoiriiō yazamaide anapiiūxδō anapiṣ̌ūtō tiṣ̌ra",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Khordeh Avesta (NkB, SrB, Hb, Ny, G, S, A)",
+   "phrase": "AAEFCGACACGCGACFACDCEEGAFGEAACDCEEGACAEAACDCEEGAB",
+   "length": 49,
+   "occurrences": 2,
+   "first_source": "u7#92 — yasnəmca vahməmca hubərətīmca ušta bərətīmca vaṇta bərətīmca āfrīnāmi",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "phrase": "FADABFGEDAFF",
+   "length": 12,
+   "occurrences": 11,
+   "first_source": "u8#94 — zaraϑuštra puϑra",
+   "hybrid": {
+    "verbatim_share": "7/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.18,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 9
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "phrase": "ACFAAGDDDEAACCDCBDACEEAAFADEDCBAF",
+   "length": 33,
+   "occurrences": 3,
+   "first_source": "u8#29 — sraiianaca hubaoiδitaca vərəϑrają̇staca paiti duuaēšaiiaṇtaca",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "phrase": "DBDAABFAACAEAABDAGDAF",
+   "length": 21,
+   "occurrences": 3,
+   "first_source": "u8#27 — raēuuasciϑraiiā paṇcadasaiiā raoδaēšuua",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "phrase": "AFGCFGAFACBAACFGAAGB",
+   "length": 20,
+   "occurrences": 3,
+   "first_source": "u8#30 — yum humanō huuaca huš́iiaoϑana",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "phrase": "DAEADCGGDAEADDEBBEBABCCAFCGGDAEADAEAD",
+   "length": 37,
+   "occurrences": 3,
+   "first_source": "u8#32 — bərəxδōtarą̇m frataire gātuuō ā ŋhaną̇m fratarō taire",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "phrase": "DCADCBAFCGCEACDCEAFCG",
+   "length": 21,
+   "occurrences": 3,
+   "first_source": "u8#36 — x v arəϑaną̇m he bərətaną̇m",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "phrase": "BADGEAABDCFGCCGEBEEAABD",
+   "length": 23,
+   "occurrences": 3,
+   "first_source": "u8#36 — huuarštaiiāi huš hą̇m sāstaiiāi",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "phrase": "GEDACAFECEADAAEDEDAAFAD",
+   "length": 23,
+   "occurrences": 2,
+   "first_source": "u8#43 — zaraϑuštra viiusą̇ saδaiieiti yō narš",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "AAADEDCFGAEADAAAEBCGDEA",
+   "length": 23,
+   "occurrences": 2,
+   "first_source": "u9#4 — darəṇjaiiaiti humatōi biiascā hūxtō",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "FCDCBCDCFEAABABAAFADCGCDBA",
+   "length": 26,
+   "occurrences": 2,
+   "first_source": "u9#35 — pərəgərə ptaiiāt̰ āat̰ narəm druuaṇtąm",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "ABDDAAFCGAEADCDAFCGAA",
+   "length": 21,
+   "occurrences": 3,
+   "first_source": "u9#139 — māhiianą̇mca ẏāiriianą̇mca sarəδaną̇mca ẏazamaide",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "GAAFAGADCE",
+   "length": 10,
+   "occurrences": 23,
+   "first_source": "u9#118 — ratūm yazamaide",
+   "hybrid": {
+    "verbatim_share": "22/23 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 1.91,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 21
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "AAADAFCGAAEFAAFCGAGBCAAFCGA",
+   "length": 27,
+   "occurrences": 3,
+   "first_source": "u9#139 — aiiaraną̇mca asniianą̇mca māhiianą̇mca",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "CGAAFAGADCE",
+   "length": 11,
+   "occurrences": 14,
+   "first_source": "u9#139 — sarəδaną̇mca ẏazamaide",
+   "hybrid": {
+    "verbatim_share": "13/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.31,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 12
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  }
+ ],
+ "verdict": "BUILT — Minor texts (H, Aog, AZ, Vyt); Fragments (Fr seats + scraps)"
+}

@@ -1,0 +1,64 @@
+PONTIFEX WEIGHING — THE AVESTA (Avestan)
+================================================================
+TABLE (a) — AVESTAN ALPHABET ORDER (ATTESTED as order), 45 seats:
+  1.a 2.ā 3.ə 4.ə̄ 5.e 6.ē 7.o 8.ō 9.å 10.ą 11.i 12.ī 13.u 14.ū 15.k 16.g 17.γ 18.x 19.xʷ 20.č 21.ǰ 22.ṯ 23.θ 24.d 25.δ 26.t 27.p 28.f 29.b 30.β 31.ŋ 32.ŋ́ 33.ŋʷ 34.n 35.m 36.y 37.w 38.v 39.r 40.s 41.z 42.š 43.ž 44.ṣ̌ 45.h
+TABLE (b) — POSITION BANK (DERIVED from Table (a) at every appearance): value = 1-based position, summed.
+Avestan seats NO attested letter-value system at this desk (Assignment SSV): ARM 2 prints NOT-SEATED.
+
+  ZARATHUSTRA (Zaraθuštra) (zaraθuštra): tokens ['z', 'a', 'r', 'a', 'θ', 'u', 'š', 't', 'r', 'a']
+      position bank (DERIVED): [41, 1, 39, 1, 23, 13, 42, 26, 39, 1] = 226 · English ordinal: 125
+      Reasoning: the prophet's own name in Avestan form — the corpus's centre seat
+  AHURA MAZDĀ (phrase) (ahura mazdā): tokens ['a', 'h', 'u', 'r', 'a', 'm', 'a', 'z', 'd', 'ā']
+      position bank (DERIVED): [1, 45, 13, 39, 1, 35, 1, 41, 24, 2] = 202 · English ordinal: 94
+      Reasoning: the Wise Lord — the corpus's god, named in his own tongue; the two words weigh apart below as well
+  AHURA (ahura): tokens ['a', 'h', 'u', 'r', 'a']
+      position bank (DERIVED): [1, 45, 13, 39, 1] = 99 · English ordinal: 49
+      Reasoning: lord — the first word of the phrase
+  MAZDĀ (mazdā): tokens ['m', 'a', 'z', 'd', 'ā']
+      position bank (DERIVED): [35, 1, 41, 24, 2] = 103 · English ordinal: 45
+      Reasoning: wise — the second word of the phrase
+  GĀTHĀ (gāθā) (gāθā): tokens ['g', 'ā', 'θ', 'ā']
+      position bank (DERIVED): [16, 2, 23, 2] = 43 · English ordinal: 9
+      Reasoning: the five hymn-cycles at the Yasna's heart (Y 28-34, 43-51, 53) — the Old Avestan core, separately unit-able in the battery
+  YASNA (yasna): tokens ['y', 'a', 's', 'n', 'a']
+      position bank (DERIVED): [36, 1, 40, 34, 1] = 112 · English ordinal: 60
+      Reasoning: the liturgy itself — the battery's spine (72 chapters, the Gathas inside it)
+  HAOMA (haoma): tokens ['h', 'a', 'o', 'm', 'a']
+      position bank (DERIVED): [45, 1, 7, 35, 1] = 89 · English ordinal: 38
+      Reasoning: the pressed plant-god of Yasna 9-11 — Avestan haoma is Sanskrit soma (the wells' linguistic identity); its seat prints beside Source 1's SOMA in PONTIFEX-WEIGHING.md, each in its own bank, no number crossing
+  AŠA (aṣ̌a) (aṣ̌a): tokens ['a', 'ṣ̌', 'a']
+      position bank (DERIVED): [1, 44, 1] = 46 · English ordinal: 21
+      Reasoning: truth / order — the corpus's load-bearing word (aṣ̌əm vohū is its first prayer)
+  VOHU MANAH (phrase) (vohu manah): tokens ['v', 'o', 'h', 'u', 'm', 'a', 'n', 'a', 'h']
+      position bank (DERIVED): [38, 7, 45, 13, 35, 1, 34, 1, 45] = 219 · English ordinal: 103
+      Reasoning: Good Mind — first of the Aməša Spəntas; the words weigh apart below as well
+  VOHU (vohu): tokens ['v', 'o', 'h', 'u']
+      position bank (DERIVED): [38, 7, 45, 13] = 103 · English ordinal: 66
+      Reasoning: good — the phrase's first word
+  MANAH (manah): tokens ['m', 'a', 'n', 'a', 'h']
+      position bank (DERIVED): [35, 1, 34, 1, 45] = 116 · English ordinal: 37
+      Reasoning: mind — the phrase's second word
+  SPƏNTA MAINYU (phrase) (spənta mainiiu): tokens ['s', 'p', 'ə', 'n', 't', 'a', 'm', 'a', 'i', 'n', 'y', 'u']
+      position bank (DERIVED): [40, 27, 3, 34, 26, 1, 35, 1, 11, 34, 36, 13] = 261 · English ordinal: 146
+      Reasoning: the Bounteous Spirit; mainiiu is Geldner's spelling of mainyu (ii = y) — the words weigh apart below as well
+  SPƏNTA (spənta): tokens ['s', 'p', 'ə', 'n', 't', 'a']
+      position bank (DERIVED): [40, 27, 3, 34, 26, 1] = 131 · English ordinal: 70
+      Reasoning: bounteous — the phrase's first word
+  MAINYU (mainiiu) (mainiiu): tokens ['m', 'a', 'i', 'n', 'y', 'u']
+      position bank (DERIVED): [35, 1, 11, 34, 36, 13] = 130 · English ordinal: 76
+      Reasoning: spirit — the shared second word of both phrases that follow
+  ANGRA MAINYU (phrase) (aŋra mainiiu): tokens ['a', 'ŋ', 'r', 'a', 'm', 'a', 'i', 'n', 'y', 'u']
+      position bank (DERIVED): [1, 31, 39, 1, 35, 1, 11, 34, 36, 13] = 202 · English ordinal: 96
+      Reasoning: the Hostile Spirit — the corpus's adversary, named in Avestan form (aŋra, with the plain nasal seat)
+  ANGRA (aŋra) (aŋra): tokens ['a', 'ŋ', 'r', 'a']
+      position bank (DERIVED): [1, 31, 39, 1] = 72 · English ordinal: 20
+      Reasoning: hostile — the phrase's first word
+  FRAVAŠI (frauuaṣ̌i) (frauuaṣ̌i): tokens ['f', 'r', 'a', 'w', 'a', 'ṣ̌', 'i']
+      position bank (DERIVED): [28, 39, 1, 37, 1, 44, 11] = 161 · English ordinal: 96
+      Reasoning: the guardian spirit — the corpus's own form carries the glide spelling uu = w (frauuaṣ̌i); the commissioned name FRAVAŠI is the same word in its citation dress, printed
+
+BRIDGES — exact agreement only; near misses at their distance:
+  No exact agreement with a named seat of record (77 / 93 / 441 / 666 / 777) in any bank printed.
+
+HAOMA / SOMA CROSS-REFERENCE (labelled, the wells'): HAOMA's DERIVED Avestan position value and English ordinal print above; Source 1's SOMA weighed 57 in the Katapayadi decoding (CONSTRUCTED extension seat) and 48 English ordinal. No number crosses unless both banks independently seat it — the comparison is made in PONTIFEX-WEIGHING.md at the printed numbers.
+DONE.

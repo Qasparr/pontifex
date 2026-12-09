@@ -1084,7 +1084,108 @@ never vanished; it is not duplicated here. Queued only:*
 
 ### Source 8 — The Avesta (V-10)
 
-— *open.*
+*Strand A's entries, entered 2026-12-08 from MAGVS-AUDIT.md
+§XIII on its landing (tally of record: 36 claims — VERIFIED 21
+· PARTED 11 · DESCRIBED 3 · FAILS 1, A-25 the absolute
+"prophet-era canon entire and unchanged"; its bounded pair
+A-26 only PARTED, against Source 7's verified pair — the
+difference is the lost archetype, printed as the coordinate).
+The audit's LOSS REGISTER (§X, L-01–L-23 — the 21 nasks in
+Denkard Book 8 sequence: 1 survives entire, 1 in another form,
+2 in fragments, 17 lost entire, plus the lost Sasanian
+archetype and the described 12,000-cowhides writing) stands in
+the audit itself; not duplicated here. Strand B's entries join
+them when its report lands. Queued only.*
+
+- **QA-1 · The Denkard as a corpus** · Source 8, Strand A ·
+  Pahlavi · seat: the witness's own audit seat · met as the
+  21-nask account's source (A-11 DESCRIBED) — the table that
+  seats this audit's losses.
+- **QA-2 · The Pahlavi Zand corpora (incl. the
+  Nīrangistān)** · Source 8, Strand A · Pahlavi · seat:
+  translation-commentary corpus seats · met as the layer
+  through which the Hūspāram nask survives in quotation.
+- **QA-3 · The Yashts as a corpus** · Source 8, Strand A ·
+  Avestan · seat: a hymn-corpus seat · met as the extant
+  books beside the Yasna spine.
+- **QA-4 · The Khordeh Avesta** · Source 8, Strand A ·
+  Avestan · seat: the prayer-book's own seat · met as the
+  laity's book in the census record.
+- **QA-5 · The Rivayats** · Source 8, Strand A · Persian ·
+  seat: an epistolary corpus seat · met in the Iranian/Indian
+  lines' correspondence record.
+- **QA-6 · The Bundahishn** · Source 8, Strand A · Pahlavi ·
+  seat: a cosmography corpus seat · met as the tradition's own
+  summary well.
+- **QA-7 · The Visperad** · Source 8, Strand A · Avestan ·
+  seat: a liturgical corpus seat beside the Yasna · met in
+  the liturgy's census.
+- **QA-8 · The Yasna Haptanghaiti as a corpus** · Source 8,
+  Strand A · Old Avestan · seat: a stratigraphy corpus seat ·
+  met as the authorship-OPEN seat between the Gathas and the
+  Young Avestan Yasna.
+
+*Strand B's entries (from ABC-ANALYSIS.md §V, entered
+2026-12-08 on its landing; queued only, none run):*
+
+- **QB8-1 · The nask Loss Register as ledger of record** ·
+  Source 8, Strand B · Avestan (lost) · seat: the register
+  itself as a standing seat · met as Strand A's §X carried
+  into the corpus document by name and status.
+- **QB8-2 · The TITUS Pahlavi Zand seats (Erbedestān /
+  Nirangistān with its embedded Avestan · Pursišnīhā · the
+  Dēnkard fragment · VdPZ and kin)** · Source 8, Strand B ·
+  Pahlavi · seat: Zand corpus seats (kin to QA-2) · met as
+  the 54 fetched-and-hashed parts NOT seated as Avestan.
+- **QB8-3 · The Frahang-ī oīm glossary** · Source 8, Strand B
+  · Pahlavi/Avestan · seat: a glossary corpus seat · met
+  among the fetched parts.
+- **QB8-4 · The TITUS Full-Documentation manuscript
+  witnesses (L27, Mf4…)** · Source 8, Strand B · Avestan
+  (manuscript) · seat: witness seats · met in the corpus
+  road's own tree.
+- **QB8-5 · The ADA and CAB corpora** · Source 8, Strand B ·
+  seat: digital-corpus seats · met in road-search, not
+  fetched.
+- **QB8-6 · avesta.org's seats** · Source 8, Strand B · seat:
+  translation seats · met at their tier (translations +
+  font-encoded script, not clean machine transliteration; not
+  used).
+- **QB8-7 · The wider Pahlavi Zand library** · Source 8,
+  Strand B · Pahlavi · seat: with QB8-2/QA-2 · met as the
+  layer's full extent.
+
+*Strand B bloom + THE HEART'S RULING on it, logged by V-01 on
+receipt — the program's first catch-shaped bloom. Strand B
+returned scoped BUILT prints in three unit-readings (Latin-
+filter: Fragments; ARM 1 ORDER: Minor texts and Fragments —
+the two smallest, heterogeneous scrap units, 3,423 and 4,657
+words; never a whole book), with all 80 survivors
+HYBRID-decomposed in its appendix and RESIDUE: none surviving.
+Strand B seated no Deep Dive, reading §IV's residue as the
+gate. THE HEART RULES OTHERWISE, and the ruling prints its
+reasoning: the founder's standing order (2026-12-08 15:42
+EST) names "(a) any scoped BUILT" at the threshold in its own
+words, and the precedent of record — Surah 56, Arabic program
+— is that a battery BUILT fires the Deep Dive and the
+decomposition is weighed INSIDE the dive (that dive's residue
+also read none, and its BUILT stands unrewritten beside the
+finding to this day). The HYBRID law governs how a catch is
+JUDGED — no promotion to composition without a surviving
+residue — it does not un-fire a BUILT the battery has printed.
+Both stand, neither vanished: the battery's BUILT prints at
+their units, Strand B's decomposition at its numbers, and the
+Deep Dive now fired to weigh them at full depth. THE DEEP
+DIVE FIRES for Source 8 — the Asian program's first — under
+the standing order, without returning to the founder.
+Pontifex beside it: no exact bridge in any bank (Zaraθuštra
+226 · Ahura Mazdā 202 · Haoma 89, DERIVED bank; AHURA MAZDĀ =
+ANGRA MAINYU = 202 an internal agreement of its own species;
+near misses Ahura Mazdā EO 94 at distance 1 from 93, Mainyu
+EO 76 at distance 1 from 77); the HAOMA/SOMA cross-reference
+prints a non-agreement — Haoma 89/38 beside SOMA 57/48, no
+number agreeing, no bridge seated, the linguistic identity
+standing beside the numerical parting.*
 
 ---
 

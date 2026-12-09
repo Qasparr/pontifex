@@ -1,0 +1,98 @@
+AVESTA DEEP DIVE BATTERY — the three scoped BUILTs at dive depth
+====================================================================
+
+## REPRODUCTION (DD-1..DD-3)
+- latin_filter / Minor texts (H, Aog, AZ, Vyt): 8616 notes · TVD 0.0528 AVESTAN FREQUENCY · KEY HOLDS (conc 50.8%) · MUSICAL PHRASE (6 survivors) · BUILT=False · RAW==RECON=True · matches saved JSON=True
+- latin_filter / Fragments (Fr seats + scraps): 6250 notes · TVD 0.1249 NOT AVESTAN FREQUENCY · KEY HOLDS (conc 63.2%) · MUSICAL PHRASE (6 survivors) · BUILT=True · RAW==RECON=True · matches saved JSON=True
+- arm1_order / Minor texts (H, Aog, AZ, Vyt): 25098 notes · TVD 0.1042 NOT AVESTAN FREQUENCY · KEY HOLDS (conc 69.8%) · MUSICAL PHRASE (8 survivors) · BUILT=True · RAW==RECON=True · matches saved JSON=True
+- arm1_order / Fragments (Fr seats + scraps): 18457 notes · TVD 0.1199 NOT AVESTAN FREQUENCY · KEY HOLDS (conc 57.1%) · MUSICAL PHRASE (6 survivors) · BUILT=True · RAW==RECON=True · matches saved JSON=True
+
+## REFERENCE SENSITIVITY (DD-5) — TVD by reference pool
+- latin_filter / Minor texts (H, Aog, AZ, Vyt): vs Old 0.0528 (AVESTAN FREQUENCY) · vs Young 0.0174 (AVESTAN FREQUENCY) · vs All 0.0172 (AVESTAN FREQUENCY)
+- latin_filter / Fragments (Fr seats + scraps): vs Old 0.1249 (NOT AVESTAN FREQUENCY) · vs Young 0.1117 (NOT AVESTAN FREQUENCY) · vs All 0.1114 (NOT AVESTAN FREQUENCY)
+- arm1_order / Minor texts (H, Aog, AZ, Vyt): vs Old 0.1042 (NOT AVESTAN FREQUENCY) · vs Young 0.0313 (AVESTAN FREQUENCY) · vs All 0.0358 (AVESTAN FREQUENCY)
+- arm1_order / Fragments (Fr seats + scraps): vs Old 0.1199 (NOT AVESTAN FREQUENCY) · vs Young 0.0886 (AVESTAN FREQUENCY) · vs All 0.0895 (AVESTAN FREQUENCY)
+
+## RESIDUE AT SOURCE (DD-7) — distinct word-cores per survivor
+- latin_filter / Fragments (Fr seats + scraps) / AAAAAADAAAAAAAAAAAA… L19 x3: 3 distinct cores, modal 1
+- latin_filter / Fragments (Fr seats + scraps) / AAAAAAAAAAAAAEAEAAA… L19 x3: 3 distinct cores, modal 1
+- latin_filter / Fragments (Fr seats + scraps) / AAAAAAAAAA… L10 x120: 101 distinct cores, modal 4
+- latin_filter / Fragments (Fr seats + scraps) / AAAAAAAAFADAAAABACAB… L29 x2: 2 distinct cores, modal 1
+- latin_filter / Fragments (Fr seats + scraps) / AAAAACAAAACAAAACAAAA… L29 x3: 2 distinct cores, modal 2
+- latin_filter / Fragments (Fr seats + scraps) / AAAAAAADAEAEAAAEAADA… L23 x2: 2 distinct cores, modal 1
+- arm1_order / Minor texts (H, Aog, AZ, Vyt) / FADABFGEDAFF… L12 x11: 2 distinct cores, modal 7
+- arm1_order / Minor texts (H, Aog, AZ, Vyt) / ACFAAGDDDEAACCDCBDAC… L33 x3: 2 distinct cores, modal 2
+- arm1_order / Minor texts (H, Aog, AZ, Vyt) / DBDAABFAACAEAABDAGDA… L21 x3: 2 distinct cores, modal 2
+- arm1_order / Minor texts (H, Aog, AZ, Vyt) / AFGCFGAFACBAACFGAAGB… L20 x3: 2 distinct cores, modal 2
+- arm1_order / Minor texts (H, Aog, AZ, Vyt) / DAEADCGGDAEADDEBBEBA… L37 x3: 2 distinct cores, modal 2
+- arm1_order / Minor texts (H, Aog, AZ, Vyt) / DCADCBAFCGCEACDCEAFC… L21 x3: 2 distinct cores, modal 2
+- arm1_order / Minor texts (H, Aog, AZ, Vyt) / BADGEAABDCFGCCGEBEEA… L23 x3: 3 distinct cores, modal 1
+- arm1_order / Minor texts (H, Aog, AZ, Vyt) / GEDACAFECEADAAEDEDAA… L23 x2: 2 distinct cores, modal 1
+- arm1_order / Fragments (Fr seats + scraps) / AAADEDCFGAEADAAAEBCG… L23 x2: 2 distinct cores, modal 1
+- arm1_order / Fragments (Fr seats + scraps) / FCDCBCDCFEAABABAAFAD… L26 x2: 2 distinct cores, modal 1
+- arm1_order / Fragments (Fr seats + scraps) / ABDDAAFCGAEADCDAFCGA… L21 x3: 2 distinct cores, modal 2
+- arm1_order / Fragments (Fr seats + scraps) / GAAFAGADCE… L10 x23: 2 distinct cores, modal 22
+- arm1_order / Fragments (Fr seats + scraps) / AAADAFCGAAEFAAFCGAGB… L27 x3: 2 distinct cores, modal 2
+- arm1_order / Fragments (Fr seats + scraps) / CGAAFAGADCE… L11 x14: 2 distinct cores, modal 13
+
+## RESIDUE FLAGS AT SOURCE (DD-8, DD-9)
+- patronymic FADABFGEDAFF: 11 occurrences
+    @12738 [u8#94] zaraϑuštra puϑra
+    @12786 [u8#94] zaraϑuštra puϑra
+    @13659 [u8#99] zaraϑuštrō puϑra
+    @13892 [u8#101] zaraϑuštra puϑra
+    @14184 [u8#103] zaraϑuštra puϑra
+    @14448 [u8#105] zaraϑuštra puϑra
+    @16106 [u8#115] zaraϑuštrō upa
+    @16696 [u8#117] zaraϑuštrō puϑra
+    @17510 [u8#121] zaraϑuštra puϑra
+    @19104 [u8#130] zaraϑuštra puϑra
+    @19940 [u8#133] zaraϑuštrō puϑra
+- humata_triad BADGEAABDCFGCCGEBEEAABD: 3 occurrences
+    @5110 [u8#36] huuarštaiiāi huš hą̇m sāstaiiāi
+    @7966 [u8#54] dužuuarštaiiāi duš hą̇m sāstaiiāi
+    @24741 [u8#157] huuarštaiiāi huš hąm sāstaiiāi
+
+## DIVE-DEPTH CONTROLS (DD-10) — 200+200 per BUILT unit-reading
+- latin_filter / Fragments (Fr seats + scraps) / letter-shuffle: KEY HOLDS 200/200 · re-deal 200/200 · conjunction analogue 200/200
+- latin_filter / Fragments (Fr seats + scraps) / word-shuffle: KEY HOLDS 200/200 · re-deal 200/200 · conjunction analogue 200/200
+- arm1_order / Minor texts (H, Aog, AZ, Vyt) / letter-shuffle: KEY HOLDS 200/200 · re-deal 0/200 · conjunction analogue 0/200
+- arm1_order / Minor texts (H, Aog, AZ, Vyt) / word-shuffle: KEY HOLDS 200/200 · re-deal 21/200 · conjunction analogue 21/200
+- arm1_order / Fragments (Fr seats + scraps) / letter-shuffle: KEY HOLDS 170/200 · re-deal 0/200 · conjunction analogue 0/200
+- arm1_order / Fragments (Fr seats + scraps) / word-shuffle: KEY HOLDS 147/200 · re-deal 197/200 · conjunction analogue 145/200
+
+## SIZE CONTROL (DD-11) — 8 scraps x 2 sizes, identical battery
+- scrap-3423-1 / latin_filter: 3423 words · TVD 0.0403 AVESTAN FREQUENCY · NO KEY · MUSICAL PHRASE (1 surv) · BUILT=False
+- scrap-3423-1 / arm1_order: 3423 words · TVD 0.0694 AVESTAN FREQUENCY · KEY HOLDS · PROSE REPEATS ONLY (0 surv) · BUILT=False
+- scrap-3423-2 / latin_filter: 3423 words · TVD 0.049 AVESTAN FREQUENCY · NO KEY · MUSICAL PHRASE (5 surv) · BUILT=False
+- scrap-3423-2 / arm1_order: 3423 words · TVD 0.0675 AVESTAN FREQUENCY · KEY HOLDS · PROSE REPEATS ONLY (0 surv) · BUILT=False
+- scrap-3423-3 / latin_filter: 3423 words · TVD 0.0481 AVESTAN FREQUENCY · NO KEY · MUSICAL PHRASE (5 surv) · BUILT=False
+- scrap-3423-3 / arm1_order: 3423 words · TVD 0.0707 AVESTAN FREQUENCY · KEY HOLDS · MUSICAL PHRASE (1 surv) · BUILT=False
+- scrap-3423-4 / latin_filter: 3423 words · TVD 0.0505 AVESTAN FREQUENCY · KEY HOLDS · MUSICAL PHRASE (3 surv) · BUILT=False
+- scrap-3423-4 / arm1_order: 3423 words · TVD 0.074 AVESTAN FREQUENCY · KEY HOLDS · PROSE REPEATS ONLY (0 surv) · BUILT=False
+- scrap-3423-5 / latin_filter: 3423 words · TVD 0.0453 AVESTAN FREQUENCY · NO KEY · MUSICAL PHRASE (6 surv) · BUILT=False
+- scrap-3423-5 / arm1_order: 3423 words · TVD 0.0701 AVESTAN FREQUENCY · KEY HOLDS · MUSICAL PHRASE (1 surv) · BUILT=False
+- scrap-3423-6 / latin_filter: 3423 words · TVD 0.0373 AVESTAN FREQUENCY · NO KEY · MUSICAL PHRASE (5 surv) · BUILT=False
+- scrap-3423-6 / arm1_order: 3423 words · TVD 0.056 AVESTAN FREQUENCY · KEY HOLDS · PROSE REPEATS ONLY (0 surv) · BUILT=False
+- scrap-3423-7 / latin_filter: 3423 words · TVD 0.0468 AVESTAN FREQUENCY · NO KEY · MUSICAL PHRASE (7 surv) · BUILT=False
+- scrap-3423-7 / arm1_order: 3423 words · TVD 0.0749 AVESTAN FREQUENCY · KEY HOLDS · PROSE REPEATS ONLY (0 surv) · BUILT=False
+- scrap-3423-8 / latin_filter: 3423 words · TVD 0.0466 AVESTAN FREQUENCY · NO KEY · MUSICAL PHRASE (2 surv) · BUILT=False
+- scrap-3423-8 / arm1_order: 3423 words · TVD 0.0614 AVESTAN FREQUENCY · KEY HOLDS · MUSICAL PHRASE (1 surv) · BUILT=False
+- scrap-4657-1 / latin_filter: 4657 words · TVD 0.0535 AVESTAN FREQUENCY · KEY HOLDS · MUSICAL PHRASE (15 surv) · BUILT=False
+- scrap-4657-1 / arm1_order: 4657 words · TVD 0.0662 AVESTAN FREQUENCY · KEY HOLDS · PROSE REPEATS ONLY (0 surv) · BUILT=False
+- scrap-4657-2 / latin_filter: 4657 words · TVD 0.0481 AVESTAN FREQUENCY · NO KEY · MUSICAL PHRASE (1 surv) · BUILT=False
+- scrap-4657-2 / arm1_order: 4657 words · TVD 0.0688 AVESTAN FREQUENCY · KEY HOLDS · MUSICAL PHRASE (1 surv) · BUILT=False
+- scrap-4657-3 / latin_filter: 4657 words · TVD 0.0424 AVESTAN FREQUENCY · NO KEY · MUSICAL PHRASE (3 surv) · BUILT=False
+- scrap-4657-3 / arm1_order: 4657 words · TVD 0.067 AVESTAN FREQUENCY · KEY HOLDS · PROSE REPEATS ONLY (0 surv) · BUILT=False
+- scrap-4657-4 / latin_filter: 4657 words · TVD 0.0484 AVESTAN FREQUENCY · NO KEY · MUSICAL PHRASE (5 surv) · BUILT=False
+- scrap-4657-4 / arm1_order: 4657 words · TVD 0.0672 AVESTAN FREQUENCY · KEY HOLDS · PROSE REPEATS ONLY (0 surv) · BUILT=False
+- scrap-4657-5 / latin_filter: 4657 words · TVD 0.0442 AVESTAN FREQUENCY · NO KEY · PROSE REPEATS ONLY (0 surv) · BUILT=False
+- scrap-4657-5 / arm1_order: 4657 words · TVD 0.0682 AVESTAN FREQUENCY · KEY HOLDS · PROSE REPEATS ONLY (0 surv) · BUILT=False
+- scrap-4657-6 / latin_filter: 4657 words · TVD 0.0476 AVESTAN FREQUENCY · NO KEY · MUSICAL PHRASE (6 surv) · BUILT=False
+- scrap-4657-6 / arm1_order: 4657 words · TVD 0.0518 AVESTAN FREQUENCY · KEY HOLDS · PROSE REPEATS ONLY (0 surv) · BUILT=False
+- scrap-4657-7 / latin_filter: 4657 words · TVD 0.0343 AVESTAN FREQUENCY · NO KEY · PROSE REPEATS ONLY (0 surv) · BUILT=False
+- scrap-4657-7 / arm1_order: 4657 words · TVD 0.0678 AVESTAN FREQUENCY · KEY HOLDS · MUSICAL PHRASE (1 surv) · BUILT=False
+- scrap-4657-8 / latin_filter: 4657 words · TVD 0.0467 AVESTAN FREQUENCY · NO KEY · MUSICAL PHRASE (2 surv) · BUILT=False
+- scrap-4657-8 / arm1_order: 4657 words · TVD 0.0679 AVESTAN FREQUENCY · KEY HOLDS · PROSE REPEATS ONLY (0 surv) · BUILT=False
+
+WROTE deep_dive_results.json + deep_dive_battery_output.txt

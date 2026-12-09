@@ -1,0 +1,82 @@
+AVESTA — ABC BATTERY (three readings; ARM 2 NOT-SEATED)
+================================================================
+Units: 10 (2 Old Avestan, 8 Young Avestan). Corpus: the TITUS Avestan Corpus (Geldner) as seated in CORPUS-SEAT.md.
+Chi-square witness threshold p < 5.00e-03 (Bonferroni 0.05/10); TVD floor 0.1; controls seed 777.
+Frequency Court seat: the companion stratum pool (Old Avestan units vs pooled Young Avestan frequencies; Young units vs pooled Old frequencies), pushed through the same reading — the stratigraphy coordinate.
+
+#### ARM 2 · VALUE ####
+NOT-SEATED — Assignment SSV: no value system of Avestan's own seat attests at this desk. The DERIVED position bank of the Pontifex weighing is a desk derivation from the attested order, not an attested Avestan value system, and does not seat this arm. The arm is printed at its coordinate, never run, never forced.
+
+#### ARM 1 · ORDER (Avestan alphabet) ####
+Pooled old: 54065 notes · A 23.4% · B 16.3% · C 15.6% · D 12.3% · E 10.9% · F 9.7% · G 11.8%
+Pooled young: 827440 notes · A 28.8% · B 11.3% · C 13.8% · D 12.9% · E 11.1% · F 10.8% · G 11.3%
+- Gathas (Y 28-34, 43-51, 53): 45188 notes · TVD 0.0763 AVESTAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 2130, survivors 2)
+- Yasna Haptanghaiti (Y 35-42): 8877 notes · TVD 0.0709 AVESTAN FREQUENCY · NO KEY (conc 15.4%) · MUSICAL PHRASE (reps 248, survivors 1)
+- Yasna early (Y 0-27): 92097 notes · TVD 0.0695 AVESTAN FREQUENCY · KEY HOLDS (conc 89.2%) · PROSE REPEATS ONLY (reps 4067, survivors 0)
+- Yasna late (Y 52, 54-72): 63220 notes · TVD 0.0562 AVESTAN FREQUENCY · KEY HOLDS (conc 90.9%) · MUSICAL PHRASE (reps 2859, survivors 1)
+- Yasts (Yt 1-21): 300417 notes · TVD 0.0815 AVESTAN FREQUENCY · KEY HOLDS (conc 79.8%) · MUSICAL PHRASE (reps 14145, survivors 7)
+- Videvdad (Vd 1-22): 167208 notes · TVD 0.0993 AVESTAN FREQUENCY · KEY HOLDS (conc 56.9%) · PROSE REPEATS ONLY (reps 10202, survivors 0)
+- Visperad (Vr 1-24 + prayers): 61463 notes · TVD 0.0774 AVESTAN FREQUENCY · KEY HOLDS (conc 85.9%) · MUSICAL PHRASE (reps 2485, survivors 2)
+- Khordeh Avesta (NkB, SrB, Hb, Ny, G, S, A): 99480 notes · TVD 0.0453 AVESTAN FREQUENCY · NO KEY (conc 76.5%) · MUSICAL PHRASE (reps 3122, survivors 1)
+- Minor texts (H, Aog, AZ, Vyt): 25098 notes · TVD 0.1042 NOT AVESTAN FREQUENCY · KEY HOLDS (conc 69.8%) · MUSICAL PHRASE (reps 1051, survivors 8) · ** BUILT **
+- Fragments (Fr seats + scraps): 18457 notes · TVD 0.1199 NOT AVESTAN FREQUENCY · KEY HOLDS (conc 57.1%) · MUSICAL PHRASE (reps 665, survivors 6) · ** BUILT **
+READING VERDICT: BUILT — Minor texts (H, Aog, AZ, Vyt); Fragments (Fr seats + scraps)
+  key-holds: 7; not-frequency: 2; musical-phrase units: 8; survivors total: 28
+  SURVIVOR [Gathas (Y 28-34, 43-51, 53)] ACCDFGGAF len 9 x48 — u0#11 — vaŋhə̄uš manaŋhō
+    HYBRID — verbatim share: 28/48 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 57.86 (baseline: letter-shuffle max 3, word-shuffle max 44, controls seed 777, 10+10) · RESIDUE: 20 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Gathas (Y 28-34, 43-51, 53)] ACCAGAFCBACFDACA len 16 x18 — u0#15 — vaŋhō mazdā ahurō vaēϑā
+    HYBRID — verbatim share: 17/18 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Yasna Haptanghaiti (Y 35-42)] EBEBAAFAGADC len 12 x13 — u1#16 — tā scā yazamaide
+    HYBRID — verbatim share: 12/13 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.01 (baseline: letter-shuffle max 2, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Yasna late (Y 52, 54-72)] CGAAEFCGACACGCGACFACDCEEGAFGEAACDCEEGACAEAACDCEEGAB len 51 x2 — u3#106 — vohū yasnəmca vahməmca hubərətīmca uštabərətīmca vaṇtabərətīmca ā
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=51: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Yasts (Yt 1-21)] AAADCADCFAC len 11 x178 — u4#3 — kat̰ x v arənaŋuhastəməm
+    HYBRID — verbatim share: 177/178 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 180.84 (baseline: letter-shuffle max 3, word-shuffle max 175, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Yasts (Yt 1-21)] FAGDABABEGA len 11 x252 — u4#32 — aṣ̌aonō frauuaṣ̌īm yazamaide
+    HYBRID — verbatim share: 251/252 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 180.84 (baseline: letter-shuffle max 3, word-shuffle max 175, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Yasts (Yt 1-21)] AGDABABEGAA len 11 x256 — u4#32 — aṣ̌aonō frauuaṣ̌īm yazamaide
+    HYBRID — verbatim share: 251/256 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 180.84 (baseline: letter-shuffle max 3, word-shuffle max 175, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Yasts (Yt 1-21)] GDABABEGAAF len 11 x275 — u4#32 — frauuaṣ̌īm yazamaide
+    HYBRID — verbatim share: 274/275 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 180.84 (baseline: letter-shuffle max 3, word-shuffle max 175, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Yasts (Yt 1-21)] FCGEGDCGGAFCADBECGA len 19 x26 — u4#32 — gaokərənəm sūrəm mazdaδātəm yazamaide
+    HYBRID — verbatim share: 21/26 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 12, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Yasts (Yt 1-21)] ADEEGADDDGFDAAACCACGFDFAABACE len 29 x2 — u4#133 — vazaite maiδim zraiiaŋhō vouru kaṣ̌ahe
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=29: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Yasts (Yt 1-21)] ADCECGACGCADCCCGFABAGDBBBCDCE len 29 x2 — u4#141 — arətąm yąm darəγąm nauua frāϑβərəsām
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=29: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Visperad (Vr 1-24 + prayers)] BEEBAAGDBAACFGAECGGDBAACGDECGGDBAACBADGECGC len 43 x2 — u6#25 — āstāiia frāiiō humatąm frāiiō hūxtąm frāiiō huuarštąm huš
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=43: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Visperad (Vr 1-24 + prayers)] EDBDAFAGDDAAAAFAGADCEAFAFAGDDAAFAFDBGEAEDBDA len 44 x3 — u6#82 — tiṣ̌rō paoiriiō yazamaide anapiiūxδō anapiṣ̌ūtō tiṣ̌ra
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=44: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Khordeh Avesta (NkB, SrB, Hb, Ny, G, S, A)] AAEFCGACACGCGACFACDCEEGAFGEAACDCEEGACAEAACDCEEGAB len 49 x2 — u7#92 — yasnəmca vahməmca hubərətīmca ušta bərətīmca vaṇta bərətīmca āfrīnāmi
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=49: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Minor texts (H, Aog, AZ, Vyt)] FADABFGEDAFF len 12 x11 — u8#94 — zaraϑuštra puϑra
+    HYBRID — verbatim share: 7/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.18 (baseline: letter-shuffle max 0, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Minor texts (H, Aog, AZ, Vyt)] ACFAAGDDDEAACCDCBDACEEAAFADEDCBAF len 33 x3 — u8#29 — sraiianaca hubaoiδitaca vərəϑrają̇staca paiti duuaēšaiiaṇtaca
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=33: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Minor texts (H, Aog, AZ, Vyt)] DBDAABFAACAEAABDAGDAF len 21 x3 — u8#27 — raēuuasciϑraiiā paṇcadasaiiā raoδaēšuua
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Minor texts (H, Aog, AZ, Vyt)] AFGCFGAFACBAACFGAAGB len 20 x3 — u8#30 — yum humanō huuaca huš́iiaoϑana
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Minor texts (H, Aog, AZ, Vyt)] DAEADCGGDAEADDEBBEBABCCAFCGGDAEADAEAD len 37 x3 — u8#32 — bərəxδōtarą̇m frataire gātuuō ā ŋhaną̇m fratarō taire
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=37: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Minor texts (H, Aog, AZ, Vyt)] DCADCBAFCGCEACDCEAFCG len 21 x3 — u8#36 — x v arəϑaną̇m he bərətaną̇m
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Minor texts (H, Aog, AZ, Vyt)] BADGEAABDCFGCCGEBEEAABD len 23 x3 — u8#36 — huuarštaiiāi huš hą̇m sāstaiiāi
+    HYBRID — verbatim share: 1/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Minor texts (H, Aog, AZ, Vyt)] GEDACAFECEADAAEDEDAAFAD len 23 x2 — u8#43 — zaraϑuštra viiusą̇ saδaiieiti yō narš
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Fragments (Fr seats + scraps)] AAADEDCFGAEADAAAEBCGDEA len 23 x2 — u9#4 — darəṇjaiiaiti humatōi biiascā hūxtō
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Fragments (Fr seats + scraps)] FCDCBCDCFEAABABAAFADCGCDBA len 26 x2 — u9#35 — pərəgərə ptaiiāt̰ āat̰ narəm druuaṇtąm
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=26: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Fragments (Fr seats + scraps)] ABDDAAFCGAEADCDAFCGAA len 21 x3 — u9#139 — māhiianą̇mca ẏāiriianą̇mca sarəδaną̇mca ẏazamaide
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Fragments (Fr seats + scraps)] GAAFAGADCE len 10 x23 — u9#118 — ratūm yazamaide
+    HYBRID — verbatim share: 22/23 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 1.91 (baseline: letter-shuffle max 2, word-shuffle max 21, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Fragments (Fr seats + scraps)] AAADAFCGAAEFAAFCGAGBCAAFCGA len 27 x3 — u9#139 — aiiaraną̇mca asniianą̇mca māhiianą̇mca
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=27: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Fragments (Fr seats + scraps)] CGAAFAGADCE len 11 x14 — u9#139 — sarəδaną̇mca ẏazamaide
+    HYBRID — verbatim share: 13/14 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 0.31 (baseline: letter-shuffle max 2, word-shuffle max 12, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+
+WROTE abc_battery_output_arm1_order.txt + per-reading JSON + data/streams/ (RAW == RECONSTRUCTED)

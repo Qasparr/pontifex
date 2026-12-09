@@ -1,0 +1,1682 @@
+{
+ "reproduction": [
+  {
+   "reading": "latin_filter",
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "notes": 8616,
+   "tvd": 0.0528,
+   "chi2": 432.5,
+   "chi2_p": 2.8592882386348536e-90,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 50.8,
+   "segment_agreement_pct": 97.5,
+   "modal_note": "A",
+   "modal_share_pct": 73.0,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 6,
+   "built": false,
+   "raw_eq_reconstructed": true,
+   "matches_saved_json": true
+  },
+  {
+   "reading": "latin_filter",
+   "unit": "Fragments (Fr seats + scraps)",
+   "notes": 6250,
+   "tvd": 0.1249,
+   "chi2": 1094.0,
+   "chi2_p": 4.146860924329505e-233,
+   "test3": "NOT AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 63.2,
+   "segment_agreement_pct": 95.6,
+   "modal_note": "A",
+   "modal_share_pct": 62.3,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 6,
+   "built": true,
+   "raw_eq_reconstructed": true,
+   "matches_saved_json": true
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "notes": 25098,
+   "tvd": 0.1042,
+   "chi2": 1332.31,
+   "chi2_p": 1.0937241722342572e-284,
+   "test3": "NOT AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 69.8,
+   "segment_agreement_pct": 91.8,
+   "modal_note": "A",
+   "modal_share_pct": 29.1,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 8,
+   "built": true,
+   "raw_eq_reconstructed": true,
+   "matches_saved_json": true
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Fragments (Fr seats + scraps)",
+   "notes": 18457,
+   "tvd": 0.1199,
+   "chi2": 1652.8,
+   "chi2_p": 0.0,
+   "test3": "NOT AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 57.1,
+   "segment_agreement_pct": 79.0,
+   "modal_note": "A",
+   "modal_share_pct": 24.9,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 6,
+   "built": true,
+   "raw_eq_reconstructed": true,
+   "matches_saved_json": true
+  }
+ ],
+ "reference_sensitivity": [
+  {
+   "reading": "latin_filter",
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "tvd_vs_old": 0.0528,
+   "test3_vs_old": "AVESTAN FREQUENCY",
+   "tvd_vs_young": 0.0174,
+   "test3_vs_young": "AVESTAN FREQUENCY",
+   "tvd_vs_all": 0.0172,
+   "test3_vs_all": "AVESTAN FREQUENCY"
+  },
+  {
+   "reading": "latin_filter",
+   "unit": "Fragments (Fr seats + scraps)",
+   "tvd_vs_old": 0.1249,
+   "test3_vs_old": "NOT AVESTAN FREQUENCY",
+   "tvd_vs_young": 0.1117,
+   "test3_vs_young": "NOT AVESTAN FREQUENCY",
+   "tvd_vs_all": 0.1114,
+   "test3_vs_all": "NOT AVESTAN FREQUENCY"
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "tvd_vs_old": 0.1042,
+   "test3_vs_old": "NOT AVESTAN FREQUENCY",
+   "tvd_vs_young": 0.0313,
+   "test3_vs_young": "AVESTAN FREQUENCY",
+   "tvd_vs_all": 0.0358,
+   "test3_vs_all": "AVESTAN FREQUENCY"
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Fragments (Fr seats + scraps)",
+   "tvd_vs_old": 0.1199,
+   "test3_vs_old": "NOT AVESTAN FREQUENCY",
+   "tvd_vs_young": 0.0886,
+   "test3_vs_young": "AVESTAN FREQUENCY",
+   "tvd_vs_all": 0.0895,
+   "test3_vs_all": "AVESTAN FREQUENCY"
+  }
+ ],
+ "controls": [
+  {
+   "reading": "latin_filter",
+   "unit": "Fragments (Fr seats + scraps)",
+   "kind": "letter",
+   "trials": 200,
+   "key_holds": 200,
+   "redeal_any_survivor": 200,
+   "conjunction_analogue": 200,
+   "redealt_per_survivor": {
+    "AAAAAAAAAA": 200,
+    "AAAAAADAAAAAAAAAAAA": 1
+   }
+  },
+  {
+   "reading": "latin_filter",
+   "unit": "Fragments (Fr seats + scraps)",
+   "kind": "word",
+   "trials": 200,
+   "key_holds": 200,
+   "redeal_any_survivor": 200,
+   "conjunction_analogue": 200,
+   "redealt_per_survivor": {
+    "AAAAAAAAAA": 200
+   }
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "kind": "letter",
+   "trials": 200,
+   "key_holds": 200,
+   "redeal_any_survivor": 0,
+   "conjunction_analogue": 0,
+   "redealt_per_survivor": {}
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "kind": "word",
+   "trials": 200,
+   "key_holds": 200,
+   "redeal_any_survivor": 21,
+   "conjunction_analogue": 21,
+   "redealt_per_survivor": {
+    "FADABFGEDAFF": 21
+   }
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Fragments (Fr seats + scraps)",
+   "kind": "letter",
+   "trials": 200,
+   "key_holds": 170,
+   "redeal_any_survivor": 0,
+   "conjunction_analogue": 0,
+   "redealt_per_survivor": {}
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Fragments (Fr seats + scraps)",
+   "kind": "word",
+   "trials": 200,
+   "key_holds": 147,
+   "redeal_any_survivor": 197,
+   "conjunction_analogue": 145,
+   "redealt_per_survivor": {
+    "GAAFAGADCE": 197,
+    "CGAAFAGADCE": 153
+   }
+  }
+ ],
+ "size_control": [
+  {
+   "scrap": "scrap-3423-1",
+   "target_words": 3423,
+   "words": 3423,
+   "segments": 72,
+   "reading": "latin_filter",
+   "notes": 7615,
+   "tvd": 0.0403,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "NO KEY",
+   "tonal_concentration_pct": 87.1,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 1,
+   "built": false
+  },
+  {
+   "scrap": "scrap-3423-1",
+   "target_words": 3423,
+   "words": 3423,
+   "segments": 72,
+   "reading": "arm1_order",
+   "notes": 20022,
+   "tvd": 0.0694,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 86.9,
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "survivors": 0,
+   "built": false
+  },
+  {
+   "scrap": "scrap-3423-2",
+   "target_words": 3423,
+   "words": 3423,
+   "segments": 94,
+   "reading": "latin_filter",
+   "notes": 7130,
+   "tvd": 0.049,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "NO KEY",
+   "tonal_concentration_pct": 93.6,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 5,
+   "built": false
+  },
+  {
+   "scrap": "scrap-3423-2",
+   "target_words": 3423,
+   "words": 3423,
+   "segments": 94,
+   "reading": "arm1_order",
+   "notes": 19413,
+   "tvd": 0.0675,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 80.5,
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "survivors": 0,
+   "built": false
+  },
+  {
+   "scrap": "scrap-3423-3",
+   "target_words": 3423,
+   "words": 3423,
+   "segments": 89,
+   "reading": "latin_filter",
+   "notes": 7197,
+   "tvd": 0.0481,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "NO KEY",
+   "tonal_concentration_pct": 81.5,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 5,
+   "built": false
+  },
+  {
+   "scrap": "scrap-3423-3",
+   "target_words": 3423,
+   "words": 3423,
+   "segments": 89,
+   "reading": "arm1_order",
+   "notes": 19731,
+   "tvd": 0.0707,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 72.8,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 1,
+   "built": false
+  },
+  {
+   "scrap": "scrap-3423-4",
+   "target_words": 3423,
+   "words": 3423,
+   "segments": 91,
+   "reading": "latin_filter",
+   "notes": 7101,
+   "tvd": 0.0505,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 86.5,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 3,
+   "built": false
+  },
+  {
+   "scrap": "scrap-3423-4",
+   "target_words": 3423,
+   "words": 3423,
+   "segments": 91,
+   "reading": "arm1_order",
+   "notes": 19547,
+   "tvd": 0.074,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 72.4,
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "survivors": 0,
+   "built": false
+  },
+  {
+   "scrap": "scrap-3423-5",
+   "target_words": 3423,
+   "words": 3423,
+   "segments": 86,
+   "reading": "latin_filter",
+   "notes": 7348,
+   "tvd": 0.0453,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "NO KEY",
+   "tonal_concentration_pct": 73.7,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 6,
+   "built": false
+  },
+  {
+   "scrap": "scrap-3423-5",
+   "target_words": 3423,
+   "words": 3423,
+   "segments": 86,
+   "reading": "arm1_order",
+   "notes": 19866,
+   "tvd": 0.0701,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 82.3,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 1,
+   "built": false
+  },
+  {
+   "scrap": "scrap-3423-6",
+   "target_words": 3423,
+   "words": 3423,
+   "segments": 66,
+   "reading": "latin_filter",
+   "notes": 7021,
+   "tvd": 0.0373,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "NO KEY",
+   "tonal_concentration_pct": 86.4,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 5,
+   "built": false
+  },
+  {
+   "scrap": "scrap-3423-6",
+   "target_words": 3423,
+   "words": 3423,
+   "segments": 66,
+   "reading": "arm1_order",
+   "notes": 19435,
+   "tvd": 0.056,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 86.8,
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "survivors": 0,
+   "built": false
+  },
+  {
+   "scrap": "scrap-3423-7",
+   "target_words": 3423,
+   "words": 3423,
+   "segments": 90,
+   "reading": "latin_filter",
+   "notes": 7376,
+   "tvd": 0.0468,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "NO KEY",
+   "tonal_concentration_pct": 70.9,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 7,
+   "built": false
+  },
+  {
+   "scrap": "scrap-3423-7",
+   "target_words": 3423,
+   "words": 3423,
+   "segments": 90,
+   "reading": "arm1_order",
+   "notes": 20001,
+   "tvd": 0.0749,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 79.1,
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "survivors": 0,
+   "built": false
+  },
+  {
+   "scrap": "scrap-3423-8",
+   "target_words": 3423,
+   "words": 3423,
+   "segments": 82,
+   "reading": "latin_filter",
+   "notes": 6777,
+   "tvd": 0.0466,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "NO KEY",
+   "tonal_concentration_pct": 91.2,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 2,
+   "built": false
+  },
+  {
+   "scrap": "scrap-3423-8",
+   "target_words": 3423,
+   "words": 3423,
+   "segments": 82,
+   "reading": "arm1_order",
+   "notes": 19124,
+   "tvd": 0.0614,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 79.9,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 1,
+   "built": false
+  },
+  {
+   "scrap": "scrap-4657-1",
+   "target_words": 4657,
+   "words": 4657,
+   "segments": 113,
+   "reading": "latin_filter",
+   "notes": 9489,
+   "tvd": 0.0535,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 74.2,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 15,
+   "built": false
+  },
+  {
+   "scrap": "scrap-4657-1",
+   "target_words": 4657,
+   "words": 4657,
+   "segments": 113,
+   "reading": "arm1_order",
+   "notes": 26420,
+   "tvd": 0.0662,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 75.1,
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "survivors": 0,
+   "built": false
+  },
+  {
+   "scrap": "scrap-4657-2",
+   "target_words": 4657,
+   "words": 4657,
+   "segments": 119,
+   "reading": "latin_filter",
+   "notes": 9850,
+   "tvd": 0.0481,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "NO KEY",
+   "tonal_concentration_pct": 83.9,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 1,
+   "built": false
+  },
+  {
+   "scrap": "scrap-4657-2",
+   "target_words": 4657,
+   "words": 4657,
+   "segments": 119,
+   "reading": "arm1_order",
+   "notes": 27046,
+   "tvd": 0.0688,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 76.2,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 1,
+   "built": false
+  },
+  {
+   "scrap": "scrap-4657-3",
+   "target_words": 4657,
+   "words": 4657,
+   "segments": 125,
+   "reading": "latin_filter",
+   "notes": 9627,
+   "tvd": 0.0424,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "NO KEY",
+   "tonal_concentration_pct": 83.3,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 3,
+   "built": false
+  },
+  {
+   "scrap": "scrap-4657-3",
+   "target_words": 4657,
+   "words": 4657,
+   "segments": 125,
+   "reading": "arm1_order",
+   "notes": 26907,
+   "tvd": 0.067,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 73.7,
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "survivors": 0,
+   "built": false
+  },
+  {
+   "scrap": "scrap-4657-4",
+   "target_words": 4657,
+   "words": 4657,
+   "segments": 111,
+   "reading": "latin_filter",
+   "notes": 9819,
+   "tvd": 0.0484,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "NO KEY",
+   "tonal_concentration_pct": 77.7,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 5,
+   "built": false
+  },
+  {
+   "scrap": "scrap-4657-4",
+   "target_words": 4657,
+   "words": 4657,
+   "segments": 111,
+   "reading": "arm1_order",
+   "notes": 26796,
+   "tvd": 0.0672,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 76.7,
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "survivors": 0,
+   "built": false
+  },
+  {
+   "scrap": "scrap-4657-5",
+   "target_words": 4657,
+   "words": 4657,
+   "segments": 114,
+   "reading": "latin_filter",
+   "notes": 9635,
+   "tvd": 0.0442,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "NO KEY",
+   "tonal_concentration_pct": 76.9,
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "survivors": 0,
+   "built": false
+  },
+  {
+   "scrap": "scrap-4657-5",
+   "target_words": 4657,
+   "words": 4657,
+   "segments": 114,
+   "reading": "arm1_order",
+   "notes": 26586,
+   "tvd": 0.0682,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 78.7,
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "survivors": 0,
+   "built": false
+  },
+  {
+   "scrap": "scrap-4657-6",
+   "target_words": 4657,
+   "words": 4657,
+   "segments": 100,
+   "reading": "latin_filter",
+   "notes": 9559,
+   "tvd": 0.0476,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "NO KEY",
+   "tonal_concentration_pct": 92.2,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 6,
+   "built": false
+  },
+  {
+   "scrap": "scrap-4657-6",
+   "target_words": 4657,
+   "words": 4657,
+   "segments": 100,
+   "reading": "arm1_order",
+   "notes": 26593,
+   "tvd": 0.0518,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 89.9,
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "survivors": 0,
+   "built": false
+  },
+  {
+   "scrap": "scrap-4657-7",
+   "target_words": 4657,
+   "words": 4657,
+   "segments": 107,
+   "reading": "latin_filter",
+   "notes": 9741,
+   "tvd": 0.0343,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "NO KEY",
+   "tonal_concentration_pct": 75.4,
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "survivors": 0,
+   "built": false
+  },
+  {
+   "scrap": "scrap-4657-7",
+   "target_words": 4657,
+   "words": 4657,
+   "segments": 107,
+   "reading": "arm1_order",
+   "notes": 26426,
+   "tvd": 0.0678,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 78.9,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 1,
+   "built": false
+  },
+  {
+   "scrap": "scrap-4657-8",
+   "target_words": 4657,
+   "words": 4657,
+   "segments": 102,
+   "reading": "latin_filter",
+   "notes": 9553,
+   "tvd": 0.0467,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "NO KEY",
+   "tonal_concentration_pct": 78.3,
+   "phrases_verdict": "MUSICAL PHRASE",
+   "survivors": 2,
+   "built": false
+  },
+  {
+   "scrap": "scrap-4657-8",
+   "target_words": 4657,
+   "words": 4657,
+   "segments": 102,
+   "reading": "arm1_order",
+   "notes": 26102,
+   "tvd": 0.0679,
+   "test3": "AVESTAN FREQUENCY",
+   "key_verdict": "KEY HOLDS",
+   "tonal_concentration_pct": 83.1,
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "survivors": 0,
+   "built": false
+  }
+ ],
+ "residue_at_source": [
+  {
+   "reading": "latin_filter",
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "AAAAAADAAAAAAAAAAAA",
+   "length": 19,
+   "occurrences_found": 3,
+   "occurrences_saved": 3,
+   "distinct_cores": 3,
+   "modal_core": [
+    "azəm",
+    "ahurō",
+    "mazdā",
+    "ā-vahištāt̰",
+    "aŋhut̰",
+    "ā-vahištāt̰",
+    "aṣ̌āt̰"
+   ],
+   "modal_core_n": 1,
+   "cores": [
+    {
+     "core": [
+      "azəm",
+      "ahurō",
+      "mazdā",
+      "ā-vahištāt̰",
+      "aŋhut̰",
+      "ā-vahištāt̰",
+      "aṣ̌āt̰"
+     ],
+     "n": 1
+    },
+    {
+     "core": [
+      "ašiš",
+      "apaϑatō",
+      "paitīm",
+      "āpəm",
+      "dąmnsāuuiiąm",
+      "āzātō",
+      "zāniti",
+      "amā",
+      "arənā",
+      "āiš"
+     ],
+     "n": 1
+    },
+    {
+     "core": [
+      "ahmāi",
+      "tanuuō",
+      "vazduuarə",
+      "ahmāi",
+      "tanuuō",
+      "ahmāi",
+      "āϑrąm",
+      "ahmāi"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "reading": "latin_filter",
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "AAAAAAAAAAAAAEAEAAA",
+   "length": 19,
+   "occurrences_found": 3,
+   "occurrences_saved": 3,
+   "distinct_cores": 3,
+   "modal_core": [
+    "narəm",
+    "vā",
+    "nāirika",
+    "vā",
+    "vā",
+    "iriϑiiāt̰",
+    "haδa",
+    "pāδi",
+    "spānəm",
+    "naeṣ̌iiaeiti",
+    "hamat̰"
+   ],
+   "modal_core_n": 1,
+   "cores": [
+    {
+     "core": [
+      "narəm",
+      "vā",
+      "nāirika",
+      "vā",
+      "vā",
+      "iriϑiiāt̰",
+      "haδa",
+      "pāδi",
+      "spānəm",
+      "naeṣ̌iiaeiti",
+      "hamat̰"
+     ],
+     "n": 1
+    },
+    {
+     "core": [
+      "mairiiaiti",
+      "aϑa",
+      "narəm",
+      "āstāraiiaiti",
+      "yaϑa",
+      "tanui",
+      "aetat̰",
+      "he",
+      "narəm"
+     ],
+     "n": 1
+    },
+    {
+     "core": [
+      "š́iiaoϑnāuuarəzi",
+      "narəm",
+      "vā",
+      "nāiriki",
+      "vā",
+      "vā",
+      "iriϑiiāt̰",
+      "haδi",
+      "spānəm",
+      "naēš́iiaēti",
+      "hamat̰"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "reading": "latin_filter",
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "AAAAAAAAAA",
+   "length": 10,
+   "occurrences_found": 120,
+   "occurrences_saved": 120,
+   "distinct_cores": 101,
+   "modal_core": [
+    "yaϑā",
+    "ahū",
+    "vairiiō",
+    "aϑā",
+    "ratuš"
+   ],
+   "modal_core_n": 4,
+   "cores": [
+    {
+     "core": [
+      "yaϑā",
+      "ahū",
+      "vairiiō",
+      "aϑā",
+      "ratuš"
+     ],
+     "n": 4
+    },
+    {
+     "core": [
+      "paita",
+      "huuaršta",
+      "š́iiaoϑnāuuarəzi",
+      "narəm",
+      "vā"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "ā-vahištāt̰",
+      "aŋhut̰",
+      "ā-vahištāt̰",
+      "aṣ̌āt̰"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "aŋhut̰",
+      "ā-vahištāt̰",
+      "aṣ̌āt̰"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "āziiaiti",
+      "kara",
+      "āziiaiti",
+      "maiδiiaən"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "aϑa",
+      "narəm",
+      "āstāraiiaiti",
+      "yaϑa"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "zaraϑuštrāi",
+      "aus",
+      "haδa",
+      "mąϑrāi",
+      "zaini"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "aus",
+      "yasnəm",
+      "haptaŋhāitīm",
+      "aṣ̌auuanəm"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "zaraϑuštra",
+      "iristaną̇m",
+      "uruuą̇nō",
+      "auuat̰"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "spitama",
+      "zaraϑuštra",
+      "astaitəm"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "narəm",
+      "vā",
+      "nāiriki",
+      "vā",
+      "vā",
+      "iriϑiiāt̰",
+      "haδi",
+      "spānəm"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "āzātō",
+      "zāniti",
+      "amā",
+      "arənā",
+      "āiš"
+     ],
+     "n": 2
+    }
+   ]
+  },
+  {
+   "reading": "latin_filter",
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "AAAAAAAAFADAAAABACABACAABACAA",
+   "length": 29,
+   "occurrences_found": 2,
+   "occurrences_saved": 2,
+   "distinct_cores": 2,
+   "modal_core": [
+    "tat̰",
+    "narəm",
+    "aṣ̌auuanəm",
+    "asta",
+    "paoiriiō",
+    "frā",
+    "darəṇjaiiaiti",
+    "humatōi",
+    "biiascā",
+    "biiascā",
+    "huuarštōi",
+    "biiascā"
+   ],
+   "modal_core_n": 1,
+   "cores": [
+    {
+     "core": [
+      "tat̰",
+      "narəm",
+      "aṣ̌auuanəm",
+      "asta",
+      "paoiriiō",
+      "frā",
+      "darəṇjaiiaiti",
+      "humatōi",
+      "biiascā",
+      "biiascā",
+      "huuarštōi",
+      "biiascā"
+     ],
+     "n": 1
+    },
+    {
+     "core": [
+      "mraot̰",
+      "tat̰",
+      "narəm",
+      "aṣ̌auuanəm",
+      "paoiriiō",
+      "frā",
+      "darənjaiiaiti",
+      "humatōibiiascā",
+      "hūxtōibiiascā",
+      "huuarštōibiiascā",
+      "paiti"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "reading": "latin_filter",
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "AAAAACAAAACAAAACAAAACAAAACAAA",
+   "length": 29,
+   "occurrences_found": 3,
+   "occurrences_saved": 3,
+   "distinct_cores": 2,
+   "modal_core": [
+    "aiiaranąmca",
+    "asniianąmca",
+    "māhiianąmca",
+    "yāiriianąmca",
+    "sarəδanąmca"
+   ],
+   "modal_core_n": 2,
+   "cores": [
+    {
+     "core": [
+      "aiiaranąmca",
+      "asniianąmca",
+      "māhiianąmca",
+      "yāiriianąmca",
+      "sarəδanąmca"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "aiiaraną̇mca",
+      "asniianą̇mca",
+      "māhiianą̇mca",
+      "ẏāiriianą̇mca",
+      "sarəδaną̇mca"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "reading": "latin_filter",
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "AAAAAAADAEAEAAAEAADAAAA",
+   "length": 23,
+   "occurrences_found": 2,
+   "occurrences_saved": 2,
+   "distinct_cores": 2,
+   "modal_core": [
+    "pərəsat̰",
+    "zaraϑuštrō",
+    "ahurəm",
+    "mazdąm",
+    "yezi",
+    "ahe",
+    "ainiiat̰kaeša",
+    "narō",
+    "druuatō",
+    "aŋhuuaiti"
+   ],
+   "modal_core_n": 1,
+   "cores": [
+    {
+     "core": [
+      "pərəsat̰",
+      "zaraϑuštrō",
+      "ahurəm",
+      "mazdąm",
+      "yezi",
+      "ahe",
+      "ainiiat̰kaeša",
+      "narō",
+      "druuatō",
+      "aŋhuuaiti"
+     ],
+     "n": 1
+    },
+    {
+     "core": [
+      "āat̰",
+      "mraot̰",
+      "ahurō",
+      "mazdā",
+      "yezi",
+      "ahe",
+      "ainiiat̰kaeša",
+      "narō",
+      "daruuatō",
+      "aŋhuuaiti"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "phrase": "FADABFGEDAFF",
+   "length": 12,
+   "occurrences_found": 11,
+   "occurrences_saved": 11,
+   "distinct_cores": 2,
+   "modal_core": [
+    "zaraϑuštra"
+   ],
+   "modal_core_n": 7,
+   "cores": [
+    {
+     "core": [
+      "zaraϑuštra"
+     ],
+     "n": 7
+    },
+    {
+     "core": [
+      "zaraϑuštrō"
+     ],
+     "n": 4
+    }
+   ]
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "phrase": "ACFAAGDDDEAACCDCBDACEEAAFADEDCBAF",
+   "length": 33,
+   "occurrences_found": 3,
+   "occurrences_saved": 3,
+   "distinct_cores": 2,
+   "modal_core": [
+    "hubaoiδitaca",
+    "vərəϑrają̇staca",
+    "paiti"
+   ],
+   "modal_core_n": 2,
+   "cores": [
+    {
+     "core": [
+      "hubaoiδitaca",
+      "vərəϑrają̇staca",
+      "paiti"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "hubaoiδitaca",
+      "vərəϑrająstaca",
+      "paiti"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "phrase": "DBDAABFAACAEAABDAGDAF",
+   "length": 21,
+   "occurrences_found": 3,
+   "occurrences_saved": 3,
+   "distinct_cores": 2,
+   "modal_core": [
+    "paṇcadasaiiā"
+   ],
+   "modal_core_n": 2,
+   "cores": [
+    {
+     "core": [
+      "paṇcadasaiiā"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "ciϑraiiā",
+      "paṇcadasaiiā"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "phrase": "AFGCFGAFACBAACFGAAGB",
+   "length": 20,
+   "occurrences_found": 3,
+   "occurrences_saved": 3,
+   "distinct_cores": 2,
+   "modal_core": [
+    "yum",
+    "humanō",
+    "huuaca"
+   ],
+   "modal_core_n": 2,
+   "cores": [
+    {
+     "core": [
+      "yum",
+      "humanō",
+      "huuaca"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "yum",
+      "humanō",
+      "huuacō"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "phrase": "DAEADCGGDAEADDEBBEBABCCAFCGGDAEADAEAD",
+   "length": 37,
+   "occurrences_found": 3,
+   "occurrences_saved": 3,
+   "distinct_cores": 2,
+   "modal_core": [
+    "frataire",
+    "gātuuō",
+    "ā",
+    "ŋhaną̇m",
+    "fratarō"
+   ],
+   "modal_core_n": 2,
+   "cores": [
+    {
+     "core": [
+      "frataire",
+      "gātuuō",
+      "ā",
+      "ŋhaną̇m",
+      "fratarō"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "frataire",
+      "gātuuō",
+      "ā",
+      "ŋhanąm"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "phrase": "DCADCBAFCGCEACDCEAFCG",
+   "length": 21,
+   "occurrences_found": 3,
+   "occurrences_saved": 3,
+   "distinct_cores": 2,
+   "modal_core": [
+    "x",
+    "v",
+    "arəϑaną̇m",
+    "he",
+    "bərətaną̇m"
+   ],
+   "modal_core_n": 2,
+   "cores": [
+    {
+     "core": [
+      "x",
+      "v",
+      "arəϑaną̇m",
+      "he",
+      "bərətaną̇m"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "x",
+      "v",
+      "arəϑanąm",
+      "he",
+      "bərətanąm"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "phrase": "BADGEAABDCFGCCGEBEEAABD",
+   "length": 23,
+   "occurrences_found": 3,
+   "occurrences_saved": 3,
+   "distinct_cores": 3,
+   "modal_core": [
+    "huš",
+    "hą̇m",
+    "sāstaiiāi"
+   ],
+   "modal_core_n": 1,
+   "cores": [
+    {
+     "core": [
+      "huš",
+      "hą̇m",
+      "sāstaiiāi"
+     ],
+     "n": 1
+    },
+    {
+     "core": [
+      "duš",
+      "hą̇m",
+      "sāstaiiāi"
+     ],
+     "n": 1
+    },
+    {
+     "core": [
+      "huš",
+      "hąm",
+      "sāstaiiāi"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Minor texts (H, Aog, AZ, Vyt)",
+   "phrase": "GEDACAFECEADAAEDEDAAFAD",
+   "length": 23,
+   "occurrences_found": 2,
+   "occurrences_saved": 2,
+   "distinct_cores": 2,
+   "modal_core": [
+    "viiusą̇",
+    "saδaiieiti",
+    "yō"
+   ],
+   "modal_core_n": 1,
+   "cores": [
+    {
+     "core": [
+      "viiusą̇",
+      "saδaiieiti",
+      "yō"
+     ],
+     "n": 1
+    },
+    {
+     "core": [
+      "viiusą",
+      "saδaiieiti",
+      "yō"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "AAADEDCFGAEADAAAEBCGDEA",
+   "length": 23,
+   "occurrences_found": 2,
+   "occurrences_saved": 2,
+   "distinct_cores": 2,
+   "modal_core": [
+    "humatōi",
+    "biiascā",
+    "hūxtō"
+   ],
+   "modal_core_n": 1,
+   "cores": [
+    {
+     "core": [
+      "humatōi",
+      "biiascā",
+      "hūxtō"
+     ],
+     "n": 1
+    },
+    {
+     "core": [
+      "humatōibiiascā"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "FCDCBCDCFEAABABAAFADCGCDBA",
+   "length": 26,
+   "occurrences_found": 2,
+   "occurrences_saved": 2,
+   "distinct_cores": 2,
+   "modal_core": [
+    "pərəgərə",
+    "ptaiiāt̰",
+    "āat̰",
+    "narəm"
+   ],
+   "modal_core_n": 1,
+   "cores": [
+    {
+     "core": [
+      "pərəgərə",
+      "ptaiiāt̰",
+      "āat̰",
+      "narəm"
+     ],
+     "n": 1
+    },
+    {
+     "core": [
+      "pərəgərəptaiiāt̰",
+      "āat̰",
+      "narąm"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "ABDDAAFCGAEADCDAFCGAA",
+   "length": 21,
+   "occurrences_found": 3,
+   "occurrences_saved": 3,
+   "distinct_cores": 2,
+   "modal_core": [
+    "yāiriianąmca",
+    "sarəδanąmca"
+   ],
+   "modal_core_n": 2,
+   "cores": [
+    {
+     "core": [
+      "yāiriianąmca",
+      "sarəδanąmca"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "ẏāiriianą̇mca",
+      "sarəδaną̇mca"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "GAAFAGADCE",
+   "length": 10,
+   "occurrences_found": 23,
+   "occurrences_saved": 23,
+   "distinct_cores": 2,
+   "modal_core": [
+    "yazamaide"
+   ],
+   "modal_core_n": 22,
+   "cores": [
+    {
+     "core": [
+      "yazamaide"
+     ],
+     "n": 22
+    },
+    {
+     "core": [
+      "ẏazamaide"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "AAADAFCGAAEFAAFCGAGBCAAFCGA",
+   "length": 27,
+   "occurrences_found": 3,
+   "occurrences_saved": 3,
+   "distinct_cores": 2,
+   "modal_core": [
+    "aiiaranąmca",
+    "asniianąmca",
+    "māhiianąmca"
+   ],
+   "modal_core_n": 2,
+   "cores": [
+    {
+     "core": [
+      "aiiaranąmca",
+      "asniianąmca",
+      "māhiianąmca"
+     ],
+     "n": 2
+    },
+    {
+     "core": [
+      "aiiaraną̇mca",
+      "asniianą̇mca",
+      "māhiianą̇mca"
+     ],
+     "n": 1
+    }
+   ]
+  },
+  {
+   "reading": "arm1_order",
+   "unit": "Fragments (Fr seats + scraps)",
+   "phrase": "CGAAFAGADCE",
+   "length": 11,
+   "occurrences_found": 14,
+   "occurrences_saved": 14,
+   "distinct_cores": 2,
+   "modal_core": [
+    "yazamaide"
+   ],
+   "modal_core_n": 13,
+   "cores": [
+    {
+     "core": [
+      "yazamaide"
+     ],
+     "n": 13
+    },
+    {
+     "core": [
+      "ẏazamaide"
+     ],
+     "n": 1
+    }
+   ]
+  }
+ ],
+ "residue_flags": [
+  {
+   "flag": "patronymic",
+   "phrase": "FADABFGEDAFF",
+   "occurrences": [
+    {
+     "offset": 12738,
+     "segment": "u8#94",
+     "span_text": "zaraϑuštra puϑra",
+     "core": [
+      "zaraϑuštra"
+     ]
+    },
+    {
+     "offset": 12786,
+     "segment": "u8#94",
+     "span_text": "zaraϑuštra puϑra",
+     "core": [
+      "zaraϑuštra"
+     ]
+    },
+    {
+     "offset": 13659,
+     "segment": "u8#99",
+     "span_text": "zaraϑuštrō puϑra",
+     "core": [
+      "zaraϑuštrō"
+     ]
+    },
+    {
+     "offset": 13892,
+     "segment": "u8#101",
+     "span_text": "zaraϑuštra puϑra",
+     "core": [
+      "zaraϑuštra"
+     ]
+    },
+    {
+     "offset": 14184,
+     "segment": "u8#103",
+     "span_text": "zaraϑuštra puϑra",
+     "core": [
+      "zaraϑuštra"
+     ]
+    },
+    {
+     "offset": 14448,
+     "segment": "u8#105",
+     "span_text": "zaraϑuštra puϑra",
+     "core": [
+      "zaraϑuštra"
+     ]
+    },
+    {
+     "offset": 16106,
+     "segment": "u8#115",
+     "span_text": "zaraϑuštrō upa",
+     "core": [
+      "zaraϑuštrō"
+     ]
+    },
+    {
+     "offset": 16696,
+     "segment": "u8#117",
+     "span_text": "zaraϑuštrō puϑra",
+     "core": [
+      "zaraϑuštrō"
+     ]
+    },
+    {
+     "offset": 17510,
+     "segment": "u8#121",
+     "span_text": "zaraϑuštra puϑra",
+     "core": [
+      "zaraϑuštra"
+     ]
+    },
+    {
+     "offset": 19104,
+     "segment": "u8#130",
+     "span_text": "zaraϑuštra puϑra",
+     "core": [
+      "zaraϑuštra"
+     ]
+    },
+    {
+     "offset": 19940,
+     "segment": "u8#133",
+     "span_text": "zaraϑuštrō puϑra",
+     "core": [
+      "zaraϑuštrō"
+     ]
+    }
+   ]
+  },
+  {
+   "flag": "humata_triad",
+   "phrase": "BADGEAABDCFGCCGEBEEAABD",
+   "occurrences": [
+    {
+     "offset": 5110,
+     "segment": "u8#36",
+     "span_text": "huuarštaiiāi huš hą̇m sāstaiiāi",
+     "core": [
+      "huš",
+      "hą̇m",
+      "sāstaiiāi"
+     ]
+    },
+    {
+     "offset": 7966,
+     "segment": "u8#54",
+     "span_text": "dužuuarštaiiāi duš hą̇m sāstaiiāi",
+     "core": [
+      "duš",
+      "hą̇m",
+      "sāstaiiāi"
+     ]
+    },
+    {
+     "offset": 24741,
+     "segment": "u8#157",
+     "span_text": "huuarštaiiāi huš hąm sāstaiiāi",
+     "core": [
+      "huš",
+      "hąm",
+      "sāstaiiāi"
+     ]
+    }
+   ]
+  }
+ ]
+}
