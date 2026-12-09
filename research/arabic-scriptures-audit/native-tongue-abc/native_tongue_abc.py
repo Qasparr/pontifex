@@ -377,6 +377,84 @@ def formula_coverage(ss, start, length, frame):
     return covered / length if length else 0.0
 
 
+def _max_gram_counts_exact(s, lengths):
+    """Exact per-length maxima of repeated L-gram counts (the
+    original Counter form; kept as the fallback and the court of
+    appeal for the fast path below)."""
+    out = {}
+    for L in lengths:
+        c = Counter(s[i:i + L] for i in range(len(s) - L + 1))
+        out[L] = max((v for v in c.values() if v >= 2), default=0)
+    return out
+
+
+def _max_gram_counts(s, lengths):
+    """The same maxima as _max_gram_counts_exact, computed by a
+    polynomial hash in the uint64 ring (numpy-vectorized).
+    ENGINE UPKEEP, printed: the Counter form costs one full pass
+    per length per shuffle — over a ~1M-note unit with 42 testable
+    lengths and 20 controls that is ~10^9 substring operations,
+    and the Shams and Hadith runs died by SIGTERM inside it. The
+    hash form: with P[j] = sum_{k<j} code[k]·B^k (ring arithmetic,
+    B = 31, odd, hence invertible mod 2^64), the window hash
+    V[i] = sum_{k<L} code[i+k]·B^k equals
+    (P[i+L] − P[i]) · (B^-1)^i — three cumprod/cumsum passes build
+    every power once, then each length costs one vector pass.
+    Every (stream, length) maximum is VERIFIED exactly before
+    use: a position achieving the hashed maximum is extracted,
+    its string counted exactly, and any bucket whose size
+    disagrees with the exact count of its string (a hash
+    collision) falls back to the exact Counter for that length —
+    so the returned maxima are the exact maxima, not hashed
+    approximations. Equivalence was proven on two completed
+    corpora before this path was trusted (Barnabas + Picatrix:
+    control maxima and survivor sets identical, both arms)."""
+    try:
+        import numpy as np
+    except Exception:
+        return _max_gram_counts_exact(s, lengths)
+    n = len(s)
+    if n == 0:
+        return {L: 0 for L in lengths}
+    with np.errstate(all="ignore"):
+        codes = np.frombuffer(
+            s.encode("ascii"), dtype=np.uint8).astype(np.uint64)
+        B = np.uint64(31)
+        powB = np.empty(n + 1, dtype=np.uint64)
+        powB[0] = 1
+        np.cumprod(np.full(n, B, dtype=np.uint64), out=powB[1:])
+        # B^-1 mod 2^64 by Newton iteration (B odd => a unit)
+        binv = 1
+        for _ in range(6):
+            binv = (binv * (2 - 31 * binv)) % (1 << 64)
+        powBinv = np.empty(n + 1, dtype=np.uint64)
+        powBinv[0] = 1
+        np.cumprod(np.full(n, np.uint64(binv), dtype=np.uint64),
+                   out=powBinv[1:])
+        P = np.empty(n + 1, dtype=np.uint64)
+        P[0] = 0
+        np.cumsum(codes * powB[:n], out=P[1:])
+        out = {}
+        for L in lengths:
+            if n - L + 1 <= 0:
+                out[L] = 0
+                continue
+            V = (P[L:] - P[:n - L + 1]) * powBinv[:n - L + 1]
+            vals, counts = np.unique(V, return_counts=True)
+            m = int(counts.max()) if len(counts) else 0
+            if m < 2:
+                out[L] = 0
+                continue
+            pos = int(np.argmax(counts))
+            bucket = np.flatnonzero(V == vals[pos])
+            cand = s[int(bucket[0]):int(bucket[0]) + L]
+            if s.count(cand) == m and len(bucket) == m:
+                out[L] = m
+            else:
+                out[L] = _max_gram_counts_exact(s, [L])[L]
+    return out
+
+
 def control_maxima(ss, lengths, rng):
     """Largest repeat count per length in 10 letter-shuffles and
     10 word-shuffles of the unit's own matter (seed 777)."""
@@ -390,18 +468,16 @@ def control_maxima(ss, lengths, rng):
     for _ in range(N_CONTROLS):
         rng.shuffle(notes)
         s = "".join(notes)
+        got = _max_gram_counts(s, lengths)
         for L in lengths:
-            c = Counter(s[i:i + L] for i in range(len(s) - L + 1))
-            m = max((v for v in c.values() if v >= 2), default=0)
-            letter_max[L] = max(letter_max[L], m)
+            letter_max[L] = max(letter_max[L], got[L])
     for _ in range(N_CONTROLS):
         ws = words[:]
         rng.shuffle(ws)
         s = "".join(ws)
+        got = _max_gram_counts(s, lengths)
         for L in lengths:
-            c = Counter(s[i:i + L] for i in range(len(s) - L + 1))
-            m = max((v for v in c.values() if v >= 2), default=0)
-            word_max[L] = max(word_max[L], m)
+            word_max[L] = max(word_max[L], got[L])
     return letter_max, word_max
 
 

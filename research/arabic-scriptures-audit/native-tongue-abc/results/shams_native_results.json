@@ -1,0 +1,3686 @@
+{
+ "source": "shams",
+ "tongue": "arabic",
+ "scope": "Shams al-Ma'arif al-Kubra, printed edition, archive.org item shams_al_maarif djvu OCR text entire as served (sha256 563419b7b998899f…), seated by this battery from the item the Shams audit cites — OCR-CORRUPTED ON ITS FACE: the verdict binds the OCR layer, and RAW == RECONSTRUCTED holds of the OCR stream, not of al-Buni's page",
+ "arms": {
+  "arm1": {
+   "units": [
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "notes": 1070278,
+     "distribution": {
+      "notes": 1070278,
+      "counts": {
+       "A": 285692,
+       "B": 89050,
+       "C": 124822,
+       "D": 75028,
+       "E": 229447,
+       "F": 197567,
+       "G": 68672
+      },
+      "pct": {
+       "A": 26.7,
+       "B": 8.3,
+       "C": 11.7,
+       "D": 7.0,
+       "E": 21.4,
+       "F": 18.5,
+       "G": 6.4
+      },
+      "chi2": 10834.02,
+      "chi2_p": 0.0,
+      "tvd": 0.0388,
+      "test3": "ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "E",
+      "modal_share_pct": 26.7,
+      "segments": 612,
+      "segment_agreement_pct": 97.5,
+      "tonal_concentration_pct": 47.0,
+      "stability_criteria_met": true,
+      "tvd": 0.0388
+     },
+     "key_verdict": "NO KEY",
+     "phrases_verdict": "MUSICAL PHRASE",
+     "phrases": {
+      "distinct_maximal_repeats": 20058,
+      "sieve_i_identical_core": 6557,
+      "sieve_ii_formula_coverage": 716,
+      "testable_after_i_ii": 9548,
+      "sieve_iii_control_survivors": 951,
+      "sieve_iv_word_carried": 804,
+      "survivors": [
+       {
+        "phrase": "FBAEFEACDEAEDCGE",
+        "length": 16,
+        "occurrences": 4,
+        "first_source": "Page 111 — رب الملايكه الذين هم"
+       },
+       {
+        "phrase": "AEFEACDEAEDFAFFA",
+        "length": 16,
+        "occurrences": 3,
+        "first_source": "Page 2 — بالملايكه الكرام واوقي"
+       },
+       {
+        "phrase": "AEFEACDEAEDFAFF",
+        "length": 15,
+        "occurrences": 4,
+        "first_source": "Page 2 — بالملايكه الكرام واوقي"
+       },
+       {
+        "phrase": "AEFEACDEAEDFAF",
+        "length": 14,
+        "occurrences": 9,
+        "first_source": "Page 2 — بالملايكه الكرام"
+       },
+       {
+        "phrase": "AEFEACDEAEFFDE",
+        "length": 14,
+        "occurrences": 10,
+        "first_source": "Page 37 — الملايكه الموكلين"
+       },
+       {
+        "phrase": "AEFEACDEAEFF",
+        "length": 12,
+        "occurrences": 13,
+        "first_source": "Page 37 — الملايكه الموكلين"
+       },
+       {
+        "phrase": "AEFEACDEAEFEFBCGF",
+        "length": 17,
+        "occurrences": 3,
+        "first_source": "Page 233 — والملايكه المقربين وقال"
+       },
+       {
+        "phrase": "AEFEACDEAE",
+        "length": 10,
+        "occurrences": 48,
+        "first_source": "Page 2 — بالملايكه الكرام"
+       },
+       {
+        "phrase": "EAABEAEBAFGEFGEF",
+        "length": 16,
+        "occurrences": 7,
+        "first_source": "Page 538 — للساعه الثامنه منه وهو"
+       },
+       {
+        "phrase": "EEEFBAEBAEFCGAEA",
+        "length": 16,
+        "occurrences": 7,
+        "first_source": "Page 135 — لله ربالعالمين الاول"
+       },
+       {
+        "phrase": "AEDBCFAEFABAEAE",
+        "length": 15,
+        "occurrences": 5,
+        "first_source": "Page 2 — الكبير المتعال المحتجب"
+       },
+       {
+        "phrase": "CAAFAFAEFAAFCGAC",
+        "length": 16,
+        "occurrences": 3,
+        "first_source": "Page 76 — يا ارحم الراحمين اياك"
+       },
+       {
+        "phrase": "AFAFAEFAAF",
+        "length": 10,
+        "occurrences": 66,
+        "first_source": "Page 8 — اسرار المحسوسات"
+       },
+       {
+        "phrase": "AEAAFAFAEFDGFGE",
+        "length": 15,
+        "occurrences": 9,
+        "first_source": "Page 40 — الاسرار المكنونه"
+       },
+       {
+        "phrase": "AEAAFAFAE",
+        "length": 9,
+        "occurrences": 124,
+        "first_source": "Page 2 — الاسرار الخفي"
+       },
+       {
+        "phrase": "AEAAFAFA",
+        "length": 8,
+        "occurrences": 179,
+        "first_source": "Page 2 — الاسرار الخفي"
+       },
+       {
+        "phrase": "FAEFCCAEBEFCAA",
+        "length": 14,
+        "occurrences": 6,
+        "first_source": "Page 373 — ظاهر في العلويات"
+       },
+       {
+        "phrase": "EFBGAEACCGCAEACDAG",
+        "length": 18,
+        "occurrences": 3,
+        "first_source": "Page 371 — ضربناها في نفسها فكان"
+       },
+       {
+        "phrase": "EFBGAEACCGCAEAC",
+        "length": 15,
+        "occurrences": 4,
+        "first_source": "Page 371 — ضربناها في نفسها فكان"
+       },
+       {
+        "phrase": "EFBGAEACCFBEEAC",
+        "length": 15,
+        "occurrences": 4,
+        "first_source": "Page 372 — ضربناها في مثلها خرج"
+       },
+       {
+        "phrase": "AAEEAEAA",
+        "length": 8,
+        "occurrences": 180,
+        "first_source": "Page 2 — لا اله الا الله"
+       },
+       {
+        "phrase": "FAEAFFAAFAEAFEF",
+        "length": 15,
+        "occurrences": 7,
+        "first_source": "Page 10 — والسموات والارضون"
+       },
+       {
+        "phrase": "FAEAFFAAFAEA",
+        "length": 12,
+        "occurrences": 30,
+        "first_source": "Page 2 — وقدر الاموات والاقوات"
+       },
+       {
+        "phrase": "AFFAEAFFAAFAECGEFAEGAF",
+        "length": 22,
+        "occurrences": 2,
+        "first_source": "Page 501 — وامر السموات والجنه والنار"
+       },
+       {
+        "phrase": "FAEAFFAAFAE",
+        "length": 11,
+        "occurrences": 39,
+        "first_source": "Page 2 — وقدر الاموات والاقوات"
+       },
+       {
+        "phrase": "AEAFFAAFAEAFECGAE",
+        "length": 17,
+        "occurrences": 3,
+        "first_source": "Page 10 — والسموات والارضين السبع"
+       },
+       {
+        "phrase": "AEAFFAAFAEAFEC",
+        "length": 14,
+        "occurrences": 33,
+        "first_source": "Page 10 — والسموات والارضين"
+       },
+       {
+        "phrase": "AEAFFAAFAEA",
+        "length": 11,
+        "occurrences": 131,
+        "first_source": "Page 2 — الاموات والاقوات"
+       },
+       {
+        "phrase": "AEAFFAAFAE",
+        "length": 10,
+        "occurrences": 148,
+        "first_source": "Page 2 — الاموات والاقوات"
+       },
+       {
+        "phrase": "AEAFFAAFA",
+        "length": 9,
+        "occurrences": 163,
+        "first_source": "Page 2 — الاموات والاقوات"
+       },
+       {
+        "phrase": "AEAFFAAF",
+        "length": 8,
+        "occurrences": 234,
+        "first_source": "Page 2 — الاموات والاقوات"
+       },
+       {
+        "phrase": "EAFFAAFAEA",
+        "length": 10,
+        "occurrences": 140,
+        "first_source": "Page 2 — الاموات والاقوات"
+       },
+       {
+        "phrase": "EAFFAAFAE",
+        "length": 9,
+        "occurrences": 157,
+        "first_source": "Page 2 — الاموات والاقوات"
+       },
+       {
+        "phrase": "AFFAAFAEA",
+        "length": 9,
+        "occurrences": 141,
+        "first_source": "Page 2 — الاموات والاقوات"
+       },
+       {
+        "phrase": "FFAAFAEAFE",
+        "length": 10,
+        "occurrences": 134,
+        "first_source": "Page 10 — والسموات والارضون"
+       },
+       {
+        "phrase": "FFAAFAEAF",
+        "length": 9,
+        "occurrences": 137,
+        "first_source": "Page 10 — والسموات والارضون"
+       },
+       {
+        "phrase": "AEAFFAEFAEAGCCEFAEG",
+        "length": 19,
+        "occurrences": 3,
+        "first_source": "Page 37 — والتوراه والانجيل والزبور"
+       },
+       {
+        "phrase": "AEAFFAEFAEAGCCE",
+        "length": 15,
+        "occurrences": 5,
+        "first_source": "Page 37 — والتوراه والانجيل"
+       },
+       {
+        "phrase": "FAAFFACCAEAF",
+        "length": 12,
+        "occurrences": 13,
+        "first_source": "Page 2 — هو ات ومحيي الاموات"
+       },
+       {
+        "phrase": "FACCAEAFFAAFAE",
+        "length": 14,
+        "occurrences": 7,
+        "first_source": "Page 102 — ما في السموات والارض"
+       },
+       {
+        "phrase": "FACCAEAFFAAFA",
+        "length": 13,
+        "occurrences": 8,
+        "first_source": "Page 102 — ما في السموات والارض"
+       },
+       {
+        "phrase": "FAECGFAEAGAFAEF",
+        "length": 15,
+        "occurrences": 5,
+        "first_source": "Page 81 — شر الجن والانس والروحانيه"
+       },
+       {
+        "phrase": "FAECGFAEAGAFAE",
+        "length": 14,
+        "occurrences": 7,
+        "first_source": "Page 81 — شر الجن والانس والروحانيه"
+       },
+       {
+        "phrase": "AECGFAEAGAFAE",
+        "length": 13,
+        "occurrences": 8,
+        "first_source": "Page 81 — الجن والانس والروحانيه"
+       },
+       {
+        "phrase": "BAFAEEEAEFAFGAEFACFFA",
+        "length": 21,
+        "occurrences": 5,
+        "first_source": "Page 45 — بسم الله الرحمن الرحيم واسمع"
+       },
+       {
+        "phrase": "AEEEAEFA",
+        "length": 8,
+        "occurrences": 262,
+        "first_source": "Page 3 — وبالله المستعان"
+       },
+       {
+        "phrase": "AEEEABAEAFAEA",
+        "length": 13,
+        "occurrences": 13,
+        "first_source": "Page 8 — الله تعالا والاشتياق"
+       },
+       {
+        "phrase": "AEEEABAEAFAEF",
+        "length": 13,
+        "occurrences": 7,
+        "first_source": "Page 58 — الله تعالا ظاهره"
+       },
+       {
+        "phrase": "AEEEABAEABECEF",
+        "length": 14,
+        "occurrences": 10,
+        "first_source": "Page 41 — فتجاللهتعالاعليه ووسع"
+       },
+       {
+        "phrase": "AEEEABAEABECE",
+        "length": 13,
+        "occurrences": 20,
+        "first_source": "Page 8 — الله تعالا عليه"
+       },
+       {
+        "phrase": "AEEEABAEABEC",
+        "length": 12,
+        "occurrences": 23,
+        "first_source": "Page 8 — الله تعالا عليه"
+       },
+       {
+        "phrase": "AEEEABAEABE",
+        "length": 11,
+        "occurrences": 66,
+        "first_source": "Page 7 — بالله تعالا علا"
+       },
+       {
+        "phrase": "EEEABAEAFAEA",
+        "length": 12,
+        "occurrences": 14,
+        "first_source": "Page 8 — الله تعالا والاشتياق"
+       },
+       {
+        "phrase": "EEEABAEAFACA",
+        "length": 12,
+        "occurrences": 19,
+        "first_source": "Page 49 — الله تعالا واياك"
+       },
+       {
+        "phrase": "EEEABAEABE",
+        "length": 10,
+        "occurrences": 68,
+        "first_source": "Page 7 — بالله تعالا علا"
+       },
+       {
+        "phrase": "DAEAFFCAEDFCEAEBAGCE",
+        "length": 20,
+        "occurrences": 2,
+        "first_source": "Page 337 — واعداد الحروفالذرجه الثانيه"
+       },
+       {
+        "phrase": "CCEAFGAEAAFAFAE",
+        "length": 15,
+        "occurrences": 6,
+        "first_source": "Page 58 — فيها من الاسرار العجيبه"
+       },
+       {
+        "phrase": "CCEAFGAEAAFAF",
+        "length": 13,
+        "occurrences": 12,
+        "first_source": "Page 3 — فيها من الاسرار"
+       },
+       {
+        "phrase": "EAFGAEAAFAFAE",
+        "length": 13,
+        "occurrences": 9,
+        "first_source": "Page 58 — فيها من الاسرار العجيبه"
+       },
+       {
+        "phrase": "FGAEAAFAFAEFC",
+        "length": 13,
+        "occurrences": 16,
+        "first_source": "Page 125 — من الاسرارالمختصه"
+       },
+       {
+        "phrase": "FGAEAAFAFAEF",
+        "length": 12,
+        "occurrences": 30,
+        "first_source": "Page 48 — فهومن الاسرار المكنونه"
+       },
+       {
+        "phrase": "FGAEAAFAAEAAGAAE",
+        "length": 16,
+        "occurrences": 6,
+        "first_source": "Page 533 — من الاسما الحسنا الا"
+       },
+       {
+        "phrase": "FGAEAAFAAEAAGAA",
+        "length": 15,
+        "occurrences": 7,
+        "first_source": "Page 338 — ومن الاسما الحسنا حي"
+       },
+       {
+        "phrase": "GAEAAFAFAEFDGFGE",
+        "length": 16,
+        "occurrences": 7,
+        "first_source": "Page 48 — فهومن الاسرار المكنونه"
+       },
+       {
+        "phrase": "GAEAAFAFAEFDGF",
+        "length": 14,
+        "occurrences": 9,
+        "first_source": "Page 48 — فهومن الاسرار المكنونه"
+       },
+       {
+        "phrase": "GAEAAFAFAEF",
+        "length": 11,
+        "occurrences": 31,
+        "first_source": "Page 48 — فهومن الاسرار المكنونه"
+       },
+       {
+        "phrase": "FAAFAEAFE",
+        "length": 9,
+        "occurrences": 135,
+        "first_source": "Page 10 — والسموات والارضون"
+       },
+       {
+        "phrase": "CCBEAECCFGFAFAEBAFBFA",
+        "length": 21,
+        "occurrences": 2,
+        "first_source": "Page 55 — يجعل الخير شرا والبحربراه"
+       },
+       {
+        "phrase": "AEAAFAAEAAGAFA",
+        "length": 14,
+        "occurrences": 7,
+        "first_source": "Page 106 — لهالاسما الحسنا وانا"
+       },
+       {
+        "phrase": "AEAAFAAEAAGAF",
+        "length": 13,
+        "occurrences": 13,
+        "first_source": "Page 66 — الاسما الحسنا وقد"
+       },
+       {
+        "phrase": "AEAAFAAEAAGAAE",
+        "length": 14,
+        "occurrences": 9,
+        "first_source": "Page 347 — الاسما الحسنا التي"
+       },
+       {
+        "phrase": "AEAAFAAEAAGAA",
+        "length": 13,
+        "occurrences": 11,
+        "first_source": "Page 338 — الاسما الحسنا حي"
+       },
+       {
+        "phrase": "AEAAFAAEAAG",
+        "length": 11,
+        "occurrences": 43,
+        "first_source": "Page 66 — الاسما الحسنا"
+       },
+       {
+        "phrase": "AEAAFAAEAA",
+        "length": 10,
+        "occurrences": 53,
+        "first_source": "Page 66 — الاسما الحسنا"
+       },
+       {
+        "phrase": "AEAAFAAEFGAEEFGE",
+        "length": 16,
+        "occurrences": 3,
+        "first_source": "Page 326 — الاسماالمشتقه منه"
+       },
+       {
+        "phrase": "AEAAFAAEBFCFEAE",
+        "length": 15,
+        "occurrences": 5,
+        "first_source": "Page 163 — الاسما العظيمه الشفعيه"
+       },
+       {
+        "phrase": "AAEAFFAAFAEAFEF",
+        "length": 15,
+        "occurrences": 12,
+        "first_source": "Page 44 — ووضعت السموات والارضون"
+       },
+       {
+        "phrase": "AEAFFAAAEFFAAGC",
+        "length": 15,
+        "occurrences": 16,
+        "first_source": "Page 60 — الارواح الروحانيات"
+       },
+       {
+        "phrase": "AEAFFAAAEFFAA",
+        "length": 13,
+        "occurrences": 17,
+        "first_source": "Page 60 — الارواح الروحانيات"
+       },
+       {
+        "phrase": "AAFAEEEAEABFFFA",
+        "length": 15,
+        "occurrences": 6,
+        "first_source": "Page 52 — اسم الله الاعظم وان"
+       },
+       {
+        "phrase": "CAFAEBAECAAAEF",
+        "length": 14,
+        "occurrences": 5,
+        "first_source": "Page 4 — في سواقط الفاتحهوما"
+       },
+       {
+        "phrase": "AFAEBAECAAAEF",
+        "length": 13,
+        "occurrences": 7,
+        "first_source": "Page 4 — سواقط الفاتحهوما"
+       },
+       {
+        "phrase": "FGAEAFCAEAEFFBB",
+        "length": 15,
+        "occurrences": 4,
+        "first_source": "Page 366 — من الاوفاق المربعه"
+       },
+       {
+        "phrase": "FCAEAAFAEABFFFCCEAF",
+        "length": 19,
+        "occurrences": 2,
+        "first_source": "Page 300 — مخ الاسمالاعظم وفيه سر"
+       },
+       {
+        "phrase": "FCAEAAFAEABFFFCCEA",
+        "length": 18,
+        "occurrences": 3,
+        "first_source": "Page 296 — حروف الاسم الاعظم وفيه اسرار"
+       },
+       {
+        "phrase": "FCAEAAFAEABFFFC",
+        "length": 15,
+        "occurrences": 5,
+        "first_source": "Page 296 — حروف الاسم الاعظم وفيه"
+       },
+       {
+        "phrase": "FCAEAAFAEABFFF",
+        "length": 14,
+        "occurrences": 24,
+        "first_source": "Page 287 — حروف الاسم الاعظم ومن"
+       },
+       {
+        "phrase": "AEAAFAEABFFFAEF",
+        "length": 15,
+        "occurrences": 6,
+        "first_source": "Page 43 — هوالاسم الاعظم والرحمن"
+       },
+       {
+        "phrase": "AEAAFAEABFFFAE",
+        "length": 14,
+        "occurrences": 9,
+        "first_source": "Page 43 — هوالاسم الاعظم والرحمن"
+       },
+       {
+        "phrase": "AEAAFAEABFFFA",
+        "length": 13,
+        "occurrences": 16,
+        "first_source": "Page 43 — هوالاسم الاعظم والرحمن"
+       },
+       {
+        "phrase": "AEAAFAEABFFFCCEAF",
+        "length": 17,
+        "occurrences": 3,
+        "first_source": "Page 300 — الاسمالاعظم وفيه سر"
+       },
+       {
+        "phrase": "AEAAFAEABFFFCCEA",
+        "length": 16,
+        "occurrences": 7,
+        "first_source": "Page 227 — الاسم الاعظم وفيها"
+       },
+       {
+        "phrase": "AEAAFAEABFFFCCE",
+        "length": 15,
+        "occurrences": 8,
+        "first_source": "Page 227 — الاسم الاعظم وفيها"
+       },
+       {
+        "phrase": "AEAAFAEABFFFC",
+        "length": 13,
+        "occurrences": 11,
+        "first_source": "Page 227 — الاسم الاعظم وفيها"
+       },
+       {
+        "phrase": "AEAAFAEAB",
+        "length": 9,
+        "occurrences": 118,
+        "first_source": "Page 38 — الاسم الاعظم"
+       },
+       {
+        "phrase": "AEAAFAEA",
+        "length": 8,
+        "occurrences": 194,
+        "first_source": "Page 4 — الرياضات والاذكار"
+       },
+       {
+        "phrase": "AEBGFFGCCAAF",
+        "length": 12,
+        "occurrences": 21,
+        "first_source": "Page 4 — والعشرون في اسما"
+       },
+       {
+        "phrase": "AEBGFFGCCAA",
+        "length": 11,
+        "occurrences": 27,
+        "first_source": "Page 4 — والعشرون في اسما"
+       },
+       {
+        "phrase": "AEBGFFGCCA",
+        "length": 10,
+        "occurrences": 59,
+        "first_source": "Page 4 — العشرون في سوره"
+       },
+       {
+        "phrase": "AEAADCFAEBGFF",
+        "length": 13,
+        "occurrences": 8,
+        "first_source": "Page 4 — الحادي والعشرون"
+       },
+       {
+        "phrase": "AAFAAEFEACDE",
+        "length": 12,
+        "occurrences": 15,
+        "first_source": "Page 48 — تحت راسه ولا يكلم"
+       },
+       {
+        "phrase": "AEBEABFGCCAAFE",
+        "length": 14,
+        "occurrences": 20,
+        "first_source": "Page 175 — الثلاثون في اسمه"
+       },
+       {
+        "phrase": "AEBEABFGCCAAF",
+        "length": 13,
+        "occurrences": 21,
+        "first_source": "Page 5 — والثلاثون في اسرار"
+       },
+       {
+        "phrase": "AEBEABFGCCAA",
+        "length": 12,
+        "occurrences": 26,
+        "first_source": "Page 5 — والثلاثون في اسرار"
+       },
+       {
+        "phrase": "AEBEABFGCCA",
+        "length": 11,
+        "occurrences": 42,
+        "first_source": "Page 5 — الثلاثون في النمط"
+       },
+       {
+        "phrase": "AEBEABFGCC",
+        "length": 10,
+        "occurrences": 55,
+        "first_source": "Page 5 — الثلاثون في"
+       },
+       {
+        "phrase": "EAAFAEABF",
+        "length": 9,
+        "occurrences": 117,
+        "first_source": "Page 5 — التاملات والتعريفات"
+       },
+       {
+        "phrase": "AEFBAGCFAEGFFAE",
+        "length": 15,
+        "occurrences": 4,
+        "first_source": "Page 5 — الرباني والنور الشعشعاني"
+       },
+       {
+        "phrase": "AEFEDFAAEABEAFAE",
+        "length": 16,
+        "occurrences": 4,
+        "first_source": "Page 144 — الملكوت الاعلا والعرش"
+       },
+       {
+        "phrase": "DAEABEAAEDCGGECCAEDFCBEAE",
+        "length": 25,
+        "occurrences": 2,
+        "first_source": "Page 72 — ذلك الا علا الذي نزه في حقك وجعلتهم"
+       },
+       {
+        "phrase": "CEAEACEAAAGAEAAAAEFAFA",
+        "length": 22,
+        "occurrences": 2,
+        "first_source": "Page 73 — الروحانيه التي لا تتناها استقرار او"
+       },
+       {
+        "phrase": "EEFACCAEAFFA",
+        "length": 12,
+        "occurrences": 15,
+        "first_source": "Page 59 — له ما في السموات"
+       },
+       {
+        "phrase": "AEDGCAFAEACFECA",
+        "length": 15,
+        "occurrences": 11,
+        "first_source": "Page 73 — الدنيا والاخرهيا"
+       },
+       {
+        "phrase": "AEDGCAFAEACFEC",
+        "length": 14,
+        "occurrences": 16,
+        "first_source": "Page 5 — الدنيا والاخره فصل"
+       },
+       {
+        "phrase": "AEBAEFAEBEFCFAEACEF",
+        "length": 19,
+        "occurrences": 2,
+        "first_source": "Page 228 — والعالم العلري والسفل من"
+       },
+       {
+        "phrase": "AEBAEFAEBEFCFAEACE",
+        "length": 18,
+        "occurrences": 10,
+        "first_source": "Page 7 — العالم العلوي والسفل"
+       },
+       {
+        "phrase": "AEBAEFAEBEFCFAE",
+        "length": 15,
+        "occurrences": 11,
+        "first_source": "Page 7 — العالم العلوي والسفل"
+       },
+       {
+        "phrase": "AEBAEFAEBEFCF",
+        "length": 13,
+        "occurrences": 12,
+        "first_source": "Page 7 — العالم العلوي والسفل"
+       },
+       {
+        "phrase": "AEBAEFAEAGAAGCEAF",
+        "length": 17,
+        "occurrences": 3,
+        "first_source": "Page 88 — العالم الانسانيه سر"
+       },
+       {
+        "phrase": "AEBAEFAEAGAAGC",
+        "length": 14,
+        "occurrences": 9,
+        "first_source": "Page 88 — العالم الانسانيه"
+       },
+       {
+        "phrase": "AEFAEBEFCEFAEACECEF",
+        "length": 19,
+        "occurrences": 3,
+        "first_source": "Page 87 — العالم العلويه والسفليه مختلفه"
+       },
+       {
+        "phrase": "AEFAEBEFCEFAEACECE",
+        "length": 18,
+        "occurrences": 5,
+        "first_source": "Page 87 — العالم العلويه والسفليه"
+       },
+       {
+        "phrase": "EFAEBEFCEFAEACECEF",
+        "length": 18,
+        "occurrences": 4,
+        "first_source": "Page 87 — العالم العلويه والسفليه مختلفه"
+       },
+       {
+        "phrase": "EFAEBEFCEFAEACECE",
+        "length": 17,
+        "occurrences": 7,
+        "first_source": "Page 87 — العالم العلويه والسفليه"
+       },
+       {
+        "phrase": "EBAEFAEAGAAGC",
+        "length": 13,
+        "occurrences": 10,
+        "first_source": "Page 88 — العالم الانسانيه"
+       },
+       {
+        "phrase": "AEBEFCEFAEACECEF",
+        "length": 16,
+        "occurrences": 11,
+        "first_source": "Page 12 — العلويه والسفليه وخدام"
+       },
+       {
+        "phrase": "AEBFFDEFAECBFAEFAE",
+        "length": 18,
+        "occurrences": 3,
+        "first_source": "Page 144 — والبروده واليبوسه والجماد"
+       },
+       {
+        "phrase": "AEABDADAEFAEBEBECEF",
+        "length": 19,
+        "occurrences": 2,
+        "first_source": "Page 12 — الاعداد الواقعه عليه وذلك"
+       },
+       {
+        "phrase": "AEABDADAEFAEBEBECE",
+        "length": 18,
+        "occurrences": 3,
+        "first_source": "Page 6 — والاعداد الواقعه عليها"
+       },
+       {
+        "phrase": "AFAEAABEAEAAABE",
+        "length": 15,
+        "occurrences": 5,
+        "first_source": "Page 18 — ونتم الساعه التاسعه"
+       },
+       {
+        "phrase": "AEBGFCGFGEFADADAGAECF",
+        "length": 21,
+        "occurrences": 2,
+        "first_source": "Page 555 — العشرين منه واذا كان الخميس"
+       },
+       {
+        "phrase": "FAEAFEAFBDFGEBFCAFFGBAF",
+        "length": 23,
+        "occurrences": 2,
+        "first_source": "Page 584 — والاظلامبكونه برجا مونثا مجسدا"
+       },
+       {
+        "phrase": "FAEAFEAFBDFGEBFCAFFGBA",
+        "length": 22,
+        "occurrences": 3,
+        "first_source": "Page 584 — والاظلامبكونه برجا مونثا"
+       },
+       {
+        "phrase": "FAEAFEAFBDFGEBFCAF",
+        "length": 18,
+        "occurrences": 4,
+        "first_source": "Page 583 — والاظلام بكونه برجا وتدا"
+       },
+       {
+        "phrase": "FACFEAFFCAEAAEEEA",
+        "length": 17,
+        "occurrences": 9,
+        "first_source": "Page 123 — وافوض امري الا الله ان"
+       },
+       {
+        "phrase": "FACFEAFFCAEAAEEE",
+        "length": 16,
+        "occurrences": 11,
+        "first_source": "Page 123 — وافوض امري الا الله"
+       },
+       {
+        "phrase": "ABEFAGAE",
+        "length": 8,
+        "occurrences": 179,
+        "first_source": "Page 6 — واعلم ان الحروف"
+       },
+       {
+        "phrase": "AFAEEEABAEAAE",
+        "length": 13,
+        "occurrences": 7,
+        "first_source": "Page 47 — اقام الله تعالا الملك"
+       },
+       {
+        "phrase": "BADGAEEEABAEAFC",
+        "length": 15,
+        "occurrences": 4,
+        "first_source": "Page 40 — باذن الله تعالا ويضيف"
+       },
+       {
+        "phrase": "CAAFEABAEAAEE",
+        "length": 13,
+        "occurrences": 14,
+        "first_source": "Page 65 — فاسمه تعالا الله"
+       },
+       {
+        "phrase": "CAAFEABAEAAE",
+        "length": 12,
+        "occurrences": 146,
+        "first_source": "Page 7 — في اسمه تعالا الدايم"
+       },
+       {
+        "phrase": "CAAFEABAEAA",
+        "length": 11,
+        "occurrences": 167,
+        "first_source": "Page 7 — في اسمه تعالا الدايم"
+       },
+       {
+        "phrase": "CAAFEABAE",
+        "length": 9,
+        "occurrences": 330,
+        "first_source": "Page 7 — في اسمه تعالا"
+       },
+       {
+        "phrase": "AAFEABAEAAEAD",
+        "length": 13,
+        "occurrences": 7,
+        "first_source": "Page 62 — اسمه تعالا الحكم"
+       },
+       {
+        "phrase": "AAFEABAEAAEFE",
+        "length": 13,
+        "occurrences": 32,
+        "first_source": "Page 61 — اسمه تعالا الملك"
+       },
+       {
+        "phrase": "FAFAAAFEABAEAAEFFC",
+        "length": 18,
+        "occurrences": 5,
+        "first_source": "Page 63 — اوامااسمه تعالا المميث"
+       },
+       {
+        "phrase": "AAFEABAEAAEFF",
+        "length": 13,
+        "occurrences": 12,
+        "first_source": "Page 62 — اسمه تعالا المومن"
+       }
+      ]
+     },
+     "built": false
+    }
+   ],
+   "built_units": [],
+   "key_units": [],
+   "notfreq_units": [],
+   "musical_units": [
+    "Kubra (printed, OCR layer)"
+   ],
+   "survivors": [
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FBAEFEACDEAEDCGE",
+     "length": 16,
+     "occurrences": 4,
+     "first_source": "Page 111 — رب الملايكه الذين هم"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEFEACDEAEDFAFFA",
+     "length": 16,
+     "occurrences": 3,
+     "first_source": "Page 2 — بالملايكه الكرام واوقي"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEFEACDEAEDFAFF",
+     "length": 15,
+     "occurrences": 4,
+     "first_source": "Page 2 — بالملايكه الكرام واوقي"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEFEACDEAEDFAF",
+     "length": 14,
+     "occurrences": 9,
+     "first_source": "Page 2 — بالملايكه الكرام"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEFEACDEAEFFDE",
+     "length": 14,
+     "occurrences": 10,
+     "first_source": "Page 37 — الملايكه الموكلين"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEFEACDEAEFF",
+     "length": 12,
+     "occurrences": 13,
+     "first_source": "Page 37 — الملايكه الموكلين"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEFEACDEAEFEFBCGF",
+     "length": 17,
+     "occurrences": 3,
+     "first_source": "Page 233 — والملايكه المقربين وقال"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEFEACDEAE",
+     "length": 10,
+     "occurrences": 48,
+     "first_source": "Page 2 — بالملايكه الكرام"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EAABEAEBAFGEFGEF",
+     "length": 16,
+     "occurrences": 7,
+     "first_source": "Page 538 — للساعه الثامنه منه وهو"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EEEFBAEBAEFCGAEA",
+     "length": 16,
+     "occurrences": 7,
+     "first_source": "Page 135 — لله ربالعالمين الاول"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEDBCFAEFABAEAE",
+     "length": 15,
+     "occurrences": 5,
+     "first_source": "Page 2 — الكبير المتعال المحتجب"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "CAAFAFAEFAAFCGAC",
+     "length": 16,
+     "occurrences": 3,
+     "first_source": "Page 76 — يا ارحم الراحمين اياك"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AFAFAEFAAF",
+     "length": 10,
+     "occurrences": 66,
+     "first_source": "Page 8 — اسرار المحسوسات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAFAEFDGFGE",
+     "length": 15,
+     "occurrences": 9,
+     "first_source": "Page 40 — الاسرار المكنونه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAFAE",
+     "length": 9,
+     "occurrences": 124,
+     "first_source": "Page 2 — الاسرار الخفي"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAFA",
+     "length": 8,
+     "occurrences": 179,
+     "first_source": "Page 2 — الاسرار الخفي"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FAEFCCAEBEFCAA",
+     "length": 14,
+     "occurrences": 6,
+     "first_source": "Page 373 — ظاهر في العلويات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EFBGAEACCGCAEACDAG",
+     "length": 18,
+     "occurrences": 3,
+     "first_source": "Page 371 — ضربناها في نفسها فكان"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EFBGAEACCGCAEAC",
+     "length": 15,
+     "occurrences": 4,
+     "first_source": "Page 371 — ضربناها في نفسها فكان"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EFBGAEACCFBEEAC",
+     "length": 15,
+     "occurrences": 4,
+     "first_source": "Page 372 — ضربناها في مثلها خرج"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AAEEAEAA",
+     "length": 8,
+     "occurrences": 180,
+     "first_source": "Page 2 — لا اله الا الله"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FAEAFFAAFAEAFEF",
+     "length": 15,
+     "occurrences": 7,
+     "first_source": "Page 10 — والسموات والارضون"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FAEAFFAAFAEA",
+     "length": 12,
+     "occurrences": 30,
+     "first_source": "Page 2 — وقدر الاموات والاقوات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AFFAEAFFAAFAECGEFAEGAF",
+     "length": 22,
+     "occurrences": 2,
+     "first_source": "Page 501 — وامر السموات والجنه والنار"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FAEAFFAAFAE",
+     "length": 11,
+     "occurrences": 39,
+     "first_source": "Page 2 — وقدر الاموات والاقوات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAFFAAFAEAFECGAE",
+     "length": 17,
+     "occurrences": 3,
+     "first_source": "Page 10 — والسموات والارضين السبع"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAFFAAFAEAFEC",
+     "length": 14,
+     "occurrences": 33,
+     "first_source": "Page 10 — والسموات والارضين"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAFFAAFAEA",
+     "length": 11,
+     "occurrences": 131,
+     "first_source": "Page 2 — الاموات والاقوات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAFFAAFAE",
+     "length": 10,
+     "occurrences": 148,
+     "first_source": "Page 2 — الاموات والاقوات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAFFAAFA",
+     "length": 9,
+     "occurrences": 163,
+     "first_source": "Page 2 — الاموات والاقوات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAFFAAF",
+     "length": 8,
+     "occurrences": 234,
+     "first_source": "Page 2 — الاموات والاقوات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EAFFAAFAEA",
+     "length": 10,
+     "occurrences": 140,
+     "first_source": "Page 2 — الاموات والاقوات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EAFFAAFAE",
+     "length": 9,
+     "occurrences": 157,
+     "first_source": "Page 2 — الاموات والاقوات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AFFAAFAEA",
+     "length": 9,
+     "occurrences": 141,
+     "first_source": "Page 2 — الاموات والاقوات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FFAAFAEAFE",
+     "length": 10,
+     "occurrences": 134,
+     "first_source": "Page 10 — والسموات والارضون"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FFAAFAEAF",
+     "length": 9,
+     "occurrences": 137,
+     "first_source": "Page 10 — والسموات والارضون"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAFFAEFAEAGCCEFAEG",
+     "length": 19,
+     "occurrences": 3,
+     "first_source": "Page 37 — والتوراه والانجيل والزبور"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAFFAEFAEAGCCE",
+     "length": 15,
+     "occurrences": 5,
+     "first_source": "Page 37 — والتوراه والانجيل"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FAAFFACCAEAF",
+     "length": 12,
+     "occurrences": 13,
+     "first_source": "Page 2 — هو ات ومحيي الاموات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FACCAEAFFAAFAE",
+     "length": 14,
+     "occurrences": 7,
+     "first_source": "Page 102 — ما في السموات والارض"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FACCAEAFFAAFA",
+     "length": 13,
+     "occurrences": 8,
+     "first_source": "Page 102 — ما في السموات والارض"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FAECGFAEAGAFAEF",
+     "length": 15,
+     "occurrences": 5,
+     "first_source": "Page 81 — شر الجن والانس والروحانيه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FAECGFAEAGAFAE",
+     "length": 14,
+     "occurrences": 7,
+     "first_source": "Page 81 — شر الجن والانس والروحانيه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AECGFAEAGAFAE",
+     "length": 13,
+     "occurrences": 8,
+     "first_source": "Page 81 — الجن والانس والروحانيه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "BAFAEEEAEFAFGAEFACFFA",
+     "length": 21,
+     "occurrences": 5,
+     "first_source": "Page 45 — بسم الله الرحمن الرحيم واسمع"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEEEAEFA",
+     "length": 8,
+     "occurrences": 262,
+     "first_source": "Page 3 — وبالله المستعان"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEEEABAEAFAEA",
+     "length": 13,
+     "occurrences": 13,
+     "first_source": "Page 8 — الله تعالا والاشتياق"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEEEABAEAFAEF",
+     "length": 13,
+     "occurrences": 7,
+     "first_source": "Page 58 — الله تعالا ظاهره"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEEEABAEABECEF",
+     "length": 14,
+     "occurrences": 10,
+     "first_source": "Page 41 — فتجاللهتعالاعليه ووسع"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEEEABAEABECE",
+     "length": 13,
+     "occurrences": 20,
+     "first_source": "Page 8 — الله تعالا عليه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEEEABAEABEC",
+     "length": 12,
+     "occurrences": 23,
+     "first_source": "Page 8 — الله تعالا عليه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEEEABAEABE",
+     "length": 11,
+     "occurrences": 66,
+     "first_source": "Page 7 — بالله تعالا علا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EEEABAEAFAEA",
+     "length": 12,
+     "occurrences": 14,
+     "first_source": "Page 8 — الله تعالا والاشتياق"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EEEABAEAFACA",
+     "length": 12,
+     "occurrences": 19,
+     "first_source": "Page 49 — الله تعالا واياك"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EEEABAEABE",
+     "length": 10,
+     "occurrences": 68,
+     "first_source": "Page 7 — بالله تعالا علا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "DAEAFFCAEDFCEAEBAGCE",
+     "length": 20,
+     "occurrences": 2,
+     "first_source": "Page 337 — واعداد الحروفالذرجه الثانيه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "CCEAFGAEAAFAFAE",
+     "length": 15,
+     "occurrences": 6,
+     "first_source": "Page 58 — فيها من الاسرار العجيبه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "CCEAFGAEAAFAF",
+     "length": 13,
+     "occurrences": 12,
+     "first_source": "Page 3 — فيها من الاسرار"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EAFGAEAAFAFAE",
+     "length": 13,
+     "occurrences": 9,
+     "first_source": "Page 58 — فيها من الاسرار العجيبه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FGAEAAFAFAEFC",
+     "length": 13,
+     "occurrences": 16,
+     "first_source": "Page 125 — من الاسرارالمختصه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FGAEAAFAFAEF",
+     "length": 12,
+     "occurrences": 30,
+     "first_source": "Page 48 — فهومن الاسرار المكنونه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FGAEAAFAAEAAGAAE",
+     "length": 16,
+     "occurrences": 6,
+     "first_source": "Page 533 — من الاسما الحسنا الا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FGAEAAFAAEAAGAA",
+     "length": 15,
+     "occurrences": 7,
+     "first_source": "Page 338 — ومن الاسما الحسنا حي"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "GAEAAFAFAEFDGFGE",
+     "length": 16,
+     "occurrences": 7,
+     "first_source": "Page 48 — فهومن الاسرار المكنونه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "GAEAAFAFAEFDGF",
+     "length": 14,
+     "occurrences": 9,
+     "first_source": "Page 48 — فهومن الاسرار المكنونه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "GAEAAFAFAEF",
+     "length": 11,
+     "occurrences": 31,
+     "first_source": "Page 48 — فهومن الاسرار المكنونه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FAAFAEAFE",
+     "length": 9,
+     "occurrences": 135,
+     "first_source": "Page 10 — والسموات والارضون"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "CCBEAECCFGFAFAEBAFBFA",
+     "length": 21,
+     "occurrences": 2,
+     "first_source": "Page 55 — يجعل الخير شرا والبحربراه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAAEAAGAFA",
+     "length": 14,
+     "occurrences": 7,
+     "first_source": "Page 106 — لهالاسما الحسنا وانا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAAEAAGAF",
+     "length": 13,
+     "occurrences": 13,
+     "first_source": "Page 66 — الاسما الحسنا وقد"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAAEAAGAAE",
+     "length": 14,
+     "occurrences": 9,
+     "first_source": "Page 347 — الاسما الحسنا التي"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAAEAAGAA",
+     "length": 13,
+     "occurrences": 11,
+     "first_source": "Page 338 — الاسما الحسنا حي"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAAEAAG",
+     "length": 11,
+     "occurrences": 43,
+     "first_source": "Page 66 — الاسما الحسنا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAAEAA",
+     "length": 10,
+     "occurrences": 53,
+     "first_source": "Page 66 — الاسما الحسنا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAAEFGAEEFGE",
+     "length": 16,
+     "occurrences": 3,
+     "first_source": "Page 326 — الاسماالمشتقه منه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAAEBFCFEAE",
+     "length": 15,
+     "occurrences": 5,
+     "first_source": "Page 163 — الاسما العظيمه الشفعيه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AAEAFFAAFAEAFEF",
+     "length": 15,
+     "occurrences": 12,
+     "first_source": "Page 44 — ووضعت السموات والارضون"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAFFAAAEFFAAGC",
+     "length": 15,
+     "occurrences": 16,
+     "first_source": "Page 60 — الارواح الروحانيات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAFFAAAEFFAA",
+     "length": 13,
+     "occurrences": 17,
+     "first_source": "Page 60 — الارواح الروحانيات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AAFAEEEAEABFFFA",
+     "length": 15,
+     "occurrences": 6,
+     "first_source": "Page 52 — اسم الله الاعظم وان"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "CAFAEBAECAAAEF",
+     "length": 14,
+     "occurrences": 5,
+     "first_source": "Page 4 — في سواقط الفاتحهوما"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AFAEBAECAAAEF",
+     "length": 13,
+     "occurrences": 7,
+     "first_source": "Page 4 — سواقط الفاتحهوما"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FGAEAFCAEAEFFBB",
+     "length": 15,
+     "occurrences": 4,
+     "first_source": "Page 366 — من الاوفاق المربعه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FCAEAAFAEABFFFCCEAF",
+     "length": 19,
+     "occurrences": 2,
+     "first_source": "Page 300 — مخ الاسمالاعظم وفيه سر"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FCAEAAFAEABFFFCCEA",
+     "length": 18,
+     "occurrences": 3,
+     "first_source": "Page 296 — حروف الاسم الاعظم وفيه اسرار"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FCAEAAFAEABFFFC",
+     "length": 15,
+     "occurrences": 5,
+     "first_source": "Page 296 — حروف الاسم الاعظم وفيه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FCAEAAFAEABFFF",
+     "length": 14,
+     "occurrences": 24,
+     "first_source": "Page 287 — حروف الاسم الاعظم ومن"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAEABFFFAEF",
+     "length": 15,
+     "occurrences": 6,
+     "first_source": "Page 43 — هوالاسم الاعظم والرحمن"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAEABFFFAE",
+     "length": 14,
+     "occurrences": 9,
+     "first_source": "Page 43 — هوالاسم الاعظم والرحمن"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAEABFFFA",
+     "length": 13,
+     "occurrences": 16,
+     "first_source": "Page 43 — هوالاسم الاعظم والرحمن"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAEABFFFCCEAF",
+     "length": 17,
+     "occurrences": 3,
+     "first_source": "Page 300 — الاسمالاعظم وفيه سر"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAEABFFFCCEA",
+     "length": 16,
+     "occurrences": 7,
+     "first_source": "Page 227 — الاسم الاعظم وفيها"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAEABFFFCCE",
+     "length": 15,
+     "occurrences": 8,
+     "first_source": "Page 227 — الاسم الاعظم وفيها"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAEABFFFC",
+     "length": 13,
+     "occurrences": 11,
+     "first_source": "Page 227 — الاسم الاعظم وفيها"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAEAB",
+     "length": 9,
+     "occurrences": 118,
+     "first_source": "Page 38 — الاسم الاعظم"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAAFAEA",
+     "length": 8,
+     "occurrences": 194,
+     "first_source": "Page 4 — الرياضات والاذكار"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEBGFFGCCAAF",
+     "length": 12,
+     "occurrences": 21,
+     "first_source": "Page 4 — والعشرون في اسما"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEBGFFGCCAA",
+     "length": 11,
+     "occurrences": 27,
+     "first_source": "Page 4 — والعشرون في اسما"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEBGFFGCCA",
+     "length": 10,
+     "occurrences": 59,
+     "first_source": "Page 4 — العشرون في سوره"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAADCFAEBGFF",
+     "length": 13,
+     "occurrences": 8,
+     "first_source": "Page 4 — الحادي والعشرون"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AAFAAEFEACDE",
+     "length": 12,
+     "occurrences": 15,
+     "first_source": "Page 48 — تحت راسه ولا يكلم"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEBEABFGCCAAFE",
+     "length": 14,
+     "occurrences": 20,
+     "first_source": "Page 175 — الثلاثون في اسمه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEBEABFGCCAAF",
+     "length": 13,
+     "occurrences": 21,
+     "first_source": "Page 5 — والثلاثون في اسرار"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEBEABFGCCAA",
+     "length": 12,
+     "occurrences": 26,
+     "first_source": "Page 5 — والثلاثون في اسرار"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEBEABFGCCA",
+     "length": 11,
+     "occurrences": 42,
+     "first_source": "Page 5 — الثلاثون في النمط"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEBEABFGCC",
+     "length": 10,
+     "occurrences": 55,
+     "first_source": "Page 5 — الثلاثون في"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EAAFAEABF",
+     "length": 9,
+     "occurrences": 117,
+     "first_source": "Page 5 — التاملات والتعريفات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEFBAGCFAEGFFAE",
+     "length": 15,
+     "occurrences": 4,
+     "first_source": "Page 5 — الرباني والنور الشعشعاني"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEFEDFAAEABEAFAE",
+     "length": 16,
+     "occurrences": 4,
+     "first_source": "Page 144 — الملكوت الاعلا والعرش"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "DAEABEAAEDCGGECCAEDFCBEAE",
+     "length": 25,
+     "occurrences": 2,
+     "first_source": "Page 72 — ذلك الا علا الذي نزه في حقك وجعلتهم"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "CEAEACEAAAGAEAAAAEFAFA",
+     "length": 22,
+     "occurrences": 2,
+     "first_source": "Page 73 — الروحانيه التي لا تتناها استقرار او"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EEFACCAEAFFA",
+     "length": 12,
+     "occurrences": 15,
+     "first_source": "Page 59 — له ما في السموات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEDGCAFAEACFECA",
+     "length": 15,
+     "occurrences": 11,
+     "first_source": "Page 73 — الدنيا والاخرهيا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEDGCAFAEACFEC",
+     "length": 14,
+     "occurrences": 16,
+     "first_source": "Page 5 — الدنيا والاخره فصل"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEBAEFAEBEFCFAEACEF",
+     "length": 19,
+     "occurrences": 2,
+     "first_source": "Page 228 — والعالم العلري والسفل من"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEBAEFAEBEFCFAEACE",
+     "length": 18,
+     "occurrences": 10,
+     "first_source": "Page 7 — العالم العلوي والسفل"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEBAEFAEBEFCFAE",
+     "length": 15,
+     "occurrences": 11,
+     "first_source": "Page 7 — العالم العلوي والسفل"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEBAEFAEBEFCF",
+     "length": 13,
+     "occurrences": 12,
+     "first_source": "Page 7 — العالم العلوي والسفل"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEBAEFAEAGAAGCEAF",
+     "length": 17,
+     "occurrences": 3,
+     "first_source": "Page 88 — العالم الانسانيه سر"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEBAEFAEAGAAGC",
+     "length": 14,
+     "occurrences": 9,
+     "first_source": "Page 88 — العالم الانسانيه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEFAEBEFCEFAEACECEF",
+     "length": 19,
+     "occurrences": 3,
+     "first_source": "Page 87 — العالم العلويه والسفليه مختلفه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEFAEBEFCEFAEACECE",
+     "length": 18,
+     "occurrences": 5,
+     "first_source": "Page 87 — العالم العلويه والسفليه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EFAEBEFCEFAEACECEF",
+     "length": 18,
+     "occurrences": 4,
+     "first_source": "Page 87 — العالم العلويه والسفليه مختلفه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EFAEBEFCEFAEACECE",
+     "length": 17,
+     "occurrences": 7,
+     "first_source": "Page 87 — العالم العلويه والسفليه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EBAEFAEAGAAGC",
+     "length": 13,
+     "occurrences": 10,
+     "first_source": "Page 88 — العالم الانسانيه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEBEFCEFAEACECEF",
+     "length": 16,
+     "occurrences": 11,
+     "first_source": "Page 12 — العلويه والسفليه وخدام"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEBFFDEFAECBFAEFAE",
+     "length": 18,
+     "occurrences": 3,
+     "first_source": "Page 144 — والبروده واليبوسه والجماد"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEABDADAEFAEBEBECEF",
+     "length": 19,
+     "occurrences": 2,
+     "first_source": "Page 12 — الاعداد الواقعه عليه وذلك"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEABDADAEFAEBEBECE",
+     "length": 18,
+     "occurrences": 3,
+     "first_source": "Page 6 — والاعداد الواقعه عليها"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AFAEAABEAEAAABE",
+     "length": 15,
+     "occurrences": 5,
+     "first_source": "Page 18 — ونتم الساعه التاسعه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEBGFCGFGEFADADAGAECF",
+     "length": 21,
+     "occurrences": 2,
+     "first_source": "Page 555 — العشرين منه واذا كان الخميس"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FAEAFEAFBDFGEBFCAFFGBAF",
+     "length": 23,
+     "occurrences": 2,
+     "first_source": "Page 584 — والاظلامبكونه برجا مونثا مجسدا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FAEAFEAFBDFGEBFCAFFGBA",
+     "length": 22,
+     "occurrences": 3,
+     "first_source": "Page 584 — والاظلامبكونه برجا مونثا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FAEAFEAFBDFGEBFCAF",
+     "length": 18,
+     "occurrences": 4,
+     "first_source": "Page 583 — والاظلام بكونه برجا وتدا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FACFEAFFCAEAAEEEA",
+     "length": 17,
+     "occurrences": 9,
+     "first_source": "Page 123 — وافوض امري الا الله ان"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FACFEAFFCAEAAEEE",
+     "length": 16,
+     "occurrences": 11,
+     "first_source": "Page 123 — وافوض امري الا الله"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABEFAGAE",
+     "length": 8,
+     "occurrences": 179,
+     "first_source": "Page 6 — واعلم ان الحروف"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AFAEEEABAEAAE",
+     "length": 13,
+     "occurrences": 7,
+     "first_source": "Page 47 — اقام الله تعالا الملك"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "BADGAEEEABAEAFC",
+     "length": 15,
+     "occurrences": 4,
+     "first_source": "Page 40 — باذن الله تعالا ويضيف"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "CAAFEABAEAAEE",
+     "length": 13,
+     "occurrences": 14,
+     "first_source": "Page 65 — فاسمه تعالا الله"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "CAAFEABAEAAE",
+     "length": 12,
+     "occurrences": 146,
+     "first_source": "Page 7 — في اسمه تعالا الدايم"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "CAAFEABAEAA",
+     "length": 11,
+     "occurrences": 167,
+     "first_source": "Page 7 — في اسمه تعالا الدايم"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "CAAFEABAE",
+     "length": 9,
+     "occurrences": 330,
+     "first_source": "Page 7 — في اسمه تعالا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AAFEABAEAAEAD",
+     "length": 13,
+     "occurrences": 7,
+     "first_source": "Page 62 — اسمه تعالا الحكم"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AAFEABAEAAEFE",
+     "length": 13,
+     "occurrences": 32,
+     "first_source": "Page 61 — اسمه تعالا الملك"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FAFAAAFEABAEAAEFFC",
+     "length": 18,
+     "occurrences": 5,
+     "first_source": "Page 63 — اوامااسمه تعالا المميث"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AAFEABAEAAEFF",
+     "length": 13,
+     "occurrences": 12,
+     "first_source": "Page 62 — اسمه تعالا المومن"
+    }
+   ],
+   "pooled": {
+    "notes": 1070278,
+    "distribution": {
+     "notes": 1070278,
+     "counts": {
+      "A": 285692,
+      "B": 89050,
+      "C": 124822,
+      "D": 75028,
+      "E": 229447,
+      "F": 197567,
+      "G": 68672
+     },
+     "pct": {
+      "A": 26.7,
+      "B": 8.3,
+      "C": 11.7,
+      "D": 7.0,
+      "E": 21.4,
+      "F": 18.5,
+      "G": 6.4
+     },
+     "chi2": 10834.02,
+     "chi2_p": 0.0,
+     "tvd": 0.0388,
+     "test3": "ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "E",
+     "modal_share_pct": 26.7,
+     "segments": 612,
+     "segment_agreement_pct": 97.5,
+     "tonal_concentration_pct": 47.0,
+     "stability_criteria_met": true,
+     "tvd": 0.0388
+    },
+    "key_verdict": "NO KEY"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (native arm1)"
+  },
+  "arm2": {
+   "units": [
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "notes": 1070278,
+     "distribution": {
+      "notes": 1070278,
+      "counts": {
+       "A": 311966,
+       "B": 208241,
+       "C": 121650,
+       "D": 102256,
+       "E": 144698,
+       "F": 126145,
+       "G": 55322
+      },
+      "pct": {
+       "A": 29.1,
+       "B": 19.5,
+       "C": 11.4,
+       "D": 9.6,
+       "E": 13.5,
+       "F": 11.8,
+       "G": 5.2
+      },
+      "chi2": 4039.38,
+      "chi2_p": 0.0,
+      "tvd": 0.0189,
+      "test3": "ARABIC FREQUENCY"
+     },
+     "key": {
+      "modal_note": "A",
+      "fifth": "E",
+      "modal_share_pct": 29.1,
+      "segments": 612,
+      "segment_agreement_pct": 100.0,
+      "tonal_concentration_pct": 5.6,
+      "stability_criteria_met": true,
+      "tvd": 0.0189
+     },
+     "key_verdict": "NO KEY",
+     "phrases_verdict": "MUSICAL PHRASE",
+     "phrases": {
+      "distinct_maximal_repeats": 20002,
+      "sieve_i_identical_core": 6716,
+      "sieve_ii_formula_coverage": 728,
+      "testable_after_i_ii": 9262,
+      "sieve_iii_control_survivors": 946,
+      "sieve_iv_word_carried": 826,
+      "survivors": [
+       {
+        "phrase": "ACCBACBAAAFAGFAAFF",
+        "length": 18,
+        "occurrences": 4,
+        "first_source": "Page 126 — شماييل اجب انت واعواتك وعشايرك"
+       },
+       {
+        "phrase": "ABEBACFEABFDAEFA",
+        "length": 16,
+        "occurrences": 3,
+        "first_source": "Page 2 — بالملايكه الكرام واوقي"
+       },
+       {
+        "phrase": "ABEBACFEABFDAE",
+        "length": 14,
+        "occurrences": 9,
+        "first_source": "Page 2 — بالملايكه الكرام"
+       },
+       {
+        "phrase": "ABEBACFEABEFFB",
+        "length": 14,
+        "occurrences": 10,
+        "first_source": "Page 37 — الملايكه الموكلين"
+       },
+       {
+        "phrase": "ABEBACFEABEBDBCAF",
+        "length": 17,
+        "occurrences": 3,
+        "first_source": "Page 233 — والملايكه المقربين وقال"
+       },
+       {
+        "phrase": "ABEBACFEAB",
+        "length": 10,
+        "occurrences": 50,
+        "first_source": "Page 2 — بالملايكه الكرام"
+       },
+       {
+        "phrase": "ABEBACFEEAECCAE",
+        "length": 15,
+        "occurrences": 3,
+        "first_source": "Page 115 — والملايكه من خيفته"
+       },
+       {
+        "phrase": "BBEDBABGABECAABA",
+        "length": 16,
+        "occurrences": 7,
+        "first_source": "Page 135 — لله ربالعالمين الاول"
+       },
+       {
+        "phrase": "ABFBCDABEAGABAB",
+        "length": 15,
+        "occurrences": 5,
+        "first_source": "Page 2 — الكبير المتعال المحتجب"
+       },
+       {
+        "phrase": "ABADDADABEFAFAE",
+        "length": 15,
+        "occurrences": 9,
+        "first_source": "Page 40 — الاسرار المكنونه"
+       },
+       {
+        "phrase": "EAABADDADABEE",
+        "length": 13,
+        "occurrences": 16,
+        "first_source": "Page 125 — من الاسرارالمختصه"
+       },
+       {
+        "phrase": "ABADDADABGDCEEA",
+        "length": 15,
+        "occurrences": 3,
+        "first_source": "Page 100 — والاسرار العظيمه الا"
+       },
+       {
+        "phrase": "ABCEAAFACCADEE",
+        "length": 14,
+        "occurrences": 20,
+        "first_source": "Page 201 — الثمانون في اسمه"
+       },
+       {
+        "phrase": "ABADFAAABDFAAAC",
+        "length": 15,
+        "occurrences": 16,
+        "first_source": "Page 60 — الارواح الروحانيات"
+       },
+       {
+        "phrase": "ABADFAAABDFAA",
+        "length": 13,
+        "occurrences": 17,
+        "first_source": "Page 60 — الارواح الروحانيات"
+       },
+       {
+        "phrase": "AABEABAA",
+        "length": 8,
+        "occurrences": 179,
+        "first_source": "Page 2 — لا اله الا الله"
+       },
+       {
+        "phrase": "ABDEFAAFABADBCAABBE",
+        "length": 19,
+        "occurrences": 3,
+        "first_source": "Page 60 — السموات والارض يا الله"
+       },
+       {
+        "phrase": "ABDEFAAFABADBCAAB",
+        "length": 17,
+        "occurrences": 5,
+        "first_source": "Page 10 — والسموات والارضين السبع"
+       },
+       {
+        "phrase": "ABDEFAAFABADBCAACG",
+        "length": 18,
+        "occurrences": 3,
+        "first_source": "Page 137 — السموات والارض فانفذوا"
+       },
+       {
+        "phrase": "ABDEFAAFABADBCAAC",
+        "length": 17,
+        "occurrences": 4,
+        "first_source": "Page 101 — السموات والارض يا حي"
+       },
+       {
+        "phrase": "ABDEFAAFABADBCA",
+        "length": 15,
+        "occurrences": 26,
+        "first_source": "Page 10 — والسموات والارضين"
+       },
+       {
+        "phrase": "ABDEFAAFABADBC",
+        "length": 14,
+        "occurrences": 32,
+        "first_source": "Page 10 — والسموات والارضين"
+       },
+       {
+        "phrase": "EFAAFABADB",
+        "length": 10,
+        "occurrences": 134,
+        "first_source": "Page 10 — والسموات والارضون"
+       },
+       {
+        "phrase": "EFAAFABAD",
+        "length": 9,
+        "occurrences": 136,
+        "first_source": "Page 10 — والسموات والارضون"
+       },
+       {
+        "phrase": "EFAAFEACCABA",
+        "length": 12,
+        "occurrences": 16,
+        "first_source": "Page 2 — هو ات ومحيي الاموات"
+       },
+       {
+        "phrase": "ADDADABAFACDFAB",
+        "length": 15,
+        "occurrences": 3,
+        "first_source": "Page 282 — اسرار التوحيد والاخلاص"
+       },
+       {
+        "phrase": "ABABEADFABDGFEF",
+        "length": 15,
+        "occurrences": 3,
+        "first_source": "Page 427 — بالاضمار والدعوه والقيتها"
+       },
+       {
+        "phrase": "ABCAFABAADFABD",
+        "length": 14,
+        "occurrences": 5,
+        "first_source": "Page 81 — الجن والانس والروحانيه"
+       },
+       {
+        "phrase": "ABCAFABAADFAB",
+        "length": 13,
+        "occurrences": 8,
+        "first_source": "Page 81 — الجن والانس والروحانيه"
+       },
+       {
+        "phrase": "AABBEAGABAFAB",
+        "length": 13,
+        "occurrences": 12,
+        "first_source": "Page 8 — الا الله تعالا والاشتياق"
+       },
+       {
+        "phrase": "ABBEAGABAFBABAB",
+        "length": 15,
+        "occurrences": 6,
+        "first_source": "Page 12 — بالله تعالا وبحق ابيجد"
+       },
+       {
+        "phrase": "ABBEAGABAFBAB",
+        "length": 13,
+        "occurrences": 9,
+        "first_source": "Page 12 — بالله تعالا وبحق"
+       },
+       {
+        "phrase": "ABBEAGABAFBA",
+        "length": 12,
+        "occurrences": 16,
+        "first_source": "Page 8 — الله تعالا ولتعظيم"
+       },
+       {
+        "phrase": "ABBEAGABAFB",
+        "length": 11,
+        "occurrences": 45,
+        "first_source": "Page 7 — الله تعالا وبها"
+       },
+       {
+        "phrase": "ABBEAGABAFC",
+        "length": 11,
+        "occurrences": 26,
+        "first_source": "Page 40 — الله تعالا ويضيف"
+       },
+       {
+        "phrase": "ABBEAGABAGBCEF",
+        "length": 14,
+        "occurrences": 6,
+        "first_source": "Page 41 — فتجاللهتعالاعليه ووسع"
+       },
+       {
+        "phrase": "ABBEAGABAGBCE",
+        "length": 13,
+        "occurrences": 20,
+        "first_source": "Page 8 — الله تعالا عليه"
+       },
+       {
+        "phrase": "ABBEAGABAGBC",
+        "length": 12,
+        "occurrences": 21,
+        "first_source": "Page 8 — الله تعالا عليه"
+       },
+       {
+        "phrase": "ABBEAGABAGB",
+        "length": 11,
+        "occurrences": 41,
+        "first_source": "Page 7 — بالله تعالا علا"
+       },
+       {
+        "phrase": "BBEAGABAFACA",
+        "length": 12,
+        "occurrences": 16,
+        "first_source": "Page 49 — الله تعالا واياك"
+       },
+       {
+        "phrase": "BBEAGABAGB",
+        "length": 10,
+        "occurrences": 42,
+        "first_source": "Page 7 — بالله تعالا علا"
+       },
+       {
+        "phrase": "EAEAABADDADAB",
+        "length": 13,
+        "occurrences": 8,
+        "first_source": "Page 58 — فيها من الاسرار العجيبه"
+       },
+       {
+        "phrase": "AEAABADFAAABDFAAAC",
+        "length": 18,
+        "occurrences": 6,
+        "first_source": "Page 60 — ايتها الارواح الروحانيات"
+       },
+       {
+        "phrase": "EAABADFAAABDFAA",
+        "length": 15,
+        "occurrences": 7,
+        "first_source": "Page 60 — ايتها الارواح الروحانيات"
+       },
+       {
+        "phrase": "ABGDCEABAGDEFB",
+        "length": 14,
+        "occurrences": 12,
+        "first_source": "Page 48 — العظيم الاعظم وبوجهك"
+       },
+       {
+        "phrase": "ABGDCEABAGDEF",
+        "length": 13,
+        "occurrences": 17,
+        "first_source": "Page 48 — العظيم الاعظم وبوجهك"
+       },
+       {
+        "phrase": "ABAFBCAFABAEDCAC",
+        "length": 16,
+        "occurrences": 5,
+        "first_source": "Page 68 — الاولين والاخرين فدارت"
+       },
+       {
+        "phrase": "ABAFBCAFABAEDCA",
+        "length": 15,
+        "occurrences": 20,
+        "first_source": "Page 68 — الاولين والاخرين"
+       },
+       {
+        "phrase": "FBFABAEDABECAAAECDAB",
+        "length": 20,
+        "occurrences": 4,
+        "first_source": "Page 270 — ولك الحمد الهي انت خير الفاتحين"
+       },
+       {
+        "phrase": "FBFABAEDABECAAAE",
+        "length": 16,
+        "occurrences": 6,
+        "first_source": "Page 270 — ولك الحمد الهي انت خير"
+       },
+       {
+        "phrase": "EAABADDADABE",
+        "length": 12,
+        "occurrences": 28,
+        "first_source": "Page 48 — فهومن الاسرار المكنونه"
+       },
+       {
+        "phrase": "AABADDADABEFAFAE",
+        "length": 16,
+        "occurrences": 8,
+        "first_source": "Page 40 — تفتح الاسرار المكنونه"
+       },
+       {
+        "phrase": "AABADDADABE",
+        "length": 11,
+        "occurrences": 31,
+        "first_source": "Page 40 — تفتح الاسرار المكنونه"
+       },
+       {
+        "phrase": "CAAABCFBABDABGFAB",
+        "length": 17,
+        "occurrences": 4,
+        "first_source": "Page 4 — الابديات الفصل الرابع والعشرون"
+       },
+       {
+        "phrase": "ABCFBABDABGCCA",
+        "length": 14,
+        "occurrences": 7,
+        "first_source": "Page 3 — الفصل الرابع في احكام"
+       },
+       {
+        "phrase": "FABFADBABABCBFAB",
+        "length": 16,
+        "occurrences": 3,
+        "first_source": "Page 574 — وكذلك الصندل الابيض والصبر"
+       },
+       {
+        "phrase": "ABADEAABADAAFA",
+        "length": 14,
+        "occurrences": 8,
+        "first_source": "Page 106 — لهالاسما الحسنا وانا"
+       },
+       {
+        "phrase": "ABADEAABADAAF",
+        "length": 13,
+        "occurrences": 13,
+        "first_source": "Page 66 — الاسما الحسنا وقد"
+       },
+       {
+        "phrase": "ABADEAABADAACAD",
+        "length": 15,
+        "occurrences": 7,
+        "first_source": "Page 69 — الاسما الحسنا فادعوه"
+       },
+       {
+        "phrase": "ABADEAABADAAAB",
+        "length": 14,
+        "occurrences": 9,
+        "first_source": "Page 347 — الاسما الحسنا التي"
+       },
+       {
+        "phrase": "ABADEAABADAAA",
+        "length": 13,
+        "occurrences": 11,
+        "first_source": "Page 338 — الاسما الحسنا حي"
+       },
+       {
+        "phrase": "ABADEAABAD",
+        "length": 10,
+        "occurrences": 49,
+        "first_source": "Page 66 — الاسما الحسنا"
+       },
+       {
+        "phrase": "ABADEAABCBCBEFA",
+        "length": 15,
+        "occurrences": 3,
+        "first_source": "Page 183 — الاسما الجليله وحامله"
+       },
+       {
+        "phrase": "ABADEAABEFABEEAE",
+        "length": 16,
+        "occurrences": 3,
+        "first_source": "Page 326 — الاسماالمشتقه منه"
+       },
+       {
+        "phrase": "ABADEAABGDCEEAB",
+        "length": 15,
+        "occurrences": 5,
+        "first_source": "Page 163 — الاسما العظيمه الشفعيه"
+       },
+       {
+        "phrase": "ADEABBEABAGDEFA",
+        "length": 15,
+        "occurrences": 6,
+        "first_source": "Page 52 — اسم الله الاعظم وان"
+       },
+       {
+        "phrase": "DEABBEABDAEAABDACECBA",
+        "length": 21,
+        "occurrences": 5,
+        "first_source": "Page 43 — بسم الله الرحمن الرحيم ثلاثمايه"
+       },
+       {
+        "phrase": "BDEABBEABDAEAABDACED",
+        "length": 20,
+        "occurrences": 6,
+        "first_source": "Page 110 — بسم الله الرحمن الرحيم رب"
+       },
+       {
+        "phrase": "ABADEABAGDEFCCEDD",
+        "length": 17,
+        "occurrences": 3,
+        "first_source": "Page 300 — الاسمالاعظم وفيه سر"
+       },
+       {
+        "phrase": "ABADEABAGDEFCCE",
+        "length": 15,
+        "occurrences": 8,
+        "first_source": "Page 227 — الاسم الاعظم وفيها"
+       },
+       {
+        "phrase": "CDFABBABCAAAEFE",
+        "length": 15,
+        "occurrences": 4,
+        "first_source": "Page 4 — في سواقط الفاتحهوما"
+       },
+       {
+        "phrase": "ABGFDFACCADE",
+        "length": 12,
+        "occurrences": 21,
+        "first_source": "Page 4 — والعشرون في اسما"
+       },
+       {
+        "phrase": "ABAADCFABGFDF",
+        "length": 13,
+        "occurrences": 8,
+        "first_source": "Page 4 — الحادي والعشرون"
+       },
+       {
+        "phrase": "EAABADEAABADAAAB",
+        "length": 16,
+        "occurrences": 6,
+        "first_source": "Page 533 — من الاسما الحسنا الا"
+       },
+       {
+        "phrase": "EAABADEAABADAAA",
+        "length": 15,
+        "occurrences": 7,
+        "first_source": "Page 338 — ومن الاسما الحسنا حي"
+       },
+       {
+        "phrase": "ABCBACFACCADEE",
+        "length": 14,
+        "occurrences": 20,
+        "first_source": "Page 175 — الثلاثون في اسمه"
+       },
+       {
+        "phrase": "ABCBACFACCAD",
+        "length": 12,
+        "occurrences": 26,
+        "first_source": "Page 5 — والثلاثون في اسرار"
+       },
+       {
+        "phrase": "ABCBACFACCA",
+        "length": 11,
+        "occurrences": 41,
+        "first_source": "Page 5 — الثلاثون في النمط"
+       },
+       {
+        "phrase": "ABCBACFACC",
+        "length": 10,
+        "occurrences": 55,
+        "first_source": "Page 5 — الثلاثون في"
+       },
+       {
+        "phrase": "ABGDFFABFDDCFAB",
+        "length": 15,
+        "occurrences": 5,
+        "first_source": "Page 9 — العرش والكرسي والسموات"
+       },
+       {
+        "phrase": "ABAABDAEAABDACEF",
+        "length": 16,
+        "occurrences": 3,
+        "first_source": "Page 61 — تعالا الرحمن الرحيم وهما"
+       },
+       {
+        "phrase": "ABAABDAEAABDACE",
+        "length": 15,
+        "occurrences": 5,
+        "first_source": "Page 61 — تعالا الرحمن الرحيم"
+       },
+       {
+        "phrase": "DFGACAABDACCABAFB",
+        "length": 17,
+        "occurrences": 3,
+        "first_source": "Page 142 — ركعتين تقرا في الاولا"
+       },
+       {
+        "phrase": "ABDACAFABAEDECA",
+        "length": 15,
+        "occurrences": 8,
+        "first_source": "Page 73 — الدنيا والاخرهيا"
+       },
+       {
+        "phrase": "ABDACAFABAEDEC",
+        "length": 14,
+        "occurrences": 16,
+        "first_source": "Page 5 — الدنيا والاخره فصل"
+       },
+       {
+        "phrase": "ABDACAFABAEDEFA",
+        "length": 15,
+        "occurrences": 9,
+        "first_source": "Page 10 — الدنيا والاخره والديانه"
+       },
+       {
+        "phrase": "AEABGABEABGBAEE",
+        "length": 15,
+        "occurrences": 3,
+        "first_source": "Page 68 — الامام العالم العلامه"
+       },
+       {
+        "phrase": "ABGABEABAADAACE",
+        "length": 15,
+        "occurrences": 3,
+        "first_source": "Page 88 — العالم الانسانيه"
+       },
+       {
+        "phrase": "ABGABEABAADAAC",
+        "length": 14,
+        "occurrences": 9,
+        "first_source": "Page 88 — العالم الانسانيه"
+       },
+       {
+        "phrase": "BFABEFADCFABEDCE",
+        "length": 16,
+        "occurrences": 4,
+        "first_source": "Page 10 — وفلك المشتري والمريخ"
+       },
+       {
+        "phrase": "FABGEDEFGBADDFAB",
+        "length": 16,
+        "occurrences": 3,
+        "first_source": "Page 10 — والزهره وعطارد والقمر"
+       },
+       {
+        "phrase": "FAGAFABFABBEDCCE",
+        "length": 16,
+        "occurrences": 3,
+        "first_source": "Page 426 — واذا كنب والقمرفيه"
+       },
+       {
+        "phrase": "ABBDFDEFABCBFDEFAB",
+        "length": 18,
+        "occurrences": 3,
+        "first_source": "Page 144 — والبروده واليبوسه والجماد"
+       },
+       {
+        "phrase": "ABADABCEFABEFACCEFABEACCE",
+        "length": 25,
+        "occurrences": 2,
+        "first_source": "Page 19 — والترابيه والهواييه والماييه"
+       },
+       {
+        "phrase": "ABAGDADABFABGEGBCE",
+        "length": 18,
+        "occurrences": 3,
+        "first_source": "Page 6 — والاعداد الواقعه عليها"
+       },
+       {
+        "phrase": "ABEAGBEABDABGEFABGFDFAEAGBE",
+        "length": 27,
+        "occurrences": 2,
+        "first_source": "Page 15 — المتزله الرابعه والعشرون منزله"
+       },
+       {
+        "phrase": "AGAADDAADAEDAEE",
+        "length": 15,
+        "occurrences": 4,
+        "first_source": "Page 424 — فاذا اردت استخدامه"
+       },
+       {
+        "phrase": "FAGBEAAAB",
+        "length": 9,
+        "occurrences": 101,
+        "first_source": "Page 6 — واعلم ان الحروف"
+       },
+       {
+        "phrase": "AGBEAAAB",
+        "length": 8,
+        "occurrences": 179,
+        "first_source": "Page 6 — واعلم ان الحروف"
+       },
+       {
+        "phrase": "AFAAEAECACGBBAB",
+        "length": 15,
+        "occurrences": 3,
+        "first_source": "Page 6 — يحصرهااوانما هي تفعل بالرياضه"
+       },
+       {
+        "phrase": "BABAGABA",
+        "length": 8,
+        "occurrences": 180,
+        "first_source": "Page 6 — بالاعتبارات"
+       },
+       {
+        "phrase": "EABAACABACEAFAB",
+        "length": 15,
+        "occurrences": 4,
+        "first_source": "Page 583 — وجهه الانف الايمن والعين"
+       },
+       {
+        "phrase": "ABEABGBFCEFABDCBCE",
+        "length": 18,
+        "occurrences": 5,
+        "first_source": "Page 87 — العالم العلويه والسفليه"
+       },
+       {
+        "phrase": "BAGAABBEAGABAFC",
+        "length": 15,
+        "occurrences": 4,
+        "first_source": "Page 40 — باذن الله تعالا ويضيف"
+       },
+       {
+        "phrase": "ABADABFABEFAFAB",
+        "length": 15,
+        "occurrences": 3,
+        "first_source": "Page 38 — التراب والموت والفنا"
+       },
+       {
+        "phrase": "CADEEAGABAABB",
+        "length": 13,
+        "occurrences": 26,
+        "first_source": "Page 46 — في اسمه تعالا البصير"
+       },
+       {
+        "phrase": "CADEEAGABAAB",
+        "length": 12,
+        "occurrences": 144,
+        "first_source": "Page 7 — في اسمه تعالا الدايم"
+       },
+       {
+        "phrase": "CADEEAGABAA",
+        "length": 11,
+        "occurrences": 167,
+        "first_source": "Page 7 — في اسمه تعالا الدايم"
+       },
+       {
+        "phrase": "CADEEAGAB",
+        "length": 9,
+        "occurrences": 329,
+        "first_source": "Page 7 — في اسمه تعالا"
+       },
+       {
+        "phrase": "ADEEAGABAABEEC",
+        "length": 14,
+        "occurrences": 7,
+        "first_source": "Page 62 — اسمه تعالا المهيمن"
+       },
+       {
+        "phrase": "ADEEAGABAABC",
+        "length": 12,
+        "occurrences": 21,
+        "first_source": "Page 62 — اسمه تعالا الجبار"
+       },
+       {
+        "phrase": "ADEEAGABAABF",
+        "length": 12,
+        "occurrences": 60,
+        "first_source": "Page 62 — اسمه تعالا الغفار"
+       },
+       {
+        "phrase": "BGDABDABCDAGAEFABEDAEGCCA",
+        "length": 25,
+        "occurrences": 2,
+        "first_source": "Page 113 — وقطع دابر الفراعنه والمستهزثين"
+       },
+       {
+        "phrase": "FAAEAABDABECAAB",
+        "length": 15,
+        "occurrences": 3,
+        "first_source": "Page 76 — كنت من الظالمين تقروه"
+       },
+       {
+        "phrase": "FAAEAABDABECAA",
+        "length": 14,
+        "occurrences": 5,
+        "first_source": "Page 76 — كنت من الظالمين تقروه"
+       },
+       {
+        "phrase": "FACCADEEAGABAFE",
+        "length": 15,
+        "occurrences": 3,
+        "first_source": "Page 196 — والستون في اسمه تعالا صمد"
+       },
+       {
+        "phrase": "BGABEABAADAAC",
+        "length": 13,
+        "occurrences": 10,
+        "first_source": "Page 88 — العالم الانسانيه"
+       },
+       {
+        "phrase": "ABABBEAGABAF",
+        "length": 12,
+        "occurrences": 29,
+        "first_source": "Page 10 — كتاب الله تعالا وهي"
+       },
+       {
+        "phrase": "BABBEAGABAF",
+        "length": 11,
+        "occurrences": 41,
+        "first_source": "Page 10 — كتاب الله تعالا وهي"
+       },
+       {
+        "phrase": "FABAGBAABGCAGECCABFFCGBAE",
+        "length": 25,
+        "occurrences": 2,
+        "first_source": "Page 72 — ذلك الا علا الذي نزه في حقك وجعلتهم"
+       }
+      ]
+     },
+     "built": false
+    }
+   ],
+   "built_units": [],
+   "key_units": [],
+   "notfreq_units": [],
+   "musical_units": [
+    "Kubra (printed, OCR layer)"
+   ],
+   "survivors": [
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ACCBACBAAAFAGFAAFF",
+     "length": 18,
+     "occurrences": 4,
+     "first_source": "Page 126 — شماييل اجب انت واعواتك وعشايرك"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABEBACFEABFDAEFA",
+     "length": 16,
+     "occurrences": 3,
+     "first_source": "Page 2 — بالملايكه الكرام واوقي"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABEBACFEABFDAE",
+     "length": 14,
+     "occurrences": 9,
+     "first_source": "Page 2 — بالملايكه الكرام"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABEBACFEABEFFB",
+     "length": 14,
+     "occurrences": 10,
+     "first_source": "Page 37 — الملايكه الموكلين"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABEBACFEABEBDBCAF",
+     "length": 17,
+     "occurrences": 3,
+     "first_source": "Page 233 — والملايكه المقربين وقال"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABEBACFEAB",
+     "length": 10,
+     "occurrences": 50,
+     "first_source": "Page 2 — بالملايكه الكرام"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABEBACFEEAECCAE",
+     "length": 15,
+     "occurrences": 3,
+     "first_source": "Page 115 — والملايكه من خيفته"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "BBEDBABGABECAABA",
+     "length": 16,
+     "occurrences": 7,
+     "first_source": "Page 135 — لله ربالعالمين الاول"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABFBCDABEAGABAB",
+     "length": 15,
+     "occurrences": 5,
+     "first_source": "Page 2 — الكبير المتعال المحتجب"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABADDADABEFAFAE",
+     "length": 15,
+     "occurrences": 9,
+     "first_source": "Page 40 — الاسرار المكنونه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EAABADDADABEE",
+     "length": 13,
+     "occurrences": 16,
+     "first_source": "Page 125 — من الاسرارالمختصه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABADDADABGDCEEA",
+     "length": 15,
+     "occurrences": 3,
+     "first_source": "Page 100 — والاسرار العظيمه الا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABCEAAFACCADEE",
+     "length": 14,
+     "occurrences": 20,
+     "first_source": "Page 201 — الثمانون في اسمه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABADFAAABDFAAAC",
+     "length": 15,
+     "occurrences": 16,
+     "first_source": "Page 60 — الارواح الروحانيات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABADFAAABDFAA",
+     "length": 13,
+     "occurrences": 17,
+     "first_source": "Page 60 — الارواح الروحانيات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AABEABAA",
+     "length": 8,
+     "occurrences": 179,
+     "first_source": "Page 2 — لا اله الا الله"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABDEFAAFABADBCAABBE",
+     "length": 19,
+     "occurrences": 3,
+     "first_source": "Page 60 — السموات والارض يا الله"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABDEFAAFABADBCAAB",
+     "length": 17,
+     "occurrences": 5,
+     "first_source": "Page 10 — والسموات والارضين السبع"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABDEFAAFABADBCAACG",
+     "length": 18,
+     "occurrences": 3,
+     "first_source": "Page 137 — السموات والارض فانفذوا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABDEFAAFABADBCAAC",
+     "length": 17,
+     "occurrences": 4,
+     "first_source": "Page 101 — السموات والارض يا حي"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABDEFAAFABADBCA",
+     "length": 15,
+     "occurrences": 26,
+     "first_source": "Page 10 — والسموات والارضين"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABDEFAAFABADBC",
+     "length": 14,
+     "occurrences": 32,
+     "first_source": "Page 10 — والسموات والارضين"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EFAAFABADB",
+     "length": 10,
+     "occurrences": 134,
+     "first_source": "Page 10 — والسموات والارضون"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EFAAFABAD",
+     "length": 9,
+     "occurrences": 136,
+     "first_source": "Page 10 — والسموات والارضون"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EFAAFEACCABA",
+     "length": 12,
+     "occurrences": 16,
+     "first_source": "Page 2 — هو ات ومحيي الاموات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ADDADABAFACDFAB",
+     "length": 15,
+     "occurrences": 3,
+     "first_source": "Page 282 — اسرار التوحيد والاخلاص"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABABEADFABDGFEF",
+     "length": 15,
+     "occurrences": 3,
+     "first_source": "Page 427 — بالاضمار والدعوه والقيتها"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABCAFABAADFABD",
+     "length": 14,
+     "occurrences": 5,
+     "first_source": "Page 81 — الجن والانس والروحانيه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABCAFABAADFAB",
+     "length": 13,
+     "occurrences": 8,
+     "first_source": "Page 81 — الجن والانس والروحانيه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AABBEAGABAFAB",
+     "length": 13,
+     "occurrences": 12,
+     "first_source": "Page 8 — الا الله تعالا والاشتياق"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABBEAGABAFBABAB",
+     "length": 15,
+     "occurrences": 6,
+     "first_source": "Page 12 — بالله تعالا وبحق ابيجد"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABBEAGABAFBAB",
+     "length": 13,
+     "occurrences": 9,
+     "first_source": "Page 12 — بالله تعالا وبحق"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABBEAGABAFBA",
+     "length": 12,
+     "occurrences": 16,
+     "first_source": "Page 8 — الله تعالا ولتعظيم"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABBEAGABAFB",
+     "length": 11,
+     "occurrences": 45,
+     "first_source": "Page 7 — الله تعالا وبها"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABBEAGABAFC",
+     "length": 11,
+     "occurrences": 26,
+     "first_source": "Page 40 — الله تعالا ويضيف"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABBEAGABAGBCEF",
+     "length": 14,
+     "occurrences": 6,
+     "first_source": "Page 41 — فتجاللهتعالاعليه ووسع"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABBEAGABAGBCE",
+     "length": 13,
+     "occurrences": 20,
+     "first_source": "Page 8 — الله تعالا عليه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABBEAGABAGBC",
+     "length": 12,
+     "occurrences": 21,
+     "first_source": "Page 8 — الله تعالا عليه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABBEAGABAGB",
+     "length": 11,
+     "occurrences": 41,
+     "first_source": "Page 7 — بالله تعالا علا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "BBEAGABAFACA",
+     "length": 12,
+     "occurrences": 16,
+     "first_source": "Page 49 — الله تعالا واياك"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "BBEAGABAGB",
+     "length": 10,
+     "occurrences": 42,
+     "first_source": "Page 7 — بالله تعالا علا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EAEAABADDADAB",
+     "length": 13,
+     "occurrences": 8,
+     "first_source": "Page 58 — فيها من الاسرار العجيبه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEAABADFAAABDFAAAC",
+     "length": 18,
+     "occurrences": 6,
+     "first_source": "Page 60 — ايتها الارواح الروحانيات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EAABADFAAABDFAA",
+     "length": 15,
+     "occurrences": 7,
+     "first_source": "Page 60 — ايتها الارواح الروحانيات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABGDCEABAGDEFB",
+     "length": 14,
+     "occurrences": 12,
+     "first_source": "Page 48 — العظيم الاعظم وبوجهك"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABGDCEABAGDEF",
+     "length": 13,
+     "occurrences": 17,
+     "first_source": "Page 48 — العظيم الاعظم وبوجهك"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABAFBCAFABAEDCAC",
+     "length": 16,
+     "occurrences": 5,
+     "first_source": "Page 68 — الاولين والاخرين فدارت"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABAFBCAFABAEDCA",
+     "length": 15,
+     "occurrences": 20,
+     "first_source": "Page 68 — الاولين والاخرين"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FBFABAEDABECAAAECDAB",
+     "length": 20,
+     "occurrences": 4,
+     "first_source": "Page 270 — ولك الحمد الهي انت خير الفاتحين"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FBFABAEDABECAAAE",
+     "length": 16,
+     "occurrences": 6,
+     "first_source": "Page 270 — ولك الحمد الهي انت خير"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EAABADDADABE",
+     "length": 12,
+     "occurrences": 28,
+     "first_source": "Page 48 — فهومن الاسرار المكنونه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AABADDADABEFAFAE",
+     "length": 16,
+     "occurrences": 8,
+     "first_source": "Page 40 — تفتح الاسرار المكنونه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AABADDADABE",
+     "length": 11,
+     "occurrences": 31,
+     "first_source": "Page 40 — تفتح الاسرار المكنونه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "CAAABCFBABDABGFAB",
+     "length": 17,
+     "occurrences": 4,
+     "first_source": "Page 4 — الابديات الفصل الرابع والعشرون"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABCFBABDABGCCA",
+     "length": 14,
+     "occurrences": 7,
+     "first_source": "Page 3 — الفصل الرابع في احكام"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FABFADBABABCBFAB",
+     "length": 16,
+     "occurrences": 3,
+     "first_source": "Page 574 — وكذلك الصندل الابيض والصبر"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABADEAABADAAFA",
+     "length": 14,
+     "occurrences": 8,
+     "first_source": "Page 106 — لهالاسما الحسنا وانا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABADEAABADAAF",
+     "length": 13,
+     "occurrences": 13,
+     "first_source": "Page 66 — الاسما الحسنا وقد"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABADEAABADAACAD",
+     "length": 15,
+     "occurrences": 7,
+     "first_source": "Page 69 — الاسما الحسنا فادعوه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABADEAABADAAAB",
+     "length": 14,
+     "occurrences": 9,
+     "first_source": "Page 347 — الاسما الحسنا التي"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABADEAABADAAA",
+     "length": 13,
+     "occurrences": 11,
+     "first_source": "Page 338 — الاسما الحسنا حي"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABADEAABAD",
+     "length": 10,
+     "occurrences": 49,
+     "first_source": "Page 66 — الاسما الحسنا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABADEAABCBCBEFA",
+     "length": 15,
+     "occurrences": 3,
+     "first_source": "Page 183 — الاسما الجليله وحامله"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABADEAABEFABEEAE",
+     "length": 16,
+     "occurrences": 3,
+     "first_source": "Page 326 — الاسماالمشتقه منه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABADEAABGDCEEAB",
+     "length": 15,
+     "occurrences": 5,
+     "first_source": "Page 163 — الاسما العظيمه الشفعيه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ADEABBEABAGDEFA",
+     "length": 15,
+     "occurrences": 6,
+     "first_source": "Page 52 — اسم الله الاعظم وان"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "DEABBEABDAEAABDACECBA",
+     "length": 21,
+     "occurrences": 5,
+     "first_source": "Page 43 — بسم الله الرحمن الرحيم ثلاثمايه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "BDEABBEABDAEAABDACED",
+     "length": 20,
+     "occurrences": 6,
+     "first_source": "Page 110 — بسم الله الرحمن الرحيم رب"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABADEABAGDEFCCEDD",
+     "length": 17,
+     "occurrences": 3,
+     "first_source": "Page 300 — الاسمالاعظم وفيه سر"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABADEABAGDEFCCE",
+     "length": 15,
+     "occurrences": 8,
+     "first_source": "Page 227 — الاسم الاعظم وفيها"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "CDFABBABCAAAEFE",
+     "length": 15,
+     "occurrences": 4,
+     "first_source": "Page 4 — في سواقط الفاتحهوما"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABGFDFACCADE",
+     "length": 12,
+     "occurrences": 21,
+     "first_source": "Page 4 — والعشرون في اسما"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABAADCFABGFDF",
+     "length": 13,
+     "occurrences": 8,
+     "first_source": "Page 4 — الحادي والعشرون"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EAABADEAABADAAAB",
+     "length": 16,
+     "occurrences": 6,
+     "first_source": "Page 533 — من الاسما الحسنا الا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EAABADEAABADAAA",
+     "length": 15,
+     "occurrences": 7,
+     "first_source": "Page 338 — ومن الاسما الحسنا حي"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABCBACFACCADEE",
+     "length": 14,
+     "occurrences": 20,
+     "first_source": "Page 175 — الثلاثون في اسمه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABCBACFACCAD",
+     "length": 12,
+     "occurrences": 26,
+     "first_source": "Page 5 — والثلاثون في اسرار"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABCBACFACCA",
+     "length": 11,
+     "occurrences": 41,
+     "first_source": "Page 5 — الثلاثون في النمط"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABCBACFACC",
+     "length": 10,
+     "occurrences": 55,
+     "first_source": "Page 5 — الثلاثون في"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABGDFFABFDDCFAB",
+     "length": 15,
+     "occurrences": 5,
+     "first_source": "Page 9 — العرش والكرسي والسموات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABAABDAEAABDACEF",
+     "length": 16,
+     "occurrences": 3,
+     "first_source": "Page 61 — تعالا الرحمن الرحيم وهما"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABAABDAEAABDACE",
+     "length": 15,
+     "occurrences": 5,
+     "first_source": "Page 61 — تعالا الرحمن الرحيم"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "DFGACAABDACCABAFB",
+     "length": 17,
+     "occurrences": 3,
+     "first_source": "Page 142 — ركعتين تقرا في الاولا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABDACAFABAEDECA",
+     "length": 15,
+     "occurrences": 8,
+     "first_source": "Page 73 — الدنيا والاخرهيا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABDACAFABAEDEC",
+     "length": 14,
+     "occurrences": 16,
+     "first_source": "Page 5 — الدنيا والاخره فصل"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABDACAFABAEDEFA",
+     "length": 15,
+     "occurrences": 9,
+     "first_source": "Page 10 — الدنيا والاخره والديانه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AEABGABEABGBAEE",
+     "length": 15,
+     "occurrences": 3,
+     "first_source": "Page 68 — الامام العالم العلامه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABGABEABAADAACE",
+     "length": 15,
+     "occurrences": 3,
+     "first_source": "Page 88 — العالم الانسانيه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABGABEABAADAAC",
+     "length": 14,
+     "occurrences": 9,
+     "first_source": "Page 88 — العالم الانسانيه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "BFABEFADCFABEDCE",
+     "length": 16,
+     "occurrences": 4,
+     "first_source": "Page 10 — وفلك المشتري والمريخ"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FABGEDEFGBADDFAB",
+     "length": 16,
+     "occurrences": 3,
+     "first_source": "Page 10 — والزهره وعطارد والقمر"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FAGAFABFABBEDCCE",
+     "length": 16,
+     "occurrences": 3,
+     "first_source": "Page 426 — واذا كنب والقمرفيه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABBDFDEFABCBFDEFAB",
+     "length": 18,
+     "occurrences": 3,
+     "first_source": "Page 144 — والبروده واليبوسه والجماد"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABADABCEFABEFACCEFABEACCE",
+     "length": 25,
+     "occurrences": 2,
+     "first_source": "Page 19 — والترابيه والهواييه والماييه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABAGDADABFABGEGBCE",
+     "length": 18,
+     "occurrences": 3,
+     "first_source": "Page 6 — والاعداد الواقعه عليها"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABEAGBEABDABGEFABGFDFAEAGBE",
+     "length": 27,
+     "occurrences": 2,
+     "first_source": "Page 15 — المتزله الرابعه والعشرون منزله"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AGAADDAADAEDAEE",
+     "length": 15,
+     "occurrences": 4,
+     "first_source": "Page 424 — فاذا اردت استخدامه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FAGBEAAAB",
+     "length": 9,
+     "occurrences": 101,
+     "first_source": "Page 6 — واعلم ان الحروف"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AGBEAAAB",
+     "length": 8,
+     "occurrences": 179,
+     "first_source": "Page 6 — واعلم ان الحروف"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "AFAAEAECACGBBAB",
+     "length": 15,
+     "occurrences": 3,
+     "first_source": "Page 6 — يحصرهااوانما هي تفعل بالرياضه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "BABAGABA",
+     "length": 8,
+     "occurrences": 180,
+     "first_source": "Page 6 — بالاعتبارات"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "EABAACABACEAFAB",
+     "length": 15,
+     "occurrences": 4,
+     "first_source": "Page 583 — وجهه الانف الايمن والعين"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABEABGBFCEFABDCBCE",
+     "length": 18,
+     "occurrences": 5,
+     "first_source": "Page 87 — العالم العلويه والسفليه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "BAGAABBEAGABAFC",
+     "length": 15,
+     "occurrences": 4,
+     "first_source": "Page 40 — باذن الله تعالا ويضيف"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABADABFABEFAFAB",
+     "length": 15,
+     "occurrences": 3,
+     "first_source": "Page 38 — التراب والموت والفنا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "CADEEAGABAABB",
+     "length": 13,
+     "occurrences": 26,
+     "first_source": "Page 46 — في اسمه تعالا البصير"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "CADEEAGABAAB",
+     "length": 12,
+     "occurrences": 144,
+     "first_source": "Page 7 — في اسمه تعالا الدايم"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "CADEEAGABAA",
+     "length": 11,
+     "occurrences": 167,
+     "first_source": "Page 7 — في اسمه تعالا الدايم"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "CADEEAGAB",
+     "length": 9,
+     "occurrences": 329,
+     "first_source": "Page 7 — في اسمه تعالا"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ADEEAGABAABEEC",
+     "length": 14,
+     "occurrences": 7,
+     "first_source": "Page 62 — اسمه تعالا المهيمن"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ADEEAGABAABC",
+     "length": 12,
+     "occurrences": 21,
+     "first_source": "Page 62 — اسمه تعالا الجبار"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ADEEAGABAABF",
+     "length": 12,
+     "occurrences": 60,
+     "first_source": "Page 62 — اسمه تعالا الغفار"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "BGDABDABCDAGAEFABEDAEGCCA",
+     "length": 25,
+     "occurrences": 2,
+     "first_source": "Page 113 — وقطع دابر الفراعنه والمستهزثين"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FAAEAABDABECAAB",
+     "length": 15,
+     "occurrences": 3,
+     "first_source": "Page 76 — كنت من الظالمين تقروه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FAAEAABDABECAA",
+     "length": 14,
+     "occurrences": 5,
+     "first_source": "Page 76 — كنت من الظالمين تقروه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FACCADEEAGABAFE",
+     "length": 15,
+     "occurrences": 3,
+     "first_source": "Page 196 — والستون في اسمه تعالا صمد"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "BGABEABAADAAC",
+     "length": 13,
+     "occurrences": 10,
+     "first_source": "Page 88 — العالم الانسانيه"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "ABABBEAGABAF",
+     "length": 12,
+     "occurrences": 29,
+     "first_source": "Page 10 — كتاب الله تعالا وهي"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "BABBEAGABAF",
+     "length": 11,
+     "occurrences": 41,
+     "first_source": "Page 10 — كتاب الله تعالا وهي"
+    },
+    {
+     "unit": "Kubra (printed, OCR layer)",
+     "phrase": "FABAGBAABGCAGECCABFFCGBAE",
+     "length": 25,
+     "occurrences": 2,
+     "first_source": "Page 72 — ذلك الا علا الذي نزه في حقك وجعلتهم"
+    }
+   ],
+   "pooled": {
+    "notes": 1070278,
+    "distribution": {
+     "notes": 1070278,
+     "counts": {
+      "A": 311966,
+      "B": 208241,
+      "C": 121650,
+      "D": 102256,
+      "E": 144698,
+      "F": 126145,
+      "G": 55322
+     },
+     "pct": {
+      "A": 29.1,
+      "B": 19.5,
+      "C": 11.4,
+      "D": 9.6,
+      "E": 13.5,
+      "F": 11.8,
+      "G": 5.2
+     },
+     "chi2": 4039.38,
+     "chi2_p": 0.0,
+     "tvd": 0.0189,
+     "test3": "ARABIC FREQUENCY"
+    },
+    "key": {
+     "modal_note": "A",
+     "fifth": "E",
+     "modal_share_pct": 29.1,
+     "segments": 612,
+     "segment_agreement_pct": 100.0,
+     "tonal_concentration_pct": 5.6,
+     "stability_criteria_met": true,
+     "tvd": 0.0189
+    },
+    "key_verdict": "NO KEY"
+   },
+   "verdict": "UNBUILT as a hidden ABC tune (native arm2)"
+  }
+ }
+}
