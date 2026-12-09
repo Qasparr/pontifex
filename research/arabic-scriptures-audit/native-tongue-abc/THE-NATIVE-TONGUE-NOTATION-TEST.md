@@ -55,14 +55,14 @@ The battery (`native_tongue_abc.py`, thelemic-annotated, seated beside this inst
 |---|---|---|---|
 | Quran (III-07) | UNBUILT (abjad-cyclic seat; 332,330 notes) | **UNBUILT** — the sibling verdict reproduced to the digit | **BUILT at Surah 56 only** (candidate; Deep Dive: finding PARTED, composition FAILS — see the addendum) |
 | Arabic Bible (III-08) | UNBUILT (first-seven abjad filter over the Arabic) | **UNBUILT** (1,859,184 notes; ARABIC FREQUENCY in all 66 books) | **UNBUILT** (1,859,184 notes; keys in 6 books, all over Arabic frequency) |
-| Hadith (III-09) | UNBUILT (English layer; 1,053,886 notes) | *in the water* | *in the water* |
+| Hadith (III-09) | UNBUILT (English layer; 1,053,886 notes) | **UNBUILT** (Arabic layer entire; 2,146,094 notes; ARABIC FREQUENCY in all 97 kitabs) | **UNBUILT** (2,146,094 notes; same) |
 | Gospel of Barnabas (III-06/III-26) | UNBUILT (Ragg layer; Italian NOT REACHED) | **UNBUILT** (301,923 notes; the arms coincide in Latin — one map) | **UNBUILT** (same map; the Italian seat NOT-SEATED) |
 | Shams al-Ma'arif (III-10) | NOT-SEATED for scope (Latin filter returns the empty stream over Arabic script) | **UNBUILT** (1,070,278 notes over the seated Kubra OCR layer entire, scope printed) | **UNBUILT** (1,070,278 notes, same scope) |
 | Picatrix (III-06/III-26) | UNBUILT (two English layers; Arabic/Latin NOT REACHED) | **UNBUILT** over the seated layers (918,226 notes; the arms one map in Latin); the work's own tongues **NOT-SEATED** | **UNBUILT** (same map); own tongues **NOT-SEATED** |
 | Nag Hammadi — Thomas (III-04/III-05) | UNBUILT (Coptic first-seven filter) | **UNBUILT** (16,849 notes; COPTIC FREQUENCY) | **UNBUILT** (14,802 notes; a KEY HOLDS the filter could not express; conjunction refuses at distribution) |
 | Suhuf (III-27) | NO CORPUS (scrolls); micro-corpus UNBUILT | **UNBUILT** (152 notes, descriptive) | **UNBUILT** (152 notes, descriptive) |
 
-The table's empty seats are marked, not vanished: each fills as its addendum lands, and the program summary (the Teacher's Revision MAGVS at `~/workspace/your_files/THE-NATIVE-TONGUE-ABC-AUDIT-MAGVS.pdf`) carries the completed table.
+The table stands complete: all eight re-runs landed. The program summary (the Teacher's Revision MAGVS at `~/workspace/your_files/THE-NATIVE-TONGUE-ABC-AUDIT-MAGVS.pdf`) carries this table with the program's whole account.
 
 ## V. WHAT THE INSTRUMENT HAS ALREADY TAUGHT (the register's yield, printed)
 
