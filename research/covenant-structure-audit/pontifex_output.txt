@@ -1,0 +1,18 @@
+COVENANT     latin_ordinal =    94  [('C', 3), ('O', 15), ('V', 22), ('E', 5), ('N', 14), ('A', 1), ('N', 14), ('T', 20)]
+TOKEN        latin_ordinal =    65  [('T', 20), ('O', 15), ('K', 11), ('E', 5), ('N', 14)]
+ARK          latin_ordinal =    30  [('A', 1), ('R', 18), ('K', 11)]
+OATH         latin_ordinal =    44  [('O', 15), ('A', 1), ('T', 20), ('H', 8)]
+ENDOWMENT    latin_ordinal =   113  [('E', 5), ('N', 14), ('D', 4), ('O', 15), ('W', 23), ('M', 13), ('E', 5), ('N', 14), ('T', 20)]
+BERITH (covenant)                hebrew =   612  ברית [('ב', 2), ('ר', 200), ('י', 10), ('ת', 400)]
+OTH (token/sign)                 hebrew =   407  אות [('א', 1), ('ו', 6), ('ת', 400)]
+TEVAH (Noah's ark)               hebrew =   407  תבה [('ת', 400), ('ב', 2), ('ה', 5)]
+ARON (ark of the covenant)       hebrew =   257  ארון [('א', 1), ('ר', 200), ('ו', 6), ('ן', 50)]
+SHEVUAH (oath)                   hebrew =   383  שבועה [('ש', 300), ('ב', 2), ('ו', 6), ('ע', 70), ('ה', 5)]
+DIATHEKE (covenant)              greek  =    60  διαθήκη [('δ', 4), ('ι', 10), ('α', 1), ('θ', 9), ('η', 8), ('κ', 20), ('η', 8)]
+SEMEION (sign/token)             greek  =   383  σημεῖον [('σ', 200), ('η', 8), ('μ', 40), ('ε', 5), ('ι', 10), ('ο', 70), ('ν', 50)]
+KIBOTOS (ark, both)              greek  =  1402  κιβωτός [('κ', 20), ('ι', 10), ('β', 2), ('ω', 800), ('τ', 300), ('ο', 70), ('ς', 200)]
+HORKOS (oath)                    greek  =   460  ὅρκος [('ο', 70), ('ρ', 100), ('κ', 20), ('ο', 70), ('ς', 200)]
+
+BRIDGE SCAN (cross-bank agreements):
+  FIND: GR SEMEION (sign/token) = HE SHEVUAH (oath) = 383
+  FIND: HE OTH (token/sign) = HE TEVAH (Noah's ark) = 407
