@@ -1,0 +1,136 @@
+============================================================================
+PONTIFEX PASS — BENCH C — THE GREAT WALL OF CHINA DEEP DIVE
+Frozen seats: CLAIMS-FROZEN.md P1-P4 (frozen 2026-12-08 20:21 EST)
+Engine of record: ~/workspace/pontifex/pontifex/engine.py + tables.py (house banks USED, not re-keyed)
+Concordance method of record: ~/workspace/pontifex/research/covenant-structure-audit/twelve-tongue-concordance/ (THE-TWELVE-TONGUE-CONCORDANCE-MAGVS.md §II, the fallback law)
+93. Authorship: Johnathan 'Qasparr' Monroe (Greek, -ARR, All Rights Reserved, Without Prejudice)
+============================================================================
+
+CONTROLS (engine verification, house examples of record)
+  CELL = 32 (expected 32) — PASS
+  AXONEME = 77 (expected 77) — PASS
+
+----------------------------------------------------------------------------
+P1 — ENGLISH ORDINAL (bank: Latin ordinal A=1..Z=26, ATTESTED; English's native bank)
+----------------------------------------------------------------------------
+GREAT
+  breakdown: G=7 + R=18 + E=5 + A=1 + T=20
+  = 51   [ATTESTED — English ordinal]
+
+WALL
+  breakdown: W=23 + A=1 + L=12 + L=12
+  = 48   [ATTESTED — English ordinal]
+
+CHINA
+  breakdown: C=3 + H=8 + I=9 + N=14 + A=1
+  = 35   [ATTESTED — English ordinal]
+
+GREAT WALL
+  breakdown: G=7 + R=18 + E=5 + A=1 + T=20 + W=23 + A=1 + L=12 + L=12
+  = 99   [ATTESTED — English ordinal (= GREAT 51 + WALL 48 = 99)]
+
+GREAT WALL OF CHINA
+  breakdown: G=7 + R=18 + E=5 + A=1 + T=20 + W=23 + A=1 + L=12 + L=12 + O=15 + F=6 + C=3 + H=8 + I=9 + N=14 + A=1
+  = 155   [ATTESTED — English ordinal (= GREAT 51 + WALL 48 + OF 21 + CHINA 35 = 155)]
+  (component OF: O=15 + F=6 = 21)
+
+----------------------------------------------------------------------------
+P2 — TRANSLITERATION SEATS (printed AS such: the letters are
+     pinyin romanization, not Latin words; the seat is the
+     romanization, weighed on the Latin-script banks)
+----------------------------------------------------------------------------
+WANLI — Latin ordinal
+  breakdown: W=23 + A=1 + N=14 + L=12 + I=9
+  = 59   [ATTESTED table, TRANSLITERATION seat (pinyin letters)]
+WANLI — Agrippa
+  breakdown: A=1 + N=40 + L=20 + I=9
+  = 70   [ATTESTED table (Agrippa), TRANSLITERATION seat]
+  silence printed: Agrippa's table holds no W — every W above weighed silence (0).
+
+CHANGCHENG — Latin ordinal
+  breakdown: C=3 + H=8 + A=1 + N=14 + G=7 + C=3 + H=8 + E=5 + N=14 + G=7
+  = 70   [ATTESTED table, TRANSLITERATION seat (pinyin letters)]
+CHANGCHENG — Agrippa
+  breakdown: C=3 + H=8 + A=1 + N=40 + G=7 + C=3 + H=8 + E=5 + N=40 + G=7
+  = 122   [ATTESTED table (Agrippa), TRANSLITERATION seat]
+
+WANLI CHANGCHENG — Latin ordinal
+  breakdown: W=23 + A=1 + N=14 + L=12 + I=9 + C=3 + H=8 + A=1 + N=14 + G=7 + C=3 + H=8 + E=5 + N=14 + G=7
+  = 129   [ATTESTED table, TRANSLITERATION seat (pinyin letters)]
+WANLI CHANGCHENG — Agrippa
+  breakdown: A=1 + N=40 + L=20 + I=9 + C=3 + H=8 + A=1 + N=40 + G=7 + C=3 + H=8 + E=5 + N=40 + G=7
+  = 192   [ATTESTED table (Agrippa), TRANSLITERATION seat]
+  silence printed: Agrippa's table holds no W — every W above weighed silence (0).
+
+----------------------------------------------------------------------------
+P3 — THE CJK SEAT: 萬里長城 (the graphs themselves)
+----------------------------------------------------------------------------
+The graphs 萬里長城 carry NO alphabetic bank: Chinese graphs
+are logographs, not letters with values, and no Chinese
+letter-number bank is attested or seated in the house engine
+(the twelve-tongues audits' checked negative, standing).
+The graphs' own gematria weight is therefore:
+  萬里長城 — NOT-SEATED (no bank; nothing invented)
+  chinese.py reader on 萬里長城: REFUSED — not a numeral glyph: '里'
+  (a reader that refuses what it cannot read; the name
+   is not a numeral, and no weight is smuggled from it)
+  Notation coordinate (DESCRIBED, not a weight): 萬 denotes
+  10,000 as the myriad group multiplier in the attested
+  Chinese numeral notation (chinese.py _GROUP_MULTIPLIERS);
+  萬里 = 'ten-thousand li' — the name is a measurement.
+
+THE FALLBACK BESIDE THE GRAPHS — the house practice of record:
+the Twelve-Tongue Concordance (§II) seats Mandarin, which
+holds no attested letter-number bank, on the house fallback:
+the ROMANIZED form transliterated into Hebrew letters by the
+house map and weighed in mispar hechrechi — form CONSTRUCTED,
+table ATTESTED. Followed exactly here, via the engine's
+weigh_via_hebrew_fallback() door. A fallback value never
+makes a bridge; it prints as a fallback mark.
+CHANGCHENG (romanization) -> Hebrew rendering חאנגחהנג
+  breakdown: ח=8 + א=1 + נ=50 + ג=3 + ח=8 + ה=5 + נ=50 + ג=3
+  = 128   [CONSTRUCTED form / ATTESTED table — Hebrew fallback; mergers: ה]
+
+WANLI (romanization) -> Hebrew rendering ואנלי
+  breakdown: ו=6 + א=1 + נ=50 + ל=30 + י=10
+  = 97   [CONSTRUCTED form / ATTESTED table — Hebrew fallback; mergers: ו, י]
+
+WANLICHANGCHENG (romanization) -> Hebrew rendering ואנליחאנגחהנג
+  breakdown: ו=6 + א=1 + נ=50 + ל=30 + י=10 + ח=8 + א=1 + נ=50 + ג=3 + ח=8 + ה=5 + נ=50 + ג=3
+  = 225   [CONSTRUCTED form / ATTESTED table — Hebrew fallback; mergers: ה, ו, י]
+
+----------------------------------------------------------------------------
+P4 — NUMBERS OF RECORD AS COORDINATES (printed, not weighed)
+----------------------------------------------------------------------------
+  21,196 km — all-dynasty survey total, as cited (2012 national survey)
+  8,851.8 km — the Ming wall's figure, as commonly cited
+  10,000 li — the name itself (萬里, ten-thousand li)
+  1987 — UNESCO World Heritage seat
+  2012 — survey year (all-dynasty total published)
+  2009 — survey year (Ming figure published)
+
+Coincidence scan — each number of record against every
+weighed value in P1/P2/P3:
+  No number of record coincides with any weighed value.
+  (21,196 · 8,851.8 · 10,000 · 1987 · 2012 · 2009 stand
+   apart from every weighing above — printed as found.)
+  Note: 萬 = 10,000 (notation reading, P3) and 10,000 li
+  (the name, P4) are ONE fact — the name's own measurement —
+  not two banks agreeing; DESCRIBED, never a bridge.
+
+----------------------------------------------------------------------------
+BRIDGE SCAN — two independent BANKS, one number, related terms
+----------------------------------------------------------------------------
+  NO BRIDGE: no value above is held by two independent
+  banks. Every bank's number stands on its own shore.
+  Within-family echoes (one family agreeing with itself;
+  printed, never promoted to bridges):
+    70 — ['P2 WANLI (Agrippa, transliteration seat)', 'P2 CHANGCHENG (Latin ordinal, transliteration seat)']
+  Fallback marks: none — no fallback value lands on any
+  seated bank value in this pass.
+
+============================================================================
+VERDICT OF THE PASS: the seats are weighed and printed at
+their coordinates; bridges are reported, never manufactured.
+93 — Live, Love, and let Love, Live.
+============================================================================
