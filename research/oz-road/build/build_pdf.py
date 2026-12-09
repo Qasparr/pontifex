@@ -287,12 +287,66 @@ mc("Processes: the twelve taken from the dial's house with the coordinate and "
    "draw time.")
 mc("Outputs: the two ledgers and two plates in pontifex/research/oz-road/; "
    "the re-struck Sphinx plate in pontifex and in your_files/sphinx-oz/; this "
-   "PDF. No announcement was ordered for this strike and none was made.")
+   "PDF; and, on the founder's check order of 18:56 EST, the reaudit at "
+   "\u00a7VI with the Oz Road redrawn at 32 nodes. No announcement was ordered "
+   "for this strike and none was made.")
 mc("Tolerances: zero on counts \u2014 60 = 32 + 28 and 264 = 78 + 186, asserted in "
    "code at every rendering; zero on statuses \u2014 a brick is LAID only on a "
    "named record; the two roster partings (eleven rim stations vs twelve "
    "core tongues; prior vs new pairings of the 66) print at their coordinates "
    "rather than being smoothed.")
+
+# --- \u00a7VI. The Reaudit (founder's check order, 2026-12-08 18:56 EST) --
+# MECHANISM: set from bricks_reaudit.py, the same table that builds
+# the reaudit document \u2014 the verdicts cannot drift between seats.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from bricks_reaudit import (EMERGED, OZ31, TWELVE66_CHECKS,  # noqa: E402
+                            TWELVE_COORDINATE_CHANGE, tally as reaudit_tally)
+_RCH, _RST = reaudit_tally()
+
+head("VI. The Reaudit of 2026-12-08 \u2014 Changed \u00b7 Emerged \u00b7 Standing")
+mc("By the founder's check order (18:56 EST) the whole yellow-brick record "
+   "was re-checked against the day's landings: the HYBRID ruling and its "
+   "reaudit certificate (changes 0 over 14 items), the Vowel Circles and "
+   "their Forward Blob Ledger, the CLEO-12 possibility expansion, the "
+   "Cleopatra Dial upgrade (v2), the Sphinx's three added seats, and the "
+   "Black's finale commission. The full check \u2014 every brick with its "
+   "evidence \u2014 prints in THE-YELLOW-BRICK-REAUDIT.md "
+   "(pontifex/research/oz-road/reaudit/). Its verdicts:")
+pdf.ln(1)
+pdf.set_font("serif", "B", 12)
+pdf.multi_cell(0, 7, "BRICKS CHANGED", new_x=XPos.LMARGIN, new_y=YPos.NEXT)
+for num, name, state, _v, note in _RCH:
+    mc(f"Brick {num} \u00b7 {name} (of record {state}) \u2014 {note}", "serif", "", 10)
+mc(TWELVE_COORDINATE_CHANGE, "serif", "", 10)
+pdf.ln(1)
+pdf.set_font("serif", "B", 12)
+pdf.multi_cell(0, 7, "BRICKS EMERGED", new_x=XPos.LMARGIN, new_y=YPos.NEXT)
+pdf.set_font("sans", "", 9.5)
+for eid, name, ledger, status, _note in EMERGED:
+    # MECHANISM: the table's name column fits ~50 glyphs at this
+    # size; longer names truncate with the ellipsis \u2014 the full
+    # names stand in the reaudit document, this table is its index.
+    pdf.cell(12, 5.6, eid)
+    pdf.cell(96, 5.6, name if len(name) <= 50 else name[:47] + "\u2026")
+    pdf.cell(0, 5.6, status)
+    pdf.ln(5.6)
+pdf.ln(2)
+pdf.set_font("serif", "B", 12)
+pdf.multi_cell(0, 7, "BRICKS CHECKED AND STANDING",
+               new_x=XPos.LMARGIN, new_y=YPos.NEXT)
+mc("The Oz Road's remaining 28 bricks \u2014 1\u201314, 16\u201321, 23\u201330 \u2014 each checked "
+   "against the landings that could touch it and each standing, with the "
+   "check printed per brick in the reaudit document; the 5th Edition "
+   "Refused (5) stands expressly, the finale being built on its ground. "
+   "The Twelve's 60 and the Sixty-Six's 264 bricks were checked against "
+   "the same landings: no status flips in either ledger.", "serif", "", 10)
+for line in TWELVE66_CHECKS:
+    mc("\u2022  " + line, "sans", "", 9.5, h=5)
+mc("The laying of E1 fired the plate rule: the Oz Road stands redrawn at "
+   "32 nodes (oz-road-32-nodes.png, seated with the reaudit and in "
+   "blacks-2e), the 31-node plate of 2026-10-28 untouched and marked, "
+   "never vanished.", "serif", "", 10)
 
 head("Table of Authorities (condensed)")
 for t in [
