@@ -1,0 +1,5031 @@
+{
+ "reading": "arm1_order",
+ "units": [
+  {
+   "unit": "Luther Psalter (1/4)",
+   "notes": 41599,
+   "distribution": {
+    "notes": 41599,
+    "counts": {
+     "A": 5512,
+     "B": 5230,
+     "C": 1314,
+     "D": 6245,
+     "E": 11780,
+     "F": 4413,
+     "G": 7105
+    },
+    "pct": {
+     "A": 13.3,
+     "B": 12.6,
+     "C": 3.2,
+     "D": 15.0,
+     "E": 28.3,
+     "F": 10.6,
+     "G": 17.1
+    },
+    "chi2": 122.82,
+    "chi2_p": 4.161257153170127e-24,
+    "tvd": 0.0242,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 28.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 32.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0242
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4595,
+    "sieve_i_identical_core": 2541,
+    "sieve_ii_formula_coverage": 13,
+    "testable_after_i_ii": 663,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 852.83,
+     "expected_pairs_L10": 26.87,
+     "distinct_repeats_L8plus": 4595
+    },
+    "survivors": [
+     {
+      "phrase": "EGGGDEGECAAGDEGBEDDEG",
+      "length": 21,
+      "occurrences": 3,
+      "first_source": "Luther Psalter (1/4) quarter 1 — zurückkehren und zuschanden werden",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DEGECAAGDEGBEDDEG",
+      "length": 17,
+      "occurrences": 4,
+      "first_source": "Luther Psalter (1/4) quarter 1 — und zuschanden werden",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Psalter (2/4)",
+   "notes": 42038,
+   "distribution": {
+    "notes": 42038,
+    "counts": {
+     "A": 5681,
+     "B": 5441,
+     "C": 1323,
+     "D": 5948,
+     "E": 11493,
+     "F": 4623,
+     "G": 7529
+    },
+    "pct": {
+     "A": 13.5,
+     "B": 12.9,
+     "C": 3.1,
+     "D": 14.1,
+     "E": 27.3,
+     "F": 11.0,
+     "G": 17.9
+    },
+    "chi2": 104.94,
+    "chi2_p": 2.338152332810776e-20,
+    "tvd": 0.0154,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 8.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0154
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4277,
+    "sieve_i_identical_core": 2309,
+    "sieve_ii_formula_coverage": 15,
+    "testable_after_i_ii": 606,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 774.87,
+     "expected_pairs_L10": 23.71,
+     "distinct_repeats_L8plus": 4277
+    },
+    "survivors": [
+     {
+      "phrase": "EGECAAGDEGBEDDEGDBE",
+      "length": 19,
+      "occurrences": 5,
+      "first_source": "Luther Psalter (2/4) quarter 1 — zuschanden werden die",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EGECAAGDEGBEDDEG",
+      "length": 16,
+      "occurrences": 8,
+      "first_source": "Luther Psalter (2/4) quarter 1 — zuschanden werden",
+      "hybrid": {
+       "verbatim_share": "7/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Psalter (3/4)",
+   "notes": 41953,
+   "distribution": {
+    "notes": 41953,
+    "counts": {
+     "A": 5707,
+     "B": 5249,
+     "C": 1197,
+     "D": 6248,
+     "E": 11875,
+     "F": 4203,
+     "G": 7474
+    },
+    "pct": {
+     "A": 13.6,
+     "B": 12.5,
+     "C": 2.9,
+     "D": 14.9,
+     "E": 28.3,
+     "F": 10.0,
+     "G": 17.8
+    },
+    "chi2": 79.1,
+    "chi2_p": 5.4715586889103326e-15,
+    "tvd": 0.0166,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 28.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 46.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0166
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4392,
+    "sieve_i_identical_core": 2338,
+    "sieve_ii_formula_coverage": 13,
+    "testable_after_i_ii": 581,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 929.16,
+     "expected_pairs_L10": 29.78,
+     "distinct_repeats_L8plus": 4392
+    },
+    "survivors": [
+     {
+      "phrase": "GGDEEBGE",
+      "length": 8,
+      "occurrences": 23,
+      "first_source": "Luther Psalter (3/4) quarter 1 — und seine",
+      "hybrid": {
+       "verbatim_share": "15/23 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 929.16,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 20
+       },
+       "residue_occurrences": 8,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Psalter (4/4)",
+   "notes": 41985,
+   "distribution": {
+    "notes": 41985,
+    "counts": {
+     "A": 5777,
+     "B": 5450,
+     "C": 1377,
+     "D": 6080,
+     "E": 11901,
+     "F": 4180,
+     "G": 7220
+    },
+    "pct": {
+     "A": 13.8,
+     "B": 13.0,
+     "C": 3.3,
+     "D": 14.5,
+     "E": 28.3,
+     "F": 10.0,
+     "G": 17.2
+    },
+    "chi2": 39.78,
+    "chi2_p": 5.034086705543957e-07,
+    "tvd": 0.0142,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 28.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 68.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0142
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4277,
+    "sieve_i_identical_core": 2433,
+    "sieve_ii_formula_coverage": 34,
+    "testable_after_i_ii": 571,
+    "sieve_iii_control_survivors": 16,
+    "sieve_iv_word_carried": 15,
+    "collision_census": {
+     "expected_pairs_L8": 874.53,
+     "expected_pairs_L10": 27.6,
+     "distinct_repeats_L8plus": 4277
+    },
+    "survivors": [
+     {
+      "phrase": "DEGGEEBGEG",
+      "length": 10,
+      "occurrences": 28,
+      "first_source": "Luther Psalter (4/4) quarter 2 — Denn seine Gnade",
+      "hybrid": {
+       "verbatim_share": "27/28 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 27.6,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 20
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Psalter..Matthäus",
+   "notes": 41516,
+   "distribution": {
+    "notes": 41516,
+    "counts": {
+     "A": 6089,
+     "B": 5157,
+     "C": 1342,
+     "D": 5914,
+     "E": 11750,
+     "F": 3962,
+     "G": 7302
+    },
+    "pct": {
+     "A": 14.7,
+     "B": 12.4,
+     "C": 3.2,
+     "D": 14.2,
+     "E": 28.3,
+     "F": 9.5,
+     "G": 17.6
+    },
+    "chi2": 20.08,
+    "chi2_p": 0.0026782102073349707,
+    "tvd": 0.01,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 28.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 75.2,
+    "stability_criteria_met": true,
+    "tvd": 0.01
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3866,
+    "sieve_i_identical_core": 2006,
+    "sieve_ii_formula_coverage": 26,
+    "testable_after_i_ii": 531,
+    "sieve_iii_control_survivors": 12,
+    "sieve_iv_word_carried": 5,
+    "collision_census": {
+     "expected_pairs_L8": 884.81,
+     "expected_pairs_L10": 28.17,
+     "distinct_repeats_L8plus": 3866
+    },
+    "survivors": [
+     {
+      "phrase": "GGDEBDACAE",
+      "length": 10,
+      "occurrences": 22,
+      "first_source": "Luther Psalter..Matthäus quarter 1 — und sprachen",
+      "hybrid": {
+       "verbatim_share": "15/22 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 28.17,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 13
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GGDEBDACA",
+      "length": 9,
+      "occurrences": 33,
+      "first_source": "Luther Psalter..Matthäus quarter 1 — und sprach",
+      "hybrid": {
+       "verbatim_share": "26/33 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 157.86,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 16
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEBDACAEG",
+      "length": 9,
+      "occurrences": 17,
+      "first_source": "Luther Psalter..Matthäus quarter 1 — und sprachen",
+      "hybrid": {
+       "verbatim_share": "8/17 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 157.86,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 16
+       },
+       "residue_occurrences": 9,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEBDACAE",
+      "length": 8,
+      "occurrences": 25,
+      "first_source": "Luther Psalter..Matthäus quarter 1 — und sprachen",
+      "hybrid": {
+       "verbatim_share": "17/25 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 884.81,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 23
+       },
+       "residue_occurrences": 8,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EBDACAEGBA",
+      "length": 10,
+      "occurrences": 16,
+      "first_source": "Luther Psalter..Matthäus quarter 1 — sprachen Wo",
+      "hybrid": {
+       "verbatim_share": "13/16 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 28.17,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 13
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EBDACAEGB",
+      "length": 9,
+      "occurrences": 19,
+      "first_source": "Luther Psalter..Matthäus quarter 1 — sprachen Wo",
+      "hybrid": {
+       "verbatim_share": "13/19 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 157.86,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 16
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EBDACAEG",
+      "length": 8,
+      "occurrences": 29,
+      "first_source": "Luther Psalter..Matthäus quarter 1 — sprachen",
+      "hybrid": {
+       "verbatim_share": "15/29 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 884.81,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 23
+       },
+       "residue_occurrences": 14,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Matthäus",
+   "notes": 40885,
+   "distribution": {
+    "notes": 40885,
+    "counts": {
+     "A": 6017,
+     "B": 5127,
+     "C": 1414,
+     "D": 5815,
+     "E": 11289,
+     "F": 3889,
+     "G": 7334
+    },
+    "pct": {
+     "A": 14.7,
+     "B": 12.5,
+     "C": 3.5,
+     "D": 14.2,
+     "E": 27.6,
+     "F": 9.5,
+     "G": 17.9
+    },
+    "chi2": 10.64,
+    "chi2_p": 0.10000468884429724,
+    "tvd": 0.006,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 7.2,
+    "stability_criteria_met": true,
+    "tvd": 0.006
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4005,
+    "sieve_i_identical_core": 2201,
+    "sieve_ii_formula_coverage": 67,
+    "testable_after_i_ii": 593,
+    "sieve_iii_control_survivors": 31,
+    "sieve_iv_word_carried": 24,
+    "collision_census": {
+     "expected_pairs_L8": 778.85,
+     "expected_pairs_L10": 24.2,
+     "distinct_repeats_L8plus": 4005
+    },
+    "survivors": [
+     {
+      "phrase": "EBDACAEGBA",
+      "length": 10,
+      "occurrences": 56,
+      "first_source": "Luther Matthäus quarter 1 — sprach zu ihnen",
+      "hybrid": {
+       "verbatim_share": "51/56 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 24.2,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 34
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEBDACAEGBA",
+      "length": 11,
+      "occurrences": 44,
+      "first_source": "Luther Matthäus quarter 1 — aber sprach zu ihnen",
+      "hybrid": {
+       "verbatim_share": "39/44 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 4.27,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 19
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EGGDEBDACAEG",
+      "length": 12,
+      "occurrences": 19,
+      "first_source": "Luther Matthäus quarter 1 — antwortete und sprach zu",
+      "hybrid": {
+       "verbatim_share": "14/19 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.75,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 9
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EGGDEBDACAE",
+      "length": 11,
+      "occurrences": 22,
+      "first_source": "Luther Matthäus quarter 1 — antwortete und sprach zu",
+      "hybrid": {
+       "verbatim_share": "18/22 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 4.27,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 19
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EABFFEEDEBCA",
+      "length": 12,
+      "occurrences": 16,
+      "first_source": "Luther Matthäus quarter 1 — des Himmelreichs",
+      "hybrid": {
+       "verbatim_share": "13/16 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.75,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 9
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ABEDAGFBADFEF",
+      "length": 13,
+      "occurrences": 10,
+      "first_source": "Luther Matthäus quarter 2 — aber antwortete",
+      "hybrid": {
+       "verbatim_share": "7/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.13,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 8
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ABEDAGFBADFE",
+      "length": 12,
+      "occurrences": 11,
+      "first_source": "Luther Matthäus quarter 2 — aber antwortete",
+      "hybrid": {
+       "verbatim_share": "7/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.75,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 9
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Matthäus..Markus",
+   "notes": 41214,
+   "distribution": {
+    "notes": 41214,
+    "counts": {
+     "A": 6092,
+     "B": 5197,
+     "C": 1345,
+     "D": 5880,
+     "E": 11253,
+     "F": 3890,
+     "G": 7557
+    },
+    "pct": {
+     "A": 14.8,
+     "B": 12.6,
+     "C": 3.3,
+     "D": 14.3,
+     "E": 27.3,
+     "F": 9.4,
+     "G": 18.3
+    },
+    "chi2": 18.01,
+    "chi2_p": 0.00621344003124957,
+    "tvd": 0.0088,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0088
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4010,
+    "sieve_i_identical_core": 2200,
+    "sieve_ii_formula_coverage": 35,
+    "testable_after_i_ii": 581,
+    "sieve_iii_control_survivors": 16,
+    "sieve_iv_word_carried": 8,
+    "collision_census": {
+     "expected_pairs_L8": 790.51,
+     "expected_pairs_L10": 24.55,
+     "distinct_repeats_L8plus": 4010
+    },
+    "survivors": [
+     {
+      "phrase": "EBDACAEGBA",
+      "length": 10,
+      "occurrences": 39,
+      "first_source": "Luther Matthäus..Markus quarter 1 — sprach zu ihnen",
+      "hybrid": {
+       "verbatim_share": "34/39 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 24.55,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 20
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EBDACAEGB",
+      "length": 9,
+      "occurrences": 42,
+      "first_source": "Luther Matthäus..Markus quarter 1 — sprach zu ihnen",
+      "hybrid": {
+       "verbatim_share": "35/42 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 139.32,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 21
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEBDACAEGBA",
+      "length": 11,
+      "occurrences": 30,
+      "first_source": "Luther Matthäus..Markus quarter 1 — Er sprach zu ihnen",
+      "hybrid": {
+       "verbatim_share": "27/30 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 4.33,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 18
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEBDACAEGB",
+      "length": 10,
+      "occurrences": 33,
+      "first_source": "Luther Matthäus..Markus quarter 1 — Er sprach zu ihnen",
+      "hybrid": {
+       "verbatim_share": "28/33 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 24.55,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 20
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GGDEBDACAEGB",
+      "length": 12,
+      "occurrences": 19,
+      "first_source": "Luther Matthäus..Markus quarter 1 — und sprach zu ihnen",
+      "hybrid": {
+       "verbatim_share": "14/19 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.76,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 17
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ECADBFFGEEEADFEGG",
+      "length": 17,
+      "occurrences": 14,
+      "first_source": "Luther Matthäus..Markus quarter 1 — Schriftgelehrten und",
+      "hybrid": {
+       "verbatim_share": "8/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ECADBFFGEEEADFEG",
+      "length": 16,
+      "occurrences": 15,
+      "first_source": "Luther Matthäus..Markus quarter 1 — Schriftgelehrten",
+      "hybrid": {
+       "verbatim_share": "8/15 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 12
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EGGDEBDACA",
+      "length": 10,
+      "occurrences": 21,
+      "first_source": "Luther Matthäus..Markus quarter 1 — besonders und sprachen",
+      "hybrid": {
+       "verbatim_share": "17/21 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 24.55,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 20
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Markus",
+   "notes": 40230,
+   "distribution": {
+    "notes": 40230,
+    "counts": {
+     "A": 6012,
+     "B": 4954,
+     "C": 1269,
+     "D": 5699,
+     "E": 10878,
+     "F": 3846,
+     "G": 7572
+    },
+    "pct": {
+     "A": 14.9,
+     "B": 12.3,
+     "C": 3.2,
+     "D": 14.2,
+     "E": 27.0,
+     "F": 9.6,
+     "G": 18.8
+    },
+    "chi2": 50.18,
+    "chi2_p": 4.319542396857938e-09,
+    "tvd": 0.0156,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0156
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4216,
+    "sieve_i_identical_core": 2421,
+    "sieve_ii_formula_coverage": 58,
+    "testable_after_i_ii": 603,
+    "sieve_iii_control_survivors": 20,
+    "sieve_iv_word_carried": 12,
+    "collision_census": {
+     "expected_pairs_L8": 752.85,
+     "expected_pairs_L10": 23.38,
+     "distinct_repeats_L8plus": 4216
+    },
+    "survivors": [
+     {
+      "phrase": "DEBDACAEGBA",
+      "length": 11,
+      "occurrences": 63,
+      "first_source": "Luther Markus quarter 1 — er sprach zu ihnen",
+      "hybrid": {
+       "verbatim_share": "61/63 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 4.12,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EBDACAEGBA",
+      "length": 10,
+      "occurrences": 69,
+      "first_source": "Luther Markus quarter 1 — sprach zu ihnen",
+      "hybrid": {
+       "verbatim_share": "67/69 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 23.38,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 34
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BDACAEGB",
+      "length": 8,
+      "occurrences": 70,
+      "first_source": "Luther Markus quarter 1 — sprach zu ihnen",
+      "hybrid": {
+       "verbatim_share": "67/70 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 752.85,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 44
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GGDEBDACAEGBA",
+      "length": 13,
+      "occurrences": 44,
+      "first_source": "Luther Markus quarter 1 — und sprach zu ihnen",
+      "hybrid": {
+       "verbatim_share": "42/44 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.13,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EDAGFBADFEF",
+      "length": 11,
+      "occurrences": 15,
+      "first_source": "Luther Markus quarter 1 — er antwortete",
+      "hybrid": {
+       "verbatim_share": "0/15 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 4.12,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 15,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EGGDEBDACAEGBA",
+      "length": 14,
+      "occurrences": 21,
+      "first_source": "Luther Markus quarter 1 — Lehre und sprachen Woher",
+      "hybrid": {
+       "verbatim_share": "20/21 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GGGDEBDACAE",
+      "length": 11,
+      "occurrences": 19,
+      "first_source": "Luther Markus quarter 1 — hinein und sprach zu",
+      "hybrid": {
+       "verbatim_share": "10/19 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 4.12,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 9,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GGDECADBFFGEEEADFE",
+      "length": 18,
+      "occurrences": 6,
+      "first_source": "Luther Markus quarter 1 — und Schriftgelehrten",
+      "hybrid": {
+       "verbatim_share": "5/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Markus..Lukas",
+   "notes": 40742,
+   "distribution": {
+    "notes": 40742,
+    "counts": {
+     "A": 6216,
+     "B": 5031,
+     "C": 1172,
+     "D": 5934,
+     "E": 10973,
+     "F": 3775,
+     "G": 7641
+    },
+    "pct": {
+     "A": 15.3,
+     "B": 12.3,
+     "C": 2.9,
+     "D": 14.6,
+     "E": 26.9,
+     "F": 9.3,
+     "G": 18.8
+    },
+    "chi2": 95.0,
+    "chi2_p": 2.762348806043576e-18,
+    "tvd": 0.0211,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 26.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0211
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3967,
+    "sieve_i_identical_core": 2112,
+    "sieve_ii_formula_coverage": 35,
+    "testable_after_i_ii": 590,
+    "sieve_iii_control_survivors": 21,
+    "sieve_iv_word_carried": 14,
+    "collision_census": {
+     "expected_pairs_L8": 794.33,
+     "expected_pairs_L10": 24.84,
+     "distinct_repeats_L8plus": 3967
+    },
+    "survivors": [
+     {
+      "phrase": "DEBDACAEGB",
+      "length": 10,
+      "occurrences": 43,
+      "first_source": "Luther Markus..Lukas quarter 1 — Und sprach zu ihnen",
+      "hybrid": {
+       "verbatim_share": "33/43 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 24.84,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 24
+       },
+       "residue_occurrences": 10,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GGDEBDACAEGB",
+      "length": 12,
+      "occurrences": 33,
+      "first_source": "Luther Markus..Lukas quarter 1 — Und sprach zu ihnen",
+      "hybrid": {
+       "verbatim_share": "24/33 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.78,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 12
+       },
+       "residue_occurrences": 9,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GGDEBDACAEG",
+      "length": 11,
+      "occurrences": 44,
+      "first_source": "Luther Markus..Lukas quarter 1 — Und sprach zu",
+      "hybrid": {
+       "verbatim_share": "29/44 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 4.39,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 13
+       },
+       "residue_occurrences": 15,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GGDEBDACAE",
+      "length": 10,
+      "occurrences": 47,
+      "first_source": "Luther Markus..Lukas quarter 1 — Und sprach zu",
+      "hybrid": {
+       "verbatim_share": "32/47 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 24.84,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 24
+       },
+       "residue_occurrences": 15,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FEGGDEBDACAEGBA",
+      "length": 15,
+      "occurrences": 11,
+      "first_source": "Luther Markus..Lukas quarter 1 — antwortete und sprach zu ihnen",
+      "hybrid": {
+       "verbatim_share": "10/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 8
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AGFBADFEFEG",
+      "length": 11,
+      "occurrences": 15,
+      "first_source": "Luther Markus..Lukas quarter 1 — antworteten",
+      "hybrid": {
+       "verbatim_share": "13/15 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 4.39,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 13
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BADEBGEA",
+      "length": 8,
+      "occurrences": 74,
+      "first_source": "Luther Markus..Lukas quarter 2 — war eine Antwort",
+      "hybrid": {
+       "verbatim_share": "73/74 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 794.33,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 29
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Lukas",
+   "notes": 40027,
+   "distribution": {
+    "notes": 40027,
+    "counts": {
+     "A": 6035,
+     "B": 5120,
+     "C": 1362,
+     "D": 5715,
+     "E": 10900,
+     "F": 3826,
+     "G": 7069
+    },
+    "pct": {
+     "A": 15.1,
+     "B": 12.8,
+     "C": 3.4,
+     "D": 14.3,
+     "E": 27.2,
+     "F": 9.6,
+     "G": 17.7
+    },
+    "chi2": 17.09,
+    "chi2_p": 0.008956429449288794,
+    "tvd": 0.0074,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 1.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0074
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3890,
+    "sieve_i_identical_core": 2046,
+    "sieve_ii_formula_coverage": 32,
+    "testable_after_i_ii": 513,
+    "sieve_iii_control_survivors": 24,
+    "sieve_iv_word_carried": 14,
+    "collision_census": {
+     "expected_pairs_L8": 708.28,
+     "expected_pairs_L10": 21.72,
+     "distinct_repeats_L8plus": 3890
+    },
+    "survivors": [
+     {
+      "phrase": "FEGGDEBDACA",
+      "length": 11,
+      "occurrences": 11,
+      "first_source": "Luther Lukas quarter 1 — antwortete und sprach",
+      "hybrid": {
+       "verbatim_share": "10/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3.8,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EGGDEBDACAEG",
+      "length": 12,
+      "occurrences": 11,
+      "first_source": "Luther Lukas quarter 1 — antwortete und sprach zu",
+      "hybrid": {
+       "verbatim_share": "10/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.67,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EGGDEBDACAE",
+      "length": 11,
+      "occurrences": 13,
+      "first_source": "Luther Lukas quarter 1 — antwortete und sprach zu",
+      "hybrid": {
+       "verbatim_share": "12/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3.8,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EGGDEBDACA",
+      "length": 10,
+      "occurrences": 22,
+      "first_source": "Luther Lukas quarter 1 — antwortete und sprach",
+      "hybrid": {
+       "verbatim_share": "21/22 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 21.72,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 19
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GGDEBDACAEGBA",
+      "length": 13,
+      "occurrences": 19,
+      "first_source": "Luther Lukas quarter 1 — und sprach zu ihm",
+      "hybrid": {
+       "verbatim_share": "18/19 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.12,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DEBDACAEGBA",
+      "length": 11,
+      "occurrences": 37,
+      "first_source": "Luther Lukas quarter 1 — und sprach zu ihm",
+      "hybrid": {
+       "verbatim_share": "36/37 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3.8,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DEBDACAEG",
+      "length": 9,
+      "occurrences": 54,
+      "first_source": "Luther Lukas quarter 1 — und sprach zu",
+      "hybrid": {
+       "verbatim_share": "44/54 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 124.03,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 20
+       },
+       "residue_occurrences": 10,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEBDACAE",
+      "length": 8,
+      "occurrences": 59,
+      "first_source": "Luther Lukas quarter 1 — und sprach zu",
+      "hybrid": {
+       "verbatim_share": "50/59 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 708.28,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 26
+       },
+       "residue_occurrences": 9,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EBDACAEGBA",
+      "length": 10,
+      "occurrences": 42,
+      "first_source": "Luther Lukas quarter 1 — sprach zu ihm",
+      "hybrid": {
+       "verbatim_share": "41/42 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 21.72,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 19
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EBDACAEG",
+      "length": 8,
+      "occurrences": 63,
+      "first_source": "Luther Lukas quarter 1 — sprach zu",
+      "hybrid": {
+       "verbatim_share": "49/63 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 708.28,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 26
+       },
+       "residue_occurrences": 14,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Lukas..Johannes",
+   "notes": 40719,
+   "distribution": {
+    "notes": 40719,
+    "counts": {
+     "A": 6175,
+     "B": 5122,
+     "C": 1344,
+     "D": 5844,
+     "E": 11150,
+     "F": 3832,
+     "G": 7252
+    },
+    "pct": {
+     "A": 15.2,
+     "B": 12.6,
+     "C": 3.3,
+     "D": 14.4,
+     "E": 27.4,
+     "F": 9.4,
+     "G": 17.8
+    },
+    "chi2": 23.78,
+    "chi2_p": 0.0005725559340980489,
+    "tvd": 0.0081,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0081
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4153,
+    "sieve_i_identical_core": 2174,
+    "sieve_ii_formula_coverage": 54,
+    "testable_after_i_ii": 576,
+    "sieve_iii_control_survivors": 24,
+    "sieve_iv_word_carried": 20,
+    "collision_census": {
+     "expected_pairs_L8": 765.23,
+     "expected_pairs_L10": 23.72,
+     "distinct_repeats_L8plus": 4153
+    },
+    "survivors": [
+     {
+      "phrase": "GGDEBDACA",
+      "length": 9,
+      "occurrences": 76,
+      "first_source": "Luther Lukas..Johannes quarter 1 — und sprach",
+      "hybrid": {
+       "verbatim_share": "56/76 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 134.72,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 23
+       },
+       "residue_occurrences": 20,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ABEDEBDACAEG",
+      "length": 12,
+      "occurrences": 15,
+      "first_source": "Luther Lukas..Johannes quarter 1 — aber sprach zu",
+      "hybrid": {
+       "verbatim_share": "10/15 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.74,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ABEDEBDACAE",
+      "length": 11,
+      "occurrences": 17,
+      "first_source": "Luther Lukas..Johannes quarter 1 — aber sprach zu",
+      "hybrid": {
+       "verbatim_share": "13/17 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 4.18,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GGGDEBDACA",
+      "length": 10,
+      "occurrences": 30,
+      "first_source": "Luther Lukas..Johannes quarter 1 — ihn und sprach",
+      "hybrid": {
+       "verbatim_share": "17/30 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 23.72,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 20
+       },
+       "residue_occurrences": 13,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Johannes",
+   "notes": 39966,
+   "distribution": {
+    "notes": 39966,
+    "counts": {
+     "A": 6338,
+     "B": 5384,
+     "C": 1557,
+     "D": 5471,
+     "E": 10504,
+     "F": 3949,
+     "G": 6763
+    },
+    "pct": {
+     "A": 15.9,
+     "B": 13.5,
+     "C": 3.9,
+     "D": 13.7,
+     "E": 26.3,
+     "F": 9.9,
+     "G": 16.9
+    },
+    "chi2": 176.26,
+    "chi2_p": 2.1071246614871165e-35,
+    "tvd": 0.0289,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 26.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 24.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0289
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4455,
+    "sieve_i_identical_core": 2696,
+    "sieve_ii_formula_coverage": 58,
+    "testable_after_i_ii": 601,
+    "sieve_iii_control_survivors": 26,
+    "sieve_iv_word_carried": 16,
+    "collision_census": {
+     "expected_pairs_L8": 584.43,
+     "expected_pairs_L10": 17.09,
+     "distinct_repeats_L8plus": 4455
+    },
+    "survivors": [
+     {
+      "phrase": "EGGGDEBDACAEG",
+      "length": 13,
+      "occurrences": 11,
+      "first_source": "Luther Johannes quarter 1 — nachfolgen und sprach zu",
+      "hybrid": {
+       "verbatim_share": "9/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.09,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GGGDEBDACAEG",
+      "length": 12,
+      "occurrences": 13,
+      "first_source": "Luther Johannes quarter 1 — nachfolgen und sprach zu",
+      "hybrid": {
+       "verbatim_share": "11/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.5,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 11
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GGDEBDACAEG",
+      "length": 11,
+      "occurrences": 44,
+      "first_source": "Luther Johannes quarter 1 — und sprach zu",
+      "hybrid": {
+       "verbatim_share": "24/44 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2.92,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 19
+       },
+       "residue_occurrences": 20,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GGDEBDACA",
+      "length": 9,
+      "occurrences": 57,
+      "first_source": "Luther Johannes quarter 1 — und sprach",
+      "hybrid": {
+       "verbatim_share": "33/57 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 99.95,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 50
+       },
+       "residue_occurrences": 24,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEBDACAEG",
+      "length": 9,
+      "occurrences": 57,
+      "first_source": "Luther Johannes quarter 1 — und sprach zu",
+      "hybrid": {
+       "verbatim_share": "30/57 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 99.95,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 50
+       },
+       "residue_occurrences": 27,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EBDACAEG",
+      "length": 8,
+      "occurrences": 103,
+      "first_source": "Luther Johannes quarter 1 — sprach zu",
+      "hybrid": {
+       "verbatim_share": "64/103 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 584.43,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 72
+       },
+       "residue_occurrences": 39,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AGFBADFEFEGG",
+      "length": 12,
+      "occurrences": 23,
+      "first_source": "Luther Johannes quarter 1 — antwortete und",
+      "hybrid": {
+       "verbatim_share": "19/23 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.5,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 11
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AGFBADFEFEG",
+      "length": 11,
+      "occurrences": 29,
+      "first_source": "Luther Johannes quarter 1 — antwortete und",
+      "hybrid": {
+       "verbatim_share": "19/29 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2.92,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 19
+       },
+       "residue_occurrences": 10,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEEFEGECAEGEAAG",
+      "length": 15,
+      "occurrences": 8,
+      "first_source": "Luther Johannes quarter 1 — des Menschen Sohn",
+      "hybrid": {
+       "verbatim_share": "7/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CADEEFEGECAEGEAAG",
+      "length": 17,
+      "occurrences": 3,
+      "first_source": "Luther Johannes quarter 1 — nämlich des Menschen Sohn",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Johannes..Apostelgeschichte",
+   "notes": 40190,
+   "distribution": {
+    "notes": 40190,
+    "counts": {
+     "A": 6267,
+     "B": 5641,
+     "C": 1606,
+     "D": 5547,
+     "E": 10632,
+     "F": 3863,
+     "G": 6634
+    },
+    "pct": {
+     "A": 15.6,
+     "B": 14.0,
+     "C": 4.0,
+     "D": 13.8,
+     "E": 26.5,
+     "F": 9.6,
+     "G": 16.5
+    },
+    "chi2": 224.18,
+    "chi2_p": 1.3367132950017358e-45,
+    "tvd": 0.032,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 26.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 40.0,
+    "stability_criteria_met": true,
+    "tvd": 0.032
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4242,
+    "sieve_i_identical_core": 2575,
+    "sieve_ii_formula_coverage": 40,
+    "testable_after_i_ii": 533,
+    "sieve_iii_control_survivors": 11,
+    "sieve_iv_word_carried": 10,
+    "collision_census": {
+     "expected_pairs_L8": 593.84,
+     "expected_pairs_L10": 17.39,
+     "distinct_repeats_L8plus": 4242
+    },
+    "survivors": [
+     {
+      "phrase": "EBDACAEG",
+      "length": 8,
+      "occurrences": 40,
+      "first_source": "Luther Johannes..Apostelgeschichte quarter 1 — sprachen",
+      "hybrid": {
+       "verbatim_share": "24/40 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 593.84,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 32
+       },
+       "residue_occurrences": 16,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Apostelgeschichte (1/2)",
+   "notes": 41618,
+   "distribution": {
+    "notes": 41618,
+    "counts": {
+     "A": 6196,
+     "B": 4969,
+     "C": 1083,
+     "D": 5954,
+     "E": 11417,
+     "F": 4125,
+     "G": 7874
+    },
+    "pct": {
+     "A": 14.9,
+     "B": 11.9,
+     "C": 2.6,
+     "D": 14.3,
+     "E": 27.4,
+     "F": 9.9,
+     "G": 18.9
+    },
+    "chi2": 133.03,
+    "chi2_p": 2.9597893197783564e-26,
+    "tvd": 0.0177,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0177
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4377,
+    "sieve_i_identical_core": 2327,
+    "sieve_ii_formula_coverage": 40,
+    "testable_after_i_ii": 642,
+    "sieve_iii_control_survivors": 29,
+    "sieve_iv_word_carried": 19,
+    "collision_census": {
+     "expected_pairs_L8": 889.83,
+     "expected_pairs_L10": 28.33,
+     "distinct_repeats_L8plus": 4377
+    },
+    "survivors": [
+     {
+      "phrase": "FEGGGDEBDACAE",
+      "length": 13,
+      "occurrences": 8,
+      "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — beteten und sprachen",
+      "hybrid": {
+       "verbatim_share": "7/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.16,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EGGGDEBDACAE",
+      "length": 12,
+      "occurrences": 10,
+      "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — beteten und sprachen",
+      "hybrid": {
+       "verbatim_share": "8/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.9,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GGGDEBDACAEG",
+      "length": 12,
+      "occurrences": 9,
+      "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — beteten und sprachen",
+      "hybrid": {
+       "verbatim_share": "8/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.9,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GGDEBDACAE",
+      "length": 10,
+      "occurrences": 27,
+      "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — und sprachen",
+      "hybrid": {
+       "verbatim_share": "17/27 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 28.33,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 13
+       },
+       "residue_occurrences": 10,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GGDEBDACA",
+      "length": 9,
+      "occurrences": 41,
+      "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — und sprachen",
+      "hybrid": {
+       "verbatim_share": "24/41 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 158.77,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 22
+       },
+       "residue_occurrences": 17,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEBDACAEGBA",
+      "length": 11,
+      "occurrences": 14,
+      "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — und sprachen Was",
+      "hybrid": {
+       "verbatim_share": "13/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 5.05,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 8
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DEBDACAEG",
+      "length": 9,
+      "occurrences": 34,
+      "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — und sprachen",
+      "hybrid": {
+       "verbatim_share": "19/34 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 158.77,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 22
+       },
+       "residue_occurrences": 15,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEBDACAE",
+      "length": 8,
+      "occurrences": 47,
+      "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — und sprachen",
+      "hybrid": {
+       "verbatim_share": "27/47 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 889.83,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 29
+       },
+       "residue_occurrences": 20,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EBDACAEGBA",
+      "length": 10,
+      "occurrences": 19,
+      "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — sprach zu ihnen",
+      "hybrid": {
+       "verbatim_share": "18/19 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 28.33,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 13
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EBDACAEG",
+      "length": 8,
+      "occurrences": 45,
+      "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — sprachen",
+      "hybrid": {
+       "verbatim_share": "21/45 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 889.83,
+        "letter_shuffle_max": 6,
+        "word_shuffle_max": 29
+       },
+       "residue_occurrences": 24,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Apostelgeschichte (2/2)",
+   "notes": 42458,
+   "distribution": {
+    "notes": 42458,
+    "counts": {
+     "A": 6410,
+     "B": 5199,
+     "C": 1254,
+     "D": 5976,
+     "E": 11637,
+     "F": 3866,
+     "G": 8116
+    },
+    "pct": {
+     "A": 15.1,
+     "B": 12.2,
+     "C": 3.0,
+     "D": 14.1,
+     "E": 27.4,
+     "F": 9.1,
+     "G": 19.1
+    },
+    "chi2": 109.8,
+    "chi2_p": 2.2449256990490865e-21,
+    "tvd": 0.0203,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0203
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4597,
+    "sieve_i_identical_core": 2369,
+    "sieve_ii_formula_coverage": 44,
+    "testable_after_i_ii": 755,
+    "sieve_iii_control_survivors": 15,
+    "sieve_iv_word_carried": 11,
+    "collision_census": {
+     "expected_pairs_L8": 925.38,
+     "expected_pairs_L10": 29.46,
+     "distinct_repeats_L8plus": 4597
+    },
+    "survivors": [
+     {
+      "phrase": "GEGCEDGEAEEFGGDABEDAGFBADFE",
+      "length": 27,
+      "occurrences": 2,
+      "first_source": "Luther Apostelgeschichte (2/2) quarter 1 — gen Jerusalem und überantworteten",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CGDEGGGDGAFFEEFADCAFBGE",
+      "length": 23,
+      "occurrences": 2,
+      "first_source": "Luther Apostelgeschichte (2/2) quarter 1 — Juden und gottesfürchtige",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DEBDACAEG",
+      "length": 9,
+      "occurrences": 26,
+      "first_source": "Luther Apostelgeschichte (2/2) quarter 1 — widersprachen",
+      "hybrid": {
+       "verbatim_share": "14/26 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 165.1,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 22
+       },
+       "residue_occurrences": 12,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEBDACAE",
+      "length": 8,
+      "occurrences": 31,
+      "first_source": "Luther Apostelgeschichte (2/2) quarter 1 — widersprachen",
+      "hybrid": {
+       "verbatim_share": "0/31 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 925.38,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 29
+       },
+       "residue_occurrences": 31,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Apostelgeschichte..Römer",
+   "notes": 42832,
+   "distribution": {
+    "notes": 42832,
+    "counts": {
+     "A": 6302,
+     "B": 5446,
+     "C": 1533,
+     "D": 6040,
+     "E": 11669,
+     "F": 4199,
+     "G": 7643
+    },
+    "pct": {
+     "A": 14.7,
+     "B": 12.7,
+     "C": 3.6,
+     "D": 14.1,
+     "E": 27.2,
+     "F": 9.8,
+     "G": 17.8
+    },
+    "chi2": 14.92,
+    "chi2_p": 0.020872914254822503,
+    "tvd": 0.006,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.006
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4428,
+    "sieve_i_identical_core": 2275,
+    "sieve_ii_formula_coverage": 27,
+    "testable_after_i_ii": 716,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 793.96,
+     "expected_pairs_L10": 24.22,
+     "distinct_repeats_L8plus": 4428
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Römer..Korinther",
+   "notes": 42883,
+   "distribution": {
+    "notes": 42883,
+    "counts": {
+     "A": 6147,
+     "B": 5908,
+     "C": 1721,
+     "D": 5901,
+     "E": 11952,
+     "F": 4118,
+     "G": 7136
+    },
+    "pct": {
+     "A": 14.3,
+     "B": 13.8,
+     "C": 4.0,
+     "D": 13.8,
+     "E": 27.9,
+     "F": 9.6,
+     "G": 16.6
+    },
+    "chi2": 154.42,
+    "chi2_p": 8.9831529906418e-31,
+    "tvd": 0.0209,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 66.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0209
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4677,
+    "sieve_i_identical_core": 2448,
+    "sieve_ii_formula_coverage": 24,
+    "testable_after_i_ii": 724,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 796.3,
+     "expected_pairs_L10": 24.29,
+     "distinct_repeats_L8plus": 4677
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Korinther",
+   "notes": 42599,
+   "distribution": {
+    "notes": 42599,
+    "counts": {
+     "A": 6281,
+     "B": 5793,
+     "C": 1699,
+     "D": 5824,
+     "E": 11759,
+     "F": 4152,
+     "G": 7091
+    },
+    "pct": {
+     "A": 14.7,
+     "B": 13.6,
+     "C": 4.0,
+     "D": 13.7,
+     "E": 27.6,
+     "F": 9.7,
+     "G": 16.6
+    },
+    "chi2": 138.86,
+    "chi2_p": 1.7428875736598068e-27,
+    "tvd": 0.019,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 47.9,
+    "stability_criteria_met": true,
+    "tvd": 0.019
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4504,
+    "sieve_i_identical_core": 2435,
+    "sieve_ii_formula_coverage": 21,
+    "testable_after_i_ii": 699,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 759.35,
+     "expected_pairs_L10": 22.97,
+     "distinct_repeats_L8plus": 4504
+    },
+    "survivors": [
+     {
+      "phrase": "GEFEBGDE",
+      "length": 8,
+      "occurrences": 26,
+      "first_source": "Luther Korinther quarter 1 — Gemeinde",
+      "hybrid": {
+       "verbatim_share": "15/26 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 759.35,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 25
+       },
+       "residue_occurrences": 11,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BEGGBADEGEAFFEGDAFF",
+      "length": 19,
+      "occurrences": 3,
+      "first_source": "Luther Korinther quarter 1 — wenn ihr zusammen kommt",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Korinther..Philipper",
+   "notes": 43030,
+   "distribution": {
+    "notes": 43030,
+    "counts": {
+     "A": 6258,
+     "B": 5630,
+     "C": 1756,
+     "D": 5937,
+     "E": 11782,
+     "F": 4302,
+     "G": 7365
+    },
+    "pct": {
+     "A": 14.5,
+     "B": 13.1,
+     "C": 4.1,
+     "D": 13.8,
+     "E": 27.4,
+     "F": 10.0,
+     "G": 17.1
+    },
+    "chi2": 110.93,
+    "chi2_p": 1.2989861327892868e-21,
+    "tvd": 0.0143,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 23.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0143
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4577,
+    "sieve_i_identical_core": 2542,
+    "sieve_ii_formula_coverage": 17,
+    "testable_after_i_ii": 635,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 750.63,
+     "expected_pairs_L10": 22.52,
+     "distinct_repeats_L8plus": 4577
+    },
+    "survivors": [
+     {
+      "phrase": "EEAAGGEEBGF",
+      "length": 11,
+      "occurrences": 18,
+      "first_source": "Luther Korinther..Philipper quarter 1 — das Evangelium",
+      "hybrid": {
+       "verbatim_share": "11/18 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3.9,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Philipper..Titus",
+   "notes": 44191,
+   "distribution": {
+    "notes": 44191,
+    "counts": {
+     "A": 6067,
+     "B": 5645,
+     "C": 1530,
+     "D": 6188,
+     "E": 12296,
+     "F": 4297,
+     "G": 8168
+    },
+    "pct": {
+     "A": 13.7,
+     "B": 12.8,
+     "C": 3.5,
+     "D": 14.0,
+     "E": 27.8,
+     "F": 9.7,
+     "G": 18.5
+    },
+    "chi2": 36.98,
+    "chi2_p": 1.7745079119845065e-06,
+    "tvd": 0.0113,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 22.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0113
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4794,
+    "sieve_i_identical_core": 2643,
+    "sieve_ii_formula_coverage": 30,
+    "testable_after_i_ii": 707,
+    "sieve_iii_control_survivors": 6,
+    "sieve_iv_word_carried": 4,
+    "collision_census": {
+     "expected_pairs_L8": 940.87,
+     "expected_pairs_L10": 29.48,
+     "distinct_repeats_L8plus": 4794
+    },
+    "survivors": [
+     {
+      "phrase": "EEGCADBEF",
+      "length": 9,
+      "occurrences": 33,
+      "first_source": "Luther Philipper..Titus quarter 1 — Jesu Christi",
+      "hybrid": {
+       "verbatim_share": "0/33 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 166.54,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 16
+       },
+       "residue_occurrences": 33,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EGCADBEF",
+      "length": 8,
+      "occurrences": 34,
+      "first_source": "Luther Philipper..Titus quarter 1 — Jesu Christi",
+      "hybrid": {
+       "verbatim_share": "0/34 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 940.87,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 30
+       },
+       "residue_occurrences": 34,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Titus..Jakobus",
+   "notes": 43157,
+   "distribution": {
+    "notes": 43157,
+    "counts": {
+     "A": 6071,
+     "B": 5301,
+     "C": 1371,
+     "D": 6287,
+     "E": 12136,
+     "F": 4378,
+     "G": 7613
+    },
+    "pct": {
+     "A": 14.1,
+     "B": 12.3,
+     "C": 3.2,
+     "D": 14.6,
+     "E": 28.1,
+     "F": 10.1,
+     "G": 17.6
+    },
+    "chi2": 32.42,
+    "chi2_p": 1.3535706279871906e-05,
+    "tvd": 0.0126,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 28.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 45.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0126
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4341,
+    "sieve_i_identical_core": 2219,
+    "sieve_ii_formula_coverage": 19,
+    "testable_after_i_ii": 595,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 921.13,
+     "expected_pairs_L10": 29.05,
+     "distinct_repeats_L8plus": 4341
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Jakobus..Offenbarung",
+   "notes": 42325,
+   "distribution": {
+    "notes": 42325,
+    "counts": {
+     "A": 5713,
+     "B": 5676,
+     "C": 1305,
+     "D": 6124,
+     "E": 11890,
+     "F": 4103,
+     "G": 7514
+    },
+    "pct": {
+     "A": 13.5,
+     "B": 13.4,
+     "C": 3.1,
+     "D": 14.5,
+     "E": 28.1,
+     "F": 9.7,
+     "G": 17.8
+    },
+    "chi2": 57.37,
+    "chi2_p": 1.538235700741468e-10,
+    "tvd": 0.014,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 28.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 84.5,
+    "stability_criteria_met": true,
+    "tvd": 0.014
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4613,
+    "sieve_i_identical_core": 2638,
+    "sieve_ii_formula_coverage": 27,
+    "testable_after_i_ii": 635,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 899.14,
+     "expected_pairs_L10": 28.46,
+     "distinct_repeats_L8plus": 4613
+    },
+    "survivors": [
+     {
+      "phrase": "EEGCADBE",
+      "length": 8,
+      "occurrences": 30,
+      "first_source": "Luther Jakobus..Offenbarung quarter 1 — Jesu Christi",
+      "hybrid": {
+       "verbatim_share": "0/30 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 899.14,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 24
+       },
+       "residue_occurrences": 30,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Offenbarung",
+   "notes": 43184,
+   "distribution": {
+    "notes": 43184,
+    "counts": {
+     "A": 5601,
+     "B": 5244,
+     "C": 1021,
+     "D": 6769,
+     "E": 12035,
+     "F": 4209,
+     "G": 8305
+    },
+    "pct": {
+     "A": 13.0,
+     "B": 12.1,
+     "C": 2.4,
+     "D": 15.7,
+     "E": 27.9,
+     "F": 9.7,
+     "G": 19.2
+    },
+    "chi2": 334.4,
+    "chi2_p": 3.443276044780808e-69,
+    "tvd": 0.0326,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 10.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0326
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5190,
+    "sieve_i_identical_core": 3181,
+    "sieve_ii_formula_coverage": 35,
+    "testable_after_i_ii": 802,
+    "sieve_iii_control_survivors": 12,
+    "sieve_iv_word_carried": 12,
+    "collision_census": {
+     "expected_pairs_L8": 1066.7,
+     "expected_pairs_L10": 34.89,
+     "distinct_repeats_L8plus": 5190
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Faust 1 Zueignung..Studirzimmer",
+   "notes": 43136,
+   "distribution": {
+    "notes": 43136,
+    "counts": {
+     "A": 6111,
+     "B": 5493,
+     "C": 1853,
+     "D": 5674,
+     "E": 11683,
+     "F": 4789,
+     "G": 7533
+    },
+    "pct": {
+     "A": 14.2,
+     "B": 12.7,
+     "C": 4.3,
+     "D": 13.2,
+     "E": 27.1,
+     "F": 11.1,
+     "G": 17.5
+    },
+    "chi2": 21.7,
+    "chi2_p": 0.001371337791944452,
+    "tvd": 0.0081,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 6.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0081
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3049,
+    "sieve_i_identical_core": 976,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 311,
+    "sieve_iii_control_survivors": 9,
+    "sieve_iv_word_carried": 4,
+    "collision_census": {
+     "expected_pairs_L8": 699.6,
+     "expected_pairs_L10": 20.6,
+     "distinct_repeats_L8plus": 3049
+    },
+    "survivors": [
+     {
+      "phrase": "EGAGGEGBEBCD",
+      "length": 12,
+      "occurrences": 4,
+      "first_source": "Faust 1 Zueignung..Studirzimmer quarter 1 — wilden Augenblicks",
+      "hybrid": {
+       "verbatim_share": "0/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.61,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DBEFEGECAEGE",
+      "length": 12,
+      "occurrences": 5,
+      "first_source": "Faust 1 Zueignung..Studirzimmer quarter 1 — die Menſchen zu",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.61,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EFEGECAEGE",
+      "length": 10,
+      "occurrences": 9,
+      "first_source": "Faust 1 Zueignung..Studirzimmer quarter 1 — die Menſchen zu",
+      "hybrid": {
+       "verbatim_share": "5/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 20.6,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EFEGECAEG",
+      "length": 9,
+      "occurrences": 18,
+      "first_source": "Faust 1 Zueignung..Studirzimmer quarter 1 — die Menſchen",
+      "hybrid": {
+       "verbatim_share": "13/18 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 120.05,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EEFEGECAEG",
+      "length": 10,
+      "occurrences": 6,
+      "first_source": "Faust 1 Zueignung..Studirzimmer quarter 1 — Des Menſchen",
+      "hybrid": {
+       "verbatim_share": "4/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 20.6,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Faust 1 Studirzimmer..Der Nachbarinn Haus",
+   "notes": 40868,
+   "distribution": {
+    "notes": 40868,
+    "counts": {
+     "A": 5970,
+     "B": 5521,
+     "C": 1765,
+     "D": 5334,
+     "E": 10825,
+     "F": 4445,
+     "G": 7008
+    },
+    "pct": {
+     "A": 14.6,
+     "B": 13.5,
+     "C": 4.3,
+     "D": 13.1,
+     "E": 26.5,
+     "F": 10.9,
+     "G": 17.1
+    },
+    "chi2": 34.85,
+    "chi2_p": 4.608824013792831e-06,
+    "tvd": 0.0113,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 26.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 74.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0113
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2715,
+    "sieve_i_identical_core": 1009,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 257,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 579.17,
+     "expected_pairs_L10": 16.71,
+     "distinct_repeats_L8plus": 2715
+    },
+    "survivors": [
+     {
+      "phrase": "BCAGBCAF",
+      "length": 8,
+      "occurrences": 15,
+      "first_source": "Faust 1 Studirzimmer..Der Nachbarinn Haus quarter 1 — ich nicht",
+      "hybrid": {
+       "verbatim_share": "7/15 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 579.17,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 12
+       },
+       "residue_occurrences": 8,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Faust 1 Der Nachbarinn Haus..Trüber Tag. Feld",
+   "notes": 48010,
+   "distribution": {
+    "notes": 48010,
+    "counts": {
+     "A": 7278,
+     "B": 6409,
+     "C": 2168,
+     "D": 6188,
+     "E": 12421,
+     "F": 5362,
+     "G": 8184
+    },
+    "pct": {
+     "A": 15.2,
+     "B": 13.3,
+     "C": 4.5,
+     "D": 12.9,
+     "E": 25.9,
+     "F": 11.2,
+     "G": 17.0
+    },
+    "chi2": 62.62,
+    "chi2_p": 1.3203618156980154e-11,
+    "tvd": 0.0145,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 44.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0145
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 3541,
+    "sieve_i_identical_core": 1212,
+    "sieve_ii_formula_coverage": 18,
+    "testable_after_i_ii": 373,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 728.27,
+     "expected_pairs_L10": 20.53,
+     "distinct_repeats_L8plus": 3541
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Faust 2 Anmuthige Gegend..Lustgarten",
+   "notes": 43955,
+   "distribution": {
+    "notes": 43955,
+    "counts": {
+     "A": 6464,
+     "B": 5479,
+     "C": 1903,
+     "D": 5719,
+     "E": 11969,
+     "F": 4927,
+     "G": 7494
+    },
+    "pct": {
+     "A": 14.7,
+     "B": 12.5,
+     "C": 4.3,
+     "D": 13.0,
+     "E": 27.2,
+     "F": 11.2,
+     "G": 17.0
+    },
+    "chi2": 5.11,
+    "chi2_p": 0.5296303564212963,
+    "tvd": 0.0039,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 64.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0039
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 3035,
+    "sieve_i_identical_core": 866,
+    "sieve_ii_formula_coverage": 12,
+    "testable_after_i_ii": 306,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 731.08,
+     "expected_pairs_L10": 21.56,
+     "distinct_repeats_L8plus": 3035
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Faust 2 Lustgarten..Am obern Peneios wie zuvor",
+   "notes": 44116,
+   "distribution": {
+    "notes": 44116,
+    "counts": {
+     "A": 6543,
+     "B": 5774,
+     "C": 1970,
+     "D": 5546,
+     "E": 12053,
+     "F": 4978,
+     "G": 7252
+    },
+    "pct": {
+     "A": 14.8,
+     "B": 13.1,
+     "C": 4.5,
+     "D": 12.6,
+     "E": 27.3,
+     "F": 11.3,
+     "G": 16.4
+    },
+    "chi2": 25.93,
+    "chi2_p": 0.00022985510878676099,
+    "tvd": 0.0107,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 63.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0107
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3096,
+    "sieve_i_identical_core": 884,
+    "sieve_ii_formula_coverage": 16,
+    "testable_after_i_ii": 381,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 722.06,
+     "expected_pairs_L10": 21.19,
+     "distinct_repeats_L8plus": 3096
+    },
+    "survivors": [
+     {
+      "phrase": "EBCAEGGEEFAEFEGBBEE",
+      "length": 19,
+      "occurrences": 2,
+      "first_source": "Faust 2 Lustgarten..Am obern Peneios wie zuvor quarter 1 — deutlichen Gestalten will",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BCAGBCAF",
+      "length": 8,
+      "occurrences": 15,
+      "first_source": "Faust 2 Lustgarten..Am obern Peneios wie zuvor quarter 1 — mich nichts",
+      "hybrid": {
+       "verbatim_share": "10/15 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 722.06,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 13
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Faust 2 Am obern Peneios wie zuvor..Vor dem Palaste des Menelas zu Sparta",
+   "notes": 45734,
+   "distribution": {
+    "notes": 45734,
+    "counts": {
+     "A": 6945,
+     "B": 5571,
+     "C": 2064,
+     "D": 5949,
+     "E": 12633,
+     "F": 4881,
+     "G": 7691
+    },
+    "pct": {
+     "A": 15.2,
+     "B": 12.2,
+     "C": 4.5,
+     "D": 13.0,
+     "E": 27.6,
+     "F": 10.7,
+     "G": 16.8
+    },
+    "chi2": 50.15,
+    "chi2_p": 4.394795441497431e-09,
+    "tvd": 0.0143,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 46.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0143
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3254,
+    "sieve_i_identical_core": 843,
+    "sieve_ii_formula_coverage": 13,
+    "testable_after_i_ii": 409,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 832.21,
+     "expected_pairs_L10": 24.86,
+     "distinct_repeats_L8plus": 3254
+    },
+    "survivors": [
+     {
+      "phrase": "GEEBCAEG",
+      "length": 8,
+      "occurrences": 16,
+      "first_source": "Faust 2 Am obern Peneios wie zuvor..Vor dem Palaste des Menelas zu Sparta quarter 1 — Gleichen",
+      "hybrid": {
+       "verbatim_share": "0/16 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 832.21,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 15
+       },
+       "residue_occurrences": 16,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Faust 2 Vor dem Palaste des Menelas zu Sparta..Auf dem Vorgebirg",
+   "notes": 45275,
+   "distribution": {
+    "notes": 45275,
+    "counts": {
+     "A": 6541,
+     "B": 5583,
+     "C": 1858,
+     "D": 5998,
+     "E": 12376,
+     "F": 5139,
+     "G": 7780
+    },
+    "pct": {
+     "A": 14.4,
+     "B": 12.3,
+     "C": 4.1,
+     "D": 13.2,
+     "E": 27.3,
+     "F": 11.4,
+     "G": 17.2
+    },
+    "chi2": 28.83,
+    "chi2_p": 6.56232612680209e-05,
+    "tvd": 0.011,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 27.8,
+    "stability_criteria_met": true,
+    "tvd": 0.011
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 3155,
+    "sieve_i_identical_core": 770,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 351,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 801.28,
+     "expected_pairs_L10": 23.83,
+     "distinct_repeats_L8plus": 3155
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Faust 2 Auf dem Vorgebirg..Bergschluchten, Wald, Fels, Einöde",
+   "notes": 43308,
+   "distribution": {
+    "notes": 43308,
+    "counts": {
+     "A": 6320,
+     "B": 5400,
+     "C": 1852,
+     "D": 5553,
+     "E": 11882,
+     "F": 5078,
+     "G": 7223
+    },
+    "pct": {
+     "A": 14.6,
+     "B": 12.5,
+     "C": 4.3,
+     "D": 12.8,
+     "E": 27.4,
+     "F": 11.7,
+     "G": 16.7
+    },
+    "chi2": 27.7,
+    "chi2_p": 0.00010699242944686313,
+    "tvd": 0.0108,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 40.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0108
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2957,
+    "sieve_i_identical_core": 761,
+    "sieve_ii_formula_coverage": 5,
+    "testable_after_i_ii": 334,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 716.45,
+     "expected_pairs_L10": 21.18,
+     "distinct_repeats_L8plus": 2957
+    },
+    "survivors": [
+     {
+      "phrase": "EECAEACAFGEBAGGEG",
+      "length": 17,
+      "occurrences": 2,
+      "first_source": "Faust 2 Auf dem Vorgebirg..Bergschluchten, Wald, Fels, Einöde quarter 1 — diese Schlacht gewonnen",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [],
+ "notfreq_units": [],
+ "musical_units": [
+  "Luther Psalter (1/4)",
+  "Luther Psalter (2/4)",
+  "Luther Psalter (3/4)",
+  "Luther Psalter (4/4)",
+  "Luther Psalter..Matthäus",
+  "Luther Matthäus",
+  "Luther Matthäus..Markus",
+  "Luther Markus",
+  "Luther Markus..Lukas",
+  "Luther Lukas",
+  "Luther Lukas..Johannes",
+  "Luther Johannes",
+  "Luther Johannes..Apostelgeschichte",
+  "Luther Apostelgeschichte (1/2)",
+  "Luther Apostelgeschichte (2/2)",
+  "Luther Korinther",
+  "Luther Korinther..Philipper",
+  "Luther Philipper..Titus",
+  "Luther Jakobus..Offenbarung",
+  "Faust 1 Zueignung..Studirzimmer",
+  "Faust 1 Studirzimmer..Der Nachbarinn Haus",
+  "Faust 2 Lustgarten..Am obern Peneios wie zuvor",
+  "Faust 2 Am obern Peneios wie zuvor..Vor dem Palaste des Menelas zu Sparta",
+  "Faust 2 Auf dem Vorgebirg..Bergschluchten, Wald, Fels, Einöde"
+ ],
+ "survivors": [
+  {
+   "unit": "Luther Psalter (1/4)",
+   "phrase": "EGGGDEGECAAGDEGBEDDEG",
+   "length": 21,
+   "occurrences": 3,
+   "first_source": "Luther Psalter (1/4) quarter 1 — zurückkehren und zuschanden werden",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Psalter (1/4)",
+   "phrase": "DEGECAAGDEGBEDDEG",
+   "length": 17,
+   "occurrences": 4,
+   "first_source": "Luther Psalter (1/4) quarter 1 — und zuschanden werden",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Psalter (2/4)",
+   "phrase": "EGECAAGDEGBEDDEGDBE",
+   "length": 19,
+   "occurrences": 5,
+   "first_source": "Luther Psalter (2/4) quarter 1 — zuschanden werden die",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Psalter (2/4)",
+   "phrase": "EGECAAGDEGBEDDEG",
+   "length": 16,
+   "occurrences": 8,
+   "first_source": "Luther Psalter (2/4) quarter 1 — zuschanden werden",
+   "hybrid": {
+    "verbatim_share": "7/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Psalter (3/4)",
+   "phrase": "GGDEEBGE",
+   "length": 8,
+   "occurrences": 23,
+   "first_source": "Luther Psalter (3/4) quarter 1 — und seine",
+   "hybrid": {
+    "verbatim_share": "15/23 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 929.16,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 20
+    },
+    "residue_occurrences": 8,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Psalter (4/4)",
+   "phrase": "DEGGEEBGEG",
+   "length": 10,
+   "occurrences": 28,
+   "first_source": "Luther Psalter (4/4) quarter 2 — Denn seine Gnade",
+   "hybrid": {
+    "verbatim_share": "27/28 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 27.6,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 20
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Psalter..Matthäus",
+   "phrase": "GGDEBDACAE",
+   "length": 10,
+   "occurrences": 22,
+   "first_source": "Luther Psalter..Matthäus quarter 1 — und sprachen",
+   "hybrid": {
+    "verbatim_share": "15/22 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 28.17,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 13
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Psalter..Matthäus",
+   "phrase": "GGDEBDACA",
+   "length": 9,
+   "occurrences": 33,
+   "first_source": "Luther Psalter..Matthäus quarter 1 — und sprach",
+   "hybrid": {
+    "verbatim_share": "26/33 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 157.86,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 16
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Psalter..Matthäus",
+   "phrase": "DEBDACAEG",
+   "length": 9,
+   "occurrences": 17,
+   "first_source": "Luther Psalter..Matthäus quarter 1 — und sprachen",
+   "hybrid": {
+    "verbatim_share": "8/17 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 157.86,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 16
+    },
+    "residue_occurrences": 9,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Psalter..Matthäus",
+   "phrase": "DEBDACAE",
+   "length": 8,
+   "occurrences": 25,
+   "first_source": "Luther Psalter..Matthäus quarter 1 — und sprachen",
+   "hybrid": {
+    "verbatim_share": "17/25 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 884.81,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 23
+    },
+    "residue_occurrences": 8,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Psalter..Matthäus",
+   "phrase": "EBDACAEGBA",
+   "length": 10,
+   "occurrences": 16,
+   "first_source": "Luther Psalter..Matthäus quarter 1 — sprachen Wo",
+   "hybrid": {
+    "verbatim_share": "13/16 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 28.17,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 13
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Psalter..Matthäus",
+   "phrase": "EBDACAEGB",
+   "length": 9,
+   "occurrences": 19,
+   "first_source": "Luther Psalter..Matthäus quarter 1 — sprachen Wo",
+   "hybrid": {
+    "verbatim_share": "13/19 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 157.86,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 16
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Psalter..Matthäus",
+   "phrase": "EBDACAEG",
+   "length": 8,
+   "occurrences": 29,
+   "first_source": "Luther Psalter..Matthäus quarter 1 — sprachen",
+   "hybrid": {
+    "verbatim_share": "15/29 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 884.81,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 23
+    },
+    "residue_occurrences": 14,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Matthäus",
+   "phrase": "EBDACAEGBA",
+   "length": 10,
+   "occurrences": 56,
+   "first_source": "Luther Matthäus quarter 1 — sprach zu ihnen",
+   "hybrid": {
+    "verbatim_share": "51/56 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 24.2,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 34
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Matthäus",
+   "phrase": "DEBDACAEGBA",
+   "length": 11,
+   "occurrences": 44,
+   "first_source": "Luther Matthäus quarter 1 — aber sprach zu ihnen",
+   "hybrid": {
+    "verbatim_share": "39/44 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 4.27,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 19
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Matthäus",
+   "phrase": "EGGDEBDACAEG",
+   "length": 12,
+   "occurrences": 19,
+   "first_source": "Luther Matthäus quarter 1 — antwortete und sprach zu",
+   "hybrid": {
+    "verbatim_share": "14/19 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.75,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 9
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Matthäus",
+   "phrase": "EGGDEBDACAE",
+   "length": 11,
+   "occurrences": 22,
+   "first_source": "Luther Matthäus quarter 1 — antwortete und sprach zu",
+   "hybrid": {
+    "verbatim_share": "18/22 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 4.27,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 19
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Matthäus",
+   "phrase": "EABFFEEDEBCA",
+   "length": 12,
+   "occurrences": 16,
+   "first_source": "Luther Matthäus quarter 1 — des Himmelreichs",
+   "hybrid": {
+    "verbatim_share": "13/16 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.75,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 9
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Matthäus",
+   "phrase": "ABEDAGFBADFEF",
+   "length": 13,
+   "occurrences": 10,
+   "first_source": "Luther Matthäus quarter 2 — aber antwortete",
+   "hybrid": {
+    "verbatim_share": "7/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.13,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 8
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Matthäus",
+   "phrase": "ABEDAGFBADFE",
+   "length": 12,
+   "occurrences": 11,
+   "first_source": "Luther Matthäus quarter 2 — aber antwortete",
+   "hybrid": {
+    "verbatim_share": "7/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.75,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 9
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Matthäus..Markus",
+   "phrase": "EBDACAEGBA",
+   "length": 10,
+   "occurrences": 39,
+   "first_source": "Luther Matthäus..Markus quarter 1 — sprach zu ihnen",
+   "hybrid": {
+    "verbatim_share": "34/39 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 24.55,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 20
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Matthäus..Markus",
+   "phrase": "EBDACAEGB",
+   "length": 9,
+   "occurrences": 42,
+   "first_source": "Luther Matthäus..Markus quarter 1 — sprach zu ihnen",
+   "hybrid": {
+    "verbatim_share": "35/42 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 139.32,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 21
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Matthäus..Markus",
+   "phrase": "DEBDACAEGBA",
+   "length": 11,
+   "occurrences": 30,
+   "first_source": "Luther Matthäus..Markus quarter 1 — Er sprach zu ihnen",
+   "hybrid": {
+    "verbatim_share": "27/30 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 4.33,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 18
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Matthäus..Markus",
+   "phrase": "DEBDACAEGB",
+   "length": 10,
+   "occurrences": 33,
+   "first_source": "Luther Matthäus..Markus quarter 1 — Er sprach zu ihnen",
+   "hybrid": {
+    "verbatim_share": "28/33 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 24.55,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 20
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Matthäus..Markus",
+   "phrase": "GGDEBDACAEGB",
+   "length": 12,
+   "occurrences": 19,
+   "first_source": "Luther Matthäus..Markus quarter 1 — und sprach zu ihnen",
+   "hybrid": {
+    "verbatim_share": "14/19 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.76,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 17
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Matthäus..Markus",
+   "phrase": "ECADBFFGEEEADFEGG",
+   "length": 17,
+   "occurrences": 14,
+   "first_source": "Luther Matthäus..Markus quarter 1 — Schriftgelehrten und",
+   "hybrid": {
+    "verbatim_share": "8/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Matthäus..Markus",
+   "phrase": "ECADBFFGEEEADFEG",
+   "length": 16,
+   "occurrences": 15,
+   "first_source": "Luther Matthäus..Markus quarter 1 — Schriftgelehrten",
+   "hybrid": {
+    "verbatim_share": "8/15 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 12
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Matthäus..Markus",
+   "phrase": "EGGDEBDACA",
+   "length": 10,
+   "occurrences": 21,
+   "first_source": "Luther Matthäus..Markus quarter 1 — besonders und sprachen",
+   "hybrid": {
+    "verbatim_share": "17/21 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 24.55,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 20
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Markus",
+   "phrase": "DEBDACAEGBA",
+   "length": 11,
+   "occurrences": 63,
+   "first_source": "Luther Markus quarter 1 — er sprach zu ihnen",
+   "hybrid": {
+    "verbatim_share": "61/63 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 4.12,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Markus",
+   "phrase": "EBDACAEGBA",
+   "length": 10,
+   "occurrences": 69,
+   "first_source": "Luther Markus quarter 1 — sprach zu ihnen",
+   "hybrid": {
+    "verbatim_share": "67/69 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 23.38,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 34
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Markus",
+   "phrase": "BDACAEGB",
+   "length": 8,
+   "occurrences": 70,
+   "first_source": "Luther Markus quarter 1 — sprach zu ihnen",
+   "hybrid": {
+    "verbatim_share": "67/70 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 752.85,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 44
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Markus",
+   "phrase": "GGDEBDACAEGBA",
+   "length": 13,
+   "occurrences": 44,
+   "first_source": "Luther Markus quarter 1 — und sprach zu ihnen",
+   "hybrid": {
+    "verbatim_share": "42/44 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.13,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Markus",
+   "phrase": "EDAGFBADFEF",
+   "length": 11,
+   "occurrences": 15,
+   "first_source": "Luther Markus quarter 1 — er antwortete",
+   "hybrid": {
+    "verbatim_share": "0/15 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 4.12,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 15,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Markus",
+   "phrase": "EGGDEBDACAEGBA",
+   "length": 14,
+   "occurrences": 21,
+   "first_source": "Luther Markus quarter 1 — Lehre und sprachen Woher",
+   "hybrid": {
+    "verbatim_share": "20/21 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Markus",
+   "phrase": "GGGDEBDACAE",
+   "length": 11,
+   "occurrences": 19,
+   "first_source": "Luther Markus quarter 1 — hinein und sprach zu",
+   "hybrid": {
+    "verbatim_share": "10/19 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 4.12,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 9,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Markus",
+   "phrase": "GGDECADBFFGEEEADFE",
+   "length": 18,
+   "occurrences": 6,
+   "first_source": "Luther Markus quarter 1 — und Schriftgelehrten",
+   "hybrid": {
+    "verbatim_share": "5/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Markus..Lukas",
+   "phrase": "DEBDACAEGB",
+   "length": 10,
+   "occurrences": 43,
+   "first_source": "Luther Markus..Lukas quarter 1 — Und sprach zu ihnen",
+   "hybrid": {
+    "verbatim_share": "33/43 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 24.84,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 24
+    },
+    "residue_occurrences": 10,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Markus..Lukas",
+   "phrase": "GGDEBDACAEGB",
+   "length": 12,
+   "occurrences": 33,
+   "first_source": "Luther Markus..Lukas quarter 1 — Und sprach zu ihnen",
+   "hybrid": {
+    "verbatim_share": "24/33 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.78,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 12
+    },
+    "residue_occurrences": 9,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Markus..Lukas",
+   "phrase": "GGDEBDACAEG",
+   "length": 11,
+   "occurrences": 44,
+   "first_source": "Luther Markus..Lukas quarter 1 — Und sprach zu",
+   "hybrid": {
+    "verbatim_share": "29/44 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 4.39,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 13
+    },
+    "residue_occurrences": 15,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Markus..Lukas",
+   "phrase": "GGDEBDACAE",
+   "length": 10,
+   "occurrences": 47,
+   "first_source": "Luther Markus..Lukas quarter 1 — Und sprach zu",
+   "hybrid": {
+    "verbatim_share": "32/47 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 24.84,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 24
+    },
+    "residue_occurrences": 15,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Markus..Lukas",
+   "phrase": "FEGGDEBDACAEGBA",
+   "length": 15,
+   "occurrences": 11,
+   "first_source": "Luther Markus..Lukas quarter 1 — antwortete und sprach zu ihnen",
+   "hybrid": {
+    "verbatim_share": "10/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 8
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Markus..Lukas",
+   "phrase": "AGFBADFEFEG",
+   "length": 11,
+   "occurrences": 15,
+   "first_source": "Luther Markus..Lukas quarter 1 — antworteten",
+   "hybrid": {
+    "verbatim_share": "13/15 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 4.39,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 13
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Markus..Lukas",
+   "phrase": "BADEBGEA",
+   "length": 8,
+   "occurrences": 74,
+   "first_source": "Luther Markus..Lukas quarter 2 — war eine Antwort",
+   "hybrid": {
+    "verbatim_share": "73/74 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 794.33,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 29
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Lukas",
+   "phrase": "FEGGDEBDACA",
+   "length": 11,
+   "occurrences": 11,
+   "first_source": "Luther Lukas quarter 1 — antwortete und sprach",
+   "hybrid": {
+    "verbatim_share": "10/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3.8,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Lukas",
+   "phrase": "EGGDEBDACAEG",
+   "length": 12,
+   "occurrences": 11,
+   "first_source": "Luther Lukas quarter 1 — antwortete und sprach zu",
+   "hybrid": {
+    "verbatim_share": "10/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.67,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Lukas",
+   "phrase": "EGGDEBDACAE",
+   "length": 11,
+   "occurrences": 13,
+   "first_source": "Luther Lukas quarter 1 — antwortete und sprach zu",
+   "hybrid": {
+    "verbatim_share": "12/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3.8,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Lukas",
+   "phrase": "EGGDEBDACA",
+   "length": 10,
+   "occurrences": 22,
+   "first_source": "Luther Lukas quarter 1 — antwortete und sprach",
+   "hybrid": {
+    "verbatim_share": "21/22 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 21.72,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 19
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Lukas",
+   "phrase": "GGDEBDACAEGBA",
+   "length": 13,
+   "occurrences": 19,
+   "first_source": "Luther Lukas quarter 1 — und sprach zu ihm",
+   "hybrid": {
+    "verbatim_share": "18/19 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.12,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Lukas",
+   "phrase": "DEBDACAEGBA",
+   "length": 11,
+   "occurrences": 37,
+   "first_source": "Luther Lukas quarter 1 — und sprach zu ihm",
+   "hybrid": {
+    "verbatim_share": "36/37 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3.8,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Lukas",
+   "phrase": "DEBDACAEG",
+   "length": 9,
+   "occurrences": 54,
+   "first_source": "Luther Lukas quarter 1 — und sprach zu",
+   "hybrid": {
+    "verbatim_share": "44/54 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 124.03,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 20
+    },
+    "residue_occurrences": 10,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Lukas",
+   "phrase": "DEBDACAE",
+   "length": 8,
+   "occurrences": 59,
+   "first_source": "Luther Lukas quarter 1 — und sprach zu",
+   "hybrid": {
+    "verbatim_share": "50/59 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 708.28,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 26
+    },
+    "residue_occurrences": 9,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Lukas",
+   "phrase": "EBDACAEGBA",
+   "length": 10,
+   "occurrences": 42,
+   "first_source": "Luther Lukas quarter 1 — sprach zu ihm",
+   "hybrid": {
+    "verbatim_share": "41/42 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 21.72,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 19
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Lukas",
+   "phrase": "EBDACAEG",
+   "length": 8,
+   "occurrences": 63,
+   "first_source": "Luther Lukas quarter 1 — sprach zu",
+   "hybrid": {
+    "verbatim_share": "49/63 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 708.28,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 26
+    },
+    "residue_occurrences": 14,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Lukas..Johannes",
+   "phrase": "GGDEBDACA",
+   "length": 9,
+   "occurrences": 76,
+   "first_source": "Luther Lukas..Johannes quarter 1 — und sprach",
+   "hybrid": {
+    "verbatim_share": "56/76 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 134.72,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 23
+    },
+    "residue_occurrences": 20,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Lukas..Johannes",
+   "phrase": "ABEDEBDACAEG",
+   "length": 12,
+   "occurrences": 15,
+   "first_source": "Luther Lukas..Johannes quarter 1 — aber sprach zu",
+   "hybrid": {
+    "verbatim_share": "10/15 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.74,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Lukas..Johannes",
+   "phrase": "ABEDEBDACAE",
+   "length": 11,
+   "occurrences": 17,
+   "first_source": "Luther Lukas..Johannes quarter 1 — aber sprach zu",
+   "hybrid": {
+    "verbatim_share": "13/17 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 4.18,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Lukas..Johannes",
+   "phrase": "GGGDEBDACA",
+   "length": 10,
+   "occurrences": 30,
+   "first_source": "Luther Lukas..Johannes quarter 1 — ihn und sprach",
+   "hybrid": {
+    "verbatim_share": "17/30 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 23.72,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 20
+    },
+    "residue_occurrences": 13,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Johannes",
+   "phrase": "EGGGDEBDACAEG",
+   "length": 13,
+   "occurrences": 11,
+   "first_source": "Luther Johannes quarter 1 — nachfolgen und sprach zu",
+   "hybrid": {
+    "verbatim_share": "9/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.09,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Johannes",
+   "phrase": "GGGDEBDACAEG",
+   "length": 12,
+   "occurrences": 13,
+   "first_source": "Luther Johannes quarter 1 — nachfolgen und sprach zu",
+   "hybrid": {
+    "verbatim_share": "11/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.5,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 11
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Johannes",
+   "phrase": "GGDEBDACAEG",
+   "length": 11,
+   "occurrences": 44,
+   "first_source": "Luther Johannes quarter 1 — und sprach zu",
+   "hybrid": {
+    "verbatim_share": "24/44 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2.92,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 19
+    },
+    "residue_occurrences": 20,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Johannes",
+   "phrase": "GGDEBDACA",
+   "length": 9,
+   "occurrences": 57,
+   "first_source": "Luther Johannes quarter 1 — und sprach",
+   "hybrid": {
+    "verbatim_share": "33/57 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 99.95,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 50
+    },
+    "residue_occurrences": 24,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Johannes",
+   "phrase": "DEBDACAEG",
+   "length": 9,
+   "occurrences": 57,
+   "first_source": "Luther Johannes quarter 1 — und sprach zu",
+   "hybrid": {
+    "verbatim_share": "30/57 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 99.95,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 50
+    },
+    "residue_occurrences": 27,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Johannes",
+   "phrase": "EBDACAEG",
+   "length": 8,
+   "occurrences": 103,
+   "first_source": "Luther Johannes quarter 1 — sprach zu",
+   "hybrid": {
+    "verbatim_share": "64/103 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 584.43,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 72
+    },
+    "residue_occurrences": 39,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Johannes",
+   "phrase": "AGFBADFEFEGG",
+   "length": 12,
+   "occurrences": 23,
+   "first_source": "Luther Johannes quarter 1 — antwortete und",
+   "hybrid": {
+    "verbatim_share": "19/23 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.5,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 11
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Johannes",
+   "phrase": "AGFBADFEFEG",
+   "length": 11,
+   "occurrences": 29,
+   "first_source": "Luther Johannes quarter 1 — antwortete und",
+   "hybrid": {
+    "verbatim_share": "19/29 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2.92,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 19
+    },
+    "residue_occurrences": 10,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Johannes",
+   "phrase": "DEEFEGECAEGEAAG",
+   "length": 15,
+   "occurrences": 8,
+   "first_source": "Luther Johannes quarter 1 — des Menschen Sohn",
+   "hybrid": {
+    "verbatim_share": "7/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Johannes",
+   "phrase": "CADEEFEGECAEGEAAG",
+   "length": 17,
+   "occurrences": 3,
+   "first_source": "Luther Johannes quarter 1 — nämlich des Menschen Sohn",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Johannes..Apostelgeschichte",
+   "phrase": "EBDACAEG",
+   "length": 8,
+   "occurrences": 40,
+   "first_source": "Luther Johannes..Apostelgeschichte quarter 1 — sprachen",
+   "hybrid": {
+    "verbatim_share": "24/40 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 593.84,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 32
+    },
+    "residue_occurrences": 16,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Apostelgeschichte (1/2)",
+   "phrase": "FEGGGDEBDACAE",
+   "length": 13,
+   "occurrences": 8,
+   "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — beteten und sprachen",
+   "hybrid": {
+    "verbatim_share": "7/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.16,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Apostelgeschichte (1/2)",
+   "phrase": "EGGGDEBDACAE",
+   "length": 12,
+   "occurrences": 10,
+   "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — beteten und sprachen",
+   "hybrid": {
+    "verbatim_share": "8/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.9,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Apostelgeschichte (1/2)",
+   "phrase": "GGGDEBDACAEG",
+   "length": 12,
+   "occurrences": 9,
+   "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — beteten und sprachen",
+   "hybrid": {
+    "verbatim_share": "8/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.9,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Apostelgeschichte (1/2)",
+   "phrase": "GGDEBDACAE",
+   "length": 10,
+   "occurrences": 27,
+   "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — und sprachen",
+   "hybrid": {
+    "verbatim_share": "17/27 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 28.33,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 13
+    },
+    "residue_occurrences": 10,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Apostelgeschichte (1/2)",
+   "phrase": "GGDEBDACA",
+   "length": 9,
+   "occurrences": 41,
+   "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — und sprachen",
+   "hybrid": {
+    "verbatim_share": "24/41 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 158.77,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 22
+    },
+    "residue_occurrences": 17,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Apostelgeschichte (1/2)",
+   "phrase": "DEBDACAEGBA",
+   "length": 11,
+   "occurrences": 14,
+   "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — und sprachen Was",
+   "hybrid": {
+    "verbatim_share": "13/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 5.05,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 8
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Apostelgeschichte (1/2)",
+   "phrase": "DEBDACAEG",
+   "length": 9,
+   "occurrences": 34,
+   "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — und sprachen",
+   "hybrid": {
+    "verbatim_share": "19/34 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 158.77,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 22
+    },
+    "residue_occurrences": 15,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Apostelgeschichte (1/2)",
+   "phrase": "DEBDACAE",
+   "length": 8,
+   "occurrences": 47,
+   "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — und sprachen",
+   "hybrid": {
+    "verbatim_share": "27/47 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 889.83,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 29
+    },
+    "residue_occurrences": 20,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Apostelgeschichte (1/2)",
+   "phrase": "EBDACAEGBA",
+   "length": 10,
+   "occurrences": 19,
+   "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — sprach zu ihnen",
+   "hybrid": {
+    "verbatim_share": "18/19 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 28.33,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 13
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Apostelgeschichte (1/2)",
+   "phrase": "EBDACAEG",
+   "length": 8,
+   "occurrences": 45,
+   "first_source": "Luther Apostelgeschichte (1/2) quarter 1 — sprachen",
+   "hybrid": {
+    "verbatim_share": "21/45 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 889.83,
+     "letter_shuffle_max": 6,
+     "word_shuffle_max": 29
+    },
+    "residue_occurrences": 24,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Apostelgeschichte (2/2)",
+   "phrase": "GEGCEDGEAEEFGGDABEDAGFBADFE",
+   "length": 27,
+   "occurrences": 2,
+   "first_source": "Luther Apostelgeschichte (2/2) quarter 1 — gen Jerusalem und überantworteten",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Apostelgeschichte (2/2)",
+   "phrase": "CGDEGGGDGAFFEEFADCAFBGE",
+   "length": 23,
+   "occurrences": 2,
+   "first_source": "Luther Apostelgeschichte (2/2) quarter 1 — Juden und gottesfürchtige",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Apostelgeschichte (2/2)",
+   "phrase": "DEBDACAEG",
+   "length": 9,
+   "occurrences": 26,
+   "first_source": "Luther Apostelgeschichte (2/2) quarter 1 — widersprachen",
+   "hybrid": {
+    "verbatim_share": "14/26 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 165.1,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 22
+    },
+    "residue_occurrences": 12,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Apostelgeschichte (2/2)",
+   "phrase": "DEBDACAE",
+   "length": 8,
+   "occurrences": 31,
+   "first_source": "Luther Apostelgeschichte (2/2) quarter 1 — widersprachen",
+   "hybrid": {
+    "verbatim_share": "0/31 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 925.38,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 29
+    },
+    "residue_occurrences": 31,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Korinther",
+   "phrase": "GEFEBGDE",
+   "length": 8,
+   "occurrences": 26,
+   "first_source": "Luther Korinther quarter 1 — Gemeinde",
+   "hybrid": {
+    "verbatim_share": "15/26 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 759.35,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 25
+    },
+    "residue_occurrences": 11,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Korinther",
+   "phrase": "BEGGBADEGEAFFEGDAFF",
+   "length": 19,
+   "occurrences": 3,
+   "first_source": "Luther Korinther quarter 1 — wenn ihr zusammen kommt",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Korinther..Philipper",
+   "phrase": "EEAAGGEEBGF",
+   "length": 11,
+   "occurrences": 18,
+   "first_source": "Luther Korinther..Philipper quarter 1 — das Evangelium",
+   "hybrid": {
+    "verbatim_share": "11/18 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3.9,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Philipper..Titus",
+   "phrase": "EEGCADBEF",
+   "length": 9,
+   "occurrences": 33,
+   "first_source": "Luther Philipper..Titus quarter 1 — Jesu Christi",
+   "hybrid": {
+    "verbatim_share": "0/33 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 166.54,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 16
+    },
+    "residue_occurrences": 33,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Philipper..Titus",
+   "phrase": "EGCADBEF",
+   "length": 8,
+   "occurrences": 34,
+   "first_source": "Luther Philipper..Titus quarter 1 — Jesu Christi",
+   "hybrid": {
+    "verbatim_share": "0/34 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 940.87,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 30
+    },
+    "residue_occurrences": 34,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Jakobus..Offenbarung",
+   "phrase": "EEGCADBE",
+   "length": 8,
+   "occurrences": 30,
+   "first_source": "Luther Jakobus..Offenbarung quarter 1 — Jesu Christi",
+   "hybrid": {
+    "verbatim_share": "0/30 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 899.14,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 24
+    },
+    "residue_occurrences": 30,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Faust 1 Zueignung..Studirzimmer",
+   "phrase": "EGAGGEGBEBCD",
+   "length": 12,
+   "occurrences": 4,
+   "first_source": "Faust 1 Zueignung..Studirzimmer quarter 1 — wilden Augenblicks",
+   "hybrid": {
+    "verbatim_share": "0/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.61,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Faust 1 Zueignung..Studirzimmer",
+   "phrase": "DBEFEGECAEGE",
+   "length": 12,
+   "occurrences": 5,
+   "first_source": "Faust 1 Zueignung..Studirzimmer quarter 1 — die Menſchen zu",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.61,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Faust 1 Zueignung..Studirzimmer",
+   "phrase": "EFEGECAEGE",
+   "length": 10,
+   "occurrences": 9,
+   "first_source": "Faust 1 Zueignung..Studirzimmer quarter 1 — die Menſchen zu",
+   "hybrid": {
+    "verbatim_share": "5/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 20.6,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Faust 1 Zueignung..Studirzimmer",
+   "phrase": "EFEGECAEG",
+   "length": 9,
+   "occurrences": 18,
+   "first_source": "Faust 1 Zueignung..Studirzimmer quarter 1 — die Menſchen",
+   "hybrid": {
+    "verbatim_share": "13/18 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 120.05,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Faust 1 Zueignung..Studirzimmer",
+   "phrase": "EEFEGECAEG",
+   "length": 10,
+   "occurrences": 6,
+   "first_source": "Faust 1 Zueignung..Studirzimmer quarter 1 — Des Menſchen",
+   "hybrid": {
+    "verbatim_share": "4/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 20.6,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Faust 1 Studirzimmer..Der Nachbarinn Haus",
+   "phrase": "BCAGBCAF",
+   "length": 8,
+   "occurrences": 15,
+   "first_source": "Faust 1 Studirzimmer..Der Nachbarinn Haus quarter 1 — ich nicht",
+   "hybrid": {
+    "verbatim_share": "7/15 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 579.17,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 12
+    },
+    "residue_occurrences": 8,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Faust 2 Lustgarten..Am obern Peneios wie zuvor",
+   "phrase": "EBCAEGGEEFAEFEGBBEE",
+   "length": 19,
+   "occurrences": 2,
+   "first_source": "Faust 2 Lustgarten..Am obern Peneios wie zuvor quarter 1 — deutlichen Gestalten will",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Faust 2 Lustgarten..Am obern Peneios wie zuvor",
+   "phrase": "BCAGBCAF",
+   "length": 8,
+   "occurrences": 15,
+   "first_source": "Faust 2 Lustgarten..Am obern Peneios wie zuvor quarter 1 — mich nichts",
+   "hybrid": {
+    "verbatim_share": "10/15 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 722.06,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 13
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Faust 2 Am obern Peneios wie zuvor..Vor dem Palaste des Menelas zu Sparta",
+   "phrase": "GEEBCAEG",
+   "length": 8,
+   "occurrences": 16,
+   "first_source": "Faust 2 Am obern Peneios wie zuvor..Vor dem Palaste des Menelas zu Sparta quarter 1 — Gleichen",
+   "hybrid": {
+    "verbatim_share": "0/16 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 832.21,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 15
+    },
+    "residue_occurrences": 16,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Faust 2 Auf dem Vorgebirg..Bergschluchten, Wald, Fels, Einöde",
+   "phrase": "EECAEACAFGEBAGGEG",
+   "length": 17,
+   "occurrences": 2,
+   "first_source": "Faust 2 Auf dem Vorgebirg..Bergschluchten, Wald, Fels, Einöde quarter 1 — diese Schlacht gewonnen",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (arm1_order)"
+}

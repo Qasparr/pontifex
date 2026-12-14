@@ -1,0 +1,1988 @@
+{
+ "reading": "latin_filter",
+ "units": [
+  {
+   "unit": "Luther Psalter (1/4)",
+   "notes": 15573,
+   "distribution": {
+    "notes": 15573,
+    "counts": {
+     "A": 1576,
+     "B": 641,
+     "C": 1283,
+     "D": 2706,
+     "E": 7706,
+     "F": 607,
+     "G": 1054
+    },
+    "pct": {
+     "A": 10.1,
+     "B": 4.1,
+     "C": 8.2,
+     "D": 17.4,
+     "E": 49.5,
+     "F": 3.9,
+     "G": 6.8
+    },
+    "chi2": 308.0,
+    "chi2_p": 1.5779179964271286e-63,
+    "tvd": 0.0554,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 49.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 74.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0554
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1868,
+    "sieve_i_identical_core": 39,
+    "sieve_ii_formula_coverage": 18,
+    "testable_after_i_ii": 594,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 7921.52,
+     "expected_pairs_L10": 712.16,
+     "distinct_repeats_L8plus": 1868
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Psalter (2/4)",
+   "notes": 15385,
+   "distribution": {
+    "notes": 15385,
+    "counts": {
+     "A": 1727,
+     "B": 648,
+     "C": 1273,
+     "D": 2669,
+     "E": 7272,
+     "F": 607,
+     "G": 1189
+    },
+    "pct": {
+     "A": 11.2,
+     "B": 4.2,
+     "C": 8.3,
+     "D": 17.3,
+     "E": 47.3,
+     "F": 3.9,
+     "G": 7.7
+    },
+    "chi2": 168.69,
+    "chi2_p": 8.508017246280462e-34,
+    "tvd": 0.0374,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 47.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 49.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0374
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1418,
+    "sieve_i_identical_core": 34,
+    "sieve_ii_formula_coverage": 25,
+    "testable_after_i_ii": 313,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 4763.74,
+     "expected_pairs_L10": 379.43,
+     "distinct_repeats_L8plus": 1418
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Psalter (3/4)",
+   "notes": 15654,
+   "distribution": {
+    "notes": 15654,
+    "counts": {
+     "A": 1827,
+     "B": 679,
+     "C": 1119,
+     "D": 2862,
+     "E": 7572,
+     "F": 474,
+     "G": 1121
+    },
+    "pct": {
+     "A": 11.7,
+     "B": 4.3,
+     "C": 7.1,
+     "D": 18.3,
+     "E": 48.4,
+     "F": 3.0,
+     "G": 7.2
+    },
+    "chi2": 136.69,
+    "chi2_p": 5.0022834668283734e-27,
+    "tvd": 0.0414,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 71.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0414
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1841,
+    "sieve_i_identical_core": 22,
+    "sieve_ii_formula_coverage": 19,
+    "testable_after_i_ii": 466,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 6843.67,
+     "expected_pairs_L10": 591.63,
+     "distinct_repeats_L8plus": 1841
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Psalter (4/4)",
+   "notes": 15996,
+   "distribution": {
+    "notes": 15996,
+    "counts": {
+     "A": 1759,
+     "B": 644,
+     "C": 1314,
+     "D": 2673,
+     "E": 7889,
+     "F": 571,
+     "G": 1146
+    },
+    "pct": {
+     "A": 11.0,
+     "B": 4.0,
+     "C": 8.2,
+     "D": 16.7,
+     "E": 49.3,
+     "F": 3.6,
+     "G": 7.2
+    },
+    "chi2": 216.51,
+    "chi2_p": 5.767794202276222e-44,
+    "tvd": 0.0476,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 49.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 82.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0476
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1983,
+    "sieve_i_identical_core": 60,
+    "sieve_ii_formula_coverage": 58,
+    "testable_after_i_ii": 657,
+    "sieve_iii_control_survivors": 10,
+    "sieve_iv_word_carried": 9,
+    "collision_census": {
+     "expected_pairs_L8": 7954.19,
+     "expected_pairs_L10": 706.3,
+     "distinct_repeats_L8plus": 1983
+    },
+    "survivors": [
+     {
+      "phrase": "EEEGEDEEDEDEE",
+      "length": 13,
+      "occurrences": 5,
+      "first_source": "Luther Psalter (4/4) quarter 1 — danken seine Güte und seine Wunder die er",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 18.69,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Psalter..Matthäus",
+   "notes": 15767,
+   "distribution": {
+    "notes": 15767,
+    "counts": {
+     "A": 2196,
+     "B": 741,
+     "C": 1153,
+     "D": 2712,
+     "E": 7328,
+     "F": 533,
+     "G": 1104
+    },
+    "pct": {
+     "A": 13.9,
+     "B": 4.7,
+     "C": 7.3,
+     "D": 17.2,
+     "E": 46.5,
+     "F": 3.4,
+     "G": 7.0
+    },
+    "chi2": 19.28,
+    "chi2_p": 0.003712279543088211,
+    "tvd": 0.0129,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 46.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 74.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0129
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1577,
+    "sieve_i_identical_core": 61,
+    "sieve_ii_formula_coverage": 34,
+    "testable_after_i_ii": 358,
+    "sieve_iii_control_survivors": 10,
+    "sieve_iv_word_carried": 10,
+    "collision_census": {
+     "expected_pairs_L8": 4506.57,
+     "expected_pairs_L10": 349.69,
+     "distinct_repeats_L8plus": 1577
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Matthäus",
+   "notes": 15230,
+   "distribution": {
+    "notes": 15230,
+    "counts": {
+     "A": 2271,
+     "B": 731,
+     "C": 1214,
+     "D": 2661,
+     "E": 6890,
+     "F": 466,
+     "G": 997
+    },
+    "pct": {
+     "A": 14.9,
+     "B": 4.8,
+     "C": 8.0,
+     "D": 17.5,
+     "E": 45.2,
+     "F": 3.1,
+     "G": 6.5
+    },
+    "chi2": 25.96,
+    "chi2_p": 0.00022606162757022482,
+    "tvd": 0.0141,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 45.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0141
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1603,
+    "sieve_i_identical_core": 58,
+    "sieve_ii_formula_coverage": 58,
+    "testable_after_i_ii": 363,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 3400.9,
+     "expected_pairs_L10": 250.26,
+     "distinct_repeats_L8plus": 1603
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Matthäus..Markus",
+   "notes": 15527,
+   "distribution": {
+    "notes": 15527,
+    "counts": {
+     "A": 2424,
+     "B": 761,
+     "C": 1191,
+     "D": 2711,
+     "E": 6896,
+     "F": 447,
+     "G": 1097
+    },
+    "pct": {
+     "A": 15.6,
+     "B": 4.9,
+     "C": 7.7,
+     "D": 17.5,
+     "E": 44.4,
+     "F": 2.9,
+     "G": 7.1
+    },
+    "chi2": 43.58,
+    "chi2_p": 8.960525588600769e-08,
+    "tvd": 0.0202,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 44.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0202
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1489,
+    "sieve_i_identical_core": 68,
+    "sieve_ii_formula_coverage": 52,
+    "testable_after_i_ii": 285,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 3037.9,
+     "expected_pairs_L10": 215.24,
+     "distinct_repeats_L8plus": 1489
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Markus",
+   "notes": 14984,
+   "distribution": {
+    "notes": 14984,
+    "counts": {
+     "A": 2282,
+     "B": 748,
+     "C": 1090,
+     "D": 2639,
+     "E": 6722,
+     "F": 512,
+     "G": 991
+    },
+    "pct": {
+     "A": 15.2,
+     "B": 5.0,
+     "C": 7.3,
+     "D": 17.6,
+     "E": 44.9,
+     "F": 3.4,
+     "G": 6.6
+    },
+    "chi2": 43.46,
+    "chi2_p": 9.44972232970601e-08,
+    "tvd": 0.0208,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 44.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0208
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1459,
+    "sieve_i_identical_core": 38,
+    "sieve_ii_formula_coverage": 45,
+    "testable_after_i_ii": 307,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 3055.66,
+     "expected_pairs_L10": 220.71,
+     "distinct_repeats_L8plus": 1459
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Markus..Lukas",
+   "notes": 15418,
+   "distribution": {
+    "notes": 15418,
+    "counts": {
+     "A": 2582,
+     "B": 720,
+     "C": 1000,
+     "D": 2745,
+     "E": 6770,
+     "F": 454,
+     "G": 1147
+    },
+    "pct": {
+     "A": 16.7,
+     "B": 4.7,
+     "C": 6.5,
+     "D": 17.8,
+     "E": 43.9,
+     "F": 2.9,
+     "G": 7.4
+    },
+    "chi2": 153.51,
+    "chi2_p": 1.4012586014330103e-30,
+    "tvd": 0.0373,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0373
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1446,
+    "sieve_i_identical_core": 42,
+    "sieve_ii_formula_coverage": 50,
+    "testable_after_i_ii": 262,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 2917.43,
+     "expected_pairs_L10": 205.35,
+     "distinct_repeats_L8plus": 1446
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Lukas",
+   "notes": 15236,
+   "distribution": {
+    "notes": 15236,
+    "counts": {
+     "A": 2273,
+     "B": 795,
+     "C": 1250,
+     "D": 2567,
+     "E": 6863,
+     "F": 503,
+     "G": 985
+    },
+    "pct": {
+     "A": 14.9,
+     "B": 5.2,
+     "C": 8.2,
+     "D": 16.8,
+     "E": 45.0,
+     "F": 3.3,
+     "G": 6.5
+    },
+    "chi2": 32.25,
+    "chi2_p": 1.4602008360252874e-05,
+    "tvd": 0.0169,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 45.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 10.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0169
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1418,
+    "sieve_i_identical_core": 55,
+    "sieve_ii_formula_coverage": 28,
+    "testable_after_i_ii": 302,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 3110.52,
+     "expected_pairs_L10": 223.8,
+     "distinct_repeats_L8plus": 1418
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Lukas..Johannes",
+   "notes": 15556,
+   "distribution": {
+    "notes": 15556,
+    "counts": {
+     "A": 2427,
+     "B": 816,
+     "C": 1225,
+     "D": 2596,
+     "E": 6979,
+     "F": 476,
+     "G": 1037
+    },
+    "pct": {
+     "A": 15.6,
+     "B": 5.2,
+     "C": 7.9,
+     "D": 16.7,
+     "E": 44.9,
+     "F": 3.1,
+     "G": 6.7
+    },
+    "chi2": 46.03,
+    "chi2_p": 2.9220650582949483e-08,
+    "tvd": 0.0191,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 44.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 9.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0191
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1510,
+    "sieve_i_identical_core": 42,
+    "sieve_ii_formula_coverage": 41,
+    "testable_after_i_ii": 257,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 3197.54,
+     "expected_pairs_L10": 229.26,
+     "distinct_repeats_L8plus": 1510
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Johannes",
+   "notes": 14873,
+   "distribution": {
+    "notes": 14873,
+    "counts": {
+     "A": 2472,
+     "B": 836,
+     "C": 1288,
+     "D": 2441,
+     "E": 6505,
+     "F": 371,
+     "G": 960
+    },
+    "pct": {
+     "A": 16.6,
+     "B": 5.6,
+     "C": 8.7,
+     "D": 16.4,
+     "E": 43.7,
+     "F": 2.5,
+     "G": 6.5
+    },
+    "chi2": 156.9,
+    "chi2_p": 2.680121746877837e-31,
+    "tvd": 0.0418,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 14.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0418
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1509,
+    "sieve_i_identical_core": 55,
+    "sieve_ii_formula_coverage": 65,
+    "testable_after_i_ii": 317,
+    "sieve_iii_control_survivors": 7,
+    "sieve_iv_word_carried": 7,
+    "collision_census": {
+     "expected_pairs_L8": 2401.36,
+     "expected_pairs_L10": 163.92,
+     "distinct_repeats_L8plus": 1509
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Johannes..Apostelgeschichte",
+   "notes": 15092,
+   "distribution": {
+    "notes": 15092,
+    "counts": {
+     "A": 2425,
+     "B": 902,
+     "C": 1325,
+     "D": 2435,
+     "E": 6639,
+     "F": 357,
+     "G": 1009
+    },
+    "pct": {
+     "A": 16.1,
+     "B": 6.0,
+     "C": 8.8,
+     "D": 16.1,
+     "E": 44.0,
+     "F": 2.4,
+     "G": 6.7
+    },
+    "chi2": 154.34,
+    "chi2_p": 9.345590557160668e-31,
+    "tvd": 0.041,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 44.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 24.2,
+    "stability_criteria_met": true,
+    "tvd": 0.041
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1388,
+    "sieve_i_identical_core": 55,
+    "sieve_ii_formula_coverage": 64,
+    "testable_after_i_ii": 229,
+    "sieve_iii_control_survivors": 6,
+    "sieve_iv_word_carried": 6,
+    "collision_census": {
+     "expected_pairs_L8": 2500.96,
+     "expected_pairs_L10": 171.2,
+     "distinct_repeats_L8plus": 1388
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Apostelgeschichte (1/2)",
+   "notes": 15836,
+   "distribution": {
+    "notes": 15836,
+    "counts": {
+     "A": 2567,
+     "B": 706,
+     "C": 910,
+     "D": 2774,
+     "E": 7194,
+     "F": 460,
+     "G": 1225
+    },
+    "pct": {
+     "A": 16.2,
+     "B": 4.5,
+     "C": 5.7,
+     "D": 17.5,
+     "E": 45.4,
+     "F": 2.9,
+     "G": 7.7
+    },
+    "chi2": 179.65,
+    "chi2_p": 4.023857696934488e-36,
+    "tvd": 0.0318,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 45.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0318
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1621,
+    "sieve_i_identical_core": 34,
+    "sieve_ii_formula_coverage": 28,
+    "testable_after_i_ii": 324,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 4151.33,
+     "expected_pairs_L10": 314.89,
+     "distinct_repeats_L8plus": 1621
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Apostelgeschichte (2/2)",
+   "notes": 16337,
+   "distribution": {
+    "notes": 16337,
+    "counts": {
+     "A": 2772,
+     "B": 886,
+     "C": 1081,
+     "D": 2848,
+     "E": 7099,
+     "F": 442,
+     "G": 1209
+    },
+    "pct": {
+     "A": 17.0,
+     "B": 5.4,
+     "C": 6.6,
+     "D": 17.4,
+     "E": 43.5,
+     "F": 2.7,
+     "G": 7.4
+    },
+    "chi2": 184.07,
+    "chi2_p": 4.627533904558953e-37,
+    "tvd": 0.0395,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 9.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0395
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1533,
+    "sieve_i_identical_core": 32,
+    "sieve_ii_formula_coverage": 27,
+    "testable_after_i_ii": 264,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 2917.94,
+     "expected_pairs_L10": 199.53,
+     "distinct_repeats_L8plus": 1533
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Apostelgeschichte..Römer",
+   "notes": 16639,
+   "distribution": {
+    "notes": 16639,
+    "counts": {
+     "A": 2438,
+     "B": 881,
+     "C": 1418,
+     "D": 2811,
+     "E": 7175,
+     "F": 591,
+     "G": 1325
+    },
+    "pct": {
+     "A": 14.7,
+     "B": 5.3,
+     "C": 8.5,
+     "D": 16.9,
+     "E": 43.1,
+     "F": 3.6,
+     "G": 8.0
+    },
+    "chi2": 64.53,
+    "chi2_p": 5.373769867855341e-12,
+    "tvd": 0.0281,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 9.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0281
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1531,
+    "sieve_i_identical_core": 56,
+    "sieve_ii_formula_coverage": 35,
+    "testable_after_i_ii": 269,
+    "sieve_iii_control_survivors": 5,
+    "sieve_iv_word_carried": 4,
+    "collision_census": {
+     "expected_pairs_L8": 2368.01,
+     "expected_pairs_L10": 152.29,
+     "distinct_repeats_L8plus": 1531
+    },
+    "survivors": [
+     {
+      "phrase": "EDEGEECGEDE",
+      "length": 11,
+      "occurrences": 7,
+      "first_source": "Luther Apostelgeschichte..Römer quarter 3 — Gesetzes die Gerechtigkeit die",
+      "hybrid": {
+       "verbatim_share": "2/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 38.62,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Römer..Korinther",
+   "notes": 16347,
+   "distribution": {
+    "notes": 16347,
+    "counts": {
+     "A": 2112,
+     "B": 950,
+     "C": 1573,
+     "D": 2554,
+     "E": 7403,
+     "F": 484,
+     "G": 1271
+    },
+    "pct": {
+     "A": 12.9,
+     "B": 5.8,
+     "C": 9.6,
+     "D": 15.6,
+     "E": 45.3,
+     "F": 3.0,
+     "G": 7.8
+    },
+    "chi2": 138.9,
+    "chi2_p": 1.708203111715569e-27,
+    "tvd": 0.0316,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 45.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 25.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0316
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1511,
+    "sieve_i_identical_core": 47,
+    "sieve_ii_formula_coverage": 41,
+    "testable_after_i_ii": 271,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 3320.55,
+     "expected_pairs_L10": 234.45,
+     "distinct_repeats_L8plus": 1511
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Korinther",
+   "notes": 16250,
+   "distribution": {
+    "notes": 16250,
+    "counts": {
+     "A": 2301,
+     "B": 962,
+     "C": 1595,
+     "D": 2522,
+     "E": 7239,
+     "F": 474,
+     "G": 1157
+    },
+    "pct": {
+     "A": 14.2,
+     "B": 5.9,
+     "C": 9.8,
+     "D": 15.5,
+     "E": 44.5,
+     "F": 2.9,
+     "G": 7.1
+    },
+    "chi2": 149.31,
+    "chi2_p": 1.0804325514661617e-29,
+    "tvd": 0.0314,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 44.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 29.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0314
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1494,
+    "sieve_i_identical_core": 54,
+    "sieve_ii_formula_coverage": 29,
+    "testable_after_i_ii": 264,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 2897.3,
+     "expected_pairs_L10": 198.3,
+     "distinct_repeats_L8plus": 1494
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Korinther..Philipper",
+   "notes": 16604,
+   "distribution": {
+    "notes": 16604,
+    "counts": {
+     "A": 2237,
+     "B": 902,
+     "C": 1621,
+     "D": 2606,
+     "E": 7348,
+     "F": 586,
+     "G": 1304
+    },
+    "pct": {
+     "A": 13.5,
+     "B": 5.4,
+     "C": 9.8,
+     "D": 15.7,
+     "E": 44.3,
+     "F": 3.5,
+     "G": 7.9
+    },
+    "chi2": 139.61,
+    "chi2_p": 1.212454141030155e-27,
+    "tvd": 0.0342,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 44.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 11.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0342
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1498,
+    "sieve_i_identical_core": 51,
+    "sieve_ii_formula_coverage": 42,
+    "testable_after_i_ii": 233,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 2748.07,
+     "expected_pairs_L10": 183.62,
+     "distinct_repeats_L8plus": 1498
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Philipper..Titus",
+   "notes": 16742,
+   "distribution": {
+    "notes": 16742,
+    "counts": {
+     "A": 2122,
+     "B": 940,
+     "C": 1393,
+     "D": 2709,
+     "E": 7640,
+     "F": 531,
+     "G": 1407
+    },
+    "pct": {
+     "A": 12.7,
+     "B": 5.6,
+     "C": 8.3,
+     "D": 16.2,
+     "E": 45.6,
+     "F": 3.2,
+     "G": 8.4
+    },
+    "chi2": 81.95,
+    "chi2_p": 1.40947989846508e-15,
+    "tvd": 0.0239,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 45.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 27.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0239
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1643,
+    "sieve_i_identical_core": 50,
+    "sieve_ii_formula_coverage": 34,
+    "testable_after_i_ii": 304,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 3797.44,
+     "expected_pairs_L10": 273.98,
+     "distinct_repeats_L8plus": 1643
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Titus..Jakobus",
+   "notes": 16739,
+   "distribution": {
+    "notes": 16739,
+    "counts": {
+     "A": 2164,
+     "B": 884,
+     "C": 1268,
+     "D": 2857,
+     "E": 7716,
+     "F": 470,
+     "G": 1380
+    },
+    "pct": {
+     "A": 12.9,
+     "B": 5.3,
+     "C": 7.6,
+     "D": 17.1,
+     "E": 46.1,
+     "F": 2.8,
+     "G": 8.2
+    },
+    "chi2": 49.9,
+    "chi2_p": 4.914375064203763e-09,
+    "tvd": 0.0184,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 46.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 47.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0184
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1758,
+    "sieve_i_identical_core": 35,
+    "sieve_ii_formula_coverage": 38,
+    "testable_after_i_ii": 351,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 4504.26,
+     "expected_pairs_L10": 339.17,
+     "distinct_repeats_L8plus": 1758
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Jakobus..Offenbarung",
+   "notes": 16242,
+   "distribution": {
+    "notes": 16242,
+    "counts": {
+     "A": 1945,
+     "B": 952,
+     "C": 1191,
+     "D": 2891,
+     "E": 7571,
+     "F": 450,
+     "G": 1242
+    },
+    "pct": {
+     "A": 12.0,
+     "B": 5.9,
+     "C": 7.3,
+     "D": 17.8,
+     "E": 46.6,
+     "F": 2.8,
+     "G": 7.6
+    },
+    "chi2": 101.93,
+    "chi2_p": 9.907350404759113e-20,
+    "tvd": 0.0305,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 46.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 66.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0305
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1759,
+    "sieve_i_identical_core": 68,
+    "sieve_ii_formula_coverage": 38,
+    "testable_after_i_ii": 375,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 4801.42,
+     "expected_pairs_L10": 372.94,
+     "distinct_repeats_L8plus": 1759
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Luther Offenbarung",
+   "notes": 16898,
+   "distribution": {
+    "notes": 16898,
+    "counts": {
+     "A": 2164,
+     "B": 632,
+     "C": 952,
+     "D": 3569,
+     "E": 7809,
+     "F": 549,
+     "G": 1223
+    },
+    "pct": {
+     "A": 12.8,
+     "B": 3.7,
+     "C": 5.6,
+     "D": 21.1,
+     "E": 46.2,
+     "F": 3.2,
+     "G": 7.2
+    },
+    "chi2": 372.15,
+    "chi2_p": 2.7049824256499268e-77,
+    "tvd": 0.0499,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 46.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 13.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0499
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2212,
+    "sieve_i_identical_core": 99,
+    "sieve_ii_formula_coverage": 91,
+    "testable_after_i_ii": 642,
+    "sieve_iii_control_survivors": 8,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 6285.23,
+     "expected_pairs_L10": 511.96,
+     "distinct_repeats_L8plus": 2212
+    },
+    "survivors": [
+     {
+      "phrase": "EEDEDEEEDEEDEDE",
+      "length": 15,
+      "occurrences": 3,
+      "first_source": "Luther Offenbarung quarter 1 — der Erde die hielten die vier Winde der",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.97,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EEDEDEEEDEEDE",
+      "length": 13,
+      "occurrences": 4,
+      "first_source": "Luther Offenbarung quarter 1 — der Erde die hielten die vier Winde",
+      "hybrid": {
+       "verbatim_share": "1/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 11.9,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EDEEDEDEEEDEEDEDE",
+      "length": 17,
+      "occurrences": 2,
+      "first_source": "Luther Offenbarung quarter 1 — Ecken der Erde die hielten die vier Winde der",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.08,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DEEDEDDEEDEECEDGE",
+      "length": 17,
+      "occurrences": 2,
+      "first_source": "Luther Offenbarung quarter 2 — und es kommen dein und die Zeit der Toten richten und geben",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.08,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EDEEEEEDEDEEEDEEDE",
+      "length": 18,
+      "occurrences": 2,
+      "first_source": "Luther Offenbarung quarter 3 — denn die Zeit ernten kommen denn die Ernte der Erde",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Faust 1 Zueignung..Studirzimmer",
+   "notes": 15528,
+   "distribution": {
+    "notes": 15528,
+    "counts": {
+     "A": 1950,
+     "B": 833,
+     "C": 1725,
+     "D": 2223,
+     "E": 6872,
+     "F": 698,
+     "G": 1227
+    },
+    "pct": {
+     "A": 12.6,
+     "B": 5.4,
+     "C": 11.1,
+     "D": 14.3,
+     "E": 44.3,
+     "F": 4.5,
+     "G": 7.9
+    },
+    "chi2": 27.15,
+    "chi2_p": 0.00013578200218894624,
+    "tvd": 0.0195,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 44.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 68.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0195
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 858,
+    "sieve_i_identical_core": 5,
+    "sieve_ii_formula_coverage": 6,
+    "testable_after_i_ii": 92,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2194.42,
+     "expected_pairs_L10": 143.33,
+     "distinct_repeats_L8plus": 858
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Faust 1 Studirzimmer..Der Nachbarinn Haus",
+   "notes": 14402,
+   "distribution": {
+    "notes": 14402,
+    "counts": {
+     "A": 1963,
+     "B": 772,
+     "C": 1663,
+     "D": 1983,
+     "E": 6215,
+     "F": 674,
+     "G": 1132
+    },
+    "pct": {
+     "A": 13.6,
+     "B": 5.4,
+     "C": 11.5,
+     "D": 13.8,
+     "E": 43.2,
+     "F": 4.7,
+     "G": 7.9
+    },
+    "chi2": 11.11,
+    "chi2_p": 0.0850377741144775,
+    "tvd": 0.0084,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 27.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0084
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 675,
+    "sieve_i_identical_core": 4,
+    "sieve_ii_formula_coverage": 5,
+    "testable_after_i_ii": 52,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1498.55,
+     "expected_pairs_L10": 92.39,
+     "distinct_repeats_L8plus": 675
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Faust 1 Der Nachbarinn Haus..Trüber Tag. Feld",
+   "notes": 16894,
+   "distribution": {
+    "notes": 16894,
+    "counts": {
+     "A": 2371,
+     "B": 929,
+     "C": 2055,
+     "D": 2413,
+     "E": 7067,
+     "F": 749,
+     "G": 1310
+    },
+    "pct": {
+     "A": 14.0,
+     "B": 5.5,
+     "C": 12.2,
+     "D": 14.3,
+     "E": 41.8,
+     "F": 4.4,
+     "G": 7.8
+    },
+    "chi2": 52.32,
+    "chi2_p": 1.6090859237957653e-09,
+    "tvd": 0.0264,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 41.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 14.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0264
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 741,
+    "sieve_i_identical_core": 7,
+    "sieve_ii_formula_coverage": 3,
+    "testable_after_i_ii": 55,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1616.23,
+     "expected_pairs_L10": 93.76,
+     "distinct_repeats_L8plus": 741
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Faust 2 Anmuthige Gegend..Lustgarten",
+   "notes": 15450,
+   "distribution": {
+    "notes": 15450,
+    "counts": {
+     "A": 2073,
+     "B": 751,
+     "C": 1795,
+     "D": 2161,
+     "E": 6650,
+     "F": 745,
+     "G": 1275
+    },
+    "pct": {
+     "A": 13.4,
+     "B": 4.9,
+     "C": 11.6,
+     "D": 14.0,
+     "E": 43.0,
+     "F": 4.8,
+     "G": 8.3
+    },
+    "chi2": 8.97,
+    "chi2_p": 0.17536175109175928,
+    "tvd": 0.0085,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0085
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 688,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 58,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1696.54,
+     "expected_pairs_L10": 104.17,
+     "distinct_repeats_L8plus": 688
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Faust 2 Lustgarten..Am obern Peneios wie zuvor",
+   "notes": 15352,
+   "distribution": {
+    "notes": 15352,
+    "counts": {
+     "A": 1992,
+     "B": 801,
+     "C": 1857,
+     "D": 2009,
+     "E": 6749,
+     "F": 628,
+     "G": 1316
+    },
+    "pct": {
+     "A": 13.0,
+     "B": 5.2,
+     "C": 12.1,
+     "D": 13.1,
+     "E": 44.0,
+     "F": 4.1,
+     "G": 8.6
+    },
+    "chi2": 24.4,
+    "chi2_p": 0.0004400428934531916,
+    "tvd": 0.0155,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 44.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 50.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0155
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 806,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 70,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2014.05,
+     "expected_pairs_L10": 129.5,
+     "distinct_repeats_L8plus": 806
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Faust 2 Am obern Peneios wie zuvor..Vor dem Palaste des Menelas zu Sparta",
+   "notes": 16486,
+   "distribution": {
+    "notes": 16486,
+    "counts": {
+     "A": 2177,
+     "B": 811,
+     "C": 1957,
+     "D": 2246,
+     "E": 7135,
+     "F": 668,
+     "G": 1492
+    },
+    "pct": {
+     "A": 13.2,
+     "B": 4.9,
+     "C": 11.9,
+     "D": 13.6,
+     "E": 43.3,
+     "F": 4.1,
+     "G": 9.1
+    },
+    "chi2": 28.2,
+    "chi2_p": 8.613111512927663e-05,
+    "tvd": 0.0107,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0107
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 840,
+    "sieve_i_identical_core": 7,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 78,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2048.6,
+     "expected_pairs_L10": 127.65,
+     "distinct_repeats_L8plus": 840
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Faust 2 Vor dem Palaste des Menelas zu Sparta..Auf dem Vorgebirg",
+   "notes": 16141,
+   "distribution": {
+    "notes": 16141,
+    "counts": {
+     "A": 2097,
+     "B": 828,
+     "C": 1749,
+     "D": 2195,
+     "E": 6994,
+     "F": 806,
+     "G": 1472
+    },
+    "pct": {
+     "A": 13.0,
+     "B": 5.1,
+     "C": 10.8,
+     "D": 13.6,
+     "E": 43.3,
+     "F": 5.0,
+     "G": 9.1
+    },
+    "chi2": 31.82,
+    "chi2_p": 1.7676683453620207e-05,
+    "tvd": 0.013,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.013
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 760,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 76,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1880.92,
+     "expected_pairs_L10": 115.94,
+     "distinct_repeats_L8plus": 760
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Faust 2 Auf dem Vorgebirg..Bergschluchten, Wald, Fels, Einöde",
+   "notes": 15436,
+   "distribution": {
+    "notes": 15436,
+    "counts": {
+     "A": 1961,
+     "B": 778,
+     "C": 1756,
+     "D": 2042,
+     "E": 6755,
+     "F": 790,
+     "G": 1354
+    },
+    "pct": {
+     "A": 12.7,
+     "B": 5.0,
+     "C": 11.4,
+     "D": 13.2,
+     "E": 43.8,
+     "F": 5.1,
+     "G": 8.8
+    },
+    "chi2": 25.68,
+    "chi2_p": 0.0002549489244667782,
+    "tvd": 0.0153,
+    "test3": "GERMAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 34.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0153
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 767,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 67,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1871.45,
+     "expected_pairs_L10": 117.82,
+     "distinct_repeats_L8plus": 767
+    },
+    "survivors": []
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [
+  "Luther Psalter (1/4)"
+ ],
+ "notfreq_units": [],
+ "musical_units": [
+  "Luther Psalter (4/4)",
+  "Luther Apostelgeschichte..Römer",
+  "Luther Offenbarung"
+ ],
+ "survivors": [
+  {
+   "unit": "Luther Psalter (4/4)",
+   "phrase": "EEEGEDEEDEDEE",
+   "length": 13,
+   "occurrences": 5,
+   "first_source": "Luther Psalter (4/4) quarter 1 — danken seine Güte und seine Wunder die er",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 18.69,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Apostelgeschichte..Römer",
+   "phrase": "EDEGEECGEDE",
+   "length": 11,
+   "occurrences": 7,
+   "first_source": "Luther Apostelgeschichte..Römer quarter 3 — Gesetzes die Gerechtigkeit die",
+   "hybrid": {
+    "verbatim_share": "2/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 38.62,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Offenbarung",
+   "phrase": "EEDEDEEEDEEDEDE",
+   "length": 15,
+   "occurrences": 3,
+   "first_source": "Luther Offenbarung quarter 1 — der Erde die hielten die vier Winde der",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.97,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Offenbarung",
+   "phrase": "EEDEDEEEDEEDE",
+   "length": 13,
+   "occurrences": 4,
+   "first_source": "Luther Offenbarung quarter 1 — der Erde die hielten die vier Winde",
+   "hybrid": {
+    "verbatim_share": "1/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 11.9,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Luther Offenbarung",
+   "phrase": "EDEEDEDEEEDEEDEDE",
+   "length": 17,
+   "occurrences": 2,
+   "first_source": "Luther Offenbarung quarter 1 — Ecken der Erde die hielten die vier Winde der",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.08,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Offenbarung",
+   "phrase": "DEEDEDDEEDEECEDGE",
+   "length": 17,
+   "occurrences": 2,
+   "first_source": "Luther Offenbarung quarter 2 — und es kommen dein und die Zeit der Toten richten und geben",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.08,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Luther Offenbarung",
+   "phrase": "EDEEEEEDEDEEEDEEDE",
+   "length": 18,
+   "occurrences": 2,
+   "first_source": "Luther Offenbarung quarter 3 — denn die Zeit ernten kommen denn die Ernte der Erde",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (latin_filter)"
+}

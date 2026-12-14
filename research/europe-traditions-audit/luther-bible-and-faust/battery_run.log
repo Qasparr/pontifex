@@ -1,0 +1,683 @@
+LUTHER BIBLE AND FAUST — ABC BATTERY (four readings, German native seats both works)
+================================================================
+Units: 31 blocks (Luther core + Faust). Corpus as seated in CORPUS-SEAT.md.
+Chi-square witness threshold p < 1.61e-03 (Bonferroni 0.05/31); TVD floor 0.1; controls seed 777.
+Grimm (L14) and Nibelungenlied (L15) doors QUEUED, printed; Luther remainder queued entire.
+
+#### LATIN-FILTER (form of record) ####
+Pooled Luther-core+Faust: 490614 notes · A 13.8% · B 5.1% · C 8.8% · D 16.3% · E 45.0% · F 3.5% · G 7.6%
+Pooled luther: 364925 notes · A 14.0% · B 5.0% · C 7.9% · D 17.1% · E 45.6% · F 3.1% · G 7.3%
+Pooled faust: 125689 notes · A 13.2% · B 5.2% · C 11.6% · D 13.7% · E 43.3% · F 4.6% · G 8.4%
+Frequency Court: pooled other blocks of the same work.
+- Luther Psalter (1/4): 15573 notes · TVD 0.0554 GERMAN FREQUENCY · KEY HOLDS (conc 74.4%) · PROSE REPEATS ONLY (reps 1868, survivors 0)
+- Luther Psalter (2/4): 15385 notes · TVD 0.0374 GERMAN FREQUENCY · NO KEY (conc 49.6%) · PROSE REPEATS ONLY (reps 1418, survivors 0)
+- Luther Psalter (3/4): 15654 notes · TVD 0.0414 GERMAN FREQUENCY · NO KEY (conc 71.1%) · PROSE REPEATS ONLY (reps 1841, survivors 0)
+- Luther Psalter (4/4): 15996 notes · TVD 0.0476 GERMAN FREQUENCY · NO KEY (conc 82.4%) · MUSICAL PHRASE (reps 1983, survivors 1)
+- Luther Psalter..Matthäus: 15767 notes · TVD 0.0129 GERMAN FREQUENCY · NO KEY (conc 74.3%) · PROSE REPEATS ONLY (reps 1577, survivors 0)
+- Luther Matthäus: 15230 notes · TVD 0.0141 GERMAN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 1603, survivors 0)
+- Luther Matthäus..Markus: 15527 notes · TVD 0.0202 GERMAN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 1489, survivors 0)
+- Luther Markus: 14984 notes · TVD 0.0208 GERMAN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 1459, survivors 0)
+- Luther Markus..Lukas: 15418 notes · TVD 0.0373 GERMAN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 1446, survivors 0)
+- Luther Lukas: 15236 notes · TVD 0.0169 GERMAN FREQUENCY · NO KEY (conc 10.8%) · PROSE REPEATS ONLY (reps 1418, survivors 0)
+- Luther Lukas..Johannes: 15556 notes · TVD 0.0191 GERMAN FREQUENCY · NO KEY (conc 9.5%) · PROSE REPEATS ONLY (reps 1510, survivors 0)
+- Luther Johannes: 14873 notes · TVD 0.0418 GERMAN FREQUENCY · NO KEY (conc 14.2%) · PROSE REPEATS ONLY (reps 1509, survivors 0)
+- Luther Johannes..Apostelgeschichte: 15092 notes · TVD 0.041 GERMAN FREQUENCY · NO KEY (conc 24.2%) · PROSE REPEATS ONLY (reps 1388, survivors 0)
+- Luther Apostelgeschichte (1/2): 15836 notes · TVD 0.0318 GERMAN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 1621, survivors 0)
+- Luther Apostelgeschichte (2/2): 16337 notes · TVD 0.0395 GERMAN FREQUENCY · NO KEY (conc 9.9%) · PROSE REPEATS ONLY (reps 1533, survivors 0)
+- Luther Apostelgeschichte..Römer: 16639 notes · TVD 0.0281 GERMAN FREQUENCY · NO KEY (conc 9.7%) · MUSICAL PHRASE (reps 1531, survivors 1)
+- Luther Römer..Korinther: 16347 notes · TVD 0.0316 GERMAN FREQUENCY · NO KEY (conc 25.5%) · PROSE REPEATS ONLY (reps 1511, survivors 0)
+- Luther Korinther: 16250 notes · TVD 0.0314 GERMAN FREQUENCY · NO KEY (conc 29.0%) · PROSE REPEATS ONLY (reps 1494, survivors 0)
+- Luther Korinther..Philipper: 16604 notes · TVD 0.0342 GERMAN FREQUENCY · NO KEY (conc 11.3%) · PROSE REPEATS ONLY (reps 1498, survivors 0)
+- Luther Philipper..Titus: 16742 notes · TVD 0.0239 GERMAN FREQUENCY · NO KEY (conc 27.8%) · PROSE REPEATS ONLY (reps 1643, survivors 0)
+- Luther Titus..Jakobus: 16739 notes · TVD 0.0184 GERMAN FREQUENCY · NO KEY (conc 47.1%) · PROSE REPEATS ONLY (reps 1758, survivors 0)
+- Luther Jakobus..Offenbarung: 16242 notes · TVD 0.0305 GERMAN FREQUENCY · NO KEY (conc 66.3%) · PROSE REPEATS ONLY (reps 1759, survivors 0)
+- Luther Offenbarung: 16898 notes · TVD 0.0499 GERMAN FREQUENCY · NO KEY (conc 13.9%) · MUSICAL PHRASE (reps 2212, survivors 5)
+- Faust 1 Zueignung..Studirzimmer: 15528 notes · TVD 0.0195 GERMAN FREQUENCY · NO KEY (conc 68.3%) · PROSE REPEATS ONLY (reps 858, survivors 0)
+- Faust 1 Studirzimmer..Der Nachbarinn Haus: 14402 notes · TVD 0.0084 GERMAN FREQUENCY · NO KEY (conc 27.6%) · PROSE REPEATS ONLY (reps 675, survivors 0)
+- Faust 1 Der Nachbarinn Haus..Trüber Tag. Feld: 16894 notes · TVD 0.0264 GERMAN FREQUENCY · NO KEY (conc 14.1%) · PROSE REPEATS ONLY (reps 741, survivors 0)
+- Faust 2 Anmuthige Gegend..Lustgarten: 15450 notes · TVD 0.0085 GERMAN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 688, survivors 0)
+- Faust 2 Lustgarten..Am obern Peneios wie zuvor: 15352 notes · TVD 0.0155 GERMAN FREQUENCY · NO KEY (conc 50.5%) · PROSE REPEATS ONLY (reps 806, survivors 0)
+- Faust 2 Am obern Peneios wie zuvor..Vor dem Palaste des Menelas zu Sparta: 16486 notes · TVD 0.0107 GERMAN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 840, survivors 0)
+- Faust 2 Vor dem Palaste des Menelas zu Sparta..Auf dem Vorgebirg: 16141 notes · TVD 0.013 GERMAN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 760, survivors 0)
+- Faust 2 Auf dem Vorgebirg..Bergschluchten, Wald, Fels, Einöde: 15436 notes · TVD 0.0153 GERMAN FREQUENCY · NO KEY (conc 34.9%) · PROSE REPEATS ONLY (reps 767, survivors 0)
+READING VERDICT: UNBUILT as a hidden ABC tune (latin_filter)
+  key-holds: 1; not-frequency: 0; musical-phrase units: 3; survivors total: 7
+  SURVIVOR [Luther Psalter (4/4)] EEEGEDEEDEDEE len 13 x5 — Luther Psalter (4/4) quarter 1 — danken seine Güte und seine Wunder die er
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 18.69 (baseline: letter-shuffle max 4, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte..Römer] EDEGEECGEDE len 11 x7 — Luther Apostelgeschichte..Römer quarter 3 — Gesetzes die Gerechtigkeit die
+    HYBRID — verbatim share: 2/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 38.62 (baseline: letter-shuffle max 5, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Offenbarung] EEDEDEEEDEEDEDE len 15 x3 — Luther Offenbarung quarter 1 — der Erde die hielten die vier Winde der
+    HYBRID — verbatim share: 1/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.97 (baseline: letter-shuffle max 2, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Offenbarung] EEDEDEEEDEEDE len 13 x4 — Luther Offenbarung quarter 1 — der Erde die hielten die vier Winde
+    HYBRID — verbatim share: 1/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 11.9 (baseline: letter-shuffle max 3, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Offenbarung] EDEEDEDEEEDEEDEDE len 17 x2 — Luther Offenbarung quarter 1 — Ecken der Erde die hielten die vier Winde der
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.08 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Offenbarung] DEEDEDDEEDEECEDGE len 17 x2 — Luther Offenbarung quarter 2 — und es kommen dein und die Zeit der Toten richten und geben
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.08 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Offenbarung] EDEEEEEDEDEEEDEEDE len 18 x2 — Luther Offenbarung quarter 3 — denn die Zeit ernten kommen denn die Ernte der Erde
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+
+#### ARM 1 · ORDER (German 30-letter order) ####
+Pooled Luther-core+Faust: 1315743 notes · A 14.5% · B 12.8% · C 3.6% · D 13.9% · E 27.4% · F 10.2% · G 17.6%
+Pooled luther: 961341 notes · A 14.5% · B 12.8% · C 3.3% · D 14.3% · E 27.6% · F 9.8% · G 17.8%
+Pooled faust: 354402 notes · A 14.7% · B 12.8% · C 4.4% · D 13.0% · E 27.0% · F 11.2% · G 17.0%
+Frequency Court: pooled other blocks of the same work.
+- Luther Psalter (1/4): 41599 notes · TVD 0.0242 GERMAN FREQUENCY · NO KEY (conc 32.5%) · MUSICAL PHRASE (reps 4595, survivors 2)
+- Luther Psalter (2/4): 42038 notes · TVD 0.0154 GERMAN FREQUENCY · NO KEY (conc 8.2%) · MUSICAL PHRASE (reps 4277, survivors 2)
+- Luther Psalter (3/4): 41953 notes · TVD 0.0166 GERMAN FREQUENCY · NO KEY (conc 46.9%) · MUSICAL PHRASE (reps 4392, survivors 1)
+- Luther Psalter (4/4): 41985 notes · TVD 0.0142 GERMAN FREQUENCY · NO KEY (conc 68.8%) · MUSICAL PHRASE (reps 4277, survivors 1)
+- Luther Psalter..Matthäus: 41516 notes · TVD 0.01 GERMAN FREQUENCY · NO KEY (conc 75.2%) · MUSICAL PHRASE (reps 3866, survivors 7)
+- Luther Matthäus: 40885 notes · TVD 0.006 GERMAN FREQUENCY · NO KEY (conc 7.2%) · MUSICAL PHRASE (reps 4005, survivors 7)
+- Luther Matthäus..Markus: 41214 notes · TVD 0.0088 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 4010, survivors 8)
+- Luther Markus: 40230 notes · TVD 0.0156 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 4216, survivors 8)
+- Luther Markus..Lukas: 40742 notes · TVD 0.0211 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 3967, survivors 7)
+- Luther Lukas: 40027 notes · TVD 0.0074 GERMAN FREQUENCY · NO KEY (conc 1.9%) · MUSICAL PHRASE (reps 3890, survivors 10)
+- Luther Lukas..Johannes: 40719 notes · TVD 0.0081 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 4153, survivors 4)
+- Luther Johannes: 39966 notes · TVD 0.0289 GERMAN FREQUENCY · NO KEY (conc 24.9%) · MUSICAL PHRASE (reps 4455, survivors 10)
+- Luther Johannes..Apostelgeschichte: 40190 notes · TVD 0.032 GERMAN FREQUENCY · NO KEY (conc 40.0%) · MUSICAL PHRASE (reps 4242, survivors 1)
+- Luther Apostelgeschichte (1/2): 41618 notes · TVD 0.0177 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 4377, survivors 10)
+- Luther Apostelgeschichte (2/2): 42458 notes · TVD 0.0203 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 4597, survivors 4)
+- Luther Apostelgeschichte..Römer: 42832 notes · TVD 0.006 GERMAN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 4428, survivors 0)
+- Luther Römer..Korinther: 42883 notes · TVD 0.0209 GERMAN FREQUENCY · NO KEY (conc 66.4%) · PROSE REPEATS ONLY (reps 4677, survivors 0)
+- Luther Korinther: 42599 notes · TVD 0.019 GERMAN FREQUENCY · NO KEY (conc 47.9%) · MUSICAL PHRASE (reps 4504, survivors 2)
+- Luther Korinther..Philipper: 43030 notes · TVD 0.0143 GERMAN FREQUENCY · NO KEY (conc 23.0%) · MUSICAL PHRASE (reps 4577, survivors 1)
+- Luther Philipper..Titus: 44191 notes · TVD 0.0113 GERMAN FREQUENCY · NO KEY (conc 22.7%) · MUSICAL PHRASE (reps 4794, survivors 2)
+- Luther Titus..Jakobus: 43157 notes · TVD 0.0126 GERMAN FREQUENCY · NO KEY (conc 45.9%) · PROSE REPEATS ONLY (reps 4341, survivors 0)
+- Luther Jakobus..Offenbarung: 42325 notes · TVD 0.014 GERMAN FREQUENCY · NO KEY (conc 84.5%) · MUSICAL PHRASE (reps 4613, survivors 1)
+- Luther Offenbarung: 43184 notes · TVD 0.0326 GERMAN FREQUENCY · NO KEY (conc 10.8%) · PROSE REPEATS ONLY (reps 5190, survivors 0)
+- Faust 1 Zueignung..Studirzimmer: 43136 notes · TVD 0.0081 GERMAN FREQUENCY · NO KEY (conc 6.8%) · MUSICAL PHRASE (reps 3049, survivors 5)
+- Faust 1 Studirzimmer..Der Nachbarinn Haus: 40868 notes · TVD 0.0113 GERMAN FREQUENCY · NO KEY (conc 74.3%) · MUSICAL PHRASE (reps 2715, survivors 1)
+- Faust 1 Der Nachbarinn Haus..Trüber Tag. Feld: 48010 notes · TVD 0.0145 GERMAN FREQUENCY · NO KEY (conc 44.7%) · PROSE REPEATS ONLY (reps 3541, survivors 0)
+- Faust 2 Anmuthige Gegend..Lustgarten: 43955 notes · TVD 0.0039 GERMAN FREQUENCY · NO KEY (conc 64.0%) · PROSE REPEATS ONLY (reps 3035, survivors 0)
+- Faust 2 Lustgarten..Am obern Peneios wie zuvor: 44116 notes · TVD 0.0107 GERMAN FREQUENCY · NO KEY (conc 63.1%) · MUSICAL PHRASE (reps 3096, survivors 2)
+- Faust 2 Am obern Peneios wie zuvor..Vor dem Palaste des Menelas zu Sparta: 45734 notes · TVD 0.0143 GERMAN FREQUENCY · NO KEY (conc 46.0%) · MUSICAL PHRASE (reps 3254, survivors 1)
+- Faust 2 Vor dem Palaste des Menelas zu Sparta..Auf dem Vorgebirg: 45275 notes · TVD 0.011 GERMAN FREQUENCY · NO KEY (conc 27.8%) · PROSE REPEATS ONLY (reps 3155, survivors 0)
+- Faust 2 Auf dem Vorgebirg..Bergschluchten, Wald, Fels, Einöde: 43308 notes · TVD 0.0108 GERMAN FREQUENCY · NO KEY (conc 40.5%) · MUSICAL PHRASE (reps 2957, survivors 1)
+READING VERDICT: UNBUILT as a hidden ABC tune (arm1_order)
+  key-holds: 0; not-frequency: 0; musical-phrase units: 24; survivors total: 98
+  SURVIVOR [Luther Psalter (1/4)] EGGGDEGECAAGDEGBEDDEG len 21 x3 — Luther Psalter (1/4) quarter 1 — zurückkehren und zuschanden werden
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter (1/4)] DEGECAAGDEGBEDDEG len 17 x4 — Luther Psalter (1/4) quarter 1 — und zuschanden werden
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter (2/4)] EGECAAGDEGBEDDEGDBE len 19 x5 — Luther Psalter (2/4) quarter 1 — zuschanden werden die
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter (2/4)] EGECAAGDEGBEDDEG len 16 x8 — Luther Psalter (2/4) quarter 1 — zuschanden werden
+    HYBRID — verbatim share: 7/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter (3/4)] GGDEEBGE len 8 x23 — Luther Psalter (3/4) quarter 1 — und seine
+    HYBRID — verbatim share: 15/23 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 929.16 (baseline: letter-shuffle max 6, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Psalter (4/4)] DEGGEEBGEG len 10 x28 — Luther Psalter (4/4) quarter 2 — Denn seine Gnade
+    HYBRID — verbatim share: 27/28 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 27.6 (baseline: letter-shuffle max 3, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter..Matthäus] GGDEBDACAE len 10 x22 — Luther Psalter..Matthäus quarter 1 — und sprachen
+    HYBRID — verbatim share: 15/22 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 28.17 (baseline: letter-shuffle max 3, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Psalter..Matthäus] GGDEBDACA len 9 x33 — Luther Psalter..Matthäus quarter 1 — und sprach
+    HYBRID — verbatim share: 26/33 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 157.86 (baseline: letter-shuffle max 3, word-shuffle max 16, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Psalter..Matthäus] DEBDACAEG len 9 x17 — Luther Psalter..Matthäus quarter 1 — und sprachen
+    HYBRID — verbatim share: 8/17 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 157.86 (baseline: letter-shuffle max 3, word-shuffle max 16, controls seed 777, 10+10) · RESIDUE: 9 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Psalter..Matthäus] DEBDACAE len 8 x25 — Luther Psalter..Matthäus quarter 1 — und sprachen
+    HYBRID — verbatim share: 17/25 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 884.81 (baseline: letter-shuffle max 6, word-shuffle max 23, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Psalter..Matthäus] EBDACAEGBA len 10 x16 — Luther Psalter..Matthäus quarter 1 — sprachen Wo
+    HYBRID — verbatim share: 13/16 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 28.17 (baseline: letter-shuffle max 3, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Psalter..Matthäus] EBDACAEGB len 9 x19 — Luther Psalter..Matthäus quarter 1 — sprachen Wo
+    HYBRID — verbatim share: 13/19 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 157.86 (baseline: letter-shuffle max 3, word-shuffle max 16, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Psalter..Matthäus] EBDACAEG len 8 x29 — Luther Psalter..Matthäus quarter 1 — sprachen
+    HYBRID — verbatim share: 15/29 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 884.81 (baseline: letter-shuffle max 6, word-shuffle max 23, controls seed 777, 10+10) · RESIDUE: 14 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] EBDACAEGBA len 10 x56 — Luther Matthäus quarter 1 — sprach zu ihnen
+    HYBRID — verbatim share: 51/56 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 24.2 (baseline: letter-shuffle max 4, word-shuffle max 34, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] DEBDACAEGBA len 11 x44 — Luther Matthäus quarter 1 — aber sprach zu ihnen
+    HYBRID — verbatim share: 39/44 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.27 (baseline: letter-shuffle max 3, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] EGGDEBDACAEG len 12 x19 — Luther Matthäus quarter 1 — antwortete und sprach zu
+    HYBRID — verbatim share: 14/19 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.75 (baseline: letter-shuffle max 2, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] EGGDEBDACAE len 11 x22 — Luther Matthäus quarter 1 — antwortete und sprach zu
+    HYBRID — verbatim share: 18/22 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.27 (baseline: letter-shuffle max 3, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] EABFFEEDEBCA len 12 x16 — Luther Matthäus quarter 1 — des Himmelreichs
+    HYBRID — verbatim share: 13/16 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.75 (baseline: letter-shuffle max 2, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] ABEDAGFBADFEF len 13 x10 — Luther Matthäus quarter 2 — aber antwortete
+    HYBRID — verbatim share: 7/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.13 (baseline: letter-shuffle max 2, word-shuffle max 8, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] ABEDAGFBADFE len 12 x11 — Luther Matthäus quarter 2 — aber antwortete
+    HYBRID — verbatim share: 7/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.75 (baseline: letter-shuffle max 2, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] EBDACAEGBA len 10 x39 — Luther Matthäus..Markus quarter 1 — sprach zu ihnen
+    HYBRID — verbatim share: 34/39 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 24.55 (baseline: letter-shuffle max 2, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] EBDACAEGB len 9 x42 — Luther Matthäus..Markus quarter 1 — sprach zu ihnen
+    HYBRID — verbatim share: 35/42 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 139.32 (baseline: letter-shuffle max 3, word-shuffle max 21, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] DEBDACAEGBA len 11 x30 — Luther Matthäus..Markus quarter 1 — Er sprach zu ihnen
+    HYBRID — verbatim share: 27/30 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.33 (baseline: letter-shuffle max 2, word-shuffle max 18, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] DEBDACAEGB len 10 x33 — Luther Matthäus..Markus quarter 1 — Er sprach zu ihnen
+    HYBRID — verbatim share: 28/33 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 24.55 (baseline: letter-shuffle max 2, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] GGDEBDACAEGB len 12 x19 — Luther Matthäus..Markus quarter 1 — und sprach zu ihnen
+    HYBRID — verbatim share: 14/19 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.76 (baseline: letter-shuffle max 2, word-shuffle max 17, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] ECADBFFGEEEADFEGG len 17 x14 — Luther Matthäus..Markus quarter 1 — Schriftgelehrten und
+    HYBRID — verbatim share: 8/14 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] ECADBFFGEEEADFEG len 16 x15 — Luther Matthäus..Markus quarter 1 — Schriftgelehrten
+    HYBRID — verbatim share: 8/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 12, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] EGGDEBDACA len 10 x21 — Luther Matthäus..Markus quarter 1 — besonders und sprachen
+    HYBRID — verbatim share: 17/21 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 24.55 (baseline: letter-shuffle max 2, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus] DEBDACAEGBA len 11 x63 — Luther Markus quarter 1 — er sprach zu ihnen
+    HYBRID — verbatim share: 61/63 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.12 (baseline: letter-shuffle max 2, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus] EBDACAEGBA len 10 x69 — Luther Markus quarter 1 — sprach zu ihnen
+    HYBRID — verbatim share: 67/69 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 23.38 (baseline: letter-shuffle max 3, word-shuffle max 34, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus] BDACAEGB len 8 x70 — Luther Markus quarter 1 — sprach zu ihnen
+    HYBRID — verbatim share: 67/70 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 752.85 (baseline: letter-shuffle max 4, word-shuffle max 44, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus] GGDEBDACAEGBA len 13 x44 — Luther Markus quarter 1 — und sprach zu ihnen
+    HYBRID — verbatim share: 42/44 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.13 (baseline: letter-shuffle max 0, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus] EDAGFBADFEF len 11 x15 — Luther Markus quarter 1 — er antwortete
+    HYBRID — verbatim share: 0/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.12 (baseline: letter-shuffle max 2, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 15 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus] EGGDEBDACAEGBA len 14 x21 — Luther Markus quarter 1 — Lehre und sprachen Woher
+    HYBRID — verbatim share: 20/21 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Markus] GGGDEBDACAE len 11 x19 — Luther Markus quarter 1 — hinein und sprach zu
+    HYBRID — verbatim share: 10/19 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.12 (baseline: letter-shuffle max 2, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 9 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus] GGDECADBFFGEEEADFE len 18 x6 — Luther Markus quarter 1 — und Schriftgelehrten
+    HYBRID — verbatim share: 5/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Markus..Lukas] DEBDACAEGB len 10 x43 — Luther Markus..Lukas quarter 1 — Und sprach zu ihnen
+    HYBRID — verbatim share: 33/43 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 24.84 (baseline: letter-shuffle max 2, word-shuffle max 24, controls seed 777, 10+10) · RESIDUE: 10 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus..Lukas] GGDEBDACAEGB len 12 x33 — Luther Markus..Lukas quarter 1 — Und sprach zu ihnen
+    HYBRID — verbatim share: 24/33 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.78 (baseline: letter-shuffle max 2, word-shuffle max 12, controls seed 777, 10+10) · RESIDUE: 9 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus..Lukas] GGDEBDACAEG len 11 x44 — Luther Markus..Lukas quarter 1 — Und sprach zu
+    HYBRID — verbatim share: 29/44 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.39 (baseline: letter-shuffle max 2, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 15 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus..Lukas] GGDEBDACAE len 10 x47 — Luther Markus..Lukas quarter 1 — Und sprach zu
+    HYBRID — verbatim share: 32/47 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 24.84 (baseline: letter-shuffle max 2, word-shuffle max 24, controls seed 777, 10+10) · RESIDUE: 15 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus..Lukas] FEGGDEBDACAEGBA len 15 x11 — Luther Markus..Lukas quarter 1 — antwortete und sprach zu ihnen
+    HYBRID — verbatim share: 10/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 8, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Markus..Lukas] AGFBADFEFEG len 11 x15 — Luther Markus..Lukas quarter 1 — antworteten
+    HYBRID — verbatim share: 13/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.39 (baseline: letter-shuffle max 2, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus..Lukas] BADEBGEA len 8 x74 — Luther Markus..Lukas quarter 2 — war eine Antwort
+    HYBRID — verbatim share: 73/74 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 794.33 (baseline: letter-shuffle max 5, word-shuffle max 29, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Lukas] FEGGDEBDACA len 11 x11 — Luther Lukas quarter 1 — antwortete und sprach
+    HYBRID — verbatim share: 10/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 3.8 (baseline: letter-shuffle max 2, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Lukas] EGGDEBDACAEG len 12 x11 — Luther Lukas quarter 1 — antwortete und sprach zu
+    HYBRID — verbatim share: 10/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.67 (baseline: letter-shuffle max 2, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Lukas] EGGDEBDACAE len 11 x13 — Luther Lukas quarter 1 — antwortete und sprach zu
+    HYBRID — verbatim share: 12/13 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 3.8 (baseline: letter-shuffle max 2, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Lukas] EGGDEBDACA len 10 x22 — Luther Lukas quarter 1 — antwortete und sprach
+    HYBRID — verbatim share: 21/22 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 21.72 (baseline: letter-shuffle max 2, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Lukas] GGDEBDACAEGBA len 13 x19 — Luther Lukas quarter 1 — und sprach zu ihm
+    HYBRID — verbatim share: 18/19 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.12 (baseline: letter-shuffle max 0, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Lukas] DEBDACAEGBA len 11 x37 — Luther Lukas quarter 1 — und sprach zu ihm
+    HYBRID — verbatim share: 36/37 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 3.8 (baseline: letter-shuffle max 2, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Lukas] DEBDACAEG len 9 x54 — Luther Lukas quarter 1 — und sprach zu
+    HYBRID — verbatim share: 44/54 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 124.03 (baseline: letter-shuffle max 3, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 10 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas] DEBDACAE len 8 x59 — Luther Lukas quarter 1 — und sprach zu
+    HYBRID — verbatim share: 50/59 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 708.28 (baseline: letter-shuffle max 4, word-shuffle max 26, controls seed 777, 10+10) · RESIDUE: 9 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas] EBDACAEGBA len 10 x42 — Luther Lukas quarter 1 — sprach zu ihm
+    HYBRID — verbatim share: 41/42 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 21.72 (baseline: letter-shuffle max 2, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Lukas] EBDACAEG len 8 x63 — Luther Lukas quarter 1 — sprach zu
+    HYBRID — verbatim share: 49/63 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 708.28 (baseline: letter-shuffle max 4, word-shuffle max 26, controls seed 777, 10+10) · RESIDUE: 14 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas..Johannes] GGDEBDACA len 9 x76 — Luther Lukas..Johannes quarter 1 — und sprach
+    HYBRID — verbatim share: 56/76 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 134.72 (baseline: letter-shuffle max 3, word-shuffle max 23, controls seed 777, 10+10) · RESIDUE: 20 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas..Johannes] ABEDEBDACAEG len 12 x15 — Luther Lukas..Johannes quarter 1 — aber sprach zu
+    HYBRID — verbatim share: 10/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.74 (baseline: letter-shuffle max 2, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas..Johannes] ABEDEBDACAE len 11 x17 — Luther Lukas..Johannes quarter 1 — aber sprach zu
+    HYBRID — verbatim share: 13/17 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.18 (baseline: letter-shuffle max 2, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas..Johannes] GGGDEBDACA len 10 x30 — Luther Lukas..Johannes quarter 1 — ihn und sprach
+    HYBRID — verbatim share: 17/30 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 23.72 (baseline: letter-shuffle max 2, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 13 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] EGGGDEBDACAEG len 13 x11 — Luther Johannes quarter 1 — nachfolgen und sprach zu
+    HYBRID — verbatim share: 9/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.09 (baseline: letter-shuffle max 0, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] GGGDEBDACAEG len 12 x13 — Luther Johannes quarter 1 — nachfolgen und sprach zu
+    HYBRID — verbatim share: 11/13 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.5 (baseline: letter-shuffle max 2, word-shuffle max 11, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] GGDEBDACAEG len 11 x44 — Luther Johannes quarter 1 — und sprach zu
+    HYBRID — verbatim share: 24/44 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 2.92 (baseline: letter-shuffle max 2, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 20 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] GGDEBDACA len 9 x57 — Luther Johannes quarter 1 — und sprach
+    HYBRID — verbatim share: 33/57 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 99.95 (baseline: letter-shuffle max 3, word-shuffle max 50, controls seed 777, 10+10) · RESIDUE: 24 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] DEBDACAEG len 9 x57 — Luther Johannes quarter 1 — und sprach zu
+    HYBRID — verbatim share: 30/57 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 99.95 (baseline: letter-shuffle max 3, word-shuffle max 50, controls seed 777, 10+10) · RESIDUE: 27 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] EBDACAEG len 8 x103 — Luther Johannes quarter 1 — sprach zu
+    HYBRID — verbatim share: 64/103 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 584.43 (baseline: letter-shuffle max 5, word-shuffle max 72, controls seed 777, 10+10) · RESIDUE: 39 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] AGFBADFEFEGG len 12 x23 — Luther Johannes quarter 1 — antwortete und
+    HYBRID — verbatim share: 19/23 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.5 (baseline: letter-shuffle max 2, word-shuffle max 11, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] AGFBADFEFEG len 11 x29 — Luther Johannes quarter 1 — antwortete und
+    HYBRID — verbatim share: 19/29 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 2.92 (baseline: letter-shuffle max 2, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 10 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] DEEFEGECAEGEAAG len 15 x8 — Luther Johannes quarter 1 — des Menschen Sohn
+    HYBRID — verbatim share: 7/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Johannes] CADEEFEGECAEGEAAG len 17 x3 — Luther Johannes quarter 1 — nämlich des Menschen Sohn
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Johannes..Apostelgeschichte] EBDACAEG len 8 x40 — Luther Johannes..Apostelgeschichte quarter 1 — sprachen
+    HYBRID — verbatim share: 24/40 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 593.84 (baseline: letter-shuffle max 4, word-shuffle max 32, controls seed 777, 10+10) · RESIDUE: 16 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] FEGGGDEBDACAE len 13 x8 — Luther Apostelgeschichte (1/2) quarter 1 — beteten und sprachen
+    HYBRID — verbatim share: 7/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.16 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] EGGGDEBDACAE len 12 x10 — Luther Apostelgeschichte (1/2) quarter 1 — beteten und sprachen
+    HYBRID — verbatim share: 8/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.9 (baseline: letter-shuffle max 2, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] GGGDEBDACAEG len 12 x9 — Luther Apostelgeschichte (1/2) quarter 1 — beteten und sprachen
+    HYBRID — verbatim share: 8/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.9 (baseline: letter-shuffle max 2, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] GGDEBDACAE len 10 x27 — Luther Apostelgeschichte (1/2) quarter 1 — und sprachen
+    HYBRID — verbatim share: 17/27 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 28.33 (baseline: letter-shuffle max 2, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 10 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] GGDEBDACA len 9 x41 — Luther Apostelgeschichte (1/2) quarter 1 — und sprachen
+    HYBRID — verbatim share: 24/41 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 158.77 (baseline: letter-shuffle max 3, word-shuffle max 22, controls seed 777, 10+10) · RESIDUE: 17 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] DEBDACAEGBA len 11 x14 — Luther Apostelgeschichte (1/2) quarter 1 — und sprachen Was
+    HYBRID — verbatim share: 13/14 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 5.05 (baseline: letter-shuffle max 2, word-shuffle max 8, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] DEBDACAEG len 9 x34 — Luther Apostelgeschichte (1/2) quarter 1 — und sprachen
+    HYBRID — verbatim share: 19/34 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 158.77 (baseline: letter-shuffle max 3, word-shuffle max 22, controls seed 777, 10+10) · RESIDUE: 15 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] DEBDACAE len 8 x47 — Luther Apostelgeschichte (1/2) quarter 1 — und sprachen
+    HYBRID — verbatim share: 27/47 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 889.83 (baseline: letter-shuffle max 6, word-shuffle max 29, controls seed 777, 10+10) · RESIDUE: 20 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] EBDACAEGBA len 10 x19 — Luther Apostelgeschichte (1/2) quarter 1 — sprach zu ihnen
+    HYBRID — verbatim share: 18/19 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 28.33 (baseline: letter-shuffle max 2, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] EBDACAEG len 8 x45 — Luther Apostelgeschichte (1/2) quarter 1 — sprachen
+    HYBRID — verbatim share: 21/45 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 889.83 (baseline: letter-shuffle max 6, word-shuffle max 29, controls seed 777, 10+10) · RESIDUE: 24 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (2/2)] GEGCEDGEAEEFGGDABEDAGFBADFE len 27 x2 — Luther Apostelgeschichte (2/2) quarter 1 — gen Jerusalem und überantworteten
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=27: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (2/2)] CGDEGGGDGAFFEEFADCAFBGE len 23 x2 — Luther Apostelgeschichte (2/2) quarter 1 — Juden und gottesfürchtige
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (2/2)] DEBDACAEG len 9 x26 — Luther Apostelgeschichte (2/2) quarter 1 — widersprachen
+    HYBRID — verbatim share: 14/26 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 165.1 (baseline: letter-shuffle max 3, word-shuffle max 22, controls seed 777, 10+10) · RESIDUE: 12 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (2/2)] DEBDACAE len 8 x31 — Luther Apostelgeschichte (2/2) quarter 1 — widersprachen
+    HYBRID — verbatim share: 0/31 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 925.38 (baseline: letter-shuffle max 5, word-shuffle max 29, controls seed 777, 10+10) · RESIDUE: 31 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Korinther] GEFEBGDE len 8 x26 — Luther Korinther quarter 1 — Gemeinde
+    HYBRID — verbatim share: 15/26 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 759.35 (baseline: letter-shuffle max 5, word-shuffle max 25, controls seed 777, 10+10) · RESIDUE: 11 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Korinther] BEGGBADEGEAFFEGDAFF len 19 x3 — Luther Korinther quarter 1 — wenn ihr zusammen kommt
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Korinther..Philipper] EEAAGGEEBGF len 11 x18 — Luther Korinther..Philipper quarter 1 — das Evangelium
+    HYBRID — verbatim share: 11/18 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 3.9 (baseline: letter-shuffle max 2, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Philipper..Titus] EEGCADBEF len 9 x33 — Luther Philipper..Titus quarter 1 — Jesu Christi
+    HYBRID — verbatim share: 0/33 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 166.54 (baseline: letter-shuffle max 3, word-shuffle max 16, controls seed 777, 10+10) · RESIDUE: 33 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Philipper..Titus] EGCADBEF len 8 x34 — Luther Philipper..Titus quarter 1 — Jesu Christi
+    HYBRID — verbatim share: 0/34 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 940.87 (baseline: letter-shuffle max 5, word-shuffle max 30, controls seed 777, 10+10) · RESIDUE: 34 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Jakobus..Offenbarung] EEGCADBE len 8 x30 — Luther Jakobus..Offenbarung quarter 1 — Jesu Christi
+    HYBRID — verbatim share: 0/30 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 899.14 (baseline: letter-shuffle max 5, word-shuffle max 24, controls seed 777, 10+10) · RESIDUE: 30 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 1 Zueignung..Studirzimmer] EGAGGEGBEBCD len 12 x4 — Faust 1 Zueignung..Studirzimmer quarter 1 — wilden Augenblicks
+    HYBRID — verbatim share: 0/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.61 (baseline: letter-shuffle max 2, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 1 Zueignung..Studirzimmer] DBEFEGECAEGE len 12 x5 — Faust 1 Zueignung..Studirzimmer quarter 1 — die Menſchen zu
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.61 (baseline: letter-shuffle max 2, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Faust 1 Zueignung..Studirzimmer] EFEGECAEGE len 10 x9 — Faust 1 Zueignung..Studirzimmer quarter 1 — die Menſchen zu
+    HYBRID — verbatim share: 5/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 20.6 (baseline: letter-shuffle max 2, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 1 Zueignung..Studirzimmer] EFEGECAEG len 9 x18 — Faust 1 Zueignung..Studirzimmer quarter 1 — die Menſchen
+    HYBRID — verbatim share: 13/18 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 120.05 (baseline: letter-shuffle max 3, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 1 Zueignung..Studirzimmer] EEFEGECAEG len 10 x6 — Faust 1 Zueignung..Studirzimmer quarter 1 — Des Menſchen
+    HYBRID — verbatim share: 4/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 20.6 (baseline: letter-shuffle max 2, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 1 Studirzimmer..Der Nachbarinn Haus] BCAGBCAF len 8 x15 — Faust 1 Studirzimmer..Der Nachbarinn Haus quarter 1 — ich nicht
+    HYBRID — verbatim share: 7/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 579.17 (baseline: letter-shuffle max 4, word-shuffle max 12, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 2 Lustgarten..Am obern Peneios wie zuvor] EBCAEGGEEFAEFEGBBEE len 19 x2 — Faust 2 Lustgarten..Am obern Peneios wie zuvor quarter 1 — deutlichen Gestalten will
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Faust 2 Lustgarten..Am obern Peneios wie zuvor] BCAGBCAF len 8 x15 — Faust 2 Lustgarten..Am obern Peneios wie zuvor quarter 1 — mich nichts
+    HYBRID — verbatim share: 10/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 722.06 (baseline: letter-shuffle max 5, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 2 Am obern Peneios wie zuvor..Vor dem Palaste des Menelas zu Sparta] GEEBCAEG len 8 x16 — Faust 2 Am obern Peneios wie zuvor..Vor dem Palaste des Menelas zu Sparta quarter 1 — Gleichen
+    HYBRID — verbatim share: 0/16 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 832.21 (baseline: letter-shuffle max 5, word-shuffle max 15, controls seed 777, 10+10) · RESIDUE: 16 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 2 Auf dem Vorgebirg..Bergschluchten, Wald, Fels, Einöde] EECAEACAFGEBAGGEG len 17 x2 — Faust 2 Auf dem Vorgebirg..Bergschluchten, Wald, Fels, Einöde quarter 1 — diese Schlacht gewonnen
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+
+#### ARM 2 · VALUE (Agrippa on German, DERIVED) ####
+Pooled Luther-core+Faust: 1290708 notes · A 14.2% · B 18.9% · C 12.3% · D 12.4% · E 28.0% · F 11.2% · G 2.9%
+Pooled luther: 943345 notes · A 14.0% · B 18.8% · C 11.9% · D 13.0% · E 28.8% · F 10.8% · G 2.8%
+Pooled faust: 347363 notes · A 14.7% · B 19.3% · C 13.4% · D 11.0% · E 26.1% · F 12.4% · G 3.1%
+Frequency Court: pooled other blocks of the same work.
+- Luther Psalter (1/4): 40921 notes · TVD 0.0274 GERMAN FREQUENCY · NO KEY (conc 69.3%) · MUSICAL PHRASE (reps 4489, survivors 2)
+- Luther Psalter (2/4): 41330 notes · TVD 0.0165 GERMAN FREQUENCY · NO KEY (conc 88.2%) · MUSICAL PHRASE (reps 4280, survivors 3)
+- Luther Psalter (3/4): 41207 notes · TVD 0.0137 GERMAN FREQUENCY · NO KEY (conc 100.0%) · MUSICAL PHRASE (reps 4329, survivors 1)
+- Luther Psalter (4/4): 41158 notes · TVD 0.0239 GERMAN FREQUENCY · NO KEY (conc 81.5%) · MUSICAL PHRASE (reps 4339, survivors 4)
+- Luther Psalter..Matthäus: 40857 notes · TVD 0.0087 GERMAN FREQUENCY · NO KEY (conc 23.5%) · MUSICAL PHRASE (reps 3736, survivors 2)
+- Luther Matthäus: 40157 notes · TVD 0.0122 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 3955, survivors 5)
+- Luther Matthäus..Markus: 40447 notes · TVD 0.0111 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 3978, survivors 3)
+- Luther Markus: 39482 notes · TVD 0.0152 GERMAN FREQUENCY · NO KEY (conc 8.2%) · MUSICAL PHRASE (reps 4240, survivors 2)
+- Luther Markus..Lukas: 39999 notes · TVD 0.018 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 3876, survivors 1)
+- Luther Lukas: 39271 notes · TVD 0.011 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 3889, survivors 2)
+- Luther Lukas..Johannes: 39918 notes · TVD 0.0123 GERMAN FREQUENCY · NO KEY (conc 1.5%) · MUSICAL PHRASE (reps 4095, survivors 6)
+- Luther Johannes: 39087 notes · TVD 0.0274 GERMAN FREQUENCY · NO KEY (conc 43.4%) · MUSICAL PHRASE (reps 4375, survivors 6)
+- Luther Johannes..Apostelgeschichte: 39341 notes · TVD 0.0286 GERMAN FREQUENCY · NO KEY (conc 51.0%) · PROSE REPEATS ONLY (reps 4188, survivors 0)
+- Luther Apostelgeschichte (1/2): 40947 notes · TVD 0.0232 GERMAN FREQUENCY · NO KEY (conc 13.8%) · MUSICAL PHRASE (reps 4277, survivors 3)
+- Luther Apostelgeschichte (2/2): 41762 notes · TVD 0.0238 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 4565, survivors 2)
+- Luther Apostelgeschichte..Römer: 41993 notes · TVD 0.0126 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 4392, survivors 1)
+- Luther Römer..Korinther: 42001 notes · TVD 0.0229 GERMAN FREQUENCY · NO KEY (conc 43.0%) · PROSE REPEATS ONLY (reps 4509, survivors 0)
+- Luther Korinther: 41735 notes · TVD 0.0236 GERMAN FREQUENCY · NO KEY (conc 41.3%) · MUSICAL PHRASE (reps 4404, survivors 2)
+- Luther Korinther..Philipper: 42243 notes · TVD 0.02 GERMAN FREQUENCY · NO KEY (conc 34.1%) · MUSICAL PHRASE (reps 4349, survivors 1)
+- Luther Philipper..Titus: 43337 notes · TVD 0.0114 GERMAN FREQUENCY · NO KEY (conc 11.7%) · MUSICAL PHRASE (reps 4593, survivors 4)
+- Luther Titus..Jakobus: 42365 notes · TVD 0.0088 GERMAN FREQUENCY · NO KEY (conc 26.9%) · MUSICAL PHRASE (reps 4191, survivors 1)
+- Luther Jakobus..Offenbarung: 41396 notes · TVD 0.0165 GERMAN FREQUENCY · NO KEY (conc 83.2%) · PROSE REPEATS ONLY (reps 4495, survivors 0)
+- Luther Offenbarung: 42391 notes · TVD 0.0409 GERMAN FREQUENCY · NO KEY (conc 38.7%) · MUSICAL PHRASE (reps 5100, survivors 1)
+- Faust 1 Zueignung..Studirzimmer: 42278 notes · TVD 0.0164 GERMAN FREQUENCY · NO KEY (conc 87.3%) · MUSICAL PHRASE (reps 3022, survivors 3)
+- Faust 1 Studirzimmer..Der Nachbarinn Haus: 40047 notes · TVD 0.0084 GERMAN FREQUENCY · NO KEY (conc 86.8%) · MUSICAL PHRASE (reps 2717, survivors 1)
+- Faust 1 Der Nachbarinn Haus..Trüber Tag. Feld: 47077 notes · TVD 0.0161 GERMAN FREQUENCY · NO KEY (conc 58.4%) · PROSE REPEATS ONLY (reps 3526, survivors 0)
+- Faust 2 Anmuthige Gegend..Lustgarten: 43039 notes · TVD 0.0117 GERMAN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 2880, survivors 0)
+- Faust 2 Lustgarten..Am obern Peneios wie zuvor: 43196 notes · TVD 0.0089 GERMAN FREQUENCY · NO KEY (conc 65.0%) · MUSICAL PHRASE (reps 3042, survivors 1)
+- Faust 2 Am obern Peneios wie zuvor..Vor dem Palaste des Menelas zu Sparta: 44834 notes · TVD 0.0129 GERMAN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 2955, survivors 0)
+- Faust 2 Vor dem Palaste des Menelas zu Sparta..Auf dem Vorgebirg: 44408 notes · TVD 0.0087 GERMAN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 2992, survivors 0)
+- Faust 2 Auf dem Vorgebirg..Bergschluchten, Wald, Fels, Einöde: 42484 notes · TVD 0.0068 GERMAN FREQUENCY · NO KEY (conc 17.8%) · PROSE REPEATS ONLY (reps 2845, survivors 0)
+READING VERDICT: UNBUILT as a hidden ABC tune (arm2_value)
+  key-holds: 0; not-frequency: 0; musical-phrase units: 23; survivors total: 57
+  SURVIVOR [Luther Psalter (1/4)] GABBFAFE len 8 x40 — Luther Psalter (1/4) quarter 1 — Gottlosen
+    HYBRID — verbatim share: 0/40 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 1202.1 (baseline: letter-shuffle max 8, word-shuffle max 39, controls seed 777, 10+10) · RESIDUE: 40 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Psalter (1/4)] EEDEDCDFCAAEDEEECDEE len 20 x3 — Luther Psalter (1/4) quarter 1 — zurückkehren und zuschanden werden
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter (2/4)] CDFCAAEDEEECDEEDBE len 18 x5 — Luther Psalter (2/4) quarter 1 — zuschanden werden die
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter (2/4)] CDFCAAEDEEECDEED len 16 x6 — Luther Psalter (2/4) quarter 1 — zuschanden werden die
+    HYBRID — verbatim share: 5/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter (2/4)] CDFCAAEDEEECDEE len 15 x8 — Luther Psalter (2/4) quarter 1 — zuschanden werden
+    HYBRID — verbatim share: 7/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter (3/4)] DEDFEBEE len 8 x22 — Luther Psalter (3/4) quarter 1 — und seine
+    HYBRID — verbatim share: 15/22 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 1185.18 (baseline: letter-shuffle max 7, word-shuffle max 18, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Psalter (4/4)] EDACDEBEEBAEGEFBCAB len 19 x3 — Luther Psalter (4/4) quarter 3 — flehe vor deinem Angesichte
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter (4/4)] EEFEBEEGDBE len 11 x28 — Luther Psalter (4/4) quarter 1 — müssen seine Güter
+    HYBRID — verbatim share: 27/28 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 8.46 (baseline: letter-shuffle max 2, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter (4/4)] EEEFEBEE len 8 x29 — Luther Psalter (4/4) quarter 2 — verdrießen seine
+    HYBRID — verbatim share: 28/29 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 1286.24 (baseline: letter-shuffle max 9, word-shuffle max 26, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter (4/4)] DEEEFEBEE len 9 x28 — Luther Psalter (4/4) quarter 2 — Denn seine
+    HYBRID — verbatim share: 27/28 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 240.99 (baseline: letter-shuffle max 4, word-shuffle max 24, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter..Matthäus] CEDGEBEBACABBACABCEDG len 21 x3 — Luther Psalter..Matthäus quarter 1 — zeugete Jakob Jakob zeugete
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter..Matthäus] DEDFDCACA len 9 x33 — Luther Psalter..Matthäus quarter 1 — und sprach
+    HYBRID — verbatim share: 26/33 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 178.7 (baseline: letter-shuffle max 4, word-shuffle max 17, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] DEDFDCACAE len 10 x34 — Luther Matthäus quarter 1 — und sprachen
+    HYBRID — verbatim share: 29/34 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 28.48 (baseline: letter-shuffle max 3, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] EBEEABBDEGFBEEGECBCAB len 21 x3 — Luther Matthäus quarter 1 — geben am Jüngsten Gericht
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Matthäus] AEBACBEBE len 9 x34 — Luther Matthäus quarter 1 — antworteten
+    HYBRID — verbatim share: 29/34 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 158.37 (baseline: letter-shuffle max 4, word-shuffle max 33, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] BEDEDFDCACA len 11 x23 — Luther Matthäus quarter 1 — antwortete und sprach
+    HYBRID — verbatim share: 21/23 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 5.12 (baseline: letter-shuffle max 2, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] FABBBEFCEBCA len 12 x16 — Luther Matthäus quarter 1 — des Himmelreichs
+    HYBRID — verbatim share: 13/16 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.92 (baseline: letter-shuffle max 2, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] DEDFDCACAEE len 11 x22 — Luther Matthäus..Markus quarter 1 — und sprachen
+    HYBRID — verbatim share: 21/22 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 5.2 (baseline: letter-shuffle max 2, word-shuffle max 17, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] DEDFDCACAE len 10 x26 — Luther Matthäus..Markus quarter 1 — und sprachen
+    HYBRID — verbatim share: 21/26 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 28.92 (baseline: letter-shuffle max 3, word-shuffle max 18, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] FBDEFBEEFCAEEFAAEE len 18 x4 — Luther Matthäus..Markus quarter 1 — Zukunft des Menschensohnes
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Markus] DEDFDCACAE len 10 x20 — Luther Markus quarter 1 — und sprachen
+    HYBRID — verbatim share: 18/20 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 30.32 (baseline: letter-shuffle max 2, word-shuffle max 16, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus] DEDFCACBFBGEFEACBE len 18 x6 — Luther Markus quarter 1 — und Schriftgelehrten
+    HYBRID — verbatim share: 5/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Markus..Lukas] EDEDFDCACA len 10 x41 — Luther Markus..Lukas quarter 1 — zagen Und sprach
+    HYBRID — verbatim share: 32/41 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 27.82 (baseline: letter-shuffle max 2, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 9 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas] EDEDFDCACA len 10 x31 — Luther Lukas quarter 1 — antwortete und sprach
+    HYBRID — verbatim share: 26/31 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 29.04 (baseline: letter-shuffle max 2, word-shuffle max 11, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas] DEDFDCACAE len 10 x14 — Luther Lukas quarter 1 — und sprachen
+    HYBRID — verbatim share: 9/14 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 29.04 (baseline: letter-shuffle max 2, word-shuffle max 11, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas..Johannes] AEBACBEBE len 9 x21 — Luther Lukas..Johannes quarter 1 — antwortete
+    HYBRID — verbatim share: 13/21 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 164.95 (baseline: letter-shuffle max 6, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas..Johannes] DEDFDCACAEE len 11 x23 — Luther Lukas..Johannes quarter 1 — und spräche Es
+    HYBRID — verbatim share: 20/23 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 5.4 (baseline: letter-shuffle max 2, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas..Johannes] DEDFDCACAE len 10 x26 — Luther Lukas..Johannes quarter 1 — und spräche
+    HYBRID — verbatim share: 20/26 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 29.83 (baseline: letter-shuffle max 3, word-shuffle max 15, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas..Johannes] DEDFDCACA len 9 x77 — Luther Lukas..Johannes quarter 1 — und sprach
+    HYBRID — verbatim share: 56/77 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 164.95 (baseline: letter-shuffle max 6, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 21 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas..Johannes] EDEDFDCACAEE len 12 x15 — Luther Lukas..Johannes quarter 1 — Stimme und sprachen
+    HYBRID — verbatim share: 13/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.98 (baseline: letter-shuffle max 2, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas..Johannes] FDCACAEE len 8 x43 — Luther Lukas..Johannes quarter 1 — sprach Nein
+    HYBRID — verbatim share: 38/43 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 912.05 (baseline: letter-shuffle max 10, word-shuffle max 41, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] EDEDFDCACA len 10 x40 — Luther Johannes quarter 1 — nachfolgen und sprach
+    HYBRID — verbatim share: 27/40 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 28.03 (baseline: letter-shuffle max 3, word-shuffle max 23, controls seed 777, 10+10) · RESIDUE: 13 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] DEDFDCACAE len 10 x27 — Luther Johannes quarter 1 — und sprachen
+    HYBRID — verbatim share: 24/27 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 28.03 (baseline: letter-shuffle max 3, word-shuffle max 23, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] DEDFDCACA len 9 x57 — Luther Johannes quarter 1 — und sprach
+    HYBRID — verbatim share: 33/57 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 155.31 (baseline: letter-shuffle max 3, word-shuffle max 50, controls seed 777, 10+10) · RESIDUE: 24 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] DEFBEEFCAEEFAAEE len 16 x3 — Luther Johannes quarter 1 — des Menschen Sohn erhöhet
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Johannes] DEFBEEFCAEEFAAE len 15 x8 — Luther Johannes quarter 1 — des Menschen Sohn
+    HYBRID — verbatim share: 7/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Johannes] CADEFBEEFCAEEFAAE len 17 x3 — Luther Johannes quarter 1 — nämlich des Menschen Sohn
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] BEEDEDFDCACA len 12 x8 — Luther Apostelgeschichte (1/2) quarter 1 — beteten und sprachen
+    HYBRID — verbatim share: 7/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 1.06 (baseline: letter-shuffle max 2, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] EEDEDFDCACA len 11 x10 — Luther Apostelgeschichte (1/2) quarter 1 — beteten und sprachen
+    HYBRID — verbatim share: 8/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 5.83 (baseline: letter-shuffle max 2, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] DEDFDCACA len 9 x41 — Luther Apostelgeschichte (1/2) quarter 1 — und sprachen
+    HYBRID — verbatim share: 24/41 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 177.39 (baseline: letter-shuffle max 4, word-shuffle max 22, controls seed 777, 10+10) · RESIDUE: 17 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (2/2)] DECBAAEEBEEFBEDAEFBEB len 21 x2 — Luther Apostelgeschichte (2/2) quarter 1 — vermahneten sie daß sie bleiben
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (2/2)] BDDEEDEDGABBEFFDCCABBGE len 23 x2 — Luther Apostelgeschichte (2/2) quarter 1 — Juden und gottesfürchtige
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte..Römer] EGECECABBGCEBBD len 15 x8 — Luther Apostelgeschichte..Römer quarter 3 — die Gerechtigkeit die
+    HYBRID — verbatim share: 7/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Korinther] EEFAEDECE len 9 x18 — Luther Korinther quarter 1 — eines andern
+    HYBRID — verbatim share: 16/18 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 168.77 (baseline: letter-shuffle max 3, word-shuffle max 17, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Korinther] EEEBACCDFABBEECABB len 18 x3 — Luther Korinther quarter 1 — wenn ihr zusammen kommt
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Korinther..Philipper] FEDAEGEFBDB len 11 x17 — Luther Korinther..Philipper quarter 1 — das Evangelium
+    HYBRID — verbatim share: 10/17 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.99 (baseline: letter-shuffle max 2, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Philipper..Titus] ECFBEBEBCDDEC len 13 x12 — Luther Philipper..Titus quarter 1 — der liebe Bruder
+    HYBRID — verbatim share: 11/12 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.19 (baseline: letter-shuffle max 0, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Philipper..Titus] FBEBEBCDDECD len 12 x10 — Luther Philipper..Titus quarter 1 — liebe Brüder von
+    HYBRID — verbatim share: 9/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 1.08 (baseline: letter-shuffle max 2, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Philipper..Titus] FBEBEBCDDEC len 11 x21 — Luther Philipper..Titus quarter 1 — liebe Brüder
+    HYBRID — verbatim share: 20/21 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 5.98 (baseline: letter-shuffle max 2, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Philipper..Titus] CFBEBEBCDDEC len 12 x13 — Luther Philipper..Titus quarter 1 — der liebe Bruder
+    HYBRID — verbatim share: 12/13 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 1.08 (baseline: letter-shuffle max 2, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Titus..Jakobus] EEAAAEEDCBEFBEC len 15 x7 — Luther Titus..Jakobus quarter 1 — großen Hohenpriester
+    HYBRID — verbatim share: 6/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Offenbarung] EBGEFCAFECAB len 12 x13 — Luther Offenbarung quarter 1 — allerlei Geschlecht
+    HYBRID — verbatim share: 0/13 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 1.53 (baseline: letter-shuffle max 2, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 13 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 1 Zueignung..Studirzimmer] EEADGEEBFBCC len 12 x4 — Faust 1 Zueignung..Studirzimmer quarter 1 — wilden Augenblicks
+    HYBRID — verbatim share: 0/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.82 (baseline: letter-shuffle max 2, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 1 Zueignung..Studirzimmer] EBEEFCAEEF len 10 x8 — Faust 1 Zueignung..Studirzimmer quarter 1 — volle Menſchenleben
+    HYBRID — verbatim share: 0/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 26.37 (baseline: letter-shuffle max 2, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 1 Zueignung..Studirzimmer] EBEEFCAEE len 9 x14 — Faust 1 Zueignung..Studirzimmer quarter 1 — die Menſchen
+    HYBRID — verbatim share: 10/14 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 149.3 (baseline: letter-shuffle max 3, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 1 Studirzimmer..Der Nachbarinn Haus] BCAEBCAB len 8 x15 — Faust 1 Studirzimmer..Der Nachbarinn Haus quarter 1 — ich nicht
+    HYBRID — verbatim share: 7/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 704.77 (baseline: letter-shuffle max 8, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 2 Lustgarten..Am obern Peneios wie zuvor] BCAEBCAB len 8 x15 — Faust 2 Lustgarten..Am obern Peneios wie zuvor quarter 1 — mich nichts
+    HYBRID — verbatim share: 10/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 755.29 (baseline: letter-shuffle max 5, word-shuffle max 12, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+
+#### ORDINAL (convergence witness, 30-letter) ####
+Pooled Luther-core+Faust: 1315743 notes · A 14.5% · B 12.8% · C 3.6% · D 13.9% · E 27.4% · F 10.2% · G 17.6%
+Pooled luther: 961341 notes · A 14.5% · B 12.8% · C 3.3% · D 14.3% · E 27.6% · F 9.8% · G 17.8%
+Pooled faust: 354402 notes · A 14.7% · B 12.8% · C 4.4% · D 13.0% · E 27.0% · F 11.2% · G 17.0%
+Frequency Court: pooled other blocks of the same work.
+- Luther Psalter (1/4): 41599 notes · TVD 0.0242 GERMAN FREQUENCY · NO KEY (conc 32.5%) · MUSICAL PHRASE (reps 4595, survivors 2)
+- Luther Psalter (2/4): 42038 notes · TVD 0.0154 GERMAN FREQUENCY · NO KEY (conc 8.2%) · MUSICAL PHRASE (reps 4277, survivors 2)
+- Luther Psalter (3/4): 41953 notes · TVD 0.0166 GERMAN FREQUENCY · NO KEY (conc 46.9%) · MUSICAL PHRASE (reps 4392, survivors 1)
+- Luther Psalter (4/4): 41985 notes · TVD 0.0142 GERMAN FREQUENCY · NO KEY (conc 68.8%) · MUSICAL PHRASE (reps 4277, survivors 1)
+- Luther Psalter..Matthäus: 41516 notes · TVD 0.01 GERMAN FREQUENCY · NO KEY (conc 75.2%) · MUSICAL PHRASE (reps 3866, survivors 7)
+- Luther Matthäus: 40885 notes · TVD 0.006 GERMAN FREQUENCY · NO KEY (conc 7.2%) · MUSICAL PHRASE (reps 4005, survivors 7)
+- Luther Matthäus..Markus: 41214 notes · TVD 0.0088 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 4010, survivors 8)
+- Luther Markus: 40230 notes · TVD 0.0156 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 4216, survivors 8)
+- Luther Markus..Lukas: 40742 notes · TVD 0.0211 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 3967, survivors 7)
+- Luther Lukas: 40027 notes · TVD 0.0074 GERMAN FREQUENCY · NO KEY (conc 1.9%) · MUSICAL PHRASE (reps 3890, survivors 10)
+- Luther Lukas..Johannes: 40719 notes · TVD 0.0081 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 4153, survivors 4)
+- Luther Johannes: 39966 notes · TVD 0.0289 GERMAN FREQUENCY · NO KEY (conc 24.9%) · MUSICAL PHRASE (reps 4455, survivors 10)
+- Luther Johannes..Apostelgeschichte: 40190 notes · TVD 0.032 GERMAN FREQUENCY · NO KEY (conc 40.0%) · MUSICAL PHRASE (reps 4242, survivors 1)
+- Luther Apostelgeschichte (1/2): 41618 notes · TVD 0.0177 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 4377, survivors 10)
+- Luther Apostelgeschichte (2/2): 42458 notes · TVD 0.0203 GERMAN FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 4597, survivors 4)
+- Luther Apostelgeschichte..Römer: 42832 notes · TVD 0.006 GERMAN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 4428, survivors 0)
+- Luther Römer..Korinther: 42883 notes · TVD 0.0209 GERMAN FREQUENCY · NO KEY (conc 66.4%) · PROSE REPEATS ONLY (reps 4677, survivors 0)
+- Luther Korinther: 42599 notes · TVD 0.019 GERMAN FREQUENCY · NO KEY (conc 47.9%) · MUSICAL PHRASE (reps 4504, survivors 2)
+- Luther Korinther..Philipper: 43030 notes · TVD 0.0143 GERMAN FREQUENCY · NO KEY (conc 23.0%) · MUSICAL PHRASE (reps 4577, survivors 1)
+- Luther Philipper..Titus: 44191 notes · TVD 0.0113 GERMAN FREQUENCY · NO KEY (conc 22.7%) · MUSICAL PHRASE (reps 4794, survivors 2)
+- Luther Titus..Jakobus: 43157 notes · TVD 0.0126 GERMAN FREQUENCY · NO KEY (conc 45.9%) · PROSE REPEATS ONLY (reps 4341, survivors 0)
+- Luther Jakobus..Offenbarung: 42325 notes · TVD 0.014 GERMAN FREQUENCY · NO KEY (conc 84.5%) · MUSICAL PHRASE (reps 4613, survivors 1)
+- Luther Offenbarung: 43184 notes · TVD 0.0326 GERMAN FREQUENCY · NO KEY (conc 10.8%) · PROSE REPEATS ONLY (reps 5190, survivors 0)
+- Faust 1 Zueignung..Studirzimmer: 43136 notes · TVD 0.0081 GERMAN FREQUENCY · NO KEY (conc 6.8%) · MUSICAL PHRASE (reps 3049, survivors 5)
+- Faust 1 Studirzimmer..Der Nachbarinn Haus: 40868 notes · TVD 0.0113 GERMAN FREQUENCY · NO KEY (conc 74.3%) · MUSICAL PHRASE (reps 2715, survivors 1)
+- Faust 1 Der Nachbarinn Haus..Trüber Tag. Feld: 48010 notes · TVD 0.0145 GERMAN FREQUENCY · NO KEY (conc 44.7%) · PROSE REPEATS ONLY (reps 3541, survivors 0)
+- Faust 2 Anmuthige Gegend..Lustgarten: 43955 notes · TVD 0.0039 GERMAN FREQUENCY · NO KEY (conc 64.0%) · PROSE REPEATS ONLY (reps 3035, survivors 0)
+- Faust 2 Lustgarten..Am obern Peneios wie zuvor: 44116 notes · TVD 0.0107 GERMAN FREQUENCY · NO KEY (conc 63.1%) · MUSICAL PHRASE (reps 3096, survivors 2)
+- Faust 2 Am obern Peneios wie zuvor..Vor dem Palaste des Menelas zu Sparta: 45734 notes · TVD 0.0143 GERMAN FREQUENCY · NO KEY (conc 46.0%) · MUSICAL PHRASE (reps 3254, survivors 1)
+- Faust 2 Vor dem Palaste des Menelas zu Sparta..Auf dem Vorgebirg: 45275 notes · TVD 0.011 GERMAN FREQUENCY · NO KEY (conc 27.8%) · PROSE REPEATS ONLY (reps 3155, survivors 0)
+- Faust 2 Auf dem Vorgebirg..Bergschluchten, Wald, Fels, Einöde: 43308 notes · TVD 0.0108 GERMAN FREQUENCY · NO KEY (conc 40.5%) · MUSICAL PHRASE (reps 2957, survivors 1)
+READING VERDICT: UNBUILT as a hidden ABC tune (ordinal_value)
+  key-holds: 0; not-frequency: 0; musical-phrase units: 24; survivors total: 98
+  SURVIVOR [Luther Psalter (1/4)] EGGGDEGECAAGDEGBEDDEG len 21 x3 — Luther Psalter (1/4) quarter 1 — zurückkehren und zuschanden werden
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter (1/4)] DEGECAAGDEGBEDDEG len 17 x4 — Luther Psalter (1/4) quarter 1 — und zuschanden werden
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter (2/4)] EGECAAGDEGBEDDEGDBE len 19 x5 — Luther Psalter (2/4) quarter 1 — zuschanden werden die
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter (2/4)] EGECAAGDEGBEDDEG len 16 x8 — Luther Psalter (2/4) quarter 1 — zuschanden werden
+    HYBRID — verbatim share: 7/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter (3/4)] GGDEEBGE len 8 x23 — Luther Psalter (3/4) quarter 1 — und seine
+    HYBRID — verbatim share: 15/23 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 929.16 (baseline: letter-shuffle max 6, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Psalter (4/4)] DEGGEEBGEG len 10 x28 — Luther Psalter (4/4) quarter 2 — Denn seine Gnade
+    HYBRID — verbatim share: 27/28 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 27.6 (baseline: letter-shuffle max 3, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Psalter..Matthäus] GGDEBDACAE len 10 x22 — Luther Psalter..Matthäus quarter 1 — und sprachen
+    HYBRID — verbatim share: 15/22 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 28.17 (baseline: letter-shuffle max 3, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Psalter..Matthäus] GGDEBDACA len 9 x33 — Luther Psalter..Matthäus quarter 1 — und sprach
+    HYBRID — verbatim share: 26/33 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 157.86 (baseline: letter-shuffle max 3, word-shuffle max 16, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Psalter..Matthäus] DEBDACAEG len 9 x17 — Luther Psalter..Matthäus quarter 1 — und sprachen
+    HYBRID — verbatim share: 8/17 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 157.86 (baseline: letter-shuffle max 3, word-shuffle max 16, controls seed 777, 10+10) · RESIDUE: 9 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Psalter..Matthäus] DEBDACAE len 8 x25 — Luther Psalter..Matthäus quarter 1 — und sprachen
+    HYBRID — verbatim share: 17/25 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 884.81 (baseline: letter-shuffle max 6, word-shuffle max 23, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Psalter..Matthäus] EBDACAEGBA len 10 x16 — Luther Psalter..Matthäus quarter 1 — sprachen Wo
+    HYBRID — verbatim share: 13/16 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 28.17 (baseline: letter-shuffle max 3, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Psalter..Matthäus] EBDACAEGB len 9 x19 — Luther Psalter..Matthäus quarter 1 — sprachen Wo
+    HYBRID — verbatim share: 13/19 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 157.86 (baseline: letter-shuffle max 3, word-shuffle max 16, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Psalter..Matthäus] EBDACAEG len 8 x29 — Luther Psalter..Matthäus quarter 1 — sprachen
+    HYBRID — verbatim share: 15/29 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 884.81 (baseline: letter-shuffle max 6, word-shuffle max 23, controls seed 777, 10+10) · RESIDUE: 14 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] EBDACAEGBA len 10 x56 — Luther Matthäus quarter 1 — sprach zu ihnen
+    HYBRID — verbatim share: 51/56 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 24.2 (baseline: letter-shuffle max 4, word-shuffle max 34, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] DEBDACAEGBA len 11 x44 — Luther Matthäus quarter 1 — aber sprach zu ihnen
+    HYBRID — verbatim share: 39/44 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.27 (baseline: letter-shuffle max 3, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] EGGDEBDACAEG len 12 x19 — Luther Matthäus quarter 1 — antwortete und sprach zu
+    HYBRID — verbatim share: 14/19 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.75 (baseline: letter-shuffle max 2, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] EGGDEBDACAE len 11 x22 — Luther Matthäus quarter 1 — antwortete und sprach zu
+    HYBRID — verbatim share: 18/22 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.27 (baseline: letter-shuffle max 3, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] EABFFEEDEBCA len 12 x16 — Luther Matthäus quarter 1 — des Himmelreichs
+    HYBRID — verbatim share: 13/16 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.75 (baseline: letter-shuffle max 2, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] ABEDAGFBADFEF len 13 x10 — Luther Matthäus quarter 2 — aber antwortete
+    HYBRID — verbatim share: 7/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.13 (baseline: letter-shuffle max 2, word-shuffle max 8, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus] ABEDAGFBADFE len 12 x11 — Luther Matthäus quarter 2 — aber antwortete
+    HYBRID — verbatim share: 7/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.75 (baseline: letter-shuffle max 2, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] EBDACAEGBA len 10 x39 — Luther Matthäus..Markus quarter 1 — sprach zu ihnen
+    HYBRID — verbatim share: 34/39 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 24.55 (baseline: letter-shuffle max 2, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] EBDACAEGB len 9 x42 — Luther Matthäus..Markus quarter 1 — sprach zu ihnen
+    HYBRID — verbatim share: 35/42 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 139.32 (baseline: letter-shuffle max 3, word-shuffle max 21, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] DEBDACAEGBA len 11 x30 — Luther Matthäus..Markus quarter 1 — Er sprach zu ihnen
+    HYBRID — verbatim share: 27/30 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.33 (baseline: letter-shuffle max 2, word-shuffle max 18, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] DEBDACAEGB len 10 x33 — Luther Matthäus..Markus quarter 1 — Er sprach zu ihnen
+    HYBRID — verbatim share: 28/33 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 24.55 (baseline: letter-shuffle max 2, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] GGDEBDACAEGB len 12 x19 — Luther Matthäus..Markus quarter 1 — und sprach zu ihnen
+    HYBRID — verbatim share: 14/19 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.76 (baseline: letter-shuffle max 2, word-shuffle max 17, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] ECADBFFGEEEADFEGG len 17 x14 — Luther Matthäus..Markus quarter 1 — Schriftgelehrten und
+    HYBRID — verbatim share: 8/14 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] ECADBFFGEEEADFEG len 16 x15 — Luther Matthäus..Markus quarter 1 — Schriftgelehrten
+    HYBRID — verbatim share: 8/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 12, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Matthäus..Markus] EGGDEBDACA len 10 x21 — Luther Matthäus..Markus quarter 1 — besonders und sprachen
+    HYBRID — verbatim share: 17/21 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 24.55 (baseline: letter-shuffle max 2, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus] DEBDACAEGBA len 11 x63 — Luther Markus quarter 1 — er sprach zu ihnen
+    HYBRID — verbatim share: 61/63 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.12 (baseline: letter-shuffle max 2, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus] EBDACAEGBA len 10 x69 — Luther Markus quarter 1 — sprach zu ihnen
+    HYBRID — verbatim share: 67/69 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 23.38 (baseline: letter-shuffle max 3, word-shuffle max 34, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus] BDACAEGB len 8 x70 — Luther Markus quarter 1 — sprach zu ihnen
+    HYBRID — verbatim share: 67/70 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 752.85 (baseline: letter-shuffle max 4, word-shuffle max 44, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus] GGDEBDACAEGBA len 13 x44 — Luther Markus quarter 1 — und sprach zu ihnen
+    HYBRID — verbatim share: 42/44 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.13 (baseline: letter-shuffle max 0, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus] EDAGFBADFEF len 11 x15 — Luther Markus quarter 1 — er antwortete
+    HYBRID — verbatim share: 0/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.12 (baseline: letter-shuffle max 2, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 15 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus] EGGDEBDACAEGBA len 14 x21 — Luther Markus quarter 1 — Lehre und sprachen Woher
+    HYBRID — verbatim share: 20/21 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Markus] GGGDEBDACAE len 11 x19 — Luther Markus quarter 1 — hinein und sprach zu
+    HYBRID — verbatim share: 10/19 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.12 (baseline: letter-shuffle max 2, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 9 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus] GGDECADBFFGEEEADFE len 18 x6 — Luther Markus quarter 1 — und Schriftgelehrten
+    HYBRID — verbatim share: 5/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Markus..Lukas] DEBDACAEGB len 10 x43 — Luther Markus..Lukas quarter 1 — Und sprach zu ihnen
+    HYBRID — verbatim share: 33/43 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 24.84 (baseline: letter-shuffle max 2, word-shuffle max 24, controls seed 777, 10+10) · RESIDUE: 10 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus..Lukas] GGDEBDACAEGB len 12 x33 — Luther Markus..Lukas quarter 1 — Und sprach zu ihnen
+    HYBRID — verbatim share: 24/33 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.78 (baseline: letter-shuffle max 2, word-shuffle max 12, controls seed 777, 10+10) · RESIDUE: 9 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus..Lukas] GGDEBDACAEG len 11 x44 — Luther Markus..Lukas quarter 1 — Und sprach zu
+    HYBRID — verbatim share: 29/44 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.39 (baseline: letter-shuffle max 2, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 15 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus..Lukas] GGDEBDACAE len 10 x47 — Luther Markus..Lukas quarter 1 — Und sprach zu
+    HYBRID — verbatim share: 32/47 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 24.84 (baseline: letter-shuffle max 2, word-shuffle max 24, controls seed 777, 10+10) · RESIDUE: 15 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus..Lukas] FEGGDEBDACAEGBA len 15 x11 — Luther Markus..Lukas quarter 1 — antwortete und sprach zu ihnen
+    HYBRID — verbatim share: 10/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 8, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Markus..Lukas] AGFBADFEFEG len 11 x15 — Luther Markus..Lukas quarter 1 — antworteten
+    HYBRID — verbatim share: 13/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.39 (baseline: letter-shuffle max 2, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Markus..Lukas] BADEBGEA len 8 x74 — Luther Markus..Lukas quarter 2 — war eine Antwort
+    HYBRID — verbatim share: 73/74 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 794.33 (baseline: letter-shuffle max 5, word-shuffle max 29, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Lukas] FEGGDEBDACA len 11 x11 — Luther Lukas quarter 1 — antwortete und sprach
+    HYBRID — verbatim share: 10/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 3.8 (baseline: letter-shuffle max 2, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Lukas] EGGDEBDACAEG len 12 x11 — Luther Lukas quarter 1 — antwortete und sprach zu
+    HYBRID — verbatim share: 10/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.67 (baseline: letter-shuffle max 2, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Lukas] EGGDEBDACAE len 11 x13 — Luther Lukas quarter 1 — antwortete und sprach zu
+    HYBRID — verbatim share: 12/13 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 3.8 (baseline: letter-shuffle max 2, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Lukas] EGGDEBDACA len 10 x22 — Luther Lukas quarter 1 — antwortete und sprach
+    HYBRID — verbatim share: 21/22 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 21.72 (baseline: letter-shuffle max 2, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Lukas] GGDEBDACAEGBA len 13 x19 — Luther Lukas quarter 1 — und sprach zu ihm
+    HYBRID — verbatim share: 18/19 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.12 (baseline: letter-shuffle max 0, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Lukas] DEBDACAEGBA len 11 x37 — Luther Lukas quarter 1 — und sprach zu ihm
+    HYBRID — verbatim share: 36/37 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 3.8 (baseline: letter-shuffle max 2, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Lukas] DEBDACAEG len 9 x54 — Luther Lukas quarter 1 — und sprach zu
+    HYBRID — verbatim share: 44/54 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 124.03 (baseline: letter-shuffle max 3, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 10 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas] DEBDACAE len 8 x59 — Luther Lukas quarter 1 — und sprach zu
+    HYBRID — verbatim share: 50/59 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 708.28 (baseline: letter-shuffle max 4, word-shuffle max 26, controls seed 777, 10+10) · RESIDUE: 9 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas] EBDACAEGBA len 10 x42 — Luther Lukas quarter 1 — sprach zu ihm
+    HYBRID — verbatim share: 41/42 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 21.72 (baseline: letter-shuffle max 2, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Lukas] EBDACAEG len 8 x63 — Luther Lukas quarter 1 — sprach zu
+    HYBRID — verbatim share: 49/63 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 708.28 (baseline: letter-shuffle max 4, word-shuffle max 26, controls seed 777, 10+10) · RESIDUE: 14 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas..Johannes] GGDEBDACA len 9 x76 — Luther Lukas..Johannes quarter 1 — und sprach
+    HYBRID — verbatim share: 56/76 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 134.72 (baseline: letter-shuffle max 3, word-shuffle max 23, controls seed 777, 10+10) · RESIDUE: 20 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas..Johannes] ABEDEBDACAEG len 12 x15 — Luther Lukas..Johannes quarter 1 — aber sprach zu
+    HYBRID — verbatim share: 10/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.74 (baseline: letter-shuffle max 2, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas..Johannes] ABEDEBDACAE len 11 x17 — Luther Lukas..Johannes quarter 1 — aber sprach zu
+    HYBRID — verbatim share: 13/17 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 4.18 (baseline: letter-shuffle max 2, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Lukas..Johannes] GGGDEBDACA len 10 x30 — Luther Lukas..Johannes quarter 1 — ihn und sprach
+    HYBRID — verbatim share: 17/30 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 23.72 (baseline: letter-shuffle max 2, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 13 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] EGGGDEBDACAEG len 13 x11 — Luther Johannes quarter 1 — nachfolgen und sprach zu
+    HYBRID — verbatim share: 9/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.09 (baseline: letter-shuffle max 0, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] GGGDEBDACAEG len 12 x13 — Luther Johannes quarter 1 — nachfolgen und sprach zu
+    HYBRID — verbatim share: 11/13 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.5 (baseline: letter-shuffle max 2, word-shuffle max 11, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] GGDEBDACAEG len 11 x44 — Luther Johannes quarter 1 — und sprach zu
+    HYBRID — verbatim share: 24/44 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 2.92 (baseline: letter-shuffle max 2, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 20 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] GGDEBDACA len 9 x57 — Luther Johannes quarter 1 — und sprach
+    HYBRID — verbatim share: 33/57 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 99.95 (baseline: letter-shuffle max 3, word-shuffle max 50, controls seed 777, 10+10) · RESIDUE: 24 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] DEBDACAEG len 9 x57 — Luther Johannes quarter 1 — und sprach zu
+    HYBRID — verbatim share: 30/57 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 99.95 (baseline: letter-shuffle max 3, word-shuffle max 50, controls seed 777, 10+10) · RESIDUE: 27 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] EBDACAEG len 8 x103 — Luther Johannes quarter 1 — sprach zu
+    HYBRID — verbatim share: 64/103 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 584.43 (baseline: letter-shuffle max 5, word-shuffle max 72, controls seed 777, 10+10) · RESIDUE: 39 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] AGFBADFEFEGG len 12 x23 — Luther Johannes quarter 1 — antwortete und
+    HYBRID — verbatim share: 19/23 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.5 (baseline: letter-shuffle max 2, word-shuffle max 11, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] AGFBADFEFEG len 11 x29 — Luther Johannes quarter 1 — antwortete und
+    HYBRID — verbatim share: 19/29 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 2.92 (baseline: letter-shuffle max 2, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 10 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Johannes] DEEFEGECAEGEAAG len 15 x8 — Luther Johannes quarter 1 — des Menschen Sohn
+    HYBRID — verbatim share: 7/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Johannes] CADEEFEGECAEGEAAG len 17 x3 — Luther Johannes quarter 1 — nämlich des Menschen Sohn
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Johannes..Apostelgeschichte] EBDACAEG len 8 x40 — Luther Johannes..Apostelgeschichte quarter 1 — sprachen
+    HYBRID — verbatim share: 24/40 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 593.84 (baseline: letter-shuffle max 4, word-shuffle max 32, controls seed 777, 10+10) · RESIDUE: 16 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] FEGGGDEBDACAE len 13 x8 — Luther Apostelgeschichte (1/2) quarter 1 — beteten und sprachen
+    HYBRID — verbatim share: 7/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.16 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] EGGGDEBDACAE len 12 x10 — Luther Apostelgeschichte (1/2) quarter 1 — beteten und sprachen
+    HYBRID — verbatim share: 8/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.9 (baseline: letter-shuffle max 2, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] GGGDEBDACAEG len 12 x9 — Luther Apostelgeschichte (1/2) quarter 1 — beteten und sprachen
+    HYBRID — verbatim share: 8/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.9 (baseline: letter-shuffle max 2, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] GGDEBDACAE len 10 x27 — Luther Apostelgeschichte (1/2) quarter 1 — und sprachen
+    HYBRID — verbatim share: 17/27 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 28.33 (baseline: letter-shuffle max 2, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 10 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] GGDEBDACA len 9 x41 — Luther Apostelgeschichte (1/2) quarter 1 — und sprachen
+    HYBRID — verbatim share: 24/41 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 158.77 (baseline: letter-shuffle max 3, word-shuffle max 22, controls seed 777, 10+10) · RESIDUE: 17 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] DEBDACAEGBA len 11 x14 — Luther Apostelgeschichte (1/2) quarter 1 — und sprachen Was
+    HYBRID — verbatim share: 13/14 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 5.05 (baseline: letter-shuffle max 2, word-shuffle max 8, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] DEBDACAEG len 9 x34 — Luther Apostelgeschichte (1/2) quarter 1 — und sprachen
+    HYBRID — verbatim share: 19/34 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 158.77 (baseline: letter-shuffle max 3, word-shuffle max 22, controls seed 777, 10+10) · RESIDUE: 15 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] DEBDACAE len 8 x47 — Luther Apostelgeschichte (1/2) quarter 1 — und sprachen
+    HYBRID — verbatim share: 27/47 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 889.83 (baseline: letter-shuffle max 6, word-shuffle max 29, controls seed 777, 10+10) · RESIDUE: 20 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] EBDACAEGBA len 10 x19 — Luther Apostelgeschichte (1/2) quarter 1 — sprach zu ihnen
+    HYBRID — verbatim share: 18/19 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 28.33 (baseline: letter-shuffle max 2, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (1/2)] EBDACAEG len 8 x45 — Luther Apostelgeschichte (1/2) quarter 1 — sprachen
+    HYBRID — verbatim share: 21/45 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 889.83 (baseline: letter-shuffle max 6, word-shuffle max 29, controls seed 777, 10+10) · RESIDUE: 24 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (2/2)] GEGCEDGEAEEFGGDABEDAGFBADFE len 27 x2 — Luther Apostelgeschichte (2/2) quarter 1 — gen Jerusalem und überantworteten
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=27: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (2/2)] CGDEGGGDGAFFEEFADCAFBGE len 23 x2 — Luther Apostelgeschichte (2/2) quarter 1 — Juden und gottesfürchtige
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (2/2)] DEBDACAEG len 9 x26 — Luther Apostelgeschichte (2/2) quarter 1 — widersprachen
+    HYBRID — verbatim share: 14/26 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 165.1 (baseline: letter-shuffle max 3, word-shuffle max 22, controls seed 777, 10+10) · RESIDUE: 12 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Apostelgeschichte (2/2)] DEBDACAE len 8 x31 — Luther Apostelgeschichte (2/2) quarter 1 — widersprachen
+    HYBRID — verbatim share: 0/31 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 925.38 (baseline: letter-shuffle max 5, word-shuffle max 29, controls seed 777, 10+10) · RESIDUE: 31 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Korinther] GEFEBGDE len 8 x26 — Luther Korinther quarter 1 — Gemeinde
+    HYBRID — verbatim share: 15/26 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 759.35 (baseline: letter-shuffle max 5, word-shuffle max 25, controls seed 777, 10+10) · RESIDUE: 11 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Korinther] BEGGBADEGEAFFEGDAFF len 19 x3 — Luther Korinther quarter 1 — wenn ihr zusammen kommt
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Luther Korinther..Philipper] EEAAGGEEBGF len 11 x18 — Luther Korinther..Philipper quarter 1 — das Evangelium
+    HYBRID — verbatim share: 11/18 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 3.9 (baseline: letter-shuffle max 2, word-shuffle max 14, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Philipper..Titus] EEGCADBEF len 9 x33 — Luther Philipper..Titus quarter 1 — Jesu Christi
+    HYBRID — verbatim share: 0/33 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 166.54 (baseline: letter-shuffle max 3, word-shuffle max 16, controls seed 777, 10+10) · RESIDUE: 33 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Philipper..Titus] EGCADBEF len 8 x34 — Luther Philipper..Titus quarter 1 — Jesu Christi
+    HYBRID — verbatim share: 0/34 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 940.87 (baseline: letter-shuffle max 5, word-shuffle max 30, controls seed 777, 10+10) · RESIDUE: 34 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Luther Jakobus..Offenbarung] EEGCADBE len 8 x30 — Luther Jakobus..Offenbarung quarter 1 — Jesu Christi
+    HYBRID — verbatim share: 0/30 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 899.14 (baseline: letter-shuffle max 5, word-shuffle max 24, controls seed 777, 10+10) · RESIDUE: 30 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 1 Zueignung..Studirzimmer] EGAGGEGBEBCD len 12 x4 — Faust 1 Zueignung..Studirzimmer quarter 1 — wilden Augenblicks
+    HYBRID — verbatim share: 0/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.61 (baseline: letter-shuffle max 2, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 1 Zueignung..Studirzimmer] DBEFEGECAEGE len 12 x5 — Faust 1 Zueignung..Studirzimmer quarter 1 — die Menſchen zu
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.61 (baseline: letter-shuffle max 2, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Faust 1 Zueignung..Studirzimmer] EFEGECAEGE len 10 x9 — Faust 1 Zueignung..Studirzimmer quarter 1 — die Menſchen zu
+    HYBRID — verbatim share: 5/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 20.6 (baseline: letter-shuffle max 2, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 1 Zueignung..Studirzimmer] EFEGECAEG len 9 x18 — Faust 1 Zueignung..Studirzimmer quarter 1 — die Menſchen
+    HYBRID — verbatim share: 13/18 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 120.05 (baseline: letter-shuffle max 3, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 1 Zueignung..Studirzimmer] EEFEGECAEG len 10 x6 — Faust 1 Zueignung..Studirzimmer quarter 1 — Des Menſchen
+    HYBRID — verbatim share: 4/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 20.6 (baseline: letter-shuffle max 2, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 1 Studirzimmer..Der Nachbarinn Haus] BCAGBCAF len 8 x15 — Faust 1 Studirzimmer..Der Nachbarinn Haus quarter 1 — ich nicht
+    HYBRID — verbatim share: 7/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 579.17 (baseline: letter-shuffle max 4, word-shuffle max 12, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 2 Lustgarten..Am obern Peneios wie zuvor] EBCAEGGEEFAEFEGBBEE len 19 x2 — Faust 2 Lustgarten..Am obern Peneios wie zuvor quarter 1 — deutlichen Gestalten will
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Faust 2 Lustgarten..Am obern Peneios wie zuvor] BCAGBCAF len 8 x15 — Faust 2 Lustgarten..Am obern Peneios wie zuvor quarter 1 — mich nichts
+    HYBRID — verbatim share: 10/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 722.06 (baseline: letter-shuffle max 5, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 2 Am obern Peneios wie zuvor..Vor dem Palaste des Menelas zu Sparta] GEEBCAEG len 8 x16 — Faust 2 Am obern Peneios wie zuvor..Vor dem Palaste des Menelas zu Sparta quarter 1 — Gleichen
+    HYBRID — verbatim share: 0/16 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 832.21 (baseline: letter-shuffle max 5, word-shuffle max 15, controls seed 777, 10+10) · RESIDUE: 16 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Faust 2 Auf dem Vorgebirg..Bergschluchten, Wald, Fels, Einöde] EECAEACAFGEBAGGEG len 17 x2 — Faust 2 Auf dem Vorgebirg..Bergschluchten, Wald, Fels, Einöde quarter 1 — diese Schlacht gewonnen
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+
+WROTE abc_battery_output.txt + per-reading JSON + data/streams/ (RAW == RECONSTRUCTED)

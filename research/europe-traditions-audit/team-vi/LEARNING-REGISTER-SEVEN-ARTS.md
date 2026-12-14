@@ -135,6 +135,11 @@ bench reads a progression, not a rumour.
 - **Found:** Bedier 1922 Roland seated hashed (4,006 poem-block lines, 3,997 verse lines, 118,281 letters; 4,002 numbering parts, RV-01) with Oxford diplomatic transcription witness (long s 6,138, tironian et 506); Jannet 1876 Testament seated hashed (2,023 lines exact, 51,530 letters, 171 numbered huitains) with Lais witness (320 lines, 40 huitains, 1456). Longnon/Thuasne apparatus named, not seated.
 - **Handed forward:** edition-numbering vs seated-lineation parting form; QB6-1 diplomatic stream queued.
 
+### Source 7 — The Luther Bible and Faust
+- **Read:** Sources 1-6; charter Source 7 reasoning; Grimm (L14) and Nibelungenlied (L15) doors QUEUED.
+- **Found:** Faust DTA first editions seated hashed diplomatic entire (I 28,621 spoken words/28 scenes; II 44,788/26); Luther witness seated honestly in modernized dress (66 books, 31,168 verses, 697,863 words; core Psalms+NT 207,459, remainder 490,404 queued) with Septembertestament 1522 and 1545 OCR witnesses hashed; clean diplomatic 1545 NOT-SEATED as corpus with gate proof, queued QB7-2 — no revised text called 1545.
+- **Handed forward:** witness-at-its-parting form (orthography/canon/order partings printed in the seat itself) for Source 8's Danish seats.
+
 ## II. LOGICA — the courts, and the law of mixed survivors
 
 ### Source 1 — Homer
@@ -216,6 +221,11 @@ bench reads a progression, not a rumour.
 - **Found:** 36 claims VERIFIED 11 PARTED 13 DESCRIBED 1 NOT-SEATED 1 FAILS 10; Basques/Saracens zero point; pendus counted 0; French bank NOT-SEATED with proof, DERIVED bank seated; absolute preservation FAILS, bounded verifies.
 - **Handed forward:** counted-zero as proof form re-seated (pendus 0, Testament W 0).
 
+### Source 7 — The Luther Bible and Faust
+- **Read:** Sources 1-6 courts; gate-proof order.
+- **Found:** 36 claims VERIFIED 15 PARTED 16 DESCRIBED 1 NOT-SEATED 1 FAILS 3; straw phrase counted once 1522, dropped after 1534; allein durch den Glauben once entire; Verweile doch once per part; Mehr Licht DESCRIBED; German bank NOT-SEATED with proof, DERIVED bank seated, W empty chair counted 25,035; absolute preservation FAILS, bounded verifies.
+- **Handed forward:** counted-once as proof form (stroern, allein, Verweile) beside counted-zero.
+
 ## III. RHETORICA — the program's voice
 
 ### Source 1 — Homer
@@ -277,6 +287,11 @@ bench reads a progression, not a rumour.
 - **Read:** Source 5 announcement form; charter Section III.
 - **Found:** announced profile 61588642692745 only, timeline checked first, approval granted: https://facebook.com/61588642692745/posts/pfbid02huvvCRgtqTXefdvqYAfDfAn8HUUkP1Eg9GxkJo1GCtdnaa46iQE59LSxA3FKvNvPl/
 - **Handed forward:** same discipline Sources 7-8.
+
+### Source 7 — The Luther Bible and Faust
+- **Read:** Source 6 announcement form; charter Section III.
+- **Found:** announcement seat pending landing (profile 61588642692745 only, timeline checked first).
+- **Handed forward:** same discipline Source 8.
 
 ## IV. ARITHMETICA — the banks and their numbers
 
@@ -347,6 +362,11 @@ bench reads a progression, not a rumour.
 - **Found:** OLIFANT 77 ordinal DERIVED; ROLLANT=BLANCANDRIN 92; RENCESVALS=SEIGNEVRS 118; SARRAGVCE=THIBAVLT 94; no 93/436 exact, absence printed.
 - **Handed forward:** French VALUE DERIVED tier discipline.
 
+### Source 7 — The Luther Bible and Faust
+- **Read:** Sources 5-6 DERIVED bank discipline; German 30 vs DIN order seats.
+- **Found:** BIBEL 30 ordinal-30 DERIVED; GLAUBEN=GOTT 62; LICHT 52 both books; STROERN=EVANGELIUM=OFFENBARUNG 109; DOLMETSCHEN 118; VOLK=GEIST=GOETHE 60; KERKER=BROCKEN=WAGNER 68; WORT=WEIBLICHE 76 both Agrippa-unseated on W; no 93/436 exact, absence printed.
+- **Handed forward:** German VALUE DERIVED tier discipline; empty-chair words print unseated.
+
 ## V. GEOMETRIA — orders, structures, plates
 
 ### Source 1 — Homer
@@ -416,6 +436,11 @@ bench reads a progression, not a rumour.
 - **Read:** Source 5 TABVLA; French alphabet seat reasoning.
 - **Found:** French 26 dealt mod 7; empty/foreign chairs K/W/Y counted both strata; W drops in VALUE (18); paired and transmission tables entire. No plate struck (seat printed empty, tables carry structure).
 - **Handed forward:** edition-glyph inventory as alphabet-seat reasoning form.
+
+### Source 7 — The Luther Bible and Faust
+- **Read:** Source 6 TABVLA; German alphabet seat reasoning.
+- **Found:** German 30 dealt mod 7; DIN 5007-1/2 and interleaved orders printed as parting seats; W empty chair at scale (25,035 VALUE drops), Q/X near-empty; paired and transmission tables entire. No plate struck (seat printed empty, tables carry structure).
+- **Handed forward:** appended-chair alphabet form for Source 8's Danish 29/30 seat.
 
 ## VI. MVSICA — the notation question itself
 
@@ -495,6 +520,11 @@ bench reads a progression, not a rumour.
 - **Found:** four readings UNBUILT both strata (filter 58,471 max TVD 0.0289; ORDER 169,811 0.0223; VALUE DERIVED 169,793 0.0209; ordinal identical to ORDER measured; keys/NOT-freq 0; 42 survivors formula-accounted modal>=1/2 42/42, residue none, no Deep Dive with proof). Frequency Court pooled same work across three-century parting.
 - **Handed forward:** same-work companion pool for paired strata; Lais unit QB6-2 queued.
 
+### Source 7 — The Luther Bible and Faust
+- **Read:** Sources 1-6 ABC; native-tongue instrument.
+- **Found:** four readings UNBUILT both works (filter 490,614 max TVD 0.0554, 1 key over German frequency; ORDER 1,315,743 max TVD 0.0326; VALUE DERIVED 1,290,708 max TVD 0.0409, W drops 25,035; ordinal identical to ORDER measured; NOT-freq/BUILT 0; 260 survivors formula-accounted modal>=1/2 232, residue none, no Deep Dive with proof). Frequency Court pooled same work across three-century parting.
+- **Handed forward:** same-work companion pool stands; Luther remainder QB7-1 and diplomatic core QB7-2 carry their own gates.
+
 ## VII. ASTRONOMIA — the faces, proven
 
 ### Source 1 — Homer
@@ -553,6 +583,11 @@ bench reads a progression, not a rumour.
 - **Read:** DE421 mechanism; Sources 1-5 faces.
 - **Found:** face 2026-12-14 10:45 America/Detroit Sol 22°40' Sagittarius Luna 23°34' Aquarius dies Lunae Moon 10/Day 18 Anno V:xii; Luna motion 23°10'->23°34' across morning.
 - **Handed forward:** same-day face discipline stands.
+
+### Source 7 — The Luther Bible and Faust
+- **Read:** DE421 mechanism; Sources 1-6 faces.
+- **Found:** face 2026-12-14 11:00 America/Detroit Sol 22°40' Sagittarius Luna 23°41' Aquarius dies Lunae Moon 10/Day 18 Anno V:xii; Luna motion 23°10'->23°41' across morning.
+- **Handed forward:** same-day face discipline stands for Source 8.
 
 ## VIII. THE FORWARD BLOB LEDGER — the Layer Law's column of record
 
@@ -702,9 +737,22 @@ Doors: vowel-ledger L11 "La Chanson de Roland" and L11 "Villon — the Testament
 
 ---
 
+### Source 7 — The Luther Bible and Faust (6 blobs queued)
+
+- **QB7-1** — Luther remainder battery entire (38 OT books, 490,404 words). Provenance: CORPUS-SEAT Section II.
+- **QB7-2** — Diplomatic 1545 transcription seat against modernized witness; lifts corpus gate. Provenance: CORPUS-SEAT Section II.
+- **QB7-3** — 1545 Apocrypha corpus (LF-04), absent from seated 66-book shelf. Provenance: CORPUS-SEAT Section II.
+- **QB7-4** — Urfaust manuscript seat (1886 copy) against Fragment 1790 / Part I 1808. Provenance: LF-20.
+- **QB7-5** — Faustbuch 1587 and Marlowe Doctor Faustus relay corpora. Provenance: LF-25.
+- **QB7-6** — Sendbrief vom Dolmetschen 1530 corpus entire. Provenance: LF-07/08/18.
+
+Doors: vowel-ledger L14 "The Luther Bible (1545)" and L14 "Goethe — Faust" QUEUED -> COMPLETE on landing (Luther status prints the witness parting coordinate), cross-referenced in the ledger files (CSV + JSON), marked not vanished. L14 Grimm Woerterbuch and L15 Nibelungenlied stay QUEUED, printed.
+
+---
+
 ## Colophon
 
-Opened at Source 1's strike under the Europe charter; Sources 2–6
+Opened at Source 1's strike under the Europe charter; Sources 2–7
 seated 2026-12-14 under every art; each source
 adds its entry under every art it carries, empty seats printed
 empty. Exclusive authorship as headed. Method of Science. Aim of
