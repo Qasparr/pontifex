@@ -208,3 +208,29 @@ banks, TVD/key numbers · GEOMETRIA — script succession
 table · MVSICA — ABC arms parted by the w-chair ·
 ASTRONOMIA — date face recomputed (Vestigator); no bench
 beyond the face this strike.
+
+## Program closing column (coordinator, 2026-12-14)
+
+**8 of 8 sources landed, pushed, announced.** Recomputed from
+the eight folders: **284 claims — VERIFIED 149 · PARTED 78 ·
+DESCRIBED 13 · NOT-SEATED 12 · FAILS 32.**
+Egyptian-Coptic 20/8/1/1/6 · Ge'ez 12/13/3/1/7 ·
+Tifinagh-Amazigh 19/11/1/0/5 · Yoruba Ifá 19/11/4/1/1 ·
+Mande-Dan 15/11/1/3/6 · Hausa-Igbo 26/6/0/2/2 ·
+Swahili 20/11/2/1/2 · Click-Phonation 18/7/1/3/3.
+(Asia 296 V168·P92·D25·F11; Europe 288 V133·P103·D15·NS9·F28.)
+
+ABC: native arms UNBUILT or NOT-SEATED with gate proof at every
+source; catch law fired twice (Yoruba Latin-filter, Hausa/Igbo
+scoped seats), both Deep Dives seated, every promotion FAILS or
+PARTS at its coordinate — no BUILT promoted. Vestigator 10/10
+at all eight. The 93 coordinate: ⴰⵎⴰⵣⵉⵖ = 93 CONSTRUCTED
+(IRCAM-order bank); no ATTESTED 93 seated this leg.
+
+Doors: 5 of 5 charter ledger doors COMPLETE marked not vanished
+(L22 !Xu; L31 Traill, East ǃXoon, Dan, Dinka). Courses above 31
+FAIL under standing counting law at both Dan and Dinka seats;
+segment-law opening queued for the founder's pen. 53 forward
+blobs queued across the eight sources, Layer Law, none absorbed.
+
+Next leg unopened: Oceania, per roadmap — founder's word.
