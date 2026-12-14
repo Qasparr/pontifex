@@ -1,0 +1,11 @@
+PASS 1 native chairs = ORDER notes :: 95465 vs 95465
+PASS 2 VALUE difference = glottal count :: 7298 vs '=6712
+PASS 3 vowel share recomputed :: 49239/95465=51.58%
+PASS 4 all 4 vowel chairs present :: a=15740 e=8545 i=17311 o=7643
+PASS 5 ejectives present :: total=2065
+PASS 6 ł present, x marginal :: ł=1886 x=94
+PASS 7 tone+nasal marks counted :: tone=16975 nasal=2702
+PASS 8 chair census :: 36/36 absent=[]
+PASS 9 ABC verdicts vs json :: latin=UNBUILT[] order=UNBUILT[] value=UNBUILT[] ordinal=UNBUILT[]
+PASS 10 vowel arithmetic 4x2x2=16, x2tone=32 :: 16 phonemic vowels; 32 tone-bearing chairs
+foreign apart: 3638 {'r': 1147, 'p': 842, 'c': 607, 'u': 552, 'f': 229, 'v': 187, 'q': 30, 'к': 4, 'у': 4, 'н': 3, 'ы': 2, 'з': 2, 'и': 2, 'ת': 1, 'נ': 1, 'ך': 1, 'м': 1, 'ш': 1, 'ь': 1, 'ꮳ': 1, 'ꮃ': 1, 'ꭹ': 1, 'ꭰ': 1, 'ꮒ': 1, 'ᏼ': 1, 'ꮻ': 1, 'ꮿ': 1, 'ꭲ': 1, 'ש': 1, 'ק': 1, 'ל': 1, 'ø': 1, 'а': 1, 'в': 1, 'о': 1, 'д': 1, 'п': 1, 'л': 1, 'я': 1, 'р': 1}

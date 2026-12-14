@@ -1,0 +1,39 @@
+{
+  "CHRCNT-1860.pdf": {
+    "bytes": 1578358,
+    "sha256": "e703bcfae2c4cd50068dcd5e9d156cfea4337b0b72f122c1fdd5b85dd5081eb7"
+  },
+  "CHRCNT-1860.txt": {
+    "bytes": 1857053,
+    "sha256": "fd0738aafacdda518e3441804dc6dc08a49c583ca64f5bc7f7f34b601261e5f4"
+  },
+  "chr-wiki-stats.json": {
+    "batchcomplete": "",
+    "query": {
+      "statistics": {
+        "pages": 4063,
+        "articles": 1005,
+        "edits": 51992,
+        "images": 0,
+        "users": 32745,
+        "activeusers": 38,
+        "admins": 0,
+        "jobs": 0,
+        "cirrussearch-article-words": 40635,
+        "queued-massmessages": 0
+      }
+    }
+  },
+  "phoenix_ocr_probes": {
+    "loc_chronicling": {
+      "url": "https://chroniclingamerica.loc.gov/lccn/sn83020866.json",
+      "bytes": 89789,
+      "head": "<!DOCTYPE html>   <html lang=\"en\" class=\"no-js\" prefix=\"lc: http://loc.gov/#\"> <head>   <title>Page Not Found -- 404 -- Library of Congress</title>             <link href='https://www.loc.gov/static/stylesheets/base.css'     type='text/css'     rel='stylesheet' /> <link href=\"https://www.loc.gov/sta"
+    },
+    "georgia_ocr": {
+      "url": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn83020866/1828-02-21/ed-1/seq-1/ocr/",
+      "bytes": 18034,
+      "head": "   <!DOCTYPE html> <html lang=\"en\">      <head profile=\"http://dublincore.org/documents/2008/08/04/dc-html/\">                  <meta charset=\"utf-8\">       <meta http-equiv=\"Content-Type\" content=\"text/html\" />       <meta http-equiv=\"Content-Language\" content=\"en-us\" />       <meta name=\"viewport\" "
+    }
+  }
+}

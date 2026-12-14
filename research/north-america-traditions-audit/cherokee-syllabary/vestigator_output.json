@@ -1,0 +1,52 @@
+[
+  {
+    "check": "chart85",
+    "pass": true,
+    "detail": "85 distinct U+13A0..U+13F4, mv=Ᏽ U+13F5"
+  },
+  {
+    "check": "nt_total",
+    "pass": true,
+    "detail": "508406+0+0=508406"
+  },
+  {
+    "check": "vowel_cols",
+    "pass": true,
+    "detail": "{'a': 109486, 'e': 64286, 'i': 145091, 'o': 45114, 'u': 42285, 'v': 67079, 'none': 35065}"
+  },
+  {
+    "check": "distinct",
+    "pass": true,
+    "detail": "distinct 85 missing []"
+  },
+  {
+    "check": "unicode_block",
+    "pass": true,
+    "detail": "92=86 upper+6 lower, 96-92=4 reserved"
+  },
+  {
+    "check": "unicode_supp",
+    "pass": true,
+    "detail": "supplement 80 + 6 in block = 86 lowercase"
+  },
+  {
+    "check": "abc_order_notes",
+    "pass": true,
+    "detail": "ORDER notes 508406"
+  },
+  {
+    "check": "abc_ordinal_eq_order",
+    "pass": true,
+    "detail": "ordinal-85 witness identical to ORDER by construction"
+  },
+  {
+    "check": "phoenix_issues",
+    "pass": true,
+    "detail": "Georgia seat 47+212=259 vs 'some 260' rounded"
+  },
+  {
+    "check": "weighing_93",
+    "pass": true,
+    "detail": "93 hits: []; tsalagi ordinal recomputed 98"
+  }
+]

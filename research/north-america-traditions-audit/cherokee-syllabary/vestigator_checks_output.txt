@@ -1,0 +1,11 @@
+PASS chart85 85 distinct U+13A0..U+13F4, mv=Ᏽ U+13F5
+PASS nt_total 508406+0+0=508406
+PASS vowel_cols {'a': 109486, 'e': 64286, 'i': 145091, 'o': 45114, 'u': 42285, 'v': 67079, 'none': 35065}
+PASS distinct distinct 85 missing []
+PASS unicode_block 92=86 upper+6 lower, 96-92=4 reserved
+PASS unicode_supp supplement 80 + 6 in block = 86 lowercase
+PASS abc_order_notes ORDER notes 508406
+PASS abc_ordinal_eq_order ordinal-85 witness identical to ORDER by construction
+PASS phoenix_issues Georgia seat 47+212=259 vs 'some 260' rounded
+PASS weighing_93 93 hits: []; tsalagi ordinal recomputed 98
+10/10

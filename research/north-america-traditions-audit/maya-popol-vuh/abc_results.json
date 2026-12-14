@@ -1,0 +1,443 @@
+{
+ "order": {
+  "notes": 47245,
+  "pooled_pct": {
+   "A": 11.4,
+   "B": 3.7,
+   "C": 14.7,
+   "D": 11.0,
+   "E": 38.2,
+   "F": 18.2,
+   "G": 2.7
+  },
+  "built_units": [],
+  "units": [
+   {
+    "unit": 1,
+    "notes": 3816,
+    "tvd": 0.0157,
+    "modal": "E",
+    "modal_pct": 36.8,
+    "seg_agree": 1.0,
+    "top_gram": "EEGFGFCB",
+    "gram_x": 9,
+    "BUILT": false
+   },
+   {
+    "unit": 2,
+    "notes": 3911,
+    "tvd": 0.0188,
+    "modal": "E",
+    "modal_pct": 39.3,
+    "seg_agree": 1.0,
+    "top_gram": "EEDAEEFA",
+    "gram_x": 4,
+    "BUILT": false
+   },
+   {
+    "unit": 3,
+    "notes": 3874,
+    "tvd": 0.018,
+    "modal": "E",
+    "modal_pct": 38.7,
+    "seg_agree": 1.0,
+    "top_gram": "DFBEEAFE",
+    "gram_x": 6,
+    "BUILT": false
+   },
+   {
+    "unit": 4,
+    "notes": 3911,
+    "tvd": 0.0402,
+    "modal": "E",
+    "modal_pct": 39.7,
+    "seg_agree": 1.0,
+    "top_gram": "EEDFACAE",
+    "gram_x": 6,
+    "BUILT": false
+   },
+   {
+    "unit": 5,
+    "notes": 3924,
+    "tvd": 0.0285,
+    "modal": "E",
+    "modal_pct": 40.5,
+    "seg_agree": 1.0,
+    "top_gram": "EEEECECE",
+    "gram_x": 4,
+    "BUILT": false
+   },
+   {
+    "unit": 6,
+    "notes": 4061,
+    "tvd": 0.0275,
+    "modal": "E",
+    "modal_pct": 37.7,
+    "seg_agree": 1.0,
+    "top_gram": "EEGFGFCB",
+    "gram_x": 10,
+    "BUILT": false
+   },
+   {
+    "unit": 7,
+    "notes": 4097,
+    "tvd": 0.0209,
+    "modal": "E",
+    "modal_pct": 38.8,
+    "seg_agree": 1.0,
+    "top_gram": "EEGFGFCB",
+    "gram_x": 8,
+    "BUILT": false
+   },
+   {
+    "unit": 8,
+    "notes": 3973,
+    "tvd": 0.0248,
+    "modal": "E",
+    "modal_pct": 37.2,
+    "seg_agree": 1.0,
+    "top_gram": "EEGFGFCB",
+    "gram_x": 6,
+    "BUILT": false
+   },
+   {
+    "unit": 9,
+    "notes": 3958,
+    "tvd": 0.0179,
+    "modal": "E",
+    "modal_pct": 37.3,
+    "seg_agree": 1.0,
+    "top_gram": "EADECFAE",
+    "gram_x": 6,
+    "BUILT": false
+   },
+   {
+    "unit": 10,
+    "notes": 3935,
+    "tvd": 0.0267,
+    "modal": "E",
+    "modal_pct": 39.2,
+    "seg_agree": 1.0,
+    "top_gram": "EEGFGFCB",
+    "gram_x": 5,
+    "BUILT": false
+   },
+   {
+    "unit": 11,
+    "notes": 3936,
+    "tvd": 0.0325,
+    "modal": "E",
+    "modal_pct": 36.1,
+    "seg_agree": 1.0,
+    "top_gram": "EEGFGFCB",
+    "gram_x": 11,
+    "BUILT": false
+   },
+   {
+    "unit": 12,
+    "notes": 3849,
+    "tvd": 0.0214,
+    "modal": "E",
+    "modal_pct": 36.4,
+    "seg_agree": 1.0,
+    "top_gram": "FDEFCFAE",
+    "gram_x": 4,
+    "BUILT": false
+   }
+  ]
+ },
+ "value": {
+  "notes": 46208,
+  "pooled_pct": {
+   "A": 22.4,
+   "B": 24.3,
+   "C": 8.3,
+   "D": 7.2,
+   "E": 24.8,
+   "F": 12.7,
+   "G": 0.3
+  },
+  "built_units": [],
+  "units": [
+   {
+    "unit": 1,
+    "notes": 3739,
+    "tvd": 0.018,
+    "modal": "B",
+    "modal_pct": 24.4,
+    "seg_agree": 0.67,
+    "top_gram": "BEDADAFD",
+    "gram_x": 10,
+    "BUILT": false
+   },
+   {
+    "unit": 2,
+    "notes": 3810,
+    "tvd": 0.0216,
+    "modal": "E",
+    "modal_pct": 26.0,
+    "seg_agree": 1.0,
+    "top_gram": "DCDACBFA",
+    "gram_x": 5,
+    "BUILT": false
+   },
+   {
+    "unit": 3,
+    "notes": 3787,
+    "tvd": 0.0221,
+    "modal": "E",
+    "modal_pct": 25.5,
+    "seg_agree": 1.0,
+    "top_gram": "BADEBABE",
+    "gram_x": 6,
+    "BUILT": false
+   },
+   {
+    "unit": 4,
+    "notes": 3798,
+    "tvd": 0.024,
+    "modal": "E",
+    "modal_pct": 26.1,
+    "seg_agree": 0.67,
+    "top_gram": "BEFBAFAE",
+    "gram_x": 6,
+    "BUILT": false
+   },
+   {
+    "unit": 5,
+    "notes": 3823,
+    "tvd": 0.0249,
+    "modal": "E",
+    "modal_pct": 26.8,
+    "seg_agree": 0.67,
+    "top_gram": "BECABECF",
+    "gram_x": 3,
+    "BUILT": false
+   },
+   {
+    "unit": 6,
+    "notes": 3969,
+    "tvd": 0.0191,
+    "modal": "B",
+    "modal_pct": 25.5,
+    "seg_agree": 0.67,
+    "top_gram": "BEDADAFD",
+    "gram_x": 10,
+    "BUILT": false
+   },
+   {
+    "unit": 7,
+    "notes": 4031,
+    "tvd": 0.0259,
+    "modal": "B",
+    "modal_pct": 26.0,
+    "seg_agree": 0.67,
+    "top_gram": "BEDADAFD",
+    "gram_x": 8,
+    "BUILT": false
+   },
+   {
+    "unit": 8,
+    "notes": 3903,
+    "tvd": 0.0213,
+    "modal": "B",
+    "modal_pct": 24.7,
+    "seg_agree": 0.67,
+    "top_gram": "BEDADAFD",
+    "gram_x": 6,
+    "BUILT": false
+   },
+   {
+    "unit": 9,
+    "notes": 3878,
+    "tvd": 0.0138,
+    "modal": "E",
+    "modal_pct": 24.9,
+    "seg_agree": 0.33,
+    "top_gram": "EABECBAE",
+    "gram_x": 6,
+    "BUILT": false
+   },
+   {
+    "unit": 10,
+    "notes": 3831,
+    "tvd": 0.0149,
+    "modal": "E",
+    "modal_pct": 25.2,
+    "seg_agree": 0.67,
+    "top_gram": "BEDADAFD",
+    "gram_x": 5,
+    "BUILT": false
+   },
+   {
+    "unit": 11,
+    "notes": 3863,
+    "tvd": 0.0355,
+    "modal": "A",
+    "modal_pct": 23.2,
+    "seg_agree": 0.33,
+    "top_gram": "BEDADAFD",
+    "gram_x": 11,
+    "BUILT": false
+   },
+   {
+    "unit": 12,
+    "notes": 3776,
+    "tvd": 0.0129,
+    "modal": "E",
+    "modal_pct": 24.4,
+    "seg_agree": 0.67,
+    "top_gram": "BFBACBAE",
+    "gram_x": 4,
+    "BUILT": false
+   }
+  ]
+ },
+ "latin": {
+  "notes": 20043,
+  "pooled_pct": {
+   "A": 24.5,
+   "B": 5.2,
+   "C": 9.4,
+   "D": 11.2,
+   "E": 37.1,
+   "F": 7.3,
+   "G": 5.4
+  },
+  "built_units": [],
+  "units": [
+   {
+    "unit": 1,
+    "notes": 1585,
+    "tvd": 0.0403,
+    "modal": "E",
+    "modal_pct": 35.5,
+    "seg_agree": 1.0,
+    "top_gram": "FCEAAECA",
+    "gram_x": 6,
+    "BUILT": false
+   },
+   {
+    "unit": 2,
+    "notes": 1680,
+    "tvd": 0.0518,
+    "modal": "E",
+    "modal_pct": 38.9,
+    "seg_agree": 1.0,
+    "top_gram": "AAEEEDAE",
+    "gram_x": 3,
+    "BUILT": false
+   },
+   {
+    "unit": 3,
+    "notes": 1737,
+    "tvd": 0.0505,
+    "modal": "E",
+    "modal_pct": 36.2,
+    "seg_agree": 1.0,
+    "top_gram": "AADBAAEE",
+    "gram_x": 3,
+    "BUILT": false
+   },
+   {
+    "unit": 4,
+    "notes": 1760,
+    "tvd": 0.0531,
+    "modal": "E",
+    "modal_pct": 38.0,
+    "seg_agree": 1.0,
+    "top_gram": "ADADEEEE",
+    "gram_x": 2,
+    "BUILT": false
+   },
+   {
+    "unit": 5,
+    "notes": 1750,
+    "tvd": 0.0343,
+    "modal": "E",
+    "modal_pct": 39.8,
+    "seg_agree": 1.0,
+    "top_gram": "ADECAEDE",
+    "gram_x": 2,
+    "BUILT": false
+   },
+   {
+    "unit": 6,
+    "notes": 1657,
+    "tvd": 0.0304,
+    "modal": "E",
+    "modal_pct": 37.1,
+    "seg_agree": 1.0,
+    "top_gram": "EACFAEAE",
+    "gram_x": 2,
+    "BUILT": false
+   },
+   {
+    "unit": 7,
+    "notes": 1622,
+    "tvd": 0.0451,
+    "modal": "E",
+    "modal_pct": 36.7,
+    "seg_agree": 1.0,
+    "top_gram": "ADEEEEAA",
+    "gram_x": 2,
+    "BUILT": false
+   },
+   {
+    "unit": 8,
+    "notes": 1692,
+    "tvd": 0.0523,
+    "modal": "E",
+    "modal_pct": 35.0,
+    "seg_agree": 1.0,
+    "top_gram": "AGFCACEA",
+    "gram_x": 2,
+    "BUILT": false
+   },
+   {
+    "unit": 9,
+    "notes": 1744,
+    "tvd": 0.0383,
+    "modal": "E",
+    "modal_pct": 35.2,
+    "seg_agree": 1.0,
+    "top_gram": "ACEFEDEA",
+    "gram_x": 3,
+    "BUILT": false
+   },
+   {
+    "unit": 10,
+    "notes": 1673,
+    "tvd": 0.0244,
+    "modal": "E",
+    "modal_pct": 38.7,
+    "seg_agree": 1.0,
+    "top_gram": "ECECAECA",
+    "gram_x": 2,
+    "BUILT": false
+   },
+   {
+    "unit": 11,
+    "notes": 1547,
+    "tvd": 0.0565,
+    "modal": "E",
+    "modal_pct": 35.9,
+    "seg_agree": 1.0,
+    "top_gram": "EAAEBEEF",
+    "gram_x": 3,
+    "BUILT": false
+   },
+   {
+    "unit": 12,
+    "notes": 1596,
+    "tvd": 0.0234,
+    "modal": "E",
+    "modal_pct": 37.6,
+    "seg_agree": 1.0,
+    "top_gram": "EACAAADE",
+    "gram_x": 2,
+    "BUILT": false
+   }
+  ]
+ }
+}

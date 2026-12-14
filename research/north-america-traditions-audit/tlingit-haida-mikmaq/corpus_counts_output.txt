@@ -1,0 +1,28 @@
+TLINGIT core 42 {'unaspirated': 9, 'aspirated': 8, 'ejective_stop_affricate': 8, 'fricative': 8, 'ejective_fricative': 6, 'sonorant': 3}
+TLINGIT marginal 5 ['.w', 'hw', 'm', 'll', 'ÿ'] core+marginal 47
+TLINGIT ejectives 14 = 8 stop/affricate + 6 fricative; missing sh' only
+TLINGIT vowels 4 x2 length = 8
+HAIDA letters 40 vowel chairs 8 consonant chairs 32 ['b', 'ch', 'd', 'dl', 'g', 'ç', 'ð', 'h', 'hl', 'j', 'k', "k'", 'ñ', "ñ'", 'l', "'l", 'm', 'n', 'ng', "p'", 's', 't', "t'", 'tl', "tl'", "ts'", 'w', 'x', 'ý', 'þ', 'y', "'"]
+HAIDA ejective chairs ["k'", "ñ'", "p'", "t'", "tl'", "ts'"]
+MIKMAQ order chairs 18 vowels 6 consonant phonemes 13
+manifest {'tlingit': {'category': 'Category:Tlingit lemmas', 'returned': 627, 'kept': 613, 'sha256_12': 'cde790909c8b'}, 'haida': {'category': 'Category:Haida lemmas', 'returned': 199, 'kept': 199, 'sha256_12': '9a24b03fb494'}, 'mikmaq': {'category': "Category:Mi'kmaq lemmas", 'returned': 210, 'kept': 210, 'sha256_12': 'b71ba377945d'}, 'mikmaq_udhr': {'chars': 12047, 'sha256_12': 'fb40b8743fee'}, 'leclercq': {'bytes': 1325974, 'sha256_12': 'd3b775e07f4b'}}
+tlingit lemmas 613 letters 3281 distinct 38 [('a', 483), ("'", 221), ('t', 208), ('x', 177), ('á', 170), ('i', 168), ('e', 156), ('s', 152), ('k', 152), ('n', 148), ('w', 145), ('h', 139)]
+  tlingit lemmas bearing apostrophe/ejective mark 45 7.3 %
+haida lemmas 199 letters 1227 distinct 27 [('a', 299), ('á', 118), ('n', 102), ('g', 74), ('l', 68), ("'", 66), ('s', 64), ('i', 54), ('d', 53), ('h', 43), ('y', 35), ('u', 31)]
+  haida lemmas bearing apostrophe/ejective mark 20 10.1 %
+mikmaq lemmas 210 letters 1673 distinct 16 [('a', 203), ('j', 149), ('g', 145), ('i', 137), ("'", 133), ('e', 120), ('t', 100), ('u', 94), ('w', 90), ('m', 86), ('s', 79), ('p', 75)]
+  mikmaq lemmas bearing apostrophe/ejective mark 103 49.0 %
+UDHR units 21 native letters 9022 {'a': 1103, 'e': 712, 'i': 904, 'ɨ': 0, 'j': 294, 'k': 749, 'l': 538, 'm': 435, 'n': 653, 'o': 214, 'p': 131, 'q': 439, 's': 421, 't': 955, 'u': 420, 'w': 475, 'y': 26, "'": 553}
+UDHR vowels 3353 37.16 % foreign [('r', 37), ('c', 34), ('g', 10), ('d', 9), ('b', 7), ('h', 6), ('v', 3), ('f', 1)] 107
+UDHR words 1270 apostrophe chairs 553 g-letters (Listuguj seat) 10 k-letters 749
+LECLERCQ hieroglyph 20
+LECLERCQ character 68
+LECLERCQ birch 13
+LECLERCQ bark 70
+LECLERCQ charcoal 4
+LECLERCQ prayer 58
+LECLERCQ micmac 165
+LECLERCQ gaspesian 314
+LECLERCQ children 99
+LECLERCQ memory 24
+LECLERCQ chars 1305851 words 196883
