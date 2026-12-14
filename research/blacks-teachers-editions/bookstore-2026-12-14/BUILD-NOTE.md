@@ -42,3 +42,33 @@ New counts: Vol. I 3,742 pp · Vol. II 1,399 pp · Vol. III 30 pp ·
 single 5,157 pp. Footers re-resolved; cover/binding plates count
 in totals and carry no text-page footer. Prices unchanged ($59
 set / $49 single). No announcement ordered or made.
+
+
+## Pronunciation table seated from the 5th front matter (2026-12-14, later)
+
+Founder's order 2026-12-14 10:43 EST: "Seat the Pronunciation Table with
+the data in the first section of the 5th editions pages."
+
+- Source coordinate: house scan `Blacks-Law-Dictionary-Fifth-Edition-1979_0_ndhg.pdf`
+  (1,525 pp) + OCR `blacks-5e-1979_raw.txt`; contents p. v seats The
+  Pronunciation of Latin VII, Outline of Latin Pronunciations IX,
+  Transcription XI, Guide to Pronunciation Symbols XII–XIV. Front matter
+  present entire; read from rendered pages, not the garbled OCR symbols.
+- Seated as Plates III–VII (Outline a–u; Outline v–z + three systems +
+  transcription in brief; Guide a–f / g–r / s–z+stress), data re-typeset,
+  values complete, one example per value, labeled on their face
+  5TH EDITION, beside the standing 2nd-edition empty-seat proof
+  (Plates I–II, 0/13,145) — editions never blurred.
+- Records: founder's fair-use rulings 2026-12-14 and the Pig Latin
+  strike's gate reasoning both stand; seating is the pronunciation
+  table only, no expansion beyond it.
+- Vol. III 30 → 35 pp; single volume 5,157 → 5,162 pp; footers
+  re-resolved; prices unchanged.
+
+- Denunciation Calibration seated in the same rebuild (founder's order
+  2026-12-14 10:47 EST, "Revise it now amd push it"): §IX plate kickers
+  and captions and the TABVLA seat now name DENUNCIATION CALIBRATION —
+  Pig Latin as calibration standard, not an audit evidence arm —
+  marked revision with date; verdict seat updated from PENDING to the
+  landed verdict (FAILS decoder, ABC 0/48). Name of record: pontifex
+  research/pig-latin-test/THE-DENUNCIATION-SYSTEM-REFERENCE.md.
