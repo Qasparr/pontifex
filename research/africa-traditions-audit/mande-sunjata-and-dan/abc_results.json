@@ -1,0 +1,283 @@
+{
+ "manding": {
+  "unit": "manding-exhibit",
+  "tokens": 175,
+  "dropped": {},
+  "readings": {
+   "filter": {
+    "notes": 62,
+    "dist": {
+     "A": 0.629,
+     "B": 0.0484,
+     "C": 0.0,
+     "D": 0.0484,
+     "E": 0.1452,
+     "F": 0.0645,
+     "G": 0.0645
+    },
+    "modal": "A",
+    "modal_share": 0.629,
+    "key_leg": true,
+    "longest_repeat": "AAEAGA",
+    "repeat_len": 6,
+    "shuffle_max8_mean": 1.2,
+    "unseated": {},
+    "sha256": "0fd446af06391202671b26db400c3eb5298b8745e99c9268d0868006171f5445"
+   },
+   "order": {
+    "notes": 175,
+    "dist": {
+     "A": 0.4286,
+     "B": 0.0914,
+     "C": 0.0629,
+     "D": 0.04,
+     "E": 0.1771,
+     "F": 0.0914,
+     "G": 0.1086
+    },
+    "modal": "A",
+    "modal_share": 0.4286,
+    "key_leg": true,
+    "longest_repeat": "AAEAEAAG",
+    "repeat_len": 8,
+    "shuffle_max8_mean": 1.0,
+    "unseated": {},
+    "sha256": "b0ae6832cacb3a9b886e46f94c14b9a9315daa167c4650f086618bf028bfa0fa"
+   },
+   "value": {
+    "notes": 175,
+    "dist": {
+     "A": 0.3029,
+     "B": 0.1829,
+     "C": 0.1257,
+     "D": 0.0743,
+     "E": 0.1771,
+     "F": 0.1143,
+     "G": 0.0229
+    },
+    "modal": "A",
+    "modal_share": 0.3029,
+    "key_leg": true,
+    "longest_repeat": "DCDCAE",
+    "repeat_len": 6,
+    "shuffle_max8_mean": 1.0,
+    "unseated": {},
+    "sha256": "5cfa07a46027c93be12e2ca001869f279aa02119fe976f296970fb2776d8cf0a"
+   }
+  }
+ },
+ "dan": {
+  "unit": "dan-exhibit",
+  "tokens": 100,
+  "dropped": {},
+  "readings": {
+   "filter": {
+    "notes": 32,
+    "dist": {
+     "A": 0.375,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0938,
+     "E": 0.4375,
+     "F": 0.0,
+     "G": 0.0938
+    },
+    "modal": "E",
+    "modal_share": 0.4375,
+    "key_leg": true,
+    "longest_repeat": "AEEAEEAGA",
+    "repeat_len": 9,
+    "shuffle_max8_mean": 1.0,
+    "unseated": {},
+    "sha256": "2554282b136333284a7bda73a66510a5f2d5cd37d64005c21af6027dca011d12"
+   },
+   "order": {
+    "notes": 100,
+    "dist": {
+     "A": 0.16,
+     "B": 0.1,
+     "C": 0.25,
+     "D": 0.08,
+     "E": 0.06,
+     "F": 0.09,
+     "G": 0.26
+    },
+    "modal": "G",
+    "modal_share": 0.26,
+    "key_leg": true,
+    "longest_repeat": "GCDGGC",
+    "repeat_len": 6,
+    "shuffle_max8_mean": 1.0,
+    "unseated": {},
+    "sha256": "8369aa925f2b32e18186e9fa0801a81d90124cdd57482f1fa949e1f1002841e0"
+   },
+   "value": {
+    "notes": 74,
+    "dist": {
+     "A": 0.4189,
+     "B": 0.1081,
+     "C": 0.0541,
+     "D": 0.1622,
+     "E": 0.2162,
+     "F": 0.0,
+     "G": 0.0405
+    },
+    "modal": "A",
+    "modal_share": 0.4189,
+    "key_leg": true,
+    "longest_repeat": "EACE",
+    "repeat_len": 4,
+    "shuffle_max8_mean": 1.0,
+    "unseated": {
+     "bh": 5,
+     "w": 12,
+     "dh": 7,
+     "kw": 2
+    },
+    "sha256": "0741e62a6085408a9724379522e72a82664a3536214c4f07e520a32c0c34e13b"
+   }
+  }
+ },
+ "pontifex": [
+  {
+   "word": "SUNJATA",
+   "ordinal": 86,
+   "agrippa": 441
+  },
+  {
+   "word": "SUNDIATA",
+   "ordinal": 89,
+   "agrippa": 445
+  },
+  {
+   "word": "KEITA",
+   "ordinal": 46,
+   "agrippa": 125
+  },
+  {
+   "word": "JELI",
+   "ordinal": 36,
+   "agrippa": 43
+  },
+  {
+   "word": "KORA",
+   "ordinal": 45,
+   "agrippa": 141
+  },
+  {
+   "word": "DAN",
+   "ordinal": 19,
+   "agrippa": 45
+  },
+  {
+   "word": "MANDEN",
+   "ordinal": 51,
+   "agrippa": 120
+  },
+  {
+   "word": "KIRINA",
+   "ordinal": 62,
+   "agrippa": 149
+  },
+  {
+   "word": "SOSSO",
+   "ordinal": 87,
+   "agrippa": 370
+  },
+  {
+   "word": "SUMANGURU",
+   "ordinal": 135,
+   "agrippa": 848
+  },
+  {
+   "word": "SOGOLON",
+   "ordinal": 97,
+   "agrippa": 307
+  },
+  {
+   "word": "KOUYATE",
+   "ordinal": 98,
+   "agrippa": 766
+  },
+  {
+   "word": "BALAFON",
+   "ordinal": 51,
+   "agrippa": 120
+  },
+  {
+   "word": "NKO",
+   "ordinal": 40,
+   "agrippa": 100
+  },
+  {
+   "word": "YACOUBA",
+   "ordinal": 68,
+   "agrippa": 657
+  },
+  {
+   "word": "GIO",
+   "ordinal": 31,
+   "agrippa": 66
+  }
+ ],
+ "dan_seatlist": {
+  "oral": 12,
+  "nasal": 9,
+  "short_phonemes": 21,
+  "syllabic_ng": 1,
+  "phoible_segments": 40,
+  "manding_vowels": 7
+ },
+ "vestigator": [
+  {
+   "check": "V1 Dan short phonemes 12+9=21",
+   "pass": true,
+   "proof": "Vydrin table count"
+  },
+  {
+   "check": "V2 40 > 21: segment coding != phoneme course",
+   "pass": true,
+   "proof": "length/nasal entered as segments in PHOIBLE"
+  },
+  {
+   "check": "V3 Manding vowels = 7",
+   "pass": true,
+   "proof": "i e ɛ a ɔ o u"
+  },
+  {
+   "check": "V4 ORDER/VALUE streams differ (Manding)",
+   "pass": true,
+   "proof": "two maps, hashed"
+  },
+  {
+   "check": "V5 ORDER/VALUE streams differ (Dan)",
+   "pass": true,
+   "proof": "two maps, hashed"
+  },
+  {
+   "check": "V6 filter notes <= ORDER notes both units",
+   "pass": true,
+   "proof": "filter drops letters"
+  },
+  {
+   "check": "V7 no BUILT: micro-corpus, NOT-frequency unseated",
+   "pass": true,
+   "proof": "conjunction leg 1 cannot seat at exhibit scale"
+  },
+  {
+   "check": "V8 SUNJATA ordinal recomputed",
+   "pass": true,
+   "proof": "S19 U21 N14 J10 A1 T20 A1"
+  },
+  {
+   "check": "V9 Dan order inventory = 37 seats",
+   "pass": true,
+   "proof": "East 2014 alphabet count"
+  },
+  {
+   "check": "V10 streams RAW==RECONSTRUCTED (files written)",
+   "pass": true,
+   "proof": "2 units x 3 readings"
+  }
+ ]
+}
