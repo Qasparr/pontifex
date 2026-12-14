@@ -253,3 +253,7 @@ denunciated form in any tongue is audit evidence.
 ---
 
 **Marked addition, 2026-12-14 (founder's observation 14:38 EST):** the WHIRLWIND / MAELSTROM seat — "whirlwind is a piece of a maelstrom" — weighed and calibrated at `mirror-phonetics/THE-WHIRLWIND-MAELSTROM-SEAT.md`. "Piece of" holds at the vortex architecture (one form, two fluids; nine letters each), parts at element, engine, current direction, and root (letter overlap 2 of 9); denunciation dismantles the action-head and leaves the medium standing entire in both compounds. Correspondence tier; boundary unchanged.
+
+---
+
+**Marked addition, 2026-12-14 (founder's question 16:17 EST):** the HEROD / HERCULES seat — "Is Herod a Hercules parallel?" — weighed and calibrated at `mirror-phonetics/THE-HEROD-HERCULES-SEAT.md`, beside the HERCULES / HERACLIUS seat. Verdict correspondence, inverted parallel, not derivation: Ἡρακλῆς seats Ἥρα + κλέος (α), Ἡρῴδης seats ἥρως + patronymic -ίδης (ω) — the vowel decides parentage entire; denunciation strips the shared HER head that manufactured the resemblance. Correspondence tier; boundary unchanged.

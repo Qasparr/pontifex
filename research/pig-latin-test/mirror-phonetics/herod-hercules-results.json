@@ -1,0 +1,74 @@
+{
+ "set": [
+  {
+   "term": "HEROD",
+   "denunciation": "ERODHAY",
+   "ordinal": 50,
+   "initial_letter_changed": true,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "HERODES",
+   "denunciation": "ERODESHAY",
+   "ordinal": 74,
+   "initial_letter_changed": true,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "HERCULES",
+   "denunciation": "ERCULESHAY",
+   "ordinal": 91,
+   "initial_letter_changed": true,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "HERAKLES",
+   "denunciation": "ERAKLESHAY",
+   "ordinal": 79,
+   "initial_letter_changed": true,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "HERO",
+   "denunciation": "EROHAY",
+   "ordinal": 46,
+   "initial_letter_changed": true,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "HERA",
+   "denunciation": "ERAHAY",
+   "ordinal": 32,
+   "initial_letter_changed": true,
+   "collides_with_blacks_table": false
+  }
+ ],
+ "within_set_uniquely_decodable": 1.0,
+ "table_reference_forms_indexed": 13031,
+ "greek_isopsephy": {
+  "Ἡρακλῆς": 367,
+  "Ἥρα": 109,
+  "κλῆς": 258,
+  "κλέος": 325,
+  "ἥρως": 1108,
+  "Ἡρῴδης_subscript_uncounted": 1120,
+  "Ἡρῴδης_subscript_counted": 1130,
+  "ἡρωίδης": 1130,
+  "Ἡράκλειος": 444
+ },
+ "hebrew_hechrechi": {
+  "הורדוס": 281,
+  "הורודס": 281,
+  "הרקולס": 401
+ },
+ "arabic_abjad_mashriqi": {
+  "هيرودس": 285,
+  "هرقل": 335
+ },
+ "letter_seats": {
+  "HEROD_len": 5,
+  "HERCULES_len": 8,
+  "shared_prefix": "HER",
+  "multiset_overlap": 3
+ }
+}
