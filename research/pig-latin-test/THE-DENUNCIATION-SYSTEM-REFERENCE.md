@@ -213,3 +213,27 @@ Original Reference above stands unrewritten. Under the founder's rebuild order, 
 - **Jay-Z Blueprint:** `research/cleopatra-kanye-attestation/rebuilt/jayz-blueprint-house-asset/` — full MAGVS asset, 7-page PDF, redrawn 99 Problems lineage/triple-meaning plate. The Jay-Z record seat is one 2026-12-13 post; Pig Latin verses are seated raw as ghost text for Qasparr with corrected provenance. No record link seats Denunciation Calibration as a Jay-Z instrument.
 
 Boundary: neither asset converts a denunciated form, triple-entendre reading, or recovered Meta-era claim into Pontifex/TVRRIS audit evidence. Unsupported seats print NOT-SEATED with proof and lift conditions inside each asset.
+
+## Universal seats — marked addition (2026-12-14, Strike 1 of 4)
+
+Original Reference above stands unrewritten. Under the founder's order
+2026-12-14 11:20 EST ("Everything queued fire it or refire it"), the
+Denunciation Reference System gains its universal seats:
+`research/universal-denunciation/THE-UNIVERSAL-DENUNCIATION-PROGRAM.md`
+(+ Teacher's PDF, `calibration.json`, `branches.csv`, instrument
+`universal_denunciation.py`, corpora snapshots of record).
+
+The twelve core tongues of the Lex Stellarrvm Familia seat under their
+own syllable law: English Pig Latin, French Verlan, Spanish
+Jeringonza, German Löffelsprache, Russian Kirpichny yazyk, Greek
+Korakistika, Hebrew Bet-language, Arabic Misf (-rb-), Japanese
+Babigo, Korean Dokkaebi-mal, Mandarin Huizongyu/Qiekou — eleven
+ATTESTED native ludlings (DERIVED orthographic seatings printed where
+the desk seated the rule) — and Latin CONSTRUCTED onset-shift, no
+native Latin ludling being attested in the record. One Denunciation
+Calibration instrument measures all twelve (decodability, ambiguity
+seats named, destruction); the 66 branches seat as comparison +
+hybrid seams entire, composition seated on the 10 Latin-script pairs
+and NOT-SEATED with proof + lift on the 56 script-parted pairs; sign
+faces part entirely, NOT-SEATED with proof. Boundary unchanged: no
+denunciated form in any tongue is audit evidence.

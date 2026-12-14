@@ -1,0 +1,1574 @@
+{
+ "strike": "STRIKE 1 OF 4 — UNIVERSAL DENUNCIATION PROGRAM",
+ "date": "2026-12-14",
+ "core_tongues": {
+  "en": {
+   "code": "en",
+   "tongue": "English",
+   "ludling": "Pig Latin",
+   "tier": "ATTESTED",
+   "family": "onset-shift",
+   "script": "Latin",
+   "reasoning": "The calibration standard itself; seated rules R1-R5 of the Pig Latin strike, unchanged.",
+   "n_types": 10000,
+   "unique_decodable_rate": 0.9841,
+   "collision_rows": 153,
+   "collision_groups": 76,
+   "masquerade_rows": 6,
+   "initial_change_rate": 0.8362,
+   "length_inflation": 1.385853522033522,
+   "structure_loss": 0.4011981236002559,
+   "inverse_recovery_rate": null,
+   "ambiguity_seats": [
+    {
+     "output": "earsway",
+     "inputs": [
+      "ears",
+      "swear",
+      "wears"
+     ]
+    },
+    {
+     "output": "itway",
+     "inputs": [
+      "it",
+      "wit"
+     ]
+    },
+    {
+     "output": "inway",
+     "inputs": [
+      "in",
+      "win"
+     ]
+    }
+   ],
+   "masquerade_examples": [
+    {
+     "input": "any",
+     "output": "anyway"
+    },
+    {
+     "input": "st",
+     "output": "stay"
+    },
+    {
+     "input": "ja",
+     "output": "ajay"
+    }
+   ],
+   "examples": [
+    {
+     "input": "you",
+     "output": "ouyay"
+    },
+    {
+     "input": "the",
+     "output": "ethay"
+    },
+    {
+     "input": "to",
+     "output": "otay"
+    },
+    {
+     "input": "it",
+     "output": "itway"
+    },
+    {
+     "input": "and",
+     "output": "andway"
+    },
+    {
+     "input": "that",
+     "output": "atthay"
+    }
+   ]
+  },
+  "fr": {
+   "code": "fr",
+   "tongue": "French",
+   "ludling": "Verlan",
+   "tier": "ATTESTED (DERIVED seating)",
+   "family": "syllable-inversion",
+   "script": "Latin",
+   "reasoning": "Native ludling of record (l'envers -> verlan); truncation not seated — it destroys decodability by design, parting printed.",
+   "n_types": 10000,
+   "unique_decodable_rate": 0.9882,
+   "collision_rows": 97,
+   "collision_groups": 48,
+   "masquerade_rows": 55,
+   "initial_change_rate": 0.9458,
+   "length_inflation": 1.0,
+   "structure_loss": 0.4362591502941503,
+   "inverse_recovery_rate": 0.5705,
+   "ambiguity_seats": [
+    {
+     "output": "ans",
+     "inputs": [
+      "ans",
+      "nsa",
+      "san"
+     ]
+    },
+    {
+     "output": "ed",
+     "inputs": [
+      "de",
+      "ed"
+     ]
+    },
+    {
+     "output": "est",
+     "inputs": [
+      "est",
+      "tes"
+     ]
+    }
+   ],
+   "masquerade_examples": [
+    {
+     "input": "de",
+     "output": "ed"
+    },
+    {
+     "input": "le",
+     "output": "el"
+    },
+    {
+     "input": "la",
+     "output": "al"
+    }
+   ],
+   "examples": [
+    {
+     "input": "de",
+     "output": "ed"
+    },
+    {
+     "input": "je",
+     "output": "ej"
+    },
+    {
+     "input": "est",
+     "output": "est"
+    },
+    {
+     "input": "pas",
+     "output": "asp"
+    },
+    {
+     "input": "le",
+     "output": "el"
+    },
+    {
+     "input": "que",
+     "output": "ueq"
+    }
+   ]
+  },
+  "es": {
+   "code": "es",
+   "tongue": "Spanish",
+   "ludling": "Jeringonza",
+   "tier": "ATTESTED",
+   "family": "vowel-insertion (p)",
+   "script": "Latin",
+   "reasoning": "Native ludling; p-insert after each vowel, attested examples seat the rule.",
+   "n_types": 10000,
+   "unique_decodable_rate": 0.9996,
+   "collision_rows": 0,
+   "collision_groups": 0,
+   "masquerade_rows": 4,
+   "initial_change_rate": 0.0,
+   "length_inflation": 1.8900901806690042,
+   "structure_loss": 0.4658464517524469,
+   "inverse_recovery_rate": 1.0,
+   "ambiguity_seats": [],
+   "masquerade_examples": [
+    {
+     "input": "mas",
+     "output": "mapas"
+    },
+    {
+     "input": "to",
+     "output": "topo"
+    },
+    {
+     "input": "ma",
+     "output": "mapa"
+    }
+   ],
+   "examples": [
+    {
+     "input": "de",
+     "output": "depe"
+    },
+    {
+     "input": "que",
+     "output": "qupuepe"
+    },
+    {
+     "input": "no",
+     "output": "nopo"
+    },
+    {
+     "input": "la",
+     "output": "lapa"
+    },
+    {
+     "input": "el",
+     "output": "epel"
+    },
+    {
+     "input": "es",
+     "output": "epes"
+    }
+   ]
+  },
+  "de": {
+   "code": "de",
+   "tongue": "German",
+   "ludling": "Löffelsprache",
+   "tier": "ATTESTED",
+   "family": "vowel-insertion (lew)",
+   "script": "Latin",
+   "reasoning": "Native spoon-language; lew variant seated of lef/lew/lev, diphthongs seated as units.",
+   "n_types": 10000,
+   "unique_decodable_rate": 1.0,
+   "collision_rows": 0,
+   "collision_groups": 0,
+   "masquerade_rows": 0,
+   "initial_change_rate": 0.0,
+   "length_inflation": 2.357991626171386,
+   "structure_loss": 0.5650210189590235,
+   "inverse_recovery_rate": 1.0,
+   "ambiguity_seats": [],
+   "masquerade_examples": [],
+   "examples": [
+    {
+     "input": "ich",
+     "output": "ilewich"
+    },
+    {
+     "input": "sie",
+     "output": "sielewie"
+    },
+    {
+     "input": "das",
+     "output": "dalewas"
+    },
+    {
+     "input": "ist",
+     "output": "ilewist"
+    },
+    {
+     "input": "du",
+     "output": "dulewu"
+    },
+    {
+     "input": "nicht",
+     "output": "nilewicht"
+    }
+   ]
+  },
+  "ru": {
+   "code": "ru",
+   "tongue": "Russian",
+   "ludling": "Kirpichny yazyk",
+   "tier": "ATTESTED",
+   "family": "vowel-insertion (к)",
+   "script": "Cyrillic",
+   "reasoning": "Native brick-language; к seated primary, solyony с variant printed beside it.",
+   "n_types": 10000,
+   "unique_decodable_rate": 0.9995,
+   "collision_rows": 0,
+   "collision_groups": 0,
+   "masquerade_rows": 5,
+   "initial_change_rate": 0.0,
+   "length_inflation": 1.8212581082806083,
+   "structure_loss": 0.44480838870224076,
+   "inverse_recovery_rate": 1.0,
+   "ambiguity_seats": [],
+   "masquerade_examples": [
+    {
+     "input": "ни",
+     "output": "ники"
+    },
+    {
+     "input": "ра",
+     "output": "рака"
+    },
+    {
+     "input": "ри",
+     "output": "рики"
+    }
+   ],
+   "examples": [
+    {
+     "input": "не",
+     "output": "неке"
+    },
+    {
+     "input": "что",
+     "output": "чтоко"
+    },
+    {
+     "input": "ты",
+     "output": "тыкы"
+    },
+    {
+     "input": "это",
+     "output": "экэтоко"
+    },
+    {
+     "input": "на",
+     "output": "нака"
+    },
+    {
+     "input": "он",
+     "output": "окон"
+    }
+   ]
+  },
+  "el": {
+   "code": "el",
+   "tongue": "Greek",
+   "ludling": "Korakistika",
+   "tier": "ATTESTED",
+   "family": "syllable-insertion (κ)",
+   "script": "Greek",
+   "reasoning": "Native crow-language; κ+vowel after each syllable, orthographic seat after each vowel.",
+   "n_types": 10000,
+   "unique_decodable_rate": 1.0,
+   "collision_rows": 0,
+   "collision_groups": 0,
+   "masquerade_rows": 0,
+   "initial_change_rate": 0.0,
+   "length_inflation": 2.002945182327992,
+   "structure_loss": 0.4950484079175184,
+   "inverse_recovery_rate": 1.0,
+   "ambiguity_seats": [],
+   "masquerade_examples": [],
+   "examples": [
+    {
+     "input": "να",
+     "output": "νακα"
+    },
+    {
+     "input": "το",
+     "output": "τοκο"
+    },
+    {
+     "input": "δεν",
+     "output": "δεκεν"
+    },
+    {
+     "input": "είναι",
+     "output": "εκείκίνακαικι"
+    },
+    {
+     "input": "θα",
+     "output": "θακα"
+    },
+    {
+     "input": "και",
+     "output": "κακαικι"
+    }
+   ]
+  },
+  "he": {
+   "code": "he",
+   "tongue": "Hebrew",
+   "ludling": "Bet-language",
+   "tier": "ATTESTED",
+   "family": "vowel-insertion (ב)",
+   "script": "Hebrew",
+   "reasoning": "Native bet-language (A-Ba-Ni-Bi); unpointed script omits most vowels — the empty vowel seat is named, the written face calibrated.",
+   "n_types": 10000,
+   "unique_decodable_rate": 0.9994,
+   "collision_rows": 0,
+   "collision_groups": 0,
+   "masquerade_rows": 6,
+   "initial_change_rate": 0.0,
+   "length_inflation": 1.6706460966810965,
+   "structure_loss": 0.36565123783165576,
+   "inverse_recovery_rate": 1.0,
+   "ambiguity_seats": [],
+   "masquerade_examples": [
+    {
+     "input": "לא",
+     "output": "לאבא"
+    },
+    {
+     "input": "לי",
+     "output": "ליבי"
+    },
+    {
+     "input": "בא",
+     "output": "באבא"
+    }
+   ],
+   "examples": [
+    {
+     "input": "לא",
+     "output": "לאבא"
+    },
+    {
+     "input": "את",
+     "output": "אבאת"
+    },
+    {
+     "input": "אני",
+     "output": "אבאניבי"
+    },
+    {
+     "input": "זה",
+     "output": "זהבה"
+    },
+    {
+     "input": "אתה",
+     "output": "אבאתהבה"
+    },
+    {
+     "input": "מה",
+     "output": "מהבה"
+    }
+   ]
+  },
+  "ar": {
+   "code": "ar",
+   "tongue": "Arabic",
+   "ludling": "Misf (-rb- language)",
+   "tier": "ATTESTED (DERIVED seating)",
+   "family": "syllable-insertion (رب)",
+   "script": "Arabic",
+   "reasoning": "Attested -rb- game of several dialects; stress seat approximated at first long vowel because stress is unwritten — printed, not hidden.",
+   "n_types": 10000,
+   "unique_decodable_rate": 0.9997,
+   "collision_rows": 0,
+   "collision_groups": 0,
+   "masquerade_rows": 3,
+   "initial_change_rate": 0.0,
+   "length_inflation": 1.439710505050505,
+   "structure_loss": 0.2999714013764014,
+   "inverse_recovery_rate": 0.9982,
+   "ambiguity_seats": [],
+   "masquerade_examples": [
+    {
+     "input": "مع",
+     "output": "مربع"
+    },
+    {
+     "input": "بك",
+     "output": "بربك"
+    },
+    {
+     "input": "ها",
+     "output": "هارب"
+    }
+   ],
+   "examples": [
+    {
+     "input": "لا",
+     "output": "لارب"
+    },
+    {
+     "input": "من",
+     "output": "مربن"
+    },
+    {
+     "input": "في",
+     "output": "فيرب"
+    },
+    {
+     "input": "أن",
+     "output": "أربن"
+    },
+    {
+     "input": "هذا",
+     "output": "هذارب"
+    },
+    {
+     "input": "على",
+     "output": "علىرب"
+    }
+   ]
+  },
+  "ja": {
+   "code": "ja",
+   "tongue": "Japanese",
+   "ludling": "Babigo",
+   "tier": "ATTESTED",
+   "family": "mora-insertion (b)",
+   "script": "Kana (phonetic face)",
+   "reasoning": "Native babigo on the kana mora face; kanji graph parted per the CJK parting.",
+   "n_types": 5179,
+   "unique_decodable_rate": 1.0,
+   "collision_rows": 0,
+   "collision_groups": 0,
+   "masquerade_rows": 0,
+   "initial_change_rate": 0.0,
+   "length_inflation": 1.8676937220381902,
+   "structure_loss": 0.4608344948731928,
+   "inverse_recovery_rate": 0.9895732766943426,
+   "ambiguity_seats": [],
+   "masquerade_examples": [],
+   "examples": [
+    {
+     "input": "あなた",
+     "output": "あばなばたば"
+    },
+    {
+     "input": "ああ",
+     "output": "あばあば"
+    },
+    {
+     "input": "あの",
+     "output": "あばのぼ"
+    },
+    {
+     "input": "ありがとう",
+     "output": "あばりびがばとぼうぶ"
+    },
+    {
+     "input": "あんた",
+     "output": "あばんたば"
+    },
+    {
+     "input": "さあ",
+     "output": "さばあば"
+    }
+   ]
+  },
+  "ko": {
+   "code": "ko",
+   "tongue": "Korean",
+   "ludling": "Dokkaebi-mal / Gwisin-mal",
+   "tier": "ATTESTED",
+   "family": "syllable-insertion (ㅅ)",
+   "script": "Hangul (phonetic face)",
+   "reasoning": "Native ogre/ghost language; hangul block is the phonetic face, coda rides the insert.",
+   "n_types": 10000,
+   "unique_decodable_rate": 1.0,
+   "collision_rows": 0,
+   "collision_groups": 0,
+   "masquerade_rows": 0,
+   "initial_change_rate": 0.4933,
+   "length_inflation": 2.0,
+   "structure_loss": 0.6953321428571428,
+   "inverse_recovery_rate": 1.0,
+   "ambiguity_seats": [],
+   "masquerade_examples": [],
+   "examples": [
+    {
+     "input": "내가",
+     "output": "내새가사"
+    },
+    {
+     "input": "거야",
+     "output": "거서야샤"
+    },
+    {
+     "input": "그래",
+     "output": "그스래새"
+    },
+    {
+     "input": "있어",
+     "output": "이싰어서"
+    },
+    {
+     "input": "그리고",
+     "output": "그스리시고소"
+    },
+    {
+     "input": "우리",
+     "output": "우수리시"
+    }
+   ]
+  },
+  "zh": {
+   "code": "zh",
+   "tongue": "Mandarin",
+   "ludling": "Huizongyu / Qiekou (fanqie split)",
+   "tier": "ATTESTED (DERIVED seating)",
+   "family": "fanqie-split",
+   "script": "Pinyin (phonetic face)",
+   "reasoning": "Attested fanqie-derived split on the pinyin face; hanzi graph parted, tones not carried — tone loss named as destruction seat.",
+   "n_types": 10000,
+   "unique_decodable_rate": 0.7429,
+   "collision_rows": 2571,
+   "collision_groups": 1144,
+   "masquerade_rows": 0,
+   "initial_change_rate": 0.0184,
+   "length_inflation": 2.038993347893936,
+   "structure_loss": 0.5031690138531557,
+   "inverse_recovery_rate": null,
+   "ambiguity_seats": [
+    {
+     "output": "yailizhaili",
+     "inputs": [
+      "一只",
+      "一支",
+      "一直",
+      "一致"
+     ]
+    },
+    {
+     "output": "yailishaili",
+     "inputs": [
+      "一世",
+      "一事",
+      "一时",
+      "一是"
+     ]
+    },
+    {
+     "output": "lailaoshaili",
+     "inputs": [
+      "老实",
+      "老實",
+      "老师",
+      "老師"
+     ]
+    }
+   ],
+   "masquerade_examples": [],
+   "examples": [
+    {
+     "input": "我们",
+     "output": "wailomailen"
+    },
+    {
+     "input": "什么",
+     "output": "shailenmaile"
+    },
+    {
+     "input": "知道",
+     "output": "zhailidailao"
+    },
+    {
+     "input": "他们",
+     "output": "tailamailen"
+    },
+    {
+     "input": "一个",
+     "output": "yailigaile"
+    },
+    {
+     "input": "没有",
+     "output": "maileiyailou"
+    }
+   ]
+  },
+  "la": {
+   "code": "la",
+   "tongue": "Latin",
+   "ludling": "Onset-shift (desk-built)",
+   "tier": "CONSTRUCTED",
+   "family": "onset-shift",
+   "script": "Latin",
+   "reasoning": "No native Latin ludling attested in the record; constructed onset-shift in Latin dress (-us/-vus), marked CONSTRUCTED, founder's pen.",
+   "n_types": 1723,
+   "unique_decodable_rate": 0.9947765525246662,
+   "collision_rows": 8,
+   "collision_groups": 4,
+   "masquerade_rows": 1,
+   "initial_change_rate": 0.7765525246662798,
+   "length_inflation": 1.3884897088466444,
+   "structure_loss": 0.3786123923815536,
+   "inverse_recovery_rate": null,
+   "ambiguity_seats": [
+    {
+     "output": "asvus",
+     "inputs": [
+      "as",
+      "vas"
+     ]
+    },
+    {
+     "output": "exvus",
+     "inputs": [
+      "ex",
+      "vex"
+     ]
+    },
+    {
+     "output": "isvus",
+     "inputs": [
+      "is",
+      "vis"
+     ]
+    }
+   ],
+   "masquerade_examples": [
+    {
+     "input": "no",
+     "output": "onus"
+    }
+   ],
+   "examples": [
+    {
+     "input": "non",
+     "output": "onnus"
+    },
+    {
+     "input": "et",
+     "output": "etvus"
+    },
+    {
+     "input": "per",
+     "output": "erpus"
+    },
+    {
+     "input": "est",
+     "output": "estvus"
+    },
+    {
+     "input": "in",
+     "output": "invus"
+    },
+    {
+     "input": "peb",
+     "output": "ebpus"
+    }
+   ]
+  }
+ },
+ "branches": [
+  {
+   "branch": "ar-de",
+   "tongues": [
+    "Arabic",
+    "German"
+   ],
+   "seam_rule": "script-marked seam (Arabic | Latin): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9997,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ar-el",
+   "tongues": [
+    "Arabic",
+    "Greek"
+   ],
+   "seam_rule": "script-marked seam (Arabic | Greek): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9997,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ar-en",
+   "tongues": [
+    "Arabic",
+    "English"
+   ],
+   "seam_rule": "script-marked seam (Arabic | Latin): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.98380477,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ar-es",
+   "tongues": [
+    "Arabic",
+    "Spanish"
+   ],
+   "seam_rule": "script-marked seam (Arabic | Latin): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9993001200000001,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ar-fr",
+   "tongues": [
+    "Arabic",
+    "French"
+   ],
+   "seam_rule": "script-marked seam (Arabic | Latin): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.98790354,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ar-he",
+   "tongues": [
+    "Arabic",
+    "Hebrew"
+   ],
+   "seam_rule": "script-marked seam (Arabic | Hebrew): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.99910018,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ar-ja",
+   "tongues": [
+    "Arabic",
+    "Japanese"
+   ],
+   "seam_rule": "script-marked seam (Arabic | Kana (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9997,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ar-ko",
+   "tongues": [
+    "Arabic",
+    "Korean"
+   ],
+   "seam_rule": "script-marked seam (Arabic | Hangul (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9997,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ar-la",
+   "tongues": [
+    "Arabic",
+    "Latin"
+   ],
+   "seam_rule": "script-marked seam (Arabic | Latin): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9944781195589089,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ar-ru",
+   "tongues": [
+    "Arabic",
+    "Russian"
+   ],
+   "seam_rule": "script-marked seam (Arabic | Cyrillic): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9992001500000001,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ar-zh",
+   "tongues": [
+    "Arabic",
+    "Mandarin"
+   ],
+   "seam_rule": "script-marked seam (Arabic | Pinyin (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.74267713,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "de-el",
+   "tongues": [
+    "German",
+    "Greek"
+   ],
+   "seam_rule": "script-marked seam (Latin | Greek): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 1.0,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "de-en",
+   "tongues": [
+    "German",
+    "English"
+   ],
+   "seam_rule": "shared-script seam (Latin): signature-marked — German vowel-insertion (lew) vs English onset-shift; a form carrying neither signature prints UNSEATED at the seam, never guessed",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9841,
+   "composition": {
+    "order": "de then en",
+    "unique_decodable_rate": 0.994
+   },
+   "composition_standing": "SEATED"
+  },
+  {
+   "branch": "de-es",
+   "tongues": [
+    "German",
+    "Spanish"
+   ],
+   "seam_rule": "shared-script seam (Latin): signature-marked — German vowel-insertion (lew) vs Spanish vowel-insertion (p); a form carrying neither signature prints UNSEATED at the seam, never guessed",
+   "hybrid_seam_ambiguity": 0.0005,
+   "comparison_decodability_product": 0.9996,
+   "composition": {
+    "order": "de then es",
+    "unique_decodable_rate": 1.0
+   },
+   "composition_standing": "SEATED"
+  },
+  {
+   "branch": "de-fr",
+   "tongues": [
+    "German",
+    "French"
+   ],
+   "seam_rule": "shared-script seam (Latin): signature-marked — German vowel-insertion (lew) vs French syllable-inversion; a form carrying neither signature prints UNSEATED at the seam, never guessed",
+   "hybrid_seam_ambiguity": 0.0025,
+   "comparison_decodability_product": 0.9882,
+   "composition": {
+    "order": "de then fr",
+    "unique_decodable_rate": 1.0
+   },
+   "composition_standing": "SEATED"
+  },
+  {
+   "branch": "de-he",
+   "tongues": [
+    "German",
+    "Hebrew"
+   ],
+   "seam_rule": "script-marked seam (Latin | Hebrew): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9994,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "de-ja",
+   "tongues": [
+    "German",
+    "Japanese"
+   ],
+   "seam_rule": "script-marked seam (Latin | Kana (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 1.0,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "de-ko",
+   "tongues": [
+    "German",
+    "Korean"
+   ],
+   "seam_rule": "script-marked seam (Latin | Hangul (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 1.0,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "de-la",
+   "tongues": [
+    "German",
+    "Latin"
+   ],
+   "seam_rule": "shared-script seam (Latin): signature-marked — German vowel-insertion (lew) vs Latin onset-shift; a form carrying neither signature prints UNSEATED at the seam, never guessed",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9947765525246662,
+   "composition": {
+    "order": "de then la",
+    "unique_decodable_rate": 1.0
+   },
+   "composition_standing": "SEATED"
+  },
+  {
+   "branch": "de-ru",
+   "tongues": [
+    "German",
+    "Russian"
+   ],
+   "seam_rule": "script-marked seam (Latin | Cyrillic): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9995,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "de-zh",
+   "tongues": [
+    "German",
+    "Mandarin"
+   ],
+   "seam_rule": "script-marked seam (Latin | Pinyin (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.7429,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "el-en",
+   "tongues": [
+    "Greek",
+    "English"
+   ],
+   "seam_rule": "script-marked seam (Greek | Latin): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9841,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "el-es",
+   "tongues": [
+    "Greek",
+    "Spanish"
+   ],
+   "seam_rule": "script-marked seam (Greek | Latin): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9996,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "el-fr",
+   "tongues": [
+    "Greek",
+    "French"
+   ],
+   "seam_rule": "script-marked seam (Greek | Latin): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9882,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "el-he",
+   "tongues": [
+    "Greek",
+    "Hebrew"
+   ],
+   "seam_rule": "script-marked seam (Greek | Hebrew): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9994,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "el-ja",
+   "tongues": [
+    "Greek",
+    "Japanese"
+   ],
+   "seam_rule": "script-marked seam (Greek | Kana (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 1.0,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "el-ko",
+   "tongues": [
+    "Greek",
+    "Korean"
+   ],
+   "seam_rule": "script-marked seam (Greek | Hangul (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 1.0,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "el-la",
+   "tongues": [
+    "Greek",
+    "Latin"
+   ],
+   "seam_rule": "script-marked seam (Greek | Latin): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9947765525246662,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "el-ru",
+   "tongues": [
+    "Greek",
+    "Russian"
+   ],
+   "seam_rule": "script-marked seam (Greek | Cyrillic): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9995,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "el-zh",
+   "tongues": [
+    "Greek",
+    "Mandarin"
+   ],
+   "seam_rule": "script-marked seam (Greek | Pinyin (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.7429,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "en-es",
+   "tongues": [
+    "English",
+    "Spanish"
+   ],
+   "seam_rule": "shared-script seam (Latin): signature-marked — English onset-shift vs Spanish vowel-insertion (p); a form carrying neither signature prints UNSEATED at the seam, never guessed",
+   "hybrid_seam_ambiguity": 0.0005,
+   "comparison_decodability_product": 0.98370636,
+   "composition": {
+    "order": "en then es",
+    "unique_decodable_rate": 0.99
+   },
+   "composition_standing": "SEATED"
+  },
+  {
+   "branch": "en-fr",
+   "tongues": [
+    "English",
+    "French"
+   ],
+   "seam_rule": "shared-script seam (Latin): signature-marked — English onset-shift vs French syllable-inversion; a form carrying neither signature prints UNSEATED at the seam, never guessed",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.97248762,
+   "composition": {
+    "order": "en then fr",
+    "unique_decodable_rate": 0.99
+   },
+   "composition_standing": "SEATED"
+  },
+  {
+   "branch": "en-he",
+   "tongues": [
+    "English",
+    "Hebrew"
+   ],
+   "seam_rule": "script-marked seam (Latin | Hebrew): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9835095399999999,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "en-ja",
+   "tongues": [
+    "English",
+    "Japanese"
+   ],
+   "seam_rule": "script-marked seam (Latin | Kana (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9841,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "en-ko",
+   "tongues": [
+    "English",
+    "Korean"
+   ],
+   "seam_rule": "script-marked seam (Latin | Hangul (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9841,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "en-la",
+   "tongues": [
+    "English",
+    "Latin"
+   ],
+   "seam_rule": "shared-script seam (Latin): signature-marked — English onset-shift vs Latin onset-shift; a form carrying neither signature prints UNSEATED at the seam, never guessed",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.978959605339524,
+   "composition": {
+    "order": "en then la",
+    "unique_decodable_rate": 0.99
+   },
+   "composition_standing": "SEATED"
+  },
+  {
+   "branch": "en-ru",
+   "tongues": [
+    "English",
+    "Russian"
+   ],
+   "seam_rule": "script-marked seam (Latin | Cyrillic): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.98360795,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "en-zh",
+   "tongues": [
+    "English",
+    "Mandarin"
+   ],
+   "seam_rule": "script-marked seam (Latin | Pinyin (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.73108789,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "es-fr",
+   "tongues": [
+    "Spanish",
+    "French"
+   ],
+   "seam_rule": "shared-script seam (Latin): signature-marked — Spanish vowel-insertion (p) vs French syllable-inversion; a form carrying neither signature prints UNSEATED at the seam, never guessed",
+   "hybrid_seam_ambiguity": 0.003,
+   "comparison_decodability_product": 0.98780472,
+   "composition": {
+    "order": "es then fr",
+    "unique_decodable_rate": 0.986
+   },
+   "composition_standing": "SEATED"
+  },
+  {
+   "branch": "es-he",
+   "tongues": [
+    "Spanish",
+    "Hebrew"
+   ],
+   "seam_rule": "script-marked seam (Latin | Hebrew): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.99900024,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "es-ja",
+   "tongues": [
+    "Spanish",
+    "Japanese"
+   ],
+   "seam_rule": "script-marked seam (Latin | Kana (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9996,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "es-ko",
+   "tongues": [
+    "Spanish",
+    "Korean"
+   ],
+   "seam_rule": "script-marked seam (Latin | Hangul (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9996,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "es-la",
+   "tongues": [
+    "Spanish",
+    "Latin"
+   ],
+   "seam_rule": "shared-script seam (Latin): signature-marked — Spanish vowel-insertion (p) vs Latin onset-shift; a form carrying neither signature prints UNSEATED at the seam, never guessed",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9943786419036564,
+   "composition": {
+    "order": "es then la",
+    "unique_decodable_rate": 0.994
+   },
+   "composition_standing": "SEATED"
+  },
+  {
+   "branch": "es-ru",
+   "tongues": [
+    "Spanish",
+    "Russian"
+   ],
+   "seam_rule": "script-marked seam (Latin | Cyrillic): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9991002000000001,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "es-zh",
+   "tongues": [
+    "Spanish",
+    "Mandarin"
+   ],
+   "seam_rule": "script-marked seam (Latin | Pinyin (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.74260284,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "fr-he",
+   "tongues": [
+    "French",
+    "Hebrew"
+   ],
+   "seam_rule": "script-marked seam (Latin | Hebrew): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.98760708,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "fr-ja",
+   "tongues": [
+    "French",
+    "Japanese"
+   ],
+   "seam_rule": "script-marked seam (Latin | Kana (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9882,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "fr-ko",
+   "tongues": [
+    "French",
+    "Korean"
+   ],
+   "seam_rule": "script-marked seam (Latin | Hangul (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9882,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "fr-la",
+   "tongues": [
+    "French",
+    "Latin"
+   ],
+   "seam_rule": "shared-script seam (Latin): signature-marked — French syllable-inversion vs Latin onset-shift; a form carrying neither signature prints UNSEATED at the seam, never guessed",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9830381892048752,
+   "composition": {
+    "order": "fr then la",
+    "unique_decodable_rate": 0.986
+   },
+   "composition_standing": "SEATED"
+  },
+  {
+   "branch": "fr-ru",
+   "tongues": [
+    "French",
+    "Russian"
+   ],
+   "seam_rule": "script-marked seam (Latin | Cyrillic): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9877059,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "fr-zh",
+   "tongues": [
+    "French",
+    "Mandarin"
+   ],
+   "seam_rule": "script-marked seam (Latin | Pinyin (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.73413378,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "he-ja",
+   "tongues": [
+    "Hebrew",
+    "Japanese"
+   ],
+   "seam_rule": "script-marked seam (Hebrew | Kana (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9994,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "he-ko",
+   "tongues": [
+    "Hebrew",
+    "Korean"
+   ],
+   "seam_rule": "script-marked seam (Hebrew | Hangul (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9994,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "he-la",
+   "tongues": [
+    "Hebrew",
+    "Latin"
+   ],
+   "seam_rule": "script-marked seam (Hebrew | Latin): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9941796865931514,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "he-ru",
+   "tongues": [
+    "Hebrew",
+    "Russian"
+   ],
+   "seam_rule": "script-marked seam (Hebrew | Cyrillic): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9989003,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "he-zh",
+   "tongues": [
+    "Hebrew",
+    "Mandarin"
+   ],
+   "seam_rule": "script-marked seam (Hebrew | Pinyin (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.7424542599999999,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ja-ko",
+   "tongues": [
+    "Japanese",
+    "Korean"
+   ],
+   "seam_rule": "script-marked seam (Kana (phonetic face) | Hangul (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 1.0,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ja-la",
+   "tongues": [
+    "Japanese",
+    "Latin"
+   ],
+   "seam_rule": "script-marked seam (Kana (phonetic face) | Latin): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9947765525246662,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ja-ru",
+   "tongues": [
+    "Japanese",
+    "Russian"
+   ],
+   "seam_rule": "script-marked seam (Kana (phonetic face) | Cyrillic): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9995,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ja-zh",
+   "tongues": [
+    "Japanese",
+    "Mandarin"
+   ],
+   "seam_rule": "script-marked seam (Kana (phonetic face) | Pinyin (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.7429,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ko-la",
+   "tongues": [
+    "Korean",
+    "Latin"
+   ],
+   "seam_rule": "script-marked seam (Hangul (phonetic face) | Latin): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9947765525246662,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ko-ru",
+   "tongues": [
+    "Korean",
+    "Russian"
+   ],
+   "seam_rule": "script-marked seam (Hangul (phonetic face) | Cyrillic): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9995,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ko-zh",
+   "tongues": [
+    "Korean",
+    "Mandarin"
+   ],
+   "seam_rule": "script-marked seam (Hangul (phonetic face) | Pinyin (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.7429,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "la-ru",
+   "tongues": [
+    "Latin",
+    "Russian"
+   ],
+   "seam_rule": "script-marked seam (Latin | Cyrillic): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.9942791642484039,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "la-zh",
+   "tongues": [
+    "Latin",
+    "Mandarin"
+   ],
+   "seam_rule": "script-marked seam (Latin | Pinyin (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.7390195008705746,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  },
+  {
+   "branch": "ru-zh",
+   "tongues": [
+    "Russian",
+    "Mandarin"
+   ],
+   "seam_rule": "script-marked seam (Cyrillic | Pinyin (phonetic face)): each word denunciates under its own tongue; the script change is the seam mark",
+   "hybrid_seam_ambiguity": 0.0,
+   "comparison_decodability_product": 0.7425285500000001,
+   "composition": null,
+   "composition_standing": "NOT-SEATED — script parting: neither transform reads the other's output script; lift: a seated transliteration face for the pair, founder's pen"
+  }
+ ],
+ "branch_counts": {
+  "total": 66,
+  "comparison_seated": 66,
+  "composition_seated": 10,
+  "composition_not_seated": 56
+ },
+ "triads": {
+  "total": 220,
+  "standing": "seat rule extends by composition of pair seams; calibration NOT-SEATED this strike — proof: no triad corpus seated in-house; lift: founder orders the triad calibration"
+ },
+ "sign_faces": {
+  "standing": "NOT-SEATED — sign faces part entirely; proof: familia coverage census SignWriting 0.0% in every built face, no sign corpus in-house; lift: a seated sign corpus + HamNoSys/SignWriting face"
+ }
+}
