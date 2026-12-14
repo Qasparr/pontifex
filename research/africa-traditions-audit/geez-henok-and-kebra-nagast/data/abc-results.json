@@ -1,0 +1,210 @@
+[
+ {
+  "work": "henok",
+  "chapters": 108,
+  "order": {
+   "notes": 69984,
+   "unseated": {},
+   "orders": {
+    "1": 23930,
+    "2": 5651,
+    "3": 3317,
+    "4": 5803,
+    "5": 1546,
+    "6": 27298,
+    "7": 2439
+   },
+   "dist": [
+    0.1326,
+    0.1934,
+    0.1183,
+    0.1905,
+    0.0983,
+    0.1683,
+    0.0986
+   ],
+   "tvd_vs_other_work": 0.0549,
+   "modal_seat": "B",
+   "modal_share": 0.1934,
+   "modal_chapters": "43/108",
+   "key_excess_share": 0.2615,
+   "longest_repeat": 43,
+   "shuffle_longest_repeats": [
+    12,
+    12,
+    12
+   ],
+   "distinct_repeats_len20": 132,
+   "top_repeat_len20": [
+    [
+     "CGFBGABDBFGGBDCDCAFD",
+     2
+    ],
+    [
+     "GFBGABDBFGGBDCDCAFDG",
+     2
+    ],
+    [
+     "FBGABDBFGGBDCDCAFDGB",
+     2
+    ]
+   ]
+  },
+  "value": {
+   "notes": 69984,
+   "unseated": {},
+   "orders": {
+    "1": 23930,
+    "2": 5651,
+    "3": 3317,
+    "4": 5803,
+    "5": 1546,
+    "6": 27298,
+    "7": 2439
+   },
+   "dist": [
+    0.0902,
+    0.2372,
+    0.1283,
+    0.2125,
+    0.1121,
+    0.1314,
+    0.0883
+   ],
+   "tvd_vs_other_work": 0.0346,
+   "modal_seat": "B",
+   "modal_share": 0.2372,
+   "modal_chapters": "85/108",
+   "key_excess_share": 0.1126,
+   "longest_repeat": 43,
+   "shuffle_longest_repeats": [
+    11,
+    12,
+    12
+   ],
+   "distinct_repeats_len20": 126,
+   "top_repeat_len20": [
+    [
+     "CGEBADBDBEAGBDCFCDFD",
+     2
+    ],
+    [
+     "GEBADBDBEAGBDCFCDFDG",
+     2
+    ],
+    [
+     "EBADBDBEAGBDCFCDFDGB",
+     2
+    ]
+   ]
+  }
+ },
+ {
+  "work": "kebra-nagast",
+  "chapters": 120,
+  "order": {
+   "notes": 135540,
+   "unseated": {
+    "ኝ": 1,
+    "ዠ": 1,
+    "ዣ": 2
+   },
+   "orders": {
+    "1": 49608,
+    "2": 7601,
+    "3": 6452,
+    "4": 11171,
+    "5": 4080,
+    "6": 50980,
+    "7": 5648
+   },
+   "dist": [
+    0.1237,
+    0.179,
+    0.1372,
+    0.1589,
+    0.1144,
+    0.1865,
+    0.1003
+   ],
+   "tvd_vs_other_work": 0.0549,
+   "modal_seat": "F",
+   "modal_share": 0.1865,
+   "modal_chapters": "68/120",
+   "key_excess_share": 0.6774,
+   "longest_repeat": 62,
+   "shuffle_longest_repeats": [
+    12,
+    11,
+    11
+   ],
+   "distinct_repeats_len20": 420,
+   "top_repeat_len20": [
+    [
+     "BDEAEGCGDDACCBCCFBFF",
+     8
+    ],
+    [
+     "DEAEGCGDDACCBCCFBFFC",
+     8
+    ],
+    [
+     "EAEGCGDDACCBCCFBFFCF",
+     8
+    ]
+   ]
+  },
+  "value": {
+   "notes": 135540,
+   "unseated": {
+    "ኝ": 1,
+    "ዠ": 1,
+    "ዣ": 2
+   },
+   "orders": {
+    "1": 49608,
+    "2": 7601,
+    "3": 6452,
+    "4": 11171,
+    "5": 4080,
+    "6": 50980,
+    "7": 5648
+   },
+   "dist": [
+    0.0851,
+    0.2468,
+    0.1451,
+    0.1914,
+    0.1203,
+    0.1275,
+    0.0838
+   ],
+   "tvd_vs_other_work": 0.0346,
+   "modal_seat": "B",
+   "modal_share": 0.2468,
+   "modal_chapters": "117/120",
+   "key_excess_share": 0.2764,
+   "longest_repeat": 62,
+   "shuffle_longest_repeats": [
+    11,
+    12,
+    12
+   ],
+   "distinct_repeats_len20": 414,
+   "top_repeat_len20": [
+    [
+     "CFBABGCGDFDCCBCCDBED",
+     8
+    ],
+    [
+     "FBABGCGDFDCCBCCDBEDC",
+     8
+    ],
+    [
+     "BABGCGDFDCCBCCDBEDCE",
+     8
+    ]
+   ]
+  }
+ }
+]

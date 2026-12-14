@@ -76,3 +76,33 @@ Forward blobs: 10 queued in egyptian-and-coptic/FORWARD-BLOBS.md
 (BD/PT entire native corpus, Demotic, hieratic, Bohairic,
 Shenoute, Coptic Bible, ϥ=90 hunt, frequency bank, Coffin
 Texts, Old Coptic). None absorbed.
+
+## Source 2 column — Ge'ez: Henok and Kebra Nagast (landed 2026-12-14)
+
+Read: Africa charter §II Source 2 + §III entire; geez-construction
+hunt (GAP-11 NOT FOUND, founder's mint Η=8/Ω=800 CONSTRUCTED);
+twelve-tongues Ge'ez bank; native-tongue ABC instrument; Europe
+Source 8 pattern.
+Found: 36 claims VERIFIED 12 · PARTED 13 · DESCRIBED 3 ·
+NOT-SEATED 1 · FAILS 7. Preservation VERIFIED bounded (entire
+surviving text only in Ge'ez); Ge'ez originality FAILS (Aramaic
+predates); Kebra 117 labelled chapters + 2 unlabelled TEI divs;
+colophon Coptic stage PARTED; canon seat Henok yes, Kebra no.
+Corpora native Beta maṣāḥǝft TEI hashed (Henok 108 ch/69,984
+fidäl letters; Kebra 135,544), text not redistributed under
+licence seat. ABC fidäl ORDER/VALUE UNBUILT both works (TVD
+0.0549/0.0346 < 0.10); repeats formula-accounted (mountain list,
+angel-of-peace refrain, Psalm 24, Zion formula ×9); no Deep
+Dive, catch proof printed. Order-8 signs zero both corpora.
+Pontifex: ምድር mint Zero entire; ጽዮን 3810/630. Vestigator
+10/10; PDF 12pp.
+Seven arts: Grammar (fidäl grid, seven orders) · Rhetoric
+(Zion formula, Watchers refrain) · Logic (five verdicts,
+preservation≠originality) · Arithmetic (halehame/mint banks) ·
+Music (ABC both arms) seated; Geometry empty seat prints empty;
+Astronomy (364-day luminaries calendar DESCRIBED; date face
+DE421) seated at description coordinate.
+Handed-forward blobs: QB2-1 Knibb-basis TEI (lifts GK-36),
+QB2-2 EOTCed vs ed1 variants, QB2-3 Kebra labels+appendix seat,
+QB2-4 Jubilees entire-survival pair, QB2-5 Beta Israel reception,
+QB2-6 Ethiopic numerals in-corpus census. Queued only, none absorbed.
