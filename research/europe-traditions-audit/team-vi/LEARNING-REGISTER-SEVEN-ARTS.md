@@ -241,8 +241,9 @@ bench reads a progression, not a rumour.
   (profile 61588642692745 only, timeline checked first, held
   never retried).
 - **Found:** announcement struck in house style on landing,
-  timeline checked first — outcome seated below on landing
-  (URL or HELD coordinate, never retried unasked).
+  timeline checked first, approval granted:
+  https://facebook.com/61588642692745/posts/pfbid0iYqw49gt4FgnnMm2mNoPMnDrvhPocUu4rC6n3RXeoFkSd9xd4DTZyMUBUwqnE27Hl/
+  (profile 61588642692745 only, as chartered).
 - **Handed forward:** the ARMA VIRVMQVE CANO = 1000 /
   VIRGIL = 77 / MEMMIUS = 93 headline pairing as Source 5's
   announcement bench reads against.
