@@ -1,0 +1,67 @@
+{
+ "set": [
+  {
+   "term": "CUCKOO",
+   "denunciation": "UCKOOCAY",
+   "ordinal": 68,
+   "initial_letter_changed": true,
+   "apostrophe_in": false,
+   "apostrophe_out": false,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "COCOA",
+   "denunciation": "OCOACAY",
+   "ordinal": 37,
+   "initial_letter_changed": true,
+   "apostrophe_in": false,
+   "apostrophe_out": false,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "MI'KMAQ",
+   "denunciation": "IKMAQMAY",
+   "ordinal": 64,
+   "initial_letter_changed": true,
+   "apostrophe_in": true,
+   "apostrophe_out": false,
+   "length_delta": 1,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "MI KMAQ",
+   "denunciation": "IMAY AQKMAY",
+   "ordinal": 64,
+   "initial_letter_changed": true,
+   "apostrophe_in": false,
+   "apostrophe_out": false,
+   "length_delta": 4,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "CACAO",
+   "denunciation": "ACAOCAY",
+   "ordinal": 23,
+   "initial_letter_changed": true,
+   "apostrophe_in": false,
+   "apostrophe_out": false,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "PUFFS",
+   "denunciation": "UFFSPAY",
+   "ordinal": 68,
+   "initial_letter_changed": true,
+   "apostrophe_in": false,
+   "apostrophe_out": false,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  }
+ ],
+ "within_set_uniquely_decodable": 1.0,
+ "table_reference_forms_indexed": 13031,
+ "english_calibration_universal_program": 0.9841
+}

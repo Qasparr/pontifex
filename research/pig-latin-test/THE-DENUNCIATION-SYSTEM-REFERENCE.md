@@ -237,3 +237,7 @@ hybrid seams entire, composition seated on the 10 Latin-script pairs
 and NOT-SEATED with proof + lift on the 56 script-parted pairs; sign
 faces part entirely, NOT-SEATED with proof. Boundary unchanged: no
 denunciated form in any tongue is audit evidence.
+
+---
+
+**Marked addition, 2026-12-14 (founder's order 14:03 EST):** the mirror-phonetics seat — MI KMAQ / Cuckoo-for-Cocoa-Puffs — weighed and calibrated at `mirror-phonetics/THE-MIRROR-PHONETICS-SEAT.md`. Correspondence tier; boundary unchanged.
