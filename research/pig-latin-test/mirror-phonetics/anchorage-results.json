@@ -1,0 +1,64 @@
+{
+  "rows": [
+    {
+      "term": "ANCHORAGE",
+      "ordinal": 72,
+      "agrippa": 195,
+      "transform": "ANCHORAGEWAY",
+      "collides_with_table": true
+    },
+    {
+      "term": "N ANCHORAGE",
+      "ordinal": 86,
+      "agrippa": 235,
+      "transform": "NAY ANCHORAGEWAY",
+      "collides_with_table": false
+    },
+    {
+      "term": "NANCHORAGE",
+      "ordinal": 86,
+      "agrippa": 235,
+      "transform": "ANCHORAGENAY",
+      "collides_with_table": false
+    },
+    {
+      "term": "EGAROHCNA",
+      "ordinal": 72,
+      "agrippa": 195,
+      "transform": "EGAROHCNAWAY",
+      "collides_with_table": false
+    },
+    {
+      "term": "ANCHOR",
+      "ordinal": 59,
+      "agrippa": 182,
+      "transform": "ANCHORWAY",
+      "collides_with_table": true
+    },
+    {
+      "term": "AGE",
+      "ordinal": 13,
+      "agrippa": 13,
+      "transform": "AGEWAY",
+      "collides_with_table": true
+    },
+    {
+      "term": "ANCHORA",
+      "ordinal": 60,
+      "agrippa": 183,
+      "transform": "ANCHORAWAY",
+      "collides_with_table": false
+    }
+  ],
+  "mirror": {
+    "reversal": "EGAROHCNA",
+    "reversal_vs_NANCHORAGE_seats": 0,
+    "reversal_vs_NANCHORAGE_len": 10,
+    "multiset_overlap_rev_NANCHORAGE": 9,
+    "decomposition_exact": true,
+    "anchor_plus_age_ordinal": 72,
+    "anchorage_ordinal": 72,
+    "n_anchorage_ordinal": 86
+  },
+  "table_reference_forms": 51497
+}
