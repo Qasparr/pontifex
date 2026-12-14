@@ -290,7 +290,7 @@ bench reads a progression, not a rumour.
 
 ### Source 7 — The Luther Bible and Faust
 - **Read:** Source 6 announcement form; charter Section III.
-- **Found:** announcement seat pending landing (profile 61588642692745 only, timeline checked first).
+- **Found:** announcement published on profile 61588642692745 (timeline checked first, no duplicate): https://facebook.com/61588642692745/posts/pfbid0phR3uru3BgeGbFpCt5mY3GyUf6ibeJN288tFg4AyJ62W1zwk3nswJptYYr5pdhkhl/
 - **Handed forward:** same discipline Source 8.
 
 ## IV. ARITHMETICA — the banks and their numbers
