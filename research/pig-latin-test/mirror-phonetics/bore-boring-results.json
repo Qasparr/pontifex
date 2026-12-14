@@ -1,0 +1,113 @@
+{
+  "set": [
+    {
+      "term": "BORE",
+      "denunciation": "OREBAY",
+      "ordinal": 40,
+      "initial_letter_changed": true,
+      "length_delta": 2,
+      "collides_with_blacks_table": false
+    },
+    {
+      "term": "BORING",
+      "denunciation": "ORINGBAY",
+      "ordinal": 65,
+      "initial_letter_changed": true,
+      "length_delta": 2,
+      "collides_with_blacks_table": false
+    },
+    {
+      "term": "BOREDOM",
+      "denunciation": "OREDOMBAY",
+      "ordinal": 72,
+      "initial_letter_changed": true,
+      "length_delta": 2,
+      "collides_with_blacks_table": false
+    },
+    {
+      "term": "DRILL",
+      "denunciation": "ILLDRAY",
+      "ordinal": 55,
+      "initial_letter_changed": true,
+      "length_delta": 2,
+      "collides_with_blacks_table": false
+    },
+    {
+      "term": "PIERCE",
+      "denunciation": "IERCEPAY",
+      "ordinal": 56,
+      "initial_letter_changed": true,
+      "length_delta": 2,
+      "collides_with_blacks_table": false
+    },
+    {
+      "term": "AUGER",
+      "denunciation": "AUGERWAY",
+      "ordinal": 52,
+      "initial_letter_changed": false,
+      "length_delta": 3,
+      "collides_with_blacks_table": false
+    },
+    {
+      "term": "CALIBER",
+      "denunciation": "ALIBERCAY",
+      "ordinal": 50,
+      "initial_letter_changed": true,
+      "length_delta": 2,
+      "collides_with_blacks_table": false
+    },
+    {
+      "term": "CALIBRE",
+      "denunciation": "ALIBRECAY",
+      "ordinal": 50,
+      "initial_letter_changed": true,
+      "length_delta": 2,
+      "collides_with_blacks_table": false
+    },
+    {
+      "term": "WAVE",
+      "denunciation": "AVEWAY",
+      "ordinal": 51,
+      "initial_letter_changed": true,
+      "length_delta": 2,
+      "collides_with_blacks_table": false
+    },
+    {
+      "term": "ENNUI",
+      "denunciation": "ENNUIWAY",
+      "ordinal": 63,
+      "initial_letter_changed": false,
+      "length_delta": 3,
+      "collides_with_blacks_table": false
+    },
+    {
+      "term": "TEDIUM",
+      "denunciation": "EDIUMTAY",
+      "ordinal": 72,
+      "initial_letter_changed": true,
+      "length_delta": 2,
+      "collides_with_blacks_table": false
+    },
+    {
+      "term": "NUCLEUS",
+      "denunciation": "UCLEUSNAY",
+      "ordinal": 95,
+      "initial_letter_changed": true,
+      "length_delta": 2,
+      "collides_with_blacks_table": false
+    }
+  ],
+  "within_set_uniquely_decodable": 1.0,
+  "table_reference_forms_indexed": 13031,
+  "english_calibration_universal_program": 0.9841,
+  "offices": {
+    "drill_pierce_verb": "Old English borian, before 12th c. (MW); PIE *bher- cut/pierce",
+    "hole_noun": "14th c. (MW)",
+    "boring_action_noun": "mid-15th c. action of piercing (Etymonline)",
+    "tidal_wave_noun": "MW first known use 1601; ME bare < Old Norse bara wave (separate root)",
+    "caliber": "inside diameter of tube/barrel, from the hole noun",
+    "tedium_noun": "1766 (MW) / 1768 verb; vogue word c.1780-81; origin uncertain",
+    "boring_adj_tedium": "1840 wearying, causing ennui (Etymonline)",
+    "boring_animals": "1853 animals that bore (Etymonline)"
+  }
+}
