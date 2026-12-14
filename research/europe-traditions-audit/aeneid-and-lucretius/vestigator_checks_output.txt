@@ -1,0 +1,14 @@
+THE AENEID AND DE RERVM NATVRA — VESTIGATOR CHECKS (C1-C10)
+================================================================
+C1 Aeneid census: PASS — 12 books, 9897 elements = 9896 numbered + 10.62b, 63744 words, 367299 letters, half-lines tagged 37 (VL-01/VL-02 coordinates)
+C2 Lucretius census: PASS — 6 books, 7432 elements = 7415 numbered + 5 lacuna markers ['860a', '164a', '465a', '528a', '903a'] + 12 unnumbered empty, 49006 words, 274781 letters (VL-17/VL-30)
+C3 letter/type census: PASS — Aeneid types 16603, Lucretius types 10919; E commonest both (44,448 / 33,731); alphabet-table counts recomputed
+C4 named-seat census: PASS — {'Dido': 34, 'Augustus': 2, 'pius': 20, 'furor': 24, 'clinamen': 1, 'simulacra': 54, 'inane': 58, 'Memmi-': 11, 'Memmius': 0} (VL-07/08/13/19/20/29 coordinates)
+C5 empty chairs: PASS — J and W occurrences in seated bodies: {'Aeneid': {'j': 0, 'w': 0}, 'Lucretius': {'j': 0, 'w': 0}}; K 12 Aeneid / 0 Lucretius (C3) — the classical alphabet's seats counted
+C6 corpus hashes: PASS — both TEI files byte-identical to CORPUS-SEAT §I
+C7 RAW == RECONSTRUCTED: PASS — 72/72 streams (18 books x 4 readings) rebuilt byte for byte
+C8 battery legs: PASS — (built/key/notfreq/survivors/maxTVD) {'latin_filter': (0, 0, 0, 1, 0.0348), 'arm1_order': (0, 0, 0, 17, 0.0297), 'arm2_value': (0, 0, 0, 23, 0.0279), 'ordinal_value': (0, 0, 0, 19, 0.0228)} — the no-catch gate's evidence recomputed
+C9 Pontifex agreements: PASS — ARMA=CANO=33, NATVRA=RERVM=76 ordinal; AENEIS=CICERO 53/150 both banks; ARMA VIRVMQVE CANO = 1000 Agrippa; ASCANIVS=SIMVLACRA=434 (VL-36)
+C10 named lines seated: PASS — Aen.1.1 'Arma virumque cano, Troiae qui primus ab ori'; Aen.4.361 'Italiam non sponte sequor.'; Aen.6.851 'tu regere imperio populos, Romane, memento;'; Aen.12.952 'vitaque cum gemitu fugit indignata sub umbra'; Lucr.1.1 'Aeneadum genetrix, hominum divomque voluptas'; Lucr.2.292 'id facit exiguum clinamen principiorum'; Lucr.3.830 'Nil igitur mors est ad nos neque pertinet hi'; Lucr.6.1286 'nec mors nec luctus temptaret tempore tali.'
+
+VESTIGATOR SCORE: 10/10 PASS

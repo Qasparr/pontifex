@@ -104,6 +104,27 @@ bench reads a progression, not a rumour.
   core battery, remainder queued as a number) for any corpus
   too large for one battery strike; QB3-1…QB3-6 queued (§VIII).
 
+### Source 4 — Virgil's Aeneid and Lucretius' De Rerum Natura
+- **Read:** Sources 1–3 entire as neighbour seats (counting-law
+  parting, companion-pool form, ἀγάπη = 93 / σημεῖον = 383
+  headline seats, empty-F coordinate, failed-road and
+  lost-seat printing); charter Source 4 reasoning; the
+  native-tongue instrument's Latin identity seat.
+- **Found:** both poems seated clean first road (PerseusDL
+  canonical-latinLit TEI, hashed): Aeneid Greenough 1881 named
+  in header, 12 books, 9,897 elements = 9,896 numbered +
+  10.62b, 63,744 words, half-lines tagged 37 against Mynors'
+  58; Lucretius edition seat "Lost information" in its own
+  header, printed lost never guessed, 6 books, 7,432 elements
+  = 7,415 numbered + 5 lacuna markers + 12 empty, 49,006
+  words. Clinamen counted once (2.292), Memmi- 11 with
+  nominative 0, J/W 0 entire, K 12/0.
+- **Handed forward:** lost-seat printing as standing form (a
+  header's "Lost information" is a coordinate, not a gap to
+  fill by guess); classical-23 alphabet seat with inscriptional
+  display / edition quotation distinction; QB4-1…QB4-6 queued
+  (§VIII).
+
 ## II. LOGICA — the courts, and the law of mixed survivors
 
 ### Source 1 — Homer
@@ -157,6 +178,24 @@ bench reads a progression, not a rumour.
   (ΙΑΩ 0 / κύριος 3,570, LX-17); check keys folded before a
   FAIL is read as a finding, accent-encoding seat named.
 
+### Source 4 — Virgil and Lucretius
+- **Read:** HYBRID law and Sources 1–3 survivor accounting;
+  gate-proof order; the degenerate-path seat (Counter-Intuitive
+  precedent) for Latin's converging readings.
+- **Found:** tally VERIFIED 18 · PARTED 14 · DESCRIBED 2 ·
+  NOT-SEATED 1 · FAILS 1 of 36 — the poems verify by count,
+  the biographies part. 60 ABC survivors decomposed and read
+  entire; residue none surviving; no-catch gate with rule,
+  evidence, falsifier (ABC-ANALYSIS §IV). VL-35 NOT-SEATED
+  with falsifier; VL-32 FAILS with re-runnable checks.
+  Vestigator C5 first run failed counting raw XML markup (one
+  'w' in an attribute) — failure and repair printed in
+  VESTIGATOR-REPORT, marked never vanished.
+- **Handed forward:** convergence-witness reading form (run
+  the degenerate map, print the identity measured) for every
+  later Latin-script source; check keys counted in line texts,
+  never raw markup.
+
 ## III. RHETORICA — the program's voice
 
 ### Source 1 — Homer
@@ -195,6 +234,18 @@ bench reads a progression, not a rumour.
   (profile 61588642692745 only, as chartered).
 - **Handed forward:** the ἀγάπη = 93 / σημεῖον = 383 headline
   pairing as Source 4's announcement bench reads against.
+
+### Source 4 — Virgil and Lucretius
+- **Read:** Source 3 announcement shape and headline phrasing
+  (ἀγάπη = 93 / σημεῖον = 383); charter announcement law
+  (profile 61588642692745 only, timeline checked first, held
+  never retried).
+- **Found:** announcement struck in house style on landing,
+  timeline checked first — outcome seated below on landing
+  (URL or HELD coordinate, never retried unasked).
+- **Handed forward:** the ARMA VIRVMQVE CANO = 1000 /
+  VIRGIL = 77 / MEMMIUS = 93 headline pairing as Source 5's
+  announcement bench reads against.
 
 ## IV. ARITHMETICA — the banks and their numbers
 
@@ -238,6 +289,22 @@ bench reads a progression, not a rumour.
 - **Handed forward:** ἀγάπη 93 and the 383 bridge as named
   seats for Source 4's bench, tiers printed; bridges are
   finds, never doctrine by a bench's own authority.
+
+### Source 4 — Virgil and Lucretius
+- **Read:** house gematria bridge doctrine; Latin ordinal and
+  Agrippa banks ATTESTED (pontifex.tables, one source of
+  truth); Greek isopsephy for kin words, each word its own
+  tongue.
+- **Found:** ARMA VIRVMQVE CANO = 1000 exact in Agrippa;
+  ARMA = CANO = 33 and NATVRA = RERVM = 76 (distance 1 from
+  77) ordinal; AENEIS = CICERO in both banks (53/150), the
+  only agreement surviving the change of table; VIRGIL = 77
+  and MEMMIUS = 93 English ordinal (DERIVED). No Latin
+  seat-word exact at 93, 77, or 436 in either bank — absence
+  printed, flanking seats named.
+- **Handed forward:** both-banks survival as the stronger
+  find's form for Source 5's Latin relay; bridges are finds,
+  never doctrine by a bench's own authority.
 
 ## V. GEOMETRIA — orders, structures, plates
 
@@ -283,6 +350,21 @@ bench reads a progression, not a rumour.
 - **Handed forward:** whole/core count columns as the
   alphabet table's form where scope splits; shelf table as
   the canon-count coordinate form.
+
+### Source 4 — Virgil and Lucretius
+- **Read:** TABVLA reasoning law; Sources 1–3 alphabet tables
+  with corpus-count columns and empty chairs printed.
+- **Found:** classical-23 alphabet table entire with ORDER/
+  VALUE/ordinal seats, both poems' counts, and three empty
+  chairs (J, U as letter, W) printed with reasoning; paired
+  table (first/last lines, incompletion shapes, named words);
+  transmission table Lucretius → Poggio → Greenough → this
+  audit. No plate struck this source (seat printed: plate
+  bench empty for Source 4, reasoning — the tables carry the
+  structure, as Sources 1–3).
+- **Handed forward:** empty-chair rows for glyphs later than
+  the authors as the alphabet table's form for Latin-script
+  sources.
 
 ## VI. MVSICA — the notation question itself
 
@@ -334,6 +416,24 @@ bench reads a progression, not a rumour.
   Pentateuch↔Psalms–Isaiah; remainder QB3-1 carries its own
   gate when struck.
 
+### Source 4 — Virgil and Lucretius
+- **Read:** native-tongue notation test entire, its Latin
+  identity seat; Sources 1–3 UNBUILT readings and empty-F
+  coordinate.
+- **Found:** four readings UNBUILT over 18 books entire —
+  Latin-filter (204,079 notes, native-shaped here yet
+  discarding sixteen of twenty-three letters), ORDER
+  23-letter (642,080 notes, max TVD 0.0297), VALUE Agrippa
+  (642,080, max TVD 0.0279), ordinal convergence witness
+  (642,080, max TVD 0.0228, map identical to 26-order by
+  construction, measured). No key, no NOT-frequency unit in
+  any reading — empty key column entire. Survivors 60,
+  formula-frame share entire (primordia, anima, genus
+  humanum; relinquere, Sibylla, Camilla).
+- **Handed forward:** Agrippa as Latin VALUE arm (ordinal
+  VALUE is the degenerate map) for Source 5's Latin seats;
+  companion pool epic↔didactic stands.
+
 ## VII. ASTRONOMIA — the faces, proven
 
 ### Source 1 — Homer
@@ -368,6 +468,18 @@ bench reads a progression, not a rumour.
   23°10' (09:57) → 23°14' (10:05) → 23°21' (10:20), the
   mechanism's consistency printed in VESTIGATOR-REPORT. No
   face guessed.
+- **Handed forward:** same-day multi-source face discipline
+  stands for the remaining Europe sources.
+
+### Source 4 — Virgil and Lucretius
+- **Read:** doctrine-date mechanism (DE421 via skyfield);
+  Sources 1–3 faces the same morning.
+- **Found:** face struck from ephemeris for 2026-12-14 10:32
+  America/Detroit — Sol 22°39' Sagittarius, Luna 23°27'
+  Aquarius, dies Lunae, Moon 10 / Day 18, Anno V:xii — Luna
+  23°10' (09:57) → 23°14' (10:05) → 23°21' (10:20) → 23°27'
+  (10:32), the mechanism's consistency printed in
+  VESTIGATOR-REPORT. No face guessed.
 - **Handed forward:** same-day multi-source face discipline
   stands for the remaining Europe sources.
 
@@ -465,9 +577,37 @@ QUEUED, printed.
 
 ---
 
+### Source 4 — Virgil's Aeneid and Lucretius' De Rerum Natura (6 blobs queued)
+
+Provenance: texts and corpora the strike actually met, beyond
+this source's seat. QUEUED ONLY — named, never absorbed into
+any frozen claim list or battery scope, never auto-executed.
+
+- **QB4-1** — The Georgics and Bucolics corpus (Greenough's
+  volume entire; VL-31's debt seat counted). Provenance:
+  CORPUS-SEAT §V, ABC-ANALYSIS §V.
+- **QB4-2** — The ancient Lives and Servius corpus (VL-03/
+  VL-16's own texts seated). Provenance: MAGVS-AUDIT §II.
+- **QB4-3** — Mynors OCT / Bailey apparatus seat as its own
+  corpus against Greenough/PerseusDL (VL-02/VL-34).
+  Provenance: CORPUS-SEAT §I.
+- **QB4-4** — Epicurus' surviving texts corpus (VL-18's
+  source seat). Provenance: MAGVS-AUDIT §II.
+- **QB4-5** — Dante *Commedia* corpus (VL-14's receiving
+  seat). Provenance: MAGVS-AUDIT §II.
+- **QB4-6** — The Sortes Vergilianae witness corpus (VL-11).
+  Provenance: MAGVS-AUDIT §II.
+
+Doors: vowel-ledger L10 "Virgil — the Aeneid" and L10
+"Lucretius — De Rerum Natura" QUEUED → COMPLETE on landing,
+cross-referenced in the ledger files (CSV + JSON), marked
+not vanished.
+
+---
+
 ## Colophon
 
-Opened at Source 1's strike under the Europe charter; Sources 2–3
+Opened at Source 1's strike under the Europe charter; Sources 2–4
 seated 2026-12-14 under every art; each source
 adds its entry under every art it carries, empty seats printed
 empty. Exclusive authorship as headed. Method of Science. Aim of

@@ -1,0 +1,1664 @@
+{
+ "reading": "ordinal_value",
+ "units": [
+  {
+   "unit": "Aeneid 1",
+   "notes": 27891,
+   "distribution": {
+    "notes": 27891,
+    "counts": {
+     "A": 4928,
+     "B": 3848,
+     "C": 1721,
+     "D": 2671,
+     "E": 6393,
+     "F": 4085,
+     "G": 4245
+    },
+    "pct": {
+     "A": 17.7,
+     "B": 13.8,
+     "C": 6.2,
+     "D": 9.6,
+     "E": 22.9,
+     "F": 14.6,
+     "G": 15.2
+    },
+    "chi2": 78.25,
+    "chi2_p": 8.205252784678295e-15,
+    "tvd": 0.0228,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 15.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0228
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 963,
+    "sieve_i_identical_core": 358,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 54,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 170.22,
+     "expected_pairs_L10": 4.38,
+     "distinct_repeats_L8plus": 963
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 2",
+   "notes": 29950,
+   "distribution": {
+    "notes": 29950,
+    "counts": {
+     "A": 5072,
+     "B": 4297,
+     "C": 1920,
+     "D": 2912,
+     "E": 6853,
+     "F": 4349,
+     "G": 4547
+    },
+    "pct": {
+     "A": 16.9,
+     "B": 14.3,
+     "C": 6.4,
+     "D": 9.7,
+     "E": 22.9,
+     "F": 14.5,
+     "G": 15.2
+    },
+    "chi2": 39.55,
+    "chi2_p": 5.587429682528442e-07,
+    "tvd": 0.0155,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 32.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0155
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1206,
+    "sieve_i_identical_core": 432,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 99,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 186.06,
+     "expected_pairs_L10": 4.72,
+     "distinct_repeats_L8plus": 1206
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 3",
+   "notes": 26557,
+   "distribution": {
+    "notes": 26557,
+    "counts": {
+     "A": 4858,
+     "B": 3670,
+     "C": 1691,
+     "D": 2635,
+     "E": 6025,
+     "F": 3750,
+     "G": 3928
+    },
+    "pct": {
+     "A": 18.3,
+     "B": 13.8,
+     "C": 6.4,
+     "D": 9.9,
+     "E": 22.7,
+     "F": 14.1,
+     "G": 14.8
+    },
+    "chi2": 113.48,
+    "chi2_p": 3.811673609287304e-22,
+    "tvd": 0.0228,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 6.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0228
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 930,
+    "sieve_i_identical_core": 385,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 65,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 149.45,
+     "expected_pairs_L10": 3.81,
+     "distinct_repeats_L8plus": 930
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 4",
+   "notes": 26114,
+   "distribution": {
+    "notes": 26114,
+    "counts": {
+     "A": 4530,
+     "B": 3533,
+     "C": 1639,
+     "D": 2678,
+     "E": 5976,
+     "F": 3873,
+     "G": 3885
+    },
+    "pct": {
+     "A": 17.3,
+     "B": 13.5,
+     "C": 6.3,
+     "D": 10.3,
+     "E": 22.9,
+     "F": 14.8,
+     "G": 14.9
+    },
+    "chi2": 70.5,
+    "chi2_p": 3.224681460347047e-13,
+    "tvd": 0.0226,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 15.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0226
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 822,
+    "sieve_i_identical_core": 311,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 54,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 141.67,
+     "expected_pairs_L10": 3.6,
+     "distinct_repeats_L8plus": 822
+    },
+    "survivors": [
+     {
+      "phrase": "CGEDEEBGCG",
+      "length": 10,
+      "occurrences": 5,
+      "first_source": "Aeneid 4 quarter 1 — montisque relinquunt",
+      "hybrid": {
+       "verbatim_share": "0/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3.6,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ABEDAGDAE",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "Aeneid 4 quarter 1 — diversa per agros",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 22.57,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 5",
+   "notes": 32377,
+   "distribution": {
+    "notes": 32377,
+    "counts": {
+     "A": 5501,
+     "B": 4405,
+     "C": 2140,
+     "D": 3068,
+     "E": 7587,
+     "F": 4562,
+     "G": 5114
+    },
+    "pct": {
+     "A": 17.0,
+     "B": 13.6,
+     "C": 6.6,
+     "D": 9.5,
+     "E": 23.4,
+     "F": 14.1,
+     "G": 15.8
+    },
+    "chi2": 49.04,
+    "chi2_p": 7.307057406199169e-09,
+    "tvd": 0.0176,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 23.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 49.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0176
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1332,
+    "sieve_i_identical_core": 564,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 106,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 230.01,
+     "expected_pairs_L10": 5.92,
+     "distinct_repeats_L8plus": 1332
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 6",
+   "notes": 33487,
+   "distribution": {
+    "notes": 33487,
+    "counts": {
+     "A": 5858,
+     "B": 4580,
+     "C": 2053,
+     "D": 3238,
+     "E": 7769,
+     "F": 4805,
+     "G": 5184
+    },
+    "pct": {
+     "A": 17.5,
+     "B": 13.7,
+     "C": 6.1,
+     "D": 9.7,
+     "E": 23.2,
+     "F": 14.3,
+     "G": 15.5
+    },
+    "chi2": 76.37,
+    "chi2_p": 2.0057035848111875e-14,
+    "tvd": 0.0209,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 23.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 31.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0209
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1208,
+    "sieve_i_identical_core": 466,
+    "sieve_ii_formula_coverage": 3,
+    "testable_after_i_ii": 73,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 250.43,
+     "expected_pairs_L10": 6.47,
+     "distinct_repeats_L8plus": 1208
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 7",
+   "notes": 30234,
+   "distribution": {
+    "notes": 30234,
+    "counts": {
+     "A": 5189,
+     "B": 4289,
+     "C": 1848,
+     "D": 2936,
+     "E": 7002,
+     "F": 4267,
+     "G": 4703
+    },
+    "pct": {
+     "A": 17.2,
+     "B": 14.2,
+     "C": 6.1,
+     "D": 9.7,
+     "E": 23.2,
+     "F": 14.1,
+     "G": 15.6
+    },
+    "chi2": 46.49,
+    "chi2_p": 2.368834286673891e-08,
+    "tvd": 0.0163,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 23.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 39.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0163
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1071,
+    "sieve_i_identical_core": 377,
+    "sieve_ii_formula_coverage": 6,
+    "testable_after_i_ii": 71,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 201.14,
+     "expected_pairs_L10": 5.18,
+     "distinct_repeats_L8plus": 1071
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 8",
+   "notes": 27024,
+   "distribution": {
+    "notes": 27024,
+    "counts": {
+     "A": 4602,
+     "B": 3755,
+     "C": 1717,
+     "D": 2592,
+     "E": 6298,
+     "F": 3865,
+     "G": 4195
+    },
+    "pct": {
+     "A": 17.0,
+     "B": 13.9,
+     "C": 6.4,
+     "D": 9.6,
+     "E": 23.3,
+     "F": 14.3,
+     "G": 15.5
+    },
+    "chi2": 37.71,
+    "chi2_p": 1.2804415661193235e-06,
+    "tvd": 0.0168,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 23.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 45.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0168
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 882,
+    "sieve_i_identical_core": 301,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 69,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 159.98,
+     "expected_pairs_L10": 4.12,
+     "distinct_repeats_L8plus": 882
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 9",
+   "notes": 30204,
+   "distribution": {
+    "notes": 30204,
+    "counts": {
+     "A": 5069,
+     "B": 4177,
+     "C": 1851,
+     "D": 2983,
+     "E": 6841,
+     "F": 4602,
+     "G": 4681
+    },
+    "pct": {
+     "A": 16.8,
+     "B": 13.8,
+     "C": 6.1,
+     "D": 9.9,
+     "E": 22.6,
+     "F": 15.2,
+     "G": 15.5
+    },
+    "chi2": 50.33,
+    "chi2_p": 4.035271390922526e-09,
+    "tvd": 0.0171,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 2.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0171
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1122,
+    "sieve_i_identical_core": 488,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 51,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 189.37,
+     "expected_pairs_L10": 4.81,
+     "distinct_repeats_L8plus": 1122
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 10",
+   "notes": 33832,
+   "distribution": {
+    "notes": 33832,
+    "counts": {
+     "A": 5805,
+     "B": 4668,
+     "C": 2076,
+     "D": 3313,
+     "E": 7707,
+     "F": 4957,
+     "G": 5306
+    },
+    "pct": {
+     "A": 17.2,
+     "B": 13.8,
+     "C": 6.1,
+     "D": 9.8,
+     "E": 22.8,
+     "F": 14.7,
+     "G": 15.7
+    },
+    "chi2": 47.7,
+    "chi2_p": 1.3594099393460723e-08,
+    "tvd": 0.0163,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 14.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0163
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1346,
+    "sieve_i_identical_core": 539,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 106,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 243.14,
+     "expected_pairs_L10": 6.21,
+     "distinct_repeats_L8plus": 1346
+    },
+    "survivors": [
+     {
+      "phrase": "CFADEFGDFGDAFGGDA",
+      "length": 17,
+      "occurrences": 2,
+      "first_source": "Aeneid 10 quarter 1 — pectore murmurat unda",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 11",
+   "notes": 34105,
+   "distribution": {
+    "notes": 34105,
+    "counts": {
+     "A": 5792,
+     "B": 4670,
+     "C": 2106,
+     "D": 3374,
+     "E": 7819,
+     "F": 5019,
+     "G": 5325
+    },
+    "pct": {
+     "A": 17.0,
+     "B": 13.7,
+     "C": 6.2,
+     "D": 9.9,
+     "E": 22.9,
+     "F": 14.7,
+     "G": 15.6
+    },
+    "chi2": 44.26,
+    "chi2_p": 6.569223859452877e-08,
+    "tvd": 0.0167,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 21.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0167
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1462,
+    "sieve_i_identical_core": 553,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 109,
+    "sieve_iii_control_survivors": 4,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 247.05,
+     "expected_pairs_L10": 6.31,
+     "distinct_repeats_L8plus": 1462
+    },
+    "survivors": [
+     {
+      "phrase": "ECAFBEEA",
+      "length": 8,
+      "occurrences": 11,
+      "first_source": "Aeneid 11 quarter 2 — gente Camilla",
+      "hybrid": {
+       "verbatim_share": "0/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 247.05,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 11,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 12",
+   "notes": 35524,
+   "distribution": {
+    "notes": 35524,
+    "counts": {
+     "A": 5965,
+     "B": 4671,
+     "C": 2257,
+     "D": 3550,
+     "E": 8029,
+     "F": 5294,
+     "G": 5758
+    },
+    "pct": {
+     "A": 16.8,
+     "B": 13.1,
+     "C": 6.4,
+     "D": 10.0,
+     "E": 22.6,
+     "F": 14.9,
+     "G": 16.2
+    },
+    "chi2": 48.89,
+    "chi2_p": 7.844955213298982e-09,
+    "tvd": 0.0135,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 3.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0135
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1528,
+    "sieve_i_identical_core": 625,
+    "sieve_ii_formula_coverage": 4,
+    "testable_after_i_ii": 104,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 258.57,
+     "expected_pairs_L10": 6.54,
+     "distinct_repeats_L8plus": 1528
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Lucretius 1",
+   "notes": 40598,
+   "distribution": {
+    "notes": 40598,
+    "counts": {
+     "A": 6461,
+     "B": 5725,
+     "C": 2652,
+     "D": 4224,
+     "E": 9217,
+     "F": 5608,
+     "G": 6711
+    },
+    "pct": {
+     "A": 15.9,
+     "B": 14.1,
+     "C": 6.5,
+     "D": 10.4,
+     "E": 22.7,
+     "F": 13.8,
+     "G": 16.5
+    },
+    "chi2": 107.36,
+    "chi2_p": 7.283831083582477e-21,
+    "tvd": 0.0226,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 15.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0226
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2981,
+    "sieve_i_identical_core": 1643,
+    "sieve_ii_formula_coverage": 15,
+    "testable_after_i_ii": 340,
+    "sieve_iii_control_survivors": 6,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 324.1,
+     "expected_pairs_L10": 8.12,
+     "distinct_repeats_L8plus": 2981
+    },
+    "survivors": [
+     {
+      "phrase": "DEDGFBDBFADDBA",
+      "length": 14,
+      "occurrences": 5,
+      "first_source": "Lucretius 1 quarter 1 — rerum primordia",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.01,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GFBDBFADDBA",
+      "length": 11,
+      "occurrences": 11,
+      "first_source": "Lucretius 1 quarter 1 — rerum primordia",
+      "hybrid": {
+       "verbatim_share": "10/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 1.28,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FBDBFADDBA",
+      "length": 10,
+      "occurrences": 17,
+      "first_source": "Lucretius 1 quarter 1 — rerum primordia",
+      "hybrid": {
+       "verbatim_share": "16/17 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 8.12,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Lucretius 2",
+   "notes": 43278,
+   "distribution": {
+    "notes": 43278,
+    "counts": {
+     "A": 6969,
+     "B": 6041,
+     "C": 2885,
+     "D": 4424,
+     "E": 9808,
+     "F": 6045,
+     "G": 7106
+    },
+    "pct": {
+     "A": 16.1,
+     "B": 14.0,
+     "C": 6.7,
+     "D": 10.2,
+     "E": 22.7,
+     "F": 14.0,
+     "G": 16.4
+    },
+    "chi2": 86.71,
+    "chi2_p": 1.4608673166899338e-16,
+    "tvd": 0.0196,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 11.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0196
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3085,
+    "sieve_i_identical_core": 1614,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 354,
+    "sieve_iii_control_survivors": 4,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 366.13,
+     "expected_pairs_L10": 9.16,
+     "distinct_repeats_L8plus": 3085
+    },
+    "survivors": [
+     {
+      "phrase": "AGECEEEEEFBGFADFAEBAE",
+      "length": 21,
+      "occurrences": 2,
+      "first_source": "Lucretius 2 quarter 3 — natura necessest inmortali aevo",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Lucretius 3",
+   "notes": 40995,
+   "distribution": {
+    "notes": 40995,
+    "counts": {
+     "A": 6626,
+     "B": 5903,
+     "C": 2748,
+     "D": 3970,
+     "E": 9223,
+     "F": 6000,
+     "G": 6525
+    },
+    "pct": {
+     "A": 16.2,
+     "B": 14.4,
+     "C": 6.7,
+     "D": 9.7,
+     "E": 22.5,
+     "F": 14.6,
+     "G": 15.9
+    },
+    "chi2": 59.24,
+    "chi2_p": 6.422097990258195e-11,
+    "tvd": 0.0159,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 41.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0159
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2888,
+    "sieve_i_identical_core": 1520,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 333,
+    "sieve_iii_control_survivors": 12,
+    "sieve_iv_word_carried": 5,
+    "collision_census": {
+     "expected_pairs_L8": 327.89,
+     "expected_pairs_L10": 8.19,
+     "distinct_repeats_L8plus": 2888
+    },
+    "survivors": [
+     {
+      "phrase": "AGBFBGAFGDA",
+      "length": 11,
+      "occurrences": 8,
+      "first_source": "Lucretius 3 quarter 1 — animi natura",
+      "hybrid": {
+       "verbatim_share": "7/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 1.3,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FCGEAGBFA",
+      "length": 9,
+      "occurrences": 19,
+      "first_source": "Lucretius 3 quarter 1 — atque animae",
+      "hybrid": {
+       "verbatim_share": "0/19 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 51.84,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 15
+       },
+       "residue_occurrences": 19,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AGEBFBEBDAFBAGE",
+      "length": 15,
+      "occurrences": 3,
+      "first_source": "Lucretius 3 quarter 1 — consimili ratione",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GAECEDEBAEEBE",
+      "length": 13,
+      "occurrences": 4,
+      "first_source": "Lucretius 3 quarter 1 — cognoscere possis",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.03,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GAECEDEBAEEB",
+      "length": 12,
+      "occurrences": 5,
+      "first_source": "Lucretius 3 quarter 1 — cognoscere possis",
+      "hybrid": {
+       "verbatim_share": "3/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.2,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DBEAFCGEAGBFAB",
+      "length": 14,
+      "occurrences": 3,
+      "first_source": "Lucretius 3 quarter 2 — corporis atque animai",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.01,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DBEAFCGEAGBFA",
+      "length": 13,
+      "occurrences": 4,
+      "first_source": "Lucretius 3 quarter 2 — corporis atque animai",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.03,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Lucretius 4",
+   "notes": 48194,
+   "distribution": {
+    "notes": 48194,
+    "counts": {
+     "A": 7883,
+     "B": 6684,
+     "C": 3264,
+     "D": 4871,
+     "E": 10837,
+     "F": 6852,
+     "G": 7803
+    },
+    "pct": {
+     "A": 16.4,
+     "B": 13.9,
+     "C": 6.8,
+     "D": 10.1,
+     "E": 22.5,
+     "F": 14.2,
+     "G": 16.2
+    },
+    "chi2": 68.57,
+    "chi2_p": 8.025675671474228e-13,
+    "tvd": 0.0163,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 7.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0163
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3387,
+    "sieve_i_identical_core": 1732,
+    "sieve_ii_formula_coverage": 22,
+    "testable_after_i_ii": 360,
+    "sieve_iii_control_survivors": 4,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 445.95,
+     "expected_pairs_L10": 11.1,
+     "distinct_repeats_L8plus": 3387
+    },
+    "survivors": [
+     {
+      "phrase": "GFEBFGEACD",
+      "length": 10,
+      "occurrences": 22,
+      "first_source": "Lucretius 4 quarter 1 — rerum simulacra",
+      "hybrid": {
+       "verbatim_share": "0/22 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 11.1,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 21
+       },
+       "residue_occurrences": 22,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Lucretius 5",
+   "notes": 53923,
+   "distribution": {
+    "notes": 53923,
+    "counts": {
+     "A": 8768,
+     "B": 7630,
+     "C": 3357,
+     "D": 5576,
+     "E": 12406,
+     "F": 7616,
+     "G": 8570
+    },
+    "pct": {
+     "A": 16.3,
+     "B": 14.1,
+     "C": 6.2,
+     "D": 10.3,
+     "E": 23.0,
+     "F": 14.1,
+     "G": 15.9
+    },
+    "chi2": 62.87,
+    "chi2_p": 1.1708076395071959e-11,
+    "tvd": 0.014,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 23.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 29.2,
+    "stability_criteria_met": true,
+    "tvd": 0.014
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3822,
+    "sieve_i_identical_core": 1836,
+    "sieve_ii_formula_coverage": 15,
+    "testable_after_i_ii": 393,
+    "sieve_iii_control_survivors": 10,
+    "sieve_iv_word_carried": 7,
+    "collision_census": {
+     "expected_pairs_L8": 598.77,
+     "expected_pairs_L10": 15.17,
+     "distinct_repeats_L8plus": 3822
+    },
+    "survivors": [
+     {
+      "phrase": "CGADEGBEDEEF",
+      "length": 12,
+      "occurrences": 6,
+      "first_source": "Lucretius 5 quarter 1 — quod super est",
+      "hybrid": {
+       "verbatim_share": "5/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.38,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CGAECGFCGEBGFED",
+      "length": 15,
+      "occurrences": 3,
+      "first_source": "Lucretius 5 quarter 1 — quae cumque inter",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FGEGGEAGFAGGF",
+      "length": 13,
+      "occurrences": 5,
+      "first_source": "Lucretius 5 quarter 3 — Et genus humanum",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.06,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Lucretius 6",
+   "notes": 47793,
+   "distribution": {
+    "notes": 47793,
+    "counts": {
+     "A": 7668,
+     "B": 6962,
+     "C": 3149,
+     "D": 4687,
+     "E": 10486,
+     "F": 7042,
+     "G": 7799
+    },
+    "pct": {
+     "A": 16.0,
+     "B": 14.6,
+     "C": 6.6,
+     "D": 9.8,
+     "E": 21.9,
+     "F": 14.7,
+     "G": 16.3
+    },
+    "chi2": 111.13,
+    "chi2_p": 1.1842311858554626e-21,
+    "tvd": 0.0216,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 21.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 38.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0216
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 3324,
+    "sieve_i_identical_core": 1620,
+    "sieve_ii_formula_coverage": 15,
+    "testable_after_i_ii": 339,
+    "sieve_iii_control_survivors": 14,
+    "sieve_iv_word_carried": 14,
+    "collision_census": {
+     "expected_pairs_L8": 430.07,
+     "expected_pairs_L10": 10.65,
+     "distinct_repeats_L8plus": 3324
+    },
+    "survivors": []
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [],
+ "notfreq_units": [],
+ "musical_units": [
+  "Aeneid 4",
+  "Aeneid 10",
+  "Aeneid 11",
+  "Lucretius 1",
+  "Lucretius 2",
+  "Lucretius 3",
+  "Lucretius 4",
+  "Lucretius 5"
+ ],
+ "survivors": [
+  {
+   "unit": "Aeneid 4",
+   "phrase": "CGEDEEBGCG",
+   "length": 10,
+   "occurrences": 5,
+   "first_source": "Aeneid 4 quarter 1 — montisque relinquunt",
+   "hybrid": {
+    "verbatim_share": "0/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3.6,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Aeneid 4",
+   "phrase": "ABEDAGDAE",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "Aeneid 4 quarter 1 — diversa per agros",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 22.57,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Aeneid 10",
+   "phrase": "CFADEFGDFGDAFGGDA",
+   "length": 17,
+   "occurrences": 2,
+   "first_source": "Aeneid 10 quarter 1 — pectore murmurat unda",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Aeneid 11",
+   "phrase": "ECAFBEEA",
+   "length": 8,
+   "occurrences": 11,
+   "first_source": "Aeneid 11 quarter 2 — gente Camilla",
+   "hybrid": {
+    "verbatim_share": "0/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 247.05,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 11,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Lucretius 1",
+   "phrase": "DEDGFBDBFADDBA",
+   "length": 14,
+   "occurrences": 5,
+   "first_source": "Lucretius 1 quarter 1 — rerum primordia",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.01,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Lucretius 1",
+   "phrase": "GFBDBFADDBA",
+   "length": 11,
+   "occurrences": 11,
+   "first_source": "Lucretius 1 quarter 1 — rerum primordia",
+   "hybrid": {
+    "verbatim_share": "10/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 1.28,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Lucretius 1",
+   "phrase": "FBDBFADDBA",
+   "length": 10,
+   "occurrences": 17,
+   "first_source": "Lucretius 1 quarter 1 — rerum primordia",
+   "hybrid": {
+    "verbatim_share": "16/17 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 8.12,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Lucretius 2",
+   "phrase": "AGECEEEEEFBGFADFAEBAE",
+   "length": 21,
+   "occurrences": 2,
+   "first_source": "Lucretius 2 quarter 3 — natura necessest inmortali aevo",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "AGBFBGAFGDA",
+   "length": 11,
+   "occurrences": 8,
+   "first_source": "Lucretius 3 quarter 1 — animi natura",
+   "hybrid": {
+    "verbatim_share": "7/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 1.3,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "FCGEAGBFA",
+   "length": 9,
+   "occurrences": 19,
+   "first_source": "Lucretius 3 quarter 1 — atque animae",
+   "hybrid": {
+    "verbatim_share": "0/19 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 51.84,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 15
+    },
+    "residue_occurrences": 19,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "AGEBFBEBDAFBAGE",
+   "length": 15,
+   "occurrences": 3,
+   "first_source": "Lucretius 3 quarter 1 — consimili ratione",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "GAECEDEBAEEBE",
+   "length": 13,
+   "occurrences": 4,
+   "first_source": "Lucretius 3 quarter 1 — cognoscere possis",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.03,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "GAECEDEBAEEB",
+   "length": 12,
+   "occurrences": 5,
+   "first_source": "Lucretius 3 quarter 1 — cognoscere possis",
+   "hybrid": {
+    "verbatim_share": "3/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.2,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "DBEAFCGEAGBFAB",
+   "length": 14,
+   "occurrences": 3,
+   "first_source": "Lucretius 3 quarter 2 — corporis atque animai",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.01,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "DBEAFCGEAGBFA",
+   "length": 13,
+   "occurrences": 4,
+   "first_source": "Lucretius 3 quarter 2 — corporis atque animai",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.03,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Lucretius 4",
+   "phrase": "GFEBFGEACD",
+   "length": 10,
+   "occurrences": 22,
+   "first_source": "Lucretius 4 quarter 1 — rerum simulacra",
+   "hybrid": {
+    "verbatim_share": "0/22 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 11.1,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 21
+    },
+    "residue_occurrences": 22,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Lucretius 5",
+   "phrase": "CGADEGBEDEEF",
+   "length": 12,
+   "occurrences": 6,
+   "first_source": "Lucretius 5 quarter 1 — quod super est",
+   "hybrid": {
+    "verbatim_share": "5/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.38,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Lucretius 5",
+   "phrase": "CGAECGFCGEBGFED",
+   "length": 15,
+   "occurrences": 3,
+   "first_source": "Lucretius 5 quarter 1 — quae cumque inter",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Lucretius 5",
+   "phrase": "FGEGGEAGFAGGF",
+   "length": 13,
+   "occurrences": 5,
+   "first_source": "Lucretius 5 quarter 3 — Et genus humanum",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.06,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (ordinal_value)"
+}

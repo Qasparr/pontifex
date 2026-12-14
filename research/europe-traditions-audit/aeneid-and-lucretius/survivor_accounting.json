@@ -1,0 +1,983 @@
+{
+ "latin_filter": [
+  {
+   "unit": "Aeneid 2",
+   "phrase": "ACEEAAEEAGAEEAAE",
+   "length": 16,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "IGNARI SCELERVM TANTORVM ARTISQVE PELASGAE PROSEQVITVR PAVITANS ET",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "IGNARI SCELERVM TANTORVM ARTISQVE PELASGAE PROSEQVITVR PAVITANS ET",
+    "FATORVM COMITES MOENIA QVAERE MAGNA PERERRATO STATVES"
+   ],
+   "battery_residue_faces": false
+  }
+ ],
+ "arm1_order": [
+  {
+   "unit": "Aeneid 2",
+   "phrase": "EDAFGFBFE",
+   "length": 9,
+   "occurrences": 8,
+   "distinct_touched_sequences": 7,
+   "modal_sequence": "CVM SANGVINE",
+   "modal_share": "2/8",
+   "modal_fraction": 0.25,
+   "examples": [
+    "CVM SANGVINE",
+    "REPORTAT SANGVINE",
+    "IVBAEQVE SANGVINEAE",
+    "DANT SANGVINE"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Aeneid 4",
+   "phrase": "BFECEDBFBF",
+   "length": 10,
+   "occurrences": 5,
+   "distinct_touched_sequences": 5,
+   "modal_sequence": "MONTISQVE RELINQVVNT",
+   "modal_share": "1/5",
+   "modal_fraction": 0.2,
+   "examples": [
+    "MONTISQVE RELINQVVNT",
+    "DVLCISQVE RELINQVERE",
+    "REGNVMQVE RELINQVAT",
+    "LVCEMQVE RELINQVAT"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Aeneid 4",
+   "phrase": "FECEDBFBF",
+   "length": 9,
+   "occurrences": 6,
+   "distinct_touched_sequences": 6,
+   "modal_sequence": "MONTISQVE RELINQVVNT",
+   "modal_share": "1/6",
+   "modal_fraction": 0.167,
+   "examples": [
+    "MONTISQVE RELINQVVNT",
+    "DVLCISQVE RELINQVERE",
+    "AVFERT LINQVENS",
+    "REGNVMQVE RELINQVAT"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Lucretius 1",
+   "phrase": "ECECFEACBEGCDBA",
+   "length": 15,
+   "occurrences": 4,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "ET RERVM PRIMORDIA",
+   "modal_share": "1/4",
+   "modal_fraction": 0.25,
+   "examples": [
+    "ET RERVM PRIMORDIA",
+    "SVNT RERVM PRIMORDIA",
+    "QVAE RERVM PRIMORDIAQVE",
+    "QVEVNT RERVM PRIMORDIA"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 1",
+   "phrase": "CECFEACBEGCDBA",
+   "length": 14,
+   "occurrences": 5,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "RERVM PRIMORDIA",
+   "modal_share": "4/5",
+   "modal_fraction": 0.8,
+   "examples": [
+    "RERVM PRIMORDIA",
+    "RERVM PRIMORDIAQVE"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 1",
+   "phrase": "FEACBEGCDBA",
+   "length": 11,
+   "occurrences": 11,
+   "distinct_touched_sequences": 8,
+   "modal_sequence": "RERVM PRIMORDIA",
+   "modal_share": "4/11",
+   "modal_fraction": 0.364,
+   "examples": [
+    "RERVM PRIMORDIA",
+    "FORENT PRIMORDIA",
+    "RERVM PRIMORDIAQVE",
+    "SINT PRIMORDIA"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 1",
+   "phrase": "BEBFGDCFEBFECCEAEFC",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "PATEFIT QVOD CVMQVE CREATVR",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "PATEFIT QVOD CVMQVE CREATVR",
+    "PROPRIE QVODCVMQVE CREATVR"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 2",
+   "phrase": "AFECEDDEDEBFEGCEADBA",
+   "length": 20,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "NATVRA NECESSEST INMORTALI AEVO",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "NATVRA NECESSEST INMORTALI AEVO",
+    "SEIVNCTA NECESSEST INMORTALIA"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "AEBFEAFBEAE",
+   "length": 11,
+   "occurrences": 11,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "ATQVE ANIMAE",
+   "modal_share": "6/11",
+   "modal_fraction": 0.545,
+   "examples": [
+    "ATQVE ANIMAE",
+    "ATQVE ANIMAM",
+    "ATQVE ANIMA EST"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "EBFEAFBEA",
+   "length": 9,
+   "occurrences": 18,
+   "distinct_touched_sequences": 6,
+   "modal_sequence": "ATQVE ANIMAE",
+   "modal_share": "6/18",
+   "modal_fraction": 0.333,
+   "examples": [
+    "ATQVE ANIMAE",
+    "ATQVE ANIMAM",
+    "ATQVE ANIMAI",
+    "ATQVE ANIMA"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "EAFBEBFAEFCA",
+   "length": 12,
+   "occurrences": 5,
+   "distinct_touched_sequences": 5,
+   "modal_sequence": "SCIRE ANIMI NATVRAM",
+   "modal_share": "1/5",
+   "modal_fraction": 0.2,
+   "examples": [
+    "SCIRE ANIMI NATVRAM",
+    "EST ANIMI NATVRA",
+    "QVONIAMST ANIMI NATVRA",
+    "ATQVE ANIMI NATVRA"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "GFDBEBDBCAEBGFE",
+   "length": 15,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "CONSIMILI RATIONE",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "CONSIMILI RATIONE",
+    "NON SIMILI RATIONE"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "FGDCECEAGDDBD",
+   "length": 13,
+   "occurrences": 4,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "NOSCERE POSSIS",
+   "modal_share": "2/4",
+   "modal_fraction": 0.5,
+   "examples": [
+    "COGNOSCERE POSSIS",
+    "PERNOSCERE POSSIS",
+    "NOSCERE POSSIS"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "FGDCECEAGDDB",
+   "length": 12,
+   "occurrences": 5,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "NOSCERE POSSIS",
+   "modal_share": "2/5",
+   "modal_fraction": 0.4,
+   "examples": [
+    "COGNOSCERE POSSIS",
+    "NOSCERE POSSIT",
+    "PERNOSCERE POSSIS",
+    "NOSCERE POSSIS"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "EAEBFEAFBEAE",
+   "length": 12,
+   "occurrences": 5,
+   "distinct_touched_sequences": 5,
+   "modal_sequence": "ANIMVM ATQVE ANIMAM",
+   "modal_share": "1/5",
+   "modal_fraction": 0.2,
+   "examples": [
+    "ANIMVM ATQVE ANIMAM",
+    "LATET ATQVE ANIMAE",
+    "REFVTAT ATQVE ANIMAM",
+    "EORVM ATQVE ANIMAM"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 5",
+   "phrase": "ACGAEECEA",
+   "length": 9,
+   "occurrences": 14,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "PROPTEREA",
+   "modal_share": "10/14",
+   "modal_fraction": 0.714,
+   "examples": [
+    "PROPTEREAQVE",
+    "PROPTER MAXIMA",
+    "PROPTEREA",
+    "PROPTER TANTO"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Lucretius 5",
+   "phrase": "EGEFFDAFEAFFE",
+   "length": 13,
+   "occurrences": 5,
+   "distinct_touched_sequences": 5,
+   "modal_sequence": "ET GENVS HVMANVM",
+   "modal_share": "1/5",
+   "modal_fraction": 0.2,
+   "examples": [
+    "ET GENVS HVMANVM",
+    "TVM GENVS HVMANVM",
+    "AVT GENVS HVMANVM",
+    "NAM GENVS HVMANVM"
+   ],
+   "battery_residue_faces": false
+  }
+ ],
+ "arm2_value": [
+  {
+   "unit": "Aeneid 1",
+   "phrase": "EEBBBDFA",
+   "length": 8,
+   "occurrences": 7,
+   "distinct_touched_sequences": 7,
+   "modal_sequence": "FVRENTIBVS AVSTRIS",
+   "modal_share": "1/7",
+   "modal_fraction": 0.143,
+   "examples": [
+    "FVRENTIBVS AVSTRIS",
+    "PENDENTIBVS ANTRVM",
+    "INGENTIBVS AEGER",
+    "VOLVENTIBVS ANNIS"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Aeneid 4",
+   "phrase": "GDECEFBEGD",
+   "length": 10,
+   "occurrences": 5,
+   "distinct_touched_sequences": 5,
+   "modal_sequence": "MONTISQVE RELINQVVNT",
+   "modal_share": "1/5",
+   "modal_fraction": 0.2,
+   "examples": [
+    "MONTISQVE RELINQVVNT",
+    "DVLCISQVE RELINQVERE",
+    "REGNVMQVE RELINQVAT",
+    "LVCEMQVE RELINQVAT"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Aeneid 6",
+   "phrase": "AFBBAFFAE",
+   "length": 9,
+   "occurrences": 6,
+   "distinct_touched_sequences": 6,
+   "modal_sequence": "SECRETA SIBYLLAE",
+   "modal_share": "1/6",
+   "modal_fraction": 0.167,
+   "examples": [
+    "SECRETA SIBYLLAE",
+    "RESPONSA SIBYLLAE",
+    "IVSSA SIBYLLAE",
+    "TECTA SIBYLLAE"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Aeneid 10",
+   "phrase": "CBACEBDCBDCABDEDA",
+   "length": 17,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "PECTORE MVRMVRAT VNDA",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "PECTORE MVRMVRAT VNDA",
+    "FRACTA REMVRMVRAT VNDA"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 1",
+   "phrase": "CECDBDCBBACDBA",
+   "length": 14,
+   "occurrences": 5,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "RERVM PRIMORDIA",
+   "modal_share": "4/5",
+   "modal_fraction": 0.8,
+   "examples": [
+    "RERVM PRIMORDIA",
+    "RERVM PRIMORDIAQVE"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 1",
+   "phrase": "BDCBBACDBA",
+   "length": 10,
+   "occurrences": 20,
+   "distinct_touched_sequences": 16,
+   "modal_sequence": "RERVM PRIMORDIA",
+   "modal_share": "4/20",
+   "modal_fraction": 0.2,
+   "examples": [
+    "RERVM PRIMORDIA",
+    "FORENT PRIMORDIA",
+    "PARTIM PRIMORDIA",
+    "RERVM PRIMORDIAQVE"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 1",
+   "phrase": "EBGDAECDBGDE",
+   "length": 12,
+   "occurrences": 5,
+   "distinct_touched_sequences": 5,
+   "modal_sequence": "PEREVNT QVAECVMQVE",
+   "modal_share": "1/5",
+   "modal_fraction": 0.2,
+   "examples": [
+    "PEREVNT QVAECVMQVE",
+    "COMPLERENT QVAE CVMQVE",
+    "FORENT QVAE CVMQVE",
+    "FIENT QVAE CVMQVE"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 1",
+   "phrase": "BGDAECDBGDE",
+   "length": 11,
+   "occurrences": 7,
+   "distinct_touched_sequences": 7,
+   "modal_sequence": "PEREVNT QVAECVMQVE",
+   "modal_share": "1/7",
+   "modal_fraction": 0.143,
+   "examples": [
+    "PEREVNT QVAECVMQVE",
+    "NAM QVAE CVMQVE",
+    "COMPLERENT QVAE CVMQVE",
+    "FORENT QVAE CVMQVE"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 2",
+   "phrase": "AEECEFFEFBBEBACBAFBA",
+   "length": 20,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "NATVRA NECESSEST INMORTALI AEVO",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "NATVRA NECESSEST INMORTALI AEVO",
+    "SEIVNCTA NECESSEST INMORTALIA"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "AEBBBEABDCA",
+   "length": 11,
+   "occurrences": 8,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ANIMI NATVRA",
+   "modal_share": "7/8",
+   "modal_fraction": 0.875,
+   "examples": [
+    "ANIMI NATVRA",
+    "ANIMI NATVRAM"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "ABGDEAEBBAE",
+   "length": 11,
+   "occurrences": 8,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "ATQVE ANIMAE",
+   "modal_share": "6/8",
+   "modal_fraction": 0.75,
+   "examples": [
+    "ATQVE ANIMAE",
+    "ATQVE ANIMA EST",
+    "ATQVE ANIMANS"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "BGDEAEBBA",
+   "length": 9,
+   "occurrences": 19,
+   "distinct_touched_sequences": 7,
+   "modal_sequence": "ATQVE ANIMAE",
+   "modal_share": "6/19",
+   "modal_fraction": 0.316,
+   "examples": [
+    "ATQVE ANIMAE",
+    "ATQVE ANIMAM",
+    "ATQVE ANIMAI",
+    "ATQVE ANIMA"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "AEFBBBFBCABBAEE",
+   "length": 15,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "CONSIMILI RATIONE",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "CONSIMILI RATIONE",
+    "NON SIMILI RATIONE"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "EAFCECEDAFFBF",
+   "length": 13,
+   "occurrences": 4,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "NOSCERE POSSIS",
+   "modal_share": "2/4",
+   "modal_fraction": 0.5,
+   "examples": [
+    "COGNOSCERE POSSIS",
+    "PERNOSCERE POSSIS",
+    "NOSCERE POSSIS"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "EAFCECEDAFFB",
+   "length": 12,
+   "occurrences": 5,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "NOSCERE POSSIS",
+   "modal_share": "2/5",
+   "modal_fraction": 0.4,
+   "examples": [
+    "COGNOSCERE POSSIS",
+    "NOSCERE POSSIT",
+    "PERNOSCERE POSSIS",
+    "NOSCERE POSSIS"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "CBFABGDEAEBBAB",
+   "length": 14,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "CORPORIS ATQVE ANIMAI",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "CORPORIS ATQVE ANIMAI",
+    "CVRIS ATQVE ANIMO INCERTO"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "CBFABGDEAEBBA",
+   "length": 13,
+   "occurrences": 4,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "CORPORIS ATQVE ANIMAI",
+   "modal_share": "2/4",
+   "modal_fraction": 0.5,
+   "examples": [
+    "CORPORIS ATQVE ANIMAI",
+    "CORPORIS ATQVE ANIMAE",
+    "CVRIS ATQVE ANIMO"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "BFABEACEEECEFFE",
+   "length": 15,
+   "occurrences": 4,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "DISSOLVI FATEARE NECESSEST",
+   "modal_share": "1/4",
+   "modal_fraction": 0.25,
+   "examples": [
+    "DISSOLVI FATEARE NECESSEST",
+    "ANIMAM FATEARE NECESSE",
+    "ANIMI FATEARE NECESSEST",
+    "FIT FATEARE NECESSEST"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 4",
+   "phrase": "DBFBBDFACC",
+   "length": 10,
+   "occurrences": 18,
+   "distinct_touched_sequences": 9,
+   "modal_sequence": "RERVM SIMVLACRA",
+   "modal_share": "10/18",
+   "modal_fraction": 0.556,
+   "examples": [
+    "RERVM SIMVLACRA",
+    "NVLLVM SIMVLACRVM",
+    "PVRVM SIMVLACRA",
+    "DVM SIMVLACRA"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Lucretius 5",
+   "phrase": "FEFFEDBDEBDC",
+   "length": 12,
+   "occurrences": 5,
+   "distinct_touched_sequences": 5,
+   "modal_sequence": "DEVS ESSE VIDETVR",
+   "modal_share": "1/5",
+   "modal_fraction": 0.2,
+   "examples": [
+    "DEVS ESSE VIDETVR",
+    "PROCVL ESSE VIDETVR",
+    "MORTALES ESSE VIDEMVR",
+    "SENSIBVS ESSE VIDETVR"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 5",
+   "phrase": "GDADFDDECEFB",
+   "length": 12,
+   "occurrences": 6,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "QVOD SVPER EST",
+   "modal_share": "5/6",
+   "modal_fraction": 0.833,
+   "examples": [
+    "QVOD SVPER EST",
+    "QVOD SVPEREST"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 5",
+   "phrase": "BGEEDFADBAEDB",
+   "length": 13,
+   "occurrences": 6,
+   "distinct_touched_sequences": 6,
+   "modal_sequence": "ET GENVS HVMANVM",
+   "modal_share": "1/6",
+   "modal_fraction": 0.167,
+   "examples": [
+    "ET GENVS HVMANVM",
+    "TVM GENVS HVMANVM",
+    "AVT GENVS HVMANVM",
+    "SI GENVS HVMANVM"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 6",
+   "phrase": "BFBBGDAGDEDBB",
+   "length": 13,
+   "occurrences": 5,
+   "distinct_touched_sequences": 5,
+   "modal_sequence": "FRAGOREM FIT QVOQVE VT INTER",
+   "modal_share": "1/5",
+   "modal_fraction": 0.2,
+   "examples": [
+    "FRAGOREM FIT QVOQVE VT INTER",
+    "COORTAST FIT QVOQVE VTI",
+    "IBI SIT QVOQVE VITA",
+    "CIRCVM FIT QVOQVE VT INTER"
+   ],
+   "battery_residue_faces": true
+  }
+ ],
+ "ordinal_value": [
+  {
+   "unit": "Aeneid 4",
+   "phrase": "CGEDEEBGCG",
+   "length": 10,
+   "occurrences": 5,
+   "distinct_touched_sequences": 5,
+   "modal_sequence": "MONTISQVE RELINQVVNT",
+   "modal_share": "1/5",
+   "modal_fraction": 0.2,
+   "examples": [
+    "MONTISQVE RELINQVVNT",
+    "DVLCISQVE RELINQVERE",
+    "REGNVMQVE RELINQVAT",
+    "LVCEMQVE RELINQVAT"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Aeneid 4",
+   "phrase": "ABEDAGDAE",
+   "length": 9,
+   "occurrences": 5,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "MANDATA PER AVRAS",
+   "modal_share": "2/5",
+   "modal_fraction": 0.4,
+   "examples": [
+    "DIVERSA PER AGROS",
+    "DICTA PER AVRAS",
+    "MANDATA PER AVRAS",
+    "IVSSA PER AVRAS"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Aeneid 10",
+   "phrase": "CFADEFGDFGDAFGGDA",
+   "length": 17,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "PECTORE MVRMVRAT VNDA",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "PECTORE MVRMVRAT VNDA",
+    "FRACTA REMVRMVRAT VNDA"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Aeneid 11",
+   "phrase": "ECAFBEEA",
+   "length": 8,
+   "occurrences": 11,
+   "distinct_touched_sequences": 10,
+   "modal_sequence": "MORTE CAMILLAM",
+   "modal_share": "2/11",
+   "modal_fraction": 0.182,
+   "examples": [
+    "GENTE CAMILLA",
+    "COMITANTE CAMILLA",
+    "CRVDELE CAMILLA",
+    "PARTE CAMILLAM"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Lucretius 1",
+   "phrase": "DEDGFBDBFADDBA",
+   "length": 14,
+   "occurrences": 5,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "RERVM PRIMORDIA",
+   "modal_share": "4/5",
+   "modal_fraction": 0.8,
+   "examples": [
+    "RERVM PRIMORDIA",
+    "RERVM PRIMORDIAQVE"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 1",
+   "phrase": "GFBDBFADDBA",
+   "length": 11,
+   "occurrences": 11,
+   "distinct_touched_sequences": 8,
+   "modal_sequence": "RERVM PRIMORDIA",
+   "modal_share": "4/11",
+   "modal_fraction": 0.364,
+   "examples": [
+    "RERVM PRIMORDIA",
+    "FORENT PRIMORDIA",
+    "RERVM PRIMORDIAQVE",
+    "SINT PRIMORDIA"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 1",
+   "phrase": "FBDBFADDBA",
+   "length": 10,
+   "occurrences": 17,
+   "distinct_touched_sequences": 14,
+   "modal_sequence": "RERVM PRIMORDIA",
+   "modal_share": "4/17",
+   "modal_fraction": 0.235,
+   "examples": [
+    "RERVM PRIMORDIA",
+    "FORENT PRIMORDIA",
+    "PARTIM PRIMORDIA",
+    "RERVM PRIMORDIAQVE"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 2",
+   "phrase": "AGECEEEEEFBGFADFAEBAE",
+   "length": 21,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "NATVRA NECESSEST INMORTALI AEVO",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "NATVRA NECESSEST INMORTALI AEVO",
+    "SEIVNCTA NECESSEST INMORTALIA SI"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "AGBFBGAFGDA",
+   "length": 11,
+   "occurrences": 8,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ANIMI NATVRA",
+   "modal_share": "7/8",
+   "modal_fraction": 0.875,
+   "examples": [
+    "ANIMI NATVRA",
+    "ANIMI NATVRAM"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "FCGEAGBFA",
+   "length": 9,
+   "occurrences": 19,
+   "distinct_touched_sequences": 7,
+   "modal_sequence": "ATQVE ANIMAE",
+   "modal_share": "6/19",
+   "modal_fraction": 0.316,
+   "examples": [
+    "ATQVE ANIMAE",
+    "ATQVE ANIMAM",
+    "ATQVE ANIMAI",
+    "ATQVE ANIMA"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "AGEBFBEBDAFBAGE",
+   "length": 15,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "CONSIMILI RATIONE",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "CONSIMILI RATIONE",
+    "NON SIMILI RATIONE"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "GAECEDEBAEEBE",
+   "length": 13,
+   "occurrences": 4,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "NOSCERE POSSIS",
+   "modal_share": "2/4",
+   "modal_fraction": 0.5,
+   "examples": [
+    "COGNOSCERE POSSIS",
+    "PERNOSCERE POSSIS",
+    "NOSCERE POSSIS"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "GAECEDEBAEEB",
+   "length": 12,
+   "occurrences": 5,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "NOSCERE POSSIS",
+   "modal_share": "2/5",
+   "modal_fraction": 0.4,
+   "examples": [
+    "COGNOSCERE POSSIS",
+    "NOSCERE POSSIT",
+    "PERNOSCERE POSSIS",
+    "NOSCERE POSSIS"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "DBEAFCGEAGBFAB",
+   "length": 14,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "CORPORIS ATQVE ANIMAI",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "CORPORIS ATQVE ANIMAI",
+    "CVRIS ATQVE ANIMO INCERTO"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 3",
+   "phrase": "DBEAFCGEAGBFA",
+   "length": 13,
+   "occurrences": 4,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "CORPORIS ATQVE ANIMAI",
+   "modal_share": "2/4",
+   "modal_fraction": 0.5,
+   "examples": [
+    "CORPORIS ATQVE ANIMAI",
+    "CORPORIS ATQVE ANIMAE",
+    "CVRIS ATQVE ANIMO"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 4",
+   "phrase": "GFEBFGEACD",
+   "length": 10,
+   "occurrences": 22,
+   "distinct_touched_sequences": 13,
+   "modal_sequence": "RERVM SIMVLACRA",
+   "modal_share": "10/22",
+   "modal_fraction": 0.455,
+   "examples": [
+    "RERVM SIMVLACRA",
+    "NVLLVM SIMVLACRVM",
+    "PVRVM SIMVLACRA",
+    "FLVVNT SIMVLACRIS"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Lucretius 5",
+   "phrase": "CGADEGBEDEEF",
+   "length": 12,
+   "occurrences": 6,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "QVOD SVPER EST",
+   "modal_share": "5/6",
+   "modal_fraction": 0.833,
+   "examples": [
+    "QVOD SVPER EST",
+    "QVOD SVPEREST"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 5",
+   "phrase": "CGAECGFCGEBGFED",
+   "length": 15,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "QVAE CVMQVE INTER",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "QVAE CVMQVE INTER",
+    "QVOS CVMQVE IN TERRIS"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Lucretius 5",
+   "phrase": "FGEGGEAGFAGGF",
+   "length": 13,
+   "occurrences": 5,
+   "distinct_touched_sequences": 5,
+   "modal_sequence": "ET GENVS HVMANVM",
+   "modal_share": "1/5",
+   "modal_fraction": 0.2,
+   "examples": [
+    "ET GENVS HVMANVM",
+    "TVM GENVS HVMANVM",
+    "AVT GENVS HVMANVM",
+    "NAM GENVS HVMANVM"
+   ],
+   "battery_residue_faces": false
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+THE AENEID AND DE RERVM NATVRA — ABC BATTERY (four readings, both poems entire)
+================================================================
+Units: 18 books (12 Aeneid + 6 Lucretius). Corpus as seated in CORPUS-SEAT.md.
+Chi-square witness threshold p < 2.78e-03 (Bonferroni 0.05/18); TVD floor 0.1; controls seed 777.
+Frequency Court seat: the companion poem's pooled frequencies, pushed through the same reading.
+
+#### LATIN-FILTER (form of record) ####
+Pooled aeneid: 118164 notes · A 30.3% · B 4.3% · C 12.3% · D 8.0% · E 37.6% · F 3.3% · G 4.1%
+Pooled lucretius: 85915 notes · A 29.0% · B 4.2% · C 12.3% · D 8.2% · E 39.3% · F 3.4% · G 3.5%
+- Aeneid 1: 8992 notes · TVD 0.0283 LATIN FREQUENCY · NO KEY (conc 17.2%) · PROSE REPEATS ONLY (reps 407, survivors 0)
+- Aeneid 2: 9569 notes · TVD 0.0197 LATIN FREQUENCY · NO KEY (conc 4.4%) · MUSICAL PHRASE (reps 403, survivors 1)
+- Aeneid 3: 8594 notes · TVD 0.0348 LATIN FREQUENCY · NO KEY (conc 8.2%) · PROSE REPEATS ONLY (reps 332, survivors 0)
+- Aeneid 4: 8519 notes · TVD 0.0183 LATIN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 358, survivors 0)
+- Aeneid 5: 10354 notes · TVD 0.0153 LATIN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 578, survivors 0)
+- Aeneid 6: 10903 notes · TVD 0.0232 LATIN FREQUENCY · NO KEY (conc 8.4%) · PROSE REPEATS ONLY (reps 581, survivors 0)
+- Aeneid 7: 9843 notes · TVD 0.0326 LATIN FREQUENCY · NO KEY (conc 15.2%) · PROSE REPEATS ONLY (reps 455, survivors 0)
+- Aeneid 8: 8849 notes · TVD 0.0236 LATIN FREQUENCY · NO KEY (conc 32.4%) · PROSE REPEATS ONLY (reps 338, survivors 0)
+- Aeneid 9: 9620 notes · TVD 0.017 LATIN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 467, survivors 0)
+- Aeneid 10: 10853 notes · TVD 0.0265 LATIN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 531, survivors 0)
+- Aeneid 11: 10828 notes · TVD 0.0225 LATIN FREQUENCY · NO KEY (conc 3.7%) · PROSE REPEATS ONLY (reps 526, survivors 0)
+- Aeneid 12: 11240 notes · TVD 0.0191 LATIN FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 559, survivors 0)
+- Lucretius 1: 12647 notes · TVD 0.0304 LATIN FREQUENCY · NO KEY (conc 77.7%) · PROSE REPEATS ONLY (reps 884, survivors 0)
+- Lucretius 2: 13557 notes · TVD 0.0219 LATIN FREQUENCY · NO KEY (conc 78.3%) · PROSE REPEATS ONLY (reps 1038, survivors 0)
+- Lucretius 3: 12479 notes · TVD 0.0348 LATIN FREQUENCY · NO KEY (conc 76.5%) · PROSE REPEATS ONLY (reps 995, survivors 0)
+- Lucretius 4: 14959 notes · TVD 0.0202 LATIN FREQUENCY · NO KEY (conc 61.2%) · PROSE REPEATS ONLY (reps 1165, survivors 0)
+- Lucretius 5: 17318 notes · TVD 0.0286 LATIN FREQUENCY · NO KEY (conc 81.6%) · PROSE REPEATS ONLY (reps 1423, survivors 0)
+- Lucretius 6: 14955 notes · TVD 0.0162 LATIN FREQUENCY · NO KEY (conc 38.5%) · PROSE REPEATS ONLY (reps 958, survivors 0)
+READING VERDICT: UNBUILT as a hidden ABC tune (latin_filter)
+  key-holds: 0; not-frequency: 0; musical-phrase units: 1; survivors total: 1
+  SURVIVOR [Aeneid 2] ACEEAAEEAGAEEAAE len 16 x2 — Aeneid 2 quarter 1 — ignari scelerum tantorum artisque Pelasgae Prosequitur pavitans et
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.

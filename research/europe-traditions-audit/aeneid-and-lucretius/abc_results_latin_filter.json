@@ -1,0 +1,1056 @@
+{
+ "reading": "latin_filter",
+ "units": [
+  {
+   "unit": "Aeneid 1",
+   "notes": 8992,
+   "distribution": {
+    "notes": 8992,
+    "counts": {
+     "A": 2752,
+     "B": 422,
+     "C": 1085,
+     "D": 671,
+     "E": 3389,
+     "F": 286,
+     "G": 387
+    },
+    "pct": {
+     "A": 30.6,
+     "B": 4.7,
+     "C": 12.1,
+     "D": 7.5,
+     "E": 37.7,
+     "F": 3.2,
+     "G": 4.3
+    },
+    "chi2": 42.13,
+    "chi2_p": 1.7339063269042263e-07,
+    "tvd": 0.0283,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 37.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 17.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0283
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 407,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 41,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 866.66,
+     "expected_pairs_L10": 58.97,
+     "distinct_repeats_L8plus": 407
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 2",
+   "notes": 9569,
+   "distribution": {
+    "notes": 9569,
+    "counts": {
+     "A": 2889,
+     "B": 413,
+     "C": 1201,
+     "D": 826,
+     "E": 3568,
+     "F": 328,
+     "G": 344
+    },
+    "pct": {
+     "A": 30.2,
+     "B": 4.3,
+     "C": 12.6,
+     "D": 8.6,
+     "E": 37.3,
+     "F": 3.4,
+     "G": 3.6
+    },
+    "chi2": 16.52,
+    "chi2_p": 0.011212495729135805,
+    "tvd": 0.0197,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 37.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 4.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0197
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 403,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 27,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 889.56,
+     "expected_pairs_L10": 59.06,
+     "distinct_repeats_L8plus": 403
+    },
+    "survivors": [
+     {
+      "phrase": "ACEEAAEEAGAEEAAE",
+      "length": 16,
+      "occurrences": 2,
+      "first_source": "Aeneid 2 quarter 1 — ignari scelerum tantorum artisque Pelasgae Prosequitur pavitans et",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 3",
+   "notes": 8594,
+   "distribution": {
+    "notes": 8594,
+    "counts": {
+     "A": 2690,
+     "B": 386,
+     "C": 1102,
+     "D": 711,
+     "E": 3115,
+     "F": 254,
+     "G": 336
+    },
+    "pct": {
+     "A": 31.3,
+     "B": 4.5,
+     "C": 12.8,
+     "D": 8.3,
+     "E": 36.2,
+     "F": 3.0,
+     "G": 3.9
+    },
+    "chi2": 47.62,
+    "chi2_p": 1.4058566105354449e-08,
+    "tvd": 0.0348,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 36.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 8.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0348
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 332,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 17,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 702.88,
+     "expected_pairs_L10": 46.42,
+     "distinct_repeats_L8plus": 332
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 4",
+   "notes": 8519,
+   "distribution": {
+    "notes": 8519,
+    "counts": {
+     "A": 2588,
+     "B": 349,
+     "C": 1014,
+     "D": 688,
+     "E": 3247,
+     "F": 310,
+     "G": 323
+    },
+    "pct": {
+     "A": 30.4,
+     "B": 4.1,
+     "C": 11.9,
+     "D": 8.1,
+     "E": 38.1,
+     "F": 3.6,
+     "G": 3.8
+    },
+    "chi2": 12.7,
+    "chi2_p": 0.04806609032254434,
+    "tvd": 0.0183,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 38.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0183
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 358,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 26,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 821.43,
+     "expected_pairs_L10": 56.66,
+     "distinct_repeats_L8plus": 358
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 5",
+   "notes": 10354,
+   "distribution": {
+    "notes": 10354,
+    "counts": {
+     "A": 3051,
+     "B": 435,
+     "C": 1339,
+     "D": 813,
+     "E": 3981,
+     "F": 322,
+     "G": 413
+    },
+    "pct": {
+     "A": 29.5,
+     "B": 4.2,
+     "C": 12.9,
+     "D": 7.9,
+     "E": 38.4,
+     "F": 3.1,
+     "G": 4.0
+    },
+    "chi2": 16.85,
+    "chi2_p": 0.009866854090711042,
+    "tvd": 0.0153,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 38.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0153
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 578,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 60,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1183.86,
+     "expected_pairs_L10": 81.16,
+     "distinct_repeats_L8plus": 578
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 6",
+   "notes": 10903,
+   "distribution": {
+    "notes": 10903,
+    "counts": {
+     "A": 3339,
+     "B": 482,
+     "C": 1281,
+     "D": 864,
+     "E": 4141,
+     "F": 355,
+     "G": 441
+    },
+    "pct": {
+     "A": 30.6,
+     "B": 4.4,
+     "C": 11.7,
+     "D": 7.9,
+     "E": 38.0,
+     "F": 3.3,
+     "G": 4.0
+    },
+    "chi2": 28.33,
+    "chi2_p": 8.14017502510324e-05,
+    "tvd": 0.0232,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 38.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 8.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0232
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 581,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 54,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1349.25,
+     "expected_pairs_L10": 93.13,
+     "distinct_repeats_L8plus": 581
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 7",
+   "notes": 9843,
+   "distribution": {
+    "notes": 9843,
+    "counts": {
+     "A": 3012,
+     "B": 465,
+     "C": 1158,
+     "D": 703,
+     "E": 3705,
+     "F": 357,
+     "G": 443
+    },
+    "pct": {
+     "A": 30.6,
+     "B": 4.7,
+     "C": 11.8,
+     "D": 7.1,
+     "E": 37.6,
+     "F": 3.6,
+     "G": 4.5
+    },
+    "chi2": 65.37,
+    "chi2_p": 3.618464480767385e-12,
+    "tvd": 0.0326,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 37.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 15.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0326
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 455,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 3,
+    "testable_after_i_ii": 32,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1005.03,
+     "expected_pairs_L10": 67.83,
+     "distinct_repeats_L8plus": 455
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 8",
+   "notes": 8849,
+   "distribution": {
+    "notes": 8849,
+    "counts": {
+     "A": 2624,
+     "B": 445,
+     "C": 1111,
+     "D": 684,
+     "E": 3327,
+     "F": 287,
+     "G": 371
+    },
+    "pct": {
+     "A": 29.7,
+     "B": 5.0,
+     "C": 12.6,
+     "D": 7.7,
+     "E": 37.6,
+     "F": 3.2,
+     "G": 4.2
+    },
+    "chi2": 36.53,
+    "chi2_p": 2.1693443274246054e-06,
+    "tvd": 0.0236,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 37.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 32.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0236
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 338,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 29,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 729.25,
+     "expected_pairs_L10": 47.91,
+     "distinct_repeats_L8plus": 338
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 9",
+   "notes": 9620,
+   "distribution": {
+    "notes": 9620,
+    "counts": {
+     "A": 2909,
+     "B": 404,
+     "C": 1199,
+     "D": 785,
+     "E": 3631,
+     "F": 321,
+     "G": 371
+    },
+    "pct": {
+     "A": 30.2,
+     "B": 4.2,
+     "C": 12.5,
+     "D": 8.2,
+     "E": 37.7,
+     "F": 3.3,
+     "G": 3.9
+    },
+    "chi2": 13.89,
+    "chi2_p": 0.03084470945925548,
+    "tvd": 0.017,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 37.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.017
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 467,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 35,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 978.54,
+     "expected_pairs_L10": 66.36,
+     "distinct_repeats_L8plus": 467
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 10",
+   "notes": 10853,
+   "distribution": {
+    "notes": 10853,
+    "counts": {
+     "A": 3361,
+     "B": 421,
+     "C": 1312,
+     "D": 905,
+     "E": 4040,
+     "F": 364,
+     "G": 450
+    },
+    "pct": {
+     "A": 31.0,
+     "B": 3.9,
+     "C": 12.1,
+     "D": 8.3,
+     "E": 37.2,
+     "F": 3.4,
+     "G": 4.1
+    },
+    "chi2": 40.72,
+    "chi2_p": 3.286116968168157e-07,
+    "tvd": 0.0265,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 37.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0265
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 531,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 31,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1242.92,
+     "expected_pairs_L10": 84.24,
+     "distinct_repeats_L8plus": 531
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 11",
+   "notes": 10828,
+   "distribution": {
+    "notes": 10828,
+    "counts": {
+     "A": 3278,
+     "B": 461,
+     "C": 1318,
+     "D": 856,
+     "E": 4070,
+     "F": 359,
+     "G": 486
+    },
+    "pct": {
+     "A": 30.3,
+     "B": 4.3,
+     "C": 12.2,
+     "D": 7.9,
+     "E": 37.6,
+     "F": 3.3,
+     "G": 4.5
+    },
+    "chi2": 43.73,
+    "chi2_p": 8.368472521601436e-08,
+    "tvd": 0.0225,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 37.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 3.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0225
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 526,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 55,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1182.6,
+     "expected_pairs_L10": 79.25,
+     "distinct_repeats_L8plus": 526
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Aeneid 12",
+   "notes": 11240,
+   "distribution": {
+    "notes": 11240,
+    "counts": {
+     "A": 3312,
+     "B": 452,
+     "C": 1456,
+     "D": 913,
+     "E": 4234,
+     "F": 407,
+     "G": 466
+    },
+    "pct": {
+     "A": 29.5,
+     "B": 4.0,
+     "C": 13.0,
+     "D": 8.1,
+     "E": 37.7,
+     "F": 3.6,
+     "G": 4.1
+    },
+    "chi2": 26.49,
+    "chi2_p": 0.00018056726029073942,
+    "tvd": 0.0191,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 37.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0191
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 559,
+    "sieve_i_identical_core": 4,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 60,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1191.12,
+     "expected_pairs_L10": 78.49,
+     "distinct_repeats_L8plus": 559
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Lucretius 1",
+   "notes": 12647,
+   "distribution": {
+    "notes": 12647,
+    "counts": {
+     "A": 3649,
+     "B": 497,
+     "C": 1477,
+     "D": 1084,
+     "E": 5064,
+     "F": 425,
+     "G": 451
+    },
+    "pct": {
+     "A": 28.9,
+     "B": 3.9,
+     "C": 11.7,
+     "D": 8.6,
+     "E": 40.0,
+     "F": 3.4,
+     "G": 3.6
+    },
+    "chi2": 52.16,
+    "chi2_p": 1.7337472010620088e-09,
+    "tvd": 0.0304,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 40.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 77.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0304
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 884,
+    "sieve_i_identical_core": 16,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 115,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2158.17,
+     "expected_pairs_L10": 155.55,
+     "distinct_repeats_L8plus": 884
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Lucretius 2",
+   "notes": 13557,
+   "distribution": {
+    "notes": 13557,
+    "counts": {
+     "A": 3936,
+     "B": 500,
+     "C": 1707,
+     "D": 1106,
+     "E": 5336,
+     "F": 448,
+     "G": 524
+    },
+    "pct": {
+     "A": 29.0,
+     "B": 3.7,
+     "C": 12.6,
+     "D": 8.2,
+     "E": 39.4,
+     "F": 3.3,
+     "G": 3.9
+    },
+    "chi2": 34.67,
+    "chi2_p": 4.984841763673198e-06,
+    "tvd": 0.0219,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 39.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 78.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0219
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1038,
+    "sieve_i_identical_core": 17,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 135,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2277.74,
+     "expected_pairs_L10": 160.71,
+     "distinct_repeats_L8plus": 1038
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Lucretius 3",
+   "notes": 12479,
+   "distribution": {
+    "notes": 12479,
+    "counts": {
+     "A": 3602,
+     "B": 467,
+     "C": 1611,
+     "D": 1029,
+     "E": 5022,
+     "F": 377,
+     "G": 371
+    },
+    "pct": {
+     "A": 28.9,
+     "B": 3.7,
+     "C": 12.9,
+     "D": 8.2,
+     "E": 40.2,
+     "F": 3.0,
+     "G": 3.0
+    },
+    "chi2": 88.22,
+    "chi2_p": 7.084110381907439e-17,
+    "tvd": 0.0348,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 40.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 76.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0348
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 995,
+    "sieve_i_identical_core": 5,
+    "sieve_ii_formula_coverage": 8,
+    "testable_after_i_ii": 154,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2325.44,
+     "expected_pairs_L10": 171.91,
+     "distinct_repeats_L8plus": 995
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Lucretius 4",
+   "notes": 14959,
+   "distribution": {
+    "notes": 14959,
+    "counts": {
+     "A": 4387,
+     "B": 609,
+     "C": 1905,
+     "D": 1232,
+     "E": 5811,
+     "F": 519,
+     "G": 496
+    },
+    "pct": {
+     "A": 29.3,
+     "B": 4.1,
+     "C": 12.7,
+     "D": 8.2,
+     "E": 38.8,
+     "F": 3.5,
+     "G": 3.3
+    },
+    "chi2": 39.11,
+    "chi2_p": 6.796573056093839e-07,
+    "tvd": 0.0202,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 38.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 61.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0202
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1165,
+    "sieve_i_identical_core": 15,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 137,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2626.98,
+     "expected_pairs_L10": 182.86,
+     "distinct_repeats_L8plus": 1165
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Lucretius 5",
+   "notes": 17318,
+   "distribution": {
+    "notes": 17318,
+    "counts": {
+     "A": 4980,
+     "B": 834,
+     "C": 1973,
+     "D": 1468,
+     "E": 6841,
+     "F": 572,
+     "G": 650
+    },
+    "pct": {
+     "A": 28.8,
+     "B": 4.8,
+     "C": 11.4,
+     "D": 8.5,
+     "E": 39.5,
+     "F": 3.3,
+     "G": 3.8
+    },
+    "chi2": 61.7,
+    "chi2_p": 2.0260493580910636e-11,
+    "tvd": 0.0286,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 39.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 81.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0286
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1423,
+    "sieve_i_identical_core": 12,
+    "sieve_ii_formula_coverage": 12,
+    "testable_after_i_ii": 190,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 3505.22,
+     "expected_pairs_L10": 243.72,
+     "distinct_repeats_L8plus": 1423
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Lucretius 6",
+   "notes": 14955,
+   "distribution": {
+    "notes": 14955,
+    "counts": {
+     "A": 4386,
+     "B": 713,
+     "C": 1894,
+     "D": 1166,
+     "E": 5657,
+     "F": 598,
+     "G": 541
+    },
+    "pct": {
+     "A": 29.3,
+     "B": 4.8,
+     "C": 12.7,
+     "D": 7.8,
+     "E": 37.8,
+     "F": 4.0,
+     "G": 3.6
+    },
+    "chi2": 40.22,
+    "chi2_p": 4.1272978091136183e-07,
+    "tvd": 0.0162,
+    "test3": "LATIN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 37.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 38.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0162
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 958,
+    "sieve_i_identical_core": 13,
+    "sieve_ii_formula_coverage": 7,
+    "testable_after_i_ii": 118,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2086.57,
+     "expected_pairs_L10": 137.14,
+     "distinct_repeats_L8plus": 958
+    },
+    "survivors": []
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [],
+ "notfreq_units": [],
+ "musical_units": [
+  "Aeneid 2"
+ ],
+ "survivors": [
+  {
+   "unit": "Aeneid 2",
+   "phrase": "ACEEAAEEAGAEEAAE",
+   "length": 16,
+   "occurrences": 2,
+   "first_source": "Aeneid 2 quarter 1 — ignari scelerum tantorum artisque Pelasgae Prosequitur pavitans et",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (latin_filter)"
+}
