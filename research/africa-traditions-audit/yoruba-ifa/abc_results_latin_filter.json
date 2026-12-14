@@ -1,0 +1,1083 @@
+{
+ "reading": "latin_filter",
+ "units": [
+  {
+   "unit": "Yoruba witness: Ifá",
+   "notes": 1398,
+   "distribution": {
+    "notes": 1398,
+    "counts": {
+     "A": 682,
+     "B": 147,
+     "C": 0,
+     "D": 104,
+     "E": 294,
+     "F": 136,
+     "G": 35
+    },
+    "pct": {
+     "A": 48.8,
+     "B": 10.5,
+     "C": 0.0,
+     "D": 7.4,
+     "E": 21.0,
+     "F": 9.7,
+     "G": 2.5
+    },
+    "chi2": 124.41,
+    "chi2_p": 1.9311861880077382e-24,
+    "tvd": 0.0712,
+    "test3": "YORUBA FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 48.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 3.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0712
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 49,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 5,
+    "testable_after_i_ii": 8,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 80.13,
+     "expected_pairs_L10": 7.62,
+     "distinct_repeats_L8plus": 49
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Yoruba witness: Ọ̀rúnmìlà",
+   "notes": 587,
+   "distribution": {
+    "notes": 587,
+    "counts": {
+     "A": 317,
+     "B": 57,
+     "C": 0,
+     "D": 45,
+     "E": 102,
+     "F": 42,
+     "G": 24
+    },
+    "pct": {
+     "A": 54.0,
+     "B": 9.7,
+     "C": 0.0,
+     "D": 7.7,
+     "E": 17.4,
+     "F": 7.2,
+     "G": 4.1
+    },
+    "chi2": 13.86,
+    "chi2_p": 0.031232848445958167,
+    "tvd": 0.0419,
+    "test3": "YORUBA FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 54.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 23.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0419
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 29,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 5,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 32.87,
+     "expected_pairs_L10": 3.86,
+     "distinct_repeats_L8plus": 29
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Yoruba witness: Èdè Yorùbá",
+   "notes": 1719,
+   "distribution": {
+    "notes": 1719,
+    "counts": {
+     "A": 730,
+     "B": 190,
+     "C": 0,
+     "D": 182,
+     "E": 473,
+     "F": 69,
+     "G": 75
+    },
+    "pct": {
+     "A": 42.5,
+     "B": 11.1,
+     "C": 0.0,
+     "D": 10.6,
+     "E": 27.5,
+     "F": 4.0,
+     "G": 4.4
+    },
+    "chi2": 108.98,
+    "chi2_p": 3.333026152905356e-21,
+    "tvd": 0.1204,
+    "test3": "NOT YORUBA FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 42.5,
+    "segments": 4,
+    "segment_agreement_pct": 75.0,
+    "tonal_concentration_pct": 60.7,
+    "stability_criteria_met": true,
+    "tvd": 0.1204
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 135,
+    "sieve_i_identical_core": 14,
+    "sieve_ii_formula_coverage": 22,
+    "testable_after_i_ii": 24,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 60.25,
+     "expected_pairs_L10": 4.81,
+     "distinct_repeats_L8plus": 135
+    },
+    "survivors": [
+     {
+      "phrase": "AAAAAEDE",
+      "length": 8,
+      "occurrences": 8,
+      "first_source": "Èdè Yorùbá q1 — láti kan náà àwọn èdè",
+      "hybrid": {
+       "verbatim_share": "1/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 60.25,
+        "letter_shuffle_max": 7,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": true
+  },
+  {
+   "unit": "Yoruba witness: Ilé-Ifẹ̀",
+   "notes": 484,
+   "distribution": {
+    "notes": 484,
+    "counts": {
+     "A": 239,
+     "B": 50,
+     "C": 0,
+     "D": 45,
+     "E": 85,
+     "F": 56,
+     "G": 9
+    },
+    "pct": {
+     "A": 49.4,
+     "B": 10.3,
+     "C": 0.0,
+     "D": 9.3,
+     "E": 17.6,
+     "F": 11.6,
+     "G": 1.9
+    },
+    "chi2": 69.01,
+    "chi2_p": 6.538823771722579e-13,
+    "tvd": 0.0918,
+    "test3": "YORUBA FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 49.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0918
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 9,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 2,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 9.13,
+     "expected_pairs_L10": 0.86,
+     "distinct_repeats_L8plus": 9
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Yoruba witness: Ṣàngó",
+   "notes": 417,
+   "distribution": {
+    "notes": 417,
+    "counts": {
+     "A": 236,
+     "B": 53,
+     "C": 0,
+     "D": 23,
+     "E": 60,
+     "F": 22,
+     "G": 23
+    },
+    "pct": {
+     "A": 56.6,
+     "B": 12.7,
+     "C": 0.0,
+     "D": 5.5,
+     "E": 14.4,
+     "F": 5.3,
+     "G": 5.5
+    },
+    "chi2": 21.96,
+    "chi2_p": 0.0012326370999576678,
+    "tvd": 0.0939,
+    "test3": "YORUBA FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 56.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 38.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0939
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 15,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 4,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 27.01,
+     "expected_pairs_L10": 3.58,
+     "distinct_repeats_L8plus": 15
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Yoruba witness: Èṣù",
+   "notes": 310,
+   "distribution": {
+    "notes": 310,
+    "counts": {
+     "A": 179,
+     "B": 28,
+     "C": 0,
+     "D": 18,
+     "E": 64,
+     "F": 12,
+     "G": 9
+    },
+    "pct": {
+     "A": 57.7,
+     "B": 9.0,
+     "C": 0.0,
+     "D": 5.8,
+     "E": 20.6,
+     "F": 3.9,
+     "G": 2.9
+    },
+    "chi2": 5.08,
+    "chi2_p": 0.534014114881735,
+    "tvd": 0.0479,
+    "test3": "YORUBA FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 57.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 100.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0479
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 12,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 1,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 24.44,
+     "expected_pairs_L10": 3.67,
+     "distinct_repeats_L8plus": 12
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Yoruba witness: Yemoja",
+   "notes": 277,
+   "distribution": {
+    "notes": 277,
+    "counts": {
+     "A": 171,
+     "B": 35,
+     "C": 0,
+     "D": 18,
+     "E": 35,
+     "F": 12,
+     "G": 6
+    },
+    "pct": {
+     "A": 61.7,
+     "B": 12.6,
+     "C": 0.0,
+     "D": 6.5,
+     "E": 12.6,
+     "F": 4.3,
+     "G": 2.2
+    },
+    "chi2": 19.84,
+    "chi2_p": 0.0029587571494604057,
+    "tvd": 0.1213,
+    "test3": "NOT YORUBA FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 61.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 72.9,
+    "stability_criteria_met": true,
+    "tvd": 0.1213
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 14,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 2,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 34.89,
+     "expected_pairs_L10": 6.05,
+     "distinct_repeats_L8plus": 14
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Yoruba witness: Babaláwo",
+   "notes": 1245,
+   "distribution": {
+    "notes": 1245,
+    "counts": {
+     "A": 697,
+     "B": 149,
+     "C": 0,
+     "D": 82,
+     "E": 194,
+     "F": 79,
+     "G": 44
+    },
+    "pct": {
+     "A": 56.0,
+     "B": 12.0,
+     "C": 0.0,
+     "D": 6.6,
+     "E": 15.6,
+     "F": 6.3,
+     "G": 3.5
+    },
+    "chi2": 47.31,
+    "chi2_p": 1.6210048714789458e-08,
+    "tvd": 0.0786,
+    "test3": "YORUBA FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 56.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 40.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0786
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 98,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 33,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 224.0,
+     "expected_pairs_L10": 29.2,
+     "distinct_repeats_L8plus": 98
+    },
+    "survivors": [
+     {
+      "phrase": "ABABAAAABABAAABA",
+      "length": 16,
+      "occurrences": 2,
+      "first_source": "Babaláwo q1 — Ìtàn babaláwo náà babaláwo sábà",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.06,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Yoruba witness: Òrìṣà",
+   "notes": 7004,
+   "distribution": {
+    "notes": 7004,
+    "counts": {
+     "A": 3978,
+     "B": 513,
+     "C": 0,
+     "D": 530,
+     "E": 1423,
+     "F": 238,
+     "G": 322
+    },
+    "pct": {
+     "A": 56.8,
+     "B": 7.3,
+     "C": 0.0,
+     "D": 7.6,
+     "E": 20.3,
+     "F": 3.4,
+     "G": 4.6
+    },
+    "chi2": 175.57,
+    "chi2_p": 2.965165140191563e-35,
+    "tvd": 0.066,
+    "test3": "YORUBA FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 56.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 86.0,
+    "stability_criteria_met": true,
+    "tvd": 0.066
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1229,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 7,
+    "testable_after_i_ii": 705,
+    "sieve_iii_control_survivors": 9,
+    "sieve_iv_word_carried": 5,
+    "collision_census": {
+     "expected_pairs_L8": 10248.45,
+     "expected_pairs_L10": 1465.18,
+     "distinct_repeats_L8plus": 1229
+    },
+    "survivors": [
+     {
+      "phrase": "AAAAAAAAAAAAA",
+      "length": 13,
+      "occurrences": 14,
+      "first_source": "Òrìṣà q2 — àwọn òrìṣà pàtàkì nígbà ásynjur kan ásynja ka pàtó àwọn òrìṣà",
+      "hybrid": {
+       "verbatim_share": "2/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 79.2,
+        "letter_shuffle_max": 8,
+        "word_shuffle_max": 13
+       },
+       "residue_occurrences": 12,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAAA",
+      "length": 12,
+      "occurrences": 21,
+      "first_source": "Òrìṣà q2 — Áfíríkà wà ìsàlẹ aṣálẹ Sàhárà Àwọn àṣà Áfíríkà",
+      "hybrid": {
+       "verbatim_share": "1/21 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 209.47,
+        "letter_shuffle_max": 14,
+        "word_shuffle_max": 17
+       },
+       "residue_occurrences": 20,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAAAA",
+      "length": 11,
+      "occurrences": 32,
+      "first_source": "Òrìṣà q1 — àti àwọ kan parapọ átayọ apá kan tàbí",
+      "hybrid": {
+       "verbatim_share": "2/32 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 554.0,
+        "letter_shuffle_max": 23,
+        "word_shuffle_max": 24
+       },
+       "residue_occurrences": 30,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAAAAAA",
+      "length": 9,
+      "occurrences": 96,
+      "first_source": "Òrìṣà q1 — dá àtọ runwá àṣẹ apá kan àgbáyé",
+      "hybrid": {
+       "verbatim_share": "2/96 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3875.03,
+        "letter_shuffle_max": 60,
+        "word_shuffle_max": 63
+       },
+       "residue_occurrences": 94,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Yoruba witness: Ìbàdàn",
+   "notes": 2424,
+   "distribution": {
+    "notes": 2424,
+    "counts": {
+     "A": 1182,
+     "B": 247,
+     "C": 0,
+     "D": 274,
+     "E": 517,
+     "F": 84,
+     "G": 120
+    },
+    "pct": {
+     "A": 48.8,
+     "B": 10.2,
+     "C": 0.0,
+     "D": 11.3,
+     "E": 21.3,
+     "F": 3.5,
+     "G": 5.0
+    },
+    "chi2": 61.68,
+    "chi2_p": 2.0501669577551812e-11,
+    "tvd": 0.0599,
+    "test3": "YORUBA FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 48.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 10.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0599
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 195,
+    "sieve_i_identical_core": 12,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 67,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 249.53,
+     "expected_pairs_L10": 23.95,
+     "distinct_repeats_L8plus": 195
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Yoruba witness: Èkó",
+   "notes": 1261,
+   "distribution": {
+    "notes": 1261,
+    "counts": {
+     "A": 674,
+     "B": 103,
+     "C": 0,
+     "D": 87,
+     "E": 290,
+     "F": 46,
+     "G": 61
+    },
+    "pct": {
+     "A": 53.4,
+     "B": 8.2,
+     "C": 0.0,
+     "D": 6.9,
+     "E": 23.0,
+     "F": 3.6,
+     "G": 4.8
+    },
+    "chi2": 14.25,
+    "chi2_p": 0.026924319815337935,
+    "tvd": 0.0375,
+    "test3": "YORUBA FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 53.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 76.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0375
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 99,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 57,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 192.35,
+     "expected_pairs_L10": 23.98,
+     "distinct_repeats_L8plus": 99
+    },
+    "survivors": [
+     {
+      "phrase": "AAAADAAAAAAAAFAAAAAA",
+      "length": 20,
+      "occurrences": 2,
+      "first_source": "Èkó q3 — ati awọn ipa lati ọdọ awọn ẹya miiran kọja Naijiria ati ikọja fún àwọn àgbà pàtàkì àwùjọ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Yoruba witness: Abẹ́òkúta",
+   "notes": 1745,
+   "distribution": {
+    "notes": 1745,
+    "counts": {
+     "A": 1033,
+     "B": 189,
+     "C": 0,
+     "D": 133,
+     "E": 256,
+     "F": 67,
+     "G": 67
+    },
+    "pct": {
+     "A": 59.2,
+     "B": 10.8,
+     "C": 0.0,
+     "D": 7.6,
+     "E": 14.7,
+     "F": 3.8,
+     "G": 3.8
+    },
+    "chi2": 59.36,
+    "chi2_p": 6.075183163286035e-11,
+    "tvd": 0.0832,
+    "test3": "YORUBA FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 59.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 81.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0832
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 156,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 62,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 849.32,
+     "expected_pairs_L10": 130.51,
+     "distinct_repeats_L8plus": 156
+    },
+    "survivors": [
+     {
+      "phrase": "AAADEABAAAAABAABAAA",
+      "length": 19,
+      "occurrences": 2,
+      "first_source": "Abẹ́òkúta q2 — ta parapọ dé Abẹ òkúta àwọn gbá wà Abẹ òkúta parí síbẹ àwọn miiran wà",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.03,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Yoruba witness: Òṣogbo",
+   "notes": 1046,
+   "distribution": {
+    "notes": 1046,
+    "counts": {
+     "A": 470,
+     "B": 91,
+     "C": 0,
+     "D": 108,
+     "E": 328,
+     "F": 30,
+     "G": 19
+    },
+    "pct": {
+     "A": 44.9,
+     "B": 8.7,
+     "C": 0.0,
+     "D": 10.3,
+     "E": 31.4,
+     "F": 2.9,
+     "G": 1.8
+    },
+    "chi2": 104.83,
+    "chi2_p": 2.464578851148784e-20,
+    "tvd": 0.1324,
+    "test3": "NOT YORUBA FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 44.9,
+    "segments": 4,
+    "segment_agreement_pct": 75.0,
+    "tonal_concentration_pct": 84.6,
+    "stability_criteria_met": true,
+    "tvd": 0.1324
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 34,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 2,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 58.71,
+     "expected_pairs_L10": 5.97,
+     "distinct_repeats_L8plus": 34
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Yoruba witness: Olódùmarè",
+   "notes": 928,
+   "distribution": {
+    "notes": 928,
+    "counts": {
+     "A": 465,
+     "B": 103,
+     "C": 0,
+     "D": 93,
+     "E": 205,
+     "F": 45,
+     "G": 17
+    },
+    "pct": {
+     "A": 50.1,
+     "B": 11.1,
+     "C": 0.0,
+     "D": 10.0,
+     "E": 22.1,
+     "F": 4.8,
+     "G": 1.8
+    },
+    "chi2": 20.97,
+    "chi2_p": 0.0018601488844449353,
+    "tvd": 0.0531,
+    "test3": "YORUBA FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 50.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 26.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0531
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 45,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 3,
+    "testable_after_i_ii": 10,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 52.64,
+     "expected_pairs_L10": 5.53,
+     "distinct_repeats_L8plus": 45
+    },
+    "survivors": []
+   },
+   "built": false
+  }
+ ],
+ "built_units": [
+  "Yoruba witness: Èdè Yorùbá"
+ ],
+ "key_units": [
+  "Yoruba witness: Èdè Yorùbá",
+  "Yoruba witness: Yemoja",
+  "Yoruba witness: Òrìṣà",
+  "Yoruba witness: Abẹ́òkúta",
+  "Yoruba witness: Òṣogbo"
+ ],
+ "notfreq_units": [
+  "Yoruba witness: Èdè Yorùbá",
+  "Yoruba witness: Yemoja",
+  "Yoruba witness: Òṣogbo"
+ ],
+ "musical_units": [
+  "Yoruba witness: Èdè Yorùbá",
+  "Yoruba witness: Babaláwo",
+  "Yoruba witness: Òrìṣà",
+  "Yoruba witness: Èkó",
+  "Yoruba witness: Abẹ́òkúta"
+ ],
+ "survivors": [
+  {
+   "unit": "Yoruba witness: Èdè Yorùbá",
+   "phrase": "AAAAAEDE",
+   "length": 8,
+   "occurrences": 8,
+   "first_source": "Èdè Yorùbá q1 — láti kan náà àwọn èdè",
+   "hybrid": {
+    "verbatim_share": "1/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 60.25,
+     "letter_shuffle_max": 7,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Yoruba witness: Babaláwo",
+   "phrase": "ABABAAAABABAAABA",
+   "length": 16,
+   "occurrences": 2,
+   "first_source": "Babaláwo q1 — Ìtàn babaláwo náà babaláwo sábà",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.06,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Yoruba witness: Òrìṣà",
+   "phrase": "AAAAAAAAAAAAA",
+   "length": 13,
+   "occurrences": 14,
+   "first_source": "Òrìṣà q2 — àwọn òrìṣà pàtàkì nígbà ásynjur kan ásynja ka pàtó àwọn òrìṣà",
+   "hybrid": {
+    "verbatim_share": "2/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 79.2,
+     "letter_shuffle_max": 8,
+     "word_shuffle_max": 13
+    },
+    "residue_occurrences": 12,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Yoruba witness: Òrìṣà",
+   "phrase": "AAAAAAAAAAAA",
+   "length": 12,
+   "occurrences": 21,
+   "first_source": "Òrìṣà q2 — Áfíríkà wà ìsàlẹ aṣálẹ Sàhárà Àwọn àṣà Áfíríkà",
+   "hybrid": {
+    "verbatim_share": "1/21 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 209.47,
+     "letter_shuffle_max": 14,
+     "word_shuffle_max": 17
+    },
+    "residue_occurrences": 20,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Yoruba witness: Òrìṣà",
+   "phrase": "AAAAAAAAAAA",
+   "length": 11,
+   "occurrences": 32,
+   "first_source": "Òrìṣà q1 — àti àwọ kan parapọ átayọ apá kan tàbí",
+   "hybrid": {
+    "verbatim_share": "2/32 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 554.0,
+     "letter_shuffle_max": 23,
+     "word_shuffle_max": 24
+    },
+    "residue_occurrences": 30,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Yoruba witness: Òrìṣà",
+   "phrase": "AAAAAAAAA",
+   "length": 9,
+   "occurrences": 96,
+   "first_source": "Òrìṣà q1 — dá àtọ runwá àṣẹ apá kan àgbáyé",
+   "hybrid": {
+    "verbatim_share": "2/96 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3875.03,
+     "letter_shuffle_max": 60,
+     "word_shuffle_max": 63
+    },
+    "residue_occurrences": 94,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Yoruba witness: Èkó",
+   "phrase": "AAAADAAAAAAAAFAAAAAA",
+   "length": 20,
+   "occurrences": 2,
+   "first_source": "Èkó q3 — ati awọn ipa lati ọdọ awọn ẹya miiran kọja Naijiria ati ikọja fún àwọn àgbà pàtàkì àwùjọ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Yoruba witness: Abẹ́òkúta",
+   "phrase": "AAADEABAAAAABAABAAA",
+   "length": 19,
+   "occurrences": 2,
+   "first_source": "Abẹ́òkúta q2 — ta parapọ dé Abẹ òkúta àwọn gbá wà Abẹ òkúta parí síbẹ àwọn miiran wà",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.03,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  }
+ ],
+ "verdict": "BUILT — Yoruba witness: Èdè Yorùbá"
+}

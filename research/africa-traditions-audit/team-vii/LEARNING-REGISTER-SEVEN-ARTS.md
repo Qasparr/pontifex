@@ -112,3 +112,36 @@ QB2-6 Ethiopic numerals in-corpus census. Queued only, none absorbed.
 - Found: 36 claims V26·P6·D0·NS2·F2. Hausa Boko 80,520 letters, Igbo Ọnwụ 22,980; Hausa native ABC UNBUILT, Igbo scoped BUILT (Abia/Uche) with Deep Dive promotion FAILS; filter manufactures keys both tongues. Ajami machine corpus + open ilu corpus NOT-SEATED with proof/falsifier. boko=kuka=ọjị=51 CONSTRUCTED.
 - Seven arts: GRAMMATICA (Boko-28/Ọnwụ-36 orders), RHETORICA (ilu/tatsuniya formulae), LOGICA (five verdicts, zero-point), ARITHMETICA (Pontifex DERIVED banks), MVSICA (ABC arms), GEOMETRIA (TABVLA partings), ASTRONOMIA seat empty this strike, printed.
 - Forward blobs QUEUED: QB6-1 tale/proverb ABC at scale; QB6-2 Ajami corpus+arm; QB6-3 Asma'u corpus; QB6-4 Kano Chronicle diplomatic; QB6-5 Nsibidi strike; QB6-6 Igbo dialect corpora. None absorbed.
+
+## Source 4 column — Yoruba: the Ifá corpus (landed 2026-12-14)
+
+Read: Africa charter §II Source 4 + §III entire; native-tongue
+ABC instrument; Europe Source 8 pattern; Bascom/Abímbọ́lá/UNESCO
+apparatus as exhibits.
+Found: 36 claims VERIFIED 19 · PARTED 11 · DESCRIBED 4 ·
+NOT-SEATED 1 · FAILS 1. 256 architecture verified entire
+(16+240, 2^8) as correspondence, never doctrine; UNESCO ~800
+ẹsẹ/Odù exact unknown growing, 204,800 parts at "fixed";
+Leibniz transmission FAILS as stated; geomancy direction
+PARTED. Ẹsẹ corpus seat NOT-SEATED with gate proof+falsifier
+(modern editions in copyright); Yorùbá tongue-witness seated
+hashed (14 Wikipedia articles CC BY-SA, 24,740 words, 82,249
+letters, 6 roster failures printed), never called ẹsẹ. Yorùbá
+25 letters, course 7 oral + nasal series, 3 tones, ATR parted
+by dialect. ABC native arms UNBUILT (ORDER 82,249 / VALUE
+79,771, parting exactly 2,478 native w-letters); Latin filter
+BUILT at Èdè Yorùbá only, catch law fired, Deep Dive entire —
+finding PARTED, composition FAILS (every survivor occurrence
+ends in èdè, topic word). Pontifex DERIVED: ÈṢÙ=ILÉ-IFẸ̀=48,
+BABALÁWO 60/UNSEATED. Vestigator 10/10; PDF 16pp.
+Seven arts: Grammar (25-letter order, tone/ATR seats) ·
+Rhetoric (ẹsẹ precedent form DESCRIBED) · Logic (five
+verdicts, gate proof) · Arithmetic (256 recomputed, Pontifex)
+· Music (ABC both arms + Deep Dive) seated; Geometry empty
+seat prints empty; Astronomy date-face coordinate only, bench
+otherwise empty, printed empty.
+Handed-forward blobs: QB4-1 licensed ẹsẹ corpus seat (lifts
+YI-32), QB4-2 Bascom/Abímbọ́lá selection census as exhibits,
+QB4-3 Fá/Afá + ʿilm al-raml direction, QB4-4 dialect harmony
+seats, QB4-5 Ajami Yorùbá stratum, QB4-6 diaspora corpora.
+Queued only, none absorbed.
