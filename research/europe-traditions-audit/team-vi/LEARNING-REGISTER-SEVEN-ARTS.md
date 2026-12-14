@@ -799,6 +799,8 @@ Doors: vowel-ledger L26 "Andersen — Eventyr" and L26
 cross-referenced in the ledger files (CSV + JSON), marked not
 vanished. L26 Basbøll, L20 Grønnum list, Swedish (L17/L18)
 and Norwegian (L19) doors stay QUEUED, printed.
+Announcement: profile 61588642692745 only, timeline checked
+first (no duplicate), landed https://facebook.com/61588642692745/posts/pfbid02owcywNMFUemgYHHp8FuabYYuj6ovZDxwXWybZxdefTHPnJ795SxLkapNDU72MnYFl/ — program close 8 of 8 noted, true at firing.
 
 ---
 
