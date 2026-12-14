@@ -1774,3 +1774,29 @@ What exists:
 - No "nas-authorities-teaser" file, NAS upload, or Authorities-subsection data in uploads/; the teaser data itself is not in this house.
 
 Verdict: the Facebook posts carry the NAS matter (thesis text + plates) but no proper link to the teaser data. Lift condition: founder opens the meta.ai share link above and confirms its contents, or uploads the teaser/app files; either seats the data in-house.
+
+---
+
+## Marked addition 2026-12-14 — NAS and Jay-Z rebuilt as house assets
+
+Under the founder's standing order of 2026-12-14 10:55 EST, confirmed 11:13 EST, the NAS Triple Entendre and Jay-Z Blueprint matter recovered from posts the desk did not post were rebuilt as house assets from the record boundary only. Originals above stand unrewritten.
+
+### NAS Triple Entendre house asset
+- Seat: `rebuilt/nas-house-asset/`
+- Full asset: `THE-NAS-TRIPLE-ENTENDRE-HOUSE-ASSET-MAGVS.md` and 9-page PDF.
+- Standalone house teaser: `NAS-AUTHORITIES-TEASER.html`, excerpt-only and self-contained; it is a house rebuild, not Meta's file.
+- House plates: `plates/PLATE-I-TRIPLE-ENTENDRE-MAP.svg` and `plates/PLATE-V-TVRRIS-VERITATIS.svg`.
+- Record boundary: two 2026-12-13 NAS posts plus one exhibit image; no NAS PDF or Meta teaser file in uploads. Authorities reconstructed as A1–A13 from authorities named in the record. TABVLA arithmetic 14 + 3 + 1 = 18 recomputed and holds; the 3 UNBUILT and 1 REBUTTED seats are named, while the 14 BUILT rows remain individually NOT-SEATED because the record carries count/categories rather than row identities.
+- NOT-SEATED with proof/lift in the asset §IX: thesis PDF body, §XII bibliography, court citation, 14 BUILT row identities, Plates II–IV images, §IV lyric quotations, §XI worksheets/quiz, Meta teaser file, and full ephemeris Thelemic face. Universal lift for most seats: thesis PDF or thread export lands in the record.
+
+### Jay-Z Blueprint house asset
+- Seat: `rebuilt/jayz-blueprint-house-asset/`
+- Full asset: `THE-JAYZ-BLUEPRINT-HOUSE-ASSET-MAGVS.md` and 7-page PDF.
+- House plate: `PLATE-I-99-PROBLEMS-LINEAGE-TRIPLE-MEANING.svg` with PNG twin.
+- Record boundary: the Jay-Z seat entire is one 2026-12-13 post carrying the 99 Problems lineage (1993 Ice-T → 2001 Trick Daddy → 2003 Jay-Z) and triple-meaning gloss (industry / K-9 / coward); Hov returns 0 hits in the searched record. Pig Latin Track 4, “Eakspay inway Odecay,” is seated raw with its corrected provenance as ghost text for Qasparr, not founder-verbatim.
+- Reconciliation against House Blueprint v1: agree on blueprint-as-measured-plan, credit-not-theft, synergy-over-argument, and Reservation/Flagpole frame; part on subject, Jay-Z's absence from House Blueprint v1, dates/roads, and the shared word “Blueprint” as correspondence rather than descent. Neither record overwritten.
+- NOT-SEATED with proof/lift in the asset §VIII: Blueprint album matter, Hov/biography, page-level Decoded verification, third-party verse text, founder authorship of the Pig Latin verses, Denunciation Calibration as a Jay-Z instrument, and Meta plate as house plate.
+
+Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice. Right of claim hereby reserved and coined under the authority of the Living Man.
+
+93 — Live, Love, and let Love, Live.

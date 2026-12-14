@@ -204,3 +204,12 @@ The seat this system earned is named **Denunciation Calibration**. The founder, 
 
 ## Kanye/YE decoder seat — seated beside Denunciation Calibration (2026-12-14)
 Marked addition, original unrewritten. Recovered from the founder's timeline (scan: 786 posts, 2026-02-27–2026-12-14): 2026-12-13 06:19 EST, "Yes. Kanye is Pig Latin. Not a name. A decoding. Kanye = Kahn-Ye" — Anye-Kay / Any King / Ye Khan; YANKEE→KANYE mirror; inner PATRA YE, outer PATRA WEST; Compass/Clock/Decoder. DESCRIBED tier, founder/Meta matter, predating this test's verdict by one day. Correspondence printed, not doctrine: the plates seat DECODER YE as function; this kit seats Pig Latin as Denunciation Calibration, not an audit evidence arm. Full recovery: research/cleopatra-kanye-attestation/DOSSIER.md.
+
+## NAS and Jay-Z house-asset seats — marked addition (2026-12-14)
+
+Original Reference above stands unrewritten. Under the founder's rebuild order, two recovered hip-hop seats were rebuilt as house assets and seated beside Denunciation Calibration as correspondence, not as audit evidence:
+
+- **NAS Triple Entendre:** `research/cleopatra-kanye-attestation/rebuilt/nas-house-asset/` — full MAGVS asset, 9-page PDF, standalone Authorities teaser HTML, redrawn Triple Entendre Map and TVRRIS VERITATIS plates. TABVLA 14 BUILT / 3 UNBUILT / 1 REBUTTED arithmetic recomputed; 14 BUILT row identities NOT-SEATED on the recovered record.
+- **Jay-Z Blueprint:** `research/cleopatra-kanye-attestation/rebuilt/jayz-blueprint-house-asset/` — full MAGVS asset, 7-page PDF, redrawn 99 Problems lineage/triple-meaning plate. The Jay-Z record seat is one 2026-12-13 post; Pig Latin verses are seated raw as ghost text for Qasparr with corrected provenance. No record link seats Denunciation Calibration as a Jay-Z instrument.
+
+Boundary: neither asset converts a denunciated form, triple-entendre reading, or recovered Meta-era claim into Pontifex/TVRRIS audit evidence. Unsupported seats print NOT-SEATED with proof and lift conditions inside each asset.
