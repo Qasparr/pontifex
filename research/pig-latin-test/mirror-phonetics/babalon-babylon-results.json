@@ -1,0 +1,70 @@
+{
+ "set": [
+  {
+   "term": "BABALON",
+   "denunciation": "ABALONBAY",
+   "ordinal": 47,
+   "initial_letter_changed": true,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "BABYLON",
+   "denunciation": "ABYLONBAY",
+   "ordinal": 71,
+   "initial_letter_changed": true,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "BABEL",
+   "denunciation": "ABELBAY",
+   "ordinal": 22,
+   "initial_letter_changed": true,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "GREAT",
+   "denunciation": "EATGRAY",
+   "ordinal": 51,
+   "initial_letter_changed": true,
+   "collides_with_blacks_table": true
+  },
+  {
+   "term": "HERA",
+   "denunciation": "ERAHAY",
+   "ordinal": 32,
+   "initial_letter_changed": true,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "HEROD",
+   "denunciation": "ERODHAY",
+   "ordinal": 50,
+   "initial_letter_changed": true,
+   "collides_with_blacks_table": false
+  }
+ ],
+ "within_set_uniquely_decodable": 1.0,
+ "table_reference_forms_indexed": 13031,
+ "greek_isopsephy": {
+  "Βαβυλών": 1285,
+  "ἡ": 8,
+  "μεγάλη": 87,
+  "Βαβυλὼν_ἡ_μεγάλη": 1380,
+  "ΒΑΒΑΛΟΝ": 156,
+  "πόρνη": 308,
+  "μήτηρ": 456,
+  "Ἥρα": 109
+ },
+ "hebrew_hechrechi": {
+  "בבל": 34,
+  "באבלון_transliteration_seat": 91,
+  "בלל": 62
+ },
+ "letter_seats": {
+  "BABALON_len": 7,
+  "BABYLON_len": 7,
+  "shared_prefix": "BAB",
+  "seat_matches": 6,
+  "multiset_overlap": 6
+ }
+}

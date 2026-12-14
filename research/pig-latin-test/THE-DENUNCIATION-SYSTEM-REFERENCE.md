@@ -257,3 +257,7 @@ denunciated form in any tongue is audit evidence.
 ---
 
 **Marked addition, 2026-12-14 (founder's question 16:17 EST):** the HEROD / HERCULES seat — "Is Herod a Hercules parallel?" — weighed and calibrated at `mirror-phonetics/THE-HEROD-HERCULES-SEAT.md`, beside the HERCULES / HERACLIUS seat. Verdict correspondence, inverted parallel, not derivation: Ἡρακλῆς seats Ἥρα + κλέος (α), Ἡρῴδης seats ἥρως + patronymic -ίδης (ω) — the vowel decides parentage entire; denunciation strips the shared HER head that manufactured the resemblance. Correspondence tier; boundary unchanged.
+
+---
+
+**Marked addition, 2026-12-14 (founder's observation 16:20 EST):** the BABALON / BABYLON THE GREAT seat — "So its a Babalon the Great reference" — weighed and calibrated at `mirror-phonetics/THE-BABALON-BABYLON-THE-GREAT-SEAT.md`. Verdict reference, derivation with inverted valuation: Bāb-ili → בבל → Βαβυλών → Βαβυλὼν ἡ μεγάλη (1380) → BABALON, Crowley's deliberate Y→A respelling seating ΒΑΒΑΛΟΝ = 156 and ordinal 47; denunciation preserves the traded vowel seat entire (ABALONBAY against ABYLONBAY), against the Herod seat where it stripped the shared head. Correspondence tier for the Hera/Herod/Herakles touch; boundary unchanged.
