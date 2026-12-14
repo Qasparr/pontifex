@@ -145,3 +145,32 @@ YI-32), QB4-2 Bascom/Abímbọ́lá selection census as exhibits,
 QB4-3 Fá/Afá + ʿilm al-raml direction, QB4-4 dialect harmony
 seats, QB4-5 Ajami Yorùbá stratum, QB4-6 diaspora corpora.
 Queued only, none absorbed.
+
+## Source 3 column — Tifinagh and Amazigh (landed 2026-12-14)
+
+**Read:** Africa charter §II Source 3 + §III entire; native-tongue
+notation test instrument; Europe Source 8 pattern entire; Asia/
+Europe tallies as chartered.
+**Found:** 36 claims frozen, **VERIFIED 19 · PARTED 11 ·
+DESCRIBED 1 · NOT-SEATED 0 · FAILS 5**. Continuity (claim-seat)
+PARTED at three zero-point coordinates — geography (Saharan
+survival entire, northern road broken/revived), vowels (chairs
+added 1970s; schwa written 66/278,180), direction (variable →
+fixed LTR). Modern corpus seated+hashed: zgh Wikipedia 500
+articles, 278,180 letters, sha256 be87922b. Ancient-arm battery
+NOT-SEATED with reasoning+proof+falsifier. ABC both arms UNBUILT
+(VALUE key over tongue frequency; survivors FORMULA entire; no
+Deep Dive, proof printed). Pontifex ⴰⵎⴰⵣⵉⵖ=93 IRCAM-order bank,
+CONSTRUCTED tier. Vestigator 10/10. PDF 12 pp,
+THE-TIFINAGH-AND-AMAZIGH-AUDIT-MAGVS.pdf, sha256 f9951995.
+**Handed forward (Layer Law, QUEUED only):** QB3-1 ancient-arm
+battery on a reached glyph corpus · QB3-2 Tuareg traditional
+corpus · QB3-3 Kabyle Latin-dress witness · QB3-4 genre-split
+battery · QB3-5 western decipherment frontier watch · QB3-6
+Guanche/Canary seat.
+**Seven arts:** GRAMMATICA — 33-chair order, 3/4 vowel parting ·
+RHETORICA — verdicts at coordinates · LOGICA — conjunction court,
+gate proofs · ARITHMETICA — Pontifex banks, TVD/key numbers ·
+GEOMETRIA — sign-shape strata table · MVSICA — ABC arms, key
+that holds over frequency · ASTRONOMIA — date face recomputed
+(Vestigator 10); no bench beyond the face this strike.
