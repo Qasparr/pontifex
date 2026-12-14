@@ -1,0 +1,1841 @@
+{
+ "filter": {
+  "notes": 8846,
+  "max_tvd": 0.1247,
+  "keys": 16,
+  "not_frequency": 1,
+  "survivors": 295,
+  "built_units": [
+   "wa-07"
+  ],
+  "verdict": "BUILT",
+  "rows": [
+   {
+    "unit": "wa-01",
+    "notes": 967,
+    "tvd": 0.0138,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.7415,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "AAAAEAAAAAAA",
+      "count": 15,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAAEAAAA",
+      "count": 15,
+      "above_control": false
+     },
+     {
+      "core": "AAAAEAAEAEAA",
+      "count": 14,
+      "above_control": false
+     },
+     {
+      "core": "AAAEAAEAEAAA",
+      "count": 14,
+      "above_control": false
+     },
+     {
+      "core": "AAAAEAAAAEAA",
+      "count": 14,
+      "above_control": false
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-02",
+    "notes": 1221,
+    "tvd": 0.011,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.7633,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "AAAAAAAAEAAA",
+      "count": 29,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAAAAEAA",
+      "count": 27,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAAEAAAA",
+      "count": 26,
+      "above_control": false
+     },
+     {
+      "core": "AAAAEAAAAAAA",
+      "count": 26,
+      "above_control": false
+     },
+     {
+      "core": "AAAEAAAAAAAA",
+      "count": 24,
+      "above_control": false
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-03",
+    "notes": 814,
+    "tvd": 0.0454,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.7125,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "AAAAAAAAAAAA",
+      "count": 19,
+      "above_control": false
+     },
+     {
+      "core": "EAAAAAAAAAAA",
+      "count": 11,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAAAAAAE",
+      "count": 11,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAAAAAEE",
+      "count": 11,
+      "above_control": false
+     },
+     {
+      "core": "EEAAAAAAAAAA",
+      "count": 9,
+      "above_control": false
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-04",
+    "notes": 699,
+    "tvd": 0.0076,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.7468,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "AAAAAAAAAAAA",
+      "count": 35,
+      "above_control": false
+     },
+     {
+      "core": "AAEAAAAAAAAA",
+      "count": 12,
+      "above_control": false
+     },
+     {
+      "core": "AAAAEAAAAAAA",
+      "count": 11,
+      "above_control": false
+     },
+     {
+      "core": "AAAEAAAAAAAA",
+      "count": 11,
+      "above_control": false
+     },
+     {
+      "core": "AEAAAAAAAAAA",
+      "count": 10,
+      "above_control": false
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-05",
+    "notes": 457,
+    "tvd": 0.0357,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.7199,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "AAAAAAAEAAAA",
+      "count": 11,
+      "above_control": false
+     },
+     {
+      "core": "AAAAEAAAAAAA",
+      "count": 9,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAEAAAAA",
+      "count": 8,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAEAAAAAA",
+      "count": 7,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAAAEAAA",
+      "count": 7,
+      "above_control": false
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-06",
+    "notes": 166,
+    "tvd": 0.0008,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.753,
+    "survivors": 10,
+    "survivor_cores": [
+     {
+      "core": "AAAAAAAAAAAA",
+      "count": 35,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAAAAAEE",
+      "count": 3,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAAAAAAE",
+      "count": 2,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAAAAEEA",
+      "count": 2,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAEEAAAA",
+      "count": 2,
+      "above_control": false
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-07",
+    "notes": 212,
+    "tvd": 0.1247,
+    "not_frequency": true,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.6321,
+    "survivors": 14,
+    "survivor_cores": [
+     {
+      "core": "AAAAAAAAAAAA",
+      "count": 6,
+      "above_control": false
+     },
+     {
+      "core": "AEAAAEEAEAAA",
+      "count": 3,
+      "above_control": false
+     },
+     {
+      "core": "EAAAEEAEAAAE",
+      "count": 2,
+      "above_control": false
+     },
+     {
+      "core": "AAAEEAEAAAEE",
+      "count": 2,
+      "above_control": false
+     },
+     {
+      "core": "AAEEAEAAAEEA",
+      "count": 2,
+      "above_control": false
+     }
+    ],
+    "built": true
+   },
+   {
+    "unit": "wa-08",
+    "notes": 341,
+    "tvd": 0.0001,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.7537,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "AAAAAAAAAAAA",
+      "count": 19,
+      "above_control": false
+     },
+     {
+      "core": "EAAAAAAAAAAA",
+      "count": 7,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAAAAAAE",
+      "count": 7,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAAAAAEE",
+      "count": 6,
+      "above_control": false
+     },
+     {
+      "core": "AAEEAAAAAAAA",
+      "count": 5,
+      "above_control": false
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-09",
+    "notes": 204,
+    "tvd": 0.0039,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.75,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "AAAAAEAAAAAA",
+      "count": 5,
+      "above_control": true
+     },
+     {
+      "core": "AAAAAAEAAAAA",
+      "count": 5,
+      "above_control": true
+     },
+     {
+      "core": "AAAAEAAAAAAA",
+      "count": 4,
+      "above_control": true
+     },
+     {
+      "core": "AAAAAAAAEAAA",
+      "count": 4,
+      "above_control": true
+     },
+     {
+      "core": "AAAEAAAAAAAA",
+      "count": 3,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-10",
+    "notes": 235,
+    "tvd": 0.0487,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.7064,
+    "survivors": 11,
+    "survivor_cores": [
+     {
+      "core": "AAAAAAAAAAAA",
+      "count": 22,
+      "above_control": false
+     },
+     {
+      "core": "EAAAAAAAAAAA",
+      "count": 2,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAEAEAAAA",
+      "count": 2,
+      "above_control": false
+     },
+     {
+      "core": "EAAAAEEAEAAA",
+      "count": 2,
+      "above_control": false
+     },
+     {
+      "core": "AAAAEEAEAAAA",
+      "count": 2,
+      "above_control": false
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-11",
+    "notes": 462,
+    "tvd": 0.0017,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.7554,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "AAAAAAAAAAAA",
+      "count": 20,
+      "above_control": false
+     },
+     {
+      "core": "AAAAEAAAAAAA",
+      "count": 7,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAAEAAAA",
+      "count": 7,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAAAAEAA",
+      "count": 7,
+      "above_control": false
+     },
+     {
+      "core": "EAAAAAAAAAAA",
+      "count": 7,
+      "above_control": false
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-12",
+    "notes": 305,
+    "tvd": 0.0581,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.8098,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "AAAAAAAAAAAA",
+      "count": 25,
+      "above_control": false
+     },
+     {
+      "core": "AEAAAAAAAAAA",
+      "count": 9,
+      "above_control": false
+     },
+     {
+      "core": "AAAEAAAAAAAA",
+      "count": 9,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAAAAAEA",
+      "count": 8,
+      "above_control": false
+     },
+     {
+      "core": "EAAAAAAAAAAA",
+      "count": 8,
+      "above_control": false
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-13",
+    "notes": 632,
+    "tvd": 0.0692,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.818,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "AAAAAAAAAAAA",
+      "count": 76,
+      "above_control": false
+     },
+     {
+      "core": "AAAAEAAAAAAA",
+      "count": 12,
+      "above_control": false
+     },
+     {
+      "core": "EAAAAAAAAAAA",
+      "count": 12,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAAAAAAE",
+      "count": 12,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAEAAAAA",
+      "count": 11,
+      "above_control": false
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-14",
+    "notes": 854,
+    "tvd": 0.0035,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.7506,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "AAAAAAAAAAAA",
+      "count": 42,
+      "above_control": false
+     },
+     {
+      "core": "AAEAAAAAAAAA",
+      "count": 10,
+      "above_control": false
+     },
+     {
+      "core": "EAAAAAAAAAAA",
+      "count": 9,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAAAAAAE",
+      "count": 9,
+      "above_control": false
+     },
+     {
+      "core": "AAAAEAAAAAAA",
+      "count": 8,
+      "above_control": false
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-15",
+    "notes": 885,
+    "tvd": 0.02,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.7718,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "AAAAAAAAAAAA",
+      "count": 40,
+      "above_control": false
+     },
+     {
+      "core": "AAEAAAAAAAAA",
+      "count": 16,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAAAAAEAA",
+      "count": 15,
+      "above_control": false
+     },
+     {
+      "core": "AEAAAAAAAAAA",
+      "count": 15,
+      "above_control": false
+     },
+     {
+      "core": "EAAAAAAAAAAA",
+      "count": 14,
+      "above_control": false
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-16",
+    "notes": 392,
+    "tvd": 0.0548,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.8061,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "AAAAAAAAAAAA",
+      "count": 25,
+      "above_control": false
+     },
+     {
+      "core": "AAAAEAAAAAAA",
+      "count": 11,
+      "above_control": false
+     },
+     {
+      "core": "AAAAAEAAAAAA",
+      "count": 10,
+      "above_control": false
+     },
+     {
+      "core": "AAAEAAAAAAAA",
+      "count": 10,
+      "above_control": false
+     },
+     {
+      "core": "AAEAAAAAAAAA",
+      "count": 9,
+      "above_control": false
+     }
+    ],
+    "built": false
+   }
+  ]
+ },
+ "order": {
+  "notes": 28269,
+  "max_tvd": 0.0918,
+  "keys": 1,
+  "not_frequency": 0,
+  "survivors": 262,
+  "built_units": [],
+  "verdict": "UNBUILT",
+  "rows": [
+   {
+    "unit": "wa-01",
+    "notes": 3082,
+    "tvd": 0.0438,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.279,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "CBCAEACFDADA",
+      "count": 26,
+      "above_control": true
+     },
+     {
+      "core": "GACAGBCGCDEG",
+      "count": 14,
+      "above_control": true
+     },
+     {
+      "core": "ACAGBCGCDEGA",
+      "count": 14,
+      "above_control": true
+     },
+     {
+      "core": "CAGBCGCDEGAF",
+      "count": 14,
+      "above_control": true
+     },
+     {
+      "core": "AGBCGCDEGAFA",
+      "count": 14,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-02",
+    "notes": 3894,
+    "tvd": 0.0293,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.2943,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "GBGACAAFDADF",
+      "count": 29,
+      "above_control": true
+     },
+     {
+      "core": "BGACAAFDADFA",
+      "count": 29,
+      "above_control": true
+     },
+     {
+      "core": "GACAAFDADFAC",
+      "count": 29,
+      "above_control": true
+     },
+     {
+      "core": "ACAAFDADFACA",
+      "count": 29,
+      "above_control": true
+     },
+     {
+      "core": "CAAFDADFACAE",
+      "count": 29,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-03",
+    "notes": 2366,
+    "tvd": 0.0485,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.2975,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "BAGEADEGAGAC",
+      "count": 19,
+      "above_control": true
+     },
+     {
+      "core": "AGEADEGAGACA",
+      "count": 19,
+      "above_control": true
+     },
+     {
+      "core": "GEADEGAGACAG",
+      "count": 19,
+      "above_control": true
+     },
+     {
+      "core": "EADEGAGACAGB",
+      "count": 19,
+      "above_control": true
+     },
+     {
+      "core": "ADEGAGACAGBC",
+      "count": 19,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-04",
+    "notes": 2277,
+    "tvd": 0.0524,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.2806,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "CBCAEACFDADA",
+      "count": 18,
+      "above_control": true
+     },
+     {
+      "core": "GACBCAEACFDA",
+      "count": 9,
+      "above_control": true
+     },
+     {
+      "core": "ACBCAEACFDAD",
+      "count": 9,
+      "above_control": true
+     },
+     {
+      "core": "BCAEACFDADAC",
+      "count": 9,
+      "above_control": true
+     },
+     {
+      "core": "CAEACFDADACD",
+      "count": 9,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-05",
+    "notes": 1425,
+    "tvd": 0.0469,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.2968,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "GDCAFACAEGAF",
+      "count": 7,
+      "above_control": true
+     },
+     {
+      "core": "AFACAEGBDDFD",
+      "count": 6,
+      "above_control": true
+     },
+     {
+      "core": "AGDCAFACAEGA",
+      "count": 6,
+      "above_control": true
+     },
+     {
+      "core": "AGADDGACDGAC",
+      "count": 5,
+      "above_control": true
+     },
+     {
+      "core": "GADDGACDGACD",
+      "count": 5,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-06",
+    "notes": 577,
+    "tvd": 0.0333,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.2912,
+    "survivors": 15,
+    "survivor_cores": [
+     {
+      "core": "ACGAFACACAGA",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "CGAFACACAGAD",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "GAFACACAGADC",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "AFACACAGADCF",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "FACACAGADCFC",
+      "count": 2,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-07",
+    "notes": 649,
+    "tvd": 0.0822,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.2804,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "DEGAGADBFADB",
+      "count": 4,
+      "above_control": true
+     },
+     {
+      "core": "EGAGADBFADBF",
+      "count": 4,
+      "above_control": true
+     },
+     {
+      "core": "GAGADBFADBFA",
+      "count": 4,
+      "above_control": true
+     },
+     {
+      "core": "GADDFACBFBAG",
+      "count": 3,
+      "above_control": true
+     },
+     {
+      "core": "ADDFACBFBAGE",
+      "count": 3,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-08",
+    "notes": 1076,
+    "tvd": 0.0315,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.3076,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "GADDGCCCGCCC",
+      "count": 4,
+      "above_control": true
+     },
+     {
+      "core": "FBEAFCCBFACA",
+      "count": 4,
+      "above_control": true
+     },
+     {
+      "core": "BEAFCCBFACAE",
+      "count": 4,
+      "above_control": true
+     },
+     {
+      "core": "DGADDGCCCGCC",
+      "count": 3,
+      "above_control": true
+     },
+     {
+      "core": "GADDFBFBCAAE",
+      "count": 3,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-09",
+    "notes": 683,
+    "tvd": 0.0663,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.2958,
+    "survivors": 0,
+    "survivor_cores": [],
+    "built": false
+   },
+   {
+    "unit": "wa-10",
+    "notes": 754,
+    "tvd": 0.0641,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.2878,
+    "survivors": 10,
+    "survivor_cores": [
+     {
+      "core": "AFBGACBFACAE",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "FBGACBFACAEG",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "BGACBFACAEGA",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "GACBFACAEGAB",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "FBEAFCCBFACA",
+      "count": 2,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-11",
+    "notes": 1811,
+    "tvd": 0.0454,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.291,
+    "survivors": 11,
+    "survivor_cores": [
+     {
+      "core": "DGABAFAFCCAF",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "GABAFAFCCAFB",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "ABAFAFCCAFBG",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "BAFAFCCAFBGA",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "AFAFCCAFBGAC",
+      "count": 2,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-12",
+    "notes": 1040,
+    "tvd": 0.0575,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.3183,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "ACAFCCAGCFCD",
+      "count": 5,
+      "above_control": true
+     },
+     {
+      "core": "CAFCCAGCFCDA",
+      "count": 5,
+      "above_control": true
+     },
+     {
+      "core": "AFCCAGCFCDAD",
+      "count": 5,
+      "above_control": true
+     },
+     {
+      "core": "FCCAGCFCDADA",
+      "count": 5,
+      "above_control": true
+     },
+     {
+      "core": "ACAFCCAGCFCA",
+      "count": 4,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-13",
+    "notes": 1986,
+    "tvd": 0.0439,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.3162,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "FBEAFCCBFACA",
+      "count": 5,
+      "above_control": true
+     },
+     {
+      "core": "BEAFCCBFACAE",
+      "count": 5,
+      "above_control": true
+     },
+     {
+      "core": "EAFCCBFACAED",
+      "count": 5,
+      "above_control": true
+     },
+     {
+      "core": "AFCCBFACAEDF",
+      "count": 4,
+      "above_control": true
+     },
+     {
+      "core": "DFAEBBAGCCDD",
+      "count": 4,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-14",
+    "notes": 2567,
+    "tvd": 0.0918,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.3518,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "AEGAFACDFACD",
+      "count": 3,
+      "above_control": true
+     },
+     {
+      "core": "DGEDEAACAGBF",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "GEDEAACAGBFA",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "EDEAACAGBFAE",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "ABEAGAFAEBAA",
+      "count": 2,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-15",
+    "notes": 2799,
+    "tvd": 0.043,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.2962,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "GAEAFCCBBDBB",
+      "count": 6,
+      "above_control": true
+     },
+     {
+      "core": "AEAFCCBBDBBD",
+      "count": 6,
+      "above_control": true
+     },
+     {
+      "core": "EAFCCBBDBBDF",
+      "count": 6,
+      "above_control": true
+     },
+     {
+      "core": "AFCCBBDBBDFD",
+      "count": 6,
+      "above_control": true
+     },
+     {
+      "core": "FCCBBDBBDFDD",
+      "count": 6,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-16",
+    "notes": 1283,
+    "tvd": 0.0387,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.3055,
+    "survivors": 6,
+    "survivor_cores": [
+     {
+      "core": "CECFACAEFACA",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "ECFACAEFACAA",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "CFACAEFACAAA",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "FACAEFACAAAF",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "ACAEFACAAAFA",
+      "count": 2,
+      "above_control": true
+     }
+    ],
+    "built": false
+   }
+  ]
+ },
+ "value": {
+  "notes": 26275,
+  "max_tvd": 0.1021,
+  "keys": 5,
+  "not_frequency": 1,
+  "survivors": 266,
+  "built_units": [],
+  "verdict": "UNBUILT",
+  "rows": [
+   {
+    "unit": "wa-01",
+    "notes": 2822,
+    "tvd": 0.0429,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.4327,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "CAEACEBCBDDC",
+      "count": 14,
+      "above_control": true
+     },
+     {
+      "core": "AEACEBCBDDCA",
+      "count": 14,
+      "above_control": true
+     },
+     {
+      "core": "EACEBCBDDCAA",
+      "count": 14,
+      "above_control": true
+     },
+     {
+      "core": "ACEBCBDDCAAA",
+      "count": 14,
+      "above_control": true
+     },
+     {
+      "core": "CEBCBDDCAAAE",
+      "count": 14,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-02",
+    "notes": 3605,
+    "tvd": 0.0523,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.4527,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "FAAAFAAAEADC",
+      "count": 30,
+      "above_control": true
+     },
+     {
+      "core": "CECABFAAAFAA",
+      "count": 29,
+      "above_control": true
+     },
+     {
+      "core": "ECABFAAAFAAA",
+      "count": 29,
+      "above_control": true
+     },
+     {
+      "core": "CABFAAAFAAAE",
+      "count": 29,
+      "above_control": true
+     },
+     {
+      "core": "ABFAAAFAAAEA",
+      "count": 29,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-03",
+    "notes": 2227,
+    "tvd": 0.0484,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.4225,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "BACDADDCACAE",
+      "count": 19,
+      "above_control": true
+     },
+     {
+      "core": "ACDADDCACAEA",
+      "count": 19,
+      "above_control": true
+     },
+     {
+      "core": "CDADDCACAEAC",
+      "count": 19,
+      "above_control": true
+     },
+     {
+      "core": "DADDCACAEACE",
+      "count": 19,
+      "above_control": true
+     },
+     {
+      "core": "ADDCACAEACEB",
+      "count": 19,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-04",
+    "notes": 2096,
+    "tvd": 0.0563,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.4523,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "CAEEBAABAFAF",
+      "count": 9,
+      "above_control": true
+     },
+     {
+      "core": "AEEBAABAFAFB",
+      "count": 9,
+      "above_control": true
+     },
+     {
+      "core": "EEBAABAFAFBA",
+      "count": 9,
+      "above_control": true
+     },
+     {
+      "core": "EBAABAFAFBAC",
+      "count": 9,
+      "above_control": true
+     },
+     {
+      "core": "BAABAFAFBACA",
+      "count": 9,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-05",
+    "notes": 1328,
+    "tvd": 0.0482,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.4405,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "CAEAAAEADCAA",
+      "count": 7,
+      "above_control": true
+     },
+     {
+      "core": "ACAEAAAEADCA",
+      "count": 7,
+      "above_control": true
+     },
+     {
+      "core": "ACADACAEACAE",
+      "count": 5,
+      "above_control": true
+     },
+     {
+      "core": "CADACAEACAEA",
+      "count": 5,
+      "above_control": true
+     },
+     {
+      "core": "ECAEAAAEADCA",
+      "count": 5,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-06",
+    "notes": 536,
+    "tvd": 0.0503,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.4086,
+    "survivors": 17,
+    "survivor_cores": [
+     {
+      "core": "ABCAABAEACAD",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "BCAABAEACADB",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "CAABAEACADBB",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "AABAEACADBBD",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "ABAEACADBBDB",
+      "count": 2,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-07",
+    "notes": 597,
+    "tvd": 0.0609,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.4037,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "DDCACADEADEA",
+      "count": 4,
+      "above_control": true
+     },
+     {
+      "core": "ACADAAAEEEAC",
+      "count": 3,
+      "above_control": true
+     },
+     {
+      "core": "CADAAAEEEACD",
+      "count": 3,
+      "above_control": true
+     },
+     {
+      "core": "ADAAAEEEACDA",
+      "count": 3,
+      "above_control": true
+     },
+     {
+      "core": "DAAAEEEACDAE",
+      "count": 3,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-08",
+    "notes": 1013,
+    "tvd": 0.0187,
+    "not_frequency": false,
+    "key": true,
+    "modal": "A",
+    "modal_share": 0.4324,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "ACADACBEBCBE",
+      "count": 4,
+      "above_control": true
+     },
+     {
+      "core": "CADACBEBCBEB",
+      "count": 4,
+      "above_control": true
+     },
+     {
+      "core": "AEAABEEAAEAD",
+      "count": 4,
+      "above_control": true
+     },
+     {
+      "core": "ADACBEBCBEBA",
+      "count": 3,
+      "above_control": true
+     },
+     {
+      "core": "CADAAEEEAFDB",
+      "count": 3,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-09",
+    "notes": 631,
+    "tvd": 0.0605,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.4326,
+    "survivors": 2,
+    "survivor_cores": [
+     {
+      "core": "ADADABFABFAA",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "DADABFABFAAA",
+      "count": 2,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-10",
+    "notes": 703,
+    "tvd": 0.0715,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.3784,
+    "survivors": 12,
+    "survivor_cores": [
+     {
+      "core": "EAAECAEEAAEA",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "AAECAEEAAEAD",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "AECAEEAAEADC",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "ECAEEAAEADCA",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "CAEEAAEADCAB",
+      "count": 2,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-11",
+    "notes": 1679,
+    "tvd": 0.1021,
+    "not_frequency": true,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.3794,
+    "survivors": 9,
+    "survivor_cores": [
+     {
+      "core": "ACABAAABEAAE",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "CABAAABEAAEC",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "ABAAABEAAECA",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "BAAABEAAECAE",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "AAABEAAECAEE",
+      "count": 2,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-12",
+    "notes": 979,
+    "tvd": 0.0446,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.4116,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "AEAABEACBBDA",
+      "count": 5,
+      "above_control": true
+     },
+     {
+      "core": "EAABEACBBDAD",
+      "count": 5,
+      "above_control": true
+     },
+     {
+      "core": "AABEACBBDADA",
+      "count": 5,
+      "above_control": true
+     },
+     {
+      "core": "AAEAABEACBBD",
+      "count": 4,
+      "above_control": true
+     },
+     {
+      "core": "AEAABEACBBAC",
+      "count": 4,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-13",
+    "notes": 1893,
+    "tvd": 0.0621,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.4496,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "AEAABEEAAEAD",
+      "count": 5,
+      "above_control": true
+     },
+     {
+      "core": "EAABEEAAEADA",
+      "count": 5,
+      "above_control": true
+     },
+     {
+      "core": "AABEEAAEADAA",
+      "count": 4,
+      "above_control": true
+     },
+     {
+      "core": "AAADBEACBEAD",
+      "count": 4,
+      "above_control": true
+     },
+     {
+      "core": "AADBEACBEADA",
+      "count": 4,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-14",
+    "notes": 2333,
+    "tvd": 0.0545,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.4012,
+    "survivors": 15,
+    "survivor_cores": [
+     {
+      "core": "ACDDDFAEACEA",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "CDDDFAEACEAA",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "DDDFAEACEAAD",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "DDFAEACEAADA",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "FEACAAEFAFEA",
+      "count": 2,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-15",
+    "notes": 2629,
+    "tvd": 0.0393,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.4192,
+    "survivors": 20,
+    "survivor_cores": [
+     {
+      "core": "CAAABEEBAEBA",
+      "count": 6,
+      "above_control": true
+     },
+     {
+      "core": "AAABEEBAEBAA",
+      "count": 6,
+      "above_control": true
+     },
+     {
+      "core": "AABEEBAEBAAD",
+      "count": 6,
+      "above_control": true
+     },
+     {
+      "core": "ABEEBAEBAADD",
+      "count": 6,
+      "above_control": true
+     },
+     {
+      "core": "BEEBAEBAADDE",
+      "count": 6,
+      "above_control": true
+     }
+    ],
+    "built": false
+   },
+   {
+    "unit": "wa-16",
+    "notes": 1204,
+    "tvd": 0.0318,
+    "not_frequency": false,
+    "key": false,
+    "modal": "A",
+    "modal_share": 0.4128,
+    "survivors": 11,
+    "survivor_cores": [
+     {
+      "core": "ABEAADAADACA",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "EDBAAEADAAEA",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "DBAAEADAAEAF",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "BAAEADAAEAFA",
+      "count": 2,
+      "above_control": true
+     },
+     {
+      "core": "AAEADAAEAFAA",
+      "count": 2,
+      "above_control": true
+     }
+    ],
+    "built": false
+   }
+  ]
+ },
+ "census": {
+  "o": 2680,
+  "k": 3026,
+  "e": 2178,
+  "a": 6668,
+  "u": 2086,
+  "h": 1842,
+  "l": 1814,
+  "i": 2699,
+  "w": 693,
+  "n": 1750,
+  "ʻ": 1301,
+  "m": 720,
+  "p": 812
+ },
+ "foreign": {
+  "j": 4,
+  "t": 2,
+  "ķ": 1,
+  "d": 1
+ }
+}

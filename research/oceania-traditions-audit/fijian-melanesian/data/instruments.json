@@ -1,0 +1,84 @@
+{
+  "tally": {
+    "VERIFIED": 21,
+    "PARTED": 5,
+    "DESCRIBED": 2,
+    "FAILS": 7,
+    "NOT-SEATED": 1
+  },
+  "alphabet_chairs": 23,
+  "vowel_monophthongs": 10,
+  "density_speakers_per_language_243k": 1760.9,
+  "density_speakers_per_language_300k": 2173.9,
+  "weigh_ordinal": {
+    "MANA": 29,
+    "TABU": 44,
+    "BULA": 36,
+    "VANUA": 59,
+    "DEGEI": 30,
+    "YAQONA": 73,
+    "BISLAMA": 57,
+    "PIJIN": 58
+  },
+  "greek_mana": 92,
+  "stream_letters": 206,
+  "stream_words": 40,
+  "arm1_order": {
+    "notes": 206,
+    "counts": {
+      "0": 54,
+      "1": 16,
+      "2": 3,
+      "3": 7,
+      "4": 19,
+      "5": 6,
+      "6": 11,
+      "7": 41,
+      "8": 17,
+      "9": 9,
+      "10": 18,
+      "11": 5
+    },
+    "tvd_vs_uniform": 0.3074
+  },
+  "arm2_value_ordinal_derived": {
+    "notes": 206,
+    "counts": {
+      "0": 15,
+      "1": 51,
+      "2": 16,
+      "3": 13,
+      "4": 7,
+      "5": 14,
+      "6": 6,
+      "7": 9,
+      "8": 8,
+      "9": 41,
+      "10": 17,
+      "11": 9
+    },
+    "tvd_vs_uniform": 0.2799
+  },
+  "arm1_shuffle777": {
+    "notes": 206,
+    "counts": {
+      "0": 54,
+      "1": 16,
+      "2": 3,
+      "3": 7,
+      "4": 19,
+      "5": 6,
+      "6": 11,
+      "7": 41,
+      "8": 17,
+      "9": 9,
+      "10": 18,
+      "11": 5
+    },
+    "tvd_vs_uniform": 0.3074
+  },
+  "unseated_chairs": [
+    "F"
+  ],
+  "foreign_letters_in_stream": []
+}

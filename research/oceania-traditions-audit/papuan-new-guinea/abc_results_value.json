@@ -1,0 +1,45 @@
+{
+  "notes": 9257,
+  "dist": {
+    "A": 0.2209,
+    "B": 0.256,
+    "C": 0.0595,
+    "D": 0.0984,
+    "E": 0.1725,
+    "F": 0.1414,
+    "G": 0.0512
+  },
+  "tvd": {
+    "hiri-motu-6f07eb": 0.0383,
+    "melanesia-f80d8e": 0.0939,
+    "niugini-14bfbd": 0.0385,
+    "papua-niugini-14f6fb": 0.0253,
+    "sepik-fcf566": 0.0613,
+    "tok-pisin-a6d3e4": 0.0294
+  },
+  "max_tvd": 0.0939,
+  "built_units": [],
+  "repeated_8grams_ge3": 599,
+  "top_8grams": [
+    [
+      "AEBDGBEB",
+      34
+    ],
+    [
+      "DADDAEBD",
+      29
+    ],
+    [
+      "ADDAEBDG",
+      29
+    ],
+    [
+      "DDAEBDGB",
+      29
+    ],
+    [
+      "DAEBDGBE",
+      29
+    ]
+  ]
+}

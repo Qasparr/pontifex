@@ -1,0 +1,11 @@
+PASS 1 alphabet arithmetic 5+8=13 -- 5 vowels + 8 consonants (h k l m n p w okina) = 13
+PASS 2 Kumulipo census sums -- sum=28269
+PASS 3 ORDER notes = census total -- 28269 vs 28269
+PASS 4 VALUE drop = w+okina chairs -- drop=1994 w+okina=1994
+PASS 5 filter notes = a+e only -- 8846 vs a+e=8846 (binary A/E stream)
+PASS 6 wa headings = 16 -- 16 headings; wa-16 heading OCR repeats ELIMA for ONO -- parted, printed
+PASS 7 line numbering reaches 2102 -- text-bearing numbered lines=1656, numbering to 2102
+PASS 8 CV final-vowel >=99.9% both Hawaiian corpora -- Kumulipo 99.96% Baibala 99.96%
+PASS 9 weighings ALOHA=HALOA, KAPU eng=49 -- ALOHA/HALOA 37 eng, 20 haw-order; KAPU 49=7^2 eng
+PASS 10 kane token count = 93 (93 seat) -- exact token 'kane' in text-bearing Kumulipo lines = 93; falsifier: fuller OCR of empty-numbered lines may move it
+PASS 10/10

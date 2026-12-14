@@ -1,0 +1,231 @@
+{
+ "source": "Oceania Source 6 -- Aboriginal Australian tongue-witness (Grey 1841 headwords; NOT a sacred corpus, NOT restricted material)",
+ "road": "https://trove-books.s3.ap-southeast-2.amazonaws.com/a-vocabulary-of-the-dialects-of-south-western-aust-nla.obj-1167122556.txt",
+ "source_bytes": 122094,
+ "source_sha256": "11fc9fdb7a9ad06f289542f91d444bcf047e2df2a89697665cab43a70ccc7738",
+ "vocabulary_body_lines": [
+  595,
+  3868
+ ],
+ "headwords_total": 1699,
+ "initial_counts": {
+  "A": 7,
+  "B": 233,
+  "D": 165,
+  "E": 18,
+  "F": 1,
+  "G": 146,
+  "I": 14,
+  "J": 46,
+  "K": 243,
+  "M": 248,
+  "N": 220,
+  "O": 7,
+  "P": 17,
+  "Q": 11,
+  "T": 55,
+  "V": 1,
+  "W": 161,
+  "Y": 106
+ },
+ "witness": [
+  {
+   "title": "Grey headwords A",
+   "initial": "A",
+   "status": "SEATED",
+   "headwords": 7,
+   "file": "grey-headwords-a.txt",
+   "bytes": 53,
+   "sha256": "4be6ddedba7c3fc9610fedaa801b60b86c85e9d1d4947b25ac1b0956b62a9f76",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  },
+  {
+   "title": "Grey headwords B",
+   "initial": "B",
+   "status": "SEATED",
+   "headwords": 233,
+   "file": "grey-headwords-b.txt",
+   "bytes": 2160,
+   "sha256": "101417e550ad382dd8bca8d0f2f158b77bfe0eb963c70e17d36cdfd2d1b1f533",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  },
+  {
+   "title": "Grey headwords D",
+   "initial": "D",
+   "status": "SEATED",
+   "headwords": 165,
+   "file": "grey-headwords-d.txt",
+   "bytes": 1470,
+   "sha256": "6e3452a228a845de7eb7c4a09cc88072b590cdab8fdc607978128b23f970e8cf",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  },
+  {
+   "title": "Grey headwords E",
+   "initial": "E",
+   "status": "SEATED",
+   "headwords": 18,
+   "file": "grey-headwords-e.txt",
+   "bytes": 134,
+   "sha256": "29d9a2cbaced29de996c0992f24fbbaf7b95a07ff64788d64f6c8d464cd7e0f6",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  },
+  {
+   "title": "Grey headwords F",
+   "initial": "F",
+   "status": "SEATED",
+   "headwords": 1,
+   "file": "grey-headwords-f.txt",
+   "bytes": 18,
+   "sha256": "20ba8813dffc7b628d8d197a2124ee45c53a6fe3ee151b61ce25bce10eba8d9b",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  },
+  {
+   "title": "Grey headwords G",
+   "initial": "G",
+   "status": "SEATED",
+   "headwords": 146,
+   "file": "grey-headwords-g.txt",
+   "bytes": 1435,
+   "sha256": "0c3e858332fc224f61746a46f8a592f46822d9c3442912521b80abc1869e357d",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  },
+  {
+   "title": "Grey headwords I",
+   "initial": "I",
+   "status": "SEATED",
+   "headwords": 14,
+   "file": "grey-headwords-i.txt",
+   "bytes": 123,
+   "sha256": "a02ac725a9b2a43891c4112e4ebbe82ca8314d44a5bf7f8d19cb2671970a6707",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  },
+  {
+   "title": "Grey headwords J",
+   "initial": "J",
+   "status": "SEATED",
+   "headwords": 46,
+   "file": "grey-headwords-j.txt",
+   "bytes": 405,
+   "sha256": "65715932f8b9d1d2af4f6b10060af04f8b5708b93e4009f26130f42a3078dc14",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  },
+  {
+   "title": "Grey headwords K",
+   "initial": "K",
+   "status": "SEATED",
+   "headwords": 243,
+   "file": "grey-headwords-k.txt",
+   "bytes": 2310,
+   "sha256": "c7de0b8dcf89c2603659c9fff2c1253ddb47a217fd33282210ab55920c87c027",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  },
+  {
+   "title": "Grey headwords M",
+   "initial": "M",
+   "status": "SEATED",
+   "headwords": 248,
+   "file": "grey-headwords-m.txt",
+   "bytes": 2351,
+   "sha256": "d1b91fc74b6fa094c6e11ac88f345c007812770b4e5629c2d6958e8307d8d47e",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  },
+  {
+   "title": "Grey headwords N",
+   "initial": "N",
+   "status": "SEATED",
+   "headwords": 220,
+   "file": "grey-headwords-n.txt",
+   "bytes": 2041,
+   "sha256": "3d06aa173356fa486962746ea28d4cbdd9b4109f704e2345452552c207a071a2",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  },
+  {
+   "title": "Grey headwords O",
+   "initial": "O",
+   "status": "SEATED",
+   "headwords": 7,
+   "file": "grey-headwords-o.txt",
+   "bytes": 51,
+   "sha256": "1a66b8e04bbbd5a699dafa5d81afc065c28edb463ff59de43dc68a219784e6f3",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  },
+  {
+   "title": "Grey headwords P",
+   "initial": "P",
+   "status": "SEATED",
+   "headwords": 17,
+   "file": "grey-headwords-p.txt",
+   "bytes": 132,
+   "sha256": "f9facf8f6d8e293b3440545abb3aa992b4740cd35c906fb8fe0e9f316d549afd",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  },
+  {
+   "title": "Grey headwords Q",
+   "initial": "Q",
+   "status": "SEATED",
+   "headwords": 11,
+   "file": "grey-headwords-q.txt",
+   "bytes": 89,
+   "sha256": "4d4f3c2332247080dc5c68023c081c2c02811e5eb5af3dcae190a2b087eb2320",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  },
+  {
+   "title": "Grey headwords T",
+   "initial": "T",
+   "status": "SEATED",
+   "headwords": 55,
+   "file": "grey-headwords-t.txt",
+   "bytes": 501,
+   "sha256": "21383473bee7a72bc533a34c600d6000f27c3d203692ee737f1274e56affe849",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  },
+  {
+   "title": "Grey headwords V",
+   "initial": "V",
+   "status": "SEATED",
+   "headwords": 1,
+   "file": "grey-headwords-v.txt",
+   "bytes": 5,
+   "sha256": "e8ef1a78eb7e220aafb674dac548a0bda2f519a06bd0c2f5e33ac287afb8e3d2",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  },
+  {
+   "title": "Grey headwords W",
+   "initial": "W",
+   "status": "SEATED",
+   "headwords": 161,
+   "file": "grey-headwords-w.txt",
+   "bytes": 1479,
+   "sha256": "41ac13c4ad00c33bddfd8b8bc12934801354f96ecba0f4e8e7771933eda763d3",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  },
+  {
+   "title": "Grey headwords Y",
+   "initial": "Y",
+   "status": "SEATED",
+   "headwords": 106,
+   "file": "grey-headwords-y.txt",
+   "bytes": 961,
+   "sha256": "220302eceb5f5b6c6f19083301c934c32cfa3e893b7950c766340ff422416a51",
+   "road": "Trove OCR text layer (NLA object), headword extraction, frozen regex",
+   "licence": "Public domain (1841); OCR layer via Trove"
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "kumulipo": {
+  "wa_headings": [
+   [
+    "1",
+    "AKAHI"
+   ],
+   [
+    "2",
+    "ELUA"
+   ],
+   [
+    "3",
+    "EKOLU"
+   ],
+   [
+    "4",
+    "EHA"
+   ],
+   [
+    "5",
+    "ELIMA"
+   ],
+   [
+    "6",
+    "EONE"
+   ],
+   [
+    "7",
+    "EHIKU"
+   ],
+   [
+    "8",
+    "EWALU"
+   ],
+   [
+    "9",
+    "EIWA"
+   ],
+   [
+    "10",
+    "UMI"
+   ],
+   [
+    "11",
+    "UMIKUMAMAKAHI"
+   ],
+   [
+    "12",
+    "UMIKUMAMALUA"
+   ],
+   [
+    "13",
+    "UMIKUMAMAKOLU"
+   ],
+   [
+    "14",
+    "UMIKUMAMAHA"
+   ],
+   [
+    "15",
+    "UMIKUMAMALIMA"
+   ],
+   [
+    "16",
+    "UMIKUMAMALIMA"
+   ]
+  ],
+  "wa_count": 16,
+  "numbered_lines": 1656,
+  "first_line_no": "0001",
+  "last_line_no": "2102",
+  "census": {
+   "hawaiian_letters": 28269,
+   "census": {
+    "a": 6668,
+    "e": 2178,
+    "i": 2699,
+    "o": 2680,
+    "u": 2086,
+    "h": 1842,
+    "k": 3026,
+    "l": 1814,
+    "m": 720,
+    "n": 1750,
+    "p": 812,
+    "w": 693,
+    "ʻ": 1301
+   },
+   "kahako": 0,
+   "okina": 1301,
+   "vowel_share": 0.577,
+   "foreign_top": {
+    "j": 4,
+    "t": 2,
+    "ķ": 1,
+    "d": 1
+   }
+  },
+  "cv": {
+   "words": 7217,
+   "final_vowel": 7214,
+   "final_vowel_pct": 99.96,
+   "words_with_CC_cluster": 1,
+   "cluster_pct": 0.01
+  },
+  "kw": {
+   "hanau": 305,
+   "po": 120,
+   "ao": 4,
+   "kane": 93,
+   "kanaloa": 7,
+   "wakea": 14,
+   "papa": 8,
+   "haloa": 5,
+   "maui": 20,
+   "pele": 0,
+   "lono": 2,
+   "ku": 7,
+   "kalo": 1,
+   "moa": 9,
+   "ilio": 3,
+   "puaa": 0
+  }
+ },
+ "baibala": {
+  "census": {
+   "hawaiian_letters": 3315830,
+   "census": {
+    "a": 872216,
+    "e": 304330,
+    "i": 390516,
+    "o": 382632,
+    "u": 228215,
+    "h": 166516,
+    "k": 325616,
+    "l": 194826,
+    "m": 154536,
+    "n": 185545,
+    "p": 62175,
+    "w": 35998,
+    "ʻ": 12709
+   },
+   "kahako": 539,
+   "okina": 12709,
+   "vowel_share": 0.6568,
+   "foreign_top": {
+    "s": 15608,
+    "r": 15236,
+    "v": 9983,
+    "t": 8553,
+    "b": 8455,
+    "d": 7352,
+    "g": 2934,
+    "z": 2879,
+    "x": 2176,
+    "f": 838,
+    "c": 535,
+    "j": 204
+   }
+  },
+  "cv": {
+   "words": 1142266,
+   "final_vowel": 1141752,
+   "final_vowel_pct": 99.96,
+   "words_with_CC_cluster": 1624,
+   "cluster_pct": 0.14
+  },
+  "kw": {
+   "aloha": 980,
+   "mana": 543,
+   "kapu": 34,
+   "pono": 2149,
+   "akua": 4646,
+   "kino hi": 0,
+   "kinohi": 66,
+   "malama": 1263,
+   "makahiki": 789,
+   "anahulu": 1,
+   "mele": 212,
+   "hula": 14
+  }
+ },
+ "kalakaua": {
+  "chars": 1264569,
+  "kw": {
+   "pele": 128,
+   "maui": 231,
+   "kapu": 8,
+   "tabu": 114,
+   "hula": 25,
+   "mele": 25,
+   "chant": 29,
+   "kumulipo": 0,
+   "mana": 4,
+   "aloha": 2,
+   "pono": 0,
+   "makahiki": 1,
+   "heiau": 87,
+   "kahuna": 9,
+   "lono": 157,
+   "kane": 34,
+   "kanaloa": 26,
+   "ku": 27
+  }
+ },
+ "fornander": {
+  "chars": 2039310,
+  "kw": {
+   "pele": 79,
+   "maui": 375,
+   "kapu": 223,
+   "tabu": 7,
+   "hula": 19,
+   "mele": 155,
+   "chant": 189,
+   "kumulipo": 0,
+   "mana": 83,
+   "aloha": 150,
+   "pono": 228,
+   "makahiki": 53,
+   "heiau": 73,
+   "kahuna": 144,
+   "lono": 303,
+   "kane": 470,
+   "kanaloa": 98
+  }
+ },
+ "andrews": {
+  "chars": 2343049,
+  "kw": {
+   "aloha": 121,
+   "mana": 38,
+   "kapu": 172,
+   "pono": 174,
+   "mele": 58,
+   "hula": 34,
+   "makahiki": 9,
+   "anahulu": 3,
+   "malama": 71,
+   "kahako": 0,
+   "okina": 0
+  }
+ },
+ "numbers_baibala": {
+  "okahi": 0,
+  "ekahi": 0,
+  "elua": 804,
+  "ekolu": 418,
+  "eha": 425,
+  "elima": 247,
+  "eono": 158,
+  "ehiku": 401,
+  "ewalu": 47,
+  "eiwa": 27,
+  "umi": 334,
+  "iwakalua": 169,
+  "kanakolu": 105,
+  "kanaha": 107,
+  "kanalima": 101,
+  "kanaono": 38,
+  "kanahiku": 57,
+  "kanawalu": 23,
+  "kanaiwa": 8,
+  "hookahi haneri": 0
+ }
+}

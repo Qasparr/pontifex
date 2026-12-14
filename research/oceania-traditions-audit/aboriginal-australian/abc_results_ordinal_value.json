@@ -1,0 +1,676 @@
+{
+ "reading": "ordinal_value",
+ "units": [
+  {
+   "unit": "Grey stratum 1",
+   "notes": 1141,
+   "distribution": {
+    "notes": 1141,
+    "counts": {
+     "A": 354,
+     "B": 105,
+     "C": 56,
+     "D": 226,
+     "E": 159,
+     "F": 206,
+     "G": 35
+    },
+    "pct": {
+     "A": 31.0,
+     "B": 9.2,
+     "C": 4.9,
+     "D": 19.8,
+     "E": 13.9,
+     "F": 18.1,
+     "G": 3.1
+    },
+    "chi2": 3.12,
+    "chi2_p": 0.7942348913657045,
+    "tvd": 0.0189,
+    "test3": "GREY-WITNESS FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 31.0,
+    "segments": 4,
+    "segment_agreement_pct": 75.0,
+    "tonal_concentration_pct": 15.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0189
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 1,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 1.6,
+     "expected_pairs_L10": 0.06,
+     "distinct_repeats_L8plus": 5
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Grey stratum 2",
+   "notes": 1177,
+   "distribution": {
+    "notes": 1177,
+    "counts": {
+     "A": 357,
+     "B": 129,
+     "C": 47,
+     "D": 222,
+     "E": 157,
+     "F": 224,
+     "G": 41
+    },
+    "pct": {
+     "A": 30.3,
+     "B": 11.0,
+     "C": 4.0,
+     "D": 18.9,
+     "E": 13.3,
+     "F": 19.0,
+     "G": 3.5
+    },
+    "chi2": 3.2,
+    "chi2_p": 0.7832756304382668,
+    "tvd": 0.0201,
+    "test3": "GREY-WITNESS FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 30.3,
+    "segments": 4,
+    "segment_agreement_pct": 75.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0201
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 1,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.51,
+     "expected_pairs_L10": 0.06,
+     "distinct_repeats_L8plus": 4
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Grey stratum 3",
+   "notes": 1118,
+   "distribution": {
+    "notes": 1118,
+    "counts": {
+     "A": 342,
+     "B": 113,
+     "C": 45,
+     "D": 213,
+     "E": 159,
+     "F": 207,
+     "G": 39
+    },
+    "pct": {
+     "A": 30.6,
+     "B": 10.1,
+     "C": 4.0,
+     "D": 19.1,
+     "E": 14.2,
+     "F": 18.5,
+     "G": 3.5
+    },
+    "chi2": 1.18,
+    "chi2_p": 0.9779565798168713,
+    "tvd": 0.0089,
+    "test3": "GREY-WITNESS FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 30.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0089
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 4,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.42,
+     "expected_pairs_L10": 0.06,
+     "distinct_repeats_L8plus": 4
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Grey stratum 4",
+   "notes": 1161,
+   "distribution": {
+    "notes": 1161,
+    "counts": {
+     "A": 379,
+     "B": 102,
+     "C": 51,
+     "D": 218,
+     "E": 166,
+     "F": 200,
+     "G": 45
+    },
+    "pct": {
+     "A": 32.6,
+     "B": 8.8,
+     "C": 4.4,
+     "D": 18.8,
+     "E": 14.3,
+     "F": 17.2,
+     "G": 3.9
+    },
+    "chi2": 7.79,
+    "chi2_p": 0.25408341716840166,
+    "tvd": 0.0295,
+    "test3": "GREY-WITNESS FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 32.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 73.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0295
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 13,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 5,
+    "sieve_iii_control_survivors": 5,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 1.93,
+     "expected_pairs_L10": 0.08,
+     "distinct_repeats_L8plus": 13
+    },
+    "survivors": [
+     {
+      "phrase": "AFFAFFAFADF",
+      "length": 11,
+      "occurrences": 2,
+      "first_source": "Grey stratum 4 q3 — gein Nag go Nal Nan",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ABADBADBADB",
+      "length": 11,
+      "occurrences": 2,
+      "first_source": "Grey stratum 4 q4 — ow Yad Yal Yal Ya",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Grey stratum 5",
+   "notes": 1170,
+   "distribution": {
+    "notes": 1170,
+    "counts": {
+     "A": 347,
+     "B": 127,
+     "C": 56,
+     "D": 202,
+     "E": 178,
+     "F": 224,
+     "G": 36
+    },
+    "pct": {
+     "A": 29.7,
+     "B": 10.9,
+     "C": 4.8,
+     "D": 17.3,
+     "E": 15.2,
+     "F": 19.1,
+     "G": 3.1
+    },
+    "chi2": 4.81,
+    "chi2_p": 0.5686212346216272,
+    "tvd": 0.0306,
+    "test3": "GREY-WITNESS FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 29.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 35.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0306
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 8,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.28,
+     "expected_pairs_L10": 0.05,
+     "distinct_repeats_L8plus": 8
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Grey stratum 6",
+   "notes": 1129,
+   "distribution": {
+    "notes": 1129,
+    "counts": {
+     "A": 355,
+     "B": 119,
+     "C": 47,
+     "D": 220,
+     "E": 158,
+     "F": 197,
+     "G": 33
+    },
+    "pct": {
+     "A": 31.4,
+     "B": 10.5,
+     "C": 4.2,
+     "D": 19.5,
+     "E": 14.0,
+     "F": 17.4,
+     "G": 2.9
+    },
+    "chi2": 1.84,
+    "chi2_p": 0.9334675536517301,
+    "tvd": 0.0181,
+    "test3": "GREY-WITNESS FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 31.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 41.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0181
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 16,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 4,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.65,
+     "expected_pairs_L10": 0.07,
+     "distinct_repeats_L8plus": 16
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Grey stratum 7",
+   "notes": 1146,
+   "distribution": {
+    "notes": 1146,
+    "counts": {
+     "A": 347,
+     "B": 136,
+     "C": 53,
+     "D": 216,
+     "E": 161,
+     "F": 203,
+     "G": 30
+    },
+    "pct": {
+     "A": 30.3,
+     "B": 11.9,
+     "C": 4.6,
+     "D": 18.8,
+     "E": 14.0,
+     "F": 17.7,
+     "G": 2.6
+    },
+    "chi2": 5.37,
+    "chi2_p": 0.4971634846526747,
+    "tvd": 0.0197,
+    "test3": "GREY-WITNESS FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 30.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0197
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 3,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 1,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.37,
+     "expected_pairs_L10": 0.05,
+     "distinct_repeats_L8plus": 3
+    },
+    "survivors": [
+     {
+      "phrase": "BAFBEEAADB",
+      "length": 10,
+      "occurrences": 2,
+      "first_source": "Grey stratum 7 q4 — dja gyte Wal yal",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.05,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Grey stratum 8",
+   "notes": 1174,
+   "distribution": {
+    "notes": 1174,
+    "counts": {
+     "A": 348,
+     "B": 117,
+     "C": 49,
+     "D": 222,
+     "E": 164,
+     "F": 232,
+     "G": 42
+    },
+    "pct": {
+     "A": 29.6,
+     "B": 10.0,
+     "C": 4.2,
+     "D": 18.9,
+     "E": 14.0,
+     "F": 19.8,
+     "G": 3.6
+    },
+    "chi2": 3.62,
+    "chi2_p": 0.728258933072637,
+    "tvd": 0.0222,
+    "test3": "GREY-WITNESS FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 29.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0222
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 9,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.43,
+     "expected_pairs_L10": 0.05,
+     "distinct_repeats_L8plus": 9
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Grey stratum 9",
+   "notes": 1143,
+   "distribution": {
+    "notes": 1143,
+    "counts": {
+     "A": 351,
+     "B": 114,
+     "C": 57,
+     "D": 215,
+     "E": 176,
+     "F": 200,
+     "G": 30
+    },
+    "pct": {
+     "A": 30.7,
+     "B": 10.0,
+     "C": 5.0,
+     "D": 18.8,
+     "E": 15.4,
+     "F": 17.5,
+     "G": 2.6
+    },
+    "chi2": 4.14,
+    "chi2_p": 0.6574359689416736,
+    "tvd": 0.0187,
+    "test3": "GREY-WITNESS FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 30.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 69.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0187
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.47,
+     "expected_pairs_L10": 0.06,
+     "distinct_repeats_L8plus": 5
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Grey stratum 10",
+   "notes": 1136,
+   "distribution": {
+    "notes": 1136,
+    "counts": {
+     "A": 355,
+     "B": 120,
+     "C": 55,
+     "D": 207,
+     "E": 157,
+     "F": 206,
+     "G": 36
+    },
+    "pct": {
+     "A": 31.2,
+     "B": 10.6,
+     "C": 4.8,
+     "D": 18.2,
+     "E": 13.8,
+     "F": 18.1,
+     "G": 3.2
+    },
+    "chi2": 1.03,
+    "chi2_p": 0.9843467241281,
+    "tvd": 0.0125,
+    "test3": "GREY-WITNESS FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 31.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 41.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0125
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 2,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1.47,
+     "expected_pairs_L10": 0.06,
+     "distinct_repeats_L8plus": 2
+    },
+    "survivors": []
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [],
+ "notfreq_units": [],
+ "musical_units": [
+  "Grey stratum 4",
+  "Grey stratum 7"
+ ],
+ "survivors": [
+  {
+   "unit": "Grey stratum 4",
+   "phrase": "AFFAFFAFADF",
+   "length": 11,
+   "occurrences": 2,
+   "first_source": "Grey stratum 4 q3 — gein Nag go Nal Nan",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Grey stratum 4",
+   "phrase": "ABADBADBADB",
+   "length": 11,
+   "occurrences": 2,
+   "first_source": "Grey stratum 4 q4 — ow Yad Yal Yal Ya",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Grey stratum 7",
+   "phrase": "BAFBEEAADB",
+   "length": 10,
+   "occurrences": 2,
+   "first_source": "Grey stratum 7 q4 — dja gyte Wal yal",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.05,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (ordinal_value)"
+}

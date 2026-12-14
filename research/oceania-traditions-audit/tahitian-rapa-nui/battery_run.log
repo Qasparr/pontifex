@@ -1,0 +1,45 @@
+tally {'PARTED': 12, 'VERIFIED': 12, 'DESCRIBED': 6, 'FAILS': 3, 'NOT-SEATED': 1} total 34
+corpus {
+ "davies-tahitian-dictionary-1851.txt": {
+  "bytes": 985113,
+  "words": 157264,
+  "sha256": "417e7ea2603d525b",
+  "taaroa": 5,
+  "oro_word": 17,
+  "rongorongo": 0,
+  "makemake": 0,
+  "moai": 0,
+  "marae": 79,
+  "mana": 5
+ },
+ "ellis-polynesian-researches-vol1.txt": {
+  "bytes": 1117920,
+  "words": 164427,
+  "sha256": "3dc06e3a7f9f204d",
+  "taaroa": 25,
+  "oro_word": 60,
+  "rongorongo": 0,
+  "makemake": 0,
+  "moai": 0,
+  "marae": 21,
+  "mana": 1
+ },
+ "routledge-mystery-easter-island-1919.txt": {
+  "bytes": 1111131,
+  "words": 169469,
+  "sha256": "c8b72faad4b52ac5",
+  "taaroa": 2,
+  "oro_word": 0,
+  "rongorongo": 20,
+  "makemake": 2,
+  "moai": 10,
+  "marae": 19,
+  "mana": 139
+ }
+}
+abc_t {'lexemes': 93, 'letters': 421, 'arms': {'ORDER': {'notes': 421, 'unseated': 0, 'pitchclass_dist': {0: 0.076, 1: 0.2565, 2: 0.1449, 3: 0.0071, 4: 0.0523, 5: 0.0879, 6: 0.0499, 7: 0.0356, 8: 0.0808, 9: 0.0309, 10: 0.095, 11: 0.0831}, 'tvd_vs_uniform': 0.251, 'entropy_bits': 3.2278, 'modal_pc': 1, 'modal_share': 0.2565}, 'VALUE-Agrippa': {'notes': 366, 'unseated': 55, 'pitchclass_dist': {0: 0.0355, 1: 0.2732, 2: 0.0929, 3: 0.0, 4: 0.1366, 5: 0.1038, 6: 0.0656, 7: 0.0, 8: 0.1913, 9: 0.1011, 10: 0.0, 11: 0.0}, 'tvd_vs_uniform': 0.3989, 'entropy_bits': 2.781, 'modal_pc': 1, 'modal_share': 0.2732}}}
+abc_r {'lexemes': 84, 'letters': 359, 'arms': {'ORDER': {'notes': 359, 'unseated': 0, 'pitchclass_dist': {0: 0.0669, 1: 0.3092, 2: 0.0808, 3: 0.0696, 4: 0.0947, 5: 0.0474, 6: 0.0474, 7: 0.0585, 8: 0.0251, 9: 0.0891, 10: 0.0223, 11: 0.0891}, 'tvd_vs_uniform': 0.2487, 'entropy_bits': 3.2012, 'modal_pc': 1, 'modal_share': 0.3092}, 'VALUE-Agrippa': {'notes': 323, 'unseated': 36, 'pitchclass_dist': {0: 0.0248, 1: 0.2415, 2: 0.0991, 3: 0.0, 4: 0.1393, 5: 0.0681, 6: 0.0526, 7: 0.0279, 8: 0.1889, 9: 0.1053, 10: 0.0526, 11: 0.0}, 'tvd_vs_uniform': 0.3574, 'entropy_bits': 3.0049, 'modal_pc': 1, 'modal_share': 0.2415}}}
+weigh_t [{'word': 'TAAROA', 'english_ordinal': 56, 'agrippa': 233, 'native_order': 32, 'unseated_in_native': []}, {'word': 'ORO', 'english_ordinal': 48, 'agrippa': 180, 'native_order': 26, 'unseated_in_native': []}, {'word': 'TANE', 'english_ordinal': 40, 'agrippa': 146, 'native_order': 21, 'unseated_in_native': []}, {'word': 'HINA', 'english_ordinal': 32, 'agrippa': 58, 'native_order': 17, 'unseated_in_native': []}, {'word': 'RUMIA', 'english_ordinal': 62, 'agrippa': 120, 'native_order': 34, 'unseated_in_native': []}, {'word': 'MARAE', 'english_ordinal': 38, 'agrippa': 117, 'native_order': 20, 'unseated_in_native': []}, {'word': 'MANA', 'english_ordinal': 29, 'agrippa': 72, 'native_order': 15, 'unseated_in_native': []}, {'word': 'TAPU', 'english_ordinal': 58, 'agrippa': 161, 'native_order': 33, 'unseated_in_native': []}, {'word': 'TUPAIA', 'english_ordinal': 68, 'agrippa': 171, 'native_order': 39, 'unseated_in_native': []}, {'word': 'FENUA', 'english_ordinal': 47, 'agrippa': 52, 'native_order': 25, 'unseated_in_native': []}, {'word': 'REO', 'english_ordinal': 38, 'agrippa': 135, 'native_order': 20, 'unseated_in_native': []}, {'word': 'ETA', 'english_ordinal': 26, 'agrippa': 106, 'native_order': 14, 'unseated_in_native': []}, {'word': 'AHU', 'english_ordinal': 30, 'agrippa': 9, 'native_order': 17, 'unseated_in_native': []}, {'word': 'PO', 'english_ordinal': 31, 'agrippa': 110, 'native_order': 17, 'unseated_in_native': []}, {'word': 'AO', 'english_ordinal': 16, 'agrippa': 51, 'native_order': 9, 'unseated_in_native': []}]
+weigh_r [{'word': 'MAKEMAKE', 'english_ordinal': 60, 'agrippa': 92, 'native_order': 28, 'unseated_in_native': []}, {'word': 'MOAI', 'english_ordinal': 38, 'agrippa': 90, 'native_order': 20, 'unseated_in_native': []}, {'word': 'RONGORONGO', 'english_ordinal': 138, 'agrippa': 454, 'native_order': 88, 'unseated_in_native': []}, {'word': 'PUKAO', 'english_ordinal': 64, 'agrippa': 121, 'native_order': 38, 'unseated_in_native': []}, {'word': 'ORONGO', 'english_ordinal': 84, 'agrippa': 277, 'native_order': 53, 'unseated_in_native': []}, {'word': 'TANGATA', 'english_ordinal': 64, 'agrippa': 250, 'native_order': 42, 'unseated_in_native': []}, {'word': 'MANU', 'english_ordinal': 49, 'agrippa': 71, 'native_order': 27, 'unseated_in_native': []}, {'word': 'AHU', 'english_ordinal': 30, 'agrippa': 9, 'native_order': 17, 'unseated_in_native': []}, {'word': 'RAPANUI', 'english_ordinal': 80, 'agrippa': 191, 'native_order': 47, 'unseated_in_native': []}, {'word': 'HENUA', 'english_ordinal': 49, 'agrippa': 54, 'native_order': 26, 'unseated_in_native': []}, {'word': 'ARIKI', 'english_ordinal': 48, 'agrippa': 109, 'native_order': 25, 'unseated_in_native': []}, {'word': 'HAUA', 'english_ordinal': 31, 'agrippa': 10, 'native_order': 18, 'unseated_in_native': []}]
+93 hits []
+pages 6 351753 /home/hatch/workspace/your_files/THE-TAHITIAN-AND-RAPA-NUI-AUDIT-MAGVS.pdf

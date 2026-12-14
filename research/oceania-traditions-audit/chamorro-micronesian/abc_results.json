@@ -1,0 +1,251 @@
+{
+ "corpus_checks": {
+  "safford1903": {
+   "chars": 50036,
+   "words": 8553,
+   "sha256": "27dc624c2ca541ec",
+   "latte": 0,
+   "haligi_halige": 0,
+   "tasa": 0,
+   "puntan": 0,
+   "fuuna_variants": 0,
+   "taotao": 0,
+   "sakman": 0,
+   "spanish_numerals_uno_dos_tres": 1,
+   "old_numerals_hacha_hugua_tulu_lima": 0,
+   "chamorro_word": 1,
+   "spanish_word": 7,
+   "marianne_mariana": 4
+  },
+  "vonpreissig1918": {
+   "chars": 941076,
+   "words": 147852,
+   "sha256": "5e63e5b57fbcdddf",
+   "latte": 0,
+   "haligi_halige": 0,
+   "tasa": 7,
+   "puntan": 8,
+   "fuuna_variants": 0,
+   "taotao": 83,
+   "sakman": 0,
+   "spanish_numerals_uno_dos_tres": 101,
+   "old_numerals_hacha_hugua_tulu_lima": 3,
+   "chamorro_word": 68,
+   "spanish_word": 34,
+   "marianne_mariana": 7
+  }
+ },
+ "units": {
+  "chamorro-old-numerals-terms": 50,
+  "chamorro-spanish-loan-numerals": 41,
+  "marshallese-numerals-nav": 30,
+  "carolinian-numerals-nav": 24,
+  "navigation-terms": 22
+ },
+ "abc": {
+  "arm1_order_chamorro23plus": {
+   "notes": 951,
+   "max_tvd_vs_pooled": 0.1696,
+   "repeated_4note_phrases": 85,
+   "pitch_class_dist": {
+    "0": 52,
+    "1": 189,
+    "2": 62,
+    "3": 27,
+    "4": 19,
+    "5": 74,
+    "6": 82,
+    "7": 48,
+    "8": 78,
+    "9": 99,
+    "10": 176,
+    "11": 45
+   }
+  },
+  "arm2_value_agrippa_derived": {
+   "notes": 1005,
+   "max_tvd_vs_pooled": 0.2264,
+   "repeated_4note_phrases": 121,
+   "pitch_class_dist": {
+    "0": 10,
+    "1": 148,
+    "2": 82,
+    "3": 15,
+    "4": 178,
+    "5": 72,
+    "6": 106,
+    "7": 39,
+    "8": 211,
+    "9": 105,
+    "10": 39
+   }
+  },
+  "arm2_unseated_letters": 0,
+  "latin_filter_a_g": {
+   "notes": 335,
+   "max_tvd_vs_pooled": 0.3159,
+   "repeated_4note_phrases": 39,
+   "pitch_class_dist": {
+    "0": 148,
+    "1": 27,
+    "2": 15,
+    "3": 19,
+    "4": 72,
+    "5": 15,
+    "6": 39
+   }
+  }
+ },
+ "weighing_ordinal": {
+  "latte": {
+   "english_ordinal": 58,
+   "mod9": 4,
+   "is93": false
+  },
+  "haligi": {
+   "english_ordinal": 46,
+   "mod9": 1,
+   "is93": false
+  },
+  "tasa": {
+   "english_ordinal": 41,
+   "mod9": 5,
+   "is93": false
+  },
+  "puntan": {
+   "english_ordinal": 86,
+   "mod9": 5,
+   "is93": false
+  },
+  "etak": {
+   "english_ordinal": 37,
+   "mod9": 1,
+   "is93": false
+  },
+  "mattang": {
+   "english_ordinal": 76,
+   "mod9": 4,
+   "is93": false
+  },
+  "meddo": {
+   "english_ordinal": 41,
+   "mod9": 5,
+   "is93": false
+  },
+  "rebbelib": {
+   "english_ordinal": 55,
+   "mod9": 1,
+   "is93": false
+  },
+  "sakman": {
+   "english_ordinal": 59,
+   "mod9": 5,
+   "is93": false
+  },
+  "taotaomona": {
+   "english_ordinal": 115,
+   "mod9": 7,
+   "is93": false
+  },
+  "chamorro": {
+   "english_ordinal": 91,
+   "mod9": 1,
+   "is93": false
+  },
+  "marshallese": {
+   "english_ordinal": 113,
+   "mod9": 5,
+   "is93": false
+  },
+  "carolinian": {
+   "english_ordinal": 96,
+   "mod9": 6,
+   "is93": false
+  },
+  "refaluwasch": {
+   "english_ordinal": 117,
+   "mod9": 9,
+   "is93": false
+  },
+  "inafamaolek": {
+   "english_ordinal": 88,
+   "mod9": 7,
+   "is93": false
+  },
+  "kaveinga": {
+   "english_ordinal": 70,
+   "mod9": 7,
+   "is93": false
+  },
+  "palu": {
+   "english_ordinal": 50,
+   "mod9": 5,
+   "is93": false
+  },
+  "majel": {
+   "english_ordinal": 41,
+   "mod9": 5,
+   "is93": false
+  },
+  "guam": {
+   "english_ordinal": 42,
+   "mod9": 6,
+   "is93": false
+  },
+  "mariana": {
+   "english_ordinal": 57,
+   "mod9": 3,
+   "is93": false
+  }
+ },
+ "order_chamorro_seats": [
+  "'",
+  "a",
+  "\u00e5",
+  "b",
+  "ch",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h",
+  "i",
+  "k",
+  "l",
+  "m",
+  "n",
+  "\u00f1",
+  "ng",
+  "o",
+  "p",
+  "r",
+  "s",
+  "t",
+  "u",
+  "y"
+ ],
+ "order_mc_attested_letters": [
+  "a",
+  "b",
+  "c",
+  "d",
+  "e",
+  "f",
+  "g",
+  "h",
+  "i",
+  "j",
+  "k",
+  "l",
+  "m",
+  "n",
+  "o",
+  "p",
+  "r",
+  "s",
+  "t",
+  "u",
+  "v",
+  "w"
+ ]
+}
