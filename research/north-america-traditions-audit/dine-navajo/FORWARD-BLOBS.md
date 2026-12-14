@@ -21,3 +21,6 @@ Under the Authority of the Living Man, standing in his Reservation.
   vowel-tone chairs beside Diné 4→16→32 (zero-point method).
 
 93 — Live, Love, and let Love, Live.
+
+---
+*Wave-2 status note (2026-12-14, marked addition, original unrewritten): QB-NA4-1..6 was QUEUED → struck seat-and-locate, QUEUED 0; verdicts in research/blob-burn-down-wave2-2026-12-14/ALL-STATUSES.json.*

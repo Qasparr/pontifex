@@ -1,0 +1,2102 @@
+[
+ {
+  "id": "AF1-1",
+  "batch": "africa-s1-egyptian-coptic",
+  "name": "Book of the Dead native-script corpus entire",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: TLA/Thesaurus Linguae Aegyptiae and museum papyrus editions seat spells piecemeal; no open hieroglyphic dump entire under seatable licence (EC-31 gate as frozen).",
+  "forward": "Forward full-audit seat per recension; lift = open BD dump entire, then ABC arms.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF1-2",
+  "batch": "africa-s1-egyptian-coptic",
+  "name": "Pyramid Texts entire in native script",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: Sethe PD edition and Unis/Teti pyramid epigraphic publications; open machine-readable native-script corpus entire not seated.",
+  "forward": "Forward seat: utterance census by pyramid; lift = open corpus seat from Sethe apparatus.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF1-3",
+  "batch": "africa-s1-egyptian-coptic",
+  "name": "Demotic corpus arm",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: TLA Demotic dump exists as named in register; licence check is the seating step, not a gate proof against existence.",
+  "forward": "Forward full-audit seat: Demotic ABC arm beside hieroglyphic/Coptic; licence verified at seating.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF1-4",
+  "batch": "africa-s1-egyptian-coptic",
+  "name": "Hieratic corpus arm",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: hieratic papyri in museum/PD editions (e.g. Harris, Sallier); no open unified hieratic dump seated.",
+  "forward": "Forward seat: genre-split census; lift = open transcription corpus with hand/period tags.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF1-5",
+  "batch": "africa-s1-egyptian-coptic",
+  "name": "Bohairic liturgical Coptic corpus",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Bohairic liturgical texts and Coptic Bible Bohairic in open/PD editions (e.g. Horner PD edition).",
+  "forward": "Forward seat: Bohairic vs Sahidic dialect ABC.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF1-6",
+  "batch": "africa-s1-egyptian-coptic",
+  "name": "Shenoute corpus; Coptic Bible ABC",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: Sahidic/Bohairic Bible PD/open seats; Shenoute in modern critical editions (apparatus, exhibits only).",
+  "forward": "Forward seat: Bible ABC entire; Shenoute census of surviving vs reconstructed extent.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF1-7",
+  "batch": "africa-s1-egyptian-coptic",
+  "name": "ϥ=90 table variant provenance hunt (EC-23)",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located: Coptic numeral tables in PD grammars seat both variants; no single table seats the lineage entire.",
+  "forward": "Forward seat: table-by-table provenance census; falsifier = one pre-modern table seating the variant entire.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF1-8",
+  "batch": "africa-s1-egyptian-coptic",
+  "name": "Egyptian external frequency bank",
+  "status": "NOT-SEATED",
+  "tier": "DERIVED",
+  "one_line": "Gate: reasoning — no independent open Egyptian frequency bank located beside TLA; proof — register itself names replacement as future seating; falsifier/lift = independent bank seated with licence.",
+  "forward": "Lift: seat independent bank (museum corpus dump) then re-run; forward seat named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF1-9",
+  "batch": "africa-s1-egyptian-coptic",
+  "name": "Coffin Texts corpus seat (1,185 spells)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: de Buck PD-era apparatus and museum coffin publications; open native-script corpus entire not seated.",
+  "forward": "Forward seat: spell census by source coffin; lift = open corpus dump.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF1-10",
+  "batch": "africa-s1-egyptian-coptic",
+  "name": "Old Coptic / Ptolemaic Greek-letter experiments",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Old Coptic texts in PD/open scholarly editions and museum seats (e.g. Schmidt papyrus tradition).",
+  "forward": "Forward seat: vowel-notation diachrony audit beside Coptic seat.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB2-1",
+  "batch": "africa-s2-geez",
+  "name": "Knibb-basis TEI (lifts GK-36)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: Beta maṣāḥǝft TEI seated in audit (hashed, not redistributed); Knibb apparatus modern, exhibits only.",
+  "forward": "Forward seat: witness-alignment census; lift = licensed/open Knibb-basis alignment table.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB2-2",
+  "batch": "africa-s2-geez",
+  "name": "EOTCed vs ed1 variants",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: both editions named in audit apparatus; variant lists are exhibit-scale, no open collation seated.",
+  "forward": "Forward seat: variant census by chapter; lift = open collation file.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB2-3",
+  "batch": "africa-s2-geez",
+  "name": "Kebra labels+appendix seat",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Beta maṣāḥǝft TEI seat already hashed in audit; labels recountable from seated structure.",
+  "forward": "Forward seat: label/appendix census audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB2-4",
+  "batch": "africa-s2-geez",
+  "name": "Jubilees entire-survival pair",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Ge'ez Jubilees in open/PD editions and Beta maṣāḥǝft; Qumran fragments published record.",
+  "forward": "Forward seat: Henok-Jubilees survival-pair audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB2-5",
+  "batch": "africa-s2-geez",
+  "name": "Beta Israel reception",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published scholarship and community-published record; no single reception corpus entire.",
+  "forward": "Forward seat: canon-list census by community; restricted seats holder-published only.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB2-6",
+  "batch": "africa-s2-geez",
+  "name": "Ethiopic numerals in-corpus census",
+  "status": "COMPLETE",
+  "tier": "DERIVED",
+  "one_line": "Located: audit streams seated (Henok 69,984 fidäl letters; Kebra 135,544); order-8 zero already measured.",
+  "forward": "Forward seat: numeral census audit on seated streams.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB3-1",
+  "batch": "africa-s3-tifinagh",
+  "name": "Ancient-arm battery on reached glyph corpus",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — inscriptions dispersed, transliteration corpora not open entire; proof — audit ancient-arm gate; lift = open glyph corpus (RIL/Chabot digitised entire) seated.",
+  "forward": "Lift named; forward seat on seating.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB3-2",
+  "batch": "africa-s3-tifinagh",
+  "name": "Tuareg traditional corpus",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: published Tuareg texts and zgh witness seated in audit; traditional-script running corpus open entire not seated.",
+  "forward": "Forward seat: variant-split corpus census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB3-3",
+  "batch": "africa-s3-tifinagh",
+  "name": "Kabyle Latin-dress witness",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Kabyle Latin-script texts in open seats (Wikipedia/Wikisource kab).",
+  "forward": "Forward seat: Latin vs Tifinagh dress ABC pair.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB3-4",
+  "batch": "africa-s3-tifinagh",
+  "name": "Genre-split battery",
+  "status": "COMPLETE",
+  "tier": "DERIVED",
+  "one_line": "Located: seated corpus in audit folder; genre split recountable.",
+  "forward": "Forward seat: genre-split ABC audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB3-5",
+  "batch": "africa-s3-tifinagh",
+  "name": "Western decipherment frontier watch",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published proposals in scholarship; no consensus sign table seated.",
+  "forward": "Forward seat: proposal census; falsifier = consensus table adopted in open corpus.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB3-6",
+  "batch": "africa-s3-tifinagh",
+  "name": "Guanche/Canary seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published inscription corpora (Canary epigraphic record); extent closed only per island.",
+  "forward": "Forward seat: island-by-island census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB4-1",
+  "batch": "africa-s4-yoruba-ifa",
+  "name": "Licensed ẹsẹ corpus seat (lifts YI-32)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — modern editions in copyright, UNESCO ~800/Odù exact unknown; proof — audit CORPUS-SEAT gate; lift = licensed seat or holder-published open corpus.",
+  "forward": "Lift named; restricted gate never crossed.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB4-2",
+  "batch": "africa-s4-yoruba-ifa",
+  "name": "Bascom/Abímbọ́lá selection census as exhibits",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: both editions as exhibits (apparatus); counts exhibit-scale only.",
+  "forward": "Forward seat: selection census with extent coordinates printed.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB4-3",
+  "batch": "africa-s4-yoruba-ifa",
+  "name": "Fá/Afá + ʿilm al-raml direction",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located: published record both seats; no dated bridge document seated.",
+  "forward": "Forward seat: dated-attestation census; falsifier = pre-contact dated bridge.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB4-4",
+  "batch": "africa-s4-yoruba-ifa",
+  "name": "Dialect harmony seats",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published dialect descriptions; open dialect corpora piecemeal.",
+  "forward": "Forward seat: dialect-by-dialect harmony census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB4-5",
+  "batch": "africa-s4-yoruba-ifa",
+  "name": "Ajami Yorùbá stratum",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: published Ajami Yorùbá studies; no open corpus entire seated.",
+  "forward": "Forward seat: manuscript census; lift = digitised Ajami corpus seat.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB4-6",
+  "batch": "africa-s4-yoruba-ifa",
+  "name": "Diaspora corpora",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published record only; no open corpus entire, gates held.",
+  "forward": "Forward seat: published-record census; restricted lift = holder publication.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB5-1",
+  "batch": "africa-s5-mande-dan",
+  "name": "Sunjata native corpus seat under reached licence (MD-24)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — editions/recordings rights-held, oral performance boundary; proof — audit MD-24; lift = reached licence or holder-published open corpus.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB5-2",
+  "batch": "africa-s5-mande-dan",
+  "name": "Dan corpus seat, Vydrin corpus if released (MD-23)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — corpus holder-controlled; proof — audit MD-23 and ledger Dan door history; lift = Vydrin release under seatable licence.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB5-3",
+  "batch": "africa-s5-mande-dan",
+  "name": "PHOIBLE GM 1393 data rows / Bearth & Zemp 1967 entire (MD-35)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: PHOIBLE 2.0 open data rows; Bearth & Zemp 1967 apparatus exhibits.",
+  "forward": "Forward seat: row-by-row reconciliation census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB5-4",
+  "batch": "africa-s5-mande-dan",
+  "name": "Innes Mandinka texts battery",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Innes texts in library/Archive seats; extent closed by publication.",
+  "forward": "Forward seat: Mandinka ABC battery audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB5-5",
+  "batch": "africa-s5-mande-dan",
+  "name": "N'Ko corpus ABC arm native script entire",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: N'Ko Wikipedia/open texts; native-script corpus entire with tone dress not seated as one seat.",
+  "forward": "Forward seat: register-split ABC; lift = unified open N'Ko dump.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB5-6",
+  "batch": "africa-s5-mande-dan",
+  "name": "Kurukan Fuga 1998 reconstruction article by article",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published 1998 text and scholarship; article census desk-doable.",
+  "forward": "Forward seat: article-by-article audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB5-7",
+  "batch": "africa-s5-mande-dan",
+  "name": "Hunters' Charter seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published versions in scholarship; no single seat entire.",
+  "forward": "Forward seat: version census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB5-8",
+  "batch": "africa-s5-mande-dan",
+  "name": "Sosso-Bala / Niagassola custody record",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: UNESCO published record and scholarship; restricted ritual content not sought.",
+  "forward": "Forward seat: custody-record audit, published record only.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB6-1",
+  "batch": "africa-s6-hausa-igbo",
+  "name": "Tale/proverb ABC at scale",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located in part: Rattray 1913/Merrick PD seats in audit; at-scale open tale/proverb corpus not seated entire.",
+  "forward": "Forward seat: genre-split scale battery; lift = open corpus at scale.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB6-2",
+  "batch": "africa-s6-hausa-igbo",
+  "name": "Ajami corpus + arm",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — digitisation piecemeal, rights/archive dispersed; proof — audit CORPUS-SEAT §II; lift = open Ajami corpus dump seated.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB6-3",
+  "batch": "africa-s6-hausa-igbo",
+  "name": "Asma'u corpus",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: PD manuscripts/translations piecemeal; open corpus entire not seated.",
+  "forward": "Forward seat: tongue-by-tongue census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB6-4",
+  "batch": "africa-s6-hausa-igbo",
+  "name": "Kano Chronicle diplomatic",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: Palmer PD translation seat; Arabic diplomatic open text not seated entire.",
+  "forward": "Forward seat: diplomatic census; lift = open Arabic text seat.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB6-5",
+  "batch": "africa-s6-hausa-igbo",
+  "name": "Nsibidi strike",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published sign lists (Macgregor etc. PD); restricted seats holder-published only.",
+  "forward": "Forward seat: published-list census; gate held.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB6-6",
+  "batch": "africa-s6-hausa-igbo",
+  "name": "Igbo dialect corpora",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: open Igbo texts (ig wiki witness in audit); dialect corpora entire not seated.",
+  "forward": "Forward seat: dialect-split census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB7-1",
+  "batch": "africa-s7-swahili",
+  "name": "Tambuka full-text seat (lifts SW-11)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — full text not in PD/open seat reached; proof — audit SW-11 search record; lift = lawful PD full-text file seated.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB7-2",
+  "batch": "africa-s7-swahili",
+  "name": "Ajami-script corpus, abjad arms",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — Ajami-script running corpus not openly seated; proof — audit gate; lift = digitised Ajami corpus under seatable licence.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB7-3",
+  "batch": "africa-s7-swahili",
+  "name": "Hamziya 1652 earliest-text seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published scholarship/manuscript record; open text seat piecemeal.",
+  "forward": "Forward seat: dating-coordinate census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB7-4",
+  "batch": "africa-s7-swahili",
+  "name": "Inkishafi 70/73/77/79 recension census",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: seated PD recensions in audit (south 1,558w, north 1,251w).",
+  "forward": "Forward seat: recension census audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB7-5",
+  "batch": "africa-s7-swahili",
+  "name": "Sikujua Ajami corpus",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — manuscript/archive seat only; proof — beside QB7-2 Ajami gate; lift = digitised manuscript corpus seat.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB7-6",
+  "batch": "africa-s7-swahili",
+  "name": "Coastal letters in Portuguese archives",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: published catalogues/editions; open corpus entire not seated.",
+  "forward": "Forward seat: archive-by-archive census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB8A-1",
+  "batch": "africa-s8-click-phonation",
+  "name": "Licensed Taa/Ju/Dinka corpus → ABC arms",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — modern dictionaries/descriptions rights-held, exhibits only; proof — audit ABC gate; lift = licensed corpus seat for any one tongue.",
+  "forward": "Lift named per tongue.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB8A-2",
+  "batch": "africa-s8-click-phonation",
+  "name": "West ǃXoon 20-vs-25 series reconciliation",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: DoBeS published list; reconciliation census desk-doable from published seat.",
+  "forward": "Forward seat: series reconciliation audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB8A-3",
+  "batch": "africa-s8-click-phonation",
+  "name": "Counting-law review: segment-product courses above 31",
+  "status": "NOT-SEATED",
+  "tier": "CONSTRUCTED",
+  "one_line": "Gate: reasoning — founder verdict seat reserved, task bars re-asking; proof — audit §III and charter; lift = founder's ruling on segment-product courses.",
+  "forward": "Held for founder; not fired here.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB8A-4",
+  "batch": "africa-s8-click-phonation",
+  "name": "Dinka SE four-phonation seat-list",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: Remijsen & Manyang/Andersen published lists; SE list census desk-doable.",
+  "forward": "Forward seat: dialect seat-list census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB8A-5",
+  "batch": "africa-s8-click-phonation",
+  "name": "Ju closed seat list per dialect (Dickens/Snyman entire)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: Dickens/Snyman published apparatus exhibits; reconciliation desk-doable.",
+  "forward": "Forward seat: per-dialect closed-list census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF-C1",
+  "batch": "africa-charter-candidates",
+  "name": "Akan/Twi proverb corpus (charter §IV candidate)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: PD collections (Christaller era) and open Twi texts; corpus entire not seated.",
+  "forward": "Forward full-audit seat: Akan source strike.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF-C2",
+  "batch": "africa-charter-candidates",
+  "name": "Wolof candidate seat",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: open Wolof corpus seats and PD apparatus.",
+  "forward": "Forward full-audit seat: Wolof source strike.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF-C3",
+  "batch": "africa-charter-candidates",
+  "name": "Fulfulde Ajami candidate seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: published Ajami studies; open corpus entire not seated.",
+  "forward": "Forward seat: archive census before audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF-C4",
+  "batch": "africa-charter-candidates",
+  "name": "Somali gabay (oral poetry) candidate seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: published gabay collections/transcriptions; corpus entire not seated.",
+  "forward": "Forward seat: collection census, published record only.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF-C5",
+  "batch": "africa-charter-candidates",
+  "name": "Shona candidate seat",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: open Shona seats.",
+  "forward": "Forward full-audit seat: Shona source strike.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF-C6",
+  "batch": "africa-charter-candidates",
+  "name": "Zulu/Xhosa izibongo candidate seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: PD/open published collections; entire not seated.",
+  "forward": "Forward seat: published-collection census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF-C7",
+  "batch": "africa-charter-candidates",
+  "name": "Malagasy candidate seat",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: open Malagasy seats.",
+  "forward": "Forward full-audit seat: Malagasy source strike.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF-C8",
+  "batch": "africa-charter-candidates",
+  "name": "Nubian candidate seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: Old Nubian published corpora; modern open corpus piecemeal.",
+  "forward": "Forward seat: era-split census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF-C9",
+  "batch": "africa-charter-candidates",
+  "name": "Songhai chronicles (Tarikh al-Sudan) candidate seat",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Tarikh al-Sudan PD translation seats (Houdas era).",
+  "forward": "Forward full-audit seat: Songhai chronicles strike.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "AF-C10",
+  "batch": "africa-charter-candidates",
+  "name": "Timbuktu manuscript libraries corpus seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: published catalogues and digitisation projects; corpus entire not seated.",
+  "forward": "Forward seat: library-by-library census; custody gates held.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-O1-1",
+  "batch": "oceania-s1-maori",
+  "name": "Restricted seat lift: iwi-published open karakia/whakapapa",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — custodial restriction; proof — audit MA-35 gate; lift = iwi-published open seats.",
+  "forward": "Lift named; gate never crossed.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-O1-2",
+  "batch": "oceania-s1-maori",
+  "name": "Williams-order ORDER arm (ng after n)",
+  "status": "COMPLETE",
+  "tier": "DERIVED",
+  "one_line": "Located: seated Grey/witness corpus in audit; Williams order published.",
+  "forward": "Forward seat: ORDER-arm comparison audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-O1-3",
+  "batch": "oceania-s1-maori",
+  "name": "Mora-count vowel share recount",
+  "status": "COMPLETE",
+  "tier": "DERIVED",
+  "one_line": "Located: seated witness streams in audit.",
+  "forward": "Forward seat: mora-count audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-O1-4",
+  "batch": "oceania-s1-maori",
+  "name": "Waikato double-vowel witness seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: published Waikato texts; open witness entire piecemeal.",
+  "forward": "Forward seat: three-way length-marking census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-O1-5",
+  "batch": "oceania-s1-maori",
+  "name": "Best 1922/1924 PD seats whole (NZETC)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: NZETC PD texts (Best 1922/1924).",
+  "forward": "Forward seat: maramataka list census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-O1-6",
+  "batch": "oceania-s1-maori",
+  "name": "Te Paipera Tapu 1868 PD text seat",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Archive PD text seat as named.",
+  "forward": "Forward seat: Bible-register ABC audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-O1-7",
+  "batch": "oceania-s1-maori",
+  "name": "RANGINUI 93 bridge across triangle",
+  "status": "PARTED",
+  "tier": "CONSTRUCTED",
+  "one_line": "Located: leg weighings seated; no ATTESTED bank seats the bridge.",
+  "forward": "Forward seat: triangle weighing census, tier printed; falsifier = attested bank.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC2-1",
+  "batch": "oceania-s2-hawaiian",
+  "name": "Liliʻuokalani 1897 Kumulipo full text seat",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Archive PD seat (1897 Kumulipo).",
+  "forward": "Forward seat: Kumulipo re-census audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC2-2",
+  "batch": "oceania-s2-hawaiian",
+  "name": "Fuller Kumulipo OCR for empty-numbered lines",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: PD editions seated; OCR quality varies by scan.",
+  "forward": "Forward seat: line-census by edition.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC2-3",
+  "batch": "oceania-s2-hawaiian",
+  "name": "Hawaiian newspaper corpus (PD) aloha-seat dating",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Papakilo/nupepa PD corpus seats.",
+  "forward": "Forward seat: aloha attestation census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC2-4",
+  "batch": "oceania-s2-hawaiian",
+  "name": "Rotokas comparison, alphabet-floor zero-point",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located: both inventories attested in leg audits; Rotokas text corpus gate stands (QB7-1).",
+  "forward": "Forward seat: alphabet-floor comparison, inventory grade.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC3-1",
+  "batch": "oceania-s3-samoan-tongan",
+  "name": "ST-24 star-compass seat (32-point/fale fetu)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — source seat absent; proof — audit ST-24; lift = PD or custodial-published source seating the instrument entire.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC3-2",
+  "batch": "oceania-s3-samoan-tongan",
+  "name": "Baker scan seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: library/Archive Baker seats; clean running text not seated entire.",
+  "forward": "Forward seat: edition/scan census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC3-3",
+  "batch": "oceania-s3-samoan-tongan",
+  "name": "PD Tongan Bible stream, balanced court",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: PD Tongan Bible seats (Archive).",
+  "forward": "Forward seat: balanced-court ABC audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC4-B1",
+  "batch": "oceania-s4-tahitian-rapa-nui",
+  "name": "Rongorongo predictive-reading court",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — no predictive reading seated; proof — Vestigator decipherment gate TR-28/29/31; lift = predictive reading passing withheld passages.",
+  "forward": "Lift named; no decipherment claimed.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC4-B2",
+  "batch": "oceania-s4-tahitian-rapa-nui",
+  "name": "Henry full-text seat",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — lending restriction; proof — Vestigator Henry gate; lift = lawful PD Henry text file seated.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC4-B3",
+  "batch": "oceania-s4-tahitian-rapa-nui",
+  "name": "Mamari calendar vs Polynesian lunar month names",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located: Mamari tablet published sequences; month-name lists published.",
+  "forward": "Forward seat: sequence census, tier DERIVED printed.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC4-B4",
+  "batch": "oceania-s4-tahitian-rapa-nui",
+  "name": "Tupaia chart island-list reconciliation 130/74",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: chart published seats and reader lists.",
+  "forward": "Forward seat: reader-by-reader census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC4-B5",
+  "batch": "oceania-s4-tahitian-rapa-nui",
+  "name": "Moai transport context-find watch",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published experimental/archaeological record.",
+  "forward": "Forward seat: context-find census watch.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-OC5-1",
+  "batch": "oceania-s5-fijian-melanesian",
+  "name": "PD Fijian Bible/Hazlewood running text entire",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Archive PD Fijian Bible/Hazlewood seats.",
+  "forward": "Forward seat: ABC re-run audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-OC5-2",
+  "batch": "oceania-s5-fijian-melanesian",
+  "name": "Vanuatu 112-vs-138 seat-list reconciliation",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published Vanuatu lists (François et al. CC-BY in audit).",
+  "forward": "Forward seat: seat-list reconciliation census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-OC5-3",
+  "batch": "oceania-s5-fijian-melanesian",
+  "name": "Solomon seat-list by nation-vs-archipelago",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published Solomon lists.",
+  "forward": "Forward seat: unit-split census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-OC5-4",
+  "batch": "oceania-s5-fijian-melanesian",
+  "name": "Degei/kalou-vu regional map from PD seats",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: PD seats in audit authorities.",
+  "forward": "Forward seat: regional census map, published record only.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-OC5-5",
+  "batch": "oceania-s5-fijian-melanesian",
+  "name": "Bislama/Pijin PD/early text seats",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: early published texts; open corpus entire not seated.",
+  "forward": "Forward seat: era-split census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-OC5-6",
+  "batch": "oceania-s5-fijian-melanesian",
+  "name": "iu diphthong describer reconciliation",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published descriptions both analyses.",
+  "forward": "Forward seat: describer census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC6-QB6-1",
+  "batch": "oceania-s6-aboriginal-australian",
+  "name": "Custodial corpus seat entire",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — custodial restriction; proof — audit CORPUS-SEAT gate; lift = custodian-published open corpus under owner-stated licence.",
+  "forward": "Lift named; gate never crossed.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC6-QB6-2",
+  "batch": "oceania-s6-aboriginal-australian",
+  "name": "Modern-orthography running text (Warlpiri/Pitjantjatjara)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: published modern-orthography texts; licence coordinate per seat.",
+  "forward": "Forward seat: licence census; lift per corpus = owner-stated licence.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC6-QB6-3",
+  "batch": "oceania-s6-aboriginal-australian",
+  "name": "Torres Strait Islander traditions seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published record seats; restricted gates held.",
+  "forward": "Forward full-audit seat: Torres Strait strike.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC6-QB6-4",
+  "batch": "oceania-s6-aboriginal-australian",
+  "name": "Tasmanian languages door",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published record and community-published seats (palawa kani).",
+  "forward": "Forward seat: published-record census; holder authority printed.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC7-QB7-1",
+  "batch": "oceania-s7-papuan",
+  "name": "Rotokas text battery, open text licence",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — text rights/licence not reached; proof — ABC-ANALYSIS §II; lift = open-licensed Rotokas text seated.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC7-QB7-2",
+  "batch": "oceania-s7-papuan",
+  "name": "Larger Tok Pisin corpus seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: Tok Pisin open texts (tpi wiki); larger balanced corpus not seated entire.",
+  "forward": "Forward seat: register-split scale battery.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC7-3",
+  "batch": "oceania-s7-papuan",
+  "name": "Kilivila dictionary court (teytu year/yam)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: published Kilivila lexical seats; dictionary court not yet seated at desk.",
+  "forward": "Forward seat: dictionary census; blob named here, marked not vanished.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC8-B1",
+  "batch": "oceania-s8-chamorro-micronesian",
+  "name": "Gladwin/Lewis licensed full-text seat",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — copyright apparatus; proof — blob as frozen 'licensed'; lift = licensed seat or PD substitute seating same record.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC8-B2",
+  "batch": "oceania-s8-chamorro-micronesian",
+  "name": "Hornbostel Bishop Museum digitization",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: Bishop Museum published/digitised seats.",
+  "forward": "Forward seat: digitisation census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC8-B3",
+  "batch": "oceania-s8-chamorro-micronesian",
+  "name": "Marshallese/Carolinian running open text ABC at scale",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: open Marshallese/Carolinian texts.",
+  "forward": "Forward seat: scale battery on seated registers.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC8-B4",
+  "batch": "oceania-s8-chamorro-micronesian",
+  "name": "Te lapa instrumental record",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published navigation scholarship.",
+  "forward": "Forward seat: record census, DESCRIBED tier held.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC8-B5",
+  "batch": "oceania-s8-chamorro-micronesian",
+  "name": "Latte function variance across sets",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published archaeological record by site.",
+  "forward": "Forward seat: site-by-site census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "OC8-B6",
+  "batch": "oceania-s8-chamorro-micronesian",
+  "name": "Chamorro Spanish-% denominator census (von Preissig)",
+  "status": "COMPLETE",
+  "tier": "DERIVED",
+  "one_line": "Located: von Preissig dictionary PD/library seat.",
+  "forward": "Forward seat: denominator census audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA1-1",
+  "batch": "south-america-s1-quechua-khipu",
+  "name": "Restricted seat lift: holder-published ceremonial/khipu",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — custodial restriction; proof — audit gate; lift = holder-published open seats.",
+  "forward": "Lift named; gate never crossed.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA1-2",
+  "batch": "south-america-s1-quechua-khipu",
+  "name": "Ayacucho witness beside Cusco; khipu/kipu counted",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: open Ayacucho/Cusco texts (qu wiki registers).",
+  "forward": "Forward seat: variety-pair census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA1-3",
+  "batch": "south-america-s1-quechua-khipu",
+  "name": "Holguín Vocabulario 1608 PD seat whole",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Archive PD Holguín seats.",
+  "forward": "Forward seat: marking census audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA1-4",
+  "batch": "south-america-s1-quechua-khipu",
+  "name": "Huarochirí Quechua text seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: published transcriptions apparatus; open Quechua text seat piecemeal.",
+  "forward": "Forward seat: layer census; lift = open transcription seated.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA1-5",
+  "batch": "south-america-s1-quechua-khipu",
+  "name": "Khipu Database Project open data seat",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Khipu Database Project open data as named.",
+  "forward": "Forward seat: knot-place census audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA1-6",
+  "batch": "south-america-s1-quechua-khipu",
+  "name": "Five-vowel party corpus (Academia Mayor dress)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: Academia Mayor published texts; open corpus piecemeal.",
+  "forward": "Forward seat: dress-split census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA1-7",
+  "batch": "south-america-s1-quechua-khipu",
+  "name": "ALPAKA 93 beside Aymara camelid weighings",
+  "status": "PARTED",
+  "tier": "CONSTRUCTED",
+  "one_line": "Located: leg weighings seated; no attested bank.",
+  "forward": "Forward seat: camelid weighing census, tier printed.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA1-8",
+  "batch": "south-america-s1-quechua-khipu",
+  "name": "Ollantay PD text seat (Markham/Gutenberg)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Gutenberg/Markham PD seats.",
+  "forward": "Forward seat: verse-economy audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA2-1",
+  "batch": "south-america-s2-aymara",
+  "name": "Larger unified corpus seat for ABC (AY-33)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: open Aymara texts; unified seat not seated.",
+  "forward": "Forward seat: register census; lift = unified open dump.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA2-2",
+  "batch": "south-america-s2-aymara",
+  "name": "Bertonio Aymara-column separation 1612",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Archive PD Bertonio seat.",
+  "forward": "Forward seat: column-separation audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA2-3",
+  "batch": "south-america-s2-aymara",
+  "name": "-wa court morpheme by morpheme",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located: published grammars both analyses.",
+  "forward": "Forward seat: morpheme census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA2-4",
+  "batch": "south-america-s2-aymara",
+  "name": "Guzmán de Rojas IDRC-MR66e full seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: IDRC document record; open full seat piecemeal.",
+  "forward": "Forward seat: model recomputation census; lift = full open seat.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA2-5",
+  "batch": "south-america-s2-aymara",
+  "name": "Gesture replication beyond northern Chile",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — evidence does not exist in reached record; proof — audit AY-19 coordinate; lift = published replication study.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA2-6",
+  "batch": "south-america-s2-aymara",
+  "name": "Puquina Oré 1607 PD seat",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Archive PD Oré seat.",
+  "forward": "Forward seat: Puquina attestation census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA2-7",
+  "batch": "south-america-s2-aymara",
+  "name": "KAMISARAKI 93 beside Quechua greetings",
+  "status": "PARTED",
+  "tier": "CONSTRUCTED",
+  "one_line": "Located: leg weighings; no attested bank.",
+  "forward": "Forward seat: greeting weighing census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA2-8",
+  "batch": "south-america-s2-aymara",
+  "name": "Restricted lift: holder-published open seats (AY-35)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — custodial restriction; proof — audit AY-35; lift = holder publication.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA3-1",
+  "batch": "south-america-s3-guarani-tupi",
+  "name": "Restricted lift: Mbyá-published Ayvu Rapyta (GT-18)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — custodial/sacred restriction; proof — audit GT-18; lift = Mbyá-published open seats.",
+  "forward": "Lift named; gate never crossed.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA3-2",
+  "batch": "south-america-s3-guarani-tupi",
+  "name": "Montoya tomo II/III PD seats",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Archive PD Montoya seats.",
+  "forward": "Forward seat: nasal-marking census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA3-3",
+  "batch": "south-america-s3-guarani-tupi",
+  "name": "Figueira Arte 1621 PD seat",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Archive PD Figueira seat.",
+  "forward": "Forward seat: two-grammar census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA3-4",
+  "batch": "south-america-s3-guarani-tupi",
+  "name": "Nheengatu open witness seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: open Nheengatu texts (yrl wiki).",
+  "forward": "Forward seat: witness census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA3-5",
+  "batch": "south-america-s3-guarani-tupi",
+  "name": "Jopara corpus seat, code-mixing counted",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located in part: published Jopara corpora/studies; open counted corpus not seated entire.",
+  "forward": "Forward seat: mixing census; lift = open corpus seat.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA3-6",
+  "batch": "south-america-s3-guarani-tupi",
+  "name": "Mbya/Ñandeva/Kaiowá variety witness seats",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: published variety texts.",
+  "forward": "Forward seat: variety-split census; restricted gates held.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA3-7",
+  "batch": "south-america-s3-guarani-tupi",
+  "name": "PARAGUÁI/ÑE'ẼY 93 ordinal-33",
+  "status": "PARTED",
+  "tier": "CONSTRUCTED",
+  "one_line": "Located: leg weighings; no attested bank.",
+  "forward": "Forward seat: official-tongue weighing census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA4-1",
+  "batch": "south-america-s4-mapudungun",
+  "name": "Restricted lift: holder-published ngillatun/machi (MD-35)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — custodial restriction; proof — audit MD-35; lift = holder-published open seats.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA4-2",
+  "batch": "south-america-s4-mapudungun",
+  "name": "CHM corpus terms verified, historical seat 1606-1930",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: CHM corpus record as named; terms verification is seating step.",
+  "forward": "Forward seat: terms census then century count.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA4-3",
+  "batch": "south-america-s4-mapudungun",
+  "name": "Witness reseat without Kaweskar dialogue/formulae",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located: seated witness in audit; reseat recountable.",
+  "forward": "Forward seat: reseated ORDER-arm audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA4-4",
+  "batch": "south-america-s4-mapudungun",
+  "name": "Huilliche seat entire (published record)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: published Huilliche record; corpus entire not seated.",
+  "forward": "Forward seat: attestation census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA4-5",
+  "batch": "south-america-s4-mapudungun",
+  "name": "Coña 1930 PD-status verification and seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: Coña 1930 published seat; status verification coordinate printed.",
+  "forward": "Forward seat: status census; restricted content gates held.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA4-6",
+  "batch": "south-america-s4-mapudungun",
+  "name": "Raguileo-order ORDER arm",
+  "status": "COMPLETE",
+  "tier": "DERIVED",
+  "one_line": "Located: published Raguileo order; seated witness in audit.",
+  "forward": "Forward seat: ORDER-arm comparison audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA4-7",
+  "batch": "south-america-s4-mapudungun",
+  "name": "Speaker-count court entire",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published census/survey seats.",
+  "forward": "Forward seat: measure-split census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA5-1",
+  "batch": "south-america-s5-amazonian",
+  "name": "Yanomami running-text corpus if community-published",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — community publication condition unmet in reached record; proof — blob condition itself + audit gate; lift = community-published open corpus.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA5-2",
+  "batch": "south-america-s5-amazonian",
+  "name": "Shipibo community-published text corpus",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — robots/licence boundary; proof — blob terms; lift = licensed/open community seat.",
+  "forward": "Lift named; robots never crossed.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA5-3",
+  "batch": "south-america-s5-amazonian",
+  "name": "Kené symmetry census if peer/community-published (AM-31)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — publication condition + custodial design rights; proof — audit AM-31; lift = peer/community-published census corpus.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA5-4",
+  "batch": "south-america-s5-amazonian",
+  "name": "Pano-Tacanan proof seat watch (AM-25)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published comparative record.",
+  "forward": "Forward seat: proof-seat census watch.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA5-5",
+  "batch": "south-america-s5-amazonian",
+  "name": "Yanomami population unified census watch (AM-05)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published census seats by country.",
+  "forward": "Forward seat: measure-split census watch.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA5-6",
+  "batch": "south-america-s5-amazonian",
+  "name": "Ayahuasca clinical-trial registry update (AM-33)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: public trial registries.",
+  "forward": "Forward seat: registry census audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA6-1",
+  "batch": "south-america-s6-muisca-chibcha",
+  "name": "Clean Confessionario transcription re-run",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located: Confessionario published seat in audit; clean transcription piecemeal.",
+  "forward": "Forward seat: transcription census then re-run.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA6-2",
+  "batch": "south-america-s6-muisca-chibcha",
+  "name": "Williams-style variant order arm (bozha/mhuyca)",
+  "status": "COMPLETE",
+  "tier": "DERIVED",
+  "one_line": "Located: seated Muisca witness in audit.",
+  "forward": "Forward seat: variant-order audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA6-3",
+  "batch": "south-america-s6-muisca-chibcha",
+  "name": "Duquesne 1795 PD seat count",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Archive/library PD Duquesne seat.",
+  "forward": "Forward seat: seat-count audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA6-4",
+  "batch": "south-america-s6-muisca-chibcha",
+  "name": "U'wa living-kin comparison seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: published U'wa record.",
+  "forward": "Forward seat: comparison census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA6-5",
+  "batch": "south-america-s6-muisca-chibcha",
+  "name": "Choachí stone glyph court",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published Choachí record.",
+  "forward": "Forward seat: glyph census, honesty court.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA7-1",
+  "batch": "south-america-s7-wayuu",
+  "name": "Spanish-free Wayuunaiki corpus seat + ABC re-run",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: open Wayuunaiki texts; Spanish-free seat entire not seated.",
+  "forward": "Forward seat: register census; lift = openly licensed corpus.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA7-2",
+  "batch": "south-america-s7-wayuu",
+  "name": "Clan census seat, eirruku list holders' record",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published eirruku lists.",
+  "forward": "Forward seat: list census by source.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA7-3",
+  "batch": "south-america-s7-wayuu",
+  "name": "Speaker-measure court Colombia/Venezuela",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published census seats both nations.",
+  "forward": "Forward seat: measure-split census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA7-4",
+  "batch": "south-america-s7-wayuu",
+  "name": "Wider seat-word 93 sweep ordinal-20 (WA-35)",
+  "status": "PARTED",
+  "tier": "CONSTRUCTED",
+  "one_line": "Located: published clan/place lists.",
+  "forward": "Forward seat: sweep census, tier printed.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA7-5",
+  "batch": "south-america-s7-wayuu",
+  "name": "Dialect witness pair Wüinpümüin/Wopümüin",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located in part: published dialect witnesses.",
+  "forward": "Forward seat: pair census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA7-6",
+  "batch": "south-america-s7-wayuu",
+  "name": "Numeral court shikii/miirü loan history",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: published Wayuunaiki dictionary seats.",
+  "forward": "Forward seat: numeral census audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA7-7",
+  "batch": "south-america-s7-wayuu",
+  "name": "Restricted lift: holder-published dream/law (WA-36)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — custodial restriction; proof — audit WA-36; lift = holder-published open seats.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA8-1",
+  "batch": "south-america-s8-tehuelche-southern",
+  "name": "Bridges headword count, lawful open digitisation",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: Bridges dictionary library seats; open digitisation piecemeal.",
+  "forward": "Forward seat: headword census; lift = open digitisation seated.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA8-2",
+  "batch": "south-america-s8-tehuelche-southern",
+  "name": "Running-text ABC if community-licensed text publishes",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — licence/publication condition unmet; proof — blob condition; lift = community-licensed running text.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA8-3",
+  "batch": "south-america-s8-tehuelche-southern",
+  "name": "Haush/Teushen Chon seats, family table entire",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published Chon record.",
+  "forward": "Forward seat: family-table census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA8-4",
+  "batch": "south-america-s8-tehuelche-southern",
+  "name": "Kawesqar southern seat vs Yaghan isolate claim",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published Kawesqar/Yaghan record.",
+  "forward": "Forward seat: link-court census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA8-5",
+  "batch": "south-america-s8-tehuelche-southern",
+  "name": "Schmid 1910 Tehuelche treatises PD seat",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Archive PD Schmid seats.",
+  "forward": "Forward seat: vowel-analysis census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA8-6",
+  "batch": "south-america-s8-tehuelche-southern",
+  "name": "Census series 2022/2024 reconciliation, three peoples",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published census seats.",
+  "forward": "Forward seat: series census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "NA1-1",
+  "batch": "north-america-s1-maya",
+  "name": "Vowel-blob: Yucatec 20 nuclei (5x4) to vowel ledger",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located: published Yucatec inventory seats in audit.",
+  "forward": "Forward seat: vowel-ledger entry census; counting-law coordinate printed.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "NA1-2",
+  "batch": "north-america-s1-maya",
+  "name": "Zero-blob: placeholder to cardinal stages, number ledger",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published Maya numeral record.",
+  "forward": "Forward seat: stage census audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "NA1-3",
+  "batch": "north-america-s1-maya",
+  "name": "Syllabary-blob: ~80 syllables vs Cherokee 85/86",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: both audits seated; sign lists published.",
+  "forward": "Forward seat: syllabary comparison census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "NA1-4",
+  "batch": "north-america-s1-maya",
+  "name": "Venus-blob: 584/583.92 correction practice",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: published Dresden Codex seats.",
+  "forward": "Forward seat: correction-practice audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "NA1-5",
+  "batch": "north-america-s1-maya",
+  "name": "Burning-blob: Maní 1562 beside book-destruction seats",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published Maní record and comparative seats.",
+  "forward": "Forward seat: destruction-seat census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "NA1-6",
+  "batch": "north-america-s1-maya",
+  "name": "Largest-language blob: census-year parting as method (MA-02)",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located: published census seats.",
+  "forward": "Forward seat: method census across legs.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA2-1",
+  "batch": "north-america-s2-nahuatl",
+  "name": "Florentine Codex Nahuatl column whole (Getty open)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Getty open Florentine Codex data as named.",
+  "forward": "Forward seat: column-count audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA2-2",
+  "batch": "north-america-s2-nahuatl",
+  "name": "Cantares Mexicanos transcription seat (TEMOA licence)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: UNAM TEMOA record as named; licence verification seating step.",
+  "forward": "Forward seat: licence census then cuicatl count.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA2-3",
+  "batch": "north-america-s2-nahuatl",
+  "name": "Molina entry-by-entry count OCR+folio court",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located: Molina PD seats; OCR piecemeal.",
+  "forward": "Forward seat: folio census audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA2-4",
+  "batch": "north-america-s2-nahuatl",
+  "name": "Classical-only corpus seat + ABC re-run",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: PD classical texts; unified seat piecemeal.",
+  "forward": "Forward seat: register-split ABC.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA2-5",
+  "batch": "north-america-s2-nahuatl",
+  "name": "Variety witness pair Huasteca vs Central",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located in part: open variety texts.",
+  "forward": "Forward seat: pair census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA2-6",
+  "batch": "north-america-s2-nahuatl",
+  "name": "Wider seat-word 93 sweep ordinal-19 (NA-35)",
+  "status": "PARTED",
+  "tier": "CONSTRUCTED",
+  "one_line": "Located: published altepetl/day-sign lists.",
+  "forward": "Forward seat: sweep census, tier printed.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA2-7",
+  "batch": "north-america-s2-nahuatl",
+  "name": "Restricted lift: holder-published ceremonial/calendar (NA-36)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — custodial restriction; proof — audit NA-36; lift = holder-published open seats.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA3-1",
+  "batch": "north-america-s3-cherokee",
+  "name": "Phoenix OCR open seat + 30%-column recount",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: LOC Phoenix seats; open OCR bulk piecemeal.",
+  "forward": "Forward seat: OCR census then recount.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA3-2",
+  "batch": "north-america-s3-cherokee",
+  "name": "Literacy census court",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published counts; settler bank not seated.",
+  "forward": "Forward seat: bank census; falsifier = seated comparable bank.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA3-3",
+  "batch": "north-america-s3-cherokee",
+  "name": "mv-drop documentary seat 1825/1827/1828",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published Worcester/type record.",
+  "forward": "Forward seat: documentary census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA3-4",
+  "batch": "north-america-s3-cherokee",
+  "name": "Speaker-measure court tribal rolls vs Ethnologue",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published rolls/Ethnologue seats.",
+  "forward": "Forward seat: measure-split census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA3-5",
+  "batch": "north-america-s3-cherokee",
+  "name": "Hand-form seat Sequoyah original vs print order",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: published hand-form record.",
+  "forward": "Forward seat: form census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA3-6",
+  "batch": "north-america-s3-cherokee",
+  "name": "Wider seat-word 93 sweep ordinal-85 (CS-35)",
+  "status": "PARTED",
+  "tier": "CONSTRUCTED",
+  "one_line": "Located: published place/clan lists.",
+  "forward": "Forward seat: sweep census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA3-7",
+  "batch": "north-america-s3-cherokee",
+  "name": "Restricted lift: holder-published open seats (CS-36)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — custodial restriction; proof — audit CS-36; lift = holder publication.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA4-1",
+  "batch": "north-america-s4-dine",
+  "name": "Diné-edited prose corpus seat + ABC re-run",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: open Diné texts (nv wiki witness in audit).",
+  "forward": "Forward seat: register census; lift = Diné-edited open corpus.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA4-2",
+  "batch": "north-america-s4-dine",
+  "name": "Young & Morgan licensed/PD excerpt seat",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — copyright seat; proof — blob 'licensed/PD excerpt' condition; lift = licensed excerpt seat.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA4-3",
+  "batch": "north-america-s4-dine",
+  "name": "Code-dictionary transcription court 411 terms vs 1945",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published code-dictionary record.",
+  "forward": "Forward seat: entry census audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA4-4",
+  "batch": "north-america-s4-dine",
+  "name": "Tone-contour corpus court aá/áa patterns (DN-05)",
+  "status": "COMPLETE",
+  "tier": "DERIVED",
+  "one_line": "Located: seated nv witness in audit.",
+  "forward": "Forward seat: contour census audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA4-5",
+  "batch": "north-america-s4-dine",
+  "name": "Speaker-count time series ACS table (DN-21)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published ACS seats.",
+  "forward": "Forward seat: series census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA4-6",
+  "batch": "north-america-s4-dine",
+  "name": "Apachean comparison Western Apache/Mescalero chairs",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located: published Apachean inventories.",
+  "forward": "Forward seat: chair comparison census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA5-1",
+  "batch": "north-america-s5-lakota",
+  "name": "Larger reference-tail-free Lakota corpus ABC re-run",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: open Lakota texts (lkt wiki).",
+  "forward": "Forward seat: clean-corpus census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA5-2",
+  "batch": "north-america-s5-lakota",
+  "name": "Speaker-measure court fluent/L1/L2 (LK-06/33)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published speaker seats.",
+  "forward": "Forward seat: measure-split census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA5-3",
+  "batch": "north-america-s5-lakota",
+  "name": "Winter-count glyph census, eight Smithsonian counts",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: Smithsonian published winter counts.",
+  "forward": "Forward seat: per-count glyph census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA5-4",
+  "batch": "north-america-s5-lakota",
+  "name": "Wider seat-word sweep band/place names (LK-35)",
+  "status": "PARTED",
+  "tier": "CONSTRUCTED",
+  "one_line": "Located: published band/place lists.",
+  "forward": "Forward seat: sweep census, tier printed.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA5-5",
+  "batch": "north-america-s5-lakota",
+  "name": "Dialect witness triple l/d/n counted apart",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located in part: open dialect texts.",
+  "forward": "Forward seat: triple census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA5-6",
+  "batch": "north-america-s5-lakota",
+  "name": "Orthography court 11 systems letter-by-letter",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published orthography record.",
+  "forward": "Forward seat: system census audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA5-7",
+  "batch": "north-america-s5-lakota",
+  "name": "Restricted lift holder-published open seats (LK-36)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — custodial restriction; proof — audit LK-36; lift = holder publication.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA6-1",
+  "batch": "north-america-s6-haudenosaunee-anishinaabe",
+  "name": "Hale 1883 vs Newhouse 1885 vs Chiefs c.1900 article court",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published version seats.",
+  "forward": "Forward seat: article-division census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA6-2",
+  "batch": "north-america-s6-haudenosaunee-anishinaabe",
+  "name": "Eclipse-seat archaeology update (HA-04/05/06)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published archaeology/astronomy record.",
+  "forward": "Forward seat: update census watch.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA6-3",
+  "batch": "north-america-s6-haudenosaunee-anishinaabe",
+  "name": "Wampum belt published-data census (HA-12/13)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published belt record; restricted gates held.",
+  "forward": "Forward seat: published-data census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA6-4",
+  "batch": "north-america-s6-haudenosaunee-anishinaabe",
+  "name": "Framers'-papers documentary sweep clause by clause (HA-16)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published Framers' papers seats (Founders Online).",
+  "forward": "Forward seat: clause census audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA6-5",
+  "batch": "north-america-s6-haudenosaunee-anishinaabe",
+  "name": "Ojibwe dialect speaker-measure court (HA-25/26)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published census seats.",
+  "forward": "Forward seat: measure-split census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA6-6",
+  "batch": "north-america-s6-haudenosaunee-anishinaabe",
+  "name": "Doodem lists by community and era (HA-27)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published doodem lists.",
+  "forward": "Forward seat: list census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA6-7",
+  "batch": "north-america-s6-haudenosaunee-anishinaabe",
+  "name": "Mohawk orthography-variant ABC re-run (HA-31/34)",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located in part: open Mohawk texts.",
+  "forward": "Forward seat: variant-split ABC.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA6-8",
+  "batch": "north-america-s6-haudenosaunee-anishinaabe",
+  "name": "Wider seat-word 93 sweep clan/place (HA-35)",
+  "status": "PARTED",
+  "tier": "CONSTRUCTED",
+  "one_line": "Located: published clan/place lists.",
+  "forward": "Forward seat: sweep census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA7-1",
+  "batch": "north-america-s7-inuit-yupik",
+  "name": "Yup'ik + Unangan open running-text corpus seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: open Yup'ik/Unangan texts.",
+  "forward": "Forward seat: register census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA7-2",
+  "batch": "north-america-s7-inuit-yupik",
+  "name": "Nunavut Hansard sample seat CC BY 4.0",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Nunavut Hansard open seat as named.",
+  "forward": "Forward seat: sample census audit.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA7-3",
+  "batch": "north-america-s7-inuit-yupik",
+  "name": "Snow/ice term lists whole per dialect (SIKU)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: SIKU published lists as named.",
+  "forward": "Forward seat: unit-split recount census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA7-4",
+  "batch": "north-america-s7-inuit-yupik",
+  "name": "Speaker-measure court three nations",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published census seats.",
+  "forward": "Forward seat: measure-split census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA7-5",
+  "batch": "north-america-s7-inuit-yupik",
+  "name": "Wider 93 sweep + syllabics bank if holders publish (IU-35)",
+  "status": "PARTED",
+  "tier": "CONSTRUCTED",
+  "one_line": "Located: published place/clan lists; syllabics bank not seated.",
+  "forward": "Forward seat: sweep census; bank lift = holder publication.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA7-6",
+  "batch": "north-america-s7-inuit-yupik",
+  "name": "Nunavik ai-column + dialect extras chart court",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published syllabics charts.",
+  "forward": "Forward seat: chart census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA7-7",
+  "batch": "north-america-s7-inuit-yupik",
+  "name": "Restricted lift holder-published open seats (IU-36)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — custodial restriction; proof — audit IU-36; lift = holder publication.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA8-1",
+  "batch": "north-america-s8-tlingit-haida-mikmaq",
+  "name": "Tlingit/Haida prose corpus seat + ABC re-run",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in part: open Tlingit/Haida texts.",
+  "forward": "Forward seat: prose census; lift = openly licensed corpus.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA8-2",
+  "batch": "north-america-s8-tlingit-haida-mikmaq",
+  "name": "Glyph catalogue court Miawpukek/Schmidt-Marshall",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published glyph catalogues.",
+  "forward": "Forward seat: type census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA8-3",
+  "batch": "north-america-s8-tlingit-haida-mikmaq",
+  "name": "Pre-contact depth court petroglyph/glyph table",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published petroglyph/glyph record.",
+  "forward": "Forward seat: correspondence census, honesty court.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA8-4",
+  "batch": "north-america-s8-tlingit-haida-mikmaq",
+  "name": "Speaker-measure court three tongues one table",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published census/elder seats.",
+  "forward": "Forward seat: measure-split census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA8-5",
+  "batch": "north-america-s8-tlingit-haida-mikmaq",
+  "name": "Skidegate vs Northern Haida inventory pair",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published inventory seats.",
+  "forward": "Forward seat: pair census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA8-6",
+  "batch": "north-america-s8-tlingit-haida-mikmaq",
+  "name": "Wider seat-word 93 sweep clan/place/glyph (THM-34)",
+  "status": "PARTED",
+  "tier": "CONSTRUCTED",
+  "one_line": "Located: published name lists.",
+  "forward": "Forward seat: sweep census.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-NA8-7",
+  "batch": "north-america-s8-tlingit-haida-mikmaq",
+  "name": "Restricted lift holder-published crest/language (THM-35)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — custodial restriction; proof — audit THM-35; lift = holder-published open seats.",
+  "forward": "Lift named.",
+  "was": "QUEUED"
+ }
+]

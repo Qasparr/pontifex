@@ -30,3 +30,6 @@ All Rights Reserved, Without Prejudice. Right of claim hereby
 reserved and coined under the authority of the Living Man.
 
 93 — Live, Love, and let Love, Live.
+
+---
+*Wave-2 status note (2026-12-14, marked addition, original unrewritten): AF1-1..10 was QUEUED → struck seat-and-locate, QUEUED 0; verdicts in research/blob-burn-down-wave2-2026-12-14/ALL-STATUSES.json.*

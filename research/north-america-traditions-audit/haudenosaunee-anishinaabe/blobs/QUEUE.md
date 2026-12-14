@@ -10,3 +10,6 @@
 - QB-NA6-8 seat-word 93 sweep (HA-35)
 
 93 — Live, Love, and let Love, Live.
+
+---
+*Wave-2 status note (2026-12-14, marked addition, original unrewritten): QB-NA6-1..8 was QUEUED → struck seat-and-locate, QUEUED 0; verdicts in research/blob-burn-down-wave2-2026-12-14/ALL-STATUSES.json.*

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "QB-SA5-1",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — community publication condition unmet in reached record; proof — blob condition itself + audit gate; lift = community-published open corpus.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA5-2",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — robots/licence boundary; proof — blob terms; lift = licensed/open community seat.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA5-3",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "Gate: reasoning — publication condition + custodial design rights; proof — audit AM-31; lift = peer/community-published census corpus.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA5-4",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published comparative record.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA5-5",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: published census seats by country.",
+  "was": "QUEUED"
+ },
+ {
+  "id": "QB-SA5-6",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: public trial registries.",
+  "was": "QUEUED"
+ }
+]

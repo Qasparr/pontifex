@@ -15,3 +15,46 @@ ABC: native arms UNBUILT everywhere; scoped Latin-filter/native catches fired De
 
 Next leg unopened: South America — founder's word.
 93 — Live, Love, and let Love, Live.
+
+## Wave-2 blob burn-down status column (2026-12-14, founder order 14:35 EST) — marked addition, original above unrewritten
+
+Oceania 38: 38 blobs struck seat-and-locate (was QUEUED, marked never vanished) — COMPLETE 9 · PARTED 22 · NOT-SEATED 7 · QUEUED 0. Dossiers: research/blob-burn-down-wave2-2026-12-14/ (TRIAGE-AND-BURN-DOWN-WAVE2.md, ALL-STATUSES.json). No blob promoted to MAGVS grade; forward seats queue Layer Law (NEW-BLOBS-QUEUED.md).
+
+- QB-O1-1 (oceania-s1-maori) was QUEUED → NOT-SEATED [ATTESTED]
+- QB-O1-2 (oceania-s1-maori) was QUEUED → COMPLETE [DERIVED]
+- QB-O1-3 (oceania-s1-maori) was QUEUED → COMPLETE [DERIVED]
+- QB-O1-4 (oceania-s1-maori) was QUEUED → PARTED [ATTESTED]
+- QB-O1-5 (oceania-s1-maori) was QUEUED → COMPLETE [ATTESTED]
+- QB-O1-6 (oceania-s1-maori) was QUEUED → COMPLETE [ATTESTED]
+- QB-O1-7 (oceania-s1-maori) was QUEUED → PARTED [CONSTRUCTED]
+- OC2-1 (oceania-s2-hawaiian) was QUEUED → COMPLETE [ATTESTED]
+- OC2-2 (oceania-s2-hawaiian) was QUEUED → PARTED [ATTESTED]
+- OC2-3 (oceania-s2-hawaiian) was QUEUED → COMPLETE [ATTESTED]
+- OC2-4 (oceania-s2-hawaiian) was QUEUED → PARTED [DERIVED]
+- OC3-1 (oceania-s3-samoan-tongan) was QUEUED → NOT-SEATED [ATTESTED]
+- OC3-2 (oceania-s3-samoan-tongan) was QUEUED → PARTED [ATTESTED]
+- OC3-3 (oceania-s3-samoan-tongan) was QUEUED → COMPLETE [ATTESTED]
+- OC4-B1 (oceania-s4-tahitian-rapa-nui) was QUEUED → NOT-SEATED [ATTESTED]
+- OC4-B2 (oceania-s4-tahitian-rapa-nui) was QUEUED → NOT-SEATED [ATTESTED]
+- OC4-B3 (oceania-s4-tahitian-rapa-nui) was QUEUED → PARTED [DERIVED]
+- OC4-B4 (oceania-s4-tahitian-rapa-nui) was QUEUED → PARTED [ATTESTED]
+- OC4-B5 (oceania-s4-tahitian-rapa-nui) was QUEUED → PARTED [ATTESTED]
+- QB-OC5-1 (oceania-s5-fijian-melanesian) was QUEUED → COMPLETE [ATTESTED]
+- QB-OC5-2 (oceania-s5-fijian-melanesian) was QUEUED → PARTED [ATTESTED]
+- QB-OC5-3 (oceania-s5-fijian-melanesian) was QUEUED → PARTED [ATTESTED]
+- QB-OC5-4 (oceania-s5-fijian-melanesian) was QUEUED → PARTED [ATTESTED]
+- QB-OC5-5 (oceania-s5-fijian-melanesian) was QUEUED → PARTED [ATTESTED]
+- QB-OC5-6 (oceania-s5-fijian-melanesian) was QUEUED → PARTED [ATTESTED]
+- OC6-QB6-1 (oceania-s6-aboriginal-australian) was QUEUED → NOT-SEATED [ATTESTED]
+- OC6-QB6-2 (oceania-s6-aboriginal-australian) was QUEUED → PARTED [ATTESTED]
+- OC6-QB6-3 (oceania-s6-aboriginal-australian) was QUEUED → PARTED [ATTESTED]
+- OC6-QB6-4 (oceania-s6-aboriginal-australian) was QUEUED → PARTED [ATTESTED]
+- OC7-QB7-1 (oceania-s7-papuan) was QUEUED → NOT-SEATED [ATTESTED]
+- OC7-QB7-2 (oceania-s7-papuan) was QUEUED → PARTED [ATTESTED]
+- OC7-3 (oceania-s7-papuan) was QUEUED → PARTED [ATTESTED]
+- OC8-B1 (oceania-s8-chamorro-micronesian) was QUEUED → NOT-SEATED [ATTESTED]
+- OC8-B2 (oceania-s8-chamorro-micronesian) was QUEUED → PARTED [ATTESTED]
+- OC8-B3 (oceania-s8-chamorro-micronesian) was QUEUED → PARTED [ATTESTED]
+- OC8-B4 (oceania-s8-chamorro-micronesian) was QUEUED → PARTED [ATTESTED]
+- OC8-B5 (oceania-s8-chamorro-micronesian) was QUEUED → PARTED [ATTESTED]
+- OC8-B6 (oceania-s8-chamorro-micronesian) was QUEUED → COMPLETE [DERIVED]
