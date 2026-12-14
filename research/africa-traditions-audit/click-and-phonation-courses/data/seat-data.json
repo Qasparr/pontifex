@@ -1,0 +1,184 @@
+{
+ "tally": {
+  "VERIFIED": 18,
+  "PARTED": 7,
+  "NOT-SEATED": 3,
+  "FAILS": 3,
+  "DESCRIBED": 1
+ },
+ "taa_seats": 31,
+ "dinka_short": 13,
+ "claims": [
+  {
+   "id": "CP-01",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-02",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-03",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-04",
+   "verdict": "PARTED"
+  },
+  {
+   "id": "CP-05",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-06",
+   "verdict": "PARTED"
+  },
+  {
+   "id": "CP-07",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-08",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-09",
+   "verdict": "NOT-SEATED"
+  },
+  {
+   "id": "CP-10",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-11",
+   "verdict": "PARTED"
+  },
+  {
+   "id": "CP-12",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-13",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-14",
+   "verdict": "PARTED"
+  },
+  {
+   "id": "CP-15",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-16",
+   "verdict": "PARTED"
+  },
+  {
+   "id": "CP-17",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-18",
+   "verdict": "FAILS"
+  },
+  {
+   "id": "CP-19",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-20",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-21",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-22",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-23",
+   "verdict": "PARTED"
+  },
+  {
+   "id": "CP-24",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-25",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-26",
+   "verdict": "VERIFIED"
+  },
+  {
+   "id": "CP-27",
+   "verdict": "PARTED"
+  },
+  {
+   "id": "CP-28",
+   "verdict": "FAILS"
+  },
+  {
+   "id": "CP-29",
+   "verdict": "FAILS"
+  },
+  {
+   "id": "CP-30",
+   "verdict": "NOT-SEATED"
+  },
+  {
+   "id": "CP-31",
+   "verdict": "NOT-SEATED"
+  },
+  {
+   "id": "CP-32",
+   "verdict": "DESCRIBED"
+  }
+ ],
+ "pontifex": {
+  "TAA": [
+   22,
+   102
+  ],
+  "XOO": [
+   54,
+   400
+  ],
+  "JU": [
+   31,
+   209
+  ],
+  "DINKA": [
+   39,
+   64
+  ],
+  "CLICK": [
+   38,
+   45
+  ],
+  "PHONATION": [
+   112,
+   358
+  ],
+  "TRAILL": [
+   72,
+   230
+  ],
+  "LUANYJANG": [
+   105,
+   718
+  ]
+ },
+ "sha256_instruments": {
+  "CLAIMS-FROZEN.md": "c62309b24afb3eefc338526fc64e5a9dd97bbeeb962c56c5885b3d3ed77db7d9",
+  "CORPUS-SEAT.md": "a2bf14527b0dbf30b96982d66cd87df7022b5bd306fa180abda5aac1089c2f14",
+  "TABVLA.md": "77170d8b7e721c142141a03ccabfe86e4651aeab15a0706bb5127251a9aaaea0",
+  "PONTIFEX-WEIGHING.md": "041631560510c952d50651792fa01df178c46e7916ad8177388a27ffa9bd497e",
+  "ABC-ANALYSIS.md": "93852c464569bd69e1efb1bbd377dc987e809ddd08e22d2457f6728d5f33e279",
+  "MAGVS-AUDIT.md": "4057ae9106ebe2010b9ef91cc8505458bcf64a7620a24088e788ccb1a9b920c0",
+  "VESTIGATOR-REPORT.md": "d50f3c85d12c59443adf5abb259fbaf96279b69a9028765a2ecc8f60130c9c6d"
+ }
+}

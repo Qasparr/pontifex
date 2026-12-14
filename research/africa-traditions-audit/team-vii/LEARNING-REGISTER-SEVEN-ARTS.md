@@ -26,3 +26,9 @@ Charter: `../PROGRAM-CHARTER.md`.
 *(Each source appends its column on landing: read / found /
 handed-forward, seven arts, forward blob ledger. Coordinator
 recomputes program totals at close.)*
+
+## Source 8 column — Click and phonation courses (!Xóõ, !Xu, Dinka)
+Read: charter §II/III, vowel-circles 22/31 + counting law, ABC instrument, Europe Source 8 pattern.
+Found: 32 claims VERIFIED 18 · PARTED 7 · DESCRIBED 1 · NOT-SEATED 3 · FAILS 3; Taa 26+5=31 floor stands; 22-vs-46 counting-law parting; Dinka 7/13, 39=13x3 segment product; courses above 31 FAIL under standing law; ABC NOT-SEATED both arms with proof, no Deep Dive; Vestigator 10/10; PDF 15pp.
+Seven arts: Grammar (seat lists) · Logic (counting law) · Arithmetic (products recomputed) · Music (ABC gate) seated; Rhetoric (announcement) pending push; Geometry/Astronomy empty seats print empty (date face inherited, none guessed).
+Handed-forward blobs: QB8A-1 licensed corpus→ABC, QB8A-2 West ǃXoon 20-vs-25, QB8A-3 segment-course law review (founder's pen), QB8A-4 Dinka SE four-phonation list, QB8A-5 Ju closed seat list. Doors L31x3+L22 COMPLETE in vowel ledger, marked not vanished. Not last landed; coordinator closes program.
