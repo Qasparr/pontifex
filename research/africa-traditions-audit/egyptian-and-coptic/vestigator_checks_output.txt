@@ -1,0 +1,11 @@
+PASS tally V20 P8 D1 NS1 F6 = 36
+PASS coptic-order-notes 16849
+PASS coptic-value-notes 14802
+PASS coptic-seats {'A': 3557, 'B': 1842, 'C': 1435, 'D': 1283, 'E': 5032, 'F': 3298, 'G': 402}
+PASS egyptian-notes 182121
+PASS uniliteral-share 98724/182121
+PASS vowel-share 0.4744
+PASS pontifex {'ⲛⲟⲩⲧⲉ': 825, 'ⲱⲛϩ': 850, 'ⲙⲟⲩ': 510, 'ⲣⲱⲙⲉ': 945, 'ⲧⲡⲉ': 385, 'ⲕⲁϩ': 21, 'ⲟⲩⲟⲉⲓⲛ': 605, 'ϣⲁϫⲉ': 6, 'ⲙⲁⲁⲧ': 342, 'ⲃⲁⲗ': 33, 'ⲛⲟⲩⲃ': 522, 'ⲥⲟⲛ': 320}
+PASS hashes ['tla_train_jsonl', 'thomas_coptic_raw', 'coptic_baseline']
+PASS tvd-floor (0.0185, 0.0209)
+10/10 PASS

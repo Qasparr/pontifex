@@ -1,0 +1,247 @@
+{
+ "hashes": {
+  "tla_train_jsonl": "13d4f6e17e5348c4a1dcf1c02795c8401367e187eaf903da325a1cf83a998f99",
+  "thomas_coptic_raw": "67bd705c2f8a6f221dece176ea01d2d94a56a9bfcbc4fb2c7fb5c02dddf905bb",
+  "coptic_baseline": "a5e377d6d80fc1cc9963eebb9f29639c8b7a8310ff98fc3b76c0b9c123dc3059"
+ },
+ "coptic_letters": 16849,
+ "coptic_letter_counts": {
+  "ⲛ": 1781,
+  "ⲁ": 1631,
+  "ⲉ": 2474,
+  "ⲓ": 709,
+  "ϣ": 310,
+  "ϫ": 555,
+  "ⲑ": 61,
+  "ⲏ": 373,
+  "ⲡ": 830,
+  "ⲧ": 1202,
+  "ⲥ": 702,
+  "ⲟ": 1285,
+  "ϩ": 550,
+  "ⲩ": 955,
+  "ⲱ": 566,
+  "ϥ": 475,
+  "ϭ": 103,
+  "ⲇ": 46,
+  "ⲙ": 881,
+  "ⲣ": 504,
+  "ϯ": 54,
+  "ⲗ": 225,
+  "ⲕ": 275,
+  "ⲃ": 193,
+  "ⲅ": 36,
+  "ⲭ": 25,
+  "ⲫ": 23,
+  "ⲯ": 7,
+  "ⲝ": 6,
+  "ⲍ": 12
+ },
+ "coptic_order": {
+  "notes": 16849,
+  "dropped_unseated": 0,
+  "seat_counts": {
+   "A": 3557,
+   "B": 1842,
+   "C": 1435,
+   "D": 1283,
+   "E": 5032,
+   "F": 3298,
+   "G": 402
+  },
+  "tvd_vs_ud_baseline": 0.0185,
+  "distribution": "COPTIC FREQUENCY",
+  "key": {
+   "modal": "E",
+   "modal_share": 0.2987,
+   "fifth": "B",
+   "excess_carry": 0.6868,
+   "stable_segments": "6/6",
+   "holds": true
+  },
+  "phrase": {
+   "k": 12,
+   "repeated_phrases": 566,
+   "max_multiplicity": 10,
+   "shuffle_mean": 0.2,
+   "shuffle_max": 1,
+   "above_baseline": true
+  },
+  "verdict": "UNBUILT"
+ },
+ "coptic_value": {
+  "notes": 14802,
+  "dropped_unseated": 2047,
+  "seat_counts": {
+   "A": 4740,
+   "B": 1549,
+   "C": 1598,
+   "D": 754,
+   "E": 3380,
+   "F": 1477,
+   "G": 1304
+  },
+  "tvd_vs_ud_baseline": 0.0209,
+  "distribution": "COPTIC FREQUENCY",
+  "key": {
+   "modal": "A",
+   "modal_share": 0.3202,
+   "fifth": "E",
+   "excess_carry": 0.9036,
+   "stable_segments": "6/6",
+   "holds": true
+  },
+  "phrase": {
+   "k": 12,
+   "repeated_phrases": 398,
+   "max_multiplicity": 6,
+   "shuffle_mean": 0.2,
+   "shuffle_max": 1,
+   "above_baseline": true
+  },
+  "verdict": "UNBUILT"
+ },
+ "tla_sentences": 12773,
+ "egyptian_signs": 182121,
+ "egyptian_distinct_signs": 729,
+ "jsesh_nonunicode_glyphs_dropped": 2577,
+ "egyptian_top_signs": [
+  [
+   "𓏏",
+   14015
+  ],
+  [
+   "𓈖",
+   13667
+  ],
+  [
+   "𓂋",
+   9071
+  ],
+  [
+   "𓇋",
+   9017
+  ],
+  [
+   "𓋴",
+   6246
+  ],
+  [
+   "𓅓",
+   6241
+  ],
+  [
+   "𓆑",
+   6104
+  ],
+  [
+   "𓅱",
+   5146
+  ],
+  [
+   "𓊪",
+   3974
+  ],
+  [
+   "𓐍",
+   3663
+  ],
+  [
+   "𓎡",
+   3482
+  ],
+  [
+   "𓂝",
+   3319
+  ],
+  [
+   "𓏤",
+   3230
+  ],
+  [
+   "𓊹",
+   2478
+  ],
+  [
+   "𓄿",
+   2419
+  ]
+ ],
+ "egyptian_order_gardiner_shelf": {
+  "notes": 182121,
+  "seat_counts": {
+   "A": 14224,
+   "B": 16238,
+   "C": 44779,
+   "D": 25500,
+   "E": 23922,
+   "F": 36728,
+   "G": 20730
+  },
+  "tvd_vs_own_frequency": 0.0,
+  "strata": {
+   "old_-2600_-2000": {
+    "notes": 100435,
+    "tvd_vs_corpus": 0.033
+   },
+   "middle_-2000_-1350": {
+    "notes": 68679,
+    "tvd_vs_corpus": 0.0404
+   }
+  },
+  "distribution": "EGYPTIAN SIGN FREQUENCY (own-corpus reference)",
+  "key": {
+   "modal": "C",
+   "modal_share": 0.2459,
+   "fifth": "G",
+   "excess_carry": 0,
+   "stable_segments": "6/6",
+   "holds": false
+  },
+  "phrase": {
+   "k": 12,
+   "repeated_phrases": 5262,
+   "max_multiplicity": 156,
+   "shuffle_mean": 6.7,
+   "shuffle_max": 10,
+   "above_baseline": true
+  },
+  "verdict": "UNBUILT"
+ },
+ "egyptian_uniliteral_witness": {
+  "notes": 98724,
+  "share_of_sign_stream": 0.5421,
+  "seat_counts": {
+   "A": 10186,
+   "B": 23566,
+   "C": 16581,
+   "D": 13155,
+   "E": 9338,
+   "F": 4246,
+   "G": 21652
+  },
+  "key": {
+   "modal": "B",
+   "modal_share": 0.2387,
+   "fifth": "F",
+   "excess_carry": 0,
+   "stable_segments": "6/6",
+   "holds": false
+  },
+  "phrase": {
+   "k": 12,
+   "repeated_phrases": 1425,
+   "max_multiplicity": 42,
+   "shuffle_mean": 3.2,
+   "shuffle_max": 6,
+   "above_baseline": true
+  },
+  "verdict": "UNBUILT"
+ },
+ "egyptian_value": {
+  "verdict": "NOT-SEATED",
+  "reason": "No attested Egyptian letter-value bank: numerals are separate signs, not values of letters/signs."
+ },
+ "coptic_vowel_letter_share": 0.4744,
+ "egyptian_vowel_sign_share": 0.0
+}

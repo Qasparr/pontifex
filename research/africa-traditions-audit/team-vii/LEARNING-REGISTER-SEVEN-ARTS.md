@@ -49,3 +49,30 @@ Manding phonology), Rhetoric (jeli praise), Logic (five
 verdicts), Arithmetic (Pontifex), Geometry (seat-list grid),
 Music (kora/balafon, ABC arms), Astronomy (date face only —
 bench otherwise empty, printed empty).
+
+## Source 1 — Egyptian and Coptic (landed 2026-12-14)
+
+36 claims: VERIFIED 20 · PARTED 8 · DESCRIBED 1 · NOT-SEATED 1 ·
+FAILS 6. Corpus: TLA Earlier Egyptian v18 (12,773 sentences,
+182,121 signs, hashed, apparatus-only) + Coptic Thomas witness
+of record (reproduction gate passed to the digit). ABC: Coptic
+ORDER/VALUE UNBUILT at distribution (TVD 0.0185/0.0209);
+hieroglyphic ORDER UNBUILT; Egyptian VALUE NOT-SEATED (no
+letter-value bank, proof printed). Vowel coordinate measured:
+0.00% hieroglyphic → 47.44% Coptic vowel letters. PDF 17pp.
+
+- Grammar: five stages, verb-first → articles/auxiliaries;
+  uniliterals 54.21% of sign stream.
+- Rhetoric: Spell 125 as court rhetoric, DESCRIBED not performed.
+- Logic: conjunction court refuses keys over frequency; shape
+  is not tune, again.
+- Arithmetic: Milesian bank; ϣⲁϫⲉ weighs 6, Demotic letters
+  unseated — parting is the finding.
+- Geometry: (empty seat — no geometric bench struck this source)
+- Music: ABC both arms UNBUILT; catch law did not fire.
+- Astronomy: (empty seat — no astronomia bench this source)
+
+Forward blobs: 10 queued in egyptian-and-coptic/FORWARD-BLOBS.md
+(BD/PT entire native corpus, Demotic, hieratic, Bohairic,
+Shenoute, Coptic Bible, ϥ=90 hunt, frequency bank, Coffin
+Texts, Old Coptic). None absorbed.
