@@ -1,0 +1,112 @@
+[
+  {
+    "id": "QD-1",
+    "status": "PARTED",
+    "one_line": "Guodian corpus identified (804 slips/730 inscribed, c.300 BCE); title-count parts 15/16/18 and digital seat fragmented (CUHK DB + Richter DB + 1998 print), no entire open text."
+  },
+  {
+    "id": "QD-2",
+    "status": "COMPLETE",
+    "one_line": "Taiyi sheng shui, 14 Guodian slips c.300 BCE, sole witness; transcription/translation seat complete at this extent."
+  },
+  {
+    "id": "QD-3",
+    "status": "PARTED",
+    "one_line": "Mawangdui corpus identified (28 silk books, c.120,000 chars, sealed 168 BCE); digital seat piecemeal only, no entire open corpus."
+  },
+  {
+    "id": "QD-4",
+    "status": "COMPLETE",
+    "one_line": "Huangdi Sijing four texts entire on Laozi B silk; Kanseki KR5c0389 open; Tang Lan identification is audit question, not seating failure."
+  },
+  {
+    "id": "QD-5",
+    "status": "PARTED",
+    "one_line": "Beida Laozi 77 chapters De-first, 2012 print edition; unexcavated provenance/authenticity dispute and no stable repository digital seat."
+  },
+  {
+    "id": "QD-6",
+    "status": "COMPLETE",
+    "one_line": "Liezi 8 pian received (Zhang Zhan); ctext + Kanseki KR5c0049/KR5c0124 + Wikisource seats open."
+  },
+  {
+    "id": "QD-7",
+    "status": "PARTED",
+    "one_line": "Wenzi received 12 pian seated (ctext/KR5c0118) vs Hanshu 9 vs divergent Dingzhou bamboo fragments print-only."
+  },
+  {
+    "id": "QD-8",
+    "status": "PARTED",
+    "one_line": "Heshang Gong 81-chapter commentary DZ 682; dating spans 2nd c. BCE-4th/6th c. CE and Kanseki KR5c0065 image-only (text via Wikisource/ctext)."
+  },
+  {
+    "id": "QD-9",
+    "status": "PARTED",
+    "one_line": "Xiang'er survives only ch.3(part)-37 in Dunhuang S.6825 (IDP images + Wikisource text); Dejing portion lost."
+  },
+  {
+    "id": "QD-10",
+    "status": "NOT-SEATED",
+    "one_line": "Zhuangzi lost 19 pian (Hanshu 52 minus Guo Xiang 33) virtually none survives; no corpus seat exists, loss-register only."
+  },
+  {
+    "id": "QD-11",
+    "status": "COMPLETE",
+    "one_line": "Chuci 17 sections (Liu Xiang/Wang Yi); ctext + Kanseki KR4a0001/KR4a0002 seats open."
+  },
+  {
+    "id": "QD-12",
+    "status": "COMPLETE",
+    "one_line": "Han Feizi ch.20 Jie Lao + ch.21 Yu Lao earliest Laozi commentaries; full text open on Wikisource/ctext."
+  },
+  {
+    "id": "QD-13",
+    "status": "PARTED",
+    "one_line": "Yan Zun Laozi zhigui Dejing juan 7-13 survive (DZ 693/KR5c0078), Daojing juan 1-6 lost save DZ 711 fragments; Han-vs-Tang attribution disputed."
+  },
+  {
+    "id": "QB3-1",
+    "status": "PARTED",
+    "one_line": "ctext Daodejing/Zhuangzi seats exist and web-open, but bulk API gettext requires authentication/API key; Wikisource fallback stands."
+  },
+  {
+    "id": "QB3-2",
+    "status": "COMPLETE",
+    "one_line": "Mawangdui silk Laozi A/B now diplomatic transcriptions on Wikisource per 2014 Jicheng; Strand B plate NOT REACHED superseded."
+  },
+  {
+    "id": "QB3-3",
+    "status": "PARTED",
+    "one_line": "Guodian Laozi A/B/C extent exact (31 received chapters) but no reliable diplomatic machine-readable text; only simplified/○ transcription found."
+  },
+  {
+    "id": "QB3-4",
+    "status": "PARTED",
+    "one_line": "Duplicate of QD-5 Beida Laozi; same provenance and no-repository-seat coordinates, merge before audit."
+  },
+  {
+    "id": "QB3-5",
+    "status": "COMPLETE",
+    "one_line": "Wang Bi (DZ 690/KR5c0073) and Guo Xiang (KR5c0138) commentaries seated open; Wang Bi base already local corpus of record."
+  },
+  {
+    "id": "QB3-6",
+    "status": "PARTED",
+    "one_line": "Jingdian shiwen entire seated KR1g0003 and DZ 690 colophons seated, but appendix+colophons blob splits three ways, not one text."
+  },
+  {
+    "id": "QB3-7",
+    "status": "COMPLETE",
+    "one_line": "Unihan open at unicode.org (Unihan.zip/UAX #38) and already seated locally with SHA-256 printed."
+  },
+  {
+    "id": "QB3-8",
+    "status": "PARTED",
+    "one_line": "Duplicate pair QD-6+QD-7; Liezi complete, Wenzi parted, combined verdict inherits weaker side."
+  },
+  {
+    "id": "QB3-9",
+    "status": "PARTED",
+    "one_line": "Dunhuang (c.800 Daoist mss, IDP images) + Daozang (KR5 text/ctext/archive.org) are two collection seats, image-vs-text split; too broad as one blob."
+  }
+]

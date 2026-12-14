@@ -1,0 +1,137 @@
+[
+  {
+    "id": "QC-1",
+    "status": "COMPLETE",
+    "one_line": "Shijing 305 poems Zhou Classical Chinese; ctext/Kanripo KR1c0001/Wikisource open; component of QB4-3."
+  },
+  {
+    "id": "QC-2",
+    "status": "PARTED",
+    "one_line": "Shujing parts 28/29 New Text vs 58 Mei Ze with 25 forged; ctext/Kanripo KR1b0001 carry received text."
+  },
+  {
+    "id": "QC-3",
+    "status": "PARTED",
+    "one_line": "Liji 49 pian Han compilation located ctext/Kanripo KR1d0052; same text as QC-10, parent of QB4-6."
+  },
+  {
+    "id": "QC-4",
+    "status": "COMPLETE",
+    "one_line": "Yijing 64 hexagrams + Ten Wings located ctext/Kanripo KR1a0001/Wikisource."
+  },
+  {
+    "id": "QC-5",
+    "status": "COMPLETE",
+    "one_line": "Chunqiu 722-481 BCE + Zuozhuan/Gongyang/Guliang all open on ctext/Kanripo KR1e/Wikisource."
+  },
+  {
+    "id": "QC-6",
+    "status": "PARTED",
+    "one_line": "Dingzhou Analects 620 strips/7,576 graphs, 55 BCE tomb, 1997 print transcription only; duplicate QB4-2."
+  },
+  {
+    "id": "QC-7",
+    "status": "PARTED",
+    "one_line": "Kongzi Jiayu 10 juan/44 pian located ctext/Kanripo KR3a0001; Wang Su forgery verdict parted by excavated parallels."
+  },
+  {
+    "id": "QC-8",
+    "status": "COMPLETE",
+    "one_line": "Mengzi 7 books/14 parts located ctext.org/mengzi + Kanripo KR1h0001; duplicate QB4-4."
+  },
+  {
+    "id": "QC-9",
+    "status": "COMPLETE",
+    "one_line": "Xunzi 32 pian located ctext.org/xunzi/Wikisource; duplicate QB4-5."
+  },
+  {
+    "id": "QC-10",
+    "status": "PARTED",
+    "one_line": "Liji entire = QC-3 text, 49 pian located; deliberate double entry, one audit to carry both."
+  },
+  {
+    "id": "QC-11",
+    "status": "PARTED",
+    "one_line": "Stone classics part: Xiping/Zhengshi fragments only, Kaicheng entire at Xi'an; no unitary open corpus."
+  },
+  {
+    "id": "QC-12",
+    "status": "NOT-SEATED",
+    "one_line": "P'yongyang Analects: no official report, photo-based research only; no transcription corpus to seat."
+  },
+  {
+    "id": "QC-13",
+    "status": "PARTED",
+    "one_line": "Haihunhou c.500 strips incl. Zhidao, preliminary 2020 only; Qi identification and full text parted."
+  },
+  {
+    "id": "QC-14",
+    "status": "PARTED",
+    "one_line": "Zhongni/Kongzi Said c.300 BCE: Anda partly published 2022, Wangjiazui ongoing; no open corpus."
+  },
+  {
+    "id": "QC-15",
+    "status": "PARTED",
+    "one_line": "Kongcongzi 21+2 chapters located Kanripo KR3a0003; juan count and Kong Fu attribution parted."
+  },
+  {
+    "id": "QC-16",
+    "status": "COMPLETE",
+    "one_line": "He Yan Lunyu jijie 10 juan complete, Kanripo KR1h0005/Wikisource open; base layer of QB4-7."
+  },
+  {
+    "id": "QB4-1",
+    "status": "PARTED",
+    "one_line": "ctext Analects ctp:analects located, reading open, API/bulk gated at desk; Wikisource seat substituted."
+  },
+  {
+    "id": "QB4-2",
+    "status": "PARTED",
+    "one_line": "Dingzhou duplicate of QC-6; 1997 print only, fragmentary extent."
+  },
+  {
+    "id": "QB4-3",
+    "status": "PARTED",
+    "one_line": "Five Classics aggregate = QC-1..QC-5 exactly; canon frame only, no separate corpus."
+  },
+  {
+    "id": "QB4-4",
+    "status": "PARTED",
+    "one_line": "Mengzi duplicate of QC-8; complete text located ctext/Kanripo KR1h0001."
+  },
+  {
+    "id": "QB4-5",
+    "status": "PARTED",
+    "one_line": "Xunzi duplicate of QC-9; 32 pian located ctext/Wikisource."
+  },
+  {
+    "id": "QB4-6",
+    "status": "PARTED",
+    "one_line": "Daxue/Zhongyong located in Liji-form and Zhu Xi-form; versions part, subset of QC-10."
+  },
+  {
+    "id": "QB4-7",
+    "status": "COMPLETE",
+    "one_line": "Lunyu zhushu 20 juan He Yan+Lu Deming+Xing Bing located Kanripo KR1h0007/Wikisource Siku."
+  },
+  {
+    "id": "QB4-8",
+    "status": "PARTED",
+    "one_line": "He Yan line complete/open; Zheng Xuan Analects commentary lost Song, ~half reconstructed from Dunhuang/Turfan."
+  },
+  {
+    "id": "QB4-9",
+    "status": "NOT-SEATED",
+    "one_line": "Qi 22/Gu 21/Lu 20 recensions lost as corpora; only variants, Dunhuang/Haihun fragments, Zhidao ghost pian."
+  },
+  {
+    "id": "QB4-10",
+    "status": "COMPLETE",
+    "one_line": "Unihan open at unicode.org, already seated byte-identical from Source 3 (QB3-7 duplicate)."
+  },
+  {
+    "id": "QB4-11",
+    "status": "NOT-SEATED",
+    "one_line": "Xushuo/Quanlan are Wikisource/Siku paratext furniture of parent works; no independent corpus to seat."
+  }
+]

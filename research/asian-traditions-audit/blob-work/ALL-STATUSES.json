@@ -1,0 +1,822 @@
+[
+ {
+  "id": "QV-1",
+  "status": "COMPLETE",
+  "one_line": "Sayana bhasya shelf located dispersed: archive.org Muller print, Sanskrit Documents, Wikisource, Muktabodha; no single TEI corpus."
+ },
+ {
+  "id": "QV-2",
+  "status": "COMPLETE",
+  "one_line": "Brahmana corpora located in GRETIL, TITUS, DCS, archive.org; Satapatha two recensions counted separately."
+ },
+ {
+  "id": "QV-3",
+  "status": "COMPLETE",
+  "one_line": "Seven surviving Aranyakas located in DCS/GRETIL/TITUS; Upanishad-inside-Aranyaka seams mapped."
+ },
+ {
+  "id": "QV-4",
+  "status": "COMPLETE",
+  "one_line": "Muktika 108 list stable; ~95 later Upanishads located in aggregate (Sanskrit Documents, archive.org, GRETIL subset), no single 108 TEI corpus."
+ },
+ {
+  "id": "QV-5",
+  "status": "PARTED",
+  "one_line": "Post-Muktika class open-ended (V-28 fail); Allah Upanishad Mughal-era consensus, author/intent disputed; Mitra 1871 text located."
+ },
+ {
+  "id": "QV-6",
+  "status": "COMPLETE",
+  "one_line": "Six Vedangas located: GRETIL Vedanga Collection (18 files), DCS Nirukta/sutra shelf, archive.org Pratishakhyas."
+ },
+ {
+  "id": "QV-7",
+  "status": "COMPLETE",
+  "one_line": "Sarvanukramani located in Macdonell 1886 archive.org edition + WSC 2023 dataset; no GRETIL TEI."
+ },
+ {
+  "id": "QV-8",
+  "status": "PARTED",
+  "one_line": "Baskala survival uncertain; khila tradition 98 vs Scheftelowitz edition 35 hymns; Khilani TEI located in GRETIL, full Baskala Samhita not located."
+ },
+ {
+  "id": "QV-9",
+  "status": "COMPLETE",
+  "one_line": "Paippalada located: GRETIL TEI (Griffiths et al. 2020, CC BY-NC-SA) on Bhattacharya 1997-2016; DCS listed."
+ },
+ {
+  "id": "QV-10",
+  "status": "COMPLETE",
+  "one_line": "Six Yajurveda Samhitas located across GRETIL/TITUS/DCS; Kapisthala fragmentary and thinnest."
+ },
+ {
+  "id": "QV-11",
+  "status": "COMPLETE",
+  "one_line": "Samaveda Samhita in GRETIL; four Gana books in Sanskrit Documents/SanskritWeb PDFs; no open notated-gana corpus."
+ },
+ {
+  "id": "QV-12",
+  "status": "PARTED",
+  "one_line": "Sirr-i-Akbar/Oupnekhat extent 50 vs 52, date 1656 vs 1657; Rylands MS catalogued, Latin print in scans, no open e-text."
+ },
+ {
+  "id": "QV-13",
+  "status": "PARTED",
+  "one_line": "Mitanni Indo-Aryan is superstrate residue in Akkadian/Hittite/Hurrian tablets, not a corpus; placement (pre-/para-Vedic vs fossilized) disputed."
+ },
+ {
+  "id": "QV-14",
+  "status": "PARTED",
+  "one_line": "Geldner complete (1951-57) but no open e-text; Witzel-Goto extent I-II vs I-V by well-date, in progress, print only."
+ },
+ {
+  "id": "QV-15",
+  "status": "NOT-SEATED",
+  "one_line": "Lost shakhas: register texts survive (Caranavyuha/Patanjali/Muktika counts part), corpora do not; lift = manuscript/recitation find per line."
+ },
+ {
+  "id": "QB-1",
+  "status": "COMPLETE",
+  "one_line": "Rigveda Padapatha located: GRETIL Sansknet legacy files + TEI conversion CC BY-NC-SA."
+ },
+ {
+  "id": "QB-2",
+  "status": "COMPLETE",
+  "one_line": "REE is Emmerick DOS encoding, not a recension; GRETIL REE files located; dossier closes it as battery seat, collation witness only."
+ },
+ {
+  "id": "QB-3",
+  "status": "COMPLETE",
+  "one_line": "Brihadaranyaka with Sankara bhasya located in GRETIL commented version (not proofread), archive.org, IITK Heritage."
+ },
+ {
+  "id": "QB-4",
+  "status": "COMPLETE",
+  "one_line": "Chandogya-comm TEI located in GRETIL; 7.16.1 disentangling coordinate in header."
+ },
+ {
+  "id": "QB-5",
+  "status": "COMPLETE",
+  "one_line": "Taittiriya Sankarabhasya layer already on desk inside seated TEI as note elements; zero fetch cost."
+ },
+ {
+  "id": "QB-6",
+  "status": "COMPLETE",
+  "one_line": "Svetasvatara alternate edition + pada index located in GRETIL 4_upa beside seated version."
+ },
+ {
+  "id": "QB-7",
+  "status": "COMPLETE",
+  "one_line": "TITUS collation versions located, research-use licence; GRETIL mulas name TITUS as check-witness."
+ },
+ {
+  "id": "QB-8",
+  "status": "COMPLETE",
+  "one_line": "Four principals located (UT Austin Olivelle, DCS, TITUS, archive.org); prior 404s were filename probing, not absence."
+ },
+ {
+  "id": "QB-9",
+  "status": "COMPLETE",
+  "one_line": "Devanagari streams located outside GRETIL (Sanskrit Documents, Wikisource, Vedic Heritage Portal); normalization owed before native seating."
+ },
+ {
+  "id": "QB-10",
+  "status": "COMPLETE",
+  "one_line": "Sibling Samhitas located in GRETIL/TITUS/DCS/VedaWeb; Atharva Saunaka cleanest TEI first."
+ },
+ {
+  "id": "QB-11",
+  "status": "COMPLETE",
+  "one_line": "GRETIL 4_upa remainder located file-wise + DARIAH-DE ZIPs; extent awaits directory census collapsing encoding twins."
+ },
+ {
+  "id": "QP-1",
+  "status": "PARTED",
+  "one_line": "Aṭṭhakathā located entire in CSCD/VRI (217-book corpus) and PTS/GRETIL in part; extent parts by edition (Thai minimal vs Burmese/Sinhalese fuller), so no single closed extent."
+ },
+ {
+  "id": "QP-2",
+  "status": "PARTED",
+  "one_line": "Ṭīkā/anuṭīkā located in CSCD; two nikāya-ṭīkā sets (Līnatthappakāsinī purāṇaṭīkā vs Sāratthamañjūsā) part the extent — printed seat carries one mixed set."
+ },
+ {
+  "id": "QP-3",
+  "status": "COMPLETE",
+  "one_line": "Chinese Āgamas located: CBETA TEI XML (Taishō T1/T26/T99–101/T125 etc., CC BY-NC-SA) + SuttaCentral lzh parallels; school attribution per Āgama printed."
+ },
+ {
+  "id": "QP-4",
+  "status": "COMPLETE",
+  "one_line": "Kangyur/Tengyur located: Esukhia Digital Derge (PD declaration), BDRC per-text licences, 84000 CC BY-NC-ND translations; witness seat, not a Pali parallel entire."
+ },
+ {
+  "id": "QP-5",
+  "status": "PARTED",
+  "one_line": "Gandhāran fragments located by collection (British Library, Senior, Bajaur, Schøyen, Islamabad) via gandhari.org/EBMP; 'entire' cannot close — holdings still emerging, no single licensed corpus."
+ },
+ {
+  "id": "QP-6",
+  "status": "PARTED",
+  "one_line": "Milindapañha located in bilara KN (248 files seated locally) and CSCD; canonical only in Burmese seat and text strata (older core vs later books) part identity/extent."
+ },
+ {
+  "id": "QP-7",
+  "status": "PARTED",
+  "one_line": "Nettippakaraṇa + Peṭakopadesa located in bilara KN and CSCD; Burmese+Sinhalese canonical, Thai not; Netti-as-revision-of-Peṭaka relation disputed."
+ },
+ {
+  "id": "QP-8",
+  "status": "PARTED",
+  "one_line": "Suttasaṅgaha located as 1957 Chaudhuri–Guha roman edition scan (archive.org) + Burmese nissaya manuscripts (BL EAP756); author/date part (pre-10th c. vs c.13th c.), no machine corpus in CSCD/bilara."
+ },
+ {
+  "id": "QP-9",
+  "status": "COMPLETE",
+  "one_line": "Sarvāstivāda seven located in Chinese witness (Taishō T1536–T1544, CBETA); Sanskrit originals lost, Prajñapti complete only in Tibetan — coordinates printed, seat usable."
+ },
+ {
+  "id": "QP-10",
+  "status": "COMPLETE",
+  "one_line": "CSCD (VRI tipitaka.org, non-commercial), PTS (GRETIL CC BY-SA scholarly), Bilara (CC0/PD root) characterized as three distinct edition seats; duplicate-kin QB2-5 is the CSCD leg alone."
+ },
+ {
+  "id": "QP-11",
+  "status": "COMPLETE",
+  "one_line": "Visuddhimagga located: GRETIL PTS Rhys Davids 1920–21 text CC BY-SA, CSCD Añña seat, eDhamma; 23 chapters, Buddhaghosa 5th c."
+ },
+ {
+  "id": "QP-12",
+  "status": "PARTED",
+  "one_line": "Chronicles located (GRETIL Dīpavaṃsa, PTS Mahāvaṃsa/Cūlavaṃsa); vaṃsa literature is open-ended and Dīpavaṃsa recensions part (Oldenberg vs Burmese mss.), so extent not closed."
+ },
+ {
+  "id": "QP-13",
+  "status": "COMPLETE",
+  "one_line": "Kuthodaw 729 (+1 record) marble slabs, Mandalay, opened 1868, Fifth Council 1871, UNESCO Memory of the World 2013; stone seat located, no slab-by-slab digital corpus found."
+ },
+ {
+  "id": "QP-14",
+  "status": "PARTED",
+  "one_line": "Pyu gold-plate Pali located (Khin Ba 20-leaf Golden Pali Text + Maunggun plates, Sri Ksetra); date parts 5th vs 6th–7th c. by palaeography; editions in JPTS XXI (1995), no digital corpus."
+ },
+ {
+  "id": "QP-15",
+  "status": "NOT-SEATED",
+  "one_line": "Abhayagiri/Jetavana recensions lost: no surviving canon or commentary corpus located after searching; only Mahāvihāra-side witnesses and indirect traces (e.g. Mahīśāsaka Vinaya via Faxian, T1421)."
+ },
+ {
+  "id": "QB2-1",
+  "status": "COMPLETE",
+  "one_line": "Vinaya bilara tree met in house fetch: 422 files, 6,788,863 B, root/pli/ms, CC0/PD; battery seat ready, unseated in Strand B spine by design."
+ },
+ {
+  "id": "QB2-2",
+  "status": "COMPLETE",
+  "one_line": "Abhidhamma bilara tree met in house fetch: 1,102 files, 11,192,917 B, root/pli/ms, CC0/PD; note Burmese Paṭṭhāna fuller than PTS."
+ },
+ {
+  "id": "QB2-3",
+  "status": "PARTED",
+  "one_line": "Bilara comment/pli seats located but identity parts: segment comments attached to translations/root are not the Aṭṭhakathā corpus (QP-1); commentary licensing on SC unresolved per downstream record."
+ },
+ {
+  "id": "QB2-4",
+  "status": "PARTED",
+  "one_line": "Script streams located in part: CSCD renders 7 scripts, tipitaka-md 5 editions with transliteration; native-edition streams (BJ Sinhala, Syāmaraṭṭha Thai, Khmer Institut Bouddhique) are distinct witnesses, not transliterations — seat parts there."
+ },
+ {
+  "id": "QB2-5",
+  "status": "COMPLETE",
+  "one_line": "CSCD as separate seat located: VRI tipitaka.org / tipitaka-xml, 217 books mūla+aṭṭhakathā+ṭīkā+añña, free non-commercial with attribution; kin-duplicate of QP-10's CSCD leg, kept as Strand B witness seat."
+ },
+ {
+  "id": "QB2-6",
+  "status": "COMPLETE",
+  "one_line": "Parallel witness trees located in bilara (root/san, root/lzh, translation/en, CC0); coverage partial against QP-3/QP-4 full corpora — census is the forward seat."
+ },
+ {
+  "id": "QB2-7",
+  "status": "COMPLETE",
+  "one_line": "Variant/pli tree located in bilara (variant/pli/ms, per-segment readings across si/bj/sya/pts/mr, CC0); known ~7% legacy-variant loss coordinate from SC issue record."
+ },
+ {
+  "id": "QD-1",
+  "status": "PARTED",
+  "one_line": "Guodian corpus identified (804 slips/730 inscribed, c.300 BCE); title-count parts 15/16/18 and digital seat fragmented (CUHK DB + Richter DB + 1998 print), no entire open text."
+ },
+ {
+  "id": "QD-2",
+  "status": "COMPLETE",
+  "one_line": "Taiyi sheng shui, 14 Guodian slips c.300 BCE, sole witness; transcription/translation seat complete at this extent."
+ },
+ {
+  "id": "QD-3",
+  "status": "PARTED",
+  "one_line": "Mawangdui corpus identified (28 silk books, c.120,000 chars, sealed 168 BCE); digital seat piecemeal only, no entire open corpus."
+ },
+ {
+  "id": "QD-4",
+  "status": "COMPLETE",
+  "one_line": "Huangdi Sijing four texts entire on Laozi B silk; Kanseki KR5c0389 open; Tang Lan identification is audit question, not seating failure."
+ },
+ {
+  "id": "QD-5",
+  "status": "PARTED",
+  "one_line": "Beida Laozi 77 chapters De-first, 2012 print edition; unexcavated provenance/authenticity dispute and no stable repository digital seat."
+ },
+ {
+  "id": "QD-6",
+  "status": "COMPLETE",
+  "one_line": "Liezi 8 pian received (Zhang Zhan); ctext + Kanseki KR5c0049/KR5c0124 + Wikisource seats open."
+ },
+ {
+  "id": "QD-7",
+  "status": "PARTED",
+  "one_line": "Wenzi received 12 pian seated (ctext/KR5c0118) vs Hanshu 9 vs divergent Dingzhou bamboo fragments print-only."
+ },
+ {
+  "id": "QD-8",
+  "status": "PARTED",
+  "one_line": "Heshang Gong 81-chapter commentary DZ 682; dating spans 2nd c. BCE-4th/6th c. CE and Kanseki KR5c0065 image-only (text via Wikisource/ctext)."
+ },
+ {
+  "id": "QD-9",
+  "status": "PARTED",
+  "one_line": "Xiang'er survives only ch.3(part)-37 in Dunhuang S.6825 (IDP images + Wikisource text); Dejing portion lost."
+ },
+ {
+  "id": "QD-10",
+  "status": "NOT-SEATED",
+  "one_line": "Zhuangzi lost 19 pian (Hanshu 52 minus Guo Xiang 33) virtually none survives; no corpus seat exists, loss-register only."
+ },
+ {
+  "id": "QD-11",
+  "status": "COMPLETE",
+  "one_line": "Chuci 17 sections (Liu Xiang/Wang Yi); ctext + Kanseki KR4a0001/KR4a0002 seats open."
+ },
+ {
+  "id": "QD-12",
+  "status": "COMPLETE",
+  "one_line": "Han Feizi ch.20 Jie Lao + ch.21 Yu Lao earliest Laozi commentaries; full text open on Wikisource/ctext."
+ },
+ {
+  "id": "QD-13",
+  "status": "PARTED",
+  "one_line": "Yan Zun Laozi zhigui Dejing juan 7-13 survive (DZ 693/KR5c0078), Daojing juan 1-6 lost save DZ 711 fragments; Han-vs-Tang attribution disputed."
+ },
+ {
+  "id": "QB3-1",
+  "status": "PARTED",
+  "one_line": "ctext Daodejing/Zhuangzi seats exist and web-open, but bulk API gettext requires authentication/API key; Wikisource fallback stands."
+ },
+ {
+  "id": "QB3-2",
+  "status": "COMPLETE",
+  "one_line": "Mawangdui silk Laozi A/B now diplomatic transcriptions on Wikisource per 2014 Jicheng; Strand B plate NOT REACHED superseded."
+ },
+ {
+  "id": "QB3-3",
+  "status": "PARTED",
+  "one_line": "Guodian Laozi A/B/C extent exact (31 received chapters) but no reliable diplomatic machine-readable text; only simplified/○ transcription found."
+ },
+ {
+  "id": "QB3-4",
+  "status": "PARTED",
+  "one_line": "Duplicate of QD-5 Beida Laozi; same provenance and no-repository-seat coordinates, merge before audit."
+ },
+ {
+  "id": "QB3-5",
+  "status": "COMPLETE",
+  "one_line": "Wang Bi (DZ 690/KR5c0073) and Guo Xiang (KR5c0138) commentaries seated open; Wang Bi base already local corpus of record."
+ },
+ {
+  "id": "QB3-6",
+  "status": "PARTED",
+  "one_line": "Jingdian shiwen entire seated KR1g0003 and DZ 690 colophons seated, but appendix+colophons blob splits three ways, not one text."
+ },
+ {
+  "id": "QB3-7",
+  "status": "COMPLETE",
+  "one_line": "Unihan open at unicode.org (Unihan.zip/UAX #38) and already seated locally with SHA-256 printed."
+ },
+ {
+  "id": "QB3-8",
+  "status": "PARTED",
+  "one_line": "Duplicate pair QD-6+QD-7; Liezi complete, Wenzi parted, combined verdict inherits weaker side."
+ },
+ {
+  "id": "QB3-9",
+  "status": "PARTED",
+  "one_line": "Dunhuang (c.800 Daoist mss, IDP images) + Daozang (KR5 text/ctext/archive.org) are two collection seats, image-vs-text split; too broad as one blob."
+ },
+ {
+  "id": "QC-1",
+  "status": "COMPLETE",
+  "one_line": "Shijing 305 poems Zhou Classical Chinese; ctext/Kanripo KR1c0001/Wikisource open; component of QB4-3."
+ },
+ {
+  "id": "QC-2",
+  "status": "PARTED",
+  "one_line": "Shujing parts 28/29 New Text vs 58 Mei Ze with 25 forged; ctext/Kanripo KR1b0001 carry received text."
+ },
+ {
+  "id": "QC-3",
+  "status": "PARTED",
+  "one_line": "Liji 49 pian Han compilation located ctext/Kanripo KR1d0052; same text as QC-10, parent of QB4-6."
+ },
+ {
+  "id": "QC-4",
+  "status": "COMPLETE",
+  "one_line": "Yijing 64 hexagrams + Ten Wings located ctext/Kanripo KR1a0001/Wikisource."
+ },
+ {
+  "id": "QC-5",
+  "status": "COMPLETE",
+  "one_line": "Chunqiu 722-481 BCE + Zuozhuan/Gongyang/Guliang all open on ctext/Kanripo KR1e/Wikisource."
+ },
+ {
+  "id": "QC-6",
+  "status": "PARTED",
+  "one_line": "Dingzhou Analects 620 strips/7,576 graphs, 55 BCE tomb, 1997 print transcription only; duplicate QB4-2."
+ },
+ {
+  "id": "QC-7",
+  "status": "PARTED",
+  "one_line": "Kongzi Jiayu 10 juan/44 pian located ctext/Kanripo KR3a0001; Wang Su forgery verdict parted by excavated parallels."
+ },
+ {
+  "id": "QC-8",
+  "status": "COMPLETE",
+  "one_line": "Mengzi 7 books/14 parts located ctext.org/mengzi + Kanripo KR1h0001; duplicate QB4-4."
+ },
+ {
+  "id": "QC-9",
+  "status": "COMPLETE",
+  "one_line": "Xunzi 32 pian located ctext.org/xunzi/Wikisource; duplicate QB4-5."
+ },
+ {
+  "id": "QC-10",
+  "status": "PARTED",
+  "one_line": "Liji entire = QC-3 text, 49 pian located; deliberate double entry, one audit to carry both."
+ },
+ {
+  "id": "QC-11",
+  "status": "PARTED",
+  "one_line": "Stone classics part: Xiping/Zhengshi fragments only, Kaicheng entire at Xi'an; no unitary open corpus."
+ },
+ {
+  "id": "QC-12",
+  "status": "NOT-SEATED",
+  "one_line": "P'yongyang Analects: no official report, photo-based research only; no transcription corpus to seat."
+ },
+ {
+  "id": "QC-13",
+  "status": "PARTED",
+  "one_line": "Haihunhou c.500 strips incl. Zhidao, preliminary 2020 only; Qi identification and full text parted."
+ },
+ {
+  "id": "QC-14",
+  "status": "PARTED",
+  "one_line": "Zhongni/Kongzi Said c.300 BCE: Anda partly published 2022, Wangjiazui ongoing; no open corpus."
+ },
+ {
+  "id": "QC-15",
+  "status": "PARTED",
+  "one_line": "Kongcongzi 21+2 chapters located Kanripo KR3a0003; juan count and Kong Fu attribution parted."
+ },
+ {
+  "id": "QC-16",
+  "status": "COMPLETE",
+  "one_line": "He Yan Lunyu jijie 10 juan complete, Kanripo KR1h0005/Wikisource open; base layer of QB4-7."
+ },
+ {
+  "id": "QB4-1",
+  "status": "PARTED",
+  "one_line": "ctext Analects ctp:analects located, reading open, API/bulk gated at desk; Wikisource seat substituted."
+ },
+ {
+  "id": "QB4-2",
+  "status": "PARTED",
+  "one_line": "Dingzhou duplicate of QC-6; 1997 print only, fragmentary extent."
+ },
+ {
+  "id": "QB4-3",
+  "status": "PARTED",
+  "one_line": "Five Classics aggregate = QC-1..QC-5 exactly; canon frame only, no separate corpus."
+ },
+ {
+  "id": "QB4-4",
+  "status": "PARTED",
+  "one_line": "Mengzi duplicate of QC-8; complete text located ctext/Kanripo KR1h0001."
+ },
+ {
+  "id": "QB4-5",
+  "status": "PARTED",
+  "one_line": "Xunzi duplicate of QC-9; 32 pian located ctext/Wikisource."
+ },
+ {
+  "id": "QB4-6",
+  "status": "PARTED",
+  "one_line": "Daxue/Zhongyong located in Liji-form and Zhu Xi-form; versions part, subset of QC-10."
+ },
+ {
+  "id": "QB4-7",
+  "status": "COMPLETE",
+  "one_line": "Lunyu zhushu 20 juan He Yan+Lu Deming+Xing Bing located Kanripo KR1h0007/Wikisource Siku."
+ },
+ {
+  "id": "QB4-8",
+  "status": "PARTED",
+  "one_line": "He Yan line complete/open; Zheng Xuan Analects commentary lost Song, ~half reconstructed from Dunhuang/Turfan."
+ },
+ {
+  "id": "QB4-9",
+  "status": "NOT-SEATED",
+  "one_line": "Qi 22/Gu 21/Lu 20 recensions lost as corpora; only variants, Dunhuang/Haihun fragments, Zhidao ghost pian."
+ },
+ {
+  "id": "QB4-10",
+  "status": "COMPLETE",
+  "one_line": "Unihan open at unicode.org, already seated byte-identical from Source 3 (QB3-7 duplicate)."
+ },
+ {
+  "id": "QB4-11",
+  "status": "NOT-SEATED",
+  "one_line": "Xushuo/Quanlan are Wikisource/Siku paratext furniture of parent works; no independent corpus to seat."
+ },
+ {
+  "id": "QK-1",
+  "status": "COMPLETE",
+  "one_line": "Five Fudoki (Izumo entire, four partial/abridged) openly seated at Berkeley JHTI with Aoki translations."
+ },
+ {
+  "id": "QK-2",
+  "status": "COMPLETE",
+  "one_line": "Shoku Nihongi 40 vols 797 openly seated at JHTI and zh.wikisource."
+ },
+ {
+  "id": "QK-3",
+  "status": "PARTED",
+  "one_line": "Rikkokushi beyond first overlaps QK-2, Nihon Koki survives 10/40 vols, later histories mainly gated Kokushi Taikei."
+ },
+ {
+  "id": "QK-4",
+  "status": "COMPLETE",
+  "one_line": "Man'yoshu 20 vols openly seated at UVa JTI and ja.wikisource manyou.txt + kundoku."
+ },
+ {
+  "id": "QK-5",
+  "status": "PARTED",
+  "one_line": "Engishiki 50 vols: open JHTI seat covers vols 1-10 only, full text gated Kokushi Taikei/HathiTrust."
+ },
+ {
+  "id": "QK-6",
+  "status": "COMPLETE",
+  "one_line": "Kogo Shui 1 vol 807 openly seated at JHTI/zh.wikisource with translation."
+ },
+ {
+  "id": "QK-7",
+  "status": "COMPLETE",
+  "one_line": "27 Norito (Engishiki vol 8) wholly inside open JHTI/miko.org seat."
+ },
+ {
+  "id": "QK-8",
+  "status": "COMPLETE",
+  "one_line": "Sendai Kuji Hongi 10 vols openly seated ja.wikisource/Commons; Heian forgery standing printed."
+ },
+ {
+  "id": "QK-9",
+  "status": "NOT-SEATED",
+  "one_line": "Three Baekje books survive only as quotations inside seated Nihon Shoki; no independent corpus."
+ },
+ {
+  "id": "QK-10",
+  "status": "NOT-SEATED",
+  "one_line": "Teiki/Kyuji/Tennoki/Kokki + Shoki genealogy scroll all lost; marked seat, no corpus."
+ },
+ {
+  "id": "QB5-1",
+  "status": "PARTED",
+  "one_line": "Duplicate of QK-1 Fudoki corpus; merge forward, no separate seat."
+ },
+ {
+  "id": "QB5-2",
+  "status": "PARTED",
+  "one_line": "Duplicate of QK-4 Man'yoshu corpus; merge forward, no separate seat."
+ },
+ {
+  "id": "QB5-3",
+  "status": "PARTED",
+  "one_line": "Kana Kojiki seated (Aozora Takeda); no open kana Nihon Shoki located."
+ },
+ {
+  "id": "QB5-4",
+  "status": "PARTED",
+  "one_line": "UVa JTI live/open but seats Man'yoshu only for Source 5; chronicles are Berkeley JHTI, a different corpus."
+ },
+ {
+  "id": "QB5-5",
+  "status": "PARTED",
+  "one_line": "Kokushi Taikei digitized entire but gated JapanKnowledge/HathiTrust; ja.wikisource pages are stubs."
+ },
+ {
+  "id": "QB5-6",
+  "status": "PARTED",
+  "one_line": "Nihon Shoki Shiki survives fragmentarily in 4 recensions; miko.org partial open, Kokushi Taikei gated image-only."
+ },
+ {
+  "id": "QB5-7",
+  "status": "PARTED",
+  "one_line": "Standalone preface pages seated but duplicate-seat pages, not independent witnesses; collation only."
+ },
+ {
+  "id": "QG-1",
+  "status": "COMPLETE",
+  "one_line": "Dasam Granth 1,428pp/17,293 verses Braj-dominant Gurmukhi; BaniDB/Shabad OS/archive seats located; duplicate QB6-1."
+ },
+ {
+  "id": "QG-2",
+  "status": "PARTED",
+  "one_line": "Sarbloh 5 adhiyas, counts/print extents and authorship/date part; BaniDB/SikhLibrary seats exist but no settled unitary text."
+ },
+ {
+  "id": "QG-3",
+  "status": "PARTED",
+  "one_line": "Janamsakhi is Puratan/Bala/Miharban/Mani Singh recensions; archive scans located, no unitary digital corpus."
+ },
+ {
+  "id": "QG-4",
+  "status": "COMPLETE",
+  "one_line": "Bhai Gurdas 40 Vars Punjabi (+675 Kabitt Braj); BaniDB Vaaran/Kabit seats located."
+ },
+ {
+  "id": "QG-5",
+  "status": "NOT-SEATED",
+  "one_line": "Kartarpur Bir custody verified, identity parted, Sodhi-restricted, no permitted photographic facsimile/digital witness."
+ },
+ {
+  "id": "QG-6",
+  "status": "PARTED",
+  "one_line": "Damdama recension text survives as standard 1,430-ang text; original/distinct Damdama witness text not seated."
+ },
+ {
+  "id": "QG-7",
+  "status": "PARTED",
+  "one_line": "Banno-Khari extras documented, Kanpur MS dated 1642; no machine-readable Banno witness located."
+ },
+ {
+  "id": "QG-8",
+  "status": "NOT-SEATED",
+  "one_line": "Bhatt Vahis in Bhattakhri, family custody, partial Gurmukhi transcripts unpublished at Patiala; no digital corpus."
+ },
+ {
+  "id": "QG-9",
+  "status": "PARTED",
+  "one_line": "Rahit-nama genre 14-37 texts, authorship/dates disputed; partial BaniDB/SikhLibrary seats only."
+ },
+ {
+  "id": "QG-10",
+  "status": "NOT-SEATED",
+  "one_line": "Goindval/Mohan pothis + MS 1245 pre-canonical, custody/library restricted; no digital witness corpus."
+ },
+ {
+  "id": "QG-11",
+  "status": "PARTED",
+  "one_line": "Gurbilas + Suraj Granth (1843, 51,820 verses) scans/seats partial and gated in part; no clean unitary corpus."
+ },
+ {
+  "id": "QB6-1",
+  "status": "COMPLETE",
+  "one_line": "Duplicate of QG-1 Dasam Granth; same BaniDB/Shabad OS/archive seats."
+ },
+ {
+  "id": "QB6-2",
+  "status": "COMPLETE",
+  "one_line": "Open Granth repo: 1,430 angs Gurmukhi, CC0 generated transliteration, MIT code, no copyright claimed in scripture."
+ },
+ {
+  "id": "QB6-3",
+  "status": "COMPLETE",
+  "one_line": "Shabad OS database repo (archived): SGGS/Dasam/Gurdas/Nand Lal, MIT code, PD-claimed text."
+ },
+ {
+  "id": "QB6-4",
+  "status": "PARTED",
+  "one_line": "GurbaniDB/Sikher 22 transliterations, GPL + CC BY-NC-SA 3.0; API/DB download deprecated in part."
+ },
+ {
+  "id": "QB6-5",
+  "status": "PARTED",
+  "one_line": "Banno witness duplicate/kin of QG-7; extras documented, no digital witness text."
+ },
+ {
+  "id": "QB6-6",
+  "status": "PARTED",
+  "one_line": "Damdama witness duplicate/kin of QG-6; recension seated via standard text, distinct witness not."
+ },
+ {
+  "id": "QB6-7",
+  "status": "NOT-SEATED",
+  "one_line": "Kartarpur witness duplicate/kin of QG-5; restricted custody, no facsimile/digital text."
+ },
+ {
+  "id": "QB6-8",
+  "status": "NOT-SEATED",
+  "one_line": "SikhLibrary HF gated, hand-approved, CC BY-NC-ND 4.0 + source licences + no-rehost/noncommercial terms; not seated without agreement."
+ },
+ {
+  "id": "QB7-1",
+  "status": "PARTED",
+  "one_line": "45-list verifies but unseated 40 exist only as scattered Jain eLibrary scans, no machine-text corpus; Kalpa Sutra seat parts (inside Dasasrutaskandha vs standalone)."
+ },
+ {
+  "id": "QB7-2",
+  "status": "NOT-SEATED",
+  "one_line": "Drishtivada/Purvas lost by both traditions' agreement; empty seat 0 files/0 bytes, descriptions only, no repository road."
+ },
+ {
+  "id": "QB7-3",
+  "status": "PARTED",
+  "one_line": "Satkhandagama located as scanned Dhavala volumes on Jain Quantum; exact duplicate of QJ-1, no GRETIL machine text."
+ },
+ {
+  "id": "QB7-4",
+  "status": "PARTED",
+  "one_line": "Digambara entire has no closed canon list (2 texts + 3 commentaries + 20+ Anuyoga texts); overlaps QJ-3, digital seats per-title only."
+ },
+ {
+  "id": "QB7-5",
+  "status": "PARTED",
+  "one_line": "Niryukti-Tika strata identified (10 Niryuktis, Haribhadra onward) but digital seat is Jain eLibrary scans, dating/attribution contested."
+ },
+ {
+  "id": "QB7-6",
+  "status": "COMPLETE",
+  "one_line": "Jain eLibrary pinned: ~25k files/3M pages, free with registration, personal use, PDF scans, Jain Quantum full-text search; not machine text."
+ },
+ {
+  "id": "QB7-7",
+  "status": "COMPLETE",
+  "one_line": "Sattasai, Dhurtakhyana, Paumacariu all located as open GRETIL Prakrit machine texts with edition provenance."
+ },
+ {
+  "id": "QJ-1",
+  "status": "PARTED",
+  "one_line": "Exact duplicate of QB7-3 (Satkhandagama); scanned Dhavala volumes only, merge/re-scope awaits his pen."
+ },
+ {
+  "id": "QJ-2",
+  "status": "COMPLETE",
+  "one_line": "Kasayapahuda full digital text with commentary on indike Pramana (Jain eLibrary 010396 source); Jayadhavala volumes on Jain Quantum."
+ },
+ {
+  "id": "QJ-3",
+  "status": "PARTED",
+  "one_line": "Kundakunda + Anuyogas located per-title (Samayasara Jain Quantum/archive.org); no closed Anuyoga census, overlaps QB7-4."
+ },
+ {
+  "id": "QJ-4",
+  "status": "PARTED",
+  "one_line": "Dhavala trilogy extents verify (16+7+15/16 volumes) but digital form is scanned volumes by pustaka; volume census owed."
+ },
+ {
+  "id": "QJ-5",
+  "status": "COMPLETE",
+  "one_line": "Tattvartha Sutra full Sanskrit machine text with commentaries/recensions on indike; both-traditions bridge text, count 350/357 parts by recension."
+ },
+ {
+  "id": "QJ-6",
+  "status": "PARTED",
+  "one_line": "Jaisalmer/Patan bhandars and catalogues (IndicCat) located; no full digitization (Jaisalmer none complete as of 2024), access gated."
+ },
+ {
+  "id": "QJ-7",
+  "status": "PARTED",
+  "one_line": "Mudbidri Siddhanta palm leaves custody verified (Guru Basadi); editions open on Jain Quantum, manuscript scans unverified/gated."
+ },
+ {
+  "id": "QJ-8",
+  "status": "COMPLETE",
+  "one_line": "Parishishtaparvan Jacobi 1932 edition full text open on archive.org; 12th-c. Sanskrit witness, 3460 couplets/13 cantos."
+ },
+ {
+  "id": "QJ-9",
+  "status": "PARTED",
+  "one_line": "Illustrated Kalpa Sutra exemplars pinned (Nelson-Atkins 1501, Seattle, V&A) but corpus dispersed, no unified digital census."
+ },
+ {
+  "id": "QA-1",
+  "status": "PARTED",
+  "one_line": "Denkard identified (9 books, 1-2 + start of 3 lost); scans/translations reachable, no complete machine Pahlavi corpus; forward seat Books 8-9."
+ },
+ {
+  "id": "QA-2",
+  "status": "PARTED",
+  "one_line": "Zand layer entire in identification; seat split in-hand TITUS parts / TITUS Pahlavi Yasna-Visperad / MPCD in progress; dissect part 163 first."
+ },
+ {
+  "id": "QA-3",
+  "status": "COMPLETE",
+  "one_line": "21 Young Avestan Yashts in hand entire, TITUS parts 74-94 fetched/hashed (51,199 words); hymn-corpus seat ready."
+ },
+ {
+  "id": "QA-4",
+  "status": "PARTED",
+  "one_line": "Khordeh contents non-uniform by manuscript; Geldner shape in hand (TITUS 142-160), boundary must be declared."
+ },
+ {
+  "id": "QA-5",
+  "status": "PARTED",
+  "one_line": "Persian Rivayats 1478-18th c. reachable in Dhabhar translation (avesta.org) and Unvala scans; Persian original not a digital corpus."
+ },
+ {
+  "id": "QA-6",
+  "status": "PARTED",
+  "one_line": "Bundahishn in two recensions; Indian Pahlavi at TITUS, Greater in Anklesaria translation only, no open machine Greater."
+ },
+ {
+  "id": "QA-7",
+  "status": "COMPLETE",
+  "one_line": "Visperad 24 kardes (Geldner; Mills 23) in hand entire, TITUS parts 117-141 fetched/hashed; liturgy seat ready."
+ },
+ {
+  "id": "QA-8",
+  "status": "PARTED",
+  "one_line": "Haptanghaiti Y35-41 Old Avestan in hand, but house unit runs Y35-42; boundary at Y42 must be declared, authorship OPEN."
+ },
+ {
+  "id": "QB8-1",
+  "status": "NOT-SEATED",
+  "one_line": "17 of 21 nasks lost entire, Wastag undescribed; no corpus exists to seat, register stands as ledger of record."
+ },
+ {
+  "id": "QB8-2",
+  "status": "COMPLETE",
+  "one_line": "54 TITUS Pahlavi Zand/Frahang parts fetched, hashed, part-identified in house tree; dissection commission ready."
+ },
+ {
+  "id": "QB8-3",
+  "status": "COMPLETE",
+  "one_line": "Frahang-i oim 27 chapters in hand (TITUS 222-248) plus 1867 edition at archive.org; glossary seat ready."
+ },
+ {
+  "id": "QB8-4",
+  "status": "PARTED",
+  "one_line": "TITUS Full-Documentation Yasna witnesses (L27, Mf4...) reachable but self-declared preliminary, Young Avestan variants pending."
+ },
+ {
+  "id": "QB8-5",
+  "status": "PARTED",
+  "one_line": "ADA ~200 mss gathered/~100 published, CAB edition stepwise in progress; seat scoped to published ADA 2.0 manuscripts."
+ },
+ {
+  "id": "QB8-6",
+  "status": "PARTED",
+  "one_line": "avesta.org located entire at translation tier; Avestan font-encoded/normalised, not clean machine transliteration."
+ },
+ {
+  "id": "QB8-7",
+  "status": "PARTED",
+  "one_line": "Wider Pahlavi library reachable in translation; MPCD annotated corpus (c.54 texts) in construction 2021-2030."
+ }
+]
