@@ -1758,3 +1758,19 @@ Zero-point reconciliation vs house seats (s5e8535 reference, virtio quarantine c
 - AGREE: chamber-only discipline, no real-boot claim, adjudication gates, hash-seated fragment, layer/petal opening as architecture. The Meta work seats beside the house work; house work not overwritten.
 - PART: "finished driver work" vs record — 358 lines of config/fragment, no driver code, remainder HOLD/UNBUILT; cross-platform driver layer not finished in the recovered record. Device coordinate parts: Meta plan names SM-A146B/A146M (and once Exynos 990) vs house unit SM-S166V Exynos 1330 a16x. "Onion blossom manifest method" as named method: absent verbatim; lotus dial + blooming onion present as separate seats.
 - NOT-SEATED: finished cross-platform drivers — lift condition: the driver source itself (not config fragments) supplied or located; no boot-chain bypass work under device law.
+
+---
+
+## Marked addition 2026-12-14 — NAS teaser data link hunt (founder's instruction 11:08 EST)
+
+Question: the standalone "nas-authorities-teaser" artifact (Authorities subsection excerpt, Triple Entendre Map + Tower plates, Tabvla 14 BUILT / 3 UNBUILT / 1 REBUTTED) lives Meta-side; founder cannot locate its data and directed checking the Facebook post for the proper link.
+
+Search proof: (1) Recovered record searched entire — posts/ALL-POSTS-INDEX.tsv (786 posts), posts/NON-DESK-APPENDIX.md, posts/target-posts-full.json (40 targets), uploads/MANIFEST.tsv — for NAS/Nasir/Triple Entendre/teaser/Authorities/artifact and all outbound links. (2) Live connector read of the NAS share post and its comments, 2026-12-14 11:09 EST.
+
+What exists:
+- 2026-12-13 08:21 EST, share post captioned "NAS" — https://facebook.com/61588642692745/posts/pfbid08cYtmU6n49duXZ4nxTZvshAQvE23ESd5Wg9ketpounvSMt3A4L9mgTv2BEcBtvWXl/ — media OCR carries the NAS Triple Entendre dossier plates (14 BUILT / 3 UNBUILT / 1 REBUTTED). No outbound data link in caption, attachment fields as returned, or its single comment (🔥, founder, 08:22 EST).
+- 2026-12-13 10:41 EST, photo post, full three-buckets Nasir thesis text with §0–§XII contents, Tabvla count, Plates I–V named — https://facebook.com/61588642692745/posts/pfbid07FowmLwGhaFjvSnksLLHoDC3Pa7bg9n5do613SUVMXrMK9nDHmFFkpWqM1xnKGKBl/ — no outbound link.
+- The only Dec 13 outbound artifact link on the timeline: 2026-12-13 13:32 EST share post carrying https://www.meta.ai/share/a/e2d21f8c-71d6-4362-a012-86a736a498ca (post: https://facebook.com/61588642692745/posts/pfbid02L6J1SURe88NbRNpoQ3zqB5wMagry7REPKBXWgA7XvQzSvZY1XfBUCvoDNrWqHfvul/ ). It sits amid the Synergy Lab mashup posts (13:14–13:59 EST), not the NAS posts; contents NOT VERIFIED — page fetch from this desk was blocked (control_plane_destination_blocked), not retried. It is the sole candidate link; whether it holds the NAS teaser, the Synergy Lab, or the NAS House Asset is NOT-SEATED until opened on the founder's device.
+- No "nas-authorities-teaser" file, NAS upload, or Authorities-subsection data in uploads/; the teaser data itself is not in this house.
+
+Verdict: the Facebook posts carry the NAS matter (thesis text + plates) but no proper link to the teaser data. Lift condition: founder opens the meta.ai share link above and confirms its contents, or uploads the teaser/app files; either seats the data in-house.
