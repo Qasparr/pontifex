@@ -1,0 +1,53 @@
+PASS row sum S1 Egyptian and Coptic: 36 (want 36)
+PASS row sum S2 Ge'ez Henok/Kebra Nagast: 36 (want 36)
+PASS row sum S3 Tifinagh and Amazigh: 36 (want 36)
+PASS row sum S4 Yoruba Ifa: 36 (want 36)
+PASS row sum S5 Mande Sunjata and Dan: 36 (want 36)
+PASS row sum S6 Hausa and Igbo: 36 (want 36)
+PASS row sum S7 Swahili Tambuka/Inkishafi: 36 (want 36)
+PASS row sum S8 Click and Phonation: 32 (want 32)
+PASS Africa leg VERIFIED: 149 (want 149)
+PASS Africa leg PARTED: 78 (want 78)
+PASS Africa leg DESCRIBED: 13 (want 13)
+PASS Africa leg NOT-SEATED: 12 (want 12)
+PASS Africa leg FAILS: 32 (want 32)
+PASS Africa leg claims entire: 284 (want 284)
+PASS Africa leg = 7x36 + 32: 284 (want 284)
+PASS percent VERIFIED: 52.46 (want 52.46)
+PASS percent PARTED: 27.46 (want 27.46)
+PASS percent DESCRIBED: 4.58 (want 4.58)
+PASS percent NOT-SEATED: 4.23 (want 4.23)
+PASS percent FAILS: 11.27 (want 11.27)
+PASS percent column sums (rounded): 100.0 (want 100.0)
+PASS VERIFIED+PARTED share %: 79.93 (want 79.93)
+     rate VERIFIED S1 Egyptian and Coptic: 55.56%
+     rate VERIFIED S2 Ge'ez Henok/Kebra Nagast: 33.33%
+     rate VERIFIED S3 Tifinagh and Amazigh: 52.78%
+     rate VERIFIED S4 Yoruba Ifa: 52.78%
+     rate VERIFIED S5 Mande Sunjata and Dan: 41.67%
+     rate VERIFIED S6 Hausa and Igbo: 72.22%
+     rate VERIFIED S7 Swahili Tambuka/Inkishafi: 55.56%
+     rate VERIFIED S8 Click and Phonation: 56.25%
+PASS highest VERIFIED rate is S6 Hausa/Igbo: S6 Hausa and Igbo (want S6 Hausa and Igbo)
+PASS lowest VERIFIED rate is S2 Ge'ez: S2 Ge'ez Henok/Kebra Nagast (want S2 Ge'ez Henok/Kebra Nagast)
+PASS S6 VERIFIED rate %: 72.22 (want 72.22)
+PASS S2 VERIFIED rate %: 33.33 (want 33.33)
+PASS circuit tally sums: 1726 (want 1726)
+PASS Africa share of circuit %: 16.45 (want 16.45)
+PASS Asia+Europe+Africa claims: 868 (want 868)
+PASS ordinal HEREKALI: 69 (want 69)
+PASS ordinal TAMBUKA: 69 (want 69)
+PASS HEREKALI = TAMBUKA: 69 (want 69)
+PASS ordinal CORPVS: 93 (want 93)
+PASS ordinal CORPUS (undressed): 92 (want 92)
+PASS ordinal BABALON: 47 (want 47)
+PASS isopsephy ΒΑΒΑΛΟΝ: 156 (want 156)
+PASS BABALON banks part by: 109 (want 109)
+     HEREKALI = H8+E5+R18+E5+K11+A1+L12+I9 = 69
+     TAMBUKA = T20+A1+M13+B2+U21+K11+A1 = 69
+     CORPVS = C3+O15+R18+P16+V22+S19 = 93
+     BABALON = B2+A1+B2+A1+L12+O15+N14 = 47
+     ΒΑΒΑΛΟΝ = Β2+Α1+Β2+Α1+Λ30+Ο70+Ν50 = 156
+PASS Ifa Odu 16x16: 256 (want 256)
+PASS Ifa 16 Meji + 240 Amulu: 256 (want 256)
+VESTIGATOR 39/39
