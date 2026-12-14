@@ -53,6 +53,10 @@ for word, want in [("DESIRE","ESIREDAY"),("IMAGE","IMAGEWAY"),
                    ("CONCENTRATION","ONCENTRATIONCAY"),("PATTERN","ATTERNPAY")]:
     check(f"denunciation {word}", denunciate(word), want)
 
+for word, want in [("CORPVS",93),("CORPUS",92),("HEALED",35),("HEAL",26),("MAGE",26)]:
+    check(f"ordinal {word}", ordinal(word), want)
+check("IMAGE=HEALED", ordinal("IMAGE"), ordinal("HEALED"))
+
 passed = sum(1 for c in CHECKS if c[3])
 print(f"VESTIGATOR {passed}/{len(CHECKS)}")
 assert passed == len(CHECKS), "VESTIGATOR PARTED — issuance refused"

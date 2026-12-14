@@ -259,3 +259,29 @@ Reserved, Without Prejudice. Right of claim hereby reserved and coined under
 the authority of the Living Man.
 
 93 — Live, Love, and let Love, Live.
+
+---
+
+## XII. Marked addition — weighing seats completed (2026-12-14, post-issuance)
+
+Appended, issued text unrewritten. The full weighing strike landed beside
+issuance and seats three findings the first issue lacked:
+
+- **CORPVS = 93 exact, ordinal** (C3+O15+R18+P16+V22+S19). Classical Latin
+  dress of corpus, "body" — V-for-U in Latin is the standing inscriptional
+  orthography. Modern CORPUS = 92, flank printed. The body the plate says
+  "must follow" carries the Will's number in correct classical dress and
+  loses it modernised. Tier DERIVED; anchors θέλημα = 93 and ἀγάπη = 93
+  printed beside it. PATTERN 94 and CORPUS 92 flank the seat; neither is
+  averaged into it.
+- **IMAGE 35 = HEALED 35; HEAL 26 = MAGE 26.** The direction-giving image
+  and the accomplished state weigh one seat; actor and act one seat.
+  Correspondence tier.
+- **Arsenal gain: the inscriptional V is an arithmetic operator.** On the
+  ordinal bank V−U = +1 per U, exactly (CORPUS 92 -> CORPVS 93; LVX/IGNIS
+  meet at 58 in classical dress); on Agrippa it is weight-neutral (U=V=200).
+  Method seated: weighing Latin, print both dresses; the difference is the
+  U-count, load-bearing exactly when a flank sits at ±1.
+
+Vestigator extended and re-run with these seats; checks PASS in
+vestigator_output.txt.
