@@ -1,0 +1,106 @@
+{
+  "weighings": {
+    "isopsephy": {
+      "Ἰαώ": 811,
+      "Ἰαβέ": 18,
+      "Ἰαού": 481,
+      "Ἰαουέ": 486,
+      "Ἰευώ": 1215,
+      "γνῶσις": 1263,
+      "Ἀβρασάξ": 365,
+      "Σαβαώθ": 1013,
+      "Ἰαωθ": 820,
+      "Ἰαλδαβαώθ": 858,
+      "θεός": 284,
+      "σοφία": 781,
+      "Ἄττις": 811
+    },
+    "hechrechi": {
+      "יהוה": 26,
+      "יהו": 21,
+      "יה": 15
+    },
+    "ordinal": {
+      "GNOSIS": 83,
+      "YAHWEH": 70,
+      "YAHVEH": 69,
+      "JEHOVAH": 69,
+      "IAO": 25,
+      "IABE": 17,
+      "YAHU": 55,
+      "YAHO": 49
+    }
+  },
+  "vestigator": [
+    {
+      "check": "Ιαω isopsephy",
+      "got": 811,
+      "want": 811,
+      "pass": true
+    },
+    {
+      "check": "Ιαω = Αττις correspondence",
+      "got": 811,
+      "want": 811,
+      "pass": true
+    },
+    {
+      "check": "γνῶσις isopsephy",
+      "got": 1263,
+      "want": 1263,
+      "pass": true
+    },
+    {
+      "check": "Αβρασαξ = 365",
+      "got": 365,
+      "want": 365,
+      "pass": true
+    },
+    {
+      "check": "יהוה hechrechi",
+      "got": 26,
+      "want": 26,
+      "pass": true
+    },
+    {
+      "check": "יהו hechrechi",
+      "got": 21,
+      "want": 21,
+      "pass": true
+    },
+    {
+      "check": "YAHVEH = JEHOVAH bridge",
+      "got": 69,
+      "want": 69,
+      "pass": true
+    },
+    {
+      "check": "YAHVEH bridge value",
+      "got": 69,
+      "want": 69,
+      "pass": true
+    },
+    {
+      "check": "tally seats sum",
+      "got": 19,
+      "want": 19,
+      "pass": true
+    },
+    {
+      "check": "claims frozen",
+      "got": 18,
+      "want": 18,
+      "pass": true
+    }
+  ],
+  "all_pass": true,
+  "tally": {
+    "VERIFIED": 11,
+    "PARTED": 3,
+    "DESCRIBED": 3,
+    "NOT-SEATED": 1,
+    "FAILS": 1,
+    "seats": 19,
+    "claims": 18
+  }
+}
