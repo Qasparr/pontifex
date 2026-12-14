@@ -1,0 +1,2882 @@
+{
+ "latin_filter": [
+  {
+   "unit": "Iliad 10",
+   "phrase": "EEEEEEAEEAAEEAA",
+   "length": 15,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ελθεμεν εκ τε πυθεσθαι ηε φυλασσονται νηεσ θοαι παροσ",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "ελθεμεν εκ τε πυθεσθαι ηε φυλασσονται νηεσ θοαι παροσ",
+    "ηε μεθωμεν η τε και υστερον εισθα θοασ επι νηασ αχαιων"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 10",
+   "phrase": "EEEEEEAEEAAEEA",
+   "length": 14,
+   "occurrences": 4,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "ελθεμεν εκ τε πυθεσθαι ηε φυλασσονται νηεσ θοαι",
+   "modal_share": "2/4",
+   "modal_fraction": 0.5,
+   "examples": [
+    "ελθεμεν εκ τε πυθεσθαι ηε φυλασσονται νηεσ θοαι",
+    "επισκοποσ ημετερησιν η τινα συλησων νεκυων κατατεθνηωτων αλλ",
+    "ηε μεθωμεν η τε και υστερον εισθα θοασ επι νηασ"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Iliad 13",
+   "phrase": "ADEBEBEEEAAAADEADAA",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "αυταρ δηιφοβον τε βιην ελενοιο ανακτοσ ασιαδην αδαμαντα",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "αυταρ δηιφοβον τε βιην ελενοιο ανακτοσ ασιαδην αδαμαντα",
+    "ηπεροπευτα δηιφοβοσ τε βιη ελενοιο ανακτοσ ασιαδησ αδαμασ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 17",
+   "phrase": "EDAAEBEEEEAE",
+   "length": 12,
+   "occurrences": 5,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "την δ απαμειβομενοσ προσεφησ ευμαιε",
+   "modal_share": "2/5",
+   "modal_fraction": 0.4,
+   "examples": [
+    "με δαμασση στιβη υπηοιη εκαθεν",
+    "εταιρην δ απαμειβομενοσ προσεφησ ευμαιε",
+    "ανακτεσ δ απαμειβομενοσ προσεφησ ευμαιε",
+    "την δ απαμειβομενοσ προσεφησ ευμαιε"
+   ],
+   "battery_residue_faces": true
+  }
+ ],
+ "arm1_order": [
+  {
+   "unit": "Iliad 1",
+   "phrase": "FECGBADAFABADDCFA",
+   "length": 17,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "χερσιν εκηβολου απολλωνοσ",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "χερσιν εκηβολου απολλωνοσ",
+    "υιον εκηβολον απολλωνα"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 1",
+   "phrase": "GBADAFABADDCFA",
+   "length": 14,
+   "occurrences": 4,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "εκηβολου απολλωνοσ",
+   "modal_share": "2/4",
+   "modal_fraction": 0.5,
+   "examples": [
+    "εκηβολου απολλωνοσ",
+    "εκηβολον απολλωνα",
+    "εκατηβολου απολλωνοσ"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Iliad 1",
+   "phrase": "BADABADDCF",
+   "length": 10,
+   "occurrences": 7,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "φοιβοσ απολλων",
+   "modal_share": "5/7",
+   "modal_fraction": 0.714,
+   "examples": [
+    "γεραιοσ απολλωνι",
+    "φοιβοσ απολλων",
+    "τοιο δ απολλων"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Iliad 2",
+   "phrase": "CAFEAEEDAB",
+   "length": 10,
+   "occurrences": 13,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "τεσσαρακοντα μελαιναι",
+   "modal_share": "9/13",
+   "modal_fraction": 0.692,
+   "examples": [
+    "τετυκοντο τε δαιτα",
+    "τεσσαρακοντα μελαιναι",
+    "πεντηκοντα μελαιναι",
+    "ογδωκοντα μελαιναι"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Iliad 2",
+   "phrase": "FECFAFAGCEEAFEFE",
+   "length": 16,
+   "occurrences": 4,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "ναιεταασκον των αυθ ηγεμονευ ελεφηνωρ",
+   "modal_share": "1/4",
+   "modal_fraction": 0.25,
+   "examples": [
+    "ναιεταασκον των αυθ ηγεμονευ ελεφηνωρ",
+    "αχαιων των αυθ ηγεμονευε",
+    "κιθαριστυν των αυθ ηγεμονευε",
+    "λευκην των αυθ ηγεμονευε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 2",
+   "phrase": "ECFAFAGCEEAFEFE",
+   "length": 15,
+   "occurrences": 5,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "των αυθ ηγεμονευε",
+   "modal_share": "4/5",
+   "modal_fraction": 0.8,
+   "examples": [
+    "των αυθ ηγεμονευ ελεφηνωρ",
+    "των αυθ ηγεμονευε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 3",
+   "phrase": "BAFEABACABDBF",
+   "length": 13,
+   "occurrences": 4,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "ποντοποροισι νεεσσι",
+   "modal_share": "2/4",
+   "modal_fraction": 0.5,
+   "examples": [
+    "ποντοποροισι νεεσσι",
+    "ποντοποροισι νυν",
+    "ποντοποροισιν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 4",
+   "phrase": "ABAFEADEFBDEGAEDDB",
+   "length": 18,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "οι θυμοσ ενι στηθεσσιν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "οι θυμοσ ενι στηθεσσιν",
+    "τοι θυμοσ ενι στηθεσσι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 5",
+   "phrase": "BADDADAAGFG",
+   "length": 11,
+   "occurrences": 7,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "παλλασ αθηνη",
+   "modal_share": "6/7",
+   "modal_fraction": 0.857,
+   "examples": [
+    "παλλασ αθηνη",
+    "παλλαδ αθηνην"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 5",
+   "phrase": "AAADDBAEGD",
+   "length": 10,
+   "occurrences": 7,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "αγαθοσ διομηδησ",
+   "modal_share": "6/7",
+   "modal_fraction": 0.857,
+   "examples": [
+    "αγαθοσ διομηδησ",
+    "αλοχοσ διομηδεοσ"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Iliad 5",
+   "phrase": "ADDBAEGDGDCBCFCDCC",
+   "length": 18,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "αγαθοσ διομηδησ γιγνωσκων",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "αγαθοσ διομηδησ γιγνωσκων",
+    "κρατεροσ διομηδησ γιγνωσκω"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 5",
+   "phrase": "BEGEGECAFBADEEABA",
+   "length": 17,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "υπεξεφερον πολεμοιο",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "υπεξεφερον πολεμοιο",
+    "εταιροι εξεφερον πολεμοιο",
+    "αχαιοι εξεφερον πολεμοιο"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 5",
+   "phrase": "ADADBBDADEFCFCDAF",
+   "length": 17,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "βοειασ ασπιδασ ευκυκλουσ",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "βοειασ ασπιδασ ευκυκλουσ",
+    "τελαμωνοσ ασπιδοσ ευκυκλου"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 6",
+   "phrase": "AEABDBFEBAFCAFBABDB",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "θεοισιν επουρανιοισι",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "θεοισιν επουρανιοισι",
+    "θεοισιν επουρανιοισιν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 7",
+   "phrase": "FDAFEEBCADEEBBE",
+   "length": 15,
+   "occurrences": 4,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "τον δ αυτε προσεειπε",
+   "modal_share": "3/4",
+   "modal_fraction": 0.75,
+   "examples": [
+    "τον δ αυτε προσεειπε",
+    "την δ αυτε προσεειπεν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 7",
+   "phrase": "AEACABEEEEEBBEF",
+   "length": 15,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "ανιστατο και μετεειπε νεικει",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "ανιστατο και μετεειπε νεικει",
+    "ανιστατο και μετεειπεν",
+    "αγορησατο και μετεειπεν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 8",
+   "phrase": "ECCDBFEGBBBADAEABDB",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "τρωσιν εφ ιπποδαμοισ ιθυνομεν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "τρωσιν εφ ιπποδαμοισ ιθυνομεν",
+    "τρωσιν εφ ιπποδαμοισι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 8",
+   "phrase": "DAFEADDECDBGCA",
+   "length": 14,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ιππουσ αυτασ δ εκ διφρου",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "ακουσασ αυτοσ δ εκ διφροιο",
+    "ιππουσ αυτασ δ εκ διφρου"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 9",
+   "phrase": "CCFACAEEEFAF",
+   "length": 12,
+   "occurrences": 5,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ανδρων αγαμεμνον",
+   "modal_share": "4/5",
+   "modal_fraction": 0.8,
+   "examples": [
+    "ανδρων αγαμεμνον",
+    "φερων αγαμεμνονι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 9",
+   "phrase": "EAFDAFEEBCADEEBBE",
+   "length": 17,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "τον δ αυτε προσεειπεν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "τον δ αυτε προσεειπεν",
+    "τον δ αυτε προσεειπε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 9",
+   "phrase": "ACFDAFCABAADCAF",
+   "length": 15,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "χρυσου και χαλκου",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "χρυσου και χαλκου",
+    "χρυσον και χαλκον"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 10",
+   "phrase": "DEAFDAFEEBCADEEBBE",
+   "length": 18,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ανεκτοσ τον δ αυτε προσεειπεν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "ανεκτοσ τον δ αυτε προσεειπεν",
+    "αχαιουσ τον δ αυτε προσεειπε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 11",
+   "phrase": "EEABCCAEADECCFADBG",
+   "length": 18,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "τοτε οι κρατοσ εγγυαλιξω",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "τοτε οι κρατοσ εγγυαλιξω",
+    "τοτε τοι κρατοσ εγγυαλιξει"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 11",
+   "phrase": "DADFDEFDDAFCBCDFEAD",
+   "length": 19,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "δ οδυσευσ δουρι κλυτοσ",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "δ οδυσευσ δουρικλυτοσ",
+    "δ οδυσευσ δουρι κλυτοσ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 13",
+   "phrase": "AFEFAAEADBDEA",
+   "length": 13,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "λοχον ενθα μαλιστ αρετη",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "λοχον ενθα μαλιστ αρετη",
+    "ομφαλου ενθα μαλιστα",
+    "χθαμαλωτατον ενθα μαλιστα"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 13",
+   "phrase": "FEFAAEADBDEA",
+   "length": 12,
+   "occurrences": 4,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "λοχον ενθα μαλιστ αρετη",
+   "modal_share": "1/4",
+   "modal_fraction": 0.25,
+   "examples": [
+    "λοχον ενθα μαλιστ αρετη",
+    "ομφαλου ενθα μαλιστα",
+    "χθαμαλωτατον ενθα μαλιστα",
+    "ιμεν ενθα μαλιστα"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 13",
+   "phrase": "AFAFDEDFFAFEA",
+   "length": 13,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "παναιολον ουδε δυναντο",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "παναιολον ουδε δυναντο",
+    "ατασθαλον ουδε δυνανται",
+    "εχον ουδε δυναντο"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 14",
+   "phrase": "ABEAFDAFEEBCADEEBBE",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "μαχεσθαι τον δ αυτε προσεειπεν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "μαχεσθαι τον δ αυτε προσεειπεν",
+    "τελεσσαι τον δ αυτε προσεειπε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 14",
+   "phrase": "FDAFEEBCADEEBBE",
+   "length": 15,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "τον δ αυτε προσεειπεν",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "τον δ αυτε προσεειπεν",
+    "την δ αυτε προσεειπε",
+    "τον δ αυτε προσεειπε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 15",
+   "phrase": "EABAFCEBEEDDEBBBEBDE",
+   "length": 20,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "μοι ουκ επεεσσ επιπεισεται",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "μοι ουκ επεεσσ επιπεισεται",
+    "δε οι ουκ επεεσσ επιπεισεαι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 15",
+   "phrase": "ECAEDBFAEGBCFABD",
+   "length": 16,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "εγχεσιν αμφιγυοισιν",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "εγχεσιν αμφιγυοισιν",
+    "εγχεσιν αμφιγυοισ",
+    "εγχεσιν αμφιγυοισι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 16",
+   "phrase": "EEEAEFCEBDAFEDDB",
+   "length": 16,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "μετα μυρμιδονεσσι",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "μετα μυρμιδονεσσι",
+    "μετα μυρμιδονεσσιν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 16",
+   "phrase": "DBGBDABEADEEABDB",
+   "length": 16,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "μυρμιδονεσσι φιλοπτολεμοισι",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "μυρμιδονεσσι φιλοπτολεμοισι",
+    "τρωσι φιλοπτολεμοισιν",
+    "τρωσι φιλοπτολεμοισι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 16",
+   "phrase": "ECCDBGBDABEADEEABDB",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "τρωσι φιλοπτολεμοισιν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "τρωσι φιλοπτολεμοισιν",
+    "τρωσι φιλοπτολεμοισι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 16",
+   "phrase": "EEEEBCEBEEFCEBDAFEDDB",
+   "length": 21,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "μετεπρεπε μυρμιδονεσσιν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "μετεπρεπε μυρμιδονεσσιν",
+    "μετεπρεπε μυρμιδονεσσι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 16",
+   "phrase": "BCABABEAEBCABCAFBGDB",
+   "length": 20,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "βελεεσσι και αιματι και κονιησιν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "βελεεσσι και αιματι και κονιησιν",
+    "εθειραι αιματι και κονιησι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 17",
+   "phrase": "ADEFBDEGAEDDB",
+   "length": 13,
+   "occurrences": 4,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "θυμοσ ενι στηθεσσι",
+   "modal_share": "1/4",
+   "modal_fraction": 0.25,
+   "examples": [
+    "θυμοσ ενι στηθεσσι",
+    "θυμοσ ενι στηθεσσιν",
+    "πενθοσ ενι στηθεσσιν",
+    "θαρσοσ ενι στηθεσσιν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 18",
+   "phrase": "AEADACCFAEAFDA",
+   "length": 14,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "κατα δακρυ χεουσα",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "κατα δακρυ χεουσα",
+    "ηματα δακρυ χεουσαι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 18",
+   "phrase": "EABAFEBDABCADEFADEGDAFE",
+   "length": 23,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "υποδεξομαι αυτισ οικαδε νοστησαντα",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "υποδεξομαι αυτισ οικαδε νοστησαντα",
+    "υποδεξεαι αυτισ οικαδε νοστησαντ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 18",
+   "phrase": "ABDFBGDBBCABBDEDDB",
+   "length": 18,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "επονειτο ιδυιησι πραπιδεσσι",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "επονειτο ιδυιησι πραπιδεσσι",
+    "πολλα ιδυιησι πραπιδεσσιν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 19",
+   "phrase": "EFBDEGAEDDBF",
+   "length": 12,
+   "occurrences": 5,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ενι στηθεσσιν",
+   "modal_share": "4/5",
+   "modal_fraction": 0.8,
+   "examples": [
+    "ενι στηθεσσιν",
+    "ενι στηθεσσ ινα"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 19",
+   "phrase": "EFBDEGAEDDB",
+   "length": 11,
+   "occurrences": 7,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "ενι στηθεσσιν",
+   "modal_share": "4/7",
+   "modal_fraction": 0.571,
+   "examples": [
+    "ενι στηθεσσι",
+    "ενι στηθεσσιν",
+    "ενι στηθεσσ ινα"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Iliad 19",
+   "phrase": "BDEGAEDDBF",
+   "length": 10,
+   "occurrences": 6,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "ενι στηθεσσιν",
+   "modal_share": "4/6",
+   "modal_fraction": 0.667,
+   "examples": [
+    "ενι στηθεσσιν",
+    "ενι στηθεσσ ινα",
+    "περι στηθεσσιν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 19",
+   "phrase": "ABAFCAFAFADEECAEFEA",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "και ουρανον αστεροεντα",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "και ουρανον αστεροεντα",
+    "απ ουρανου αστεροεντοσ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 19",
+   "phrase": "ECCDBFEGBBBADAEABDB",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "τρωσιν εφ ιπποδαμοισιν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "τρωσιν εφ ιπποδαμοισιν",
+    "τρωσιν εφ ιπποδαμοισι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 21",
+   "phrase": "AAFDBFGEFEA",
+   "length": 11,
+   "occurrences": 4,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "ξανθου δινηεντοσ",
+   "modal_share": "1/4",
+   "modal_fraction": 0.25,
+   "examples": [
+    "ξανθου δινηεντοσ",
+    "βαθυδινηεντοσ",
+    "ξανθον δινηεντα",
+    "βαθυδινηεντα"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Iliad 21",
+   "phrase": "ADEBEABEECAEFEA",
+   "length": 15,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "φωνησασ επεα πτεροεντα",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "φωνησασ επεα πτεροεντα",
+    "επευχομενοσ επεα πτεροεντ αγορευεν",
+    "λισσομενοσ επεα πτεροεντα"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 21",
+   "phrase": "AEEFADEBEABEECAEFEA",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "επευχομενοσ επεα πτεροεντ αγορευεν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "επευχομενοσ επεα πτεροεντ αγορευεν",
+    "λισσομενοσ επεα πτεροεντα"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 21",
+   "phrase": "ADABCEAEEFCFABFGCF",
+   "length": 18,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "κεχολωτο δαικταμενων αιζηων",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "κεχολωτο δαικταμενων αιζηων",
+    "καλα δαι κταμενων αιζηων"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 22",
+   "phrase": "EBEABEECAEFEA",
+   "length": 13,
+   "occurrences": 4,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "επεα πτεροεντα",
+   "modal_share": "3/4",
+   "modal_fraction": 0.75,
+   "examples": [
+    "επεα πτεροεντα",
+    "επεα πτεροεντ αγορευεν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 22",
+   "phrase": "CFFGFDBFEBBCDAGFCGDBFEC",
+   "length": 23,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "αμεινων νηυσιν επι γλαφυρησιν εγω",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "αμεινων νηυσιν επι γλαφυρησιν εγω",
+    "αχαιων νηυσιν επι γλαφυρησι νεωμεθα"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 23",
+   "phrase": "GEBAFAFEADAECCAF",
+   "length": 16,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ημιονον ταλαεργον",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "ημιονον ταλαεργον",
+    "ημιονου ταλαεργου"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 23",
+   "phrase": "EFACCEBABDB",
+   "length": 11,
+   "occurrences": 9,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "εν αργειοισιν",
+   "modal_share": "8/9",
+   "modal_fraction": 0.889,
+   "examples": [
+    "εν αργειοισιν",
+    "εν αργειοισι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 23",
+   "phrase": "DEBEABEECAEFEA",
+   "length": 14,
+   "occurrences": 4,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "φωνησασ επεα πτεροεντα",
+   "modal_share": "2/4",
+   "modal_fraction": 0.5,
+   "examples": [
+    "αργειοισ επεα πτεροεντ αγορευε",
+    "αμειβομενοσ επεα πτεροεντα",
+    "φωνησασ επεα πτεροεντα"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 2",
+   "phrase": "ABFAFEFAEGBGACEFDB",
+   "length": 18,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "οινον εν αμφιφορευσιν",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "οινον εν αμφιφορευσι",
+    "οινον εν αμφιφορευσιν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 3",
+   "phrase": "CDAFCCBBDA",
+   "length": 10,
+   "occurrences": 8,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "γλαυκωπισ αθηνη",
+   "modal_share": "7/8",
+   "modal_fraction": 0.875,
+   "examples": [
+    "γλαυκωπισ αθηνη",
+    "γλαυκωπιδοσ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 3",
+   "phrase": "AEABADDADAAGFG",
+   "length": 14,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "ηγησατο παλλασ αθηνη",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "ηγησατο παλλασ αθηνη",
+    "παριστατο παλλασ αθηνη",
+    "κερασσατο πολλα δ αθηνη"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 3",
+   "phrase": "EABADDADAAGFGE",
+   "length": 14,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "παριστατο παλλασ αθηνη ει",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "παριστατο παλλασ αθηνη ει",
+    "κερασσατο πολλα δ αθηνη ευχετ",
+    "κατηρχετο πολλα δ αθηνη ευχετ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 3",
+   "phrase": "CABABDABGBACACABEBD",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "και αιδοιη παρακοιτι σοι",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "και αιδοιη παρακοιτι σοι",
+    "και αιδοιη παρακοιτισ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "DEBEABEECAEFEA",
+   "length": 14,
+   "occurrences": 4,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "φωνησασ επεα πτεροεντα",
+   "modal_share": "2/4",
+   "modal_fraction": 0.5,
+   "examples": [
+    "ισταμενοσ επεα πτεροεντα",
+    "φωνησασ επεα πτεροεντα",
+    "επιμνησθεισ επεα πτεροεντ αγορευεν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "AEEFADBCADEEBBE",
+   "length": 15,
+   "occurrences": 5,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "αμειβομενοσ προσεειπεν",
+   "modal_share": "3/5",
+   "modal_fraction": 0.6,
+   "examples": [
+    "ανειρομενοσ προσεειπε",
+    "αμειβομενοσ προσεειπεν",
+    "ανειρομενοσ προσεειπεν"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "AEEFADBCADEEBB",
+   "length": 14,
+   "occurrences": 9,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "αμειβομενοσ προσεειπον",
+   "modal_share": "4/9",
+   "modal_fraction": 0.444,
+   "examples": [
+    "αμειβομενοσ προσεειπον",
+    "ανειρομενοσ προσεειπε",
+    "αμειβομενοσ προσεειπεν",
+    "ανειρομενοσ προσεειπεν"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "EEFADBCADE",
+   "length": 10,
+   "occurrences": 14,
+   "distinct_touched_sequences": 6,
+   "modal_sequence": "απαμειβομενοσ προσεφη",
+   "modal_share": "4/14",
+   "modal_fraction": 0.286,
+   "examples": [
+    "δεικνυμενοσ προσεφη",
+    "απαμειβομενοσ προσεφη",
+    "αμειβομενοσ προσεειπον",
+    "ανειρομενοσ προσεειπε"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "DBFAEEBBAEEFGBCADEEBBE",
+   "length": 22,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "μυθοισιν αμειβομενη προσεειπεν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "μυθοισιν αμειβομενη προσεειπεν",
+    "επεσσιν αμειβομενη προσεειπε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "DBFAFEBCAEEFADBCADEEBBE",
+   "length": 23,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "επεεσσιν ανειρομενοσ προσεειπε",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "επεεσσιν ανειρομενοσ προσεειπε",
+    "μυθοισιν ανειρομενοσ προσεειπεν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 5",
+   "phrase": "AEEBBAEEFADBCADE",
+   "length": 16,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "απαμειβομενοσ προσεφη",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "απαμειβομενοσ προσεφη",
+    "αμειβομενοσ προσεειπεν"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 6",
+   "phrase": "DGCAEAEAEGBBADABDB",
+   "length": 18,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "δη ρα τοτ αμφιπολοισι",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "δη ρα τοτ αμφιπολοισι",
+    "δη ρα τοτ αμφιπολοισιν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 6",
+   "phrase": "CAFCGDBFEFBDACAEABDB",
+   "length": 20,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "κουρησιν ευπλοκαμοισιν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "κουρησιν ευπλοκαμοισιν",
+    "κουρησιν ευπλοκαμοισι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 6",
+   "phrase": "DBFEFBDACAEABDB",
+   "length": 15,
+   "occurrences": 4,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "αμφιπολοισιν ευπλοκαμοισι",
+   "modal_share": "2/4",
+   "modal_fraction": 0.5,
+   "examples": [
+    "κουρησιν ευπλοκαμοισιν",
+    "αμφιπολοισιν ευπλοκαμοισι",
+    "κουρησιν ευπλοκαμοισι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 8",
+   "phrase": "AEEBBAEEFADBCADE",
+   "length": 16,
+   "occurrences": 4,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "απαμειβομενοσ προσεφη",
+   "modal_share": "3/4",
+   "modal_fraction": 0.75,
+   "examples": [
+    "απαμειβομενοσ προσεφη",
+    "αμειβομενοσ προσεειπεν"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 9",
+   "phrase": "AEEBBAEEFADBCADE",
+   "length": 16,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "αμειβομενοσ προσεειπον",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "απαμειβομενοσ προσεφη",
+    "αμειβομενοσ προσεειπον"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 9",
+   "phrase": "DEEABCAF",
+   "length": 8,
+   "occurrences": 11,
+   "distinct_touched_sequences": 7,
+   "modal_sequence": "ολεσαντεσ εταιρουσ",
+   "modal_share": "2/11",
+   "modal_fraction": 0.182,
+   "examples": [
+    "ολεσαντεσ εταιρουσ",
+    "εριηρασ εταιρουσ",
+    "δ εταιρουσ",
+    "ουτισ εμοι γ ονομα"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 10",
+   "phrase": "FFCEADEECABGEA",
+   "length": 14,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "νυκτασ τε και ημαρ",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "νυκτασ τε και ημαρ",
+    "νυκτοσ τε και ηματοσ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 13",
+   "phrase": "DEBEABEECAEFEA",
+   "length": 14,
+   "occurrences": 5,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "φωνησασ επεα πτεροεντα",
+   "modal_share": "4/5",
+   "modal_fraction": 0.8,
+   "examples": [
+    "φωνησασ επεα πτεροεντα",
+    "αλληλουσ επεα πτεροεντ αγορευον"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 14",
+   "phrase": "EEFADBCADE",
+   "length": 10,
+   "occurrences": 9,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "απαμειβομενοσ προσεφησ",
+   "modal_share": "5/9",
+   "modal_fraction": 0.556,
+   "examples": [
+    "λιμενοσ προσεβη",
+    "απαμειβομενοσ προσεφησ",
+    "απαμειβομενοσ προσεφη",
+    "απαμειβομενοσ προσεφωνεε"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 14",
+   "phrase": "ABAAEEFABAAFACEAD",
+   "length": 17,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "αποιχομενοιο ανακτοσ",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "αποιχομενοιο ανακτοσ",
+    "οιχομενοιο ανακτοσ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 15",
+   "phrase": "EGDEEAAA",
+   "length": 8,
+   "occurrences": 25,
+   "distinct_touched_sequences": 6,
+   "modal_sequence": "τηλεμαχοσ",
+   "modal_share": "15/25",
+   "modal_fraction": 0.6,
+   "examples": [
+    "τηλεμαχον",
+    "τηλεμαχ ουκετι",
+    "τηλεμαχ ου",
+    "τηλεμαχοσ"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 15",
+   "phrase": "FDAFEEBCADEEBBE",
+   "length": 15,
+   "occurrences": 6,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "τον δ αυτε προσεειπε",
+   "modal_share": "5/6",
+   "modal_fraction": 0.833,
+   "examples": [
+    "τον δ αυτε προσεειπε",
+    "την δ αυτε προσεειπεν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 16",
+   "phrase": "EGDEEAAADBCADEGCFEE",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "τηλεμαχοσ προσεφωνεε",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "τηλεμαχοσ προσεφωνεε",
+    "τηλεμαχοσ προσεφωνεεν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 16",
+   "phrase": "AEEBBAEEFADBCADE",
+   "length": 16,
+   "occurrences": 6,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "απαμειβομενοσ προσεφησ",
+   "modal_share": "3/6",
+   "modal_fraction": 0.5,
+   "examples": [
+    "απαμειβομενοσ προσεφησ",
+    "αμειβομενοσ προσεειπεν",
+    "απαμειβομενοσ προσεφη",
+    "απαμειβομενοσ προσεφωνεε"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 17",
+   "phrase": "AEEBBAEEFADBCADEEBBE",
+   "length": 20,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "αμειβομενοσ προσεειπεν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "αμειβομενοσ προσεειπεν",
+    "απαμειβομενοσ προσεειπε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 17",
+   "phrase": "AEEBBAEEFADBCADE",
+   "length": 16,
+   "occurrences": 10,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "απαμειβομενοσ προσεφησ",
+   "modal_share": "5/10",
+   "modal_fraction": 0.5,
+   "examples": [
+    "απαμειβομενοσ προσεφη",
+    "αμειβομενοσ προσεειπεν",
+    "απαμειβομενοσ προσεφησ",
+    "απαμειβομενοσ προσεειπε"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 18",
+   "phrase": "EEEECABDBDAEABDBF",
+   "length": 17,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "ημετεροισι δομοισιν",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "ημετεροισι δομοισιν",
+    "ημετεροισι δομοισι νευοιεν",
+    "υμετεροισι δομοισιν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 22",
+   "phrase": "AEEBBAEEFADBCADE",
+   "length": 16,
+   "occurrences": 5,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "απαμειβομενοσ προσεφη",
+   "modal_share": "4/5",
+   "modal_fraction": 0.8,
+   "examples": [
+    "αμειβομενοσ προσεειπεν",
+    "απαμειβομενοσ προσεφη"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 24",
+   "phrase": "BFAGBCADEGCFEE",
+   "length": 14,
+   "occurrences": 5,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ψυχη προσεφωνεεν",
+   "modal_share": "4/5",
+   "modal_fraction": 0.8,
+   "examples": [
+    "ψυχη προσεφωνεε",
+    "ψυχη προσεφωνεεν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 24",
+   "phrase": "AEEBBAEEFADBCADE",
+   "length": 16,
+   "occurrences": 6,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "απαμειβομενοσ προσεφη",
+   "modal_share": "5/6",
+   "modal_fraction": 0.833,
+   "examples": [
+    "απαμειβομενοσ προσεφη",
+    "αμειβομενοσ προσεειπε"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 24",
+   "phrase": "AEEFADBCADE",
+   "length": 11,
+   "occurrences": 8,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "απαμειβομενοσ προσεφη",
+   "modal_share": "5/8",
+   "modal_fraction": 0.625,
+   "examples": [
+    "παρισταμενοσ προσεφωνεε",
+    "απαμειβομενοσ προσεφη",
+    "αμειβομενοσ προσεειπε",
+    "καθαπτομενοσ προσεειπεν"
+   ],
+   "battery_residue_faces": true
+  }
+ ],
+ "arm2_value": [
+  {
+   "unit": "Iliad 1",
+   "phrase": "AEFABGBGAACGBBBA",
+   "length": 16,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "χερσιν εκηβολου απολλωνοσ",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "χερσιν εκηβολου απολλωνοσ",
+    "υιον εκηβολον απολλωνα"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 2",
+   "phrase": "AFBAAABACEEGAEAE",
+   "length": 16,
+   "occurrences": 5,
+   "distinct_touched_sequences": 5,
+   "modal_sequence": "ναιεταασκον των αυθ ηγεμονευ ελεφηνωρ",
+   "modal_share": "1/5",
+   "modal_fraction": 0.2,
+   "examples": [
+    "ναιεταασκον των αυθ ηγεμονευ ελεφηνωρ",
+    "αχαιων των αυθ ηγεμονευε",
+    "κιθαριστυν των αυθ ηγεμονευε",
+    "αντα των αυθ ηγεμονευε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 3",
+   "phrase": "ABACCCBGAEEAEBAGADA",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "αρηιφιλον μενελαον συμβαλετ",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "αρηιφιλον μενελαον συμβαλετ",
+    "αρηιφιλου μενελαου ση"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 3",
+   "phrase": "ACGAFGCGBGCDCAE",
+   "length": 15,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "εν ποντοποροισι νεεσσι",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "εν ποντοποροισι νεεσσι",
+    "νεωμεθα ποντοποροισιν ει"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 3",
+   "phrase": "CGAFGCGBGCDCA",
+   "length": 13,
+   "occurrences": 4,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "ποντοποροισι νεεσσι",
+   "modal_share": "2/4",
+   "modal_fraction": 0.5,
+   "examples": [
+    "ποντοποροισι νεεσσι",
+    "ποντοποροισι νυν",
+    "ποντοποροισιν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 5",
+   "phrase": "AAFADECDADCGEADE",
+   "length": 16,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "αυ τυδειδη διομηδει",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "αυ τυδειδη διομηδει",
+    "αθηνη τυδειδη διομηδεσ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 5",
+   "phrase": "CABBADABAAA",
+   "length": 11,
+   "occurrences": 7,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "παλλασ αθηνη",
+   "modal_share": "6/7",
+   "modal_fraction": 0.857,
+   "examples": [
+    "παλλασ αθηνη",
+    "παλλαδ αθηνην"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 5",
+   "phrase": "BGDDCGEADADCCCABDFB",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "αγαθοσ διομηδησ γιγνωσκων",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "αγαθοσ διομηδησ γιγνωσκων",
+    "κρατεροσ διομηδησ γιγνωσκω"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 5",
+   "phrase": "CEDECEBGACGBEEGCGA",
+   "length": 18,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "υπεξεφερον πολεμοιο αινειαν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "υπεξεφερον πολεμοιο αινειαν",
+    "αχαιοι εξεφερον πολεμοιο νοησε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 5",
+   "phrase": "CEDECEBGACGBEEGCG",
+   "length": 17,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "υπεξεφερον πολεμοιο",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "υπεξεφερον πολεμοιο",
+    "εταιροι εξεφερον πολεμοιο",
+    "αχαιοι εξεφερον πολεμοιο"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 6",
+   "phrase": "BEGCDCAECGABAACGCDC",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "θεοισιν επουρανιοισι",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "θεοισιν επουρανιοισι",
+    "θεοισιν επουρανιοισιν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 7",
+   "phrase": "ADAAFECBGDEECCE",
+   "length": 15,
+   "occurrences": 4,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "τον δ αυτε προσεειπε",
+   "modal_share": "3/4",
+   "modal_fraction": 0.75,
+   "examples": [
+    "τον δ αυτε προσεειπε",
+    "την δ αυτε προσεειπεν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 7",
+   "phrase": "AFGFACEEFEECCEA",
+   "length": 15,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "ανιστατο και μετεειπε νεικει",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "ανιστατο και μετεειπε νεικει",
+    "ανιστατο και μετεειπεν",
+    "αγορησατο και μετεειπεν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 8",
+   "phrase": "FBBDCAECCCCGDAEGCDC",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "τρωσιν εφ ιπποδαμοισ ιθυνομεν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "τρωσιν εφ ιπποδαμοισ ιθυνομεν",
+    "τρωσιν εφ ιπποδαμοισι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 9",
+   "phrase": "BBAACAEEEAGA",
+   "length": 12,
+   "occurrences": 5,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ανδρων αγαμεμνον",
+   "modal_share": "4/5",
+   "modal_fraction": 0.8,
+   "examples": [
+    "ανδρων αγαμεμνον",
+    "φερων αγαμεμνονι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 9",
+   "phrase": "FGADAAFECBGDEECCE",
+   "length": 17,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "τον δ αυτε προσεειπεν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "τον δ αυτε προσεειπεν",
+    "τον δ αυτε προσεειπε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 9",
+   "phrase": "EBADGAFACEABFGA",
+   "length": 15,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "χρυσου και χαλκου",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "χρυσου και χαλκου",
+    "χρυσον και χαλκον"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 10",
+   "phrase": "DFGADAAFECBGDEECCE",
+   "length": 18,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ανεκτοσ τον δ αυτε προσεειπεν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "ανεκτοσ τον δ αυτε προσεειπεν",
+    "αχαιουσ τον δ αυτε προσεειπε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 11",
+   "phrase": "AAAFABECECFA",
+   "length": 12,
+   "occurrences": 4,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "υσμινην αυταρ επει κ η",
+   "modal_share": "2/4",
+   "modal_fraction": 0.5,
+   "examples": [
+    "υσμινην αυταρ επει κ η",
+    "ελεν αυταρ επειτα",
+    "εστιν αυταρ επει ταρπημεν"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Iliad 11",
+   "phrase": "DGDADEADDGABCFBAFGD",
+   "length": 19,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "δ οδυσευσ δουρι κλυτοσ",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "δ οδυσευσ δουρικλυτοσ",
+    "δ οδυσευσ δουρι κλυτοσ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 11",
+   "phrase": "ADGDADEADDGABCFBAFGD",
+   "length": 20,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "του δ οδυσευσ δουρικλυτοσ",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "του δ οδυσευσ δουρικλυτοσ",
+    "οιωθη δ οδυσευσ δουρι κλυτοσ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 13",
+   "phrase": "CCABAFEFBCDCA",
+   "length": 13,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ιεναι παρα τε κλισιασ",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "ιεναι παρα τε κλισιασ",
+    "εμοι παρα τε κλισιη"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 13",
+   "phrase": "GAEABAEABCDFA",
+   "length": 13,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "λοχον ενθα μαλιστ αρετη",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "λοχον ενθα μαλιστ αρετη",
+    "ομφαλου ενθα μαλιστα",
+    "χθαμαλωτατον ενθα μαλιστα"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 13",
+   "phrase": "AEABAEABCDFA",
+   "length": 12,
+   "occurrences": 4,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "λοχον ενθα μαλιστ αρετη",
+   "modal_share": "1/4",
+   "modal_fraction": 0.25,
+   "examples": [
+    "λοχον ενθα μαλιστ αρετη",
+    "ομφαλου ενθα μαλιστα",
+    "χθαμαλωτατον ενθα μαλιστα",
+    "ιμεν ενθα μαλιστα"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 14",
+   "phrase": "ACFGADAAFECBGDEECCE",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "μαχεσθαι τον δ αυτε προσεειπεν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "μαχεσθαι τον δ αυτε προσεειπεν",
+    "τελεσσαι τον δ αυτε προσεειπε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 14",
+   "phrase": "ADAAFECBGDEECCE",
+   "length": 15,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "τον δ αυτε προσεειπεν",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "τον δ αυτε προσεειπεν",
+    "την δ αυτε προσεειπε",
+    "τον δ αυτε προσεειπε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 15",
+   "phrase": "BGDACGBBBA",
+   "length": 10,
+   "occurrences": 7,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "φοιβοσ απολλων",
+   "modal_share": "5/7",
+   "modal_fraction": 0.714,
+   "examples": [
+    "φοιβοσ απολλων",
+    "εκτορ ο δη πολλων",
+    "προ δ απολλων"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Iliad 15",
+   "phrase": "GDACGBBBA",
+   "length": 9,
+   "occurrences": 9,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "φοιβοσ απολλων",
+   "modal_share": "5/9",
+   "modal_fraction": 0.556,
+   "examples": [
+    "φοιβοσ απολλων",
+    "εκαεργοσ απολλων",
+    "ο δη πολλων",
+    "προ δ απολλων"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Iliad 15",
+   "phrase": "EGCGAFECEEDDECCCECDE",
+   "length": 20,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "μοι ουκ επεεσσ επιπεισεται",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "μοι ουκ επεεσσ επιπεισεται",
+    "δε οι ουκ επεεσσ επιπεισεαι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 15",
+   "phrase": "ECEEDCAAECCCAGCD",
+   "length": 16,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "εγχεσιν αμφιγυοισιν",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "εγχεσιν αμφιγυοισιν",
+    "εγχεσιν αμφιγυοισ",
+    "εγχεσιν αμφιγυοισι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 16",
+   "phrase": "EEFAEABECDGAEDDC",
+   "length": 16,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "μετα μυρμιδονεσσι",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "μετα μυρμιδονεσσι",
+    "μετα μυρμιδονεσσιν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 16",
+   "phrase": "DCCCBGCFGBEEGCDC",
+   "length": 16,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "μυρμιδονεσσι φιλοπτολεμοισι",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "μυρμιδονεσσι φιλοπτολεμοισι",
+    "τρωσι φιλοπτολεμοισιν",
+    "τρωσι φιλοπτολεμοισι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 16",
+   "phrase": "FBBDCCCBGCFGBEEGCDC",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "τρωσι φιλοπτολεμοισιν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "τρωσι φιλοπτολεμοισιν",
+    "τρωσι φιλοπτολεμοισι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 16",
+   "phrase": "EEFECBECEEABECDGAEDDC",
+   "length": 21,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "μετεπρεπε μυρμιδονεσσιν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "μετεπρεπε μυρμιδονεσσιν",
+    "μετεπρεπε μυρμιδονεσσι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 17",
+   "phrase": "GDEACDFABEDDC",
+   "length": 13,
+   "occurrences": 4,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "θυμοσ ενι στηθεσσι",
+   "modal_share": "1/4",
+   "modal_fraction": 0.25,
+   "examples": [
+    "θυμοσ ενι στηθεσσι",
+    "θυμοσ ενι στηθεσσιν",
+    "πενθοσ ενι στηθεσσιν",
+    "θαρσοσ ενι στηθεσσιν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 17",
+   "phrase": "FBAFAFEAEEACA",
+   "length": 13,
+   "occurrences": 4,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "κλυτα τευχεα πηλειωνοσ",
+   "modal_share": "2/4",
+   "modal_fraction": 0.5,
+   "examples": [
+    "κλυτα τευχεα πανθοιδαο",
+    "κλυτα τευχε απηυρα",
+    "κλυτα τευχεα πηλειωνοσ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 18",
+   "phrase": "EACAAFCDGCFADEAGDFADAAF",
+   "length": 23,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "υποδεξομαι αυτισ οικαδε νοστησαντα",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "υποδεξομαι αυτισ οικαδε νοστησαντα",
+    "υποδεξεαι αυτισ οικαδε νοστησαντ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 18",
+   "phrase": "AFADAFBAEEGADA",
+   "length": 14,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "κατα δακρυ χεουσα",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "κατα δακρυ χεουσα",
+    "ηματα δακρυ χεουσαι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 18",
+   "phrase": "CDACADCCBACCDEDDC",
+   "length": 17,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ιδυιησι πραπιδεσσι",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "ιδυιησι πραπιδεσσι",
+    "ιδυιησι πραπιδεσσιν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 19",
+   "phrase": "EACDFABEDDCA",
+   "length": 12,
+   "occurrences": 5,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ενι στηθεσσιν",
+   "modal_share": "4/5",
+   "modal_fraction": 0.8,
+   "examples": [
+    "ενι στηθεσσιν",
+    "ενι στηθεσσ ινα"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 19",
+   "phrase": "EACDFABEDDC",
+   "length": 11,
+   "occurrences": 7,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "ενι στηθεσσιν",
+   "modal_share": "4/7",
+   "modal_fraction": 0.571,
+   "examples": [
+    "ενι στηθεσσι",
+    "ενι στηθεσσιν",
+    "ενι στηθεσσ ινα"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Iliad 19",
+   "phrase": "ACGABAAGAADFEBGEAF",
+   "length": 18,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "και ουρανον αστεροεντα",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "και ουρανον αστεροεντα",
+    "απ ουρανου αστεροεντοσ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 19",
+   "phrase": "FBBDCAECCCCGDAEGCDC",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "τρωσιν εφ ιπποδαμοισιν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "τρωσιν εφ ιπποδαμοισιν",
+    "τρωσιν εφ ιπποδαμοισι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 21",
+   "phrase": "DECEACFEBGEAFAC",
+   "length": 15,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "φωνησασ επεα πτεροεντα προσηυδα",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "φωνησασ επεα πτεροεντα προσηυδα",
+    "επευχομενοσ επεα πτεροεντ αγορευεν",
+    "λισσομενοσ επεα πτεροεντα προσηυδα"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 21",
+   "phrase": "GEEAGDECEACFEBGEAFAC",
+   "length": 20,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "επευχομενοσ επεα πτεροεντ αγορευεν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "επευχομενοσ επεα πτεροεντ αγορευεν",
+    "λισσομενοσ επεα πτεροεντα προσηυδα"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 21",
+   "phrase": "DACFFAEEABAACGABA",
+   "length": 17,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "δαικταμενων αιζηων",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "δαικταμενων αιζηων",
+    "δαι κταμενων αιζηων"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 21",
+   "phrase": "AAECEACFEBGEAFAC",
+   "length": 16,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "επευχομενη επεα πτεροεντα προσηυδα",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "επευχομενη επεα πτεροεντα προσηυδα",
+    "αθηναιην επεα πτεροεντα προσηυδα",
+    "επευχομενη επεα πτεροεντ αγορευε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 22",
+   "phrase": "ECEACFEBGEAFAC",
+   "length": 14,
+   "occurrences": 4,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "επεα πτεροεντα προσηυδα",
+   "modal_share": "3/4",
+   "modal_fraction": 0.75,
+   "examples": [
+    "επεα πτεροεντα προσηυδα",
+    "επεα πτεροεντ αγορευεν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 22",
+   "phrase": "AECEACFEBGEAFAC",
+   "length": 15,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ισταμενη επεα πτεροεντα προσηυδα",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "ισταμενη επεα πτεροεντα προσηυδα",
+    "αχαιοισιν επεα πτεροεντ αγορευεν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 22",
+   "phrase": "BAAAADCAECCCBACABADCAE",
+   "length": 22,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "αμεινων νηυσιν επι γλαφυρησιν εγω",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "αμεινων νηυσιν επι γλαφυρησιν εγω",
+    "αχαιων νηυσιν επι γλαφυρησι νεωμεθα"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 23",
+   "phrase": "AECGAGAFABAEBCGA",
+   "length": 16,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ημιονον ταλαεργον",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "ημιονον ταλαεργον",
+    "ημιονου ταλαεργου"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 23",
+   "phrase": "GAEAABCECGCDC",
+   "length": 13,
+   "occurrences": 9,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "μυθον εν αργειοισιν",
+   "modal_share": "8/9",
+   "modal_fraction": 0.889,
+   "examples": [
+    "μυθον εν αργειοισιν",
+    "οψη εν αργειοισι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 23",
+   "phrase": "DECEACFEBGEAFAC",
+   "length": 15,
+   "occurrences": 4,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "φωνησασ επεα πτεροεντα προσηυδα",
+   "modal_share": "2/4",
+   "modal_fraction": 0.5,
+   "examples": [
+    "αργειοισ επεα πτεροεντ αγορευε",
+    "αμειβομενοσ επεα πτεροεντα προσηυδα",
+    "φωνησασ επεα πτεροεντα προσηυδα"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 24",
+   "phrase": "ABDECAFGFBACGAD",
+   "length": 15,
+   "occurrences": 3,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "χεουσα ωσ εφατο κλαιουσ",
+   "modal_share": "1/3",
+   "modal_fraction": 0.333,
+   "examples": [
+    "χεουσα ωσ εφατο κλαιουσ",
+    "κατεπεφνεν ωσ εφατο κλαιουσα",
+    "πεφρικασιν ωσ εφατο κλαιουσ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Iliad 24",
+   "phrase": "EACEECABGCDC",
+   "length": 12,
+   "occurrences": 6,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "ενι μεγαροισι",
+   "modal_share": "3/6",
+   "modal_fraction": 0.5,
+   "examples": [
+    "ενι μεγαροισι",
+    "ενι μεγαροισιν",
+    "ενι μεγαροισ γοαοιμεν"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Iliad 24",
+   "phrase": "DABEECGGCGEFFGB",
+   "length": 15,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "εξηρχε γοοιο εκτορ",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "λευκωλενοσ ηρχε γοοιο εκτοροσ",
+    "εξηρχε γοοιο εκτορ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 2",
+   "phrase": "ADAAFABEEAE",
+   "length": 11,
+   "occurrences": 5,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "τον δ αυ τηλεμαχοσ",
+   "modal_share": "3/5",
+   "modal_fraction": 0.6,
+   "examples": [
+    "τον δ αυ τηλεμαχοσ",
+    "την δ αυ τηλεμαχοσ",
+    "αυδην τηλεμαχ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 2",
+   "phrase": "GCAGAEAAECCCGBEADC",
+   "length": 18,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "οινον εν αμφιφορευσιν",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "οινον εν αμφιφορευσι",
+    "οινον εν αμφιφορευσιν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 3",
+   "phrase": "AFABEEAEG",
+   "length": 9,
+   "occurrences": 11,
+   "distinct_touched_sequences": 6,
+   "modal_sequence": "αυ τηλεμαχοσ",
+   "modal_share": "5/11",
+   "modal_fraction": 0.455,
+   "examples": [
+    "αρα τηλεμαχοσ",
+    "αθηνη τηλεμαχ ου",
+    "αυ τηλεμαχοσ",
+    "εοικεν τηλεμαχον"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 3",
+   "phrase": "FACACDGCACABAFGCFCD",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "και αιδοιη παρακοιτι σοι",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "και αιδοιη παρακοιτι σοι",
+    "και αιδοιη παρακοιτισ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "DECEACFEBGEAFAC",
+   "length": 15,
+   "occurrences": 4,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "ισταμενοσ επεα πτεροεντα προσηυδα",
+   "modal_share": "1/4",
+   "modal_fraction": 0.25,
+   "examples": [
+    "ισταμενοσ επεα πτεροεντα προσηυδα",
+    "φωνησασ επεα πτεροεντα προσηυδα",
+    "επιμνησθεισ επεα πτεροεντ αγορευεν",
+    "φωνησασ επεα πτεροεντα προσηυδων"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "ECBGEEAGDCBGDEECC",
+   "length": 17,
+   "occurrences": 9,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "αμειβομενοσ προσεειπον",
+   "modal_share": "4/9",
+   "modal_fraction": 0.444,
+   "examples": [
+    "αμειβομενοσ προσεειπον",
+    "ανειρομενοσ προσεειπε",
+    "αμειβομενοσ προσεειπεν",
+    "ανειρομενοσ προσεειπεν"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "EEAGDCBGDE",
+   "length": 10,
+   "occurrences": 14,
+   "distinct_touched_sequences": 6,
+   "modal_sequence": "απαμειβομενοσ προσεφη",
+   "modal_share": "4/14",
+   "modal_fraction": 0.286,
+   "examples": [
+    "δεικνυμενοσ προσεφη",
+    "απαμειβομενοσ προσεφη",
+    "αμειβομενοσ προσεειπον",
+    "ανειρομενοσ προσεειπε"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "DCAAEECBGEEAACBGDEECCE",
+   "length": 22,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "μυθοισιν αμειβομενη προσεειπεν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "μυθοισιν αμειβομενη προσεειπεν",
+    "επεσσιν αμειβομενη προσεειπε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "AEABAAFABBEAGADEBEA",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ιαλλον ενθ αυτ αλλ ενοησ ελενη",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "ιαλλον ενθ αυτ αλλ ενοησ ελενη",
+    "παντα ενθ αυτ αλλ ενοησε θεα"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "DCAAAECBGEEAGDCBGDEECCE",
+   "length": 23,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "επεεσσιν ανειρομενοσ προσεειπε",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "επεεσσιν ανειρομενοσ προσεειπε",
+    "μυθοισιν ανειρομενοσ προσεειπεν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 5",
+   "phrase": "AEECBGEEAGDCBGDE",
+   "length": 16,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "απαμειβομενοσ προσεφη",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "απαμειβομενοσ προσεφη",
+    "αμειβομενοσ προσεειπεν"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 6",
+   "phrase": "AECCCGBGCD",
+   "length": 10,
+   "occurrences": 10,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "αμφιπολοισι",
+   "modal_share": "5/10",
+   "modal_fraction": 0.5,
+   "examples": [
+    "αμφιπολοισι",
+    "αμφιπολοισιν",
+    "αμφιπολοι ξεινω",
+    "αμφιπολοι στηθ"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 6",
+   "phrase": "ADABAFGFAECCCGBGCDC",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ροησιν δη ρα τοτ αμφιπολοισι",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "ροησιν δη ρα τοτ αμφιπολοισι",
+    "κουρη δη ρα τοτ αμφιπολοισιν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 6",
+   "phrase": "FGABADCAEACBGFAEGCDC",
+   "length": 20,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "κουρησιν ευπλοκαμοισιν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "κουρησιν ευπλοκαμοισιν",
+    "κουρησιν ευπλοκαμοισι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 6",
+   "phrase": "DCAEACBGFAEGCDC",
+   "length": 15,
+   "occurrences": 4,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "αμφιπολοισιν ευπλοκαμοισι",
+   "modal_share": "2/4",
+   "modal_fraction": 0.5,
+   "examples": [
+    "κουρησιν ευπλοκαμοισιν",
+    "αμφιπολοισιν ευπλοκαμοισι",
+    "κουρησιν ευπλοκαμοισι"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 8",
+   "phrase": "AEECBGEEAGDCBGDE",
+   "length": 16,
+   "occurrences": 4,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "απαμειβομενοσ προσεφη",
+   "modal_share": "3/4",
+   "modal_fraction": 0.75,
+   "examples": [
+    "απαμειβομενοσ προσεφη",
+    "αμειβομενοσ προσεειπεν"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 9",
+   "phrase": "AEECBGEEAGDCBGDE",
+   "length": 16,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "αμειβομενοσ προσεειπον",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "απαμειβομενοσ προσεφη",
+    "αμειβομενοσ προσεειπον"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 9",
+   "phrase": "AAAFABECECF",
+   "length": 11,
+   "occurrences": 6,
+   "distinct_touched_sequences": 6,
+   "modal_sequence": "παναργυρον αυταρ επειτα",
+   "modal_share": "1/6",
+   "modal_fraction": 0.167,
+   "examples": [
+    "παναργυρον αυταρ επειτα",
+    "παλιν αυταρ επειτα",
+    "θυμον αυταρ επει κυκλωψ",
+    "μεγαν αυταρ επειτα"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 12",
+   "phrase": "AEECBGEEAGDCBGDE",
+   "length": 16,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "αμειβομενοσ προσεειπον",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "αμειβομενοσ προσεειπον",
+    "απαμειβομενοσ προσεφη"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 13",
+   "phrase": "ADECEACFEBGEAFAC",
+   "length": 16,
+   "occurrences": 5,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "φωνησασ επεα πτεροεντα προσηυδα",
+   "modal_share": "4/5",
+   "modal_fraction": 0.8,
+   "examples": [
+    "φωνησασ επεα πτεροεντα προσηυδα",
+    "αλληλουσ επεα πτεροεντ αγορευον"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 13",
+   "phrase": "GBGDCGBECAECCFABAGA",
+   "length": 19,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "οροσ πολει αμφικαλυψαι",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "οροσ πολει αμφικαλυψαι",
+    "οροσ πολει αμφικαλυψη"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 14",
+   "phrase": "EEAGDCBGDE",
+   "length": 10,
+   "occurrences": 9,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "απαμειβομενοσ προσεφησ",
+   "modal_share": "5/9",
+   "modal_fraction": 0.556,
+   "examples": [
+    "λιμενοσ προσεβη",
+    "απαμειβομενοσ προσεφησ",
+    "απαμειβομενοσ προσεφη",
+    "απαμειβομενοσ προσεφωνεε"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 14",
+   "phrase": "GCEGEEAGCGAAAFFGDA",
+   "length": 18,
+   "occurrences": 3,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "αποιχομενοιο ανακτοσ νοσφιν",
+   "modal_share": "2/3",
+   "modal_fraction": 0.667,
+   "examples": [
+    "αποιχομενοιο ανακτοσ νοσφιν",
+    "οιχομενοιο ανακτοσ ηδ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 15",
+   "phrase": "FABEEAEG",
+   "length": 8,
+   "occurrences": 25,
+   "distinct_touched_sequences": 6,
+   "modal_sequence": "τηλεμαχοσ",
+   "modal_share": "15/25",
+   "modal_fraction": 0.6,
+   "examples": [
+    "τηλεμαχον",
+    "τηλεμαχ ουκετι",
+    "τηλεμαχ ου",
+    "τηλεμαχοσ"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 15",
+   "phrase": "ADAAFECBGDEECCE",
+   "length": 15,
+   "occurrences": 6,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "τον δ αυτε προσεειπε",
+   "modal_share": "5/6",
+   "modal_fraction": 0.833,
+   "examples": [
+    "τον δ αυτε προσεειπε",
+    "την δ αυτε προσεειπεν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 16",
+   "phrase": "FABEEAEGDCBGDECBAEE",
+   "length": 19,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "τηλεμαχοσ προσεφωνεε",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "τηλεμαχοσ προσεφωνεε",
+    "τηλεμαχοσ προσεφωνεεν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 16",
+   "phrase": "AEECBGEEAGDCBGDE",
+   "length": 16,
+   "occurrences": 6,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "απαμειβομενοσ προσεφησ",
+   "modal_share": "3/6",
+   "modal_fraction": 0.5,
+   "examples": [
+    "απαμειβομενοσ προσεφησ",
+    "αμειβομενοσ προσεειπεν",
+    "απαμειβομενοσ προσεφη",
+    "απαμειβομενοσ προσεφωνεε"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 17",
+   "phrase": "AEECBGEEAGDCBGDEECCE",
+   "length": 20,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "αμειβομενοσ προσεειπεν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "αμειβομενοσ προσεειπεν",
+    "απαμειβομενοσ προσεειπε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 17",
+   "phrase": "AEECBGEEAGDCBGDE",
+   "length": 16,
+   "occurrences": 10,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "απαμειβομενοσ προσεφησ",
+   "modal_share": "5/10",
+   "modal_fraction": 0.5,
+   "examples": [
+    "απαμειβομενοσ προσεφη",
+    "αμειβομενοσ προσεειπεν",
+    "απαμειβομενοσ προσεφησ",
+    "απαμειβομενοσ προσεειπε"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 17",
+   "phrase": "ECEACFEBGEAFAC",
+   "length": 14,
+   "occurrences": 7,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "επεα πτεροεντα προσηυδα",
+   "modal_share": "6/7",
+   "modal_fraction": 0.857,
+   "examples": [
+    "επεα πτεροεντα προσηυδα",
+    "επεα πτεροεντ αγορευε"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 18",
+   "phrase": "EAADFABEDEAAEEFEBGCDCDGEGCDCA",
+   "length": 29,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "μνηστηρεσ εν ημετεροισι δομοισι νευοιεν",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "μνηστηρεσ εν ημετεροισι δομοισι νευοιεν",
+    "μνηστηρεσ εν υμετεροισι δομοισιν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 18",
+   "phrase": "DEAAEEFEBGCDCDGEGCDCAA",
+   "length": 22,
+   "occurrences": 2,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ξεινοσ εν ημετεροισι δομοισιν ημενοσ",
+   "modal_share": "1/2",
+   "modal_fraction": 0.5,
+   "examples": [
+    "ξεινοσ εν ημετεροισι δομοισιν ημενοσ",
+    "μνηστηρεσ εν υμετεροισι δομοισιν ηωθεν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 22",
+   "phrase": "AEECBGEEAGDCBGDE",
+   "length": 16,
+   "occurrences": 5,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "απαμειβομενοσ προσεφη",
+   "modal_share": "4/5",
+   "modal_fraction": 0.8,
+   "examples": [
+    "αμειβομενοσ προσεειπεν",
+    "απαμειβομενοσ προσεφη"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 24",
+   "phrase": "GAEACBGDECBAEE",
+   "length": 14,
+   "occurrences": 5,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "ψυχη προσεφωνεεν",
+   "modal_share": "4/5",
+   "modal_fraction": 0.8,
+   "examples": [
+    "ψυχη προσεφωνεε",
+    "ψυχη προσεφωνεεν"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 24",
+   "phrase": "ADACAEECBGEEA",
+   "length": 13,
+   "occurrences": 6,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "τον δ απαμειβομενοσ",
+   "modal_share": "4/6",
+   "modal_fraction": 0.667,
+   "examples": [
+    "πασαι αμειβομεναι",
+    "τον δ απαμειβομενοσ",
+    "την δ απαμειβομενοσ"
+   ],
+   "battery_residue_faces": false
+  },
+  {
+   "unit": "Odyssey 24",
+   "phrase": "AEECBGEEAGDCBGDE",
+   "length": 16,
+   "occurrences": 6,
+   "distinct_touched_sequences": 2,
+   "modal_sequence": "απαμειβομενοσ προσεφη",
+   "modal_share": "5/6",
+   "modal_fraction": 0.833,
+   "examples": [
+    "απαμειβομενοσ προσεφη",
+    "αμειβομενοσ προσεειπε"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 24",
+   "phrase": "EEAGDCBGDE",
+   "length": 10,
+   "occurrences": 8,
+   "distinct_touched_sequences": 4,
+   "modal_sequence": "απαμειβομενοσ προσεφη",
+   "modal_share": "5/8",
+   "modal_fraction": 0.625,
+   "examples": [
+    "παρισταμενοσ προσεφωνεε",
+    "απαμειβομενοσ προσεφη",
+    "αμειβομενοσ προσεειπε",
+    "καθαπτομενοσ προσεειπεν"
+   ],
+   "battery_residue_faces": true
+  },
+  {
+   "unit": "Odyssey 24",
+   "phrase": "GEEAGDCBGDE",
+   "length": 11,
+   "occurrences": 7,
+   "distinct_touched_sequences": 3,
+   "modal_sequence": "απαμειβομενοσ προσεφη",
+   "modal_share": "5/7",
+   "modal_fraction": 0.714,
+   "examples": [
+    "απαμειβομενοσ προσεφη",
+    "αμειβομενοσ προσεειπε",
+    "καθαπτομενοσ προσεειπεν"
+   ],
+   "battery_residue_faces": true
+  }
+ ]
+}

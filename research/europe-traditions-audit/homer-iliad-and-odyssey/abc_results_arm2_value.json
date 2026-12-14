@@ -1,0 +1,5877 @@
+{
+ "reading": "arm2_value",
+ "units": [
+  {
+   "unit": "Iliad 1",
+   "notes": 21587,
+   "distribution": {
+    "notes": 21587,
+    "counts": {
+     "A": 5778,
+     "B": 2713,
+     "C": 3366,
+     "D": 2271,
+     "E": 3599,
+     "F": 1857,
+     "G": 2003
+    },
+    "pct": {
+     "A": 26.8,
+     "B": 12.6,
+     "C": 15.6,
+     "D": 10.5,
+     "E": 16.7,
+     "F": 8.6,
+     "G": 9.3
+    },
+    "chi2": 13.9,
+    "chi2_p": 0.03072308740055739,
+    "tvd": 0.0109,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.8,
+    "segments": 7,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 27.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0109
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 794,
+    "sieve_i_identical_core": 328,
+    "sieve_ii_formula_coverage": 26,
+    "testable_after_i_ii": 106,
+    "sieve_iii_control_survivors": 4,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 138.34,
+     "expected_pairs_L10": 3.84,
+     "distinct_repeats_L8plus": 794
+    },
+    "survivors": [
+     {
+      "phrase": "AEFABGBGAACGBBBA",
+      "length": 16,
+      "occurrences": 3,
+      "first_source": "Iliad 1 ll.1-100 — χερσὶν ἑκηβόλου Ἀπόλλωνος",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 2",
+   "notes": 30508,
+   "distribution": {
+    "notes": 30508,
+    "counts": {
+     "A": 8484,
+     "B": 3790,
+     "C": 4617,
+     "D": 3163,
+     "E": 4746,
+     "F": 2735,
+     "G": 2973
+    },
+    "pct": {
+     "A": 27.8,
+     "B": 12.4,
+     "C": 15.1,
+     "D": 10.4,
+     "E": 15.6,
+     "F": 9.0,
+     "G": 9.7
+    },
+    "chi2": 34.31,
+    "chi2_p": 5.864202905927264e-06,
+    "tvd": 0.015,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 27.8,
+    "segments": 9,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 62.4,
+    "stability_criteria_met": true,
+    "tvd": 0.015
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1295,
+    "sieve_i_identical_core": 565,
+    "sieve_ii_formula_coverage": 19,
+    "testable_after_i_ii": 170,
+    "sieve_iii_control_survivors": 8,
+    "sieve_iv_word_carried": 7,
+    "collision_census": {
+     "expected_pairs_L8": 297.33,
+     "expected_pairs_L10": 8.41,
+     "distinct_repeats_L8plus": 1295
+    },
+    "survivors": [
+     {
+      "phrase": "AFBAAABACEEGAEAE",
+      "length": 16,
+      "occurrences": 5,
+      "first_source": "Iliad 2 ll.501-600 — ναιετάασκον, τῶν αὖθʼ ἡγεμόνευʼ Ἐλεφήνωρ",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 3",
+   "notes": 16195,
+   "distribution": {
+    "notes": 16195,
+    "counts": {
+     "A": 4251,
+     "B": 2034,
+     "C": 2532,
+     "D": 1747,
+     "E": 2676,
+     "F": 1458,
+     "G": 1497
+    },
+    "pct": {
+     "A": 26.2,
+     "B": 12.6,
+     "C": 15.6,
+     "D": 10.8,
+     "E": 16.5,
+     "F": 9.0,
+     "G": 9.2
+    },
+    "chi2": 10.85,
+    "chi2_p": 0.09323384793379838,
+    "tvd": 0.0116,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.2,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 10.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0116
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 486,
+    "sieve_i_identical_core": 237,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 75,
+    "sieve_iii_control_survivors": 5,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 70.96,
+     "expected_pairs_L10": 1.92,
+     "distinct_repeats_L8plus": 486
+    },
+    "survivors": [
+     {
+      "phrase": "ABACCCBGAEEAEBAGADA",
+      "length": 19,
+      "occurrences": 2,
+      "first_source": "Iliad 3 ll.1-100 — ἀρηΐφιλον Μενέλαον συμβάλετʼ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ACGAFGCGBGCDCAE",
+      "length": 15,
+      "occurrences": 3,
+      "first_source": "Iliad 3 ll.1-100 — ἐν ποντοπόροισι νέεσσι",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CGAFGCGBGCDCA",
+      "length": 13,
+      "occurrences": 4,
+      "first_source": "Iliad 3 ll.1-100 — ποντοπόροισι νέεσσι",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.01,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 4",
+   "notes": 19106,
+   "distribution": {
+    "notes": 19106,
+    "counts": {
+     "A": 4895,
+     "B": 2540,
+     "C": 2920,
+     "D": 2025,
+     "E": 3143,
+     "F": 1692,
+     "G": 1891
+    },
+    "pct": {
+     "A": 25.6,
+     "B": 13.3,
+     "C": 15.3,
+     "D": 10.6,
+     "E": 16.5,
+     "F": 8.9,
+     "G": 9.9
+    },
+    "chi2": 37.51,
+    "chi2_p": 1.400421278883492e-06,
+    "tvd": 0.0157,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 25.6,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 7.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0157
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 515,
+    "sieve_i_identical_core": 241,
+    "sieve_ii_formula_coverage": 14,
+    "testable_after_i_ii": 53,
+    "sieve_iii_control_survivors": 4,
+    "sieve_iv_word_carried": 4,
+    "collision_census": {
+     "expected_pairs_L8": 89.13,
+     "expected_pairs_L10": 2.36,
+     "distinct_repeats_L8plus": 515
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 5",
+   "notes": 31746,
+   "distribution": {
+    "notes": 31746,
+    "counts": {
+     "A": 8393,
+     "B": 4082,
+     "C": 4740,
+     "D": 3475,
+     "E": 5232,
+     "F": 2660,
+     "G": 3164
+    },
+    "pct": {
+     "A": 26.4,
+     "B": 12.9,
+     "C": 14.9,
+     "D": 10.9,
+     "E": 16.5,
+     "F": 8.4,
+     "G": 10.0
+    },
+    "chi2": 31.09,
+    "chi2_p": 2.434608786570492e-05,
+    "tvd": 0.0124,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.4,
+    "segments": 10,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 9.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0124
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1333,
+    "sieve_i_identical_core": 595,
+    "sieve_ii_formula_coverage": 26,
+    "testable_after_i_ii": 143,
+    "sieve_iii_control_survivors": 12,
+    "sieve_iv_word_carried": 7,
+    "collision_census": {
+     "expected_pairs_L8": 274.32,
+     "expected_pairs_L10": 7.45,
+     "distinct_repeats_L8plus": 1333
+    },
+    "survivors": [
+     {
+      "phrase": "AAFADECDADCGEADE",
+      "length": 16,
+      "occurrences": 2,
+      "first_source": "Iliad 5 ll.1-100 — αὖ Τυδεΐδῃ Διομήδεϊ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CABBADABAAA",
+      "length": 11,
+      "occurrences": 7,
+      "first_source": "Iliad 5 ll.1-100 — Παλλὰς Ἀθήνη",
+      "hybrid": {
+       "verbatim_share": "6/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 1.23,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BGDDCGEADADCCCABDFB",
+      "length": 19,
+      "occurrences": 2,
+      "first_source": "Iliad 5 ll.401-500 — ἀγαθὸς Διομήδης, γιγνώσκων",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CEDECEBGACGBEEGCGA",
+      "length": 18,
+      "occurrences": 2,
+      "first_source": "Iliad 5 ll.301-400 — ὑπεξέφερον πολέμοιο Αἰνείαν,",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CEDECEBGACGBEEGCG",
+      "length": 17,
+      "occurrences": 3,
+      "first_source": "Iliad 5 ll.301-400 — ὑπεξέφερον πολέμοιο",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 6",
+   "notes": 18603,
+   "distribution": {
+    "notes": 18603,
+    "counts": {
+     "A": 4920,
+     "B": 2335,
+     "C": 2938,
+     "D": 1956,
+     "E": 3030,
+     "F": 1646,
+     "G": 1778
+    },
+    "pct": {
+     "A": 26.4,
+     "B": 12.6,
+     "C": 15.8,
+     "D": 10.5,
+     "E": 16.3,
+     "F": 8.8,
+     "G": 9.6
+    },
+    "chi2": 10.63,
+    "chi2_p": 0.10039731994127453,
+    "tvd": 0.0101,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.4,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0101
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 536,
+    "sieve_i_identical_core": 225,
+    "sieve_ii_formula_coverage": 8,
+    "testable_after_i_ii": 59,
+    "sieve_iii_control_survivors": 5,
+    "sieve_iv_word_carried": 4,
+    "collision_census": {
+     "expected_pairs_L8": 95.87,
+     "expected_pairs_L10": 2.62,
+     "distinct_repeats_L8plus": 536
+    },
+    "survivors": [
+     {
+      "phrase": "BEGCDCAECGABAACGCDC",
+      "length": 19,
+      "occurrences": 2,
+      "first_source": "Iliad 6 ll.101-200 — θεοῖσιν ἐπουρανίοισι",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 7",
+   "notes": 16864,
+   "distribution": {
+    "notes": 16864,
+    "counts": {
+     "A": 4488,
+     "B": 2059,
+     "C": 2616,
+     "D": 1825,
+     "E": 2747,
+     "F": 1497,
+     "G": 1632
+    },
+    "pct": {
+     "A": 26.6,
+     "B": 12.2,
+     "C": 15.5,
+     "D": 10.8,
+     "E": 16.3,
+     "F": 8.9,
+     "G": 9.7
+    },
+    "chi2": 1.51,
+    "chi2_p": 0.9587708598847569,
+    "tvd": 0.0043,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.6,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0043
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 499,
+    "sieve_i_identical_core": 243,
+    "sieve_ii_formula_coverage": 8,
+    "testable_after_i_ii": 61,
+    "sieve_iii_control_survivors": 6,
+    "sieve_iv_word_carried": 4,
+    "collision_census": {
+     "expected_pairs_L8": 79.14,
+     "expected_pairs_L10": 2.16,
+     "distinct_repeats_L8plus": 499
+    },
+    "survivors": [
+     {
+      "phrase": "ADAAFECBGDEECCE",
+      "length": 15,
+      "occurrences": 4,
+      "first_source": "Iliad 7 ll.1-100 — τὸν δʼ αὖτε προσέειπε",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AFGFACEEFEECCEA",
+      "length": 15,
+      "occurrences": 3,
+      "first_source": "Iliad 7 ll.1-100 — ἀνίστατο καὶ μετέειπε νείκει",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 8",
+   "notes": 19757,
+   "distribution": {
+    "notes": 19757,
+    "counts": {
+     "A": 5246,
+     "B": 2591,
+     "C": 3046,
+     "D": 2063,
+     "E": 3202,
+     "F": 1731,
+     "G": 1878
+    },
+    "pct": {
+     "A": 26.6,
+     "B": 13.1,
+     "C": 15.4,
+     "D": 10.4,
+     "E": 16.2,
+     "F": 8.8,
+     "G": 9.5
+    },
+    "chi2": 23.16,
+    "chi2_p": 0.0007442779227903654,
+    "tvd": 0.0116,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.6,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0116
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 545,
+    "sieve_i_identical_core": 236,
+    "sieve_ii_formula_coverage": 15,
+    "testable_after_i_ii": 54,
+    "sieve_iii_control_survivors": 7,
+    "sieve_iv_word_carried": 6,
+    "collision_census": {
+     "expected_pairs_L8": 108.99,
+     "expected_pairs_L10": 2.98,
+     "distinct_repeats_L8plus": 545
+    },
+    "survivors": [
+     {
+      "phrase": "FBBDCAECCCCGDAEGCDC",
+      "length": 19,
+      "occurrences": 2,
+      "first_source": "Iliad 8 ll.101-200 — Τρωσὶν ἐφʼ ἱπποδάμοις ἰθύνομεν,",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 9",
+   "notes": 25016,
+   "distribution": {
+    "notes": 25016,
+    "counts": {
+     "A": 6624,
+     "B": 3121,
+     "C": 3944,
+     "D": 2745,
+     "E": 4135,
+     "F": 2144,
+     "G": 2303
+    },
+    "pct": {
+     "A": 26.5,
+     "B": 12.5,
+     "C": 15.8,
+     "D": 11.0,
+     "E": 16.5,
+     "F": 8.6,
+     "G": 9.2
+    },
+    "chi2": 16.14,
+    "chi2_p": 0.013033549233696809,
+    "tvd": 0.0111,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.5,
+    "segments": 8,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 10.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0111
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 817,
+    "sieve_i_identical_core": 342,
+    "sieve_ii_formula_coverage": 19,
+    "testable_after_i_ii": 87,
+    "sieve_iii_control_survivors": 5,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 177.88,
+     "expected_pairs_L10": 4.88,
+     "distinct_repeats_L8plus": 817
+    },
+    "survivors": [
+     {
+      "phrase": "BBAACAEEEAGA",
+      "length": 12,
+      "occurrences": 5,
+      "first_source": "Iliad 9 ll.1-100 — ἀνδρῶν Ἀγάμεμνον",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.13,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FGADAAFECBGDEECCE",
+      "length": 17,
+      "occurrences": 2,
+      "first_source": "Iliad 9 ll.101-200 — τὸν δʼ αὖτε προσέειπεν",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EBADGAFACEABFGA",
+      "length": 15,
+      "occurrences": 3,
+      "first_source": "Iliad 9 ll.101-200 — χρυσοῦ καὶ χαλκοῦ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 10",
+   "notes": 20460,
+   "distribution": {
+    "notes": 20460,
+    "counts": {
+     "A": 5411,
+     "B": 2556,
+     "C": 3163,
+     "D": 2360,
+     "E": 3292,
+     "F": 1763,
+     "G": 1915
+    },
+    "pct": {
+     "A": 26.4,
+     "B": 12.5,
+     "C": 15.5,
+     "D": 11.5,
+     "E": 16.1,
+     "F": 8.6,
+     "G": 9.4
+    },
+    "chi2": 16.52,
+    "chi2_p": 0.011229364469214164,
+    "tvd": 0.0123,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.4,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0123
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 662,
+    "sieve_i_identical_core": 299,
+    "sieve_ii_formula_coverage": 14,
+    "testable_after_i_ii": 61,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 113.95,
+     "expected_pairs_L10": 3.1,
+     "distinct_repeats_L8plus": 662
+    },
+    "survivors": [
+     {
+      "phrase": "DFGADAAFECBGDEECCE",
+      "length": 18,
+      "occurrences": 2,
+      "first_source": "Iliad 10 ll.101-200 — ἀνεκτός. τὸν δʼ αὖτε προσέειπεν",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 11",
+   "notes": 29783,
+   "distribution": {
+    "notes": 29783,
+    "counts": {
+     "A": 7782,
+     "B": 3857,
+     "C": 4628,
+     "D": 3321,
+     "E": 4785,
+     "F": 2524,
+     "G": 2886
+    },
+    "pct": {
+     "A": 26.1,
+     "B": 13.0,
+     "C": 15.5,
+     "D": 11.2,
+     "E": 16.1,
+     "F": 8.5,
+     "G": 9.7
+    },
+    "chi2": 33.89,
+    "chi2_p": 7.079815215683786e-06,
+    "tvd": 0.0141,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.1,
+    "segments": 9,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0141
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1138,
+    "sieve_i_identical_core": 436,
+    "sieve_ii_formula_coverage": 23,
+    "testable_after_i_ii": 151,
+    "sieve_iii_control_survivors": 12,
+    "sieve_iv_word_carried": 9,
+    "collision_census": {
+     "expected_pairs_L8": 232.06,
+     "expected_pairs_L10": 6.24,
+     "distinct_repeats_L8plus": 1138
+    },
+    "survivors": [
+     {
+      "phrase": "AAAFABECECFA",
+      "length": 12,
+      "occurrences": 4,
+      "first_source": "Iliad 11 ll.101-200 — ὑσμίνην. αὐτὰρ ἐπεί κʼ ἢ",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.17,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DGDADEADDGABCFBAFGD",
+      "length": 19,
+      "occurrences": 3,
+      "first_source": "Iliad 11 ll.301-400 — δʼ Ὀδυσεὺς δουρικλυτὸς",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ADGDADEADDGABCFBAFGD",
+      "length": 20,
+      "occurrences": 2,
+      "first_source": "Iliad 11 ll.301-400 — τοῦ δʼ Ὀδυσεὺς δουρικλυτὸς",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 12",
+   "notes": 16600,
+   "distribution": {
+    "notes": 16600,
+    "counts": {
+     "A": 4302,
+     "B": 2183,
+     "C": 2560,
+     "D": 1829,
+     "E": 2665,
+     "F": 1444,
+     "G": 1617
+    },
+    "pct": {
+     "A": 25.9,
+     "B": 13.2,
+     "C": 15.4,
+     "D": 11.0,
+     "E": 16.1,
+     "F": 8.7,
+     "G": 9.7
+    },
+    "chi2": 23.52,
+    "chi2_p": 0.0006384424342794947,
+    "tvd": 0.0141,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 25.9,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0141
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 451,
+    "sieve_i_identical_core": 178,
+    "sieve_ii_formula_coverage": 8,
+    "testable_after_i_ii": 46,
+    "sieve_iii_control_survivors": 5,
+    "sieve_iv_word_carried": 5,
+    "collision_census": {
+     "expected_pairs_L8": 69.3,
+     "expected_pairs_L10": 1.85,
+     "distinct_repeats_L8plus": 451
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 13",
+   "notes": 29547,
+   "distribution": {
+    "notes": 29547,
+    "counts": {
+     "A": 7760,
+     "B": 3787,
+     "C": 4435,
+     "D": 3285,
+     "E": 4846,
+     "F": 2505,
+     "G": 2929
+    },
+    "pct": {
+     "A": 26.3,
+     "B": 12.8,
+     "C": 15.0,
+     "D": 11.1,
+     "E": 16.4,
+     "F": 8.5,
+     "G": 9.9
+    },
+    "chi2": 26.22,
+    "chi2_p": 0.00020292608807443848,
+    "tvd": 0.0124,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.3,
+    "segments": 9,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 1.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0124
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1273,
+    "sieve_i_identical_core": 503,
+    "sieve_ii_formula_coverage": 33,
+    "testable_after_i_ii": 144,
+    "sieve_iii_control_survivors": 5,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 230.63,
+     "expected_pairs_L10": 6.22,
+     "distinct_repeats_L8plus": 1273
+    },
+    "survivors": [
+     {
+      "phrase": "CCABAFEFBCDCA",
+      "length": 13,
+      "occurrences": 3,
+      "first_source": "Iliad 13 ll.101-200 — ἰέναι παρά τε κλισίας",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.03,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GAEABAEABCDFA",
+      "length": 13,
+      "occurrences": 3,
+      "first_source": "Iliad 13 ll.201-300 — λόχον, ἔνθα μάλιστʼ ἀρετὴ",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.03,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AEABAEABCDFA",
+      "length": 12,
+      "occurrences": 4,
+      "first_source": "Iliad 13 ll.201-300 — λόχον, ἔνθα μάλιστʼ ἀρετὴ",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.17,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 14",
+   "notes": 18330,
+   "distribution": {
+    "notes": 18330,
+    "counts": {
+     "A": 4965,
+     "B": 2264,
+     "C": 2761,
+     "D": 1949,
+     "E": 2985,
+     "F": 1571,
+     "G": 1835
+    },
+    "pct": {
+     "A": 27.1,
+     "B": 12.4,
+     "C": 15.1,
+     "D": 10.6,
+     "E": 16.3,
+     "F": 8.6,
+     "G": 10.0
+    },
+    "chi2": 6.69,
+    "chi2_p": 0.3503906621717763,
+    "tvd": 0.0082,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 27.1,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 24.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0082
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 474,
+    "sieve_i_identical_core": 194,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 44,
+    "sieve_iii_control_survivors": 4,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 99.17,
+     "expected_pairs_L10": 2.75,
+     "distinct_repeats_L8plus": 474
+    },
+    "survivors": [
+     {
+      "phrase": "ACFGADAAFECBGDEECCE",
+      "length": 19,
+      "occurrences": 2,
+      "first_source": "Iliad 14 ll.1-100 — μάχεσθαι. τὸν δʼ αὖτε προσέειπεν",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ADAAFECBGDEECCE",
+      "length": 15,
+      "occurrences": 3,
+      "first_source": "Iliad 14 ll.1-100 — τὸν δʼ αὖτε προσέειπεν",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 15",
+   "notes": 26191,
+   "distribution": {
+    "notes": 26191,
+    "counts": {
+     "A": 7010,
+     "B": 3318,
+     "C": 3963,
+     "D": 2840,
+     "E": 4267,
+     "F": 2231,
+     "G": 2562
+    },
+    "pct": {
+     "A": 26.8,
+     "B": 12.7,
+     "C": 15.1,
+     "D": 10.8,
+     "E": 16.3,
+     "F": 8.5,
+     "G": 9.8
+    },
+    "chi2": 11.23,
+    "chi2_p": 0.08160031286578338,
+    "tvd": 0.0071,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.8,
+    "segments": 8,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0071
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1013,
+    "sieve_i_identical_core": 402,
+    "sieve_ii_formula_coverage": 16,
+    "testable_after_i_ii": 107,
+    "sieve_iii_control_survivors": 6,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 194.86,
+     "expected_pairs_L10": 5.35,
+     "distinct_repeats_L8plus": 1013
+    },
+    "survivors": [
+     {
+      "phrase": "BGDACGBBBA",
+      "length": 10,
+      "occurrences": 7,
+      "first_source": "Iliad 15 ll.1-100 — Φοῖβος Ἀπόλλων,",
+      "hybrid": {
+       "verbatim_share": "5/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 5.35,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GDACGBBBA",
+      "length": 9,
+      "occurrences": 9,
+      "first_source": "Iliad 15 ll.1-100 — Φοῖβος Ἀπόλλων,",
+      "hybrid": {
+       "verbatim_share": "7/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 32.29,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EGCGAFECEEDDECCCECDE",
+      "length": 20,
+      "occurrences": 2,
+      "first_source": "Iliad 15 ll.101-200 — μοι οὐκ ἐπέεσσʼ ἐπιπείσεται,",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ECEEDCAAECCCAGCD",
+      "length": 16,
+      "occurrences": 3,
+      "first_source": "Iliad 15 ll.201-300 — ἔγχεσιν ἀμφιγύοισιν·",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 16",
+   "notes": 30652,
+   "distribution": {
+    "notes": 30652,
+    "counts": {
+     "A": 7979,
+     "B": 4086,
+     "C": 4557,
+     "D": 3322,
+     "E": 4989,
+     "F": 2682,
+     "G": 3037
+    },
+    "pct": {
+     "A": 26.0,
+     "B": 13.3,
+     "C": 14.9,
+     "D": 10.8,
+     "E": 16.3,
+     "F": 8.7,
+     "G": 9.9
+    },
+    "chi2": 54.08,
+    "chi2_p": 7.120798697769095e-10,
+    "tvd": 0.015,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.0,
+    "segments": 9,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.015
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1230,
+    "sieve_i_identical_core": 511,
+    "sieve_ii_formula_coverage": 31,
+    "testable_after_i_ii": 150,
+    "sieve_iii_control_survivors": 7,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 237.95,
+     "expected_pairs_L10": 6.35,
+     "distinct_repeats_L8plus": 1230
+    },
+    "survivors": [
+     {
+      "phrase": "EEFAEABECDGAEDDC",
+      "length": 16,
+      "occurrences": 3,
+      "first_source": "Iliad 16 ll.1-100 — μετὰ Μυρμιδόνεσσι;",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DCCCBGCFGBEEGCDC",
+      "length": 16,
+      "occurrences": 3,
+      "first_source": "Iliad 16 ll.1-100 — Μυρμιδόνεσσι φιλοπτολέμοισι",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FBBDCCCBGCFGBEEGCDC",
+      "length": 19,
+      "occurrences": 2,
+      "first_source": "Iliad 16 ll.1-100 — Τρωσὶ φιλοπτολέμοισιν·",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EEFECBECEEABECDGAEDDC",
+      "length": 21,
+      "occurrences": 2,
+      "first_source": "Iliad 16 ll.101-200 — μετέπρεπε Μυρμιδόνεσσιν",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 17",
+   "notes": 26705,
+   "distribution": {
+    "notes": 26705,
+    "counts": {
+     "A": 6981,
+     "B": 3519,
+     "C": 4029,
+     "D": 2865,
+     "E": 4377,
+     "F": 2360,
+     "G": 2574
+    },
+    "pct": {
+     "A": 26.1,
+     "B": 13.2,
+     "C": 15.1,
+     "D": 10.7,
+     "E": 16.4,
+     "F": 8.8,
+     "G": 9.6
+    },
+    "chi2": 33.68,
+    "chi2_p": 7.772041201505725e-06,
+    "tvd": 0.0114,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.1,
+    "segments": 8,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 1.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0114
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1063,
+    "sieve_i_identical_core": 487,
+    "sieve_ii_formula_coverage": 27,
+    "testable_after_i_ii": 107,
+    "sieve_iii_control_survivors": 4,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 185.91,
+     "expected_pairs_L10": 5.0,
+     "distinct_repeats_L8plus": 1063
+    },
+    "survivors": [
+     {
+      "phrase": "GDEACDFABEDDC",
+      "length": 13,
+      "occurrences": 4,
+      "first_source": "Iliad 17 ll.1-100 — θυμὸς ἐνὶ στήθεσσι",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FBAFAFEAEEACA",
+      "length": 13,
+      "occurrences": 4,
+      "first_source": "Iliad 17 ll.1-100 — κλυτὰ τεύχεα Πανθοΐδαο",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 18",
+   "notes": 21826,
+   "distribution": {
+    "notes": 21826,
+    "counts": {
+     "A": 5822,
+     "B": 2765,
+     "C": 3367,
+     "D": 2266,
+     "E": 3608,
+     "F": 1961,
+     "G": 2037
+    },
+    "pct": {
+     "A": 26.7,
+     "B": 12.7,
+     "C": 15.4,
+     "D": 10.4,
+     "E": 16.5,
+     "F": 9.0,
+     "G": 9.3
+    },
+    "chi2": 15.62,
+    "chi2_p": 0.015949961566152516,
+    "tvd": 0.0105,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.7,
+    "segments": 7,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 11.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0105
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 659,
+    "sieve_i_identical_core": 247,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 79,
+    "sieve_iii_control_survivors": 8,
+    "sieve_iv_word_carried": 5,
+    "collision_census": {
+     "expected_pairs_L8": 136.5,
+     "expected_pairs_L10": 3.76,
+     "distinct_repeats_L8plus": 659
+    },
+    "survivors": [
+     {
+      "phrase": "EACAAFCDGCFADEAGDFADAAF",
+      "length": 23,
+      "occurrences": 3,
+      "first_source": "Iliad 18 ll.1-100 — ὑποδέξομαι αὖτις οἴκαδε νοστήσαντα",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AFADAFBAEEGADA",
+      "length": 14,
+      "occurrences": 3,
+      "first_source": "Iliad 18 ll.1-100 — κατὰ δάκρυ χέουσα·",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CDACADCCBACCDEDDC",
+      "length": 17,
+      "occurrences": 2,
+      "first_source": "Iliad 18 ll.301-400 — ἰδυίῃσι πραπίδεσσι,",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 19",
+   "notes": 15100,
+   "distribution": {
+    "notes": 15100,
+    "counts": {
+     "A": 4083,
+     "B": 1884,
+     "C": 2311,
+     "D": 1667,
+     "E": 2473,
+     "F": 1292,
+     "G": 1390
+    },
+    "pct": {
+     "A": 27.0,
+     "B": 12.5,
+     "C": 15.3,
+     "D": 11.0,
+     "E": 16.4,
+     "F": 8.6,
+     "G": 9.2
+    },
+    "chi2": 6.83,
+    "chi2_p": 0.33694542359900226,
+    "tvd": 0.0071,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 27.0,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 19.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0071
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 392,
+    "sieve_i_identical_core": 179,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 55,
+    "sieve_iii_control_survivors": 6,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 68.6,
+     "expected_pairs_L10": 1.91,
+     "distinct_repeats_L8plus": 392
+    },
+    "survivors": [
+     {
+      "phrase": "EACDFABEDDCA",
+      "length": 12,
+      "occurrences": 5,
+      "first_source": "Iliad 19 ll.101-200 — ἐνὶ στήθεσσιν",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.05,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EACDFABEDDC",
+      "length": 11,
+      "occurrences": 7,
+      "first_source": "Iliad 19 ll.1-100 — ἐνὶ στήθεσσι",
+      "hybrid": {
+       "verbatim_share": "4/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.32,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ACGABAAGAADFEBGEAF",
+      "length": 18,
+      "occurrences": 2,
+      "first_source": "Iliad 19 ll.101-200 — καὶ οὐρανὸν ἀστερόεντα",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FBBDCAECCCCGDAEGCDC",
+      "length": 19,
+      "occurrences": 2,
+      "first_source": "Iliad 19 ll.201-300 — Τρωσὶν ἐφʼ ἱπποδάμοισιν",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 20",
+   "notes": 17654,
+   "distribution": {
+    "notes": 17654,
+    "counts": {
+     "A": 4652,
+     "B": 2317,
+     "C": 2650,
+     "D": 1972,
+     "E": 2942,
+     "F": 1457,
+     "G": 1664
+    },
+    "pct": {
+     "A": 26.4,
+     "B": 13.1,
+     "C": 15.0,
+     "D": 11.2,
+     "E": 16.7,
+     "F": 8.3,
+     "G": 9.4
+    },
+    "chi2": 28.24,
+    "chi2_p": 8.46788229586426e-05,
+    "tvd": 0.0161,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.4,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 19.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0161
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 560,
+    "sieve_i_identical_core": 240,
+    "sieve_ii_formula_coverage": 15,
+    "testable_after_i_ii": 67,
+    "sieve_iii_control_survivors": 6,
+    "sieve_iv_word_carried": 6,
+    "collision_census": {
+     "expected_pairs_L8": 86.12,
+     "expected_pairs_L10": 2.35,
+     "distinct_repeats_L8plus": 560
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 21",
+   "notes": 21616,
+   "distribution": {
+    "notes": 21616,
+    "counts": {
+     "A": 5552,
+     "B": 2773,
+     "C": 3298,
+     "D": 2343,
+     "E": 3654,
+     "F": 1803,
+     "G": 2193
+    },
+    "pct": {
+     "A": 25.7,
+     "B": 12.8,
+     "C": 15.3,
+     "D": 10.8,
+     "E": 16.9,
+     "F": 8.3,
+     "G": 10.1
+    },
+    "chi2": 36.04,
+    "chi2_p": 2.707683528613033e-06,
+    "tvd": 0.0176,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 25.7,
+    "segments": 7,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 30.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0176
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 732,
+    "sieve_i_identical_core": 282,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 80,
+    "sieve_iii_control_survivors": 9,
+    "sieve_iv_word_carried": 5,
+    "collision_census": {
+     "expected_pairs_L8": 117.94,
+     "expected_pairs_L10": 3.14,
+     "distinct_repeats_L8plus": 732
+    },
+    "survivors": [
+     {
+      "phrase": "DECEACFEBGEAFAC",
+      "length": 15,
+      "occurrences": 3,
+      "first_source": "Iliad 21 ll.1-100 — φωνήσας ἔπεα πτερόεντα προσηύδα·",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GEEAGDECEACFEBGEAFAC",
+      "length": 20,
+      "occurrences": 2,
+      "first_source": "Iliad 21 ll.101-200 — ἐπευχόμενος ἔπεα πτερόεντʼ ἀγόρευεν·",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DACFFAEEABAACGABA",
+      "length": 17,
+      "occurrences": 2,
+      "first_source": "Iliad 21 ll.101-200 — δαϊκταμένων αἰζηῶν,",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AAECEACFEBGEAFAC",
+      "length": 16,
+      "occurrences": 3,
+      "first_source": "Iliad 21 ll.401-500 — ἐπευχομένη ἔπεα πτερόεντα προσηύδα·",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 22",
+   "notes": 18140,
+   "distribution": {
+    "notes": 18140,
+    "counts": {
+     "A": 4686,
+     "B": 2313,
+     "C": 2754,
+     "D": 1985,
+     "E": 2995,
+     "F": 1659,
+     "G": 1748
+    },
+    "pct": {
+     "A": 25.8,
+     "B": 12.8,
+     "C": 15.2,
+     "D": 10.9,
+     "E": 16.5,
+     "F": 9.1,
+     "G": 9.6
+    },
+    "chi2": 17.05,
+    "chi2_p": 0.009104543239160481,
+    "tvd": 0.0119,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 25.8,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 10.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0119
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 489,
+    "sieve_i_identical_core": 211,
+    "sieve_ii_formula_coverage": 6,
+    "testable_after_i_ii": 43,
+    "sieve_iii_control_survivors": 5,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 81.61,
+     "expected_pairs_L10": 2.17,
+     "distinct_repeats_L8plus": 489
+    },
+    "survivors": [
+     {
+      "phrase": "ECEACFEBGEAFAC",
+      "length": 14,
+      "occurrences": 4,
+      "first_source": "Iliad 22 ll.1-100 — ἔπεα πτερόεντα προσηύδα·",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AECEACFEBGEAFAC",
+      "length": 15,
+      "occurrences": 3,
+      "first_source": "Iliad 22 ll.201-300 — ἱσταμένη ἔπεα πτερόεντα προσηύδα·",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BAAAADCAECCCBACABADCAE",
+      "length": 22,
+      "occurrences": 2,
+      "first_source": "Iliad 22 ll.301-400 — ἀμείνων νηυσὶν ἔπι γλαφυρῇσιν ἐγὼ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 23",
+   "notes": 31697,
+   "distribution": {
+    "notes": 31697,
+    "counts": {
+     "A": 8238,
+     "B": 3998,
+     "C": 4918,
+     "D": 3520,
+     "E": 5222,
+     "F": 2728,
+     "G": 3073
+    },
+    "pct": {
+     "A": 26.0,
+     "B": 12.6,
+     "C": 15.5,
+     "D": 11.1,
+     "E": 16.5,
+     "F": 8.6,
+     "G": 9.7
+    },
+    "chi2": 21.2,
+    "chi2_p": 0.0016898854139481712,
+    "tvd": 0.011,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.0,
+    "segments": 9,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 11.0,
+    "stability_criteria_met": true,
+    "tvd": 0.011
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1420,
+    "sieve_i_identical_core": 558,
+    "sieve_ii_formula_coverage": 35,
+    "testable_after_i_ii": 175,
+    "sieve_iii_control_survivors": 13,
+    "sieve_iv_word_carried": 10,
+    "collision_census": {
+     "expected_pairs_L8": 260.34,
+     "expected_pairs_L10": 6.98,
+     "distinct_repeats_L8plus": 1420
+    },
+    "survivors": [
+     {
+      "phrase": "AECGAGAFABAEBCGA",
+      "length": 16,
+      "occurrences": 3,
+      "first_source": "Iliad 23 ll.601-700 — ἡμίονον ταλαεργὸν",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GAEAABCECGCDC",
+      "length": 13,
+      "occurrences": 9,
+      "first_source": "Iliad 23 ll.201-300 — μῦθον ἐν Ἀργείοισιν",
+      "hybrid": {
+       "verbatim_share": "8/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.03,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DECEACFEBGEAFAC",
+      "length": 15,
+      "occurrences": 4,
+      "first_source": "Iliad 23 ll.501-600 — Ἀργείοις ἔπεα πτερόεντʼ ἀγόρευε·",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 24",
+   "notes": 28390,
+   "distribution": {
+    "notes": 28390,
+    "counts": {
+     "A": 7440,
+     "B": 3524,
+     "C": 4455,
+     "D": 3054,
+     "E": 4639,
+     "F": 2525,
+     "G": 2753
+    },
+    "pct": {
+     "A": 26.2,
+     "B": 12.4,
+     "C": 15.7,
+     "D": 10.8,
+     "E": 16.3,
+     "F": 8.9,
+     "G": 9.7
+    },
+    "chi2": 11.31,
+    "chi2_p": 0.07919560521934849,
+    "tvd": 0.0085,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.2,
+    "segments": 9,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0085
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1099,
+    "sieve_i_identical_core": 479,
+    "sieve_ii_formula_coverage": 24,
+    "testable_after_i_ii": 131,
+    "sieve_iii_control_survivors": 9,
+    "sieve_iv_word_carried": 6,
+    "collision_census": {
+     "expected_pairs_L8": 213.84,
+     "expected_pairs_L10": 5.77,
+     "distinct_repeats_L8plus": 1099
+    },
+    "survivors": [
+     {
+      "phrase": "ABDECAFGFBACGAD",
+      "length": 15,
+      "occurrences": 3,
+      "first_source": "Iliad 24 ll.701-800 — χέουσα. ὣς ἔφατο κλαίουσʼ,",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EACEECABGCDC",
+      "length": 12,
+      "occurrences": 6,
+      "first_source": "Iliad 24 ll.201-300 — ἐνὶ μεγάροισι",
+      "hybrid": {
+       "verbatim_share": "3/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.16,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DABEECGGCGEFFGB",
+      "length": 15,
+      "occurrences": 3,
+      "first_source": "Iliad 24 ll.701-800 — λευκώλενος ἦρχε γόοιο Ἕκτορος",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 1",
+   "notes": 15679,
+   "distribution": {
+    "notes": 15679,
+    "counts": {
+     "A": 4182,
+     "B": 1854,
+     "C": 2495,
+     "D": 1658,
+     "E": 2493,
+     "F": 1377,
+     "G": 1620
+    },
+    "pct": {
+     "A": 26.7,
+     "B": 11.8,
+     "C": 15.9,
+     "D": 10.6,
+     "E": 15.9,
+     "F": 8.8,
+     "G": 10.3
+    },
+    "chi2": 25.13,
+    "chi2_p": 0.0003235991992565624,
+    "tvd": 0.0164,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.7,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 18.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0164
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 481,
+    "sieve_i_identical_core": 218,
+    "sieve_ii_formula_coverage": 8,
+    "testable_after_i_ii": 63,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 68.45,
+     "expected_pairs_L10": 1.87,
+     "distinct_repeats_L8plus": 481
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 2",
+   "notes": 15320,
+   "distribution": {
+    "notes": 15320,
+    "counts": {
+     "A": 4191,
+     "B": 1705,
+     "C": 2337,
+     "D": 1668,
+     "E": 2533,
+     "F": 1403,
+     "G": 1483
+    },
+    "pct": {
+     "A": 27.4,
+     "B": 11.1,
+     "C": 15.3,
+     "D": 10.9,
+     "E": 16.5,
+     "F": 9.2,
+     "G": 9.7
+    },
+    "chi2": 41.43,
+    "chi2_p": 2.3786934128346147e-07,
+    "tvd": 0.0169,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 27.4,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 65.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0169
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 482,
+    "sieve_i_identical_core": 188,
+    "sieve_ii_formula_coverage": 8,
+    "testable_after_i_ii": 80,
+    "sieve_iii_control_survivors": 10,
+    "sieve_iv_word_carried": 8,
+    "collision_census": {
+     "expected_pairs_L8": 72.44,
+     "expected_pairs_L10": 2.03,
+     "distinct_repeats_L8plus": 482
+    },
+    "survivors": [
+     {
+      "phrase": "ADAAFABEEAE",
+      "length": 11,
+      "occurrences": 5,
+      "first_source": "Odyssey 2 ll.101-200 — τὸν δʼ αὖ Τηλέμαχος",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.34,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GCAGAEAAECCCGBEADC",
+      "length": 18,
+      "occurrences": 3,
+      "first_source": "Odyssey 2 ll.201-300 — οἶνον ἐν ἀμφιφορεῦσι,",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 3",
+   "notes": 17598,
+   "distribution": {
+    "notes": 17598,
+    "counts": {
+     "A": 4722,
+     "B": 2187,
+     "C": 2682,
+     "D": 1898,
+     "E": 2866,
+     "F": 1512,
+     "G": 1731
+    },
+    "pct": {
+     "A": 26.8,
+     "B": 12.4,
+     "C": 15.2,
+     "D": 10.8,
+     "E": 16.3,
+     "F": 8.6,
+     "G": 9.8
+    },
+    "chi2": 3.6,
+    "chi2_p": 0.7300039167137435,
+    "tvd": 0.0061,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.8,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 74.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0061
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 502,
+    "sieve_i_identical_core": 206,
+    "sieve_ii_formula_coverage": 14,
+    "testable_after_i_ii": 60,
+    "sieve_iii_control_survivors": 4,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 88.7,
+     "expected_pairs_L10": 2.44,
+     "distinct_repeats_L8plus": 502
+    },
+    "survivors": [
+     {
+      "phrase": "AFABEEAEG",
+      "length": 9,
+      "occurrences": 11,
+      "first_source": "Odyssey 3 ll.1-100 — ἄρα Τηλέμαχος",
+      "hybrid": {
+       "verbatim_share": "0/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 14.71,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 9
+       },
+       "residue_occurrences": 11,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FACACDGCACABAFGCFCD",
+      "length": 19,
+      "occurrences": 2,
+      "first_source": "Odyssey 3 ll.301-400 — καὶ αἰδοίῃ παρακοίτι· σοὶ",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 4",
+   "notes": 29901,
+   "distribution": {
+    "notes": 29901,
+    "counts": {
+     "A": 8018,
+     "B": 3670,
+     "C": 4548,
+     "D": 3204,
+     "E": 4975,
+     "F": 2542,
+     "G": 2944
+    },
+    "pct": {
+     "A": 26.8,
+     "B": 12.3,
+     "C": 15.2,
+     "D": 10.7,
+     "E": 16.6,
+     "F": 8.5,
+     "G": 9.8
+    },
+    "chi2": 11.74,
+    "chi2_p": 0.06799973116080939,
+    "tvd": 0.0089,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.8,
+    "segments": 9,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 82.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0089
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1200,
+    "sieve_i_identical_core": 474,
+    "sieve_ii_formula_coverage": 22,
+    "testable_after_i_ii": 193,
+    "sieve_iii_control_survivors": 11,
+    "sieve_iv_word_carried": 5,
+    "collision_census": {
+     "expected_pairs_L8": 260.01,
+     "expected_pairs_L10": 7.18,
+     "distinct_repeats_L8plus": 1200
+    },
+    "survivors": [
+     {
+      "phrase": "DECEACFEBGEAFAC",
+      "length": 15,
+      "occurrences": 4,
+      "first_source": "Odyssey 4 ll.1-100 — ἱστάμενος ἔπεα πτερόεντα προσηύδα·",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ECBGEEAGDCBGDEECC",
+      "length": 17,
+      "occurrences": 9,
+      "first_source": "Odyssey 4 ll.301-400 — ἀμειβόμενος προσέειπον·",
+      "hybrid": {
+       "verbatim_share": "0/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 9,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EEAGDCBGDE",
+      "length": 10,
+      "occurrences": 14,
+      "first_source": "Odyssey 4 ll.1-100 — δεικνύμενος προσέφη",
+      "hybrid": {
+       "verbatim_share": "0/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 7.18,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 13
+       },
+       "residue_occurrences": 14,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DCAAEECBGEEAACBGDEECCE",
+      "length": 22,
+      "occurrences": 2,
+      "first_source": "Odyssey 4 ll.201-300 — μύθοισιν ἀμειβομένη προσέειπεν·",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AEABAAFABBEAGADEBEA",
+      "length": 19,
+      "occurrences": 2,
+      "first_source": "Odyssey 4 ll.201-300 — ἴαλλον. ἔνθʼ αὖτʼ ἄλλʼ ἐνόησʼ Ἑλένη",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DCAAAECBGEEAGDCBGDEECCE",
+      "length": 23,
+      "occurrences": 2,
+      "first_source": "Odyssey 4 ll.401-500 — ἐπέεσσιν ἀνειρόμενος προσέειπε·",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 5",
+   "notes": 17317,
+   "distribution": {
+    "notes": 17317,
+    "counts": {
+     "A": 4739,
+     "B": 2178,
+     "C": 2597,
+     "D": 1928,
+     "E": 2783,
+     "F": 1498,
+     "G": 1594
+    },
+    "pct": {
+     "A": 27.4,
+     "B": 12.6,
+     "C": 15.0,
+     "D": 11.1,
+     "E": 16.1,
+     "F": 8.7,
+     "G": 9.2
+    },
+    "chi2": 13.64,
+    "chi2_p": 0.03388022260238926,
+    "tvd": 0.0126,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 27.4,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 78.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0126
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 467,
+    "sieve_i_identical_core": 222,
+    "sieve_ii_formula_coverage": 8,
+    "testable_after_i_ii": 42,
+    "sieve_iii_control_survivors": 6,
+    "sieve_iv_word_carried": 5,
+    "collision_census": {
+     "expected_pairs_L8": 92.29,
+     "expected_pairs_L10": 2.58,
+     "distinct_repeats_L8plus": 467
+    },
+    "survivors": [
+     {
+      "phrase": "AEECBGEEAGDCBGDE",
+      "length": 16,
+      "occurrences": 3,
+      "first_source": "Odyssey 5 ll.1-100 — ἀπαμειβόμενος προσέφη",
+      "hybrid": {
+       "verbatim_share": "0/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 6",
+   "notes": 11663,
+   "distribution": {
+    "notes": 11663,
+    "counts": {
+     "A": 3201,
+     "B": 1406,
+     "C": 1905,
+     "D": 1235,
+     "E": 1806,
+     "F": 1007,
+     "G": 1103
+    },
+    "pct": {
+     "A": 27.4,
+     "B": 12.1,
+     "C": 16.3,
+     "D": 10.6,
+     "E": 15.5,
+     "F": 8.6,
+     "G": 9.5
+    },
+    "chi2": 23.67,
+    "chi2_p": 0.0006016208767303165,
+    "tvd": 0.0206,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 27.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 50.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0206
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 284,
+    "sieve_i_identical_core": 138,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 31,
+    "sieve_iii_control_survivors": 4,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 43.37,
+     "expected_pairs_L10": 1.23,
+     "distinct_repeats_L8plus": 284
+    },
+    "survivors": [
+     {
+      "phrase": "AECCCGBGCD",
+      "length": 10,
+      "occurrences": 10,
+      "first_source": "Odyssey 6 ll.1-100 — ἀμφιπόλοισι",
+      "hybrid": {
+       "verbatim_share": "0/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 1.23,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 9
+       },
+       "residue_occurrences": 10,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ADABAFGFAECCCGBGCDC",
+      "length": 19,
+      "occurrences": 2,
+      "first_source": "Odyssey 6 ll.201-300 — ῥοῇσιν. δή ῥα τότʼ ἀμφιπόλοισι",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FGABADCAEACBGFAEGCDC",
+      "length": 20,
+      "occurrences": 2,
+      "first_source": "Odyssey 6 ll.101-200 — κούρῃσιν ἐυπλοκάμοισιν",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DCAEACBGFAEGCDC",
+      "length": 15,
+      "occurrences": 4,
+      "first_source": "Odyssey 6 ll.101-200 — κούρῃσιν ἐυπλοκάμοισιν",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 7",
+   "notes": 12275,
+   "distribution": {
+    "notes": 12275,
+    "counts": {
+     "A": 3369,
+     "B": 1447,
+     "C": 1913,
+     "D": 1325,
+     "E": 2003,
+     "F": 1073,
+     "G": 1145
+    },
+    "pct": {
+     "A": 27.4,
+     "B": 11.8,
+     "C": 15.6,
+     "D": 10.8,
+     "E": 16.3,
+     "F": 8.7,
+     "G": 9.3
+    },
+    "chi2": 16.12,
+    "chi2_p": 0.013116570900911605,
+    "tvd": 0.0137,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 27.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 76.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0137
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 293,
+    "sieve_i_identical_core": 122,
+    "sieve_ii_formula_coverage": 5,
+    "testable_after_i_ii": 43,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 48.05,
+     "expected_pairs_L10": 1.36,
+     "distinct_repeats_L8plus": 293
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 8",
+   "notes": 20703,
+   "distribution": {
+    "notes": 20703,
+    "counts": {
+     "A": 5359,
+     "B": 2558,
+     "C": 3276,
+     "D": 2361,
+     "E": 3208,
+     "F": 1844,
+     "G": 2097
+    },
+    "pct": {
+     "A": 25.9,
+     "B": 12.4,
+     "C": 15.8,
+     "D": 11.4,
+     "E": 15.5,
+     "F": 8.9,
+     "G": 10.1
+    },
+    "chi2": 29.28,
+    "chi2_p": 5.390707786597314e-05,
+    "tvd": 0.0176,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 25.9,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0176
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 674,
+    "sieve_i_identical_core": 319,
+    "sieve_ii_formula_coverage": 15,
+    "testable_after_i_ii": 81,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 104.22,
+     "expected_pairs_L10": 2.75,
+     "distinct_repeats_L8plus": 674
+    },
+    "survivors": [
+     {
+      "phrase": "AEECBGEEAGDCBGDE",
+      "length": 16,
+      "occurrences": 4,
+      "first_source": "Odyssey 8 ll.101-200 — ἀπαμειβόμενος προσέφη",
+      "hybrid": {
+       "verbatim_share": "0/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 9",
+   "notes": 20060,
+   "distribution": {
+    "notes": 20060,
+    "counts": {
+     "A": 5358,
+     "B": 2508,
+     "C": 3035,
+     "D": 2145,
+     "E": 3322,
+     "F": 1719,
+     "G": 1973
+    },
+    "pct": {
+     "A": 26.7,
+     "B": 12.5,
+     "C": 15.1,
+     "D": 10.7,
+     "E": 16.6,
+     "F": 8.6,
+     "G": 9.8
+    },
+    "chi2": 4.08,
+    "chi2_p": 0.6662187642389337,
+    "tvd": 0.007,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.7,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 79.9,
+    "stability_criteria_met": true,
+    "tvd": 0.007
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 602,
+    "sieve_i_identical_core": 263,
+    "sieve_ii_formula_coverage": 25,
+    "testable_after_i_ii": 79,
+    "sieve_iii_control_survivors": 9,
+    "sieve_iv_word_carried": 7,
+    "collision_census": {
+     "expected_pairs_L8": 114.47,
+     "expected_pairs_L10": 3.14,
+     "distinct_repeats_L8plus": 602
+    },
+    "survivors": [
+     {
+      "phrase": "AEECBGEEAGDCBGDE",
+      "length": 16,
+      "occurrences": 3,
+      "first_source": "Odyssey 9 ll.1-100 — ἀπαμειβόμενος προσέφη",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AAAFABECECF",
+      "length": 11,
+      "occurrences": 6,
+      "first_source": "Odyssey 9 ll.201-300 — πανάργυρον, αὐτὰρ ἔπειτα",
+      "hybrid": {
+       "verbatim_share": "3/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.52,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 10",
+   "notes": 20274,
+   "distribution": {
+    "notes": 20274,
+    "counts": {
+     "A": 5595,
+     "B": 2533,
+     "C": 2944,
+     "D": 2152,
+     "E": 3439,
+     "F": 1813,
+     "G": 1798
+    },
+    "pct": {
+     "A": 27.6,
+     "B": 12.5,
+     "C": 14.5,
+     "D": 10.6,
+     "E": 17.0,
+     "F": 8.9,
+     "G": 8.9
+    },
+    "chi2": 40.91,
+    "chi2_p": 3.015371333216664e-07,
+    "tvd": 0.0207,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 27.6,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 89.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0207
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 711,
+    "sieve_i_identical_core": 324,
+    "sieve_ii_formula_coverage": 19,
+    "testable_after_i_ii": 88,
+    "sieve_iii_control_survivors": 7,
+    "sieve_iv_word_carried": 7,
+    "collision_census": {
+     "expected_pairs_L8": 135.09,
+     "expected_pairs_L10": 3.85,
+     "distinct_repeats_L8plus": 711
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 11",
+   "notes": 22359,
+   "distribution": {
+    "notes": 22359,
+    "counts": {
+     "A": 6079,
+     "B": 2708,
+     "C": 3390,
+     "D": 2190,
+     "E": 3884,
+     "F": 1975,
+     "G": 2133
+    },
+    "pct": {
+     "A": 27.2,
+     "B": 12.1,
+     "C": 15.2,
+     "D": 9.8,
+     "E": 17.4,
+     "F": 8.8,
+     "G": 9.5
+    },
+    "chi2": 50.69,
+    "chi2_p": 3.4173051509834604e-09,
+    "tvd": 0.0197,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 27.2,
+    "segments": 7,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 94.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0197
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 626,
+    "sieve_i_identical_core": 269,
+    "sieve_ii_formula_coverage": 15,
+    "testable_after_i_ii": 84,
+    "sieve_iii_control_survivors": 6,
+    "sieve_iv_word_carried": 6,
+    "collision_census": {
+     "expected_pairs_L8": 160.39,
+     "expected_pairs_L10": 4.54,
+     "distinct_repeats_L8plus": 626
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 12",
+   "notes": 15864,
+   "distribution": {
+    "notes": 15864,
+    "counts": {
+     "A": 4400,
+     "B": 1972,
+     "C": 2355,
+     "D": 1600,
+     "E": 2610,
+     "F": 1453,
+     "G": 1474
+    },
+    "pct": {
+     "A": 27.7,
+     "B": 12.4,
+     "C": 14.8,
+     "D": 10.1,
+     "E": 16.5,
+     "F": 9.2,
+     "G": 9.3
+    },
+    "chi2": 29.21,
+    "chi2_p": 5.5437545174308697e-05,
+    "tvd": 0.0192,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 27.7,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 73.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0192
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 505,
+    "sieve_i_identical_core": 225,
+    "sieve_ii_formula_coverage": 12,
+    "testable_after_i_ii": 54,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 82.39,
+     "expected_pairs_L10": 2.34,
+     "distinct_repeats_L8plus": 505
+    },
+    "survivors": [
+     {
+      "phrase": "AEECBGEEAGDCBGDE",
+      "length": 16,
+      "occurrences": 2,
+      "first_source": "Odyssey 12 ll.101-200 — ἀμειβόμενος προσέειπον·",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 13",
+   "notes": 15456,
+   "distribution": {
+    "notes": 15456,
+    "counts": {
+     "A": 4194,
+     "B": 1833,
+     "C": 2526,
+     "D": 1701,
+     "E": 2449,
+     "F": 1332,
+     "G": 1421
+    },
+    "pct": {
+     "A": 27.1,
+     "B": 11.9,
+     "C": 16.3,
+     "D": 11.0,
+     "E": 15.8,
+     "F": 8.6,
+     "G": 9.2
+    },
+    "chi2": 29.78,
+    "chi2_p": 4.321240809846182e-05,
+    "tvd": 0.0193,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 27.1,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 38.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0193
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 389,
+    "sieve_i_identical_core": 162,
+    "sieve_ii_formula_coverage": 7,
+    "testable_after_i_ii": 46,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 73.95,
+     "expected_pairs_L10": 2.07,
+     "distinct_repeats_L8plus": 389
+    },
+    "survivors": [
+     {
+      "phrase": "ADECEACFEBGEAFAC",
+      "length": 16,
+      "occurrences": 5,
+      "first_source": "Odyssey 13 ll.1-100 — φωνήσας ἔπεα πτερόεντα προσηύδα·",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GBGDCGBECAECCFABAGA",
+      "length": 19,
+      "occurrences": 3,
+      "first_source": "Odyssey 13 ll.101-200 — ὄρος πόλει ἀμφικαλύψαι.",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 14",
+   "notes": 18824,
+   "distribution": {
+    "notes": 18824,
+    "counts": {
+     "A": 5020,
+     "B": 2230,
+     "C": 2931,
+     "D": 2072,
+     "E": 3080,
+     "F": 1655,
+     "G": 1836
+    },
+    "pct": {
+     "A": 26.7,
+     "B": 11.8,
+     "C": 15.6,
+     "D": 11.0,
+     "E": 16.4,
+     "F": 8.8,
+     "G": 9.8
+    },
+    "chi2": 14.36,
+    "chi2_p": 0.025850045225139315,
+    "tvd": 0.0091,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.7,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 33.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0091
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 528,
+    "sieve_i_identical_core": 224,
+    "sieve_ii_formula_coverage": 7,
+    "testable_after_i_ii": 49,
+    "sieve_iii_control_survivors": 8,
+    "sieve_iv_word_carried": 6,
+    "collision_census": {
+     "expected_pairs_L8": 99.77,
+     "expected_pairs_L10": 2.73,
+     "distinct_repeats_L8plus": 528
+    },
+    "survivors": [
+     {
+      "phrase": "EEAGDCBGDE",
+      "length": 10,
+      "occurrences": 9,
+      "first_source": "Odyssey 14 ll.1-100 — λιμένος προσέβη",
+      "hybrid": {
+       "verbatim_share": "0/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2.73,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 8
+       },
+       "residue_occurrences": 9,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GCEGEEAGCGAAAFFGDA",
+      "length": 18,
+      "occurrences": 3,
+      "first_source": "Odyssey 14 ll.1-100 — ἀποιχομένοιο ἄνακτος, νόσφιν",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 15",
+   "notes": 19608,
+   "distribution": {
+    "notes": 19608,
+    "counts": {
+     "A": 5204,
+     "B": 2431,
+     "C": 3081,
+     "D": 2080,
+     "E": 3170,
+     "F": 1739,
+     "G": 1903
+    },
+    "pct": {
+     "A": 26.5,
+     "B": 12.4,
+     "C": 15.7,
+     "D": 10.6,
+     "E": 16.2,
+     "F": 8.9,
+     "G": 9.7
+    },
+    "chi2": 6.29,
+    "chi2_p": 0.3910517063740768,
+    "tvd": 0.0077,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.5,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 13.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0077
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 616,
+    "sieve_i_identical_core": 281,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 74,
+    "sieve_iii_control_survivors": 6,
+    "sieve_iv_word_carried": 4,
+    "collision_census": {
+     "expected_pairs_L8": 106.42,
+     "expected_pairs_L10": 2.9,
+     "distinct_repeats_L8plus": 616
+    },
+    "survivors": [
+     {
+      "phrase": "FABEEAEG",
+      "length": 8,
+      "occurrences": 25,
+      "first_source": "Odyssey 15 ll.1-100 — Τηλέμαχον",
+      "hybrid": {
+       "verbatim_share": "0/25 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 106.42,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 23
+       },
+       "residue_occurrences": 25,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ADAAFECBGDEECCE",
+      "length": 15,
+      "occurrences": 6,
+      "first_source": "Odyssey 15 ll.201-300 — τὸν δʼ αὖτε προσέειπε",
+      "hybrid": {
+       "verbatim_share": "5/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 16",
+   "notes": 16893,
+   "distribution": {
+    "notes": 16893,
+    "counts": {
+     "A": 4557,
+     "B": 1976,
+     "C": 2616,
+     "D": 1847,
+     "E": 2823,
+     "F": 1458,
+     "G": 1616
+    },
+    "pct": {
+     "A": 27.0,
+     "B": 11.7,
+     "C": 15.5,
+     "D": 10.9,
+     "E": 16.7,
+     "F": 8.6,
+     "G": 9.6
+    },
+    "chi2": 18.93,
+    "chi2_p": 0.004291522225031275,
+    "tvd": 0.012,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 27.0,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 79.8,
+    "stability_criteria_met": true,
+    "tvd": 0.012
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 569,
+    "sieve_i_identical_core": 239,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 79,
+    "sieve_iii_control_survivors": 7,
+    "sieve_iv_word_carried": 5,
+    "collision_census": {
+     "expected_pairs_L8": 85.88,
+     "expected_pairs_L10": 2.39,
+     "distinct_repeats_L8plus": 569
+    },
+    "survivors": [
+     {
+      "phrase": "FABEEAEGDCBGDECBAEE",
+      "length": 19,
+      "occurrences": 2,
+      "first_source": "Odyssey 16 ll.1-100 — Τηλέμαχος προσεφώνεε",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AEECBGEEAGDCBGDE",
+      "length": 16,
+      "occurrences": 6,
+      "first_source": "Odyssey 16 ll.1-100 — ἀπαμειβόμενος προσέφης,",
+      "hybrid": {
+       "verbatim_share": "0/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 17",
+   "notes": 21396,
+   "distribution": {
+    "notes": 21396,
+    "counts": {
+     "A": 5713,
+     "B": 2581,
+     "C": 3265,
+     "D": 2343,
+     "E": 3471,
+     "F": 1929,
+     "G": 2094
+    },
+    "pct": {
+     "A": 26.7,
+     "B": 12.1,
+     "C": 15.3,
+     "D": 11.0,
+     "E": 16.2,
+     "F": 9.0,
+     "G": 9.8
+    },
+    "chi2": 12.35,
+    "chi2_p": 0.05464418128850322,
+    "tvd": 0.0087,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.7,
+    "segments": 7,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 32.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0087
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 789,
+    "sieve_i_identical_core": 319,
+    "sieve_ii_formula_coverage": 23,
+    "testable_after_i_ii": 131,
+    "sieve_iii_control_survivors": 9,
+    "sieve_iv_word_carried": 6,
+    "collision_census": {
+     "expected_pairs_L8": 126.57,
+     "expected_pairs_L10": 3.45,
+     "distinct_repeats_L8plus": 789
+    },
+    "survivors": [
+     {
+      "phrase": "AEECBGEEAGDCBGDEECCE",
+      "length": 20,
+      "occurrences": 2,
+      "first_source": "Odyssey 17 ll.101-200 — ἀμειβόμενος προσέειπεν·",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AEECBGEEAGDCBGDE",
+      "length": 16,
+      "occurrences": 10,
+      "first_source": "Odyssey 17 ll.1-100 — ἀπαμειβόμενος προσέφη",
+      "hybrid": {
+       "verbatim_share": "0/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 10,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ECEACFEBGEAFAC",
+      "length": 14,
+      "occurrences": 7,
+      "first_source": "Odyssey 17 ll.1-100 — ἔπεα πτερόεντα προσηύδα·",
+      "hybrid": {
+       "verbatim_share": "6/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 18",
+   "notes": 15122,
+   "distribution": {
+    "notes": 15122,
+    "counts": {
+     "A": 4022,
+     "B": 1820,
+     "C": 2374,
+     "D": 1679,
+     "E": 2503,
+     "F": 1301,
+     "G": 1423
+    },
+    "pct": {
+     "A": 26.6,
+     "B": 12.0,
+     "C": 15.7,
+     "D": 11.1,
+     "E": 16.6,
+     "F": 8.6,
+     "G": 9.4
+    },
+    "chi2": 10.2,
+    "chi2_p": 0.11635264770122063,
+    "tvd": 0.0105,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.6,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 41.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0105
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 404,
+    "sieve_i_identical_core": 170,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 62,
+    "sieve_iii_control_survivors": 5,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 65.39,
+     "expected_pairs_L10": 1.8,
+     "distinct_repeats_L8plus": 404
+    },
+    "survivors": [
+     {
+      "phrase": "EAADFABEDEAAEEFEBGCDCDGEGCDCA",
+      "length": 29,
+      "occurrences": 2,
+      "first_source": "Odyssey 18 ll.201-300 — μνηστῆρες ἐν ἡμετέροισι δόμοισι νεύοιεν",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DEAAEEFEBGCDCDGEGCDCAA",
+      "length": 22,
+      "occurrences": 2,
+      "first_source": "Odyssey 18 ll.201-300 — ξεῖνος ἐν ἡμετέροισι δόμοισιν ἥμενος",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 19",
+   "notes": 21326,
+   "distribution": {
+    "notes": 21326,
+    "counts": {
+     "A": 5691,
+     "B": 2499,
+     "C": 3269,
+     "D": 2408,
+     "E": 3440,
+     "F": 1877,
+     "G": 2142
+    },
+    "pct": {
+     "A": 26.7,
+     "B": 11.7,
+     "C": 15.3,
+     "D": 11.3,
+     "E": 16.1,
+     "F": 8.8,
+     "G": 10.0
+    },
+    "chi2": 26.81,
+    "chi2_p": 0.00015695270650780717,
+    "tvd": 0.0125,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.7,
+    "segments": 7,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 24.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0125
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 685,
+    "sieve_i_identical_core": 289,
+    "sieve_ii_formula_coverage": 23,
+    "testable_after_i_ii": 84,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 125.11,
+     "expected_pairs_L10": 3.41,
+     "distinct_repeats_L8plus": 685
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 20",
+   "notes": 13946,
+   "distribution": {
+    "notes": 13946,
+    "counts": {
+     "A": 3741,
+     "B": 1651,
+     "C": 2081,
+     "D": 1569,
+     "E": 2265,
+     "F": 1290,
+     "G": 1349
+    },
+    "pct": {
+     "A": 26.8,
+     "B": 11.8,
+     "C": 14.9,
+     "D": 11.3,
+     "E": 16.2,
+     "F": 9.2,
+     "G": 9.7
+    },
+    "chi2": 19.01,
+    "chi2_p": 0.004151638069028063,
+    "tvd": 0.0142,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 28.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0142
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 386,
+    "sieve_i_identical_core": 163,
+    "sieve_ii_formula_coverage": 8,
+    "testable_after_i_ii": 44,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 53.85,
+     "expected_pairs_L10": 1.47,
+     "distinct_repeats_L8plus": 386
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 21",
+   "notes": 15234,
+   "distribution": {
+    "notes": 15234,
+    "counts": {
+     "A": 3994,
+     "B": 1769,
+     "C": 2245,
+     "D": 1780,
+     "E": 2527,
+     "F": 1410,
+     "G": 1509
+    },
+    "pct": {
+     "A": 26.2,
+     "B": 11.6,
+     "C": 14.7,
+     "D": 11.7,
+     "E": 16.6,
+     "F": 9.3,
+     "G": 9.9
+    },
+    "chi2": 36.4,
+    "chi2_p": 2.3020479096743113e-06,
+    "tvd": 0.019,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.2,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 12.8,
+    "stability_criteria_met": true,
+    "tvd": 0.019
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 474,
+    "sieve_i_identical_core": 200,
+    "sieve_ii_formula_coverage": 12,
+    "testable_after_i_ii": 84,
+    "sieve_iii_control_survivors": 8,
+    "sieve_iv_word_carried": 8,
+    "collision_census": {
+     "expected_pairs_L8": 59.16,
+     "expected_pairs_L10": 1.58,
+     "distinct_repeats_L8plus": 474
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 22",
+   "notes": 17845,
+   "distribution": {
+    "notes": 17845,
+    "counts": {
+     "A": 4804,
+     "B": 2133,
+     "C": 2542,
+     "D": 2125,
+     "E": 2949,
+     "F": 1552,
+     "G": 1740
+    },
+    "pct": {
+     "A": 26.9,
+     "B": 12.0,
+     "C": 14.2,
+     "D": 11.9,
+     "E": 16.5,
+     "F": 8.7,
+     "G": 9.8
+    },
+    "chi2": 43.49,
+    "chi2_p": 9.318426955531556e-08,
+    "tvd": 0.0187,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.9,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 34.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0187
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 621,
+    "sieve_i_identical_core": 278,
+    "sieve_ii_formula_coverage": 21,
+    "testable_after_i_ii": 95,
+    "sieve_iii_control_survivors": 5,
+    "sieve_iv_word_carried": 4,
+    "collision_census": {
+     "expected_pairs_L8": 90.03,
+     "expected_pairs_L10": 2.47,
+     "distinct_repeats_L8plus": 621
+    },
+    "survivors": [
+     {
+      "phrase": "AEECBGEEAGDCBGDE",
+      "length": 16,
+      "occurrences": 5,
+      "first_source": "Odyssey 22 ll.1-100 — ἀμειβόμενος προσέειπεν·",
+      "hybrid": {
+       "verbatim_share": "0/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 23",
+   "notes": 13045,
+   "distribution": {
+    "notes": 13045,
+    "counts": {
+     "A": 3549,
+     "B": 1640,
+     "C": 1980,
+     "D": 1392,
+     "E": 2140,
+     "F": 1114,
+     "G": 1230
+    },
+    "pct": {
+     "A": 27.2,
+     "B": 12.6,
+     "C": 15.2,
+     "D": 10.7,
+     "E": 16.4,
+     "F": 8.5,
+     "G": 9.4
+    },
+    "chi2": 5.12,
+    "chi2_p": 0.528833187019011,
+    "tvd": 0.0086,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 27.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 100.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0086
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 339,
+    "sieve_i_identical_core": 149,
+    "sieve_ii_formula_coverage": 12,
+    "testable_after_i_ii": 43,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 52.26,
+     "expected_pairs_L10": 1.46,
+     "distinct_repeats_L8plus": 339
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 24",
+   "notes": 19356,
+   "distribution": {
+    "notes": 19356,
+    "counts": {
+     "A": 5136,
+     "B": 2292,
+     "C": 2909,
+     "D": 2141,
+     "E": 3211,
+     "F": 1753,
+     "G": 1914
+    },
+    "pct": {
+     "A": 26.5,
+     "B": 11.8,
+     "C": 15.0,
+     "D": 11.1,
+     "E": 16.6,
+     "F": 9.1,
+     "G": 9.9
+    },
+    "chi2": 19.57,
+    "chi2_p": 0.0032960104373123,
+    "tvd": 0.012,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 26.5,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 27.8,
+    "stability_criteria_met": true,
+    "tvd": 0.012
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 570,
+    "sieve_i_identical_core": 241,
+    "sieve_ii_formula_coverage": 20,
+    "testable_after_i_ii": 80,
+    "sieve_iii_control_survivors": 9,
+    "sieve_iv_word_carried": 4,
+    "collision_census": {
+     "expected_pairs_L8": 101.6,
+     "expected_pairs_L10": 2.76,
+     "distinct_repeats_L8plus": 570
+    },
+    "survivors": [
+     {
+      "phrase": "GAEACBGDECBAEE",
+      "length": 14,
+      "occurrences": 5,
+      "first_source": "Odyssey 24 ll.1-100 — ψυχὴ προσεφώνεε",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ADACAEECBGEEA",
+      "length": 13,
+      "occurrences": 6,
+      "first_source": "Odyssey 24 ll.1-100 — πᾶσαι ἀμειβόμεναι",
+      "hybrid": {
+       "verbatim_share": "5/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.01,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AEECBGEEAGDCBGDE",
+      "length": 16,
+      "occurrences": 6,
+      "first_source": "Odyssey 24 ll.301-400 — ἀπαμειβόμενος προσέφη",
+      "hybrid": {
+       "verbatim_share": "0/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EEAGDCBGDE",
+      "length": 10,
+      "occurrences": 8,
+      "first_source": "Odyssey 24 ll.201-300 — παριστάμενος προσεφώνεε",
+      "hybrid": {
+       "verbatim_share": "0/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 2.76,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 8,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GEEAGDCBGDE",
+      "length": 11,
+      "occurrences": 7,
+      "first_source": "Odyssey 24 ll.301-400 — ἀπαμειβόμενος προσέφη",
+      "hybrid": {
+       "verbatim_share": "0/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.45,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [],
+ "notfreq_units": [],
+ "musical_units": [
+  "Iliad 1",
+  "Iliad 2",
+  "Iliad 3",
+  "Iliad 5",
+  "Iliad 6",
+  "Iliad 7",
+  "Iliad 8",
+  "Iliad 9",
+  "Iliad 10",
+  "Iliad 11",
+  "Iliad 13",
+  "Iliad 14",
+  "Iliad 15",
+  "Iliad 16",
+  "Iliad 17",
+  "Iliad 18",
+  "Iliad 19",
+  "Iliad 21",
+  "Iliad 22",
+  "Iliad 23",
+  "Iliad 24",
+  "Odyssey 2",
+  "Odyssey 3",
+  "Odyssey 4",
+  "Odyssey 5",
+  "Odyssey 6",
+  "Odyssey 8",
+  "Odyssey 9",
+  "Odyssey 12",
+  "Odyssey 13",
+  "Odyssey 14",
+  "Odyssey 15",
+  "Odyssey 16",
+  "Odyssey 17",
+  "Odyssey 18",
+  "Odyssey 22",
+  "Odyssey 24"
+ ],
+ "survivors": [
+  {
+   "unit": "Iliad 1",
+   "phrase": "AEFABGBGAACGBBBA",
+   "length": 16,
+   "occurrences": 3,
+   "first_source": "Iliad 1 ll.1-100 — χερσὶν ἑκηβόλου Ἀπόλλωνος",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 2",
+   "phrase": "AFBAAABACEEGAEAE",
+   "length": 16,
+   "occurrences": 5,
+   "first_source": "Iliad 2 ll.501-600 — ναιετάασκον, τῶν αὖθʼ ἡγεμόνευʼ Ἐλεφήνωρ",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 3",
+   "phrase": "ABACCCBGAEEAEBAGADA",
+   "length": 19,
+   "occurrences": 2,
+   "first_source": "Iliad 3 ll.1-100 — ἀρηΐφιλον Μενέλαον συμβάλετʼ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 3",
+   "phrase": "ACGAFGCGBGCDCAE",
+   "length": 15,
+   "occurrences": 3,
+   "first_source": "Iliad 3 ll.1-100 — ἐν ποντοπόροισι νέεσσι",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 3",
+   "phrase": "CGAFGCGBGCDCA",
+   "length": 13,
+   "occurrences": 4,
+   "first_source": "Iliad 3 ll.1-100 — ποντοπόροισι νέεσσι",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.01,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 5",
+   "phrase": "AAFADECDADCGEADE",
+   "length": 16,
+   "occurrences": 2,
+   "first_source": "Iliad 5 ll.1-100 — αὖ Τυδεΐδῃ Διομήδεϊ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 5",
+   "phrase": "CABBADABAAA",
+   "length": 11,
+   "occurrences": 7,
+   "first_source": "Iliad 5 ll.1-100 — Παλλὰς Ἀθήνη",
+   "hybrid": {
+    "verbatim_share": "6/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 1.23,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 5",
+   "phrase": "BGDDCGEADADCCCABDFB",
+   "length": 19,
+   "occurrences": 2,
+   "first_source": "Iliad 5 ll.401-500 — ἀγαθὸς Διομήδης, γιγνώσκων",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 5",
+   "phrase": "CEDECEBGACGBEEGCGA",
+   "length": 18,
+   "occurrences": 2,
+   "first_source": "Iliad 5 ll.301-400 — ὑπεξέφερον πολέμοιο Αἰνείαν,",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 5",
+   "phrase": "CEDECEBGACGBEEGCG",
+   "length": 17,
+   "occurrences": 3,
+   "first_source": "Iliad 5 ll.301-400 — ὑπεξέφερον πολέμοιο",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 6",
+   "phrase": "BEGCDCAECGABAACGCDC",
+   "length": 19,
+   "occurrences": 2,
+   "first_source": "Iliad 6 ll.101-200 — θεοῖσιν ἐπουρανίοισι",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 7",
+   "phrase": "ADAAFECBGDEECCE",
+   "length": 15,
+   "occurrences": 4,
+   "first_source": "Iliad 7 ll.1-100 — τὸν δʼ αὖτε προσέειπε",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 7",
+   "phrase": "AFGFACEEFEECCEA",
+   "length": 15,
+   "occurrences": 3,
+   "first_source": "Iliad 7 ll.1-100 — ἀνίστατο καὶ μετέειπε νείκει",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 8",
+   "phrase": "FBBDCAECCCCGDAEGCDC",
+   "length": 19,
+   "occurrences": 2,
+   "first_source": "Iliad 8 ll.101-200 — Τρωσὶν ἐφʼ ἱπποδάμοις ἰθύνομεν,",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 9",
+   "phrase": "BBAACAEEEAGA",
+   "length": 12,
+   "occurrences": 5,
+   "first_source": "Iliad 9 ll.1-100 — ἀνδρῶν Ἀγάμεμνον",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.13,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 9",
+   "phrase": "FGADAAFECBGDEECCE",
+   "length": 17,
+   "occurrences": 2,
+   "first_source": "Iliad 9 ll.101-200 — τὸν δʼ αὖτε προσέειπεν",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 9",
+   "phrase": "EBADGAFACEABFGA",
+   "length": 15,
+   "occurrences": 3,
+   "first_source": "Iliad 9 ll.101-200 — χρυσοῦ καὶ χαλκοῦ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 10",
+   "phrase": "DFGADAAFECBGDEECCE",
+   "length": 18,
+   "occurrences": 2,
+   "first_source": "Iliad 10 ll.101-200 — ἀνεκτός. τὸν δʼ αὖτε προσέειπεν",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 11",
+   "phrase": "AAAFABECECFA",
+   "length": 12,
+   "occurrences": 4,
+   "first_source": "Iliad 11 ll.101-200 — ὑσμίνην. αὐτὰρ ἐπεί κʼ ἢ",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.17,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Iliad 11",
+   "phrase": "DGDADEADDGABCFBAFGD",
+   "length": 19,
+   "occurrences": 3,
+   "first_source": "Iliad 11 ll.301-400 — δʼ Ὀδυσεὺς δουρικλυτὸς",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 11",
+   "phrase": "ADGDADEADDGABCFBAFGD",
+   "length": 20,
+   "occurrences": 2,
+   "first_source": "Iliad 11 ll.301-400 — τοῦ δʼ Ὀδυσεὺς δουρικλυτὸς",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 13",
+   "phrase": "CCABAFEFBCDCA",
+   "length": 13,
+   "occurrences": 3,
+   "first_source": "Iliad 13 ll.101-200 — ἰέναι παρά τε κλισίας",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.03,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 13",
+   "phrase": "GAEABAEABCDFA",
+   "length": 13,
+   "occurrences": 3,
+   "first_source": "Iliad 13 ll.201-300 — λόχον, ἔνθα μάλιστʼ ἀρετὴ",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.03,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 13",
+   "phrase": "AEABAEABCDFA",
+   "length": 12,
+   "occurrences": 4,
+   "first_source": "Iliad 13 ll.201-300 — λόχον, ἔνθα μάλιστʼ ἀρετὴ",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.17,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 14",
+   "phrase": "ACFGADAAFECBGDEECCE",
+   "length": 19,
+   "occurrences": 2,
+   "first_source": "Iliad 14 ll.1-100 — μάχεσθαι. τὸν δʼ αὖτε προσέειπεν",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 14",
+   "phrase": "ADAAFECBGDEECCE",
+   "length": 15,
+   "occurrences": 3,
+   "first_source": "Iliad 14 ll.1-100 — τὸν δʼ αὖτε προσέειπεν",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 15",
+   "phrase": "BGDACGBBBA",
+   "length": 10,
+   "occurrences": 7,
+   "first_source": "Iliad 15 ll.1-100 — Φοῖβος Ἀπόλλων,",
+   "hybrid": {
+    "verbatim_share": "5/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 5.35,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Iliad 15",
+   "phrase": "GDACGBBBA",
+   "length": 9,
+   "occurrences": 9,
+   "first_source": "Iliad 15 ll.1-100 — Φοῖβος Ἀπόλλων,",
+   "hybrid": {
+    "verbatim_share": "7/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 32.29,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Iliad 15",
+   "phrase": "EGCGAFECEEDDECCCECDE",
+   "length": 20,
+   "occurrences": 2,
+   "first_source": "Iliad 15 ll.101-200 — μοι οὐκ ἐπέεσσʼ ἐπιπείσεται,",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 15",
+   "phrase": "ECEEDCAAECCCAGCD",
+   "length": 16,
+   "occurrences": 3,
+   "first_source": "Iliad 15 ll.201-300 — ἔγχεσιν ἀμφιγύοισιν·",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 16",
+   "phrase": "EEFAEABECDGAEDDC",
+   "length": 16,
+   "occurrences": 3,
+   "first_source": "Iliad 16 ll.1-100 — μετὰ Μυρμιδόνεσσι;",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 16",
+   "phrase": "DCCCBGCFGBEEGCDC",
+   "length": 16,
+   "occurrences": 3,
+   "first_source": "Iliad 16 ll.1-100 — Μυρμιδόνεσσι φιλοπτολέμοισι",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 16",
+   "phrase": "FBBDCCCBGCFGBEEGCDC",
+   "length": 19,
+   "occurrences": 2,
+   "first_source": "Iliad 16 ll.1-100 — Τρωσὶ φιλοπτολέμοισιν·",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 16",
+   "phrase": "EEFECBECEEABECDGAEDDC",
+   "length": 21,
+   "occurrences": 2,
+   "first_source": "Iliad 16 ll.101-200 — μετέπρεπε Μυρμιδόνεσσιν",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 17",
+   "phrase": "GDEACDFABEDDC",
+   "length": 13,
+   "occurrences": 4,
+   "first_source": "Iliad 17 ll.1-100 — θυμὸς ἐνὶ στήθεσσι",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 17",
+   "phrase": "FBAFAFEAEEACA",
+   "length": 13,
+   "occurrences": 4,
+   "first_source": "Iliad 17 ll.1-100 — κλυτὰ τεύχεα Πανθοΐδαο",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 18",
+   "phrase": "EACAAFCDGCFADEAGDFADAAF",
+   "length": 23,
+   "occurrences": 3,
+   "first_source": "Iliad 18 ll.1-100 — ὑποδέξομαι αὖτις οἴκαδε νοστήσαντα",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 18",
+   "phrase": "AFADAFBAEEGADA",
+   "length": 14,
+   "occurrences": 3,
+   "first_source": "Iliad 18 ll.1-100 — κατὰ δάκρυ χέουσα·",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 18",
+   "phrase": "CDACADCCBACCDEDDC",
+   "length": 17,
+   "occurrences": 2,
+   "first_source": "Iliad 18 ll.301-400 — ἰδυίῃσι πραπίδεσσι,",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 19",
+   "phrase": "EACDFABEDDCA",
+   "length": 12,
+   "occurrences": 5,
+   "first_source": "Iliad 19 ll.101-200 — ἐνὶ στήθεσσιν",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.05,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 19",
+   "phrase": "EACDFABEDDC",
+   "length": 11,
+   "occurrences": 7,
+   "first_source": "Iliad 19 ll.1-100 — ἐνὶ στήθεσσι",
+   "hybrid": {
+    "verbatim_share": "4/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.32,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Iliad 19",
+   "phrase": "ACGABAAGAADFEBGEAF",
+   "length": 18,
+   "occurrences": 2,
+   "first_source": "Iliad 19 ll.101-200 — καὶ οὐρανὸν ἀστερόεντα",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 19",
+   "phrase": "FBBDCAECCCCGDAEGCDC",
+   "length": 19,
+   "occurrences": 2,
+   "first_source": "Iliad 19 ll.201-300 — Τρωσὶν ἐφʼ ἱπποδάμοισιν",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 21",
+   "phrase": "DECEACFEBGEAFAC",
+   "length": 15,
+   "occurrences": 3,
+   "first_source": "Iliad 21 ll.1-100 — φωνήσας ἔπεα πτερόεντα προσηύδα·",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 21",
+   "phrase": "GEEAGDECEACFEBGEAFAC",
+   "length": 20,
+   "occurrences": 2,
+   "first_source": "Iliad 21 ll.101-200 — ἐπευχόμενος ἔπεα πτερόεντʼ ἀγόρευεν·",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 21",
+   "phrase": "DACFFAEEABAACGABA",
+   "length": 17,
+   "occurrences": 2,
+   "first_source": "Iliad 21 ll.101-200 — δαϊκταμένων αἰζηῶν,",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 21",
+   "phrase": "AAECEACFEBGEAFAC",
+   "length": 16,
+   "occurrences": 3,
+   "first_source": "Iliad 21 ll.401-500 — ἐπευχομένη ἔπεα πτερόεντα προσηύδα·",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 22",
+   "phrase": "ECEACFEBGEAFAC",
+   "length": 14,
+   "occurrences": 4,
+   "first_source": "Iliad 22 ll.1-100 — ἔπεα πτερόεντα προσηύδα·",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 22",
+   "phrase": "AECEACFEBGEAFAC",
+   "length": 15,
+   "occurrences": 3,
+   "first_source": "Iliad 22 ll.201-300 — ἱσταμένη ἔπεα πτερόεντα προσηύδα·",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 22",
+   "phrase": "BAAAADCAECCCBACABADCAE",
+   "length": 22,
+   "occurrences": 2,
+   "first_source": "Iliad 22 ll.301-400 — ἀμείνων νηυσὶν ἔπι γλαφυρῇσιν ἐγὼ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 23",
+   "phrase": "AECGAGAFABAEBCGA",
+   "length": 16,
+   "occurrences": 3,
+   "first_source": "Iliad 23 ll.601-700 — ἡμίονον ταλαεργὸν",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 23",
+   "phrase": "GAEAABCECGCDC",
+   "length": 13,
+   "occurrences": 9,
+   "first_source": "Iliad 23 ll.201-300 — μῦθον ἐν Ἀργείοισιν",
+   "hybrid": {
+    "verbatim_share": "8/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.03,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 23",
+   "phrase": "DECEACFEBGEAFAC",
+   "length": 15,
+   "occurrences": 4,
+   "first_source": "Iliad 23 ll.501-600 — Ἀργείοις ἔπεα πτερόεντʼ ἀγόρευε·",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 24",
+   "phrase": "ABDECAFGFBACGAD",
+   "length": 15,
+   "occurrences": 3,
+   "first_source": "Iliad 24 ll.701-800 — χέουσα. ὣς ἔφατο κλαίουσʼ,",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 24",
+   "phrase": "EACEECABGCDC",
+   "length": 12,
+   "occurrences": 6,
+   "first_source": "Iliad 24 ll.201-300 — ἐνὶ μεγάροισι",
+   "hybrid": {
+    "verbatim_share": "3/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.16,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Iliad 24",
+   "phrase": "DABEECGGCGEFFGB",
+   "length": 15,
+   "occurrences": 3,
+   "first_source": "Iliad 24 ll.701-800 — λευκώλενος ἦρχε γόοιο Ἕκτορος",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 2",
+   "phrase": "ADAAFABEEAE",
+   "length": 11,
+   "occurrences": 5,
+   "first_source": "Odyssey 2 ll.101-200 — τὸν δʼ αὖ Τηλέμαχος",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.34,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 2",
+   "phrase": "GCAGAEAAECCCGBEADC",
+   "length": 18,
+   "occurrences": 3,
+   "first_source": "Odyssey 2 ll.201-300 — οἶνον ἐν ἀμφιφορεῦσι,",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 3",
+   "phrase": "AFABEEAEG",
+   "length": 9,
+   "occurrences": 11,
+   "first_source": "Odyssey 3 ll.1-100 — ἄρα Τηλέμαχος",
+   "hybrid": {
+    "verbatim_share": "0/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 14.71,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 9
+    },
+    "residue_occurrences": 11,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Odyssey 3",
+   "phrase": "FACACDGCACABAFGCFCD",
+   "length": 19,
+   "occurrences": 2,
+   "first_source": "Odyssey 3 ll.301-400 — καὶ αἰδοίῃ παρακοίτι· σοὶ",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "DECEACFEBGEAFAC",
+   "length": 15,
+   "occurrences": 4,
+   "first_source": "Odyssey 4 ll.1-100 — ἱστάμενος ἔπεα πτερόεντα προσηύδα·",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "ECBGEEAGDCBGDEECC",
+   "length": 17,
+   "occurrences": 9,
+   "first_source": "Odyssey 4 ll.301-400 — ἀμειβόμενος προσέειπον·",
+   "hybrid": {
+    "verbatim_share": "0/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 9,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "EEAGDCBGDE",
+   "length": 10,
+   "occurrences": 14,
+   "first_source": "Odyssey 4 ll.1-100 — δεικνύμενος προσέφη",
+   "hybrid": {
+    "verbatim_share": "0/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 7.18,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 13
+    },
+    "residue_occurrences": 14,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "DCAAEECBGEEAACBGDEECCE",
+   "length": 22,
+   "occurrences": 2,
+   "first_source": "Odyssey 4 ll.201-300 — μύθοισιν ἀμειβομένη προσέειπεν·",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "AEABAAFABBEAGADEBEA",
+   "length": 19,
+   "occurrences": 2,
+   "first_source": "Odyssey 4 ll.201-300 — ἴαλλον. ἔνθʼ αὖτʼ ἄλλʼ ἐνόησʼ Ἑλένη",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 4",
+   "phrase": "DCAAAECBGEEAGDCBGDEECCE",
+   "length": 23,
+   "occurrences": 2,
+   "first_source": "Odyssey 4 ll.401-500 — ἐπέεσσιν ἀνειρόμενος προσέειπε·",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 5",
+   "phrase": "AEECBGEEAGDCBGDE",
+   "length": 16,
+   "occurrences": 3,
+   "first_source": "Odyssey 5 ll.1-100 — ἀπαμειβόμενος προσέφη",
+   "hybrid": {
+    "verbatim_share": "0/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Odyssey 6",
+   "phrase": "AECCCGBGCD",
+   "length": 10,
+   "occurrences": 10,
+   "first_source": "Odyssey 6 ll.1-100 — ἀμφιπόλοισι",
+   "hybrid": {
+    "verbatim_share": "0/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 1.23,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 9
+    },
+    "residue_occurrences": 10,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Odyssey 6",
+   "phrase": "ADABAFGFAECCCGBGCDC",
+   "length": 19,
+   "occurrences": 2,
+   "first_source": "Odyssey 6 ll.201-300 — ῥοῇσιν. δή ῥα τότʼ ἀμφιπόλοισι",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 6",
+   "phrase": "FGABADCAEACBGFAEGCDC",
+   "length": 20,
+   "occurrences": 2,
+   "first_source": "Odyssey 6 ll.101-200 — κούρῃσιν ἐυπλοκάμοισιν",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 6",
+   "phrase": "DCAEACBGFAEGCDC",
+   "length": 15,
+   "occurrences": 4,
+   "first_source": "Odyssey 6 ll.101-200 — κούρῃσιν ἐυπλοκάμοισιν",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 8",
+   "phrase": "AEECBGEEAGDCBGDE",
+   "length": 16,
+   "occurrences": 4,
+   "first_source": "Odyssey 8 ll.101-200 — ἀπαμειβόμενος προσέφη",
+   "hybrid": {
+    "verbatim_share": "0/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Odyssey 9",
+   "phrase": "AEECBGEEAGDCBGDE",
+   "length": 16,
+   "occurrences": 3,
+   "first_source": "Odyssey 9 ll.1-100 — ἀπαμειβόμενος προσέφη",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 9",
+   "phrase": "AAAFABECECF",
+   "length": 11,
+   "occurrences": 6,
+   "first_source": "Odyssey 9 ll.201-300 — πανάργυρον, αὐτὰρ ἔπειτα",
+   "hybrid": {
+    "verbatim_share": "3/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.52,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Odyssey 12",
+   "phrase": "AEECBGEEAGDCBGDE",
+   "length": 16,
+   "occurrences": 2,
+   "first_source": "Odyssey 12 ll.101-200 — ἀμειβόμενος προσέειπον·",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 13",
+   "phrase": "ADECEACFEBGEAFAC",
+   "length": 16,
+   "occurrences": 5,
+   "first_source": "Odyssey 13 ll.1-100 — φωνήσας ἔπεα πτερόεντα προσηύδα·",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 13",
+   "phrase": "GBGDCGBECAECCFABAGA",
+   "length": 19,
+   "occurrences": 3,
+   "first_source": "Odyssey 13 ll.101-200 — ὄρος πόλει ἀμφικαλύψαι.",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 14",
+   "phrase": "EEAGDCBGDE",
+   "length": 10,
+   "occurrences": 9,
+   "first_source": "Odyssey 14 ll.1-100 — λιμένος προσέβη",
+   "hybrid": {
+    "verbatim_share": "0/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2.73,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 8
+    },
+    "residue_occurrences": 9,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Odyssey 14",
+   "phrase": "GCEGEEAGCGAAAFFGDA",
+   "length": 18,
+   "occurrences": 3,
+   "first_source": "Odyssey 14 ll.1-100 — ἀποιχομένοιο ἄνακτος, νόσφιν",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 15",
+   "phrase": "FABEEAEG",
+   "length": 8,
+   "occurrences": 25,
+   "first_source": "Odyssey 15 ll.1-100 — Τηλέμαχον",
+   "hybrid": {
+    "verbatim_share": "0/25 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 106.42,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 23
+    },
+    "residue_occurrences": 25,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Odyssey 15",
+   "phrase": "ADAAFECBGDEECCE",
+   "length": 15,
+   "occurrences": 6,
+   "first_source": "Odyssey 15 ll.201-300 — τὸν δʼ αὖτε προσέειπε",
+   "hybrid": {
+    "verbatim_share": "5/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 16",
+   "phrase": "FABEEAEGDCBGDECBAEE",
+   "length": 19,
+   "occurrences": 2,
+   "first_source": "Odyssey 16 ll.1-100 — Τηλέμαχος προσεφώνεε",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 16",
+   "phrase": "AEECBGEEAGDCBGDE",
+   "length": 16,
+   "occurrences": 6,
+   "first_source": "Odyssey 16 ll.1-100 — ἀπαμειβόμενος προσέφης,",
+   "hybrid": {
+    "verbatim_share": "0/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Odyssey 17",
+   "phrase": "AEECBGEEAGDCBGDEECCE",
+   "length": 20,
+   "occurrences": 2,
+   "first_source": "Odyssey 17 ll.101-200 — ἀμειβόμενος προσέειπεν·",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 17",
+   "phrase": "AEECBGEEAGDCBGDE",
+   "length": 16,
+   "occurrences": 10,
+   "first_source": "Odyssey 17 ll.1-100 — ἀπαμειβόμενος προσέφη",
+   "hybrid": {
+    "verbatim_share": "0/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 10,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Odyssey 17",
+   "phrase": "ECEACFEBGEAFAC",
+   "length": 14,
+   "occurrences": 7,
+   "first_source": "Odyssey 17 ll.1-100 — ἔπεα πτερόεντα προσηύδα·",
+   "hybrid": {
+    "verbatim_share": "6/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 18",
+   "phrase": "EAADFABEDEAAEEFEBGCDCDGEGCDCA",
+   "length": 29,
+   "occurrences": 2,
+   "first_source": "Odyssey 18 ll.201-300 — μνηστῆρες ἐν ἡμετέροισι δόμοισι νεύοιεν",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 18",
+   "phrase": "DEAAEEFEBGCDCDGEGCDCAA",
+   "length": 22,
+   "occurrences": 2,
+   "first_source": "Odyssey 18 ll.201-300 — ξεῖνος ἐν ἡμετέροισι δόμοισιν ἥμενος",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 22",
+   "phrase": "AEECBGEEAGDCBGDE",
+   "length": 16,
+   "occurrences": 5,
+   "first_source": "Odyssey 22 ll.1-100 — ἀμειβόμενος προσέειπεν·",
+   "hybrid": {
+    "verbatim_share": "0/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Odyssey 24",
+   "phrase": "GAEACBGDECBAEE",
+   "length": 14,
+   "occurrences": 5,
+   "first_source": "Odyssey 24 ll.1-100 — ψυχὴ προσεφώνεε",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 24",
+   "phrase": "ADACAEECBGEEA",
+   "length": 13,
+   "occurrences": 6,
+   "first_source": "Odyssey 24 ll.1-100 — πᾶσαι ἀμειβόμεναι",
+   "hybrid": {
+    "verbatim_share": "5/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.01,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 24",
+   "phrase": "AEECBGEEAGDCBGDE",
+   "length": 16,
+   "occurrences": 6,
+   "first_source": "Odyssey 24 ll.301-400 — ἀπαμειβόμενος προσέφη",
+   "hybrid": {
+    "verbatim_share": "0/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Odyssey 24",
+   "phrase": "EEAGDCBGDE",
+   "length": 10,
+   "occurrences": 8,
+   "first_source": "Odyssey 24 ll.201-300 — παριστάμενος προσεφώνεε",
+   "hybrid": {
+    "verbatim_share": "0/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 2.76,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 8,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Odyssey 24",
+   "phrase": "GEEAGDCBGDE",
+   "length": 11,
+   "occurrences": 7,
+   "first_source": "Odyssey 24 ll.301-400 — ἀπαμειβόμενος προσέφη",
+   "hybrid": {
+    "verbatim_share": "0/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.45,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (arm2_value)"
+}

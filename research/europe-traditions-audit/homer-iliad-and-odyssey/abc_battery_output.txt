@@ -1,0 +1,537 @@
+HOMER — ILIAD AND ODYSSEY — ABC BATTERY (three readings)
+================================================================
+Units: 48 books (24 Iliad + 24 Odyssey). Corpus: PerseusDL canonical-greekLit TEI as seated in CORPUS-SEAT.md.
+Chi-square witness threshold p < 1.04e-03 (Bonferroni 0.05/48); TVD floor 0.1; controls seed 777.
+Frequency Court seat: the companion epic's pooled frequencies, pushed through the same reading.
+
+#### LATIN-FILTER (form of record) ####
+Pooled iliad: 180120 notes · A 32.7% · B 1.6% · C 3.9% · D 10.0% · E 47.5% · F 0.0% · G 4.4%
+Pooled odyssey: 139914 notes · A 32.4% · B 1.5% · C 2.8% · D 9.9% · E 49.0% · F 0.0% · G 4.5%
+- Iliad 1: 7221 notes · TVD 0.0134 GREEK FREQUENCY · NO KEY (conc 32.2%) · PROSE REPEATS ONLY (reps 1315, survivors 0)
+- Iliad 2: 9924 notes · TVD 0.0324 GREEK FREQUENCY · NO KEY (conc 1.0%) · PROSE REPEATS ONLY (reps 1871, survivors 0)
+- Iliad 3: 5363 notes · TVD 0.0175 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 829, survivors 0)
+- Iliad 4: 6136 notes · TVD 0.0126 GREEK FREQUENCY · NO KEY (conc 11.3%) · PROSE REPEATS ONLY (reps 986, survivors 0)
+- Iliad 5: 10474 notes · TVD 0.0287 GREEK FREQUENCY · NO KEY (conc 11.6%) · PROSE REPEATS ONLY (reps 1946, survivors 0)
+- Iliad 6: 6114 notes · TVD 0.0128 GREEK FREQUENCY · NO KEY (conc 2.5%) · PROSE REPEATS ONLY (reps 967, survivors 0)
+- Iliad 7: 5517 notes · TVD 0.0235 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 768, survivors 0)
+- Iliad 8: 6351 notes · TVD 0.013 GREEK FREQUENCY · NO KEY (conc 37.1%) · PROSE REPEATS ONLY (reps 1025, survivors 0)
+- Iliad 9: 8242 notes · TVD 0.0112 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 1546, survivors 0)
+- Iliad 10: 6625 notes · TVD 0.0148 GREEK FREQUENCY · NO KEY (conc 2.2%) · MUSICAL PHRASE (reps 1190, survivors 2)
+- Iliad 11: 9684 notes · TVD 0.0219 GREEK FREQUENCY · NO KEY (conc 23.6%) · PROSE REPEATS ONLY (reps 1760, survivors 0)
+- Iliad 12: 5305 notes · TVD 0.0391 GREEK FREQUENCY · NO KEY (conc 10.9%) · PROSE REPEATS ONLY (reps 716, survivors 0)
+- Iliad 13: 9600 notes · TVD 0.0304 GREEK FREQUENCY · NO KEY (conc 14.5%) · MUSICAL PHRASE (reps 1754, survivors 1)
+- Iliad 14: 5966 notes · TVD 0.0116 GREEK FREQUENCY · NO KEY (conc 20.1%) · PROSE REPEATS ONLY (reps 891, survivors 0)
+- Iliad 15: 8467 notes · TVD 0.0166 GREEK FREQUENCY · NO KEY (conc 7.9%) · PROSE REPEATS ONLY (reps 1603, survivors 0)
+- Iliad 16: 9834 notes · TVD 0.0242 GREEK FREQUENCY · NO KEY (conc 26.8%) · PROSE REPEATS ONLY (reps 1831, survivors 0)
+- Iliad 17: 8640 notes · TVD 0.0285 GREEK FREQUENCY · NO KEY (conc 4.6%) · PROSE REPEATS ONLY (reps 1580, survivors 0)
+- Iliad 18: 7159 notes · TVD 0.0231 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 1352, survivors 0)
+- Iliad 19: 4967 notes · TVD 0.0281 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 692, survivors 0)
+- Iliad 20: 5864 notes · TVD 0.0215 GREEK FREQUENCY · NO KEY (conc 1.5%) · PROSE REPEATS ONLY (reps 862, survivors 0)
+- Iliad 21: 7085 notes · TVD 0.0125 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 1199, survivors 0)
+- Iliad 22: 5888 notes · TVD 0.014 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 949, survivors 0)
+- Iliad 23: 10388 notes · TVD 0.0224 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 2042, survivors 0)
+- Iliad 24: 9306 notes · TVD 0.0105 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 1825, survivors 0)
+- Odyssey 1: 4967 notes · TVD 0.0255 GREEK FREQUENCY · NO KEY (conc 97.3%) · PROSE REPEATS ONLY (reps 806, survivors 0)
+- Odyssey 2: 5035 notes · TVD 0.0282 GREEK FREQUENCY · NO KEY (conc 100.0%) · PROSE REPEATS ONLY (reps 898, survivors 0)
+- Odyssey 3: 5811 notes · TVD 0.0107 GREEK FREQUENCY · NO KEY (conc 62.3%) · PROSE REPEATS ONLY (reps 921, survivors 0)
+- Odyssey 4: 9775 notes · TVD 0.0207 GREEK FREQUENCY · NO KEY (conc 91.7%) · PROSE REPEATS ONLY (reps 2112, survivors 0)
+- Odyssey 5: 5784 notes · TVD 0.0174 GREEK FREQUENCY · NO KEY (conc 27.1%) · PROSE REPEATS ONLY (reps 1008, survivors 0)
+- Odyssey 6: 3817 notes · TVD 0.0192 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 534, survivors 0)
+- Odyssey 7: 4056 notes · TVD 0.0256 GREEK FREQUENCY · NO KEY (conc 78.5%) · PROSE REPEATS ONLY (reps 609, survivors 0)
+- Odyssey 8: 6677 notes · TVD 0.0175 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 1122, survivors 0)
+- Odyssey 9: 6406 notes · TVD 0.022 GREEK FREQUENCY · NO KEY (conc 84.6%) · PROSE REPEATS ONLY (reps 1221, survivors 0)
+- Odyssey 10: 6812 notes · TVD 0.0204 GREEK FREQUENCY · NO KEY (conc 83.1%) · PROSE REPEATS ONLY (reps 1304, survivors 0)
+- Odyssey 11: 7436 notes · TVD 0.0287 GREEK FREQUENCY · NO KEY (conc 90.6%) · PROSE REPEATS ONLY (reps 1398, survivors 0)
+- Odyssey 12: 5250 notes · TVD 0.0459 GREEK FREQUENCY · NO KEY (conc 100.0%) · PROSE REPEATS ONLY (reps 994, survivors 0)
+- Odyssey 13: 5131 notes · TVD 0.0165 GREEK FREQUENCY · NO KEY (conc 55.3%) · PROSE REPEATS ONLY (reps 811, survivors 0)
+- Odyssey 14: 6112 notes · TVD 0.0187 GREEK FREQUENCY · NO KEY (conc 85.6%) · PROSE REPEATS ONLY (reps 1026, survivors 0)
+- Odyssey 15: 6345 notes · TVD 0.0179 GREEK FREQUENCY · NO KEY (conc 90.3%) · PROSE REPEATS ONLY (reps 1125, survivors 0)
+- Odyssey 16: 5555 notes · TVD 0.022 GREEK FREQUENCY · NO KEY (conc 64.2%) · PROSE REPEATS ONLY (reps 868, survivors 0)
+- Odyssey 17: 7054 notes · TVD 0.0175 GREEK FREQUENCY · NO KEY (conc 81.7%) · MUSICAL PHRASE (reps 1238, survivors 1)
+- Odyssey 18: 4989 notes · TVD 0.0088 GREEK FREQUENCY · NO KEY (conc 51.3%) · PROSE REPEATS ONLY (reps 739, survivors 0)
+- Odyssey 19: 6830 notes · TVD 0.0236 GREEK FREQUENCY · NO KEY (conc 76.6%) · PROSE REPEATS ONLY (reps 1309, survivors 0)
+- Odyssey 20: 4569 notes · TVD 0.0152 GREEK FREQUENCY · NO KEY (conc 19.0%) · PROSE REPEATS ONLY (reps 673, survivors 0)
+- Odyssey 21: 4918 notes · TVD 0.0371 GREEK FREQUENCY · NO KEY (conc 90.8%) · PROSE REPEATS ONLY (reps 792, survivors 0)
+- Odyssey 22: 5935 notes · TVD 0.0111 GREEK FREQUENCY · NO KEY (conc 1.7%) · PROSE REPEATS ONLY (reps 903, survivors 0)
+- Odyssey 23: 4319 notes · TVD 0.0176 GREEK FREQUENCY · NO KEY (conc 90.8%) · PROSE REPEATS ONLY (reps 646, survivors 0)
+- Odyssey 24: 6331 notes · TVD 0.019 GREEK FREQUENCY · NO KEY (conc 64.2%) · PROSE REPEATS ONLY (reps 1088, survivors 0)
+READING VERDICT: UNBUILT as a hidden ABC tune (latin_filter)
+  key-holds: 0; not-frequency: 0; musical-phrase units: 3; survivors total: 4
+  SURVIVOR [Iliad 10] EEEEEEAEEAAEEAA len 15 x3 — Iliad 10 ll.301-400 — ἐλθέμεν, ἔκ τε πυθέσθαι ἠέ φυλάσσονται νῆες θοαὶ πάρος
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 3.26 (baseline: letter-shuffle max 2, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 10] EEEEEEAEEAAEEA len 14 x4 — Iliad 10 ll.301-400 — ἐλθέμεν, ἔκ τε πυθέσθαι ἠέ φυλάσσονται νῆες θοαὶ
+    HYBRID — verbatim share: 2/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 9.29 (baseline: letter-shuffle max 3, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Iliad 13] ADEBEBEEEAAAADEADAA len 19 x2 — Iliad 13 ll.701-800 — αὐτὰρ Δηΐφοβόν τε βίην Ἑλένοιο ἄνακτος Ἀσιάδην Ἀδάμαντα
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.05 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 17] EDAAEBEEEEAE len 12 x5 — Odyssey 17 ll.1-100 — με δαμάσσῃ στίβη ὑπηοίη· ἕκαθεν
+    HYBRID — verbatim share: 2/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 90.85 (baseline: letter-shuffle max 4, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+
+#### ARM 1 · ORDER (Greek alphabetic order) ####
+Pooled iliad: 552073 notes · A 22.9% · B 13.4% · C 11.6% · D 13.9% · E 20.8% · F 12.2% · G 5.2%
+Pooled odyssey: 427064 notes · A 22.6% · B 13.3% · C 11.1% · D 13.8% · E 21.2% · F 12.4% · G 5.5%
+- Iliad 1: 21587 notes · TVD 0.0066 GREEK FREQUENCY · NO KEY (conc 21.3%) · MUSICAL PHRASE (reps 818, survivors 3)
+- Iliad 2: 30508 notes · TVD 0.0199 GREEK FREQUENCY · NO KEY (conc 33.8%) · MUSICAL PHRASE (reps 1281, survivors 3)
+- Iliad 3: 16195 notes · TVD 0.0145 GREEK FREQUENCY · NO KEY (conc 4.7%) · MUSICAL PHRASE (reps 513, survivors 1)
+- Iliad 4: 19106 notes · TVD 0.0149 GREEK FREQUENCY · NO KEY (conc 18.1%) · MUSICAL PHRASE (reps 572, survivors 1)
+- Iliad 5: 31746 notes · TVD 0.0103 GREEK FREQUENCY · NO KEY (conc 43.1%) · MUSICAL PHRASE (reps 1456, survivors 5)
+- Iliad 6: 18603 notes · TVD 0.015 GREEK FREQUENCY · NO KEY (conc 31.6%) · MUSICAL PHRASE (reps 580, survivors 1)
+- Iliad 7: 16864 notes · TVD 0.0147 GREEK FREQUENCY · NO KEY (conc 19.5%) · MUSICAL PHRASE (reps 563, survivors 2)
+- Iliad 8: 19757 notes · TVD 0.0179 GREEK FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 603, survivors 2)
+- Iliad 9: 25016 notes · TVD 0.0105 GREEK FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 926, survivors 3)
+- Iliad 10: 20460 notes · TVD 0.0116 GREEK FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 676, survivors 1)
+- Iliad 11: 29783 notes · TVD 0.0137 GREEK FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 1161, survivors 2)
+- Iliad 12: 16600 notes · TVD 0.0189 GREEK FREQUENCY · NO KEY (conc 35.5%) · PROSE REPEATS ONLY (reps 458, survivors 0)
+- Iliad 13: 29547 notes · TVD 0.0155 GREEK FREQUENCY · NO KEY (conc 55.5%) · MUSICAL PHRASE (reps 1350, survivors 3)
+- Iliad 14: 18330 notes · TVD 0.0111 GREEK FREQUENCY · NO KEY (conc 32.3%) · MUSICAL PHRASE (reps 479, survivors 2)
+- Iliad 15: 26191 notes · TVD 0.0113 GREEK FREQUENCY · NO KEY (conc 48.1%) · MUSICAL PHRASE (reps 1031, survivors 2)
+- Iliad 16: 30652 notes · TVD 0.0115 GREEK FREQUENCY · NO KEY (conc 5.9%) · MUSICAL PHRASE (reps 1272, survivors 5)
+- Iliad 17: 26705 notes · TVD 0.0162 GREEK FREQUENCY · NO KEY (conc 41.6%) · MUSICAL PHRASE (reps 1209, survivors 1)
+- Iliad 18: 21826 notes · TVD 0.0091 GREEK FREQUENCY · NO KEY (conc 40.7%) · MUSICAL PHRASE (reps 728, survivors 3)
+- Iliad 19: 15100 notes · TVD 0.0096 GREEK FREQUENCY · NO KEY (conc 37.4%) · MUSICAL PHRASE (reps 453, survivors 5)
+- Iliad 20: 17654 notes · TVD 0.0157 GREEK FREQUENCY · NO KEY (conc 55.5%) · PROSE REPEATS ONLY (reps 594, survivors 0)
+- Iliad 21: 21616 notes · TVD 0.0122 GREEK FREQUENCY · NO KEY (conc 47.9%) · MUSICAL PHRASE (reps 751, survivors 4)
+- Iliad 22: 18140 notes · TVD 0.013 GREEK FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 502, survivors 2)
+- Iliad 23: 31697 notes · TVD 0.0138 GREEK FREQUENCY · NO KEY (conc 27.8%) · MUSICAL PHRASE (reps 1510, survivors 3)
+- Iliad 24: 28390 notes · TVD 0.0098 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 1154, survivors 0)
+- Odyssey 1: 15679 notes · TVD 0.0162 GREEK FREQUENCY · NO KEY (conc 19.9%) · PROSE REPEATS ONLY (reps 510, survivors 0)
+- Odyssey 2: 15320 notes · TVD 0.0182 GREEK FREQUENCY · NO KEY (conc 58.2%) · MUSICAL PHRASE (reps 503, survivors 1)
+- Odyssey 3: 17598 notes · TVD 0.0109 GREEK FREQUENCY · NO KEY (conc 88.8%) · MUSICAL PHRASE (reps 527, survivors 4)
+- Odyssey 4: 29901 notes · TVD 0.0124 GREEK FREQUENCY · NO KEY (conc 55.3%) · MUSICAL PHRASE (reps 1286, survivors 6)
+- Odyssey 5: 17317 notes · TVD 0.0084 GREEK FREQUENCY · NO KEY (conc 3.8%) · MUSICAL PHRASE (reps 456, survivors 1)
+- Odyssey 6: 11663 notes · TVD 0.0158 GREEK FREQUENCY · NO KEY (conc 18.2%) · MUSICAL PHRASE (reps 284, survivors 3)
+- Odyssey 7: 12275 notes · TVD 0.0127 GREEK FREQUENCY · NO KEY (conc 24.8%) · PROSE REPEATS ONLY (reps 331, survivors 0)
+- Odyssey 8: 20703 notes · TVD 0.0122 GREEK FREQUENCY · NO KEY (conc 15.5%) · MUSICAL PHRASE (reps 741, survivors 1)
+- Odyssey 9: 20060 notes · TVD 0.0099 GREEK FREQUENCY · NO KEY (conc 40.4%) · MUSICAL PHRASE (reps 721, survivors 2)
+- Odyssey 10: 20274 notes · TVD 0.0176 GREEK FREQUENCY · NO KEY (conc 42.5%) · MUSICAL PHRASE (reps 703, survivors 1)
+- Odyssey 11: 22359 notes · TVD 0.021 GREEK FREQUENCY · NO KEY (conc 60.3%) · PROSE REPEATS ONLY (reps 693, survivors 0)
+- Odyssey 12: 15864 notes · TVD 0.0257 GREEK FREQUENCY · NO KEY (conc 32.7%) · PROSE REPEATS ONLY (reps 530, survivors 0)
+- Odyssey 13: 15456 notes · TVD 0.0153 GREEK FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 412, survivors 1)
+- Odyssey 14: 18824 notes · TVD 0.0143 GREEK FREQUENCY · NO KEY (conc 23.2%) · MUSICAL PHRASE (reps 583, survivors 2)
+- Odyssey 15: 19608 notes · TVD 0.0111 GREEK FREQUENCY · NO KEY (conc 21.0%) · MUSICAL PHRASE (reps 651, survivors 2)
+- Odyssey 16: 16893 notes · TVD 0.0164 GREEK FREQUENCY · NO KEY (conc 50.6%) · MUSICAL PHRASE (reps 601, survivors 2)
+- Odyssey 17: 21396 notes · TVD 0.0106 GREEK FREQUENCY · NO KEY (conc 62.6%) · MUSICAL PHRASE (reps 859, survivors 2)
+- Odyssey 18: 15122 notes · TVD 0.0081 GREEK FREQUENCY · NO KEY (conc 27.9%) · MUSICAL PHRASE (reps 444, survivors 1)
+- Odyssey 19: 21326 notes · TVD 0.013 GREEK FREQUENCY · NO KEY (conc 18.3%) · PROSE REPEATS ONLY (reps 707, survivors 0)
+- Odyssey 20: 13946 notes · TVD 0.01 GREEK FREQUENCY · NO KEY (conc 49.8%) · PROSE REPEATS ONLY (reps 381, survivors 0)
+- Odyssey 21: 15234 notes · TVD 0.0213 GREEK FREQUENCY · NO KEY (conc 45.1%) · PROSE REPEATS ONLY (reps 506, survivors 0)
+- Odyssey 22: 17845 notes · TVD 0.0177 GREEK FREQUENCY · NO KEY (conc 35.2%) · MUSICAL PHRASE (reps 665, survivors 1)
+- Odyssey 23: 13045 notes · TVD 0.0116 GREEK FREQUENCY · NO KEY (conc 12.4%) · PROSE REPEATS ONLY (reps 352, survivors 0)
+- Odyssey 24: 19356 notes · TVD 0.0123 GREEK FREQUENCY · NO KEY (conc 65.5%) · MUSICAL PHRASE (reps 592, survivors 3)
+READING VERDICT: UNBUILT as a hidden ABC tune (arm1_order)
+  key-holds: 0; not-frequency: 0; musical-phrase units: 37; survivors total: 87
+  SURVIVOR [Iliad 1] FECGBADAFABADDCFA len 17 x3 — Iliad 1 ll.1-100 — χερσὶν ἑκηβόλου Ἀπόλλωνος
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 1] GBADAFABADDCFA len 14 x4 — Iliad 1 ll.1-100 — ἑκηβόλου Ἀπόλλωνος
+    HYBRID — verbatim share: 0/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Iliad 1] BADABADDCF len 10 x7 — Iliad 1 ll.1-100 — γεραιὸς Ἀπόλλωνι
+    HYBRID — verbatim share: 5/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 3.32 (baseline: letter-shuffle max 2, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Iliad 2] CAFEAEEDAB len 10 x13 — Iliad 2 ll.401-500 — τετύκοντό τε δαῖτα
+    HYBRID — verbatim share: 0/13 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 6.32 (baseline: letter-shuffle max 2, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 13 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Iliad 2] FECFAFAGCEEAFEFE len 16 x4 — Iliad 2 ll.501-600 — ναιετάασκον, τῶν αὖθʼ ἡγεμόνευʼ Ἐλεφήνωρ
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 2] ECFAFAGCEEAFEFE len 15 x5 — Iliad 2 ll.501-600 — τῶν αὖθʼ ἡγεμόνευʼ Ἐλεφήνωρ
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 3] BAFEABACABDBF len 13 x4 — Iliad 3 ll.1-100 — ποντοπόροισι νέεσσι
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 4] ABAFEADEFBDEGAEDDB len 18 x2 — Iliad 4 ll.101-200 — οἱ θυμὸς ἐνὶ στήθεσσιν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 5] BADDADAAGFG len 11 x7 — Iliad 5 ll.1-100 — Παλλὰς Ἀθήνη
+    HYBRID — verbatim share: 6/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 1.15 (baseline: letter-shuffle max 2, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 5] AAADDBAEGD len 10 x7 — Iliad 5 ll.101-200 — ἀγαθὸς Διομήδης·
+    HYBRID — verbatim share: 0/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 7.02 (baseline: letter-shuffle max 2, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Iliad 5] ADDBAEGDGDCBCFCDCC len 18 x2 — Iliad 5 ll.401-500 — ἀγαθὸς Διομήδης, γιγνώσκων
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 5] BEGEGECAFBADEEABA len 17 x3 — Iliad 5 ll.301-400 — ὑπεξέφερον πολέμοιο
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 5] ADADBBDADEFCFCDAF len 17 x2 — Iliad 5 ll.401-500 — βοείας ἀσπίδας εὐκύκλους
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 6] AEABDBFEBAFCAFBABDB len 19 x2 — Iliad 6 ll.101-200 — θεοῖσιν ἐπουρανίοισι
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 7] FDAFEEBCADEEBBE len 15 x4 — Iliad 7 ll.1-100 — τὸν δʼ αὖτε προσέειπε
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 7] AEACABEEEEEBBEF len 15 x3 — Iliad 7 ll.1-100 — ἀνίστατο καὶ μετέειπε νείκει
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 8] ECCDBFEGBBBADAEABDB len 19 x2 — Iliad 8 ll.101-200 — Τρωσὶν ἐφʼ ἱπποδάμοις ἰθύνομεν,
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 8] DAFEADDECDBGCA len 14 x3 — Iliad 8 ll.301-400 — ἀκούσας. αὐτὸς δʼ ἐκ δίφροιο
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 9] CCFACAEEEFAF len 12 x5 — Iliad 9 ll.1-100 — ἀνδρῶν Ἀγάμεμνον
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.12 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 9] EAFDAFEEBCADEEBBE len 17 x2 — Iliad 9 ll.101-200 — τὸν δʼ αὖτε προσέειπεν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 9] ACFDAFCABAADCAF len 15 x3 — Iliad 9 ll.101-200 — χρυσοῦ καὶ χαλκοῦ
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 10] DEAFDAFEEBCADEEBBE len 18 x2 — Iliad 10 ll.101-200 — ἀνεκτός. τὸν δʼ αὖτε προσέειπεν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 11] EEABCCAEADECCFADBG len 18 x2 — Iliad 11 ll.101-200 — τότε οἱ κράτος ἐγγυαλίξω
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 11] DADFDEFDDAFCBCDFEAD len 19 x3 — Iliad 11 ll.301-400 — δʼ Ὀδυσεὺς δουρικλυτὸς
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 13] AFEFAAEADBDEA len 13 x3 — Iliad 13 ll.201-300 — λόχον, ἔνθα μάλιστʼ ἀρετὴ
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.03 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 13] FEFAAEADBDEA len 12 x4 — Iliad 13 ll.201-300 — λόχον, ἔνθα μάλιστʼ ἀρετὴ
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.18 (baseline: letter-shuffle max 2, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 13] AFAFDEDFFAFEA len 13 x3 — Iliad 13 ll.501-600 — παναίολον, οὐδὲ δύναντο
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.03 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 14] ABEAFDAFEEBCADEEBBE len 19 x2 — Iliad 14 ll.1-100 — μάχεσθαι. τὸν δʼ αὖτε προσέειπεν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 14] FDAFEEBCADEEBBE len 15 x3 — Iliad 14 ll.1-100 — τὸν δʼ αὖτε προσέειπεν
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 15] EABAFCEBEEDDEBBBEBDE len 20 x2 — Iliad 15 ll.101-200 — μοι οὐκ ἐπέεσσʼ ἐπιπείσεται,
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 15] ECAEDBFAEGBCFABD len 16 x3 — Iliad 15 ll.201-300 — ἔγχεσιν ἀμφιγύοισιν·
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 16] EEEAEFCEBDAFEDDB len 16 x3 — Iliad 16 ll.1-100 — μετὰ Μυρμιδόνεσσι;
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 16] DBGBDABEADEEABDB len 16 x3 — Iliad 16 ll.1-100 — Μυρμιδόνεσσι φιλοπτολέμοισι
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 16] ECCDBGBDABEADEEABDB len 19 x2 — Iliad 16 ll.1-100 — Τρωσὶ φιλοπτολέμοισιν·
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 16] EEEEBCEBEEFCEBDAFEDDB len 21 x2 — Iliad 16 ll.101-200 — μετέπρεπε Μυρμιδόνεσσιν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 16] BCABABEAEBCABCAFBGDB len 20 x2 — Iliad 16 ll.601-700 — βελέεσσι καὶ αἵματι καὶ κονίῃσιν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 17] ADEFBDEGAEDDB len 13 x4 — Iliad 17 ll.1-100 — θυμὸς ἐνὶ στήθεσσι
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 18] AEADACCFAEAFDA len 14 x3 — Iliad 18 ll.1-100 — κατὰ δάκρυ χέουσα·
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 18] EABAFEBDABCADEFADEGDAFE len 23 x3 — Iliad 18 ll.1-100 — ὑποδέξομαι αὖτις οἴκαδε νοστήσαντα
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 18] ABDFBGDBBCABBDEDDB len 18 x2 — Iliad 18 ll.301-400 — ἐπονεῖτο ἰδυίῃσι πραπίδεσσι,
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 19] EFBDEGAEDDBF len 12 x5 — Iliad 19 ll.101-200 — ἐνὶ στήθεσσιν
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.04 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 19] EFBDEGAEDDB len 11 x7 — Iliad 19 ll.1-100 — ἐνὶ στήθεσσι
+    HYBRID — verbatim share: 4/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 0.27 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Iliad 19] BDEGAEDDBF len 10 x6 — Iliad 19 ll.101-200 — ἐνὶ στήθεσσιν
+    HYBRID — verbatim share: 5/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 1.66 (baseline: letter-shuffle max 2, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 19] ABAFCAFAFADEECAEFEA len 19 x2 — Iliad 19 ll.101-200 — καὶ οὐρανὸν ἀστερόεντα
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 19] ECCDBFEGBBBADAEABDB len 19 x2 — Iliad 19 ll.201-300 — Τρωσὶν ἐφʼ ἱπποδάμοισιν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 21] AAFDBFGEFEA len 11 x4 — Iliad 21 ll.1-100 — Ξάνθου δινήεντος,
+    HYBRID — verbatim share: 0/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 0.58 (baseline: letter-shuffle max 2, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Iliad 21] ADEBEABEECAEFEA len 15 x3 — Iliad 21 ll.1-100 — φωνήσας ἔπεα πτερόεντα
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 21] AEEFADEBEABEECAEFEA len 19 x2 — Iliad 21 ll.101-200 — ἐπευχόμενος ἔπεα πτερόεντʼ ἀγόρευεν·
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 21] ADABCEAEEFCFABFGCF len 18 x2 — Iliad 21 ll.101-200 — κεχόλωτο δαϊκταμένων αἰζηῶν,
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 22] EBEABEECAEFEA len 13 x4 — Iliad 22 ll.1-100 — ἔπεα πτερόεντα
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 22] CFFGFDBFEBBCDAGFCGDBFEC len 23 x2 — Iliad 22 ll.301-400 — ἀμείνων νηυσὶν ἔπι γλαφυρῇσιν ἐγὼ
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 23] GEBAFAFEADAECCAF len 16 x3 — Iliad 23 ll.601-700 — ἡμίονον ταλαεργὸν
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 23] EFACCEBABDB len 11 x9 — Iliad 23 ll.201-300 — ἐν Ἀργείοισιν
+    HYBRID — verbatim share: 8/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 1.28 (baseline: letter-shuffle max 2, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 23] DEBEABEECAEFEA len 14 x4 — Iliad 23 ll.501-600 — Ἀργείοις ἔπεα πτερόεντʼ ἀγόρευε·
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 2] ABFAFEFAEGBGACEFDB len 18 x3 — Odyssey 2 ll.201-300 — οἶνον ἐν ἀμφιφορεῦσι,
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 3] CDAFCCBBDA len 10 x8 — Odyssey 3 ll.1-100 — γλαυκῶπις Ἀθήνη·
+    HYBRID — verbatim share: 7/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 2.51 (baseline: letter-shuffle max 2, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 3] AEABADDADAAGFG len 14 x3 — Odyssey 3 ll.1-100 — ἡγήσατο Παλλὰς Ἀθήνη
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 3] EABADDADAAGFGE len 14 x3 — Odyssey 3 ll.201-300 — παρίστατο Παλλὰς Ἀθήνη— εἴ
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 3] CABABDABGBACACABEBD len 19 x2 — Odyssey 3 ll.301-400 — καὶ αἰδοίῃ παρακοίτι· σοὶ
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 4] DEBEABEECAEFEA len 14 x4 — Odyssey 4 ll.1-100 — ἱστάμενος ἔπεα πτερόεντα
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 4] AEEFADBCADEEBBE len 15 x5 — Odyssey 4 ll.401-500 — ἀνειρόμενος προσέειπε·
+    HYBRID — verbatim share: 0/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 4] AEEFADBCADEEBB len 14 x9 — Odyssey 4 ll.301-400 — ἀμειβόμενος προσέειπον·
+    HYBRID — verbatim share: 0/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 9 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 4] EEFADBCADE len 10 x14 — Odyssey 4 ll.1-100 — δεικνύμενος προσέφη
+    HYBRID — verbatim share: 0/14 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 6.54 (baseline: letter-shuffle max 2, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 14 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 4] DBFAEEBBAEEFGBCADEEBBE len 22 x2 — Odyssey 4 ll.201-300 — μύθοισιν ἀμειβομένη προσέειπεν·
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 4] DBFAFEBCAEEFADBCADEEBBE len 23 x2 — Odyssey 4 ll.401-500 — ἐπέεσσιν ἀνειρόμενος προσέειπε·
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 5] AEEBBAEEFADBCADE len 16 x3 — Odyssey 5 ll.1-100 — ἀπαμειβόμενος προσέφη
+    HYBRID — verbatim share: 0/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 6] DGCAEAEAEGBBADABDB len 18 x2 — Odyssey 6 ll.201-300 — δή ῥα τότʼ ἀμφιπόλοισι
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 6] CAFCGDBFEFBDACAEABDB len 20 x2 — Odyssey 6 ll.101-200 — κούρῃσιν ἐυπλοκάμοισιν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 6] DBFEFBDACAEABDB len 15 x4 — Odyssey 6 ll.101-200 — κούρῃσιν ἐυπλοκάμοισιν
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 8] AEEBBAEEFADBCADE len 16 x4 — Odyssey 8 ll.101-200 — ἀπαμειβόμενος προσέφη
+    HYBRID — verbatim share: 0/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 9] AEEBBAEEFADBCADE len 16 x3 — Odyssey 9 ll.1-100 — ἀπαμειβόμενος προσέφη
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 9] DEEABCAF len 8 x11 — Odyssey 9 ll.1-100 — ὀλέσαντες ἑταίρους.
+    HYBRID — verbatim share: 0/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 105.46 (baseline: letter-shuffle max 4, word-shuffle max 10, controls seed 777, 10+10) · RESIDUE: 11 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 10] FFCEADEECABGEA len 14 x3 — Odyssey 10 ll.1-100 — νύκτας τε καὶ ἦμαρ,
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 13] DEBEABEECAEFEA len 14 x5 — Odyssey 13 ll.1-100 — φωνήσας ἔπεα πτερόεντα
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 14] EEFADBCADE len 10 x9 — Odyssey 14 ll.1-100 — λιμένος προσέβη
+    HYBRID — verbatim share: 0/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 2.43 (baseline: letter-shuffle max 2, word-shuffle max 8, controls seed 777, 10+10) · RESIDUE: 9 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 14] ABAAEEFABAAFACEAD len 17 x3 — Odyssey 14 ll.1-100 — ἀποιχομένοιο ἄνακτος,
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 15] EGDEEAAA len 8 x25 — Odyssey 15 ll.1-100 — Τηλέμαχον
+    HYBRID — verbatim share: 0/25 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 95.73 (baseline: letter-shuffle max 3, word-shuffle max 24, controls seed 777, 10+10) · RESIDUE: 25 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 15] FDAFEEBCADEEBBE len 15 x6 — Odyssey 15 ll.201-300 — τὸν δʼ αὖτε προσέειπε
+    HYBRID — verbatim share: 5/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 16] EGDEEAAADBCADEGCFEE len 19 x2 — Odyssey 16 ll.1-100 — Τηλέμαχος προσεφώνεε
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 16] AEEBBAEEFADBCADE len 16 x6 — Odyssey 16 ll.1-100 — ἀπαμειβόμενος προσέφης,
+    HYBRID — verbatim share: 0/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 17] AEEBBAEEFADBCADEEBBE len 20 x2 — Odyssey 17 ll.101-200 — ἀμειβόμενος προσέειπεν·
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 17] AEEBBAEEFADBCADE len 16 x10 — Odyssey 17 ll.1-100 — ἀπαμειβόμενος προσέφη
+    HYBRID — verbatim share: 0/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 10 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 18] EEEECABDBDAEABDBF len 17 x3 — Odyssey 18 ll.201-300 — ἡμετέροισι δόμοισιν
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 22] AEEBBAEEFADBCADE len 16 x5 — Odyssey 22 ll.1-100 — ἀμειβόμενος προσέειπεν·
+    HYBRID — verbatim share: 0/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 24] BFAGBCADEGCFEE len 14 x5 — Odyssey 24 ll.1-100 — ψυχὴ προσεφώνεε
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 24] AEEBBAEEFADBCADE len 16 x6 — Odyssey 24 ll.301-400 — ἀπαμειβόμενος προσέφη
+    HYBRID — verbatim share: 0/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 24] AEEFADBCADE len 11 x8 — Odyssey 24 ll.201-300 — παριστάμενος προσεφώνεε
+    HYBRID — verbatim share: 0/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 0.45 (baseline: letter-shuffle max 2, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+
+#### ARM 2 · VALUE (Greek isopsephy) ####
+Pooled iliad: 552073 notes · A 26.4% · B 12.8% · C 15.3% · D 10.8% · E 16.3% · F 8.7% · G 9.7%
+Pooled odyssey: 427064 notes · A 26.9% · B 12.1% · C 15.3% · D 10.9% · E 16.4% · F 8.8% · G 9.7%
+- Iliad 1: 21587 notes · TVD 0.0109 GREEK FREQUENCY · NO KEY (conc 27.8%) · MUSICAL PHRASE (reps 794, survivors 1)
+- Iliad 2: 30508 notes · TVD 0.015 GREEK FREQUENCY · NO KEY (conc 62.4%) · MUSICAL PHRASE (reps 1295, survivors 1)
+- Iliad 3: 16195 notes · TVD 0.0116 GREEK FREQUENCY · NO KEY (conc 10.6%) · MUSICAL PHRASE (reps 486, survivors 3)
+- Iliad 4: 19106 notes · TVD 0.0157 GREEK FREQUENCY · NO KEY (conc 7.2%) · PROSE REPEATS ONLY (reps 515, survivors 0)
+- Iliad 5: 31746 notes · TVD 0.0124 GREEK FREQUENCY · NO KEY (conc 9.4%) · MUSICAL PHRASE (reps 1333, survivors 5)
+- Iliad 6: 18603 notes · TVD 0.0101 GREEK FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 536, survivors 1)
+- Iliad 7: 16864 notes · TVD 0.0043 GREEK FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 499, survivors 2)
+- Iliad 8: 19757 notes · TVD 0.0116 GREEK FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 545, survivors 1)
+- Iliad 9: 25016 notes · TVD 0.0111 GREEK FREQUENCY · NO KEY (conc 10.4%) · MUSICAL PHRASE (reps 817, survivors 3)
+- Iliad 10: 20460 notes · TVD 0.0123 GREEK FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 662, survivors 1)
+- Iliad 11: 29783 notes · TVD 0.0141 GREEK FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 1138, survivors 3)
+- Iliad 12: 16600 notes · TVD 0.0141 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 451, survivors 0)
+- Iliad 13: 29547 notes · TVD 0.0124 GREEK FREQUENCY · NO KEY (conc 1.7%) · MUSICAL PHRASE (reps 1273, survivors 3)
+- Iliad 14: 18330 notes · TVD 0.0082 GREEK FREQUENCY · NO KEY (conc 24.2%) · MUSICAL PHRASE (reps 474, survivors 2)
+- Iliad 15: 26191 notes · TVD 0.0071 GREEK FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 1013, survivors 4)
+- Iliad 16: 30652 notes · TVD 0.015 GREEK FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 1230, survivors 4)
+- Iliad 17: 26705 notes · TVD 0.0114 GREEK FREQUENCY · NO KEY (conc 1.8%) · MUSICAL PHRASE (reps 1063, survivors 2)
+- Iliad 18: 21826 notes · TVD 0.0105 GREEK FREQUENCY · NO KEY (conc 11.6%) · MUSICAL PHRASE (reps 659, survivors 3)
+- Iliad 19: 15100 notes · TVD 0.0071 GREEK FREQUENCY · NO KEY (conc 19.4%) · MUSICAL PHRASE (reps 392, survivors 4)
+- Iliad 20: 17654 notes · TVD 0.0161 GREEK FREQUENCY · NO KEY (conc 19.4%) · PROSE REPEATS ONLY (reps 560, survivors 0)
+- Iliad 21: 21616 notes · TVD 0.0176 GREEK FREQUENCY · NO KEY (conc 30.8%) · MUSICAL PHRASE (reps 732, survivors 4)
+- Iliad 22: 18140 notes · TVD 0.0119 GREEK FREQUENCY · NO KEY (conc 10.6%) · MUSICAL PHRASE (reps 489, survivors 3)
+- Iliad 23: 31697 notes · TVD 0.011 GREEK FREQUENCY · NO KEY (conc 11.0%) · MUSICAL PHRASE (reps 1420, survivors 3)
+- Iliad 24: 28390 notes · TVD 0.0085 GREEK FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 1099, survivors 3)
+- Odyssey 1: 15679 notes · TVD 0.0164 GREEK FREQUENCY · NO KEY (conc 18.3%) · PROSE REPEATS ONLY (reps 481, survivors 0)
+- Odyssey 2: 15320 notes · TVD 0.0169 GREEK FREQUENCY · NO KEY (conc 65.1%) · MUSICAL PHRASE (reps 482, survivors 2)
+- Odyssey 3: 17598 notes · TVD 0.0061 GREEK FREQUENCY · NO KEY (conc 74.2%) · MUSICAL PHRASE (reps 502, survivors 2)
+- Odyssey 4: 29901 notes · TVD 0.0089 GREEK FREQUENCY · NO KEY (conc 82.4%) · MUSICAL PHRASE (reps 1200, survivors 6)
+- Odyssey 5: 17317 notes · TVD 0.0126 GREEK FREQUENCY · NO KEY (conc 78.2%) · MUSICAL PHRASE (reps 467, survivors 1)
+- Odyssey 6: 11663 notes · TVD 0.0206 GREEK FREQUENCY · NO KEY (conc 50.5%) · MUSICAL PHRASE (reps 284, survivors 4)
+- Odyssey 7: 12275 notes · TVD 0.0137 GREEK FREQUENCY · NO KEY (conc 76.9%) · PROSE REPEATS ONLY (reps 293, survivors 0)
+- Odyssey 8: 20703 notes · TVD 0.0176 GREEK FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 674, survivors 1)
+- Odyssey 9: 20060 notes · TVD 0.007 GREEK FREQUENCY · NO KEY (conc 79.9%) · MUSICAL PHRASE (reps 602, survivors 2)
+- Odyssey 10: 20274 notes · TVD 0.0207 GREEK FREQUENCY · NO KEY (conc 89.4%) · PROSE REPEATS ONLY (reps 711, survivors 0)
+- Odyssey 11: 22359 notes · TVD 0.0197 GREEK FREQUENCY · NO KEY (conc 94.0%) · PROSE REPEATS ONLY (reps 626, survivors 0)
+- Odyssey 12: 15864 notes · TVD 0.0192 GREEK FREQUENCY · NO KEY (conc 73.7%) · MUSICAL PHRASE (reps 505, survivors 1)
+- Odyssey 13: 15456 notes · TVD 0.0193 GREEK FREQUENCY · NO KEY (conc 38.1%) · MUSICAL PHRASE (reps 389, survivors 2)
+- Odyssey 14: 18824 notes · TVD 0.0091 GREEK FREQUENCY · NO KEY (conc 33.6%) · MUSICAL PHRASE (reps 528, survivors 2)
+- Odyssey 15: 19608 notes · TVD 0.0077 GREEK FREQUENCY · NO KEY (conc 13.6%) · MUSICAL PHRASE (reps 616, survivors 2)
+- Odyssey 16: 16893 notes · TVD 0.012 GREEK FREQUENCY · NO KEY (conc 79.8%) · MUSICAL PHRASE (reps 569, survivors 2)
+- Odyssey 17: 21396 notes · TVD 0.0087 GREEK FREQUENCY · NO KEY (conc 32.7%) · MUSICAL PHRASE (reps 789, survivors 3)
+- Odyssey 18: 15122 notes · TVD 0.0105 GREEK FREQUENCY · NO KEY (conc 41.4%) · MUSICAL PHRASE (reps 404, survivors 2)
+- Odyssey 19: 21326 notes · TVD 0.0125 GREEK FREQUENCY · NO KEY (conc 24.7%) · PROSE REPEATS ONLY (reps 685, survivors 0)
+- Odyssey 20: 13946 notes · TVD 0.0142 GREEK FREQUENCY · NO KEY (conc 28.3%) · PROSE REPEATS ONLY (reps 386, survivors 0)
+- Odyssey 21: 15234 notes · TVD 0.019 GREEK FREQUENCY · NO KEY (conc 12.8%) · PROSE REPEATS ONLY (reps 474, survivors 0)
+- Odyssey 22: 17845 notes · TVD 0.0187 GREEK FREQUENCY · NO KEY (conc 34.9%) · MUSICAL PHRASE (reps 621, survivors 1)
+- Odyssey 23: 13045 notes · TVD 0.0086 GREEK FREQUENCY · NO KEY (conc 100.0%) · PROSE REPEATS ONLY (reps 339, survivors 0)
+- Odyssey 24: 19356 notes · TVD 0.012 GREEK FREQUENCY · NO KEY (conc 27.8%) · MUSICAL PHRASE (reps 570, survivors 5)
+READING VERDICT: UNBUILT as a hidden ABC tune (arm2_value)
+  key-holds: 0; not-frequency: 0; musical-phrase units: 37; survivors total: 94
+  SURVIVOR [Iliad 1] AEFABGBGAACGBBBA len 16 x3 — Iliad 1 ll.1-100 — χερσὶν ἑκηβόλου Ἀπόλλωνος
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 2] AFBAAABACEEGAEAE len 16 x5 — Iliad 2 ll.501-600 — ναιετάασκον, τῶν αὖθʼ ἡγεμόνευʼ Ἐλεφήνωρ
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 3] ABACCCBGAEEAEBAGADA len 19 x2 — Iliad 3 ll.1-100 — ἀρηΐφιλον Μενέλαον συμβάλετʼ
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 3] ACGAFGCGBGCDCAE len 15 x3 — Iliad 3 ll.1-100 — ἐν ποντοπόροισι νέεσσι
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 3] CGAFGCGBGCDCA len 13 x4 — Iliad 3 ll.1-100 — ποντοπόροισι νέεσσι
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 5] AAFADECDADCGEADE len 16 x2 — Iliad 5 ll.1-100 — αὖ Τυδεΐδῃ Διομήδεϊ
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 5] CABBADABAAA len 11 x7 — Iliad 5 ll.1-100 — Παλλὰς Ἀθήνη
+    HYBRID — verbatim share: 6/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 1.23 (baseline: letter-shuffle max 2, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 5] BGDDCGEADADCCCABDFB len 19 x2 — Iliad 5 ll.401-500 — ἀγαθὸς Διομήδης, γιγνώσκων
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 5] CEDECEBGACGBEEGCGA len 18 x2 — Iliad 5 ll.301-400 — ὑπεξέφερον πολέμοιο Αἰνείαν,
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 5] CEDECEBGACGBEEGCG len 17 x3 — Iliad 5 ll.301-400 — ὑπεξέφερον πολέμοιο
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 6] BEGCDCAECGABAACGCDC len 19 x2 — Iliad 6 ll.101-200 — θεοῖσιν ἐπουρανίοισι
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 7] ADAAFECBGDEECCE len 15 x4 — Iliad 7 ll.1-100 — τὸν δʼ αὖτε προσέειπε
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 7] AFGFACEEFEECCEA len 15 x3 — Iliad 7 ll.1-100 — ἀνίστατο καὶ μετέειπε νείκει
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 8] FBBDCAECCCCGDAEGCDC len 19 x2 — Iliad 8 ll.101-200 — Τρωσὶν ἐφʼ ἱπποδάμοις ἰθύνομεν,
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 9] BBAACAEEEAGA len 12 x5 — Iliad 9 ll.1-100 — ἀνδρῶν Ἀγάμεμνον
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.13 (baseline: letter-shuffle max 2, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 9] FGADAAFECBGDEECCE len 17 x2 — Iliad 9 ll.101-200 — τὸν δʼ αὖτε προσέειπεν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 9] EBADGAFACEABFGA len 15 x3 — Iliad 9 ll.101-200 — χρυσοῦ καὶ χαλκοῦ
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 10] DFGADAAFECBGDEECCE len 18 x2 — Iliad 10 ll.101-200 — ἀνεκτός. τὸν δʼ αὖτε προσέειπεν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 11] AAAFABECECFA len 12 x4 — Iliad 11 ll.101-200 — ὑσμίνην. αὐτὰρ ἐπεί κʼ ἢ
+    HYBRID — verbatim share: 2/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.17 (baseline: letter-shuffle max 2, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Iliad 11] DGDADEADDGABCFBAFGD len 19 x3 — Iliad 11 ll.301-400 — δʼ Ὀδυσεὺς δουρικλυτὸς
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 11] ADGDADEADDGABCFBAFGD len 20 x2 — Iliad 11 ll.301-400 — τοῦ δʼ Ὀδυσεὺς δουρικλυτὸς
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 13] CCABAFEFBCDCA len 13 x3 — Iliad 13 ll.101-200 — ἰέναι παρά τε κλισίας
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.03 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 13] GAEABAEABCDFA len 13 x3 — Iliad 13 ll.201-300 — λόχον, ἔνθα μάλιστʼ ἀρετὴ
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.03 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 13] AEABAEABCDFA len 12 x4 — Iliad 13 ll.201-300 — λόχον, ἔνθα μάλιστʼ ἀρετὴ
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.17 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 14] ACFGADAAFECBGDEECCE len 19 x2 — Iliad 14 ll.1-100 — μάχεσθαι. τὸν δʼ αὖτε προσέειπεν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 14] ADAAFECBGDEECCE len 15 x3 — Iliad 14 ll.1-100 — τὸν δʼ αὖτε προσέειπεν
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 15] BGDACGBBBA len 10 x7 — Iliad 15 ll.1-100 — Φοῖβος Ἀπόλλων,
+    HYBRID — verbatim share: 5/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 5.35 (baseline: letter-shuffle max 2, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Iliad 15] GDACGBBBA len 9 x9 — Iliad 15 ll.1-100 — Φοῖβος Ἀπόλλων,
+    HYBRID — verbatim share: 7/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 32.29 (baseline: letter-shuffle max 3, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Iliad 15] EGCGAFECEEDDECCCECDE len 20 x2 — Iliad 15 ll.101-200 — μοι οὐκ ἐπέεσσʼ ἐπιπείσεται,
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 15] ECEEDCAAECCCAGCD len 16 x3 — Iliad 15 ll.201-300 — ἔγχεσιν ἀμφιγύοισιν·
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 16] EEFAEABECDGAEDDC len 16 x3 — Iliad 16 ll.1-100 — μετὰ Μυρμιδόνεσσι;
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 16] DCCCBGCFGBEEGCDC len 16 x3 — Iliad 16 ll.1-100 — Μυρμιδόνεσσι φιλοπτολέμοισι
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 16] FBBDCCCBGCFGBEEGCDC len 19 x2 — Iliad 16 ll.1-100 — Τρωσὶ φιλοπτολέμοισιν·
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 16] EEFECBECEEABECDGAEDDC len 21 x2 — Iliad 16 ll.101-200 — μετέπρεπε Μυρμιδόνεσσιν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 17] GDEACDFABEDDC len 13 x4 — Iliad 17 ll.1-100 — θυμὸς ἐνὶ στήθεσσι
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 17] FBAFAFEAEEACA len 13 x4 — Iliad 17 ll.1-100 — κλυτὰ τεύχεα Πανθοΐδαο
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 18] EACAAFCDGCFADEAGDFADAAF len 23 x3 — Iliad 18 ll.1-100 — ὑποδέξομαι αὖτις οἴκαδε νοστήσαντα
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 18] AFADAFBAEEGADA len 14 x3 — Iliad 18 ll.1-100 — κατὰ δάκρυ χέουσα·
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 18] CDACADCCBACCDEDDC len 17 x2 — Iliad 18 ll.301-400 — ἰδυίῃσι πραπίδεσσι,
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 19] EACDFABEDDCA len 12 x5 — Iliad 19 ll.101-200 — ἐνὶ στήθεσσιν
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.05 (baseline: letter-shuffle max 2, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 19] EACDFABEDDC len 11 x7 — Iliad 19 ll.1-100 — ἐνὶ στήθεσσι
+    HYBRID — verbatim share: 4/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 0.32 (baseline: letter-shuffle max 2, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Iliad 19] ACGABAAGAADFEBGEAF len 18 x2 — Iliad 19 ll.101-200 — καὶ οὐρανὸν ἀστερόεντα
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 19] FBBDCAECCCCGDAEGCDC len 19 x2 — Iliad 19 ll.201-300 — Τρωσὶν ἐφʼ ἱπποδάμοισιν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 21] DECEACFEBGEAFAC len 15 x3 — Iliad 21 ll.1-100 — φωνήσας ἔπεα πτερόεντα προσηύδα·
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 21] GEEAGDECEACFEBGEAFAC len 20 x2 — Iliad 21 ll.101-200 — ἐπευχόμενος ἔπεα πτερόεντʼ ἀγόρευεν·
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 21] DACFFAEEABAACGABA len 17 x2 — Iliad 21 ll.101-200 — δαϊκταμένων αἰζηῶν,
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 21] AAECEACFEBGEAFAC len 16 x3 — Iliad 21 ll.401-500 — ἐπευχομένη ἔπεα πτερόεντα προσηύδα·
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 22] ECEACFEBGEAFAC len 14 x4 — Iliad 22 ll.1-100 — ἔπεα πτερόεντα προσηύδα·
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 22] AECEACFEBGEAFAC len 15 x3 — Iliad 22 ll.201-300 — ἱσταμένη ἔπεα πτερόεντα προσηύδα·
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 22] BAAAADCAECCCBACABADCAE len 22 x2 — Iliad 22 ll.301-400 — ἀμείνων νηυσὶν ἔπι γλαφυρῇσιν ἐγὼ
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 23] AECGAGAFABAEBCGA len 16 x3 — Iliad 23 ll.601-700 — ἡμίονον ταλαεργὸν
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 23] GAEAABCECGCDC len 13 x9 — Iliad 23 ll.201-300 — μῦθον ἐν Ἀργείοισιν
+    HYBRID — verbatim share: 8/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.03 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 23] DECEACFEBGEAFAC len 15 x4 — Iliad 23 ll.501-600 — Ἀργείοις ἔπεα πτερόεντʼ ἀγόρευε·
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 24] ABDECAFGFBACGAD len 15 x3 — Iliad 24 ll.701-800 — χέουσα. ὣς ἔφατο κλαίουσʼ,
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Iliad 24] EACEECABGCDC len 12 x6 — Iliad 24 ll.201-300 — ἐνὶ μεγάροισι
+    HYBRID — verbatim share: 3/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.16 (baseline: letter-shuffle max 2, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Iliad 24] DABEECGGCGEFFGB len 15 x3 — Iliad 24 ll.701-800 — λευκώλενος ἦρχε γόοιο Ἕκτορος
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 2] ADAAFABEEAE len 11 x5 — Odyssey 2 ll.101-200 — τὸν δʼ αὖ Τηλέμαχος
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 0.34 (baseline: letter-shuffle max 2, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 2] GCAGAEAAECCCGBEADC len 18 x3 — Odyssey 2 ll.201-300 — οἶνον ἐν ἀμφιφορεῦσι,
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 3] AFABEEAEG len 9 x11 — Odyssey 3 ll.1-100 — ἄρα Τηλέμαχος
+    HYBRID — verbatim share: 0/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 14.71 (baseline: letter-shuffle max 3, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 11 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 3] FACACDGCACABAFGCFCD len 19 x2 — Odyssey 3 ll.301-400 — καὶ αἰδοίῃ παρακοίτι· σοὶ
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 4] DECEACFEBGEAFAC len 15 x4 — Odyssey 4 ll.1-100 — ἱστάμενος ἔπεα πτερόεντα προσηύδα·
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 4] ECBGEEAGDCBGDEECC len 17 x9 — Odyssey 4 ll.301-400 — ἀμειβόμενος προσέειπον·
+    HYBRID — verbatim share: 0/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 9 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 4] EEAGDCBGDE len 10 x14 — Odyssey 4 ll.1-100 — δεικνύμενος προσέφη
+    HYBRID — verbatim share: 0/14 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 7.18 (baseline: letter-shuffle max 2, word-shuffle max 13, controls seed 777, 10+10) · RESIDUE: 14 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 4] DCAAEECBGEEAACBGDEECCE len 22 x2 — Odyssey 4 ll.201-300 — μύθοισιν ἀμειβομένη προσέειπεν·
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 4] AEABAAFABBEAGADEBEA len 19 x2 — Odyssey 4 ll.201-300 — ἴαλλον. ἔνθʼ αὖτʼ ἄλλʼ ἐνόησʼ Ἑλένη
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 4] DCAAAECBGEEAGDCBGDEECCE len 23 x2 — Odyssey 4 ll.401-500 — ἐπέεσσιν ἀνειρόμενος προσέειπε·
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 5] AEECBGEEAGDCBGDE len 16 x3 — Odyssey 5 ll.1-100 — ἀπαμειβόμενος προσέφη
+    HYBRID — verbatim share: 0/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 6] AECCCGBGCD len 10 x10 — Odyssey 6 ll.1-100 — ἀμφιπόλοισι
+    HYBRID — verbatim share: 0/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 1.23 (baseline: letter-shuffle max 2, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 10 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 6] ADABAFGFAECCCGBGCDC len 19 x2 — Odyssey 6 ll.201-300 — ῥοῇσιν. δή ῥα τότʼ ἀμφιπόλοισι
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 6] FGABADCAEACBGFAEGCDC len 20 x2 — Odyssey 6 ll.101-200 — κούρῃσιν ἐυπλοκάμοισιν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 6] DCAEACBGFAEGCDC len 15 x4 — Odyssey 6 ll.101-200 — κούρῃσιν ἐυπλοκάμοισιν
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 8] AEECBGEEAGDCBGDE len 16 x4 — Odyssey 8 ll.101-200 — ἀπαμειβόμενος προσέφη
+    HYBRID — verbatim share: 0/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 9] AEECBGEEAGDCBGDE len 16 x3 — Odyssey 9 ll.1-100 — ἀπαμειβόμενος προσέφη
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 9] AAAFABECECF len 11 x6 — Odyssey 9 ll.201-300 — πανάργυρον, αὐτὰρ ἔπειτα
+    HYBRID — verbatim share: 3/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 0.52 (baseline: letter-shuffle max 2, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 12] AEECBGEEAGDCBGDE len 16 x2 — Odyssey 12 ll.101-200 — ἀμειβόμενος προσέειπον·
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 13] ADECEACFEBGEAFAC len 16 x5 — Odyssey 13 ll.1-100 — φωνήσας ἔπεα πτερόεντα προσηύδα·
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 13] GBGDCGBECAECCFABAGA len 19 x3 — Odyssey 13 ll.101-200 — ὄρος πόλει ἀμφικαλύψαι.
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 14] EEAGDCBGDE len 10 x9 — Odyssey 14 ll.1-100 — λιμένος προσέβη
+    HYBRID — verbatim share: 0/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 2.73 (baseline: letter-shuffle max 2, word-shuffle max 8, controls seed 777, 10+10) · RESIDUE: 9 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 14] GCEGEEAGCGAAAFFGDA len 18 x3 — Odyssey 14 ll.1-100 — ἀποιχομένοιο ἄνακτος, νόσφιν
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 15] FABEEAEG len 8 x25 — Odyssey 15 ll.1-100 — Τηλέμαχον
+    HYBRID — verbatim share: 0/25 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 106.42 (baseline: letter-shuffle max 3, word-shuffle max 23, controls seed 777, 10+10) · RESIDUE: 25 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 15] ADAAFECBGDEECCE len 15 x6 — Odyssey 15 ll.201-300 — τὸν δʼ αὖτε προσέειπε
+    HYBRID — verbatim share: 5/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 16] FABEEAEGDCBGDECBAEE len 19 x2 — Odyssey 16 ll.1-100 — Τηλέμαχος προσεφώνεε
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 16] AEECBGEEAGDCBGDE len 16 x6 — Odyssey 16 ll.1-100 — ἀπαμειβόμενος προσέφης,
+    HYBRID — verbatim share: 0/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 17] AEECBGEEAGDCBGDEECCE len 20 x2 — Odyssey 17 ll.101-200 — ἀμειβόμενος προσέειπεν·
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 17] AEECBGEEAGDCBGDE len 16 x10 — Odyssey 17 ll.1-100 — ἀπαμειβόμενος προσέφη
+    HYBRID — verbatim share: 0/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 10 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 17] ECEACFEBGEAFAC len 14 x7 — Odyssey 17 ll.1-100 — ἔπεα πτερόεντα προσηύδα·
+    HYBRID — verbatim share: 6/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 18] EAADFABEDEAAEEFEBGCDCDGEGCDCA len 29 x2 — Odyssey 18 ll.201-300 — μνηστῆρες ἐν ἡμετέροισι δόμοισι νεύοιεν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=29: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 18] DEAAEEFEBGCDCDGEGCDCAA len 22 x2 — Odyssey 18 ll.201-300 — ξεῖνος ἐν ἡμετέροισι δόμοισιν ἥμενος
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 22] AEECBGEEAGDCBGDE len 16 x5 — Odyssey 22 ll.1-100 — ἀμειβόμενος προσέειπεν·
+    HYBRID — verbatim share: 0/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 24] GAEACBGDECBAEE len 14 x5 — Odyssey 24 ll.1-100 — ψυχὴ προσεφώνεε
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 24] ADACAEECBGEEA len 13 x6 — Odyssey 24 ll.1-100 — πᾶσαι ἀμειβόμεναι
+    HYBRID — verbatim share: 5/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Odyssey 24] AEECBGEEAGDCBGDE len 16 x6 — Odyssey 24 ll.301-400 — ἀπαμειβόμενος προσέφη
+    HYBRID — verbatim share: 0/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 24] EEAGDCBGDE len 10 x8 — Odyssey 24 ll.201-300 — παριστάμενος προσεφώνεε
+    HYBRID — verbatim share: 0/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 2.76 (baseline: letter-shuffle max 2, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Odyssey 24] GEEAGDCBGDE len 11 x7 — Odyssey 24 ll.301-400 — ἀπαμειβόμενος προσέφη
+    HYBRID — verbatim share: 0/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 0.45 (baseline: letter-shuffle max 2, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.

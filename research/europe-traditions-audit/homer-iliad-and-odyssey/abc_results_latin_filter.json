@@ -1,0 +1,2839 @@
+{
+ "reading": "latin_filter",
+ "units": [
+  {
+   "unit": "Iliad 1",
+   "notes": 7221,
+   "distribution": {
+    "notes": 7221,
+    "counts": {
+     "A": 2348,
+     "B": 137,
+     "C": 250,
+     "D": 666,
+     "E": 3486,
+     "F": 0,
+     "G": 334
+    },
+    "pct": {
+     "A": 32.5,
+     "B": 1.9,
+     "C": 3.5,
+     "D": 9.2,
+     "E": 48.3,
+     "F": 0.0,
+     "G": 4.6
+    },
+    "chi2": 24.77,
+    "chi2_p": 0.0003767372587551938,
+    "tvd": 0.0134,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.3,
+    "segments": 7,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 32.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0134
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1315,
+    "sieve_i_identical_core": 17,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 423,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 5992.84,
+     "expected_pairs_L10": 737.88,
+     "distinct_repeats_L8plus": 1315
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 2",
+   "notes": 9924,
+   "distribution": {
+    "notes": 9924,
+    "counts": {
+     "A": 3361,
+     "B": 144,
+     "C": 389,
+     "D": 882,
+     "E": 4637,
+     "F": 0,
+     "G": 511
+    },
+    "pct": {
+     "A": 33.9,
+     "B": 1.5,
+     "C": 3.9,
+     "D": 8.9,
+     "E": 46.7,
+     "F": 0.0,
+     "G": 5.1
+    },
+    "chi2": 80.68,
+    "chi2_p": 2.5799296948798077e-15,
+    "tvd": 0.0324,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 46.7,
+    "segments": 9,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 1.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0324
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1871,
+    "sieve_i_identical_core": 24,
+    "sieve_ii_formula_coverage": 24,
+    "testable_after_i_ii": 666,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 9941.9,
+     "expected_pairs_L10": 1185.06,
+     "distinct_repeats_L8plus": 1871
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 3",
+   "notes": 5363,
+   "distribution": {
+    "notes": 5363,
+    "counts": {
+     "A": 1762,
+     "B": 58,
+     "C": 210,
+     "D": 538,
+     "E": 2554,
+     "F": 0,
+     "G": 241
+    },
+    "pct": {
+     "A": 32.9,
+     "B": 1.1,
+     "C": 3.9,
+     "D": 10.0,
+     "E": 47.6,
+     "F": 0.0,
+     "G": 4.5
+    },
+    "chi2": 32.19,
+    "chi2_p": 1.5017287199376001e-05,
+    "tvd": 0.0175,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 47.6,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0175
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 829,
+    "sieve_i_identical_core": 11,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 242,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 3117.96,
+     "expected_pairs_L10": 378.33,
+     "distinct_repeats_L8plus": 829
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 4",
+   "notes": 6136,
+   "distribution": {
+    "notes": 6136,
+    "counts": {
+     "A": 1988,
+     "B": 101,
+     "C": 236,
+     "D": 577,
+     "E": 2957,
+     "F": 0,
+     "G": 277
+    },
+    "pct": {
+     "A": 32.4,
+     "B": 1.6,
+     "C": 3.8,
+     "D": 9.4,
+     "E": 48.2,
+     "F": 0.0,
+     "G": 4.5
+    },
+    "chi2": 27.93,
+    "chi2_p": 9.667248699013703e-05,
+    "tvd": 0.0126,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.2,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 11.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0126
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 986,
+    "sieve_i_identical_core": 7,
+    "sieve_ii_formula_coverage": 15,
+    "testable_after_i_ii": 320,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 4213.15,
+     "expected_pairs_L10": 515.3,
+     "distinct_repeats_L8plus": 986
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 5",
+   "notes": 10474,
+   "distribution": {
+    "notes": 10474,
+    "counts": {
+     "A": 3330,
+     "B": 192,
+     "C": 453,
+     "D": 1137,
+     "E": 4896,
+     "F": 0,
+     "G": 466
+    },
+    "pct": {
+     "A": 31.8,
+     "B": 1.8,
+     "C": 4.3,
+     "D": 10.9,
+     "E": 46.7,
+     "F": 0.0,
+     "G": 4.4
+    },
+    "chi2": 119.39,
+    "chi2_p": 2.1886562300508757e-23,
+    "tvd": 0.0287,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 46.7,
+    "segments": 10,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 11.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0287
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1946,
+    "sieve_i_identical_core": 18,
+    "sieve_ii_formula_coverage": 21,
+    "testable_after_i_ii": 618,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 8803.6,
+     "expected_pairs_L10": 990.87,
+     "distinct_repeats_L8plus": 1946
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 6",
+   "notes": 6114,
+   "distribution": {
+    "notes": 6114,
+    "counts": {
+     "A": 2004,
+     "B": 93,
+     "C": 221,
+     "D": 586,
+     "E": 2934,
+     "F": 0,
+     "G": 276
+    },
+    "pct": {
+     "A": 32.8,
+     "B": 1.5,
+     "C": 3.6,
+     "D": 9.6,
+     "E": 48.0,
+     "F": 0.0,
+     "G": 4.5
+    },
+    "chi2": 16.98,
+    "chi2_p": 0.009343509878016196,
+    "tvd": 0.0128,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.0,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 2.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0128
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 967,
+    "sieve_i_identical_core": 8,
+    "sieve_ii_formula_coverage": 8,
+    "testable_after_i_ii": 290,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 4245.2,
+     "expected_pairs_L10": 521.13,
+     "distinct_repeats_L8plus": 967
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 7",
+   "notes": 5517,
+   "distribution": {
+    "notes": 5517,
+    "counts": {
+     "A": 1814,
+     "B": 68,
+     "C": 212,
+     "D": 589,
+     "E": 2585,
+     "F": 0,
+     "G": 249
+    },
+    "pct": {
+     "A": 32.9,
+     "B": 1.2,
+     "C": 3.8,
+     "D": 10.7,
+     "E": 46.9,
+     "F": 0.0,
+     "G": 4.5
+    },
+    "chi2": 32.82,
+    "chi2_p": 1.1364525725310646e-05,
+    "tvd": 0.0235,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 46.9,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0235
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 768,
+    "sieve_i_identical_core": 14,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 181,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2888.4,
+     "expected_pairs_L10": 339.01,
+     "distinct_repeats_L8plus": 768
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 8",
+   "notes": 6351,
+   "distribution": {
+    "notes": 6351,
+    "counts": {
+     "A": 1998,
+     "B": 117,
+     "C": 229,
+     "D": 611,
+     "E": 3116,
+     "F": 0,
+     "G": 280
+    },
+    "pct": {
+     "A": 31.5,
+     "B": 1.8,
+     "C": 3.6,
+     "D": 9.6,
+     "E": 49.1,
+     "F": 0.0,
+     "G": 4.4
+    },
+    "chi2": 23.43,
+    "chi2_p": 0.0006653094603041113,
+    "tvd": 0.013,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 49.1,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 37.1,
+    "stability_criteria_met": true,
+    "tvd": 0.013
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1025,
+    "sieve_i_identical_core": 7,
+    "sieve_ii_formula_coverage": 6,
+    "testable_after_i_ii": 348,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 4799.35,
+     "expected_pairs_L10": 596.07,
+     "distinct_repeats_L8plus": 1025
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 9",
+   "notes": 8242,
+   "distribution": {
+    "notes": 8242,
+    "counts": {
+     "A": 2715,
+     "B": 105,
+     "C": 254,
+     "D": 803,
+     "E": 3970,
+     "F": 0,
+     "G": 395
+    },
+    "pct": {
+     "A": 32.9,
+     "B": 1.3,
+     "C": 3.1,
+     "D": 9.7,
+     "E": 48.2,
+     "F": 0.0,
+     "G": 4.8
+    },
+    "chi2": 7.93,
+    "chi2_p": 0.2435117307531438,
+    "tvd": 0.0112,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.2,
+    "segments": 8,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0112
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1546,
+    "sieve_i_identical_core": 15,
+    "sieve_ii_formula_coverage": 21,
+    "testable_after_i_ii": 588,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 8253.59,
+     "expected_pairs_L10": 1030.46,
+     "distinct_repeats_L8plus": 1546
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 10",
+   "notes": 6625,
+   "distribution": {
+    "notes": 6625,
+    "counts": {
+     "A": 2073,
+     "B": 99,
+     "C": 185,
+     "D": 751,
+     "E": 3225,
+     "F": 0,
+     "G": 292
+    },
+    "pct": {
+     "A": 31.3,
+     "B": 1.5,
+     "C": 2.8,
+     "D": 11.3,
+     "E": 48.7,
+     "F": 0.0,
+     "G": 4.4
+    },
+    "chi2": 16.86,
+    "chi2_p": 0.00982425578198506,
+    "tvd": 0.0148,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.7,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 2.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0148
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1190,
+    "sieve_i_identical_core": 17,
+    "sieve_ii_formula_coverage": 20,
+    "testable_after_i_ii": 415,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 5006.96,
+     "expected_pairs_L10": 615.34,
+     "distinct_repeats_L8plus": 1190
+    },
+    "survivors": [
+     {
+      "phrase": "EEEEEEAEEAAEEAA",
+      "length": 15,
+      "occurrences": 3,
+      "first_source": "Iliad 10 ll.301-400 — ἐλθέμεν, ἔκ τε πυθέσθαι ἠέ φυλάσσονται νῆες θοαὶ πάρος",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3.26,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EEEEEEAEEAAEEA",
+      "length": 14,
+      "occurrences": 4,
+      "first_source": "Iliad 10 ll.301-400 — ἐλθέμεν, ἔκ τε πυθέσθαι ἠέ φυλάσσονται νῆες θοαὶ",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 9.29,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 11",
+   "notes": 9684,
+   "distribution": {
+    "notes": 9684,
+    "counts": {
+     "A": 3131,
+     "B": 195,
+     "C": 354,
+     "D": 1033,
+     "E": 4542,
+     "F": 0,
+     "G": 429
+    },
+    "pct": {
+     "A": 32.3,
+     "B": 2.0,
+     "C": 3.7,
+     "D": 10.7,
+     "E": 46.9,
+     "F": 0.0,
+     "G": 4.4
+    },
+    "chi2": 60.06,
+    "chi2_p": 4.376333226559767e-11,
+    "tvd": 0.0219,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 46.9,
+    "segments": 9,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 23.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0219
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1760,
+    "sieve_i_identical_core": 9,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 611,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 8281.74,
+     "expected_pairs_L10": 954.71,
+     "distinct_repeats_L8plus": 1760
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 12",
+   "notes": 5305,
+   "distribution": {
+    "notes": 5305,
+    "counts": {
+     "A": 1807,
+     "B": 100,
+     "C": 244,
+     "D": 487,
+     "E": 2457,
+     "F": 0,
+     "G": 210
+    },
+    "pct": {
+     "A": 34.1,
+     "B": 1.9,
+     "C": 4.6,
+     "D": 9.2,
+     "E": 46.3,
+     "F": 0.0,
+     "G": 4.0
+    },
+    "chi2": 87.04,
+    "chi2_p": 1.245235519175188e-16,
+    "tvd": 0.0391,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 46.3,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 10.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0391
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 716,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 6,
+    "testable_after_i_ii": 185,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2687.88,
+     "expected_pairs_L10": 315.98,
+     "distinct_repeats_L8plus": 716
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 13",
+   "notes": 9600,
+   "distribution": {
+    "notes": 9600,
+    "counts": {
+     "A": 3186,
+     "B": 185,
+     "C": 436,
+     "D": 951,
+     "E": 4445,
+     "F": 0,
+     "G": 397
+    },
+    "pct": {
+     "A": 33.2,
+     "B": 1.9,
+     "C": 4.5,
+     "D": 9.9,
+     "E": 46.3,
+     "F": 0.0,
+     "G": 4.1
+    },
+    "chi2": 138.09,
+    "chi2_p": 2.5339811072529457e-27,
+    "tvd": 0.0304,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 46.3,
+    "segments": 9,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 14.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0304
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1754,
+    "sieve_i_identical_core": 15,
+    "sieve_ii_formula_coverage": 15,
+    "testable_after_i_ii": 546,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 7928.09,
+     "expected_pairs_L10": 907.97,
+     "distinct_repeats_L8plus": 1754
+    },
+    "survivors": [
+     {
+      "phrase": "ADEBEBEEEAAAADEADAA",
+      "length": 19,
+      "occurrences": 2,
+      "first_source": "Iliad 13 ll.701-800 — αὐτὰρ Δηΐφοβόν τε βίην Ἑλένοιο ἄνακτος Ἀσιάδην Ἀδάμαντα",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.05,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 14",
+   "notes": 5966,
+   "distribution": {
+    "notes": 5966,
+    "counts": {
+     "A": 1919,
+     "B": 101,
+     "C": 217,
+     "D": 595,
+     "E": 2864,
+     "F": 0,
+     "G": 270
+    },
+    "pct": {
+     "A": 32.2,
+     "B": 1.7,
+     "C": 3.6,
+     "D": 10.0,
+     "E": 48.0,
+     "F": 0.0,
+     "G": 4.5
+    },
+    "chi2": 18.56,
+    "chi2_p": 0.004969370974298463,
+    "tvd": 0.0116,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.0,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 20.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0116
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 891,
+    "sieve_i_identical_core": 9,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 306,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 3776.29,
+     "expected_pairs_L10": 455.75,
+     "distinct_repeats_L8plus": 891
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 15",
+   "notes": 8467,
+   "distribution": {
+    "notes": 8467,
+    "counts": {
+     "A": 2773,
+     "B": 138,
+     "C": 331,
+     "D": 780,
+     "E": 4080,
+     "F": 0,
+     "G": 365
+    },
+    "pct": {
+     "A": 32.8,
+     "B": 1.6,
+     "C": 3.9,
+     "D": 9.2,
+     "E": 48.2,
+     "F": 0.0,
+     "G": 4.3
+    },
+    "chi2": 45.52,
+    "chi2_p": 3.6899677364547535e-08,
+    "tvd": 0.0166,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.2,
+    "segments": 8,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 7.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0166
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1603,
+    "sieve_i_identical_core": 6,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 618,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 8356.8,
+     "expected_pairs_L10": 1032.59,
+     "distinct_repeats_L8plus": 1603
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 16",
+   "notes": 9834,
+   "distribution": {
+    "notes": 9834,
+    "counts": {
+     "A": 3143,
+     "B": 210,
+     "C": 412,
+     "D": 1007,
+     "E": 4694,
+     "F": 0,
+     "G": 368
+    },
+    "pct": {
+     "A": 32.0,
+     "B": 2.1,
+     "C": 4.2,
+     "D": 10.2,
+     "E": 47.7,
+     "F": 0.0,
+     "G": 3.7
+    },
+    "chi2": 116.79,
+    "chi2_p": 7.695128434915352e-23,
+    "tvd": 0.0242,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 47.7,
+    "segments": 9,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 26.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0242
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1831,
+    "sieve_i_identical_core": 14,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 616,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 9485.73,
+     "expected_pairs_L10": 1122.59,
+     "distinct_repeats_L8plus": 1831
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 17",
+   "notes": 8640,
+   "distribution": {
+    "notes": 8640,
+    "counts": {
+     "A": 2908,
+     "B": 136,
+     "C": 367,
+     "D": 837,
+     "E": 4031,
+     "F": 0,
+     "G": 361
+    },
+    "pct": {
+     "A": 33.7,
+     "B": 1.6,
+     "C": 4.2,
+     "D": 9.7,
+     "E": 46.7,
+     "F": 0.0,
+     "G": 4.2
+    },
+    "chi2": 82.65,
+    "chi2_p": 1.0127774790407821e-15,
+    "tvd": 0.0285,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 46.7,
+    "segments": 8,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 4.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0285
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1580,
+    "sieve_i_identical_core": 9,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 557,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 7329.4,
+     "expected_pairs_L10": 867.61,
+     "distinct_repeats_L8plus": 1580
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 18",
+   "notes": 7159,
+   "distribution": {
+    "notes": 7159,
+    "counts": {
+     "A": 2415,
+     "B": 80,
+     "C": 268,
+     "D": 707,
+     "E": 3383,
+     "F": 0,
+     "G": 306
+    },
+    "pct": {
+     "A": 33.7,
+     "B": 1.1,
+     "C": 3.7,
+     "D": 9.9,
+     "E": 47.3,
+     "F": 0.0,
+     "G": 4.3
+    },
+    "chi2": 38.54,
+    "chi2_p": 8.800358015533777e-07,
+    "tvd": 0.0231,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 47.3,
+    "segments": 7,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0231
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1352,
+    "sieve_i_identical_core": 6,
+    "sieve_ii_formula_coverage": 6,
+    "testable_after_i_ii": 387,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 5785.96,
+     "expected_pairs_L10": 709.23,
+     "distinct_repeats_L8plus": 1352
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 19",
+   "notes": 4967,
+   "distribution": {
+    "notes": 4967,
+    "counts": {
+     "A": 1696,
+     "B": 65,
+     "C": 186,
+     "D": 475,
+     "E": 2316,
+     "F": 0,
+     "G": 229
+    },
+    "pct": {
+     "A": 34.1,
+     "B": 1.3,
+     "C": 3.7,
+     "D": 9.6,
+     "E": 46.6,
+     "F": 0.0,
+     "G": 4.6
+    },
+    "chi2": 27.93,
+    "chi2_p": 9.690481158690714e-05,
+    "tvd": 0.0281,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 46.6,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0281
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 692,
+    "sieve_i_identical_core": 5,
+    "sieve_ii_formula_coverage": 5,
+    "testable_after_i_ii": 182,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2576.18,
+     "expected_pairs_L10": 309.68,
+     "distinct_repeats_L8plus": 692
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 20",
+   "notes": 5864,
+   "distribution": {
+    "notes": 5864,
+    "counts": {
+     "A": 1920,
+     "B": 90,
+     "C": 259,
+     "D": 585,
+     "E": 2773,
+     "F": 0,
+     "G": 237
+    },
+    "pct": {
+     "A": 32.7,
+     "B": 1.5,
+     "C": 4.4,
+     "D": 10.0,
+     "E": 47.3,
+     "F": 0.0,
+     "G": 4.0
+    },
+    "chi2": 62.31,
+    "chi2_p": 1.5263679614463982e-11,
+    "tvd": 0.0215,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 47.3,
+    "segments": 6,
+    "segment_agreement_pct": 83.3,
+    "tonal_concentration_pct": 1.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0215
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 862,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 5,
+    "testable_after_i_ii": 232,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 3409.92,
+     "expected_pairs_L10": 404.64,
+     "distinct_repeats_L8plus": 862
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 21",
+   "notes": 7085,
+   "distribution": {
+    "notes": 7085,
+    "counts": {
+     "A": 2266,
+     "B": 101,
+     "C": 286,
+     "D": 701,
+     "E": 3413,
+     "F": 0,
+     "G": 318
+    },
+    "pct": {
+     "A": 32.0,
+     "B": 1.4,
+     "C": 4.0,
+     "D": 9.9,
+     "E": 48.2,
+     "F": 0.0,
+     "G": 4.5
+    },
+    "chi2": 40.67,
+    "chi2_p": 3.3639336732302363e-07,
+    "tvd": 0.0125,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.2,
+    "segments": 7,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0125
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1199,
+    "sieve_i_identical_core": 5,
+    "sieve_ii_formula_coverage": 7,
+    "testable_after_i_ii": 334,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 5385.27,
+     "expected_pairs_L10": 651.75,
+     "distinct_repeats_L8plus": 1199
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 22",
+   "notes": 5888,
+   "distribution": {
+    "notes": 5888,
+    "counts": {
+     "A": 1882,
+     "B": 62,
+     "C": 226,
+     "D": 598,
+     "E": 2849,
+     "F": 0,
+     "G": 271
+    },
+    "pct": {
+     "A": 32.0,
+     "B": 1.1,
+     "C": 3.8,
+     "D": 10.2,
+     "E": 48.4,
+     "F": 0.0,
+     "G": 4.6
+    },
+    "chi2": 31.23,
+    "chi2_p": 2.2960213734316985e-05,
+    "tvd": 0.014,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.4,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.014
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 949,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 7,
+    "testable_after_i_ii": 249,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 3921.08,
+     "expected_pairs_L10": 480.85,
+     "distinct_repeats_L8plus": 949
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 23",
+   "notes": 10388,
+   "distribution": {
+    "notes": 10388,
+    "counts": {
+     "A": 3359,
+     "B": 150,
+     "C": 417,
+     "D": 1132,
+     "E": 4899,
+     "F": 0,
+     "G": 431
+    },
+    "pct": {
+     "A": 32.3,
+     "B": 1.4,
+     "C": 4.0,
+     "D": 10.9,
+     "E": 47.2,
+     "F": 0.0,
+     "G": 4.1
+    },
+    "chi2": 76.53,
+    "chi2_p": 1.8565784095983807e-14,
+    "tvd": 0.0224,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 47.2,
+    "segments": 9,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0224
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 2042,
+    "sieve_i_identical_core": 13,
+    "sieve_ii_formula_coverage": 15,
+    "testable_after_i_ii": 685,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 10174.11,
+     "expected_pairs_L10": 1192.21,
+     "distinct_repeats_L8plus": 2042
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Iliad 24",
+   "notes": 9306,
+   "distribution": {
+    "notes": 9306,
+    "counts": {
+     "A": 3028,
+     "B": 119,
+     "C": 296,
+     "D": 906,
+     "E": 4490,
+     "F": 0,
+     "G": 467
+    },
+    "pct": {
+     "A": 32.5,
+     "B": 1.3,
+     "C": 3.2,
+     "D": 9.7,
+     "E": 48.2,
+     "F": 0.0,
+     "G": 5.0
+    },
+    "chi2": 13.54,
+    "chi2_p": 0.03516419471229175,
+    "tvd": 0.0105,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.2,
+    "segments": 9,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0105
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1825,
+    "sieve_i_identical_core": 15,
+    "sieve_ii_formula_coverage": 25,
+    "testable_after_i_ii": 658,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 10151.25,
+     "expected_pairs_L10": 1256.07,
+     "distinct_repeats_L8plus": 1825
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 1",
+   "notes": 4967,
+   "distribution": {
+    "notes": 4967,
+    "counts": {
+     "A": 1585,
+     "B": 66,
+     "C": 143,
+     "D": 466,
+     "E": 2485,
+     "F": 0,
+     "G": 222
+    },
+    "pct": {
+     "A": 31.9,
+     "B": 1.3,
+     "C": 2.9,
+     "D": 9.4,
+     "E": 50.0,
+     "F": 0.0,
+     "G": 4.5
+    },
+    "chi2": 23.29,
+    "chi2_p": 0.0007064151406027207,
+    "tvd": 0.0255,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 50.0,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 97.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0255
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 806,
+    "sieve_i_identical_core": 6,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 260,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 3784.82,
+     "expected_pairs_L10": 500.89,
+     "distinct_repeats_L8plus": 806
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 2",
+   "notes": 5035,
+   "distribution": {
+    "notes": 5035,
+    "counts": {
+     "A": 1612,
+     "B": 48,
+     "C": 140,
+     "D": 477,
+     "E": 2534,
+     "F": 0,
+     "G": 224
+    },
+    "pct": {
+     "A": 32.0,
+     "B": 1.0,
+     "C": 2.8,
+     "D": 9.5,
+     "E": 50.3,
+     "F": 0.0,
+     "G": 4.4
+    },
+    "chi2": 37.68,
+    "chi2_p": 1.2947980520275275e-06,
+    "tvd": 0.0282,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 50.3,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 100.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0282
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 898,
+    "sieve_i_identical_core": 6,
+    "sieve_ii_formula_coverage": 3,
+    "testable_after_i_ii": 295,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 4214.56,
+     "expected_pairs_L10": 569.08,
+     "distinct_repeats_L8plus": 898
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 3",
+   "notes": 5811,
+   "distribution": {
+    "notes": 5811,
+    "counts": {
+     "A": 1906,
+     "B": 76,
+     "C": 199,
+     "D": 557,
+     "E": 2798,
+     "F": 0,
+     "G": 275
+    },
+    "pct": {
+     "A": 32.8,
+     "B": 1.3,
+     "C": 3.4,
+     "D": 9.6,
+     "E": 48.2,
+     "F": 0.0,
+     "G": 4.7
+    },
+    "chi2": 8.0,
+    "chi2_p": 0.2381473642537687,
+    "tvd": 0.0107,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.2,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 62.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0107
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 921,
+    "sieve_i_identical_core": 11,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 246,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 3986.9,
+     "expected_pairs_L10": 494.21,
+     "distinct_repeats_L8plus": 921
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 4",
+   "notes": 9775,
+   "distribution": {
+    "notes": 9775,
+    "counts": {
+     "A": 3143,
+     "B": 146,
+     "C": 250,
+     "D": 955,
+     "E": 4830,
+     "F": 0,
+     "G": 451
+    },
+    "pct": {
+     "A": 32.2,
+     "B": 1.5,
+     "C": 2.6,
+     "D": 9.8,
+     "E": 49.4,
+     "F": 0.0,
+     "G": 4.6
+    },
+    "chi2": 52.18,
+    "chi2_p": 1.7185007937086618e-09,
+    "tvd": 0.0207,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 49.4,
+    "segments": 9,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 91.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0207
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 2112,
+    "sieve_i_identical_core": 21,
+    "sieve_ii_formula_coverage": 27,
+    "testable_after_i_ii": 869,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 13483.47,
+     "expected_pairs_L10": 1747.59,
+     "distinct_repeats_L8plus": 2112
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 5",
+   "notes": 5784,
+   "distribution": {
+    "notes": 5784,
+    "counts": {
+     "A": 1935,
+     "B": 76,
+     "C": 146,
+     "D": 603,
+     "E": 2776,
+     "F": 0,
+     "G": 248
+    },
+    "pct": {
+     "A": 33.5,
+     "B": 1.3,
+     "C": 2.5,
+     "D": 10.4,
+     "E": 48.0,
+     "F": 0.0,
+     "G": 4.3
+    },
+    "chi2": 31.99,
+    "chi2_p": 1.636234567952062e-05,
+    "tvd": 0.0174,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.0,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 27.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0174
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1008,
+    "sieve_i_identical_core": 11,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 294,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 4283.35,
+     "expected_pairs_L10": 541.82,
+     "distinct_repeats_L8plus": 1008
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 6",
+   "notes": 3817,
+   "distribution": {
+    "notes": 3817,
+    "counts": {
+     "A": 1311,
+     "B": 57,
+     "C": 107,
+     "D": 374,
+     "E": 1790,
+     "F": 0,
+     "G": 178
+    },
+    "pct": {
+     "A": 34.3,
+     "B": 1.5,
+     "C": 2.8,
+     "D": 9.8,
+     "E": 46.9,
+     "F": 0.0,
+     "G": 4.7
+    },
+    "chi2": 15.28,
+    "chi2_p": 0.018163716813546733,
+    "tvd": 0.0192,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 46.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0192
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 534,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 3,
+    "testable_after_i_ii": 119,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1659.18,
+     "expected_pairs_L10": 203.81,
+     "distinct_repeats_L8plus": 534
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 7",
+   "notes": 4056,
+   "distribution": {
+    "notes": 4056,
+    "counts": {
+     "A": 1312,
+     "B": 48,
+     "C": 93,
+     "D": 392,
+     "E": 2010,
+     "F": 0,
+     "G": 201
+    },
+    "pct": {
+     "A": 32.3,
+     "B": 1.2,
+     "C": 2.3,
+     "D": 9.7,
+     "E": 49.6,
+     "F": 0.0,
+     "G": 5.0
+    },
+    "chi2": 36.16,
+    "chi2_p": 2.5691823909172102e-06,
+    "tvd": 0.0256,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 49.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 78.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0256
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 609,
+    "sieve_i_identical_core": 6,
+    "sieve_ii_formula_coverage": 3,
+    "testable_after_i_ii": 182,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2453.16,
+     "expected_pairs_L10": 322.36,
+     "distinct_repeats_L8plus": 609
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 8",
+   "notes": 6677,
+   "distribution": {
+    "notes": 6677,
+    "counts": {
+     "A": 2214,
+     "B": 92,
+     "C": 172,
+     "D": 748,
+     "E": 3161,
+     "F": 0,
+     "G": 290
+    },
+    "pct": {
+     "A": 33.2,
+     "B": 1.4,
+     "C": 2.6,
+     "D": 11.2,
+     "E": 47.3,
+     "F": 0.0,
+     "G": 4.3
+    },
+    "chi2": 41.03,
+    "chi2_p": 2.862965970774318e-07,
+    "tvd": 0.0175,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 47.3,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0175
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1122,
+    "sieve_i_identical_core": 11,
+    "sieve_ii_formula_coverage": 14,
+    "testable_after_i_ii": 336,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 4935.84,
+     "expected_pairs_L10": 602.08,
+     "distinct_repeats_L8plus": 1122
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 9",
+   "notes": 6406,
+   "distribution": {
+    "notes": 6406,
+    "counts": {
+     "A": 2111,
+     "B": 91,
+     "C": 159,
+     "D": 595,
+     "E": 3165,
+     "F": 0,
+     "G": 285
+    },
+    "pct": {
+     "A": 33.0,
+     "B": 1.4,
+     "C": 2.5,
+     "D": 9.3,
+     "E": 49.4,
+     "F": 0.0,
+     "G": 4.4
+    },
+    "chi2": 40.08,
+    "chi2_p": 4.3951558777910036e-07,
+    "tvd": 0.022,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 49.4,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 84.6,
+    "stability_criteria_met": true,
+    "tvd": 0.022
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1221,
+    "sieve_i_identical_core": 12,
+    "sieve_ii_formula_coverage": 13,
+    "testable_after_i_ii": 479,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 6325.41,
+     "expected_pairs_L10": 838.12,
+     "distinct_repeats_L8plus": 1221
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 10",
+   "notes": 6812,
+   "distribution": {
+    "notes": 6812,
+    "counts": {
+     "A": 2250,
+     "B": 94,
+     "C": 182,
+     "D": 646,
+     "E": 3351,
+     "F": 0,
+     "G": 289
+    },
+    "pct": {
+     "A": 33.0,
+     "B": 1.4,
+     "C": 2.7,
+     "D": 9.5,
+     "E": 49.2,
+     "F": 0.0,
+     "G": 4.2
+    },
+    "chi2": 32.72,
+    "chi2_p": 1.1863196257539784e-05,
+    "tvd": 0.0204,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 49.2,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 83.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0204
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1304,
+    "sieve_i_identical_core": 17,
+    "sieve_ii_formula_coverage": 15,
+    "testable_after_i_ii": 544,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 6946.56,
+     "expected_pairs_L10": 913.73,
+     "distinct_repeats_L8plus": 1304
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 11",
+   "notes": 7436,
+   "distribution": {
+    "notes": 7436,
+    "counts": {
+     "A": 2353,
+     "B": 119,
+     "C": 234,
+     "D": 655,
+     "E": 3728,
+     "F": 0,
+     "G": 347
+    },
+    "pct": {
+     "A": 31.6,
+     "B": 1.6,
+     "C": 3.1,
+     "D": 8.8,
+     "E": 50.1,
+     "F": 0.0,
+     "G": 4.7
+    },
+    "chi2": 33.43,
+    "chi2_p": 8.668856572326841e-06,
+    "tvd": 0.0287,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 50.1,
+    "segments": 7,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 90.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0287
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1398,
+    "sieve_i_identical_core": 13,
+    "sieve_ii_formula_coverage": 29,
+    "testable_after_i_ii": 540,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 8255.95,
+     "expected_pairs_L10": 1085.26,
+     "distinct_repeats_L8plus": 1398
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 12",
+   "notes": 5250,
+   "distribution": {
+    "notes": 5250,
+    "counts": {
+     "A": 1643,
+     "B": 116,
+     "C": 111,
+     "D": 462,
+     "E": 2703,
+     "F": 0,
+     "G": 215
+    },
+    "pct": {
+     "A": 31.3,
+     "B": 2.2,
+     "C": 2.1,
+     "D": 8.8,
+     "E": 51.5,
+     "F": 0.0,
+     "G": 4.1
+    },
+    "chi2": 83.05,
+    "chi2_p": 8.350752347963146e-16,
+    "tvd": 0.0459,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 51.5,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 100.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0459
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 994,
+    "sieve_i_identical_core": 7,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 414,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 5190.32,
+     "expected_pairs_L10": 723.02,
+     "distinct_repeats_L8plus": 994
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 13",
+   "notes": 5131,
+   "distribution": {
+    "notes": 5131,
+    "counts": {
+     "A": 1706,
+     "B": 76,
+     "C": 129,
+     "D": 500,
+     "E": 2483,
+     "F": 0,
+     "G": 237
+    },
+    "pct": {
+     "A": 33.2,
+     "B": 1.5,
+     "C": 2.5,
+     "D": 9.7,
+     "E": 48.4,
+     "F": 0.0,
+     "G": 4.6
+    },
+    "chi2": 26.16,
+    "chi2_p": 0.0002075492950715558,
+    "tvd": 0.0165,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.4,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 55.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0165
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 811,
+    "sieve_i_identical_core": 10,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 285,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 3479.26,
+     "expected_pairs_L10": 443.6,
+     "distinct_repeats_L8plus": 811
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 14",
+   "notes": 6112,
+   "distribution": {
+    "notes": 6112,
+    "counts": {
+     "A": 1961,
+     "B": 110,
+     "C": 171,
+     "D": 594,
+     "E": 2987,
+     "F": 0,
+     "G": 289
+    },
+    "pct": {
+     "A": 32.1,
+     "B": 1.8,
+     "C": 2.8,
+     "D": 9.7,
+     "E": 48.9,
+     "F": 0.0,
+     "G": 4.7
+    },
+    "chi2": 24.03,
+    "chi2_p": 0.0005153063476686573,
+    "tvd": 0.0187,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.9,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 85.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0187
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1026,
+    "sieve_i_identical_core": 4,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 339,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 4654.3,
+     "expected_pairs_L10": 584.74,
+     "distinct_repeats_L8plus": 1026
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 15",
+   "notes": 6345,
+   "distribution": {
+    "notes": 6345,
+    "counts": {
+     "A": 2022,
+     "B": 98,
+     "C": 184,
+     "D": 631,
+     "E": 3116,
+     "F": 0,
+     "G": 294
+    },
+    "pct": {
+     "A": 31.9,
+     "B": 1.5,
+     "C": 2.9,
+     "D": 9.9,
+     "E": 49.1,
+     "F": 0.0,
+     "G": 4.6
+    },
+    "chi2": 20.15,
+    "chi2_p": 0.0025989772629880477,
+    "tvd": 0.0179,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 49.1,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 90.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0179
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1125,
+    "sieve_i_identical_core": 11,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 376,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 5162.96,
+     "expected_pairs_L10": 653.35,
+     "distinct_repeats_L8plus": 1125
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 16",
+   "notes": 5555,
+   "distribution": {
+    "notes": 5555,
+    "counts": {
+     "A": 1758,
+     "B": 82,
+     "C": 166,
+     "D": 541,
+     "E": 2717,
+     "F": 0,
+     "G": 291
+    },
+    "pct": {
+     "A": 31.6,
+     "B": 1.5,
+     "C": 3.0,
+     "D": 9.7,
+     "E": 48.9,
+     "F": 0.0,
+     "G": 5.2
+    },
+    "chi2": 23.59,
+    "chi2_p": 0.000622043273828588,
+    "tvd": 0.022,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.9,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 64.2,
+    "stability_criteria_met": true,
+    "tvd": 0.022
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 868,
+    "sieve_i_identical_core": 6,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 269,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 3686.57,
+     "expected_pairs_L10": 458.32,
+     "distinct_repeats_L8plus": 868
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 17",
+   "notes": 7054,
+   "distribution": {
+    "notes": 7054,
+    "counts": {
+     "A": 2273,
+     "B": 139,
+     "C": 179,
+     "D": 707,
+     "E": 3421,
+     "F": 0,
+     "G": 335
+    },
+    "pct": {
+     "A": 32.2,
+     "B": 2.0,
+     "C": 2.5,
+     "D": 10.0,
+     "E": 48.5,
+     "F": 0.0,
+     "G": 4.7
+    },
+    "chi2": 41.91,
+    "chi2_p": 1.912947487441376e-07,
+    "tvd": 0.0175,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.5,
+    "segments": 7,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 81.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0175
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1238,
+    "sieve_i_identical_core": 13,
+    "sieve_ii_formula_coverage": 21,
+    "testable_after_i_ii": 440,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 5899.84,
+     "expected_pairs_L10": 732.11,
+     "distinct_repeats_L8plus": 1238
+    },
+    "survivors": [
+     {
+      "phrase": "EDAAEBEEEEAE",
+      "length": 12,
+      "occurrences": 5,
+      "first_source": "Odyssey 17 ll.1-100 — με δαμάσσῃ στίβη ὑπηοίη· ἕκαθεν",
+      "hybrid": {
+       "verbatim_share": "2/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 90.85,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 18",
+   "notes": 4989,
+   "distribution": {
+    "notes": 4989,
+    "counts": {
+     "A": 1646,
+     "B": 70,
+     "C": 157,
+     "D": 497,
+     "E": 2396,
+     "F": 0,
+     "G": 223
+    },
+    "pct": {
+     "A": 33.0,
+     "B": 1.4,
+     "C": 3.1,
+     "D": 10.0,
+     "E": 48.0,
+     "F": 0.0,
+     "G": 4.5
+    },
+    "chi2": 7.88,
+    "chi2_p": 0.24706140418058586,
+    "tvd": 0.0088,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.0,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 51.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0088
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 739,
+    "sieve_i_identical_core": 7,
+    "sieve_ii_formula_coverage": 5,
+    "testable_after_i_ii": 219,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2964.92,
+     "expected_pairs_L10": 368.34,
+     "distinct_repeats_L8plus": 739
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 19",
+   "notes": 6830,
+   "distribution": {
+    "notes": 6830,
+    "counts": {
+     "A": 2176,
+     "B": 89,
+     "C": 176,
+     "D": 717,
+     "E": 3370,
+     "F": 0,
+     "G": 302
+    },
+    "pct": {
+     "A": 31.9,
+     "B": 1.3,
+     "C": 2.6,
+     "D": 10.5,
+     "E": 49.3,
+     "F": 0.0,
+     "G": 4.4
+    },
+    "chi2": 40.25,
+    "chi2_p": 4.0724077109061726e-07,
+    "tvd": 0.0236,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 49.3,
+    "segments": 7,
+    "segment_agreement_pct": 85.7,
+    "tonal_concentration_pct": 76.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0236
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1309,
+    "sieve_i_identical_core": 9,
+    "sieve_ii_formula_coverage": 21,
+    "testable_after_i_ii": 469,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 6387.82,
+     "expected_pairs_L10": 821.72,
+     "distinct_repeats_L8plus": 1309
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 20",
+   "notes": 4569,
+   "distribution": {
+    "notes": 4569,
+    "counts": {
+     "A": 1512,
+     "B": 64,
+     "C": 126,
+     "D": 491,
+     "E": 2185,
+     "F": 0,
+     "G": 191
+    },
+    "pct": {
+     "A": 33.1,
+     "B": 1.4,
+     "C": 2.8,
+     "D": 10.7,
+     "E": 47.8,
+     "F": 0.0,
+     "G": 4.2
+    },
+    "chi2": 18.99,
+    "chi2_p": 0.0041872796036460614,
+    "tvd": 0.0152,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 47.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 19.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0152
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 673,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 5,
+    "testable_after_i_ii": 185,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 2477.87,
+     "expected_pairs_L10": 307.55,
+     "distinct_repeats_L8plus": 673
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 21",
+   "notes": 4918,
+   "distribution": {
+    "notes": 4918,
+    "counts": {
+     "A": 1507,
+     "B": 71,
+     "C": 144,
+     "D": 506,
+     "E": 2503,
+     "F": 0,
+     "G": 187
+    },
+    "pct": {
+     "A": 30.6,
+     "B": 1.4,
+     "C": 2.9,
+     "D": 10.3,
+     "E": 50.9,
+     "F": 0.0,
+     "G": 3.8
+    },
+    "chi2": 34.3,
+    "chi2_p": 5.890911534516941e-06,
+    "tvd": 0.0371,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 50.9,
+    "segments": 5,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 90.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0371
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 792,
+    "sieve_i_identical_core": 5,
+    "sieve_ii_formula_coverage": 7,
+    "testable_after_i_ii": 282,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 3883.88,
+     "expected_pairs_L10": 519.9,
+     "distinct_repeats_L8plus": 792
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 22",
+   "notes": 5935,
+   "distribution": {
+    "notes": 5935,
+    "counts": {
+     "A": 1946,
+     "B": 96,
+     "C": 206,
+     "D": 645,
+     "E": 2777,
+     "F": 0,
+     "G": 265
+    },
+    "pct": {
+     "A": 32.8,
+     "B": 1.6,
+     "C": 3.5,
+     "D": 10.9,
+     "E": 46.8,
+     "F": 0.0,
+     "G": 4.5
+    },
+    "chi2": 7.95,
+    "chi2_p": 0.2417392061297996,
+    "tvd": 0.0111,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 46.8,
+    "segments": 6,
+    "segment_agreement_pct": 83.3,
+    "tonal_concentration_pct": 1.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0111
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 903,
+    "sieve_i_identical_core": 12,
+    "sieve_ii_formula_coverage": 14,
+    "testable_after_i_ii": 279,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 3265.85,
+     "expected_pairs_L10": 381.09,
+     "distinct_repeats_L8plus": 903
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 23",
+   "notes": 4319,
+   "distribution": {
+    "notes": 4319,
+    "counts": {
+     "A": 1406,
+     "B": 56,
+     "C": 123,
+     "D": 414,
+     "E": 2123,
+     "F": 0,
+     "G": 197
+    },
+    "pct": {
+     "A": 32.6,
+     "B": 1.3,
+     "C": 2.8,
+     "D": 9.6,
+     "E": 49.2,
+     "F": 0.0,
+     "G": 4.6
+    },
+    "chi2": 16.7,
+    "chi2_p": 0.010441737213832734,
+    "tvd": 0.0176,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 49.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 90.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0176
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 646,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 188,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2612.98,
+     "expected_pairs_L10": 338.03,
+     "distinct_repeats_L8plus": 646
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Odyssey 24",
+   "notes": 6331,
+   "distribution": {
+    "notes": 6331,
+    "counts": {
+     "A": 2008,
+     "B": 74,
+     "C": 209,
+     "D": 657,
+     "E": 3087,
+     "F": 0,
+     "G": 296
+    },
+    "pct": {
+     "A": 31.7,
+     "B": 1.2,
+     "C": 3.3,
+     "D": 10.4,
+     "E": 48.8,
+     "F": 0.0,
+     "G": 4.7
+    },
+    "chi2": 17.51,
+    "chi2_p": 0.00758763812786173,
+    "tvd": 0.019,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.8,
+    "segments": 6,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 64.2,
+    "stability_criteria_met": true,
+    "tvd": 0.019
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1088,
+    "sieve_i_identical_core": 7,
+    "sieve_ii_formula_coverage": 14,
+    "testable_after_i_ii": 379,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 4769.57,
+     "expected_pairs_L10": 592.38,
+     "distinct_repeats_L8plus": 1088
+    },
+    "survivors": []
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [],
+ "notfreq_units": [],
+ "musical_units": [
+  "Iliad 10",
+  "Iliad 13",
+  "Odyssey 17"
+ ],
+ "survivors": [
+  {
+   "unit": "Iliad 10",
+   "phrase": "EEEEEEAEEAAEEAA",
+   "length": 15,
+   "occurrences": 3,
+   "first_source": "Iliad 10 ll.301-400 — ἐλθέμεν, ἔκ τε πυθέσθαι ἠέ φυλάσσονται νῆες θοαὶ πάρος",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3.26,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Iliad 10",
+   "phrase": "EEEEEEAEEAAEEA",
+   "length": 14,
+   "occurrences": 4,
+   "first_source": "Iliad 10 ll.301-400 — ἐλθέμεν, ἔκ τε πυθέσθαι ἠέ φυλάσσονται νῆες θοαὶ",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 9.29,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Iliad 13",
+   "phrase": "ADEBEBEEEAAAADEADAA",
+   "length": 19,
+   "occurrences": 2,
+   "first_source": "Iliad 13 ll.701-800 — αὐτὰρ Δηΐφοβόν τε βίην Ἑλένοιο ἄνακτος Ἀσιάδην Ἀδάμαντα",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.05,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Odyssey 17",
+   "phrase": "EDAAEBEEEEAE",
+   "length": 12,
+   "occurrences": 5,
+   "first_source": "Odyssey 17 ll.1-100 — με δαμάσσῃ στίβη ὑπηοίη· ἕκαθεν",
+   "hybrid": {
+    "verbatim_share": "2/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 90.85,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (latin_filter)"
+}

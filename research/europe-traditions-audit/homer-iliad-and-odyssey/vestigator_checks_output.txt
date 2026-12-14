@@ -1,0 +1,13 @@
+HOMER — VESTIGATOR CHECKS OUTPUT
+================================================================
+C1 PASS — book census 24 + 24: Iliad 24, Odyssey 24
+C2 PASS — line census of seated TEI: Iliad 15687 (common form 15693, parting -6), Odyssey 12107 (common form 12110, parting -3)
+C3 PASS — word / letter / type census: Iliad 111895 words, 552073 letters, 19822 folded types; Odyssey 87181 words, 427064 letters, 16137 types; total words 199076, letters 979137
+C4 PASS — epithet + repeated-line census: distinct repeated folded lines: Iliad 875, Odyssey 809; phrases (Il/Od): κορυθαίολος Ἕκτωρ 37/0; ἄναξ ἀνδρῶν Ἀγαμέμνων 35/0; γλαυκῶπις Ἀθήνη 28/50; πόδας ὠκὺς Ἀχιλλεύς 30/0; πολύμητις Ὀδυσσεύς 14/66; ῥοδοδάκτυλος Ἠώς 5/22; ἔπεα πτερόεντα 55/59; ὣς ἔφατο 11/0
+C5 PASS — digamma printed in seated TEI (H-24): ϝ count 0, Ϝ count 0 in both TEI files entire
+C6 PASS — corpus hashes seated: tlg0012.tlg001.perseus-grc2.xml 2043876 bytes sha256 16c9c6cf77748fc6a1cf7fa97fce788d1c71a61642271de02aaca7dadaa8f2bd; tlg0012.tlg002.perseus-grc2.xml 1558079 bytes sha256 afb9cf6d9f2d0ef1d44cf73192123dd002cf1138f87eea27fc816670adfce49a
+C7 PASS — RAW == RECONSTRUCTED streams: 144 streams (48 units x 3 readings) rebuilt from TEI and compared byte for byte
+C8 PASS — battery legs (no BUILT / key / NOT-freq unit): latin_filter: UNBUILT as a hidden ABC tune (latin_filter), built 0, key 0, notfreq 0, survivors 4, max TVD 0.0459; arm1_order: UNBUILT as a hidden ABC tune (arm1_order), built 0, key 0, notfreq 0, survivors 87, max TVD 0.0257; arm2_value: UNBUILT as a hidden ABC tune (arm2_value), built 0, key 0, notfreq 0, survivors 94, max TVD 0.0207
+C9 PASS — Pontifex agreements recomputed: Ὀδύσσεια=890; νόστος=890; Ὄλυμπος=890; θυμός=719; μῦθος=719; ἔπος=355; ἀοιδός=355; Ἀθήνη=76; Κρήτη=436; Ὅμηρος=488; Ἰλιάς=251; ACHILLES=HECTOR=69 (English ordinal)
+C10 PASS — opening and closing lines seated: Il.1.1 'μῆνιν ἄειδε θεὰ Πηληϊάδεω Ἀχιλῆος'; Il.24 last 'ὣς οἵ γʼ ἀμφίεπον τάφον Ἕκτορος ἱπποδάμοιο.'; Od.1.1 'ἄνδρα μοι ἔννεπε, μοῦσα, πολύτροπον, ὃς μάλα πολλὰ'; Od.24 last 'Μέντορι εἰδομένη ἠμὲν δέμας ἠδὲ καὶ αὐδήν.'
+VESTIGATOR SCORE: 10/10 PASS
