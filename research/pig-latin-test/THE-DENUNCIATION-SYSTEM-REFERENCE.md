@@ -249,3 +249,7 @@ denunciated form in any tongue is audit evidence.
 ---
 
 **Marked addition, 2026-12-14 (founder's question 14:32 EST):** the NARUQ / NARUTO mirror — weighed and calibrated at `mirror-phonetics/THE-NARUQ-NARUTO-MIRROR-SEAT.md`. Resemblance holds at the shared prefix NARU (4/5 seats), parts at the tail, at Japanese syllable law, and at the documented etymology (鳴門 strait → whirlpool → narutomaki → character); no reference in the record. Correspondence tier; boundary unchanged.
+
+---
+
+**Marked addition, 2026-12-14 (founder's observation 14:38 EST):** the WHIRLWIND / MAELSTROM seat — "whirlwind is a piece of a maelstrom" — weighed and calibrated at `mirror-phonetics/THE-WHIRLWIND-MAELSTROM-SEAT.md`. "Piece of" holds at the vortex architecture (one form, two fluids; nine letters each), parts at element, engine, current direction, and root (letter overlap 2 of 9); denunciation dismantles the action-head and leaves the medium standing entire in both compounds. Correspondence tier; boundary unchanged.

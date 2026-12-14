@@ -1,0 +1,112 @@
+{
+ "set": [
+  {
+   "term": "WHIRLWIND",
+   "denunciation": "IRLWINDWHAY",
+   "ordinal": 120,
+   "initial_letter_changed": true,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "WHIRL",
+   "denunciation": "IRLWHAY",
+   "ordinal": 70,
+   "initial_letter_changed": true,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "WIND",
+   "denunciation": "INDWAY",
+   "ordinal": 50,
+   "initial_letter_changed": true,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "MAELSTROM",
+   "denunciation": "AELSTROMMAY",
+   "ordinal": 116,
+   "initial_letter_changed": true,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "MAEL",
+   "denunciation": "AELMAY",
+   "ordinal": 31,
+   "initial_letter_changed": true,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "STROM",
+   "denunciation": "OMSTRAY",
+   "ordinal": 85,
+   "initial_letter_changed": true,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "MAALSTROOM",
+   "denunciation": "AALSTROOMMAY",
+   "ordinal": 127,
+   "initial_letter_changed": true,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "MAAL",
+   "denunciation": "AALMAY",
+   "ordinal": 27,
+   "initial_letter_changed": true,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "STROOM",
+   "denunciation": "OOMSTRAY",
+   "ordinal": 100,
+   "initial_letter_changed": true,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "WHIRLPOOL",
+   "denunciation": "IRLPOOLWHAY",
+   "ordinal": 128,
+   "initial_letter_changed": true,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "VORTEX",
+   "denunciation": "ORTEXVAY",
+   "ordinal": 104,
+   "initial_letter_changed": true,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  }
+ ],
+ "within_set_uniquely_decodable": 1.0,
+ "table_reference_forms_indexed": 13031,
+ "english_calibration_universal_program": 0.9841,
+ "decomposition": {
+  "WHIRL+WIND": 120,
+  "WHIRLWIND": 120,
+  "MAEL+STROM": 116,
+  "MAELSTROM": 116,
+  "MAAL+STROOM": 127,
+  "MAALSTROOM": 127
+ },
+ "letter_seats": {
+  "whirlwind_len": 9,
+  "maelstrom_len": 9,
+  "multiset_overlap": 2,
+  "shared_letters": [
+   "L",
+   "R"
+  ]
+ }
+}
