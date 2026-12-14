@@ -1,0 +1,136 @@
+{
+  "phi_illustrative": 42.29,
+  "style_from_wall_deg": 47.71,
+  "hour_angles_deg": {
+    "7": -70.09,
+    "8": -52.03,
+    "9": -36.49,
+    "10": -23.13,
+    "11": -11.21,
+    "12": 0.0,
+    "13": 11.21,
+    "14": 23.13,
+    "15": 36.49,
+    "16": 52.03,
+    "17": 70.09
+  },
+  "eot_samples_min": {
+    "42": -14.6,
+    "105": -0.2,
+    "172": -1.4,
+    "266": 8.4,
+    "355": 1.4
+  },
+  "eot_range_min": [
+    -14.6,
+    16.5
+  ],
+  "motto_weighings": {
+    "HORA CERTA HOMO INCERTVS": {
+      "ordinal": 250,
+      "agrippa": 993
+    },
+    "PLVS QVAM HERI MINVS QVAM CRAS": {
+      "ordinal": 333,
+      "agrippa": 1617
+    },
+    "POST TENEBRAS LVX RENATA": {
+      "ordinal": 271,
+      "agrippa": 1370
+    },
+    "ROTA FORTVNAE NVNQVAM STAT": {
+      "ordinal": 318,
+      "agrippa": 1585
+    }
+  },
+  "seats": {
+    "layers": 13,
+    "petal": 70,
+    "branches": 66,
+    "spare": 4,
+    "total": 140
+  },
+  "cleo_v3_petals": 76,
+  "familia_branches": 66,
+  "triads": 220,
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "Post, author, date, AI-render disclosure as briefed",
+      "verdict": "VERIFIED"
+    },
+    {
+      "id": "C2",
+      "claim": "Four mottos, grammar and translations sound",
+      "verdict": "VERIFIED"
+    },
+    {
+      "id": "C3",
+      "claim": "Mottos author's own composition, traditional inspiration",
+      "verdict": "DESCRIBED"
+    },
+    {
+      "id": "C4",
+      "claim": "POST TENEBRAS LVX lineage: Job 17:12 / Geneva motto, RENATA added",
+      "verdict": "VERIFIED"
+    },
+    {
+      "id": "C5",
+      "claim": "NVNQVAM and numquam both attested spellings",
+      "verdict": "VERIFIED"
+    },
+    {
+      "id": "C6",
+      "claim": "'A bunch of clich\u00e9s' charge",
+      "verdict": "PARTED"
+    },
+    {
+      "id": "C7",
+      "claim": "Vertical-dial geometry law (style 90-phi; tan theta = cos phi tan H)",
+      "verdict": "VERIFIED"
+    },
+    {
+      "id": "C8",
+      "claim": "Render shadow ~10:30 proves the dial accurate",
+      "verdict": "FAILS"
+    },
+    {
+      "id": "C9",
+      "claim": "Numerals VII-V plausible range for a south wall dial",
+      "verdict": "VERIFIED"
+    },
+    {
+      "id": "C10",
+      "claim": "Build intended by winter solstice 2027",
+      "verdict": "DESCRIBED"
+    },
+    {
+      "id": "C11",
+      "claim": "Ours: 13 layers / 70 petal / 66 branches / 4 spare / 140 total",
+      "verdict": "DESCRIBED"
+    },
+    {
+      "id": "C12",
+      "claim": "Layer-separation law keeps letter-offices non-colliding",
+      "verdict": "DESCRIBED"
+    },
+    {
+      "id": "C13",
+      "claim": "Ours as built, proven time/teaching instrument",
+      "verdict": "NOT-SEATED"
+    },
+    {
+      "id": "C14",
+      "claim": "Synergy wall dial (hour ring x petal courses) is buildable",
+      "verdict": "DESCRIBED"
+    }
+  ],
+  "tally": {
+    "VERIFIED": 6,
+    "DESCRIBED": 5,
+    "PARTED": 1,
+    "FAILS": 1,
+    "NOT-SEATED": 1
+  },
+  "pdf_pages": 9
+}
