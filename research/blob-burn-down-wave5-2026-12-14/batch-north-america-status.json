@@ -1,0 +1,58 @@
+[
+ {
+  "id": "W4-NA1-4a",
+  "parent_id": "W4-NA1-4",
+  "leg": "north-america",
+  "source": "north-america-s1-maya",
+  "status": "COMPLETE",
+  "terminal": true,
+  "evidence": "Station-distance census executed entire: offsets 0/236/326/576, all 16 ordered residues mod 584 computed; unique match for 9100 mod 584=340 is morning-last(236)->evening-last(576), 9100=15x584+340 (Closs 1977/Faulseit line); 50 exact occurrence-pairs in the 37960-day table, all that station type. Alternatives apart: 9100=35x260 exact; 24x365+340; 11x819+91. Aldana k'al rival located at publisher-metadata scale only, contents not crossed. Tier DERIVED unpromoted.",
+  "reasoning": "Arithmetic closure is unique; scribal intent remains reconstruction, so tier stays DERIVED and unpromoted.",
+  "gate": "Gate: reconstruction tier. Proof: uniqueness computed from canonical offsets; no page-24 label states intent; published rival reinterpretation exists at metadata scale.",
+  "lift": "Falsifier: seated reading attaching 9100 to different stations or revised offsets changing the residue census. Lift for intent: epigraphic/contextual evidence naming the interval's function.",
+  "successor": null,
+  "arsenal": "Vestigator gain-of-function: ordered station-residue census (16 residues, unique-match, occurrence-pair count) reusable for cyclic-table intervals; Tabvla denominators 584/260/365/819 apart."
+ },
+ {
+  "id": "W4-QB-NA4-3a",
+  "parent_id": "W4-QB-NA4-3",
+  "leg": "north-america",
+  "source": "north-america-s4-dine",
+  "status": "PARTED",
+  "terminal": true,
+  "evidence": "Provenance census executed: exact ~450 wording earliest located in Dept. of the Navy/Naval Historical Center fact sheet, Aug 1997 (Molnar); repeats Camp Lejeune Marines, Arizona Memory 2009, Military Times quoting NHHC, all downstream, no independent count. Against: Archives Prologue 211 original +26 alphabet, expanded 411 vocabulary and 44 alphabet, dictionary rev. 15 June 1945. 411+44=455 printed as DERIVED error-genesis hypothesis only; 1997 wording says original code and military terms, parting on both date and unit.",
+  "reasoning": "Claim is one 1997 sentence repeated, not a count; as stated it cannot stand beside 211 original or 411 final vocabulary. Census done, premise parts.",
+  "gate": "Gate: unit+date split (original-vs-final, vocabulary-vs-alphabet). Proof: dated 211/411/44 seats vs 1997 ~450 seat with repeats traced; falsifier would be a primary ~450 military-term count.",
+  "lift": "Lift: primary/declassified list counting ~450 military terms alphabet-excluded, or the 1997 sheet's source note showing its denominator.",
+  "successor": null,
+  "arsenal": "Calibration: provenance-chain dating (repeats are not witnesses) as Vestigator check; Tabvla vocabulary-vs-alphabet unit split in every total."
+ },
+ {
+  "id": "W4-QB-NA5-3a",
+  "parent_id": "W4-QB-NA5-3",
+  "leg": "north-america",
+  "source": "north-america-s5-lakota",
+  "status": "PARTED",
+  "terminal": true,
+  "evidence": "Ten-count denominator seated entire (Smithsonian exhibit/Teachers' Guide, 1700-1919, keeper/collector/location naming split; northern Lone Dog/Flame/Swan/Long Soldier/Major Bush, southern American Horse/Battiste Good/Cloud Shield/No Ears/Rosebud). Spans located apart: American Horse 1775-1878; Battiste Good annual 1700-01..1879-80 plus cyclic pages 900-1700 (MS 2372); Cloud Shield 1777-78..1878-79; Flame 1786-87..1876-77; Lone Dog 1800-01, 71 years; Long Soldier NMAI 11/6720 1798-1902 (copies to 1904/1906 apart); Major Bush to 1869-70, keeper unknown; No Ears 1759-1919 text-only, no pictograph (Greene & Thornton 2007:45); Rosebud 136 pictographs, span 1752-1887 vs 1752-3..1886-87 start coordinate parts by one winter. Swan span unlocated entire at published scale, printed unlocated, no count fabricated.",
+  "reasoning": "Uniform glyph census cannot complete: No Ears text-only, Major Bush collector-named/keeper unknown, Rosebud place-named/maker undocumented, Battiste Good mixes annual and cyclic units, Swan span unseated.",
+  "gate": "Gate: counting-unit split (glyph vs year-name vs cyclic page) + Swan span and Rosebud start-winter unseated. Proof: naming table and span seats in dossier; custodial holdings not crossed.",
+  "lift": "Lift: exhibit database per-count annual-entry rows seated entire incl. Swan, unit-split printed; falsifier: seated Swan span and holder-published Rosebud start-winter ruling.",
+  "successor": null,
+  "arsenal": "Tabvla denominator discipline: keeper/collector/location and glyph/text/cyclic splits per row; subset-8 vs exhibit-10 vs glyph-unit denominators never merged."
+ },
+ {
+  "id": "W4-QB-NA6-1a",
+  "parent_id": "W4-QB-NA6-1",
+  "leg": "north-america",
+  "source": "north-america-s6-haudenosaunee-anishinaabe",
+  "status": "PARTED",
+  "terminal": true,
+  "evidence": "Six-version denominator parts: Schaaf six (Newhouse, Chiefs 1900, Gibson 1899, Wallace 1946 compilation, Roy Buck, John C. Mohawk) vs published-accounts six (Hale 1883, Newhouse 1885, Buck 1892, Gibson/Chiefs, Hewitt 1928, Parker 1916). Divisions located per version: Hale two rites books +10 chapters, no 117; Buck/Hewitt 1892 narrative legend, no 117; Gibson-Hewitt narrative manuscript, no 117 located; 117-article presentation located only in Parker 1916 Newhouse/Chiefs line, Parker having reorganized Newhouse sections to resemble the U.S. Constitution; Wallace narrative compilation, Roy Buck/Mohawk contemporary seats, no per-version 117. Published editions only, custodial/oral authority not crossed.",
+  "reasoning": "117 is a property of one editorial presentation line, not a per-version constant, and 'the six versions' is two different denominators.",
+  "gate": "Gate: version denominator + editorial-division unit. Proof: both enumerations and per-version contents in dossier; projecting 117 onto Hale/Buck/Gibson would fabricate divisions they do not print.",
+  "lift": "Lift: holder-published concordance mapping each version's own divisions to the 117 articles. Falsifier: pre-Parker edition printing 117 numbered articles.",
+  "successor": null,
+  "arsenal": "Tabvla denominator-before-counting: two rival sixes apart; Vestigator editorial-provenance check (who divided, when) for article/clause counts."
+ }
+]
