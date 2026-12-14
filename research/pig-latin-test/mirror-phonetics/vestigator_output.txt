@@ -1,0 +1,14 @@
+transform: IMPORTED from pig_latin_test (parent dir on sys.path, as mirror_phonetics.py); not re-implemented
+PASS  V1 ordinal sums: CUCKOO=68; COCOA=37; MI'KMAQ=64; MI KMAQ=64; CACAO=23; PUFFS=68  (all match seat §III and results.json)
+PASS  V2 transform outputs vs results.json: CUCKOO->UCKOOCAY; COCOA->OCOACAY; MI'KMAQ->IKMAQMAY; MI KMAQ->IMAY AQKMAY; CACAO->ACAOCAY; PUFFS->UFFSPAY  (6/6 identical)
+PASS  V3 decodability: 6/6 distinct = 1.0000 (results.json 1.0)
+PASS  V4 collisions vs denunciation-table.csv: 0/6 collide; table 13145 data rows, 13031 distinct reference forms (results.json 13031)
+PASS  V5 initial-letter change: 6/6 changed (seat §IV claims 6/6)
+PASS  V6 apostrophe survival: 0/1 survive (MI'KMAQ->IKMAQMAY; seat §IV claims 0/1)
+PASS  V7 length deltas: CUCKOO +2; COCOA +2; MI'KMAQ +1; MI KMAQ +4; CACAO +2; PUFFS +2  (6/6 match results.json)
+PASS  V8 MI'KMAQ vs MI KMAQ distinction: IKMAQMAY != IMAY AQKMAY; ordinals 64 = 64 (denunciation distinguishes what the bank cannot)
+PASS  V9 founder's-addition weighings/transforms: MIK MAQ=64/IKMAY AQMAY; KIM CAM=50/IMKAY AMCAY; PADDY WHACK=96/ADDYPAY ACKWHAY; KNICK KNACK=88/ICKKNAY ACKKNAY; KIM=33/IMKAY; MIK=33/IKMAY; PADDY=50/ADDYPAY
+PASS  V10 reversal seats: MIK<->KIM reversal exact, 33=33; whole-string reversal QAMKIM != KIMCAM (mirror parts at the second beat)
+PASS  V11 addition collision PADDY=KIM CAM=50: PADDY=50; KIM CAM=50
+
+11/11 seats PASS
