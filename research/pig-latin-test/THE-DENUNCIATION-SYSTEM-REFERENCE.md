@@ -241,3 +241,7 @@ denunciated form in any tongue is audit evidence.
 ---
 
 **Marked addition, 2026-12-14 (founder's order 14:03 EST):** the mirror-phonetics seat — MI KMAQ / Cuckoo-for-Cocoa-Puffs — weighed and calibrated at `mirror-phonetics/THE-MIRROR-PHONETICS-SEAT.md`. Correspondence tier; boundary unchanged.
+
+---
+
+**Marked addition, 2026-12-14 (founder's observation 14:29 EST):** the QURAN / N IRAQ mirror second look — weighed and calibrated at `mirror-phonetics/THE-QURAN-N-IRAQ-MIRROR-SEAT.md`. Mirror holds in Latin dress (3/5 seats), parts in Arabic script (1/4) at hamza and ʿayn; QURAN/QUR'AN collide under denunciation (hamza mark destroyed). Correspondence tier; boundary unchanged.

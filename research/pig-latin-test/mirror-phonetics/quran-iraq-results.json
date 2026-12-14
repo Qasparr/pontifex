@@ -1,0 +1,107 @@
+{
+ "set": [
+  {
+   "term": "QURAN",
+   "denunciation": "ANQURAY",
+   "ordinal": 71,
+   "initial_letter_changed": true,
+   "apostrophe_in": false,
+   "apostrophe_out": false,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "QUR'AN",
+   "denunciation": "ANQURAY",
+   "ordinal": 71,
+   "initial_letter_changed": true,
+   "apostrophe_in": true,
+   "apostrophe_out": false,
+   "length_delta": 1,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "NARUQ",
+   "denunciation": "ARUQNAY",
+   "ordinal": 71,
+   "initial_letter_changed": true,
+   "apostrophe_in": false,
+   "apostrophe_out": false,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "N IRAQ",
+   "denunciation": "NAY IRAQWAY",
+   "ordinal": 59,
+   "initial_letter_changed": false,
+   "apostrophe_in": false,
+   "apostrophe_out": false,
+   "length_delta": 5,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "NIRAQ",
+   "denunciation": "IRAQNAY",
+   "ordinal": 59,
+   "initial_letter_changed": true,
+   "apostrophe_in": false,
+   "apostrophe_out": false,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "IRAQ",
+   "denunciation": "IRAQWAY",
+   "ordinal": 45,
+   "initial_letter_changed": false,
+   "apostrophe_in": false,
+   "apostrophe_out": false,
+   "length_delta": 3,
+   "collides_with_blacks_table": false
+  }
+ ],
+ "within_set_uniquely_decodable": 0.8333333333333334,
+ "table_reference_forms_indexed": 13031,
+ "english_calibration_universal_program": 0.9841,
+ "latin_mirror": {
+  "quran_reversed": "NARUQ",
+  "seat_matches_naruq_vs_niraq": 3,
+  "seats": 5,
+  "multiset_overlap_quran_niraq": 4
+ },
+ "arabic_mirror": {
+  "quran": "قرآن",
+  "quran_reversed": "نآرق",
+  "iraq": "عراق",
+  "seat_matches_exact": 1,
+  "seat_matches_alif_folded": 1,
+  "seats": 4,
+  "multiset_overlap_exact": 2,
+  "multiset_overlap_alif_folded": 3
+ },
+ "abjad": {
+  "قرآن": 351,
+  "عراق": 371,
+  "العراق": 402,
+  "breakdown_قرآن": {
+   "ق": 100,
+   "ر": 200,
+   "آ": 1,
+   "ن": 50
+  },
+  "breakdown_عراق": {
+   "ع": 70,
+   "ر": 200,
+   "ا": 1,
+   "ق": 100
+  },
+  "breakdown_العراق": {
+   "ا": 1,
+   "ل": 30,
+   "ع": 70,
+   "ر": 200,
+   "ق": 100
+  }
+ }
+}
