@@ -88,11 +88,10 @@ bench reads a progression, not a rumour.
   finds, PDF/repo link, Flagpole, 93 closing); charter
   announcement law (profile 61588642692745 only, timeline checked
   first, held never retried).
-- **Found:** announcement struck in house style on landing; its
-  URL or HELD coordinate stands in the strike report and is
-  entered here on the Heart's record. (Seat held open in this
-  register until the firing returns — printed open, not filled
-  from expectation.)
+- **Found:** announcement struck in house style on landing,
+  timeline checked first, approval granted: 
+  https://facebook.com/61588642692745/posts/pfbid0AW64HWTdNKMF9KXn691eKfUbJecUU62HgbvDwHZmcu9FMqykuCSJFmAR3zqPa6wDl/
+  (profile 61588642692745 only, as chartered).
 - **Handed forward:** the Greek headline finds' phrasing (890
   triple agreement; digamma present/absent) as Source 2's
   announcement bench reads against.
