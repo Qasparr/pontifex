@@ -1,0 +1,1232 @@
+{
+ "reading": "latin_filter",
+ "units": [
+  {
+   "unit": "Theogony block 1",
+   "notes": 1143,
+   "distribution": {
+    "notes": 1143,
+    "counts": {
+     "A": 405,
+     "B": 19,
+     "C": 37,
+     "D": 106,
+     "E": 519,
+     "F": 0,
+     "G": 57
+    },
+    "pct": {
+     "A": 35.4,
+     "B": 1.7,
+     "C": 3.2,
+     "D": 9.3,
+     "E": 45.4,
+     "F": 0.0,
+     "G": 5.0
+    },
+    "chi2": 33.59,
+    "chi2_p": 8.065997916081928e-06,
+    "tvd": 0.0432,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 45.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 22.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0432
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 52,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 4,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 126.83,
+     "expected_pairs_L10": 14.97,
+     "distinct_repeats_L8plus": 52
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 2",
+   "notes": 1189,
+   "distribution": {
+    "notes": 1189,
+    "counts": {
+     "A": 385,
+     "B": 19,
+     "C": 40,
+     "D": 101,
+     "E": 573,
+     "F": 0,
+     "G": 71
+    },
+    "pct": {
+     "A": 32.4,
+     "B": 1.6,
+     "C": 3.4,
+     "D": 8.5,
+     "E": 48.2,
+     "F": 0.0,
+     "G": 6.0
+    },
+    "chi2": 33.14,
+    "chi2_p": 9.850728131369096e-06,
+    "tvd": 0.0636,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 59.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0636
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 60,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 8,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 154.54,
+     "expected_pairs_L10": 18.79,
+     "distinct_repeats_L8plus": 60
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 3",
+   "notes": 1132,
+   "distribution": {
+    "notes": 1132,
+    "counts": {
+     "A": 366,
+     "B": 13,
+     "C": 31,
+     "D": 84,
+     "E": 579,
+     "F": 0,
+     "G": 59
+    },
+    "pct": {
+     "A": 32.3,
+     "B": 1.1,
+     "C": 2.7,
+     "D": 7.4,
+     "E": 51.1,
+     "F": 0.0,
+     "G": 5.2
+    },
+    "chi2": 41.36,
+    "chi2_p": 2.4588759237221236e-07,
+    "tvd": 0.0821,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 51.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 82.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0821
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 73,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 12,
+    "sieve_iii_control_survivors": 5,
+    "sieve_iv_word_carried": 5,
+    "collision_census": {
+     "expected_pairs_L8": 248.61,
+     "expected_pairs_L10": 34.88,
+     "distinct_repeats_L8plus": 73
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 4",
+   "notes": 1126,
+   "distribution": {
+    "notes": 1126,
+    "counts": {
+     "A": 362,
+     "B": 18,
+     "C": 19,
+     "D": 95,
+     "E": 581,
+     "F": 0,
+     "G": 51
+    },
+    "pct": {
+     "A": 32.1,
+     "B": 1.6,
+     "C": 1.7,
+     "D": 8.4,
+     "E": 51.6,
+     "F": 0.0,
+     "G": 4.5
+    },
+    "chi2": 58.01,
+    "chi2_p": 1.1391381143381741e-10,
+    "tvd": 0.0967,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 51.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 74.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0967
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 94,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 22,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 268.03,
+     "expected_pairs_L10": 38.42,
+     "distinct_repeats_L8plus": 94
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 5",
+   "notes": 1168,
+   "distribution": {
+    "notes": 1168,
+    "counts": {
+     "A": 384,
+     "B": 17,
+     "C": 28,
+     "D": 99,
+     "E": 572,
+     "F": 0,
+     "G": 68
+    },
+    "pct": {
+     "A": 32.9,
+     "B": 1.5,
+     "C": 2.4,
+     "D": 8.5,
+     "E": 49.0,
+     "F": 0.0,
+     "G": 5.8
+    },
+    "chi2": 40.55,
+    "chi2_p": 3.555411172678653e-07,
+    "tvd": 0.0709,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 49.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 64.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0709
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 75,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 8,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 186.95,
+     "expected_pairs_L10": 24.05,
+     "distinct_repeats_L8plus": 75
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 6",
+   "notes": 1150,
+   "distribution": {
+    "notes": 1150,
+    "counts": {
+     "A": 381,
+     "B": 19,
+     "C": 29,
+     "D": 113,
+     "E": 553,
+     "F": 0,
+     "G": 55
+    },
+    "pct": {
+     "A": 33.1,
+     "B": 1.7,
+     "C": 2.5,
+     "D": 9.8,
+     "E": 48.1,
+     "F": 0.0,
+     "G": 4.8
+    },
+    "chi2": 53.29,
+    "chi2_p": 1.0233601915349109e-09,
+    "tvd": 0.0755,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 48.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0755
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 66,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 11,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 160.41,
+     "expected_pairs_L10": 20.01,
+     "distinct_repeats_L8plus": 66
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 7",
+   "notes": 1189,
+   "distribution": {
+    "notes": 1189,
+    "counts": {
+     "A": 377,
+     "B": 23,
+     "C": 37,
+     "D": 101,
+     "E": 588,
+     "F": 0,
+     "G": 63
+    },
+    "pct": {
+     "A": 31.7,
+     "B": 1.9,
+     "C": 3.1,
+     "D": 8.5,
+     "E": 49.5,
+     "F": 0.0,
+     "G": 5.3
+    },
+    "chi2": 36.31,
+    "chi2_p": 2.3999065932290472e-06,
+    "tvd": 0.0758,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 49.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 66.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0758
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 74,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 19,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 181.96,
+     "expected_pairs_L10": 23.04,
+     "distinct_repeats_L8plus": 74
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 8",
+   "notes": 1183,
+   "distribution": {
+    "notes": 1183,
+    "counts": {
+     "A": 377,
+     "B": 18,
+     "C": 47,
+     "D": 96,
+     "E": 594,
+     "F": 0,
+     "G": 51
+    },
+    "pct": {
+     "A": 31.9,
+     "B": 1.5,
+     "C": 4.0,
+     "D": 8.1,
+     "E": 50.2,
+     "F": 0.0,
+     "G": 4.3
+    },
+    "chi2": 41.36,
+    "chi2_p": 2.4569766408054794e-07,
+    "tvd": 0.0803,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 50.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 72.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0803
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 74,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 12,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 212.59,
+     "expected_pairs_L10": 28.06,
+     "distinct_repeats_L8plus": 74
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 9",
+   "notes": 1188,
+   "distribution": {
+    "notes": 1188,
+    "counts": {
+     "A": 423,
+     "B": 22,
+     "C": 28,
+     "D": 101,
+     "E": 555,
+     "F": 0,
+     "G": 59
+    },
+    "pct": {
+     "A": 35.6,
+     "B": 1.9,
+     "C": 2.4,
+     "D": 8.5,
+     "E": 46.7,
+     "F": 0.0,
+     "G": 5.0
+    },
+    "chi2": 30.87,
+    "chi2_p": 2.6831421336861347e-05,
+    "tvd": 0.0486,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 46.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 47.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0486
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 68,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 7,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 178.24,
+     "expected_pairs_L10": 22.47,
+     "distinct_repeats_L8plus": 68
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 10",
+   "notes": 1122,
+   "distribution": {
+    "notes": 1122,
+    "counts": {
+     "A": 375,
+     "B": 19,
+     "C": 37,
+     "D": 101,
+     "E": 540,
+     "F": 0,
+     "G": 50
+    },
+    "pct": {
+     "A": 33.4,
+     "B": 1.7,
+     "C": 3.3,
+     "D": 9.0,
+     "E": 48.1,
+     "F": 0.0,
+     "G": 4.5
+    },
+    "chi2": 37.46,
+    "chi2_p": 1.4322470110971807e-06,
+    "tvd": 0.0677,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 48.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 54.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0677
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 56,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 5,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 155.97,
+     "expected_pairs_L10": 19.56,
+     "distinct_repeats_L8plus": 56
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 11",
+   "notes": 466,
+   "distribution": {
+    "notes": 466,
+    "counts": {
+     "A": 157,
+     "B": 10,
+     "C": 11,
+     "D": 45,
+     "E": 219,
+     "F": 0,
+     "G": 24
+    },
+    "pct": {
+     "A": 33.7,
+     "B": 2.1,
+     "C": 2.4,
+     "D": 9.7,
+     "E": 47.0,
+     "F": 0.0,
+     "G": 5.2
+    },
+    "chi2": 17.53,
+    "chi2_p": 0.007517878026157334,
+    "tvd": 0.0629,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 47.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 40.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0629
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 8,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 1,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 22.28,
+     "expected_pairs_L10": 2.66,
+     "distinct_repeats_L8plus": 8
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 0-6",
+   "notes": 1237,
+   "distribution": {
+    "notes": 1237,
+    "counts": {
+     "A": 454,
+     "B": 27,
+     "C": 51,
+     "D": 77,
+     "E": 546,
+     "F": 0,
+     "G": 82
+    },
+    "pct": {
+     "A": 36.7,
+     "B": 2.2,
+     "C": 4.1,
+     "D": 6.2,
+     "E": 44.1,
+     "F": 0.0,
+     "G": 6.6
+    },
+    "chi2": 33.93,
+    "chi2_p": 6.93028768909374e-06,
+    "tvd": 0.0699,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 44.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 8.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0699
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 55,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 4,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 134.89,
+     "expected_pairs_L10": 15.54,
+     "distinct_repeats_L8plus": 55
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 7-12",
+   "notes": 1264,
+   "distribution": {
+    "notes": 1264,
+    "counts": {
+     "A": 474,
+     "B": 37,
+     "C": 38,
+     "D": 83,
+     "E": 568,
+     "F": 0,
+     "G": 64
+    },
+    "pct": {
+     "A": 37.5,
+     "B": 2.9,
+     "C": 3.0,
+     "D": 6.6,
+     "E": 44.9,
+     "F": 0.0,
+     "G": 5.1
+    },
+    "chi2": 30.4,
+    "chi2_p": 3.30013400989575e-05,
+    "tvd": 0.0585,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 44.9,
+    "segments": 4,
+    "segment_agreement_pct": 75.0,
+    "tonal_concentration_pct": 21.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0585
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 71,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 7,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 182.66,
+     "expected_pairs_L10": 22.46,
+     "distinct_repeats_L8plus": 71
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 13-21",
+   "notes": 1197,
+   "distribution": {
+    "notes": 1197,
+    "counts": {
+     "A": 460,
+     "B": 48,
+     "C": 39,
+     "D": 68,
+     "E": 507,
+     "F": 0,
+     "G": 75
+    },
+    "pct": {
+     "A": 38.4,
+     "B": 4.0,
+     "C": 3.3,
+     "D": 5.7,
+     "E": 42.4,
+     "F": 0.0,
+     "G": 6.3
+    },
+    "chi2": 77.9,
+    "chi2_p": 9.713780250448806e-15,
+    "tvd": 0.0932,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 42.4,
+    "segments": 4,
+    "segment_agreement_pct": 75.0,
+    "tonal_concentration_pct": 25.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0932
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 46,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 7,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 117.43,
+     "expected_pairs_L10": 13.28,
+     "distinct_repeats_L8plus": 46
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 22-30",
+   "notes": 1143,
+   "distribution": {
+    "notes": 1143,
+    "counts": {
+     "A": 405,
+     "B": 42,
+     "C": 49,
+     "D": 68,
+     "E": 513,
+     "F": 0,
+     "G": 66
+    },
+    "pct": {
+     "A": 35.4,
+     "B": 3.7,
+     "C": 4.3,
+     "D": 5.9,
+     "E": 44.9,
+     "F": 0.0,
+     "G": 5.8
+    },
+    "chi2": 53.47,
+    "chi2_p": 9.432042962163486e-10,
+    "tvd": 0.0653,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 44.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 31.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0653
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 49,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 5,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 107.37,
+     "expected_pairs_L10": 12.16,
+     "distinct_repeats_L8plus": 49
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 31-38",
+   "notes": 1239,
+   "distribution": {
+    "notes": 1239,
+    "counts": {
+     "A": 415,
+     "B": 38,
+     "C": 57,
+     "D": 82,
+     "E": 585,
+     "F": 0,
+     "G": 62
+    },
+    "pct": {
+     "A": 33.5,
+     "B": 3.1,
+     "C": 4.6,
+     "D": 6.6,
+     "E": 47.2,
+     "F": 0.0,
+     "G": 5.0
+    },
+    "chi2": 35.33,
+    "chi2_p": 3.717889098769882e-06,
+    "tvd": 0.0356,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 47.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 40.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0356
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 48,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 7,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 152.41,
+     "expected_pairs_L10": 18.09,
+     "distinct_repeats_L8plus": 48
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 39-49",
+   "notes": 1147,
+   "distribution": {
+    "notes": 1147,
+    "counts": {
+     "A": 404,
+     "B": 43,
+     "C": 43,
+     "D": 75,
+     "E": 522,
+     "F": 0,
+     "G": 60
+    },
+    "pct": {
+     "A": 35.2,
+     "B": 3.7,
+     "C": 3.7,
+     "D": 6.5,
+     "E": 45.5,
+     "F": 0.0,
+     "G": 5.2
+    },
+    "chi2": 44.54,
+    "chi2_p": 5.787303098321173e-08,
+    "tvd": 0.0531,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 45.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 40.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0531
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 60,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 12,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 118.7,
+     "expected_pairs_L10": 13.75,
+     "distinct_repeats_L8plus": 60
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 50-57",
+   "notes": 1212,
+   "distribution": {
+    "notes": 1212,
+    "counts": {
+     "A": 427,
+     "B": 40,
+     "C": 65,
+     "D": 67,
+     "E": 541,
+     "F": 0,
+     "G": 72
+    },
+    "pct": {
+     "A": 35.2,
+     "B": 3.3,
+     "C": 5.4,
+     "D": 5.5,
+     "E": 44.6,
+     "F": 0.0,
+     "G": 5.9
+    },
+    "chi2": 68.67,
+    "chi2_p": 7.662307876370486e-13,
+    "tvd": 0.0719,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 44.6,
+    "segments": 4,
+    "segment_agreement_pct": 75.0,
+    "tonal_concentration_pct": 23.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0719
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 57,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 4,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 112.13,
+     "expected_pairs_L10": 12.46,
+     "distinct_repeats_L8plus": 57
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 58-66",
+   "notes": 1247,
+   "distribution": {
+    "notes": 1247,
+    "counts": {
+     "A": 474,
+     "B": 44,
+     "C": 43,
+     "D": 84,
+     "E": 528,
+     "F": 0,
+     "G": 74
+    },
+    "pct": {
+     "A": 38.0,
+     "B": 3.5,
+     "C": 3.4,
+     "D": 6.7,
+     "E": 42.3,
+     "F": 0.0,
+     "G": 5.9
+    },
+    "chi2": 55.58,
+    "chi2_p": 3.5414244234612823e-10,
+    "tvd": 0.0828,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 42.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 22.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0828
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 50,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 2,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 119.71,
+     "expected_pairs_L10": 13.33,
+     "distinct_repeats_L8plus": 50
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 67-76",
+   "notes": 1116,
+   "distribution": {
+    "notes": 1116,
+    "counts": {
+     "A": 419,
+     "B": 39,
+     "C": 41,
+     "D": 60,
+     "E": 486,
+     "F": 0,
+     "G": 71
+    },
+    "pct": {
+     "A": 37.5,
+     "B": 3.5,
+     "C": 3.7,
+     "D": 5.4,
+     "E": 43.5,
+     "F": 0.0,
+     "G": 6.4
+    },
+    "chi2": 56.64,
+    "chi2_p": 2.1610065714746045e-10,
+    "tvd": 0.0843,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 22.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0843
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 52,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 11,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 110.02,
+     "expected_pairs_L10": 12.68,
+     "distinct_repeats_L8plus": 52
+    },
+    "survivors": [
+     {
+      "phrase": "EEEEEEEE",
+      "length": 8,
+      "occurrences": 9,
+      "first_source": "Orphic block 67-76 quarter 2 — σεμνὴ Φερσεφόνη λέκτροις ἱεροῖς Ζηνὸς",
+      "hybrid": {
+       "verbatim_share": "2/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 110.02,
+        "letter_shuffle_max": 7,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 77-87",
+   "notes": 1177,
+   "distribution": {
+    "notes": 1177,
+    "counts": {
+     "A": 448,
+     "B": 29,
+     "C": 42,
+     "D": 49,
+     "E": 524,
+     "F": 0,
+     "G": 85
+    },
+    "pct": {
+     "A": 38.1,
+     "B": 2.5,
+     "C": 3.6,
+     "D": 4.2,
+     "E": 44.5,
+     "F": 0.0,
+     "G": 7.2
+    },
+    "chi2": 58.44,
+    "chi2_p": 9.332065765455823e-11,
+    "tvd": 0.0867,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 44.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 9.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0867
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 65,
+    "sieve_i_identical_core": 0,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 6,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 160.85,
+     "expected_pairs_L10": 19.85,
+     "distinct_repeats_L8plus": 65
+    },
+    "survivors": []
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [
+  "Theogony block 2",
+  "Theogony block 3",
+  "Theogony block 4",
+  "Theogony block 5",
+  "Theogony block 7",
+  "Theogony block 8",
+  "Theogony block 10"
+ ],
+ "notfreq_units": [],
+ "musical_units": [
+  "Orphic block 67-76"
+ ],
+ "survivors": [
+  {
+   "unit": "Orphic block 67-76",
+   "phrase": "EEEEEEEE",
+   "length": 8,
+   "occurrences": 9,
+   "first_source": "Orphic block 67-76 quarter 2 — σεμνὴ Φερσεφόνη λέκτροις ἱεροῖς Ζηνὸς",
+   "hybrid": {
+    "verbatim_share": "2/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 110.02,
+     "letter_shuffle_max": 7,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (latin_filter)"
+}

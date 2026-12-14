@@ -1,0 +1,138 @@
+HESIOD AND THE ORPHIC HYMNS — ABC BATTERY (three readings)
+================================================================
+Units: 21 ~100-line blocks (11 Theogony + 10 Orphic). Corpora as seated in CORPUS-SEAT.md.
+Chi-square witness threshold p < 2.38e-03 (Bonferroni 0.05/21); TVD floor 0.1; controls seed 777.
+Frequency Court seat: the companion corpus's pooled frequencies, pushed through the same reading.
+
+#### LATIN-FILTER (form of record) ####
+Pooled theogony: 12056 notes · A 33.1% · B 1.6% · C 2.9% · D 8.6% · E 48.7% · F 0.0% · G 5.0%
+Pooled orphic: 11979 notes · A 36.6% · B 3.2% · C 3.9% · D 6.0% · E 44.4% · F 0.0% · G 5.9%
+- Theogony block 1: 1143 notes · TVD 0.0432 GREEK FREQUENCY · NO KEY (conc 22.8%) · PROSE REPEATS ONLY (reps 52, survivors 0)
+- Theogony block 2: 1189 notes · TVD 0.0636 GREEK FREQUENCY · KEY HOLDS (conc 59.2%) · PROSE REPEATS ONLY (reps 60, survivors 0)
+- Theogony block 3: 1132 notes · TVD 0.0821 GREEK FREQUENCY · KEY HOLDS (conc 82.2%) · PROSE REPEATS ONLY (reps 73, survivors 0)
+- Theogony block 4: 1126 notes · TVD 0.0967 GREEK FREQUENCY · KEY HOLDS (conc 74.6%) · PROSE REPEATS ONLY (reps 94, survivors 0)
+- Theogony block 5: 1168 notes · TVD 0.0709 GREEK FREQUENCY · KEY HOLDS (conc 64.3%) · PROSE REPEATS ONLY (reps 75, survivors 0)
+- Theogony block 6: 1150 notes · TVD 0.0755 GREEK FREQUENCY · NO KEY (conc 48.9%) · PROSE REPEATS ONLY (reps 66, survivors 0)
+- Theogony block 7: 1189 notes · TVD 0.0758 GREEK FREQUENCY · KEY HOLDS (conc 66.6%) · PROSE REPEATS ONLY (reps 74, survivors 0)
+- Theogony block 8: 1183 notes · TVD 0.0803 GREEK FREQUENCY · KEY HOLDS (conc 72.1%) · PROSE REPEATS ONLY (reps 74, survivors 0)
+- Theogony block 9: 1188 notes · TVD 0.0486 GREEK FREQUENCY · NO KEY (conc 47.3%) · PROSE REPEATS ONLY (reps 68, survivors 0)
+- Theogony block 10: 1122 notes · TVD 0.0677 GREEK FREQUENCY · KEY HOLDS (conc 54.8%) · PROSE REPEATS ONLY (reps 56, survivors 0)
+- Theogony block 11: 466 notes · TVD 0.0629 GREEK FREQUENCY · NO KEY (conc 40.9%) · PROSE REPEATS ONLY (reps 8, survivors 0)
+- Orphic block 0-6: 1237 notes · TVD 0.0699 GREEK FREQUENCY · NO KEY (conc 8.1%) · PROSE REPEATS ONLY (reps 55, survivors 0)
+- Orphic block 7-12: 1264 notes · TVD 0.0585 GREEK FREQUENCY · NO KEY (conc 21.6%) · PROSE REPEATS ONLY (reps 71, survivors 0)
+- Orphic block 13-21: 1197 notes · TVD 0.0932 GREEK FREQUENCY · NO KEY (conc 25.3%) · PROSE REPEATS ONLY (reps 46, survivors 0)
+- Orphic block 22-30: 1143 notes · TVD 0.0653 GREEK FREQUENCY · NO KEY (conc 31.5%) · PROSE REPEATS ONLY (reps 49, survivors 0)
+- Orphic block 31-38: 1239 notes · TVD 0.0356 GREEK FREQUENCY · NO KEY (conc 40.7%) · PROSE REPEATS ONLY (reps 48, survivors 0)
+- Orphic block 39-49: 1147 notes · TVD 0.0531 GREEK FREQUENCY · NO KEY (conc 40.1%) · PROSE REPEATS ONLY (reps 60, survivors 0)
+- Orphic block 50-57: 1212 notes · TVD 0.0719 GREEK FREQUENCY · NO KEY (conc 23.3%) · PROSE REPEATS ONLY (reps 57, survivors 0)
+- Orphic block 58-66: 1247 notes · TVD 0.0828 GREEK FREQUENCY · NO KEY (conc 22.9%) · PROSE REPEATS ONLY (reps 50, survivors 0)
+- Orphic block 67-76: 1116 notes · TVD 0.0843 GREEK FREQUENCY · NO KEY (conc 22.1%) · MUSICAL PHRASE (reps 52, survivors 1)
+- Orphic block 77-87: 1177 notes · TVD 0.0867 GREEK FREQUENCY · NO KEY (conc 9.9%) · PROSE REPEATS ONLY (reps 65, survivors 0)
+READING VERDICT: UNBUILT as a hidden ABC tune (latin_filter)
+  key-holds: 7; not-frequency: 0; musical-phrase units: 1; survivors total: 1
+  SURVIVOR [Orphic block 67-76] EEEEEEEE len 8 x9 — Orphic block 67-76 quarter 2 — σεμνὴ Φερσεφόνη λέκτροις ἱεροῖς Ζηνὸς
+    HYBRID — verbatim share: 2/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 110.02 (baseline: letter-shuffle max 7, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+
+#### ARM 1 · ORDER (Greek alphabetic order) ####
+Pooled theogony: 36945 notes · A 22.7% · B 12.9% · C 12.0% · D 12.6% · E 21.0% · F 12.8% · G 5.9%
+Pooled orphic: 40125 notes · A 23.7% · B 14.0% · C 12.8% · D 12.4% · E 18.2% · F 13.6% · G 5.2%
+- Theogony block 1: 3536 notes · TVD 0.0269 GREEK FREQUENCY · NO KEY (conc 89.4%) · MUSICAL PHRASE (reps 54, survivors 1)
+- Theogony block 2: 3613 notes · TVD 0.046 GREEK FREQUENCY · NO KEY (conc 96.2%) · MUSICAL PHRASE (reps 53, survivors 1)
+- Theogony block 3: 3474 notes · TVD 0.0504 GREEK FREQUENCY · NO KEY (conc 72.9%) · PROSE REPEATS ONLY (reps 38, survivors 0)
+- Theogony block 4: 3505 notes · TVD 0.053 GREEK FREQUENCY · NO KEY (conc 72.1%) · MUSICAL PHRASE (reps 33, survivors 1)
+- Theogony block 5: 3567 notes · TVD 0.0394 GREEK FREQUENCY · NO KEY (conc 64.8%) · MUSICAL PHRASE (reps 47, survivors 1)
+- Theogony block 6: 3578 notes · TVD 0.0359 GREEK FREQUENCY · NO KEY (conc 28.4%) · MUSICAL PHRASE (reps 53, survivors 1)
+- Theogony block 7: 3551 notes · TVD 0.0527 GREEK FREQUENCY · NO KEY (conc 85.6%) · PROSE REPEATS ONLY (reps 56, survivors 0)
+- Theogony block 8: 3591 notes · TVD 0.0435 GREEK FREQUENCY · NO KEY (conc 79.9%) · PROSE REPEATS ONLY (reps 52, survivors 0)
+- Theogony block 9: 3602 notes · TVD 0.0338 GREEK FREQUENCY · NO KEY (conc 79.8%) · MUSICAL PHRASE (reps 62, survivors 2)
+- Theogony block 10: 3490 notes · TVD 0.0293 GREEK FREQUENCY · NO KEY (conc 17.3%) · PROSE REPEATS ONLY (reps 62, survivors 0)
+- Theogony block 11: 1438 notes · TVD 0.0316 GREEK FREQUENCY · NO KEY (conc 0.5%) · MUSICAL PHRASE (reps 16, survivors 1)
+- Orphic block 0-6: 3904 notes · TVD 0.0413 GREEK FREQUENCY · NO KEY (conc 11.1%) · PROSE REPEATS ONLY (reps 51, survivors 0)
+- Orphic block 7-12: 4121 notes · TVD 0.0285 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 62, survivors 0)
+- Orphic block 13-21: 4045 notes · TVD 0.0429 GREEK FREQUENCY · NO KEY (conc 48.0%) · PROSE REPEATS ONLY (reps 62, survivors 0)
+- Orphic block 22-30: 3889 notes · TVD 0.0396 GREEK FREQUENCY · NO KEY (conc 18.8%) · MUSICAL PHRASE (reps 62, survivors 1)
+- Orphic block 31-38: 4150 notes · TVD 0.0256 GREEK FREQUENCY · NO KEY (conc 29.3%) · PROSE REPEATS ONLY (reps 50, survivors 0)
+- Orphic block 39-49: 3826 notes · TVD 0.0389 GREEK FREQUENCY · NO KEY (conc 21.9%) · PROSE REPEATS ONLY (reps 68, survivors 0)
+- Orphic block 50-57: 4173 notes · TVD 0.0497 GREEK FREQUENCY · NO KEY (conc 5.2%) · PROSE REPEATS ONLY (reps 63, survivors 0)
+- Orphic block 58-66: 4196 notes · TVD 0.0493 GREEK FREQUENCY · NO KEY (conc 41.3%) · PROSE REPEATS ONLY (reps 71, survivors 0)
+- Orphic block 67-76: 3841 notes · TVD 0.0462 GREEK FREQUENCY · NO KEY (conc 51.5%) · PROSE REPEATS ONLY (reps 53, survivors 0)
+- Orphic block 77-87: 3980 notes · TVD 0.045 GREEK FREQUENCY · NO KEY (conc 19.1%) · PROSE REPEATS ONLY (reps 52, survivors 0)
+READING VERDICT: UNBUILT as a hidden ABC tune (arm1_order)
+  key-holds: 0; not-frequency: 0; musical-phrase units: 8; survivors total: 9
+  SURVIVOR [Theogony block 1] ADADFEBAF len 9 x5 — Theogony block 1 quarter 2 — ἐντὸς Ὀλύμπου,
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 0.62 (baseline: letter-shuffle max 2, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Theogony block 2] AFCAFAFADEECAEF len 15 x2 — Theogony block 2 quarter 1 — Οὐρανοῦ ἀστερόεντος,
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Theogony block 4] DGDEABEABC len 10 x3 — Theogony block 4 quarter 1 — ἀγελείης. ἣ δὲ Χίμαιραν
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 0.07 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Theogony block 5] EECABAFCAFAFADEECAEFEA len 22 x2 — Theogony block 5 quarter 3 — τε καὶ Οὐρανοῦ ἀστερόεντος,
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Theogony block 6] AFGEABDAFACCBABD len 16 x2 — Theogony block 6 quarter 3 — θνητοῖς ἀνθρώποισι,
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Theogony block 9] DEEFAABFEDECABA len 15 x2 — Theogony block 9 quarter 2 — ἐπεστενάχιζε δὲ γαῖα.
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Theogony block 9] FCABGDGCADEADFFGDB len 18 x2 — Theogony block 9 quarter 4 — ἀνάσσειν Γαίης φραδμοσύνῃσιν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Theogony block 11] AFEAAEABDEBBEBCEDA len 18 x2 — Theogony block 11 quarter 1 — Φαέθοντα, θεοῖς ἐπιείκελον
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Orphic block 22-30] DBFACADDAEEF len 12 x3 — Orphic block 22-30 quarter 1 — νηυσὶν ἀγαλλομένη,
+    HYBRID — verbatim share: 0/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+
+#### ARM 2 · VALUE (Greek isopsephy) ####
+Pooled theogony: 36945 notes · A 27.8% · B 12.4% · C 15.0% · D 10.1% · E 15.2% · F 10.1% · G 9.3%
+Pooled orphic: 40125 notes · A 27.9% · B 14.0% · C 16.1% · D 9.2% · E 14.2% · F 8.5% · G 10.1%
+- Theogony block 1: 3536 notes · TVD 0.0264 GREEK FREQUENCY · NO KEY (conc 64.6%) · MUSICAL PHRASE (reps 48, survivors 1)
+- Theogony block 2: 3613 notes · TVD 0.0532 GREEK FREQUENCY · NO KEY (conc 39.0%) · MUSICAL PHRASE (reps 50, survivors 1)
+- Theogony block 3: 3474 notes · TVD 0.048 GREEK FREQUENCY · NO KEY (conc 39.9%) · PROSE REPEATS ONLY (reps 43, survivors 0)
+- Theogony block 4: 3505 notes · TVD 0.0408 GREEK FREQUENCY · NO KEY (conc 24.7%) · MUSICAL PHRASE (reps 43, survivors 2)
+- Theogony block 5: 3567 notes · TVD 0.0348 GREEK FREQUENCY · NO KEY (conc 28.5%) · MUSICAL PHRASE (reps 49, survivors 1)
+- Theogony block 6: 3578 notes · TVD 0.0289 GREEK FREQUENCY · NO KEY (conc 2.2%) · MUSICAL PHRASE (reps 48, survivors 1)
+- Theogony block 7: 3551 notes · TVD 0.0561 GREEK FREQUENCY · NO KEY (conc 45.8%) · PROSE REPEATS ONLY (reps 54, survivors 0)
+- Theogony block 8: 3591 notes · TVD 0.0555 GREEK FREQUENCY · NO KEY (conc 41.2%) · PROSE REPEATS ONLY (reps 56, survivors 0)
+- Theogony block 9: 3602 notes · TVD 0.0352 GREEK FREQUENCY · NO KEY (conc 26.1%) · MUSICAL PHRASE (reps 66, survivors 6)
+- Theogony block 10: 3490 notes · TVD 0.0442 GREEK FREQUENCY · NO KEY (conc 53.2%) · PROSE REPEATS ONLY (reps 61, survivors 0)
+- Theogony block 11: 1438 notes · TVD 0.0316 GREEK FREQUENCY · NO KEY (conc 45.4%) · PROSE REPEATS ONLY (reps 13, survivors 0)
+- Orphic block 0-6: 3904 notes · TVD 0.0405 GREEK FREQUENCY · NO KEY (conc 80.5%) · PROSE REPEATS ONLY (reps 49, survivors 0)
+- Orphic block 7-12: 4121 notes · TVD 0.0331 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 57, survivors 0)
+- Orphic block 13-21: 4045 notes · TVD 0.0411 GREEK FREQUENCY · NO KEY (conc 10.9%) · PROSE REPEATS ONLY (reps 61, survivors 0)
+- Orphic block 22-30: 3889 notes · TVD 0.0408 GREEK FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 67, survivors 1)
+- Orphic block 31-38: 4150 notes · TVD 0.0334 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 60, survivors 0)
+- Orphic block 39-49: 3826 notes · TVD 0.0391 GREEK FREQUENCY · NO KEY (conc 19.4%) · PROSE REPEATS ONLY (reps 67, survivors 0)
+- Orphic block 50-57: 4173 notes · TVD 0.0506 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 62, survivors 0)
+- Orphic block 58-66: 4196 notes · TVD 0.047 GREEK FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 75, survivors 2)
+- Orphic block 67-76: 3841 notes · TVD 0.049 GREEK FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 55, survivors 0)
+- Orphic block 77-87: 3980 notes · TVD 0.038 GREEK FREQUENCY · NO KEY (conc 30.4%) · PROSE REPEATS ONLY (reps 50, survivors 0)
+READING VERDICT: UNBUILT as a hidden ABC tune (arm2_value)
+  key-holds: 0; not-frequency: 0; musical-phrase units: 8; survivors total: 15
+  SURVIVOR [Theogony block 1] GDGBAECGA len 9 x5 — Theogony block 1 quarter 2 — ἐντὸς Ὀλύμπου,
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 0.71 (baseline: letter-shuffle max 2, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Theogony block 2] GABAAGAADFEBGEA len 15 x2 — Theogony block 2 quarter 1 — Οὐρανοῦ ἀστερόεντος,
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Theogony block 4] DADEECEACBA len 11 x3 — Theogony block 4 quarter 1 — ἀγελείης. ἣ δὲ Χίμαιραν
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Theogony block 4] AEAEECABGCDCA len 13 x2 — Theogony block 4 quarter 2 — πείρασιν ἐν μεγάλοις παγχρύσεα
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Theogony block 5] FEFACGABAAGAADFEBGEAF len 21 x2 — Theogony block 5 quarter 3 — τε καὶ Οὐρανοῦ ἀστερόεντος,
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Theogony block 6] BAAFGCDAABBBCGCD len 16 x2 — Theogony block 6 quarter 3 — θνητοῖς ἀνθρώποισι,
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Theogony block 9] BEDCEDCADFECABAD len 16 x2 — Theogony block 9 quarter 2 — θεσπεσίῃς κεφαλῇσιν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Theogony block 9] AABBGFEDAA len 10 x3 — Theogony block 9 quarter 2 — συνιέμεν, ἄλλοτε δʼ αὖτε
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 0.12 (baseline: letter-shuffle max 2, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Theogony block 9] ABBGFEDAA len 9 x5 — Theogony block 9 quarter 2 — ἄλλοτε δʼ αὖτε
+    HYBRID — verbatim share: 2/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 0.7 (baseline: letter-shuffle max 2, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Theogony block 9] ABBGFEDA len 8 x6 — Theogony block 9 quarter 2 — ἄλλοτε δʼ αὖτε
+    HYBRID — verbatim share: 5/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 4.14 (baseline: letter-shuffle max 3, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Theogony block 9] DFEAAECGEDECACA len 15 x2 — Theogony block 9 quarter 2 — ἐπεστενάχιζε δὲ γαῖα.
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Theogony block 9] ACACADCBADEGDAAADC len 18 x2 — Theogony block 9 quarter 4 — ἀνάσσειν Γαίης φραδμοσύνῃσιν
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Orphic block 22-30] DCAACABBGEEA len 12 x3 — Orphic block 22-30 quarter 1 — νηυσὶν ἀγαλλομένη,
+    HYBRID — verbatim share: 0/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Orphic block 58-66] BAGCAFAFBAFAAEC len 15 x2 — Orphic block 58-66 quarter 1 — πάντων οἴηκα κρατύνεις.
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Orphic block 58-66] CBGADADCFAC len 11 x3 — Orphic block 58-66 quarter 2 — χαίρουσα δικαίοις,
+    HYBRID — verbatim share: 0/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+
+WROTE abc_battery_output.txt + per-reading JSON + data/streams/ (RAW == RECONSTRUCTED)

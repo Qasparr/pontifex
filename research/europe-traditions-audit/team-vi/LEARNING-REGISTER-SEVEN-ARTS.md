@@ -64,6 +64,25 @@ bench reads a progression, not a rumour.
   coordinate for every later Greek seat (Hesiod, Septuagint read
   against it); QB1-1…QB1-6, QA1-1, QA1-2 queued (§VIII).
 
+### Source 2 — Hesiod's Theogony and the Orphic Hymns
+- **Read:** Source 1 entire as neighbour seat (counting-law
+  parting, companion-pool form, QB1-5 "Hesiod bridge" queued —
+  this strike cross-references it at HO-34, does not absorb
+  it); charter Source 2 reasoning.
+- **Found:** Hesiod seated clean first road (PerseusDL TEI,
+  Evelyn-White 1914, hashed): Theogony 1,042 elements against
+  common 1,022 (+20 lettered 929a–929t), Works witness 831
+  against 828 (+3). Orphic road failed at its coordinate —
+  PerseusDL carries no Orphica seat (404), First1KGreek only
+  Fragmenta — and seated from Abel 1885 via Greek Wikisource
+  proofread pages: proem + 87 hymns, 1,066 lines, fumigation
+  rubrics 78 of 87, hashed entire. Digamma 0 in all three
+  files.
+- **Handed forward:** the failed-road printing as standing
+  form (a 404 is a coordinate, not an embarrassment); Abel-
+  scoped counting for every later Orphic seat; QB2-1…QB2-6
+  queued (§VIII).
+
 ## II. LOGICA — the courts, and the law of mixed survivors
 
 ### Source 1 — Homer
@@ -81,6 +100,23 @@ bench reads a progression, not a rumour.
   formulaic corpora — the identical-core verbatim share alone
   over-prints residue where inflection is the diction's law.
 
+### Source 2 — Hesiod and the Orphic Hymns
+- **Read:** HYBRID law and Source 1's survivor accounting;
+  gate-proof order.
+- **Found:** tally VERIFIED 16 · PARTED 15 · DESCRIBED 1 ·
+  NOT-SEATED 1 · FAILS 3 of 36. 25 ABC survivors decomposed
+  and read entire; residue none surviving; no-catch gate with
+  rule, evidence, falsifier (ABC-ANALYSIS §IV). HO-36
+  NOT-SEATED with falsifier; HO-16/HO-32/HO-35 FAILS with
+  re-runnable checks. Vestigator C4 first run failed on the
+  desk's own search-key spelling (Οὐρανία for Οὐρανίη) —
+  failure and repair printed in VESTIGATOR-REPORT, marked
+  never vanished.
+- **Handed forward:** the counted-zero as proof form
+  (Πανδωρ- 0 in Theogony / 1 in Works, HO-11) for paired-
+  telling claims; check-key spelling audited against the
+  text's dialect forms before a FAIL is read as a finding.
+
 ## III. RHETORICA — the program's voice
 
 ### Source 1 — Homer
@@ -96,6 +132,19 @@ bench reads a progression, not a rumour.
   triple agreement; digamma present/absent) as Source 2's
   announcement bench reads against.
 
+### Source 2 — Hesiod and the Orphic Hymns
+- **Read:** Source 1 announcement shape and headline phrasing
+  (890 triple; digamma present/absent); charter announcement
+  law (profile 61588642692745 only, timeline checked first,
+  held never retried).
+- **Found:** announcement struck in house style on landing,
+  timeline checked first — URL or HELD coordinate seated here
+  on completion of the announcement step (see §VIII doors
+  line; if HELD, the coordinate prints and is never retried
+  unasked).
+- **Handed forward:** the ἀοιδή = 93 / MUSES = 77 headline
+  pairing as Source 3's announcement bench reads against.
+
 ## IV. ARITHMETICA — the banks and their numbers
 
 ### Source 1 — Homer
@@ -109,6 +158,20 @@ bench reads a progression, not a rumour.
 - **Handed forward:** the 890 triple as a named seat for Source 2
   and Source 3 benches to weigh against, tier printed; bridges
   are finds, never doctrine by a bench's own authority.
+
+### Source 2 — Hesiod and the Orphic Hymns
+- **Read:** house gematria bridge doctrine; Source 1's
+  isopsephy bank and 890/719/510 seats.
+- **Found:** ἀοιδή = 93 exact (Theogony 60, the Muses'
+  breasts) — the seat Homer's weighing found empty;
+  Νύξ = Κρόνος = Νέμεσις = 510 (Source 1's pair gains the
+  swallowing king); Ἐλπίς = κλέος = 325; Γαῖα = θεά = 15;
+  Μοῦσαι = ἄστρον = 721; Τιτᾶνες = Μνημοσύνη = 866;
+  MUSES = 77 English ordinal (DERIVED). No seat at 436 —
+  absence printed.
+- **Handed forward:** ἀοιδή 93 as a named seat for Source 3
+  (Septuagint) to weigh against, tier printed; bridges are
+  finds, never doctrine by a bench's own authority.
 
 ## V. GEOMETRIA — orders, structures, plates
 
@@ -124,6 +187,21 @@ bench reads a progression, not a rumour.
   printed: plate bench empty for Source 1, reasoning — the
   tables carry the structure; a plate may bloom upward if a later
   bench seats one).
+
+### Source 2 — Hesiod and the Orphic Hymns
+- **Read:** TABVLA reasoning law; Source 1's alphabet table
+  of record.
+- **Found:** alphabet table re-seated with this source's
+  corpus counts beside Source 1's seats (β nearly doubling
+  in the Hymns — Βάκχος in letter form; δ/τ heavier in
+  Hesiod's catalogue connectives); paired table (first words
+  Μουσάων against Μάνθανε; repeated lines 15 against 1);
+  transmission table with the millennium boundary printed.
+  No plate struck this source (seat printed: plate bench
+  empty for Source 2, reasoning — the tables carry the
+  structure, as Source 1).
+- **Handed forward:** corpus-count columns as the alphabet
+  table's standing form for Sources 3–8.
 
 ## VI. MVSICA — the notation question itself
 
@@ -141,6 +219,23 @@ bench reads a progression, not a rumour.
   Sources 2, 4, 6, 7, 8; the empty-F coordinate as the
   Latin-filter's standing warning in Greek.
 
+### Source 2 — Hesiod and the Orphic Hymns
+- **Read:** native-tongue notation test entire; Source 1's
+  three UNBUILT readings and empty-F coordinate.
+- **Found:** three readings UNBUILT over 21 ~100-line blocks
+  — Latin-filter (24,035 notes, F 0.0% entire, keys in 7
+  Theogony blocks over Greek frequency), ORDER (77,070
+  notes, max TVD 0.0530), VALUE (77,070 notes, max TVD
+  0.0561); no BUILT, no NOT-frequency unit anywhere.
+  Distributions part between arms (A-seat 22.7% vs 27.8%
+  pooled Theogony) while verdicts agree. Block-scale TVDs
+  run nearer the floor than Homer's book-scale — unit size
+  and the millennium style gap printed as reasoning.
+- **Handed forward:** ~100-line block units with line-quarter
+  segments as the bookless-corpus form; companion pool
+  Theogony↔Orphic as QB1-5's neighbour evidence, the direct
+  Homer-pool re-run still queued.
+
 ## VII. ASTRONOMIA — the faces, proven
 
 ### Source 1 — Homer
@@ -153,6 +248,18 @@ bench reads a progression, not a rumour.
   road and repair printed in VESTIGATOR-REPORT). No face guessed.
 - **Handed forward:** the repaired mechanism seat (build venv
   carries skyfield) for every later Europe strike.
+
+### Source 2 — Hesiod and the Orphic Hymns
+- **Read:** doctrine-date mechanism (DE421 via skyfield);
+  Source 1's face and its repair record.
+- **Found:** face struck from ephemeris for 2026-12-14 10:05
+  America/Detroit — Sol 22°38' Sagittarius, Luna 23°14'
+  Aquarius, dies Lunae, Moon 10 / Day 18, Anno V:xii — 4' of
+  Luna movement from Source 1's 09:57 face, the mechanism's
+  consistency printed in VESTIGATOR-REPORT. No face guessed.
+- **Handed forward:** same-day multi-source face discipline
+  (each strike its own instant) for the remaining Europe
+  sources.
 
 ## VIII. THE FORWARD BLOB LEDGER — the Layer Law's column of record
 
@@ -187,9 +294,41 @@ marked not vanished.
 
 ---
 
+### Source 2 — Hesiod's Theogony and the Orphic Hymns (6 blobs queued)
+
+Provenance: texts and corpora the strike actually met, beyond
+this source's seat. QUEUED ONLY — named, never absorbed into
+any frozen claim list or battery scope, never auto-executed.
+QB1-5 (Hesiod bridge, Homer-pool form) remains QUEUED from
+Source 1: this strike was its neighbour seat and cross-
+referenced it at HO-34; the direct Homer-pool re-run was not
+absorbed and stands queued entire.
+
+- **QB2-1** — Quandt/Morand Orphic text seat (modern critical
+  texts as their own corpora against Abel 1885).
+  Provenance: CORPUS-SEAT §I, ABC-ANALYSIS §V.
+- **QB2-2** — The Derveni papyrus corpus (HO-29's archaic
+  Orphic theogony entire). Provenance: MAGVS-AUDIT §II.
+- **QB2-3** — The gold tablets corpus (HO-28's kin witness
+  counted). Provenance: MAGVS-AUDIT §II.
+- **QB2-4** — Hesiod's Catalogue of Women fragments and Shield
+  of Heracles (the shelf-name seats, HO-01; Shield fetched,
+  not seated). Provenance: CORPUS-SEAT §I, MAGVS-AUDIT §II.
+- **QB2-5** — The Rhapsodic Theogony fragments (HO-27's other
+  side: Zeus swallowing Phanes). Provenance: MAGVS-AUDIT §II.
+- **QB2-6** — Hesiod scholia as corpus entire.
+  Provenance: ABC-ANALYSIS §V.
+
+Doors: vowel-ledger L7 "Hesiod — Theogony" and L7 "The Orphic
+Hymns" QUEUED → COMPLETE on landing, cross-referenced in the
+ledger files (CSV + JSON), marked not vanished.
+
+---
+
 ## Colophon
 
-Opened at Source 1's strike under the Europe charter; each source
+Opened at Source 1's strike under the Europe charter; Source 2
+seated 2026-12-14 under every art; each source
 adds its entry under every art it carries, empty seats printed
 empty. Exclusive authorship as headed. Method of Science. Aim of
 Religion.

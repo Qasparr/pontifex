@@ -1,0 +1,1502 @@
+{
+ "reading": "arm1_order",
+ "units": [
+  {
+   "unit": "Theogony block 1",
+   "notes": 3536,
+   "distribution": {
+    "notes": 3536,
+    "counts": {
+     "A": 836,
+     "B": 491,
+     "C": 413,
+     "D": 450,
+     "E": 727,
+     "F": 468,
+     "G": 151
+    },
+    "pct": {
+     "A": 23.6,
+     "B": 13.9,
+     "C": 11.7,
+     "D": 12.7,
+     "E": 20.6,
+     "F": 13.2,
+     "G": 4.3
+    },
+    "chi2": 21.45,
+    "chi2_p": 0.0015230449035734948,
+    "tvd": 0.0269,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 23.6,
+    "segments": 4,
+    "segment_agreement_pct": 75.0,
+    "tonal_concentration_pct": 89.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0269
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 54,
+    "sieve_i_identical_core": 33,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 4,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 3.7,
+     "expected_pairs_L10": 0.1,
+     "distinct_repeats_L8plus": 54
+    },
+    "survivors": [
+     {
+      "phrase": "ADADFEBAF",
+      "length": 9,
+      "occurrences": 5,
+      "first_source": "Theogony block 1 quarter 2 — ἐντὸς Ὀλύμπου,",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.62,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 2",
+   "notes": 3613,
+   "distribution": {
+    "notes": 3613,
+    "counts": {
+     "A": 838,
+     "B": 425,
+     "C": 460,
+     "D": 434,
+     "E": 817,
+     "F": 444,
+     "G": 195
+    },
+    "pct": {
+     "A": 23.2,
+     "B": 11.8,
+     "C": 12.7,
+     "D": 12.0,
+     "E": 22.6,
+     "F": 12.3,
+     "G": 5.4
+    },
+    "chi2": 57.89,
+    "chi2_p": 1.2072551708391339e-10,
+    "tvd": 0.046,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 23.2,
+    "segments": 4,
+    "segment_agreement_pct": 75.0,
+    "tonal_concentration_pct": 96.2,
+    "stability_criteria_met": true,
+    "tvd": 0.046
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 53,
+    "sieve_i_identical_core": 26,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 11,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 4.01,
+     "expected_pairs_L10": 0.11,
+     "distinct_repeats_L8plus": 53
+    },
+    "survivors": [
+     {
+      "phrase": "AFCAFAFADEECAEF",
+      "length": 15,
+      "occurrences": 2,
+      "first_source": "Theogony block 2 quarter 1 — Οὐρανοῦ ἀστερόεντος,",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 3",
+   "notes": 3474,
+   "distribution": {
+    "notes": 3474,
+    "counts": {
+     "A": 768,
+     "B": 441,
+     "C": 452,
+     "D": 385,
+     "E": 758,
+     "F": 446,
+     "G": 224
+    },
+    "pct": {
+     "A": 22.1,
+     "B": 12.7,
+     "C": 13.0,
+     "D": 11.1,
+     "E": 21.8,
+     "F": 12.8,
+     "G": 6.4
+    },
+    "chi2": 50.01,
+    "chi2_p": 4.678327300284283e-09,
+    "tvd": 0.0504,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 22.1,
+    "segments": 4,
+    "segment_agreement_pct": 50.0,
+    "tonal_concentration_pct": 72.9,
+    "stability_criteria_met": false,
+    "tvd": 0.0504
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 38,
+    "sieve_i_identical_core": 17,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 3,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 2.91,
+     "expected_pairs_L10": 0.08,
+     "distinct_repeats_L8plus": 38
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 4",
+   "notes": 3505,
+   "distribution": {
+    "notes": 3505,
+    "counts": {
+     "A": 750,
+     "B": 442,
+     "C": 433,
+     "D": 418,
+     "E": 772,
+     "F": 456,
+     "G": 234
+    },
+    "pct": {
+     "A": 21.4,
+     "B": 12.6,
+     "C": 12.4,
+     "D": 11.9,
+     "E": 22.0,
+     "F": 13.0,
+     "G": 6.7
+    },
+    "chi2": 57.89,
+    "chi2_p": 1.2087348289536953e-10,
+    "tvd": 0.053,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.0,
+    "segments": 4,
+    "segment_agreement_pct": 50.0,
+    "tonal_concentration_pct": 72.1,
+    "stability_criteria_met": false,
+    "tvd": 0.053
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 33,
+    "sieve_i_identical_core": 19,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 4,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2.77,
+     "expected_pairs_L10": 0.07,
+     "distinct_repeats_L8plus": 33
+    },
+    "survivors": [
+     {
+      "phrase": "DGDEABEABC",
+      "length": 10,
+      "occurrences": 3,
+      "first_source": "Theogony block 4 quarter 1 — ἀγελείης. ἣ δὲ Χίμαιραν",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.07,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 5",
+   "notes": 3567,
+   "distribution": {
+    "notes": 3567,
+    "counts": {
+     "A": 803,
+     "B": 502,
+     "C": 414,
+     "D": 467,
+     "E": 741,
+     "F": 431,
+     "G": 209
+    },
+    "pct": {
+     "A": 22.5,
+     "B": 14.1,
+     "C": 11.6,
+     "D": 13.1,
+     "E": 20.8,
+     "F": 12.1,
+     "G": 5.9
+    },
+    "chi2": 29.51,
+    "chi2_p": 4.86855508684268e-05,
+    "tvd": 0.0394,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 22.5,
+    "segments": 4,
+    "segment_agreement_pct": 75.0,
+    "tonal_concentration_pct": 64.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0394
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 47,
+    "sieve_i_identical_core": 23,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 11,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 3.05,
+     "expected_pairs_L10": 0.08,
+     "distinct_repeats_L8plus": 47
+    },
+    "survivors": [
+     {
+      "phrase": "EECABAFCAFAFADEECAEFEA",
+      "length": 22,
+      "occurrences": 2,
+      "first_source": "Theogony block 5 quarter 3 — τε καὶ Οὐρανοῦ ἀστερόεντος,",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 6",
+   "notes": 3578,
+   "distribution": {
+    "notes": 3578,
+    "counts": {
+     "A": 816,
+     "B": 462,
+     "C": 435,
+     "D": 501,
+     "E": 688,
+     "F": 455,
+     "G": 221
+    },
+    "pct": {
+     "A": 22.8,
+     "B": 12.9,
+     "C": 12.2,
+     "D": 14.0,
+     "E": 19.2,
+     "F": 12.7,
+     "G": 6.2
+    },
+    "chi2": 23.39,
+    "chi2_p": 0.0006749542379984812,
+    "tvd": 0.0359,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 22.8,
+    "segments": 4,
+    "segment_agreement_pct": 75.0,
+    "tonal_concentration_pct": 28.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0359
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 53,
+    "sieve_i_identical_core": 30,
+    "sieve_ii_formula_coverage": 3,
+    "testable_after_i_ii": 9,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2.74,
+     "expected_pairs_L10": 0.07,
+     "distinct_repeats_L8plus": 53
+    },
+    "survivors": [
+     {
+      "phrase": "AFGEABDAFACCBABD",
+      "length": 16,
+      "occurrences": 2,
+      "first_source": "Theogony block 6 quarter 3 — θνητοῖς ἀνθρώποισι,",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 7",
+   "notes": 3551,
+   "distribution": {
+    "notes": 3551,
+    "counts": {
+     "A": 809,
+     "B": 413,
+     "C": 416,
+     "D": 457,
+     "E": 806,
+     "F": 454,
+     "G": 196
+    },
+    "pct": {
+     "A": 22.8,
+     "B": 11.6,
+     "C": 11.7,
+     "D": 12.9,
+     "E": 22.7,
+     "F": 12.8,
+     "G": 5.5
+    },
+    "chi2": 62.12,
+    "chi2_p": 1.664940333655939e-11,
+    "tvd": 0.0527,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 22.8,
+    "segments": 4,
+    "segment_agreement_pct": 25.0,
+    "tonal_concentration_pct": 85.6,
+    "stability_criteria_met": false,
+    "tvd": 0.0527
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 56,
+    "sieve_i_identical_core": 24,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 8,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 3.73,
+     "expected_pairs_L10": 0.1,
+     "distinct_repeats_L8plus": 56
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 8",
+   "notes": 3591,
+   "distribution": {
+    "notes": 3591,
+    "counts": {
+     "A": 827,
+     "B": 461,
+     "C": 419,
+     "D": 477,
+     "E": 778,
+     "F": 451,
+     "G": 178
+    },
+    "pct": {
+     "A": 23.0,
+     "B": 12.8,
+     "C": 11.7,
+     "D": 13.3,
+     "E": 21.7,
+     "F": 12.6,
+     "G": 5.0
+    },
+    "chi2": 37.59,
+    "chi2_p": 1.3485712626432258e-06,
+    "tvd": 0.0435,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 23.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 79.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0435
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 52,
+    "sieve_i_identical_core": 27,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 6,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 3.69,
+     "expected_pairs_L10": 0.1,
+     "distinct_repeats_L8plus": 52
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 9",
+   "notes": 3602,
+   "distribution": {
+    "notes": 3602,
+    "counts": {
+     "A": 845,
+     "B": 459,
+     "C": 416,
+     "D": 471,
+     "E": 753,
+     "F": 473,
+     "G": 185
+    },
+    "pct": {
+     "A": 23.5,
+     "B": 12.7,
+     "C": 11.5,
+     "D": 13.1,
+     "E": 20.9,
+     "F": 13.1,
+     "G": 5.1
+    },
+    "chi2": 25.58,
+    "chi2_p": 0.00026633706787491544,
+    "tvd": 0.0338,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 23.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 79.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0338
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 62,
+    "sieve_i_identical_core": 28,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 10,
+    "sieve_iii_control_survivors": 5,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 3.6,
+     "expected_pairs_L10": 0.1,
+     "distinct_repeats_L8plus": 62
+    },
+    "survivors": [
+     {
+      "phrase": "DEEFAABFEDECABA",
+      "length": 15,
+      "occurrences": 2,
+      "first_source": "Theogony block 9 quarter 2 — ἐπεστενάχιζε δὲ γαῖα.",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FCABGDGCADEADFFGDB",
+      "length": 18,
+      "occurrences": 2,
+      "first_source": "Theogony block 9 quarter 4 — ἀνάσσειν Γαίης φραδμοσύνῃσιν",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 10",
+   "notes": 3490,
+   "distribution": {
+    "notes": 3490,
+    "counts": {
+     "A": 781,
+     "B": 471,
+     "C": 427,
+     "D": 424,
+     "E": 652,
+     "F": 468,
+     "G": 267
+    },
+    "pct": {
+     "A": 22.4,
+     "B": 13.5,
+     "C": 12.2,
+     "D": 12.1,
+     "E": 18.7,
+     "F": 13.4,
+     "G": 7.7
+    },
+    "chi2": 44.49,
+    "chi2_p": 5.905168347051127e-08,
+    "tvd": 0.0293,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 22.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 17.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0293
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 62,
+    "sieve_i_identical_core": 36,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 5,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 2.21,
+     "expected_pairs_L10": 0.05,
+     "distinct_repeats_L8plus": 62
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Theogony block 11",
+   "notes": 1438,
+   "distribution": {
+    "notes": 1438,
+    "counts": {
+     "A": 328,
+     "B": 206,
+     "C": 162,
+     "D": 189,
+     "E": 261,
+     "F": 186,
+     "G": 106
+    },
+    "pct": {
+     "A": 22.8,
+     "B": 14.3,
+     "C": 11.3,
+     "D": 13.1,
+     "E": 18.2,
+     "F": 12.9,
+     "G": 7.4
+    },
+    "chi2": 17.1,
+    "chi2_p": 0.008931881109442031,
+    "tvd": 0.0316,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 22.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0316
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 16,
+    "sieve_i_identical_core": 10,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 2,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.39,
+     "expected_pairs_L10": 0.01,
+     "distinct_repeats_L8plus": 16
+    },
+    "survivors": [
+     {
+      "phrase": "AFEAAEABDEBBEBCEDA",
+      "length": 18,
+      "occurrences": 2,
+      "first_source": "Theogony block 11 quarter 1 — Φαέθοντα, θεοῖς ἐπιείκελον",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 0-6",
+   "notes": 3904,
+   "distribution": {
+    "notes": 3904,
+    "counts": {
+     "A": 906,
+     "B": 509,
+     "C": 515,
+     "D": 465,
+     "E": 687,
+     "F": 589,
+     "G": 233
+    },
+    "pct": {
+     "A": 23.2,
+     "B": 13.0,
+     "C": 13.2,
+     "D": 11.9,
+     "E": 17.6,
+     "F": 15.1,
+     "G": 6.0
+    },
+    "chi2": 43.68,
+    "chi2_p": 8.557818084150189e-08,
+    "tvd": 0.0413,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 23.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 11.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0413
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 51,
+    "sieve_i_identical_core": 24,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 3,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 3.22,
+     "expected_pairs_L10": 0.08,
+     "distinct_repeats_L8plus": 51
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 7-12",
+   "notes": 4121,
+   "distribution": {
+    "notes": 4121,
+    "counts": {
+     "A": 920,
+     "B": 567,
+     "C": 579,
+     "D": 500,
+     "E": 814,
+     "F": 515,
+     "G": 226
+    },
+    "pct": {
+     "A": 22.3,
+     "B": 13.8,
+     "C": 14.0,
+     "D": 12.1,
+     "E": 19.8,
+     "F": 12.5,
+     "G": 5.5
+    },
+    "chi2": 21.61,
+    "chi2_p": 0.0014271025817281099,
+    "tvd": 0.0285,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 22.3,
+    "segments": 4,
+    "segment_agreement_pct": 75.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0285
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 62,
+    "sieve_i_identical_core": 28,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 5,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 3.8,
+     "expected_pairs_L10": 0.1,
+     "distinct_repeats_L8plus": 62
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 13-21",
+   "notes": 4045,
+   "distribution": {
+    "notes": 4045,
+    "counts": {
+     "A": 1003,
+     "B": 537,
+     "C": 522,
+     "D": 469,
+     "E": 756,
+     "F": 559,
+     "G": 199
+    },
+    "pct": {
+     "A": 24.8,
+     "B": 13.3,
+     "C": 12.9,
+     "D": 11.6,
+     "E": 18.7,
+     "F": 13.8,
+     "G": 4.9
+    },
+    "chi2": 33.53,
+    "chi2_p": 8.283668437986459e-06,
+    "tvd": 0.0429,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 24.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 48.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0429
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 62,
+    "sieve_i_identical_core": 32,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 4,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 4.62,
+     "expected_pairs_L10": 0.13,
+     "distinct_repeats_L8plus": 62
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 22-30",
+   "notes": 3889,
+   "distribution": {
+    "notes": 3889,
+    "counts": {
+     "A": 913,
+     "B": 557,
+     "C": 505,
+     "D": 493,
+     "E": 694,
+     "F": 531,
+     "G": 196
+    },
+    "pct": {
+     "A": 23.5,
+     "B": 14.3,
+     "C": 13.0,
+     "D": 12.7,
+     "E": 17.8,
+     "F": 13.7,
+     "G": 5.0
+    },
+    "chi2": 34.7,
+    "chi2_p": 4.921248847585087e-06,
+    "tvd": 0.0396,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 23.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 18.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0396
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 62,
+    "sieve_i_identical_core": 28,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 7,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 3.5,
+     "expected_pairs_L10": 0.09,
+     "distinct_repeats_L8plus": 62
+    },
+    "survivors": [
+     {
+      "phrase": "DBFACADDAEEF",
+      "length": 12,
+      "occurrences": 3,
+      "first_source": "Orphic block 22-30 quarter 1 — νηυσὶν ἀγαλλομένη,",
+      "hybrid": {
+       "verbatim_share": "0/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 31-38",
+   "notes": 4150,
+   "distribution": {
+    "notes": 4150,
+    "counts": {
+     "A": 975,
+     "B": 569,
+     "C": 527,
+     "D": 502,
+     "E": 802,
+     "F": 546,
+     "G": 229
+    },
+    "pct": {
+     "A": 23.5,
+     "B": 13.7,
+     "C": 12.7,
+     "D": 12.1,
+     "E": 19.3,
+     "F": 13.2,
+     "G": 5.5
+    },
+    "chi2": 12.25,
+    "chi2_p": 0.05667289632081464,
+    "tvd": 0.0256,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 23.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 29.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0256
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 50,
+    "sieve_i_identical_core": 19,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 4,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 4.16,
+     "expected_pairs_L10": 0.11,
+     "distinct_repeats_L8plus": 50
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 39-49",
+   "notes": 3826,
+   "distribution": {
+    "notes": 3826,
+    "counts": {
+     "A": 904,
+     "B": 534,
+     "C": 455,
+     "D": 510,
+     "E": 660,
+     "F": 539,
+     "G": 224
+    },
+    "pct": {
+     "A": 23.6,
+     "B": 14.0,
+     "C": 11.9,
+     "D": 13.3,
+     "E": 17.3,
+     "F": 14.1,
+     "G": 5.9
+    },
+    "chi2": 36.31,
+    "chi2_p": 2.3963865532106176e-06,
+    "tvd": 0.0389,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 23.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 21.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0389
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 68,
+    "sieve_i_identical_core": 31,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 6,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 3.17,
+     "expected_pairs_L10": 0.08,
+     "distinct_repeats_L8plus": 68
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 50-57",
+   "notes": 4173,
+   "distribution": {
+    "notes": 4173,
+    "counts": {
+     "A": 958,
+     "B": 636,
+     "C": 585,
+     "D": 496,
+     "E": 740,
+     "F": 553,
+     "G": 205
+    },
+    "pct": {
+     "A": 23.0,
+     "B": 15.2,
+     "C": 14.0,
+     "D": 11.9,
+     "E": 17.7,
+     "F": 13.3,
+     "G": 4.9
+    },
+    "chi2": 61.13,
+    "chi2_p": 2.6475419832267767e-11,
+    "tvd": 0.0497,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 23.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 5.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0497
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 63,
+    "sieve_i_identical_core": 36,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 3,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 3.94,
+     "expected_pairs_L10": 0.1,
+     "distinct_repeats_L8plus": 63
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 58-66",
+   "notes": 4196,
+   "distribution": {
+    "notes": 4196,
+    "counts": {
+     "A": 1039,
+     "B": 633,
+     "C": 498,
+     "D": 562,
+     "E": 740,
+     "F": 524,
+     "G": 200
+    },
+    "pct": {
+     "A": 24.8,
+     "B": 15.1,
+     "C": 11.9,
+     "D": 13.4,
+     "E": 17.6,
+     "F": 12.5,
+     "G": 4.8
+    },
+    "chi2": 56.1,
+    "chi2_p": 2.7731939234448484e-10,
+    "tvd": 0.0493,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 24.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 41.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0493
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 71,
+    "sieve_i_identical_core": 36,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 9,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 4.83,
+     "expected_pairs_L10": 0.13,
+     "distinct_repeats_L8plus": 71
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 67-76",
+   "notes": 3841,
+   "distribution": {
+    "notes": 3841,
+    "counts": {
+     "A": 963,
+     "B": 556,
+     "C": 439,
+     "D": 501,
+     "E": 682,
+     "F": 505,
+     "G": 195
+    },
+    "pct": {
+     "A": 25.1,
+     "B": 14.5,
+     "C": 11.4,
+     "D": 13.0,
+     "E": 17.8,
+     "F": 13.1,
+     "G": 5.1
+    },
+    "chi2": 41.52,
+    "chi2_p": 2.2845715032195922e-07,
+    "tvd": 0.0462,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 25.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 51.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0462
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 53,
+    "sieve_i_identical_core": 29,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 6,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 4.09,
+     "expected_pairs_L10": 0.11,
+     "distinct_repeats_L8plus": 53
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Orphic block 77-87",
+   "notes": 3980,
+   "distribution": {
+    "notes": 3980,
+    "counts": {
+     "A": 941,
+     "B": 536,
+     "C": 524,
+     "D": 483,
+     "E": 721,
+     "F": 586,
+     "G": 189
+    },
+    "pct": {
+     "A": 23.6,
+     "B": 13.5,
+     "C": 13.2,
+     "D": 12.1,
+     "E": 18.1,
+     "F": 14.7,
+     "G": 4.7
+    },
+    "chi2": 42.84,
+    "chi2_p": 1.253646289917366e-07,
+    "tvd": 0.045,
+    "test3": "GREEK FREQUENCY"
+   },
+   "key": {
+    "modal_note": "A",
+    "fifth": "E",
+    "modal_share_pct": 23.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 19.1,
+    "stability_criteria_met": true,
+    "tvd": 0.045
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 52,
+    "sieve_i_identical_core": 24,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 10,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 3.9,
+     "expected_pairs_L10": 0.1,
+     "distinct_repeats_L8plus": 52
+    },
+    "survivors": []
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [],
+ "notfreq_units": [],
+ "musical_units": [
+  "Theogony block 1",
+  "Theogony block 2",
+  "Theogony block 4",
+  "Theogony block 5",
+  "Theogony block 6",
+  "Theogony block 9",
+  "Theogony block 11",
+  "Orphic block 22-30"
+ ],
+ "survivors": [
+  {
+   "unit": "Theogony block 1",
+   "phrase": "ADADFEBAF",
+   "length": 9,
+   "occurrences": 5,
+   "first_source": "Theogony block 1 quarter 2 — ἐντὸς Ὀλύμπου,",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.62,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Theogony block 2",
+   "phrase": "AFCAFAFADEECAEF",
+   "length": 15,
+   "occurrences": 2,
+   "first_source": "Theogony block 2 quarter 1 — Οὐρανοῦ ἀστερόεντος,",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Theogony block 4",
+   "phrase": "DGDEABEABC",
+   "length": 10,
+   "occurrences": 3,
+   "first_source": "Theogony block 4 quarter 1 — ἀγελείης. ἣ δὲ Χίμαιραν",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.07,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Theogony block 5",
+   "phrase": "EECABAFCAFAFADEECAEFEA",
+   "length": 22,
+   "occurrences": 2,
+   "first_source": "Theogony block 5 quarter 3 — τε καὶ Οὐρανοῦ ἀστερόεντος,",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Theogony block 6",
+   "phrase": "AFGEABDAFACCBABD",
+   "length": 16,
+   "occurrences": 2,
+   "first_source": "Theogony block 6 quarter 3 — θνητοῖς ἀνθρώποισι,",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Theogony block 9",
+   "phrase": "DEEFAABFEDECABA",
+   "length": 15,
+   "occurrences": 2,
+   "first_source": "Theogony block 9 quarter 2 — ἐπεστενάχιζε δὲ γαῖα.",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Theogony block 9",
+   "phrase": "FCABGDGCADEADFFGDB",
+   "length": 18,
+   "occurrences": 2,
+   "first_source": "Theogony block 9 quarter 4 — ἀνάσσειν Γαίης φραδμοσύνῃσιν",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Theogony block 11",
+   "phrase": "AFEAAEABDEBBEBCEDA",
+   "length": 18,
+   "occurrences": 2,
+   "first_source": "Theogony block 11 quarter 1 — Φαέθοντα, θεοῖς ἐπιείκελον",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Orphic block 22-30",
+   "phrase": "DBFACADDAEEF",
+   "length": 12,
+   "occurrences": 3,
+   "first_source": "Orphic block 22-30 quarter 1 — νηυσὶν ἀγαλλομένη,",
+   "hybrid": {
+    "verbatim_share": "0/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (arm1_order)"
+}
