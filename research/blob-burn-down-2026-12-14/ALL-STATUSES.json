@@ -1,0 +1,754 @@
+[
+ {
+  "id": "QB1-1",
+  "batch": "europe-s1-homer",
+  "name": "The Homeric Hymns corpus (33 hymns)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Perseus / First1KGreek TEI (Allen text), public-domain edition layer."
+ },
+ {
+  "id": "QB1-2",
+  "batch": "europe-s1-homer",
+  "name": "The scholia as corpus entire (Venetus A, bT, D)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Venetus A located digitized (Homer Multitext / CHS images); bT and D dispersed in print editions (Erbse; van Thiel), no open TEI entire."
+ },
+ {
+  "id": "QB1-3",
+  "batch": "europe-s1-homer",
+  "name": "Ptolemaic papyri plus-verses census",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Fragments located in papyri databases (LDAB/Trismegistos records); no single plus-verse corpus of record."
+ },
+ {
+  "id": "QB1-4",
+  "batch": "europe-s1-homer",
+  "name": "The Cyclic epics fragments",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Fragments located in West/Bernabé print editions and reference corpora; no continuous text exists to seat."
+ },
+ {
+  "id": "QB1-5",
+  "batch": "europe-s1-homer",
+  "name": "The Hesiod bridge seat (Homer-pool reading)",
+  "status": "COMPLETE",
+  "tier": "DERIVED",
+  "one_line": "Located in-house: europe-traditions-audit homer-iliad-and-odyssey + hesiod-and-orphic-hymns corpora."
+ },
+ {
+  "id": "QB1-6",
+  "batch": "europe-s1-homer",
+  "name": "A digamma-restored text seat (ϝ-printed edition)",
+  "status": "PARTED",
+  "tier": "CONSTRUCTED",
+  "one_line": "No standard ϝ-printed machine corpus located; reconstructions live in commentaries and metre studies."
+ },
+ {
+  "id": "QA1-1",
+  "batch": "europe-s1-homer",
+  "name": "The Lives of Homer entire",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: Allen OCT Vitae in print; Certamen and pseudo-Herodotus in open translations/editions (Perseus)."
+ },
+ {
+  "id": "QA1-2",
+  "batch": "europe-s1-homer",
+  "name": "The Troy excavation reports as corpus (Hisarlık strata)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Reports located dispersed (Cincinnati Troy excavations, Studia Troica); no single open corpus."
+ },
+ {
+  "id": "QB2-1",
+  "batch": "europe-s2-hesiod-orphic",
+  "name": "Quandt/Morand Orphic text seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in print; modern texts not open machine corpora. Gate proof: editions in copyright; falsifier = licensed/open release."
+ },
+ {
+  "id": "QB2-2",
+  "batch": "europe-s2-hesiod-orphic",
+  "name": "The Derveni papyrus corpus",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Kouremenos/Parássoglou/Tsantsanoglou edition (2006); text widely reproduced in scholarship."
+ },
+ {
+  "id": "QB2-3",
+  "batch": "europe-s2-hesiod-orphic",
+  "name": "The gold tablets corpus",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Graf & Johnston edition/translation; tablet texts in reference corpora."
+ },
+ {
+  "id": "QB2-4",
+  "batch": "europe-s2-hesiod-orphic",
+  "name": "Hesiod Catalogue of Women fragments + Shield of Heracles",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Shield located (Perseus TEI); Catalogue fragments in print editions, papyri records."
+ },
+ {
+  "id": "QB2-5",
+  "batch": "europe-s2-hesiod-orphic",
+  "name": "The Rhapsodic Theogony fragments",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Fragments located in Bernabé Orphicorum fragmenta (print); no continuous text."
+ },
+ {
+  "id": "QB2-6",
+  "batch": "europe-s2-hesiod-orphic",
+  "name": "Hesiod scholia as corpus entire",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located dispersed in print; partial digital excerpts only."
+ },
+ {
+  "id": "QB3-1",
+  "batch": "europe-s3-septuagint",
+  "name": "The unrun remainder entire (53 book-seats, 423,929 words)",
+  "status": "COMPLETE",
+  "tier": "DERIVED",
+  "one_line": "Located in-house: septuagint corpus seat (Swete-based), word count of record 423,929."
+ },
+ {
+  "id": "QB3-2",
+  "batch": "europe-s3-septuagint",
+  "name": "The Letter of Aristeas corpus",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Thackeray edition; open Greek text in reference corpora (Perseus/First1KGreek tradition)."
+ },
+ {
+  "id": "QB3-3",
+  "batch": "europe-s3-septuagint",
+  "name": "The Rahlfs/CenterBLC tagged seat against Swete",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Rahlfs text located (biblical corpora); tagged layer under its own terms — gate proof: licence on the dataset face."
+ },
+ {
+  "id": "QB3-4",
+  "batch": "europe-s3-septuagint",
+  "name": "Aquila/Symmachus/Theodotion fragments corpus",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Fragments located in Field's Hexapla (print, archive.org scans) and modern fragment projects."
+ },
+ {
+  "id": "QB3-5",
+  "batch": "europe-s3-septuagint",
+  "name": "The Hexapla fragments corpus",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: Field 1875 scans; Syro-Hexapla witnesses in print."
+ },
+ {
+  "id": "QB3-6",
+  "batch": "europe-s3-septuagint",
+  "name": "The Qumran Greek fragments seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: DJD volumes, Leon Levy DSS Digital Library images under its terms."
+ },
+ {
+  "id": "QB4-1",
+  "batch": "europe-s4-aeneid-lucretius",
+  "name": "The Georgics and Bucolics corpus",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Perseus TEI (Greenough), public domain."
+ },
+ {
+  "id": "QB4-2",
+  "batch": "europe-s4-aeneid-lucretius",
+  "name": "The ancient Lives and Servius corpus",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Lives located (open editions); Servius located (Thilo-Hagen, archive.org; partial digital)."
+ },
+ {
+  "id": "QB4-3",
+  "batch": "europe-s4-aeneid-lucretius",
+  "name": "Mynors OCT / Bailey apparatus seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in print (OUP); not open corpus. Gate proof: edition copyright; exhibits only."
+ },
+ {
+  "id": "QB4-4",
+  "batch": "europe-s4-aeneid-lucretius",
+  "name": "Epicurus' surviving texts corpus",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Perseus (Diogenes Laertius), Usener fragments in print/scans."
+ },
+ {
+  "id": "QB4-5",
+  "batch": "europe-s4-aeneid-lucretius",
+  "name": "Dante Commedia corpus",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Princeton Dante Project / Dante Online, open text."
+ },
+ {
+  "id": "QB4-6",
+  "batch": "europe-s4-aeneid-lucretius",
+  "name": "The Sortes Vergilianae witness corpus",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Testimonia located in SHA and reference literature; no single corpus."
+ },
+ {
+  "id": "QB5-1",
+  "batch": "europe-s5-latin-relay",
+  "name": "Clean Barnabas Italian transcription seat against Ragg OCR",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "MS located (ÖNB); no clean open diplomatic transcription located — that absence is the finding."
+ },
+ {
+  "id": "QB5-2",
+  "batch": "europe-s5-latin-relay",
+  "name": "Sydney Spanish transcript corpus",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located by catalogue record; no open digital corpus located."
+ },
+ {
+  "id": "QB5-3",
+  "batch": "europe-s5-latin-relay",
+  "name": "Castilian fragments corpus (Reg. lat. 1283a)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "NOT-SEATED as corpus. Falsifier/lift: Vatican digitization or a published transcription."
+ },
+ {
+  "id": "QB5-4",
+  "batch": "europe-s5-latin-relay",
+  "name": "Lawful Latin Picatrix transcription seat",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "NOT-SEATED as corpus. Lift: public-domain MS transcription (e.g. Kraków 793 line) or Warburg licence — founder's word for any licence approach, no click-agree."
+ },
+ {
+  "id": "QB5-5",
+  "batch": "europe-s5-latin-relay",
+  "name": "Kraków 793 plates corpus",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located by catalogue/scholarship (LR-14/17); open plate corpus not located entire."
+ },
+ {
+  "id": "QB5-6",
+  "batch": "europe-s5-latin-relay",
+  "name": "Diatessaron harmony kin corpus",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Witnesses located: Arabic Diatessaron editions, Fuldensis scans; no original to seat."
+ },
+ {
+  "id": "QB6-1",
+  "batch": "europe-s6-roland-villon",
+  "name": "Diplomatic Oxford stream seat against Bédier edition stream",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "MS located: Bodleian digital images; diplomatic transcription is the work, not yet a corpus."
+ },
+ {
+  "id": "QB6-2",
+  "batch": "europe-s6-roland-villon",
+  "name": "Lais ABC unit seat beside Testament blocks",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: open Old French texts (Wikisource/Gallica editions)."
+ },
+ {
+  "id": "QB6-3",
+  "batch": "europe-s6-roland-villon",
+  "name": "Argot ballades corpus (six/seven, Stockholm acrostic)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in Villon editions; argot glossaries scholarly constructions, tier DERIVED."
+ },
+ {
+  "id": "QB6-4",
+  "batch": "europe-s6-roland-villon",
+  "name": "Villon manuscript seats corpus (Stockholm, Paris witnesses)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located by catalogue; partial digitization (Gallica)."
+ },
+ {
+  "id": "QB6-5",
+  "batch": "europe-s6-roland-villon",
+  "name": "Gautier eclectic Roland corpus against Bédier seat",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Gautier located: archive.org/Gallica scans, public domain."
+ },
+ {
+  "id": "QB6-6",
+  "batch": "europe-s6-roland-villon",
+  "name": "Olivétan Bible door (L11) — = vowel-ledger L11 Olivétan Bible (1535)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Gallica (BnF) 1535 Neuchâtel edition scans, public domain."
+ },
+ {
+  "id": "QB7-1",
+  "batch": "europe-s7-luther-faust",
+  "name": "Luther remainder battery entire (38 OT books, 490,404 words)",
+  "status": "COMPLETE",
+  "tier": "DERIVED",
+  "one_line": "Located in-house: luther-bible-and-faust corpus seat, count of record 490,404."
+ },
+ {
+  "id": "QB7-2",
+  "batch": "europe-s7-luther-faust",
+  "name": "Diplomatic 1545 transcription seat",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "NOT-SEATED as corpus. Lift: diplomatic transcription from 1545 print scans (VD16 witnesses) — a transcription strike, named."
+ },
+ {
+  "id": "QB7-3",
+  "batch": "europe-s7-luther-faust",
+  "name": "1545 Apocrypha corpus (LF-04)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: 1545/Wikisource Luther Apocrypha texts and print scans."
+ },
+ {
+  "id": "QB7-4",
+  "batch": "europe-s7-luther-faust",
+  "name": "Urfaust manuscript seat (1886 copy)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: DTA / open Faust texts (Urfaust)."
+ },
+ {
+  "id": "QB7-5",
+  "batch": "europe-s7-luther-faust",
+  "name": "Faustbuch 1587 and Marlowe Doctor Faustus relay corpora",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: DTA/Wikisource Faustbuch; Marlowe open texts (Perseus/Gutenberg)."
+ },
+ {
+  "id": "QB7-6",
+  "batch": "europe-s7-luther-faust",
+  "name": "Sendbrief vom Dolmetschen 1530 corpus entire",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Wikisource/DTA open text."
+ },
+ {
+  "id": "QB8-1",
+  "batch": "europe-s8-andersen-kierkegaard",
+  "name": "Andersen remainder entire (139 tales of 156, incl. Lille Claus)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Remainder located across adl.dk/Gutenberg/Wikisource in mixed dress; period-dress entire not located as one corpus."
+ },
+ {
+  "id": "QB8-2",
+  "batch": "europe-s8-andersen-kierkegaard",
+  "name": "Enten–Eller 1843 first-edition diplomatic seat against 1878 witness",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "1843 located: KB (Royal Danish Library) scans; diplomatic transcription is the work."
+ },
+ {
+  "id": "QB8-3",
+  "batch": "europe-s8-andersen-kierkegaard",
+  "name": "SKS text-layer seat under reached licence",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "NOT-SEATED. Lift: reached licence terms permitting in-house corpus use, founder's word on any agreement."
+ },
+ {
+  "id": "QB8-4",
+  "batch": "europe-s8-andersen-kierkegaard",
+  "name": "Frygt og Bæven + Gjentagelsen 1843 corpora",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: open Danish texts (Wikisource/adl.dk tradition, 1878-works dress)."
+ },
+ {
+  "id": "QB8-5",
+  "batch": "europe-s8-andersen-kierkegaard",
+  "name": "Af en endnu Levendes Papirer 1838 corpus",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: open Danish text in collected-works dress."
+ },
+ {
+  "id": "QB8-6",
+  "batch": "europe-s8-andersen-kierkegaard",
+  "name": "Tællelyset seat + 156/157 inclusion census",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Tællelyset text located in scholarship/editions; census convention is the parting."
+ },
+ {
+  "id": "L6-Muallaqat",
+  "batch": "ledger-l06-l10",
+  "name": "The Muʿallaqāt (Arabic, layer 6)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: open Arabic texts (Wikisource/Shamela tradition), editions public domain."
+ },
+ {
+  "id": "L6-Sibawayh",
+  "batch": "ledger-l06-l10",
+  "name": "Sībawayh, al-Kitāb (Arabic, layer 6)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: print editions, partial digital (Shamela/archive.org scans)."
+ },
+ {
+  "id": "L7-GreekNT",
+  "batch": "ledger-l06-l10",
+  "name": "The Greek New Testament (Greek, layer 7)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: SBLGNT open text; NA28 in copyright apparatus layer."
+ },
+ {
+  "id": "L8-Orkhon",
+  "batch": "ledger-l06-l10",
+  "name": "The Orkhon Inscriptions (Old Turkic, layer 8)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: open transliterations/translations in Turkology corpora."
+ },
+ {
+  "id": "L8-DedeKorkut",
+  "batch": "ledger-l06-l10",
+  "name": "The Book of Dede Korkut (Oghuz Turkic, layer 8)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: editions/translations; MS facsimiles in scholarship."
+ },
+ {
+  "id": "L8-Kashgari",
+  "batch": "ledger-l06-l10",
+  "name": "Maḥmūd al-Kāshgharī — Dīwān Lughāt al-Turk (layer 8)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: facsimile/editions (Dankoff translation); no open TEI entire."
+ },
+ {
+  "id": "L9-six-tongues",
+  "batch": "ledger-l06-l10",
+  "name": "The six tongues at 9 in the Familia census (layer 9)",
+  "status": "NOT-SEATED",
+  "tier": "DERIVED",
+  "one_line": "NOT-SEATED. Lift: Familia census evidence naming the six with sources; falsifier = attested carrier list."
+ },
+ {
+  "id": "L10-Manyoshu",
+  "batch": "ledger-l06-l10",
+  "name": "The Man'yōshū (Japanese, layer 10)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: open Japanese texts (Wikisource/Aozora tradition), NIJL resources."
+ },
+ {
+  "id": "L12-Chaucer",
+  "batch": "ledger-l12-l16",
+  "name": "Chaucer — The Canterbury Tales (Middle English, layer 12)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: open texts (Gutenberg, Chaucer manuscripts digitized)."
+ },
+ {
+  "id": "L12-Folio",
+  "batch": "ledger-l12-l16",
+  "name": "The Shakespeare First Folio 1623 (layer 12)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Folger Shakespeare Library digital Folio, open."
+ },
+ {
+  "id": "L12-Milton",
+  "batch": "ledger-l12-l16",
+  "name": "Milton — Paradise Lost (English, layer 12)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: open texts (Gutenberg/Dartmouth Milton Reading Room)."
+ },
+ {
+  "id": "L12-1611",
+  "batch": "ledger-l12-l16",
+  "name": "The 1611 Bible, entire (English, layer 12; = Counter-Intuitive F-10)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: 1611 facsimiles/scans (archive.org), received text open everywhere."
+ },
+ {
+  "id": "L13-Rigveda",
+  "batch": "ledger-l12-l16",
+  "name": "The Ṛgveda, entire (Sanskrit, layer 13)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: GRETIL TEI (Aufrecht), CC BY-NC-SA; VedaWeb."
+ },
+ {
+  "id": "L13-Brahmanas",
+  "batch": "ledger-l12-l16",
+  "name": "The Brāhmaṇas (Sanskrit, layer 13)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: GRETIL/TITUS/DCS per QV-2 dossier."
+ },
+ {
+  "id": "L13-Mahabharata",
+  "batch": "ledger-l12-l16",
+  "name": "The Mahābhārata (Sanskrit, layer 13)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: BORI critical text digital (Tokunaga), open research copies."
+ },
+ {
+  "id": "L13-Panini",
+  "batch": "ledger-l12-l16",
+  "name": "Pāṇini — the Aṣṭādhyāyī (Sanskrit, layer 13)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Ambuda / Sanskrit Heritage / GRETIL texts."
+ },
+ {
+  "id": "L14-Grimm",
+  "batch": "ledger-l12-l16",
+  "name": "Grimm — Deutsches Wörterbuch (German, layer 14)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: DWB digital (Trier Center / woerterbuchnetz), open."
+ },
+ {
+  "id": "L15-Nibelungenlied",
+  "batch": "ledger-l12-l16",
+  "name": "The Nibelungenlied (Middle High German, layer 15)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: open MHG texts (Wikisource/Gutenberg, Handschriftencensus)."
+ },
+ {
+  "id": "L16-Rabelais",
+  "batch": "ledger-l12-l16",
+  "name": "Rabelais — Gargantua et Pantagruel (French, layer 16)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Gallica/Wikisource open French texts."
+ },
+ {
+  "id": "L16-Baudelaire",
+  "batch": "ledger-l12-l16",
+  "name": "Baudelaire — Les Fleurs du mal (French, layer 16)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: Gallica/Wikisource all editions open."
+ },
+ {
+  "id": "L17-Strindberg",
+  "batch": "ledger-l12-l16",
+  "name": "Strindberg — Röda rummet (Swedish, layer 17)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Litteraturbanken / Project Runeberg open Swedish text."
+ },
+ {
+  "id": "L18-GustavVasa",
+  "batch": "ledger-l12-l16",
+  "name": "The Gustav Vasa Bible 1541 (Swedish, layer 18)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: KB/Litteraturbanken scans and excerpts."
+ },
+ {
+  "id": "L18-Lagerlof",
+  "batch": "ledger-l12-l16",
+  "name": "Selma Lagerlöf — Nils Holgerssons underbara resa (Swedish, layer 18)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Litteraturbanken/Project Runeberg open text."
+ },
+ {
+  "id": "L18-Reamker",
+  "batch": "ledger-l12-l16",
+  "name": "The Reamker (Khmer, layer 18 co-seat)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: editions/translations in scholarship; open Khmer corpus partial."
+ },
+ {
+  "id": "L18-Angkor",
+  "batch": "ledger-l12-l16",
+  "name": "The Angkor inscriptions (Old Khmer, layer 18)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: EFEO / SEAlang inscription resources partial; no single open corpus entire."
+ },
+ {
+  "id": "L19-Ibsen",
+  "batch": "ledger-l12-l16",
+  "name": "Ibsen — Et dukkehjem (Norwegian, layer 19)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Nasjonalbiblioteket / open Norwegian texts."
+ },
+ {
+  "id": "L19-Hamsun",
+  "batch": "ledger-l12-l16",
+  "name": "Hamsun — Sult (Norwegian, layer 19)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: Nasjonalbiblioteket open text."
+ },
+ {
+  "id": "L20-Mon",
+  "batch": "ledger-l17-l31",
+  "name": "The Mon register strike (Mon, layer 20)",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located in phonology literature; no single seat-list corpus of record."
+ },
+ {
+  "id": "L20-Gronnum",
+  "batch": "ledger-l17-l31",
+  "name": "Grønnum's Danish narrow-quality list (Danish, layer 20)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located in Grønnum publications (print); exhibits only."
+ },
+ {
+  "id": "L21-Idiotikon",
+  "batch": "ledger-l17-l31",
+  "name": "The Schweizerisches Idiotikon (Swiss German, layer 21)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located: idiotikon.ch digital, open."
+ },
+ {
+  "id": "L21-Gotthelf",
+  "batch": "ledger-l17-l31",
+  "name": "Gotthelf — Uli der Knecht (Bernese German, layer 21)",
+  "status": "COMPLETE",
+  "tier": "ATTESTED",
+  "one_line": "Located: open German texts (Gutenberg-DE/Wikisource tradition)."
+ },
+ {
+  "id": "L23-empty",
+  "batch": "ledger-l17-l31",
+  "name": "The empty seat — a survey extension (layer 23)",
+  "status": "NOT-SEATED",
+  "tier": "DERIVED",
+  "one_line": "NOT-SEATED by definition. Lift/falsifier: attested 23-monophthong inventory in a named court."
+ },
+ {
+  "id": "L24-SmithSedang",
+  "batch": "ledger-l17-l31",
+  "name": "Smith — Sedang Grammar 1979 (Sedang, layer 24)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "NOT-SEATED as corpus. Lift: licensed/open edition or founder-approved acquisition road."
+ },
+ {
+  "id": "L24-SedangDict",
+  "batch": "ledger-l17-l31",
+  "name": "The Sedang Dictionary, SIL (Sedang, layer 24)",
+  "status": "PARTED",
+  "tier": "ATTESTED",
+  "one_line": "Located by SIL catalogue records; open full lexicon not verified entire."
+ },
+ {
+  "id": "L26-Basboll",
+  "batch": "ledger-l17-l31",
+  "name": "Basbøll — The Phonology of Danish (Danish, layer 26)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "NOT-SEATED as corpus. Lift: licensed access road, founder's word; claims-weighing already seated."
+ },
+ {
+  "id": "L28-Kashmiri",
+  "batch": "ledger-l17-l31",
+  "name": "The Kashmiri seat-list strike (Kashmiri, layer 28)",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located: UPSID/PHOIBLE records; describer list in literature."
+ },
+ {
+  "id": "L29-SwissGerman",
+  "batch": "ledger-l17-l31",
+  "name": "The Swiss German segment audit (layer 29)",
+  "status": "PARTED",
+  "tier": "DERIVED",
+  "one_line": "Located: PHOIBLE inventory record open."
+ },
+ {
+  "id": "L30-Silverman",
+  "batch": "ledger-l17-l31",
+  "name": "Silverman et al. — Phonetic Structures in Jalapa Mazatec 1995 (layer 30)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "NOT-SEATED as corpus. Lift: licensed/open road, founder's word."
+ },
+ {
+  "id": "L30-JalapaOral",
+  "batch": "ledger-l17-l31",
+  "name": "The Jalapa Mazatec oral narrative corpus (layer 30)",
+  "status": "NOT-SEATED",
+  "tier": "ATTESTED",
+  "one_line": "NOT-SEATED. Lift: named archive deposit (e.g. ELAR-type) with access terms."
+ },
+ {
+  "id": "L22-Xu",
+  "batch": "ledger-africa-inflight",
+  "name": "The !Xu seat-list strike (Ju, layer 22)",
+  "status": "IN FLIGHT (Africa)",
+  "tier": "DERIVED",
+  "one_line": "IN FLIGHT (Africa) — status written back to ledger, marked not vanished."
+ },
+ {
+  "id": "L31-Traill",
+  "batch": "ledger-africa-inflight",
+  "name": "Traill — A !Xóõ Dictionary (!Xóõ/Taa, layer 31)",
+  "status": "IN FLIGHT (Africa)",
+  "tier": "ATTESTED",
+  "one_line": "IN FLIGHT (Africa)."
+ },
+ {
+  "id": "L31-EastXoon",
+  "batch": "ledger-africa-inflight",
+  "name": "The East ǃXoon oral corpus (!Xóõ/Taa, layer 31)",
+  "status": "IN FLIGHT (Africa)",
+  "tier": "ATTESTED",
+  "one_line": "IN FLIGHT (Africa)."
+ },
+ {
+  "id": "L31-Dan",
+  "batch": "ledger-africa-inflight",
+  "name": "The Dan seat-list strike (Dan/Mande, layer 31)",
+  "status": "IN FLIGHT (Africa)",
+  "tier": "DERIVED",
+  "one_line": "IN FLIGHT (Africa)."
+ },
+ {
+  "id": "L31-Dinka",
+  "batch": "ledger-africa-inflight",
+  "name": "The Dinka phonation seat-list strike (Dinka, layer 31)",
+  "status": "IN FLIGHT (Africa)",
+  "tier": "DERIVED",
+  "one_line": "IN FLIGHT (Africa)."
+ }
+]

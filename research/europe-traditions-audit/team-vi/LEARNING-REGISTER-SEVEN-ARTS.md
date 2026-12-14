@@ -853,3 +853,62 @@ Rights Reserved, Without Prejudice. Right of claim hereby reserved
 and coined under the authority of the Living Man.
 
 93 — Live, Love, and let Love, Live.
+
+---
+
+## X. BLOB BURN-DOWN STATUS COLUMN — appended 2026-12-14, originals unrewritten
+
+Founder's order 2026-12-14 11:20 EST worked this register's §VIII queue entire via seat-and-locate strikes; dossiers at `research/blob-burn-down-2026-12-14/` (TRIAGE-AND-BURN-DOWN.md). True count correction printed there: §VIII holds 50 entries (Source 1's 8 include QA1-1/QA1-2), not 52. Statuses:
+
+- **QB1-1** — COMPLETE
+- **QB1-2** — PARTED
+- **QB1-3** — PARTED
+- **QB1-4** — PARTED
+- **QB1-5** — COMPLETE
+- **QB1-6** — PARTED
+- **QA1-1** — PARTED
+- **QA1-2** — PARTED
+- **QB2-1** — PARTED
+- **QB2-2** — COMPLETE
+- **QB2-3** — COMPLETE
+- **QB2-4** — PARTED
+- **QB2-5** — PARTED
+- **QB2-6** — PARTED
+- **QB3-1** — COMPLETE
+- **QB3-2** — COMPLETE
+- **QB3-3** — PARTED
+- **QB3-4** — PARTED
+- **QB3-5** — PARTED
+- **QB3-6** — PARTED
+- **QB4-1** — COMPLETE
+- **QB4-2** — PARTED
+- **QB4-3** — PARTED
+- **QB4-4** — COMPLETE
+- **QB4-5** — COMPLETE
+- **QB4-6** — PARTED
+- **QB5-1** — PARTED
+- **QB5-2** — PARTED
+- **QB5-3** — NOT-SEATED
+- **QB5-4** — NOT-SEATED
+- **QB5-5** — PARTED
+- **QB5-6** — PARTED
+- **QB6-1** — PARTED
+- **QB6-2** — COMPLETE
+- **QB6-3** — PARTED
+- **QB6-4** — PARTED
+- **QB6-5** — PARTED
+- **QB6-6** — COMPLETE
+- **QB7-1** — COMPLETE
+- **QB7-2** — NOT-SEATED
+- **QB7-3** — COMPLETE
+- **QB7-4** — COMPLETE
+- **QB7-5** — COMPLETE
+- **QB7-6** — COMPLETE
+- **QB8-1** — PARTED
+- **QB8-2** — PARTED
+- **QB8-3** — NOT-SEATED
+- **QB8-4** — COMPLETE
+- **QB8-5** — COMPLETE
+- **QB8-6** — PARTED
+
+93 — Live, Love, and let Love, Live.
