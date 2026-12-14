@@ -275,7 +275,7 @@ bench reads a progression, not a rumour.
 
 ### Source 6 — Roland and Villon
 - **Read:** Source 5 announcement form; charter Section III.
-- **Found:** announcement pending landing (profile 61588642692745 only, timeline checked first; expired/denied leaves HELD, never retried).
+- **Found:** announced profile 61588642692745 only, timeline checked first, approval granted: https://facebook.com/61588642692745/posts/pfbid02huvvCRgtqTXefdvqYAfDfAn8HUUkP1Eg9GxkJo1GCtdnaa46iQE59LSxA3FKvNvPl/
 - **Handed forward:** same discipline Sources 7-8.
 
 ## IV. ARITHMETICA — the banks and their numbers
