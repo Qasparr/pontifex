@@ -1,0 +1,579 @@
+ANDERSEN AND KIERKEGAARD — ABC BATTERY (four readings, Danish native seats both works)
+================================================================
+Units: 30 blocks (Andersen subset + Enten-Eller entire). Corpus as seated in CORPUS-SEAT.md.
+Chi-square witness threshold p < 1.67e-03 (Bonferroni 0.05/30); TVD floor 0.1; controls seed 777.
+Basboell (L26), Groennum list (L20), Swedish/Norwegian doors QUEUED, printed; Andersen remainder queued entire.
+
+#### LATIN-FILTER (form of record) ####
+Pooled Andersen+Kierkegaard: 630785 notes · A 18.4% · B 3.0% · C 0.4% · D 18.7% · E 42.9% · F 4.7% · G 11.9%
+Pooled andersen: 96085 notes · A 19.6% · B 2.9% · C 0.1% · D 19.5% · E 41.9% · F 4.0% · G 12.0%
+Pooled kierkegaard: 534700 notes · A 18.2% · B 3.0% · C 0.5% · D 18.5% · E 43.1% · F 4.9% · G 11.9%
+Frequency Court: pooled other blocks of the same work.
+- Andersen: Fyrtøiet: 4275 notes · TVD 0.0391 DANISH FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 231, survivors 0)
+- Andersen: Prindsessen paa Ærten: 627 notes · TVD 0.0329 DANISH FREQUENCY · NO KEY (conc 12.6%) · PROSE REPEATS ONLY (reps 10, survivors 0)
+- Andersen: Den lille Idas blomster: 4548 notes · TVD 0.0182 DANISH FREQUENCY · NO KEY (conc 64.5%) · PROSE REPEATS ONLY (reps 255, survivors 0)
+- Andersen: Tommelise: 6601 notes · TVD 0.0255 DANISH FREQUENCY · NO KEY (conc 26.7%) · PROSE REPEATS ONLY (reps 457, survivors 0)
+- Andersen: Den uartige Dreng: 1318 notes · TVD 0.062 DANISH FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 35, survivors 0)
+- Andersen: Den lille Havfrue: 14066 notes · TVD 0.0242 DANISH FREQUENCY · NO KEY (conc 91.2%) · PROSE REPEATS ONLY (reps 1949, survivors 0)
+- Andersen: Keiserens nye Klæder: 2714 notes · TVD 0.0514 DANISH FREQUENCY · KEY HOLDS (conc 94.6%) · PROSE REPEATS ONLY (reps 154, survivors 0)
+- Andersen: Den standhaftige Tinsoldat: 2628 notes · TVD 0.0452 DANISH FREQUENCY · NO KEY (conc 18.2%) · PROSE REPEATS ONLY (reps 76, survivors 0)
+- Andersen: De vilde Svaner: 10100 notes · TVD 0.0428 DANISH FREQUENCY · NO KEY (conc 61.3%) · PROSE REPEATS ONLY (reps 1127, survivors 0)
+- Andersen: Nattergalen: 5978 notes · TVD 0.0421 DANISH FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 429, survivors 0)
+- Andersen: Den grimme Ælling: 5919 notes · TVD 0.0328 DANISH FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 419, survivors 0)
+- Andersen: Sneedronningen: 18982 notes · TVD 0.0052 DANISH FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 2730, survivors 0)
+- Andersen: Den lille Pige med Svovlstikkerne: 1514 notes · TVD 0.0211 DANISH FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 32, survivors 0)
+- Andersen: De røde Skoe: 3542 notes · TVD 0.0315 DANISH FREQUENCY · NO KEY (conc 3.7%) · PROSE REPEATS ONLY (reps 207, survivors 0)
+- Andersen: Grantræet: 5103 notes · TVD 0.021 DANISH FREQUENCY · NO KEY (conc 32.3%) · PROSE REPEATS ONLY (reps 298, survivors 0)
+- Andersen: Klods-Hans: 2198 notes · TVD 0.0386 DANISH FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 86, survivors 0)
+- Andersen: Flaskehalsen: 5972 notes · TVD 0.0254 DANISH FREQUENCY · NO KEY (conc 5.5%) · PROSE REPEATS ONLY (reps 389, survivors 0)
+- Kierkegaard: Enten — Eller. Første Deel: 9167 notes · TVD 0.0232 DANISH FREQUENCY · NO KEY (conc 18.8%) · PROSE REPEATS ONLY (reps 685, survivors 0)
+- Kierkegaard: Enten — Eller. Første Deel/1: 14596 notes · TVD 0.0191 DANISH FREQUENCY · NO KEY (conc 34.6%) · PROSE REPEATS ONLY (reps 1556, survivors 0)
+- Kierkegaard: Enten — Eller. Første Deel/2: 63008 notes · TVD 0.0192 DANISH FREQUENCY · NO KEY (conc 24.8%) · MUSICAL PHRASE (reps 13845, survivors 1)
+- Kierkegaard: Enten — Eller. Første Deel/3: 18615 notes · TVD 0.022 DANISH FREQUENCY · NO KEY (conc 71.8%) · PROSE REPEATS ONLY (reps 2623, survivors 0)
+- Kierkegaard: Enten — Eller. Første Deel/4: 34058 notes · TVD 0.0094 DANISH FREQUENCY · NO KEY (conc 44.3%) · PROSE REPEATS ONLY (reps 5834, survivors 0)
+- Kierkegaard: Enten — Eller. Første Deel/5: 7901 notes · TVD 0.022 DANISH FREQUENCY · NO KEY (conc 47.4%) · MUSICAL PHRASE (reps 749, survivors 1)
+- Kierkegaard: Enten — Eller. Første Deel/6: 33841 notes · TVD 0.0342 DANISH FREQUENCY · NO KEY (conc 13.0%) · PROSE REPEATS ONLY (reps 5649, survivors 0)
+- Kierkegaard: Enten — Eller. Første Deel/7: 11573 notes · TVD 0.0209 DANISH FREQUENCY · NO KEY (conc 34.6%) · PROSE REPEATS ONLY (reps 1204, survivors 0)
+- Kierkegaard: Enten — Eller. Første Deel/8: 96590 notes · TVD 0.008 DANISH FREQUENCY · NO KEY (conc 17.1%) · PROSE REPEATS ONLY (reps 20001, survivors 0)
+- Kierkegaard: Enten — Eller. Anden Deel: 203 notes · TVD 0.0862 DANISH FREQUENCY · KEY HOLDS (conc 65.7%) · PROSE REPEATS ONLY (reps 3, survivors 0)
+- Kierkegaard: Enten — Eller. Anden Deel/1: 109674 notes · TVD 0.019 DANISH FREQUENCY · NO KEY (conc 0.5%) · MUSICAL PHRASE (reps 20001, survivors 4)
+- Kierkegaard: Enten — Eller. Anden Deel/2: 124942 notes · TVD 0.0085 DANISH FREQUENCY · NO KEY (conc 0.6%) · PROSE REPEATS ONLY (reps 20002, survivors 0)
+- Kierkegaard: Enten — Eller. Anden Deel/3: 10532 notes · TVD 0.04 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 1035, survivors 1)
+READING VERDICT: UNBUILT as a hidden ABC tune (latin_filter)
+  key-holds: 2; not-frequency: 0; musical-phrase units: 4; survivors total: 7
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] EDEFEGAAEDE len 11 x14 — Enten — Eller. Første Deel/2 q1 — de det Foregaaende
+    HYBRID — verbatim share: 10/14 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 1261.49 (baseline: letter-shuffle max 13, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] EDEAABEDEDDAE len 13 x3 — Enten — Eller. Første Deel/5 q2 — betragte den haabende Individualitet
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 1.49 (baseline: letter-shuffle max 2, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EEEEDEGEABEGEGED len 16 x3 — Enten — Eller. Anden Deel/1 q4 — evindelige Einerlei det ægteskabelige ængstende
+    HYBRID — verbatim share: 1/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 4.3 (baseline: letter-shuffle max 2, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EEEDEGEABEGEGEDE len 16 x3 — Enten — Eller. Anden Deel/1 q3 — sande siikre Svæven Den ægteskabelige Kjærlighed viser
+    HYBRID — verbatim share: 1/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 4.3 (baseline: letter-shuffle max 2, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EEEDEGEABEGEGED len 15 x5 — Enten — Eller. Anden Deel/1 q3 — sande siikre Svæven Den ægteskabelige Kjærlighed
+    HYBRID — verbatim share: 1/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 16.03 (baseline: letter-shuffle max 2, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EEDEGEABEGEGEDE len 15 x6 — Enten — Eller. Anden Deel/1 q3 — betragtet er den ægteskabelige Kjærlighed ikke
+    HYBRID — verbatim share: 1/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 16.03 (baseline: letter-shuffle max 2, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/3] DEDAGEDEAEEDEADAD len 17 x2 — Enten — Eller. Anden Deel/3 q3 — Tilfælde nødsagedes at erkjende hvad man det
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+
+#### ARM 1 · ORDER (Danish 29-letter order) ####
+Pooled Andersen+Kierkegaard: 1561427 notes · A 16.6% · B 8.5% · C 1.2% · D 18.2% · E 27.8% · F 12.8% · G 15.0%
+Pooled andersen: 232580 notes · A 18.0% · B 7.2% · C 0.9% · D 18.4% · E 27.9% · F 11.5% · G 16.1%
+Pooled kierkegaard: 1328847 notes · A 16.3% · B 8.7% · C 1.3% · D 18.2% · E 27.7% · F 13.1% · G 14.7%
+Frequency Court: pooled other blocks of the same work.
+- Andersen: Fyrtøiet: 10482 notes · TVD 0.0275 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 577, survivors 2)
+- Andersen: Prindsessen paa Ærten: 1551 notes · TVD 0.0295 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 38, survivors 1)
+- Andersen: Den lille Idas blomster: 11439 notes · TVD 0.0153 DANISH FREQUENCY · NO KEY (conc 94.1%) · PROSE REPEATS ONLY (reps 689, survivors 0)
+- Andersen: Tommelise: 16691 notes · TVD 0.0118 DANISH FREQUENCY · NO KEY (conc 19.3%) · MUSICAL PHRASE (reps 1193, survivors 1)
+- Andersen: Den uartige Dreng: 3003 notes · TVD 0.0338 DANISH FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 67, survivors 0)
+- Andersen: Den lille Havfrue: 34730 notes · TVD 0.0127 DANISH FREQUENCY · NO KEY (conc 93.0%) · MUSICAL PHRASE (reps 3226, survivors 2)
+- Andersen: Keiserens nye Klæder: 6379 notes · TVD 0.0367 DANISH FREQUENCY · NO KEY (conc 55.5%) · PROSE REPEATS ONLY (reps 284, survivors 0)
+- Andersen: Den standhaftige Tinsoldat: 6351 notes · TVD 0.0314 DANISH FREQUENCY · NO KEY (conc 25.7%) · PROSE REPEATS ONLY (reps 228, survivors 0)
+- Andersen: De vilde Svaner: 24461 notes · TVD 0.0076 DANISH FREQUENCY · NO KEY (conc 51.6%) · MUSICAL PHRASE (reps 1885, survivors 2)
+- Andersen: Nattergalen: 14072 notes · TVD 0.0183 DANISH FREQUENCY · NO KEY (conc 45.3%) · PROSE REPEATS ONLY (reps 902, survivors 0)
+- Andersen: Den grimme Ælling: 13640 notes · TVD 0.0156 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 697, survivors 1)
+- Andersen: Sneedronningen: 45600 notes · TVD 0.012 DANISH FREQUENCY · NO KEY (conc 12.8%) · PROSE REPEATS ONLY (reps 4663, survivors 0)
+- Andersen: Den lille Pige med Svovlstikkerne: 3756 notes · TVD 0.018 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 101, survivors 1)
+- Andersen: De røde Skoe: 8533 notes · TVD 0.0257 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 429, survivors 1)
+- Andersen: Grantræet: 12312 notes · TVD 0.0397 DANISH FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 672, survivors 0)
+- Andersen: Klods-Hans: 5037 notes · TVD 0.0513 DANISH FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 191, survivors 0)
+- Andersen: Flaskehalsen: 14543 notes · TVD 0.0131 DANISH FREQUENCY · NO KEY (conc 7.6%) · PROSE REPEATS ONLY (reps 831, survivors 0)
+- Kierkegaard: Enten — Eller. Første Deel: 22300 notes · TVD 0.0175 DANISH FREQUENCY · NO KEY (conc 24.8%) · MUSICAL PHRASE (reps 1475, survivors 2)
+- Kierkegaard: Enten — Eller. Første Deel/1: 35749 notes · TVD 0.0103 DANISH FREQUENCY · NO KEY (conc 16.1%) · MUSICAL PHRASE (reps 2626, survivors 3)
+- Kierkegaard: Enten — Eller. Første Deel/2: 158837 notes · TVD 0.0088 DANISH FREQUENCY · NO KEY (conc 36.9%) · MUSICAL PHRASE (reps 20001, survivors 6)
+- Kierkegaard: Enten — Eller. Første Deel/3: 46955 notes · TVD 0.0129 DANISH FREQUENCY · NO KEY (conc 81.9%) · MUSICAL PHRASE (reps 5212, survivors 1)
+- Kierkegaard: Enten — Eller. Første Deel/4: 85852 notes · TVD 0.0121 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 11823, survivors 6)
+- Kierkegaard: Enten — Eller. Første Deel/5: 20118 notes · TVD 0.0217 DANISH FREQUENCY · NO KEY (conc 29.5%) · MUSICAL PHRASE (reps 1381, survivors 9)
+- Kierkegaard: Enten — Eller. Første Deel/6: 85507 notes · TVD 0.0089 DANISH FREQUENCY · NO KEY (conc 23.1%) · MUSICAL PHRASE (reps 12119, survivors 9)
+- Kierkegaard: Enten — Eller. Første Deel/7: 28081 notes · TVD 0.0064 DANISH FREQUENCY · NO KEY (conc 95.7%) · PROSE REPEATS ONLY (reps 2151, survivors 0)
+- Kierkegaard: Enten — Eller. Første Deel/8: 239755 notes · TVD 0.0094 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 20001, survivors 2)
+- Kierkegaard: Enten — Eller. Anden Deel: 509 notes · TVD 0.0769 DANISH FREQUENCY · KEY HOLDS (conc 87.9%) · PROSE REPEATS ONLY (reps 8, survivors 0)
+- Kierkegaard: Enten — Eller. Anden Deel/1: 268823 notes · TVD 0.0082 DANISH FREQUENCY · NO KEY (conc 22.4%) · MUSICAL PHRASE (reps 20003, survivors 10)
+- Kierkegaard: Enten — Eller. Anden Deel/2: 310960 notes · TVD 0.0068 DANISH FREQUENCY · NO KEY (conc 27.2%) · MUSICAL PHRASE (reps 20005, survivors 6)
+- Kierkegaard: Enten — Eller. Anden Deel/3: 25401 notes · TVD 0.0294 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 2075, survivors 4)
+READING VERDICT: UNBUILT as a hidden ABC tune (arm1_order)
+  key-holds: 1; not-frequency: 0; musical-phrase units: 19; survivors total: 69
+  SURVIVOR [Andersen: Fyrtøiet] EDBDBGDEEEEEG len 13 x5 — Fyrtøiet q3 — med Prindsessen
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Andersen: Fyrtøiet] DBDBGDEEEEEG len 12 x7 — Fyrtøiet q3 — med Prindsessen
+    HYBRID — verbatim share: 6/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.09 (baseline: letter-shuffle max 2, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Andersen: Prindsessen paa Ærten] GBDBGDEEEEE len 11 x10 — Prindsessen paa Ærten q1 — en Prindsesse
+    HYBRID — verbatim share: 8/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Andersen: Tommelise] EAEEGEDBGGEDE len 13 x5 — Tommelise q1 — Solen skinnede
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.05 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Andersen: Den lille Havfrue] EDEGEBEEEAAAFDGEE len 17 x4 — Den lille Havfrue q2 — svømmede den lille Havfrue længer
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Andersen: Den lille Havfrue] EFDEAGGDDEDEAAD len 15 x4 — Den lille Havfrue q2 — blive tre hundrede Aar
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Andersen: De vilde Svaner] EBAGFEEDEDCADFED len 16 x3 — De vilde Svaner q3 — elleve Pantserskjorter
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Andersen: De vilde Svaner] BAGFEEDEDCADFE len 14 x8 — De vilde Svaner q3 — Pantserskjorter
+    HYBRID — verbatim share: 0/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Andersen: Den grimme Ælling] DEGEFADDEE len 10 x7 — Den grimme Ælling q2 — den stakkels
+    HYBRID — verbatim share: 6/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 5.01 (baseline: letter-shuffle max 2, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Andersen: Den lille Pige med Svovlstikkerne] EAAAEEFBDDED len 12 x8 — Den lille Pige med Svovlstikkerne q1 — Svovlstikkerne
+    HYBRID — verbatim share: 0/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Andersen: De røde Skoe] DAGDEEEDAED len 11 x4 — De røde Skoe q3 — Dandseskoe Da
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 0.44 (baseline: letter-shuffle max 2, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel] EFADFAFFED len 10 x13 — Enten — Eller. Første Deel q1 — de Forfattere
+    HYBRID — verbatim share: 0/13 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 9.32 (baseline: letter-shuffle max 2, word-shuffle max 12, controls seed 777, 10+10) · RESIDUE: 13 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel] DGGDEBEBAEEGBEGGEGCEGEFAGD len 26 x2 — Enten — Eller. Første Deel q4 — kunde blive en Pengegjenstand
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=26: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/1] GEDDDEEBGEDGGEFGEDBAD len 21 x2 — Enten — Eller. Første Deel/1 q2 — ulykkelige Kunstnerpar
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/1] FFEGGEEDE len 9 x16 — Enten — Eller. Første Deel/1 q1 — ulykkeligt Menneske
+    HYBRID — verbatim share: 11/16 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 146.6 (baseline: letter-shuffle max 3, word-shuffle max 15, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/1] EDAEDEEEEFEGBGGEEGE len 19 x2 — Enten — Eller. Første Deel/1 q1 — er aldeles meningsløs
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] CEAEEBEDEFDEFBDBGGEEEED len 23 x4 — Enten — Eller. Første Deel/2 q1 — classiske Frembringelse det
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] DEGGEGGDEDEGGEEEE len 17 x7 — Enten — Eller. Første Deel/2 q1 — denne Undersøgelse
+    HYBRID — verbatim share: 5/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] EFEAGDEEEBG len 11 x36 — Enten — Eller. Første Deel/2 q1 — det Sandselige
+    HYBRID — verbatim share: 0/36 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 99.04 (baseline: letter-shuffle max 3, word-shuffle max 34, controls seed 777, 10+10) · RESIDUE: 36 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] EDEAGDEEEBGAEDEG len 16 x9 — Enten — Eller. Første Deel/2 q1 — er Sandseligheden
+    HYBRID — verbatim share: 3/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 8, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] AAGDEEBGBEEFEFFEFE len 18 x5 — Enten — Eller. Første Deel/2 q1 — aandelig bestemmet er
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] AAGDEEBGBEEFEFFEF len 17 x12 — Enten — Eller. Første Deel/2 q1 — aandelig bestemmet
+    HYBRID — verbatim share: 10/12 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/3] DEFEECBAGEBEEFEFFEEEED len 22 x2 — Enten — Eller. Første Deel/3 q3 — Reflexions Bestemmelse det
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/4] DGGEFGEDBEDFDEFEFBEEEEA len 23 x2 — Enten — Eller. Første Deel/4 q1 — kunstnerisk fremstille saa
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/4] EDEGDEFEEDFEDE len 14 x11 — Enten — Eller. Første Deel/4 q1 — kalde den reflekterede
+    HYBRID — verbatim share: 10/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.19 (baseline: letter-shuffle max 0, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/4] AEGDEEDCFDEBGAED len 16 x9 — Enten — Eller. Første Deel/4 q1 — hendes Kjærlighed
+    HYBRID — verbatim share: 7/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/4] GDEEDCFDEBGAED len 14 x10 — Enten — Eller. Første Deel/4 q1 — hendes Kjærlighed
+    HYBRID — verbatim share: 8/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.19 (baseline: letter-shuffle max 0, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/4] GEDDDEEBGDCFDEBGAED len 19 x6 — Enten — Eller. Første Deel/4 q1 — ulykkelig Kjærligheds
+    HYBRID — verbatim share: 5/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/4] DEEBGDCFDEBGAED len 15 x7 — Enten — Eller. Første Deel/4 q1 — ulykkelig Kjærligheds
+    HYBRID — verbatim share: 5/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.03 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] GEDDDEEBGEBGDBABDGAEBFEF len 24 x5 — Enten — Eller. Første Deel/5 q2 — ulykkelige Individualiteter
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=24: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] GEDDDEEBGE len 10 x63 — Enten — Eller. Første Deel/5 q1 — Ulykkeligste
+    HYBRID — verbatim share: 0/63 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 8.99 (baseline: letter-shuffle max 2, word-shuffle max 62, controls seed 777, 10+10) · RESIDUE: 63 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] AAABEGDEBGDBABDGAEBFEFEDA len 25 x2 — Enten — Eller. Første Deel/5 q2 — haabende Individualitet skal
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=25: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] AAABEGDEBGDBABDGAEBFEF len 22 x6 — Enten — Eller. Første Deel/5 q2 — haabende Individualitet
+    HYBRID — verbatim share: 5/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] EDBGDDEGDEBGDBABDGAEBFEFED len 26 x2 — Enten — Eller. Første Deel/5 q2 — erindrende Individualiteter
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=26: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] EDBGDDEGDEBGDBABDGAEBFEFE len 25 x3 — Enten — Eller. Første Deel/5 q2 — erindrende Individualiteter
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=25: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] EDBGDDEGDEBGDBABDGAEBFEF len 24 x4 — Enten — Eller. Første Deel/5 q2 — erindrende Individualiteter
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=24: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] EGDEBGDBABDGAEBFEFEDA len 21 x3 — Enten — Eller. Første Deel/5 q2 — haabende Individualitet skal
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] EGDEBGDBABDGAEBFEF len 18 x10 — Enten — Eller. Første Deel/5 q2 — erindrende Individualiteter
+    HYBRID — verbatim share: 8/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] EDEGFGDEFEDCFDEBGAEDE len 21 x4 — Enten — Eller. Første Deel/6 q1 — Deel Den første Kjærlighed Lystspil
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] GCEGDCEGDEEEEEECEGEG len 20 x3 — Enten — Eller. Første Deel/6 q3 — Gjenkjendelsesscenen
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] GCEGDCEGDEEEEEECEGE len 19 x4 — Enten — Eller. Første Deel/6 q3 — Gjenkjendelsesscenen
+    HYBRID — verbatim share: 2/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] AFDEGFGDEFEDCFDEBGAEDE len 22 x3 — Enten — Eller. Første Deel/6 q2 — af den første Kjærligheds
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] AFDEGFGDEFEDCFDEBGAED len 21 x7 — Enten — Eller. Første Deel/6 q1 — om den første Kjærlighed
+    HYBRID — verbatim share: 2/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] FDEGFGDEFEDCFDEBGAED len 20 x9 — Enten — Eller. Første Deel/6 q1 — betitlet den første Kjærlighed
+    HYBRID — verbatim share: 8/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] GDEGFGDEFEDCFDEBGAEDE len 21 x5 — Enten — Eller. Første Deel/6 q2 — kun den første Kjærlighed er
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] EGDEDEGFGDEFEDCFDEBGAEDE len 24 x2 — Enten — Eller. Første Deel/6 q2 — følgende den første Kjærlighed er
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=24: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] DEDEGFGDEFEDCFDEBGAED len 21 x3 — Enten — Eller. Første Deel/6 q1 — Stykke den første Kjærlighed
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/8] DEFBGFEDEEEAGFE len 15 x25 — Enten — Eller. Første Deel/8 q1 — det Interessante
+    HYBRID — verbatim share: 20/25 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.22 (baseline: letter-shuffle max 0, word-shuffle max 17, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/8] DEFBGFEDEEEAGF len 14 x26 — Enten — Eller. Første Deel/8 q1 — det Interessante
+    HYBRID — verbatim share: 23/26 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 1.22 (baseline: letter-shuffle max 2, word-shuffle max 18, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EDCFDEBGAED len 11 x301 — Enten — Eller. Anden Deel/1 q1 — religieus Kjærligheds
+    HYBRID — verbatim share: 252/301 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 284.67 (baseline: letter-shuffle max 3, word-shuffle max 216, controls seed 777, 10+10) · RESIDUE: 49 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EDDEGFGDEFEDCFDEBGAEDEAF len 24 x3 — Enten — Eller. Anden Deel/1 q2 — Kjærlighed Den første Kjærligheds Væsen
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=24: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] DEGFGDEFEDCFDEBGAEDEEE len 22 x4 — Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed slet
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] DEGFGDEFEDCFDEBGAEDE len 20 x34 — Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds
+    HYBRID — verbatim share: 19/34 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 12, controls seed 777, 10+10) · RESIDUE: 15 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] DEGFGDEFEDCFDEBGAED len 19 x121 — Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed
+    HYBRID — verbatim share: 103/121 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 18 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EGFGDEFEDCFDEBGAEDE len 19 x35 — Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds
+    HYBRID — verbatim share: 19/35 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 16 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EGFGDEFEDCFDEBGAED len 18 x124 — Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed
+    HYBRID — verbatim share: 105/124 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 19 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] DEFDEGFGDEFEDCFDEBGAED len 22 x4 — Enten — Eller. Anden Deel/1 q1 — Ordet den første Kjærlighed
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EFDEGFGDEFEDCFDEBGAED len 21 x9 — Enten — Eller. Anden Deel/1 q1 — Ordet den første Kjærlighed
+    HYBRID — verbatim share: 8/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] FEDCFDEBGAED len 12 x149 — Enten — Eller. Anden Deel/1 q1 — første Kjærlighed
+    HYBRID — verbatim share: 132/149 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 52.2 (baseline: letter-shuffle max 3, word-shuffle max 130, controls seed 777, 10+10) · RESIDUE: 17 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/2] BEDEAGEBGAEDEGE len 15 x25 — Enten — Eller. Anden Deel/2 q1 — Personlighedens
+    HYBRID — verbatim share: 14/25 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.45 (baseline: letter-shuffle max 2, word-shuffle max 22, controls seed 777, 10+10) · RESIDUE: 11 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/2] BGAEDEGEBEEFEFFEEEE len 19 x7 — Enten — Eller. Anden Deel/2 q1 — Nødvendighedens Bestemmelse
+    HYBRID — verbatim share: 5/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/2] FEDEFAAEDFFEGGEEDEEB len 20 x10 — Enten — Eller. Anden Deel/2 q3 — Det er ethvert Menneskes Bestemmelse
+    HYBRID — verbatim share: 9/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/2] EFFEGGEEDE len 10 x191 — Enten — Eller. Anden Deel/2 q1 — noget Menneske
+    HYBRID — verbatim share: 130/191 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 2142.7 (baseline: letter-shuffle max 4, word-shuffle max 102, controls seed 777, 10+10) · RESIDUE: 61 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/2] EBAEAGEDGEEEE len 13 x64 — Enten — Eller. Anden Deel/2 q1 — Livsanskuelse
+    HYBRID — verbatim share: 56/64 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 13.33 (baseline: letter-shuffle max 2, word-shuffle max 62, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/2] GEDDDEEBGEBGDBABDGAEBFEFE len 25 x3 — Enten — Eller. Anden Deel/2 q2 — ulykkelige Individualiteter
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=25: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/3] FFEGGEEDE len 9 x22 — Enten — Eller. Anden Deel/3 q1 — af Mennesker
+    HYBRID — verbatim share: 15/22 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 73.76 (baseline: letter-shuffle max 3, word-shuffle max 18, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/3] GDEFABBDGGEEBG len 14 x4 — Enten — Eller. Anden Deel/3 q1 — Dig Det Opbyggelige
+    HYBRID — verbatim share: 2/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/3] DEFABBDGGEEBG len 13 x9 — Enten — Eller. Anden Deel/3 q1 — Det Opbyggelige
+    HYBRID — verbatim share: 7/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.08 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/3] EFABBDGGEEBG len 12 x11 — Enten — Eller. Anden Deel/3 q1 — Det Opbyggelige
+    HYBRID — verbatim share: 0/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.45 (baseline: letter-shuffle max 2, word-shuffle max 8, controls seed 777, 10+10) · RESIDUE: 11 occurrence(s) — the residue faces the composition test on its own.
+
+#### ARM 2 · VALUE (Agrippa on Danish, DERIVED) ####
+Pooled Andersen+Kierkegaard: 1561363 notes · A 15.2% · B 18.5% · C 10.3% · D 12.8% · E 25.0% · F 13.3% · G 4.8%
+Pooled andersen: 232580 notes · A 16.7% · B 15.8% · C 9.9% · D 14.2% · E 25.3% · F 13.1% · G 5.0%
+Pooled kierkegaard: 1328783 notes · A 14.9% · B 19.0% · C 10.4% · D 12.6% · E 24.9% · F 13.4% · G 4.8%
+Frequency Court: pooled other blocks of the same work.
+- Andersen: Fyrtøiet: 10482 notes · TVD 0.028 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 516, survivors 1)
+- Andersen: Prindsessen paa Ærten: 1551 notes · TVD 0.0388 DANISH FREQUENCY · NO KEY (conc 51.5%) · PROSE REPEATS ONLY (reps 33, survivors 0)
+- Andersen: Den lille Idas blomster: 11439 notes · TVD 0.0205 DANISH FREQUENCY · NO KEY (conc 46.9%) · PROSE REPEATS ONLY (reps 628, survivors 0)
+- Andersen: Tommelise: 16691 notes · TVD 0.03 DANISH FREQUENCY · NO KEY (conc 14.6%) · PROSE REPEATS ONLY (reps 1061, survivors 0)
+- Andersen: Den uartige Dreng: 3003 notes · TVD 0.0296 DANISH FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 63, survivors 0)
+- Andersen: Den lille Havfrue: 34730 notes · TVD 0.0156 DANISH FREQUENCY · NO KEY (conc 46.7%) · MUSICAL PHRASE (reps 2720, survivors 5)
+- Andersen: Keiserens nye Klæder: 6379 notes · TVD 0.039 DANISH FREQUENCY · NO KEY (conc 74.3%) · PROSE REPEATS ONLY (reps 255, survivors 0)
+- Andersen: Den standhaftige Tinsoldat: 6351 notes · TVD 0.0279 DANISH FREQUENCY · NO KEY (conc 63.2%) · PROSE REPEATS ONLY (reps 236, survivors 0)
+- Andersen: De vilde Svaner: 24461 notes · TVD 0.0221 DANISH FREQUENCY · NO KEY (conc 49.2%) · MUSICAL PHRASE (reps 1603, survivors 1)
+- Andersen: Nattergalen: 14072 notes · TVD 0.0243 DANISH FREQUENCY · NO KEY (conc 11.3%) · PROSE REPEATS ONLY (reps 666, survivors 0)
+- Andersen: Den grimme Ælling: 13640 notes · TVD 0.0136 DANISH FREQUENCY · NO KEY (conc 13.3%) · MUSICAL PHRASE (reps 590, survivors 1)
+- Andersen: Sneedronningen: 45600 notes · TVD 0.0129 DANISH FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 3749, survivors 0)
+- Andersen: Den lille Pige med Svovlstikkerne: 3756 notes · TVD 0.0134 DANISH FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 87, survivors 0)
+- Andersen: De røde Skoe: 8533 notes · TVD 0.0207 DANISH FREQUENCY · NO KEY (conc 36.9%) · PROSE REPEATS ONLY (reps 386, survivors 0)
+- Andersen: Grantræet: 12312 notes · TVD 0.0304 DANISH FREQUENCY · NO KEY (conc 47.3%) · PROSE REPEATS ONLY (reps 568, survivors 0)
+- Andersen: Klods-Hans: 5037 notes · TVD 0.0422 DANISH FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 139, survivors 0)
+- Andersen: Flaskehalsen: 14543 notes · TVD 0.0153 DANISH FREQUENCY · NO KEY (conc 43.6%) · PROSE REPEATS ONLY (reps 682, survivors 0)
+- Kierkegaard: Enten — Eller. Første Deel: 22298 notes · TVD 0.0097 DANISH FREQUENCY · NO KEY (conc 88.3%) · MUSICAL PHRASE (reps 1232, survivors 1)
+- Kierkegaard: Enten — Eller. Første Deel/1: 35736 notes · TVD 0.0106 DANISH FREQUENCY · NO KEY (conc 8.6%) · MUSICAL PHRASE (reps 2149, survivors 2)
+- Kierkegaard: Enten — Eller. Første Deel/2: 158830 notes · TVD 0.0115 DANISH FREQUENCY · NO KEY (conc 62.5%) · MUSICAL PHRASE (reps 20001, survivors 6)
+- Kierkegaard: Enten — Eller. Første Deel/3: 46953 notes · TVD 0.0142 DANISH FREQUENCY · NO KEY (conc 52.4%) · MUSICAL PHRASE (reps 4474, survivors 2)
+- Kierkegaard: Enten — Eller. Første Deel/4: 85849 notes · TVD 0.0114 DANISH FREQUENCY · NO KEY (conc 8.4%) · MUSICAL PHRASE (reps 9933, survivors 5)
+- Kierkegaard: Enten — Eller. Første Deel/5: 20118 notes · TVD 0.0185 DANISH FREQUENCY · NO KEY (conc 22.0%) · MUSICAL PHRASE (reps 1220, survivors 7)
+- Kierkegaard: Enten — Eller. Første Deel/6: 85502 notes · TVD 0.0163 DANISH FREQUENCY · NO KEY (conc 26.1%) · MUSICAL PHRASE (reps 9971, survivors 7)
+- Kierkegaard: Enten — Eller. Første Deel/7: 28080 notes · TVD 0.0111 DANISH FREQUENCY · NO KEY (conc 78.8%) · MUSICAL PHRASE (reps 1780, survivors 3)
+- Kierkegaard: Enten — Eller. Første Deel/8: 239744 notes · TVD 0.0063 DANISH FREQUENCY · NO KEY (conc 20.6%) · MUSICAL PHRASE (reps 20001, survivors 3)
+- Kierkegaard: Enten — Eller. Anden Deel: 509 notes · TVD 0.0396 DANISH FREQUENCY · NO KEY (conc 2.4%) · PROSE REPEATS ONLY (reps 8, survivors 0)
+- Kierkegaard: Enten — Eller. Anden Deel/1: 268813 notes · TVD 0.0107 DANISH FREQUENCY · NO KEY (conc 9.9%) · MUSICAL PHRASE (reps 20001, survivors 15)
+- Kierkegaard: Enten — Eller. Anden Deel/2: 310950 notes · TVD 0.0055 DANISH FREQUENCY · NO KEY (conc 20.5%) · MUSICAL PHRASE (reps 20004, survivors 4)
+- Kierkegaard: Enten — Eller. Anden Deel/3: 25401 notes · TVD 0.0332 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 1735, survivors 2)
+READING VERDICT: UNBUILT as a hidden ABC tune (arm2_value)
+  key-holds: 0; not-frequency: 0; musical-phrase units: 16; survivors total: 65
+  SURVIVOR [Andersen: Fyrtøiet] EDDCBEDFEFFEE len 13 x5 — Fyrtøiet q3 — med Prindsessen
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Andersen: Den lille Havfrue] FDEEFBFFEAADFCDEFABE len 20 x2 — Den lille Havfrue q3 — af den lille Havfrue som nu
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Andersen: Den lille Havfrue] DEEFBFFEAADFCDEFA len 17 x7 — Den lille Havfrue q3 — Den lille Havfrue sang
+    HYBRID — verbatim share: 6/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Andersen: Den lille Havfrue] EEFBFFEAADFCDEFAB len 17 x3 — Den lille Havfrue q3 — en lille Havfrue som
+    HYBRID — verbatim share: 1/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Andersen: Den lille Havfrue] EEFBFFEAADFCDEFA len 16 x8 — Den lille Havfrue q3 — Den lille Havfrue sang
+    HYBRID — verbatim share: 6/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Andersen: Den lille Havfrue] EAADFCDE len 8 x47 — Den lille Havfrue q1 — lille Havfrue
+    HYBRID — verbatim share: 42/47 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 409.02 (baseline: letter-shuffle max 4, word-shuffle max 38, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Andersen: De vilde Svaner] DAEBFECFCBACBE len 14 x8 — De vilde Svaner q3 — Pantserskjorter
+    HYBRID — verbatim share: 0/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Andersen: Den grimme Ælling] DEEFBACCEF len 10 x7 — Den grimme Ælling q2 — den stakkels
+    HYBRID — verbatim share: 6/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 1.4 (baseline: letter-shuffle max 2, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel] CDEDEBFBDEEEDEEGEGBEEFBAEDDE len 28 x2 — Enten — Eller. Første Deel q4 — kunde blive en Pengegjenstand Vel
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=28: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/1] DFACCEFBGECDEFBEECDAC len 21 x2 — Enten — Eller. Første Deel/1 q2 — ulykkelige Kunstnerpar
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/1] ECAFDEFEFBEEBEGFFAFBE len 21 x2 — Enten — Eller. Første Deel/1 q1 — er aldeles meningsløs Jeg
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] ECFAFFBFCEFCEBBCBEGEFFE len 23 x3 — Enten — Eller. Første Deel/2 q1 — den classiske Frembringelse
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] CFAFFBFCEFCEBBCBEGEFFE len 22 x4 — Enten — Eller. Første Deel/2 q1 — classiske Frembringelse
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] AAEDEFBGBEFBEBBEB len 17 x12 — Enten — Eller. Første Deel/2 q1 — aandelig bestemmet
+    HYBRID — verbatim share: 10/12 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] EBFAEDFEFBG len 11 x37 — Enten — Eller. Første Deel/2 q1 — det Sandselige
+    HYBRID — verbatim share: 0/37 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 41.47 (baseline: letter-shuffle max 2, word-shuffle max 35, controls seed 777, 10+10) · RESIDUE: 37 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] ECFAEDFEFBGAEDEEFA len 18 x5 — Enten — Eller. Første Deel/2 q1 — er Sandseligheden først
+    HYBRID — verbatim share: 3/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] ECFAEDFEFBGAEDEEF len 17 x8 — Enten — Eller. Første Deel/2 q1 — er Sandseligheden først
+    HYBRID — verbatim share: 3/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/3] ECAFFBDECEEDEBAGBEC len 19 x4 — Enten — Eller. Første Deel/3 q4 — de kolliderende Magter
+    HYBRID — verbatim share: 2/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/3] EDECAFFBDECEEDEBAGBEC len 21 x3 — Enten — Eller. Første Deel/3 q4 — sympathetiske de kolliderende Magter
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/4] CDEFBEECBFCFCEBFBBFFEFA len 23 x2 — Enten — Eller. Første Deel/4 q1 — kunstnerisk fremstille saa
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/4] EDEECEFFECBECE len 14 x9 — Enten — Eller. Første Deel/4 q1 — kalde den reflekterede
+    HYBRID — verbatim share: 8/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.05 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/4] DFACCEFBGCBFCFBGAED len 19 x6 — Enten — Eller. Første Deel/4 q1 — ulykkelig Kjærligheds
+    HYBRID — verbatim share: 5/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/4] AEEDEFCBFCFBGAED len 16 x9 — Enten — Eller. Første Deel/4 q1 — hendes Kjærlighed
+    HYBRID — verbatim share: 7/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/4] EDEFCBFCFBGAED len 14 x10 — Enten — Eller. Første Deel/4 q1 — hendes Kjærlighed
+    HYBRID — verbatim share: 8/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.05 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] EDFACCEFBGEBEDBDBDDAFBBEBE len 26 x3 — Enten — Eller. Første Deel/5 q2 — erindrende ulykkelige Individualiteter
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=26: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] DFACCEFBGEBEDBDBDDAFBBEBE len 25 x5 — Enten — Eller. Første Deel/5 q2 — ulykkelige Individualiteter
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=25: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] EAAABEEDEBEDBDBDDAFBBEBE len 24 x2 — Enten — Eller. Første Deel/5 q2 — den haabende Individualitet Naar
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=24: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] EAAABEEDEBEDBDBDDAFBBEB len 23 x6 — Enten — Eller. Første Deel/5 q2 — den haabende Individualitet
+    HYBRID — verbatim share: 5/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] EECBEDCEEDEBEDBDBDDAFBBEB len 25 x4 — Enten — Eller. Første Deel/5 q2 — de erindrende Individualiteter
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=25: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] EEDEBEDBDBDDAFBBEB len 18 x10 — Enten — Eller. Første Deel/5 q2 — erindrende Individualiteter
+    HYBRID — verbatim share: 8/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] FACFBAEDDFACCEFBG len 17 x5 — Enten — Eller. Første Deel/5 q2 — Forstand ulykkelig
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] FDEEFACFBECBFCFBGAEDF len 21 x3 — Enten — Eller. Første Deel/6 q1 — Deel Den første Kjærlighed Lystspil
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] EFACFBECBFCFBGAEDFAB len 20 x3 — Enten — Eller. Første Deel/6 q1 — min første Kjærlighed som
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] EDEEFACFBECBFCFBGAED len 20 x7 — Enten — Eller. Første Deel/6 q1 — see den første Kjærlighed
+    HYBRID — verbatim share: 6/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] DEDEEFACFBECBFCFBGAED len 21 x3 — Enten — Eller. Første Deel/6 q2 — kun den første Kjærlighed
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] GBEECBEEDEFFEFFCEEEE len 20 x3 — Enten — Eller. Første Deel/6 q3 — Gjenkjendelsesscenen
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] GBEECBEEDEFFEFFCEEE len 19 x4 — Enten — Eller. Første Deel/6 q3 — Gjenkjendelsesscenen
+    HYBRID — verbatim share: 2/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] GDEEFACFBECBFCFBGAED len 20 x3 — Enten — Eller. Første Deel/6 q2 — dog den første Kjærligheds
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/7] BEDFABBEF len 9 x51 — Enten — Eller. Første Deel/7 q1 — kjedsommelige
+    HYBRID — verbatim share: 0/51 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 45.91 (baseline: letter-shuffle max 3, word-shuffle max 50, controls seed 777, 10+10) · RESIDUE: 51 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/7] BEDFABBE len 8 x53 — Enten — Eller. Første Deel/7 q1 — kjedsommelige
+    HYBRID — verbatim share: 0/53 occurrences on one identical word-core · chance share: expected colliding pairs at L=8: 270.61 (baseline: letter-shuffle max 5, word-shuffle max 52, controls seed 777, 10+10) · RESIDUE: 53 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/7] DEFBGCBEDFABBEFBGAEDE len 21 x3 — Enten — Eller. Første Deel/7 q1 — fordærvelig Kjedsommelighed er
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/8] DEBBEBECEFFAEBE len 15 x23 — Enten — Eller. Første Deel/8 q1 — det Interessante
+    HYBRID — verbatim share: 20/23 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.06 (baseline: letter-shuffle max 0, word-shuffle max 17, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/8] DEBBEBECEFFAEB len 14 x24 — Enten — Eller. Første Deel/8 q1 — Livet interessant
+    HYBRID — verbatim share: 23/24 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.38 (baseline: letter-shuffle max 2, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/8] EBBEBECEFFAEBE len 14 x24 — Enten — Eller. Første Deel/8 q1 — det Interessante
+    HYBRID — verbatim share: 20/24 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.38 (baseline: letter-shuffle max 2, word-shuffle max 20, controls seed 777, 10+10) · RESIDUE: 4 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] DEEFACFBECBFCFBGAEDFFEB len 23 x4 — Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed slet
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] DEEFACFBECBFCFBGAEDFA len 21 x12 — Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds og
+    HYBRID — verbatim share: 9/12 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] DEEFACFBECBFCFBGAEDF len 20 x28 — Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds
+    HYBRID — verbatim share: 14/28 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 14 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] DEEFACFBECBFCFBGAED len 19 x120 — Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed
+    HYBRID — verbatim share: 103/120 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 18, controls seed 777, 10+10) · RESIDUE: 17 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EEFACFBECBFCFBGAEDFA len 20 x14 — Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds og
+    HYBRID — verbatim share: 11/14 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EEFACFBECBFCFBGAEDF len 19 x30 — Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds
+    HYBRID — verbatim share: 16/30 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 18, controls seed 777, 10+10) · RESIDUE: 14 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EEFACFBECBFCFBGAED len 18 x130 — Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed
+    HYBRID — verbatim share: 110/130 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 18, controls seed 777, 10+10) · RESIDUE: 20 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] CEBDEEFACFBECBFCFBGAED len 22 x5 — Enten — Eller. Anden Deel/1 q2 — ikke i den første Kjærlighed
+    HYBRID — verbatim share: 3/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EBDEEFACFBECBFCFBGAED len 21 x14 — Enten — Eller. Anden Deel/1 q1 — Ordet den første Kjærlighed
+    HYBRID — verbatim share: 8/14 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] BDEEFACFBECBFCFBGAEDF len 21 x7 — Enten — Eller. Anden Deel/1 q1 — om den første Kjærlighed som
+    HYBRID — verbatim share: 4/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] FACFBECBFCFBGAEDF len 17 x37 — Enten — Eller. Anden Deel/1 q1 — første Kjærligheds
+    HYBRID — verbatim share: 21/37 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 16 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] FBECBFCFBGAEDF len 14 x38 — Enten — Eller. Anden Deel/1 q1 — første Kjærligheds
+    HYBRID — verbatim share: 21/38 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.43 (baseline: letter-shuffle max 0, word-shuffle max 27, controls seed 777, 10+10) · RESIDUE: 17 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] FDEEFACFBECBFCFBGAED len 20 x14 — Enten — Eller. Anden Deel/1 q1 — Scribes den første Kjærlighed
+    HYBRID — verbatim share: 11/14 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 9, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EFACFBECBFCFBGAEDF len 18 x35 — Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds
+    HYBRID — verbatim share: 19/35 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 18, controls seed 777, 10+10) · RESIDUE: 16 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EFACFBECBFCFBGAED len 17 x140 — Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed
+    HYBRID — verbatim share: 123/140 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 17 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/2] BGAEDEEFBEFBEBBEFFE len 19 x7 — Enten — Eller. Anden Deel/2 q1 — Nødvendighedens Bestemmelse
+    HYBRID — verbatim share: 5/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/2] FBDFAEFCDEFFE len 13 x64 — Enten — Eller. Anden Deel/2 q1 — Livsanskuelse
+    HYBRID — verbatim share: 56/64 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 3.84 (baseline: letter-shuffle max 2, word-shuffle max 58, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/2] DEBAFBEEEBEEEEFCEFBG len 20 x14 — Enten — Eller. Anden Deel/2 q3 — det Almeen Menneskelige
+    HYBRID — verbatim share: 13/14 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/2] AFBBEDEFBGBBEEEEFCE len 19 x15 — Enten — Eller. Anden Deel/2 q4 — ualmindeligt Menneske
+    HYBRID — verbatim share: 14/15 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/3] BBEEEEFCE len 9 x21 — Enten — Eller. Anden Deel/3 q1 — intet Menneske
+    HYBRID — verbatim share: 15/21 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 28.89 (baseline: letter-shuffle max 2, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/3] EBADBAGGEFBG len 12 x11 — Enten — Eller. Anden Deel/3 q1 — Det Opbyggelige
+    HYBRID — verbatim share: 0/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.13 (baseline: letter-shuffle max 0, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 11 occurrence(s) — the residue faces the composition test on its own.
+
+#### ORDINAL (convergence witness, 29-letter) ####
+Pooled Andersen+Kierkegaard: 1561427 notes · A 16.6% · B 8.5% · C 1.2% · D 18.2% · E 27.8% · F 12.8% · G 15.0%
+Pooled andersen: 232580 notes · A 18.0% · B 7.2% · C 0.9% · D 18.4% · E 27.9% · F 11.5% · G 16.1%
+Pooled kierkegaard: 1328847 notes · A 16.3% · B 8.7% · C 1.3% · D 18.2% · E 27.7% · F 13.1% · G 14.7%
+Frequency Court: pooled other blocks of the same work.
+- Andersen: Fyrtøiet: 10482 notes · TVD 0.0275 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 577, survivors 2)
+- Andersen: Prindsessen paa Ærten: 1551 notes · TVD 0.0295 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 38, survivors 1)
+- Andersen: Den lille Idas blomster: 11439 notes · TVD 0.0153 DANISH FREQUENCY · NO KEY (conc 94.1%) · PROSE REPEATS ONLY (reps 689, survivors 0)
+- Andersen: Tommelise: 16691 notes · TVD 0.0118 DANISH FREQUENCY · NO KEY (conc 19.3%) · MUSICAL PHRASE (reps 1193, survivors 1)
+- Andersen: Den uartige Dreng: 3003 notes · TVD 0.0338 DANISH FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 67, survivors 0)
+- Andersen: Den lille Havfrue: 34730 notes · TVD 0.0127 DANISH FREQUENCY · NO KEY (conc 93.0%) · MUSICAL PHRASE (reps 3226, survivors 2)
+- Andersen: Keiserens nye Klæder: 6379 notes · TVD 0.0367 DANISH FREQUENCY · NO KEY (conc 55.5%) · PROSE REPEATS ONLY (reps 284, survivors 0)
+- Andersen: Den standhaftige Tinsoldat: 6351 notes · TVD 0.0314 DANISH FREQUENCY · NO KEY (conc 25.7%) · PROSE REPEATS ONLY (reps 228, survivors 0)
+- Andersen: De vilde Svaner: 24461 notes · TVD 0.0076 DANISH FREQUENCY · NO KEY (conc 51.6%) · MUSICAL PHRASE (reps 1885, survivors 2)
+- Andersen: Nattergalen: 14072 notes · TVD 0.0183 DANISH FREQUENCY · NO KEY (conc 45.3%) · PROSE REPEATS ONLY (reps 902, survivors 0)
+- Andersen: Den grimme Ælling: 13640 notes · TVD 0.0156 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 697, survivors 1)
+- Andersen: Sneedronningen: 45600 notes · TVD 0.012 DANISH FREQUENCY · NO KEY (conc 12.8%) · PROSE REPEATS ONLY (reps 4663, survivors 0)
+- Andersen: Den lille Pige med Svovlstikkerne: 3756 notes · TVD 0.018 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 101, survivors 1)
+- Andersen: De røde Skoe: 8533 notes · TVD 0.0257 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 429, survivors 1)
+- Andersen: Grantræet: 12312 notes · TVD 0.0397 DANISH FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 672, survivors 0)
+- Andersen: Klods-Hans: 5037 notes · TVD 0.0513 DANISH FREQUENCY · NO KEY (conc 0.0%) · PROSE REPEATS ONLY (reps 191, survivors 0)
+- Andersen: Flaskehalsen: 14543 notes · TVD 0.0131 DANISH FREQUENCY · NO KEY (conc 7.6%) · PROSE REPEATS ONLY (reps 831, survivors 0)
+- Kierkegaard: Enten — Eller. Første Deel: 22300 notes · TVD 0.0175 DANISH FREQUENCY · NO KEY (conc 24.8%) · MUSICAL PHRASE (reps 1475, survivors 2)
+- Kierkegaard: Enten — Eller. Første Deel/1: 35749 notes · TVD 0.0103 DANISH FREQUENCY · NO KEY (conc 16.1%) · MUSICAL PHRASE (reps 2626, survivors 3)
+- Kierkegaard: Enten — Eller. Første Deel/2: 158837 notes · TVD 0.0088 DANISH FREQUENCY · NO KEY (conc 36.9%) · MUSICAL PHRASE (reps 20001, survivors 6)
+- Kierkegaard: Enten — Eller. Første Deel/3: 46955 notes · TVD 0.0129 DANISH FREQUENCY · NO KEY (conc 81.9%) · MUSICAL PHRASE (reps 5212, survivors 1)
+- Kierkegaard: Enten — Eller. Første Deel/4: 85852 notes · TVD 0.0121 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 11823, survivors 6)
+- Kierkegaard: Enten — Eller. Første Deel/5: 20118 notes · TVD 0.0217 DANISH FREQUENCY · NO KEY (conc 29.5%) · MUSICAL PHRASE (reps 1381, survivors 9)
+- Kierkegaard: Enten — Eller. Første Deel/6: 85507 notes · TVD 0.0089 DANISH FREQUENCY · NO KEY (conc 23.1%) · MUSICAL PHRASE (reps 12119, survivors 9)
+- Kierkegaard: Enten — Eller. Første Deel/7: 28081 notes · TVD 0.0064 DANISH FREQUENCY · NO KEY (conc 95.7%) · PROSE REPEATS ONLY (reps 2151, survivors 0)
+- Kierkegaard: Enten — Eller. Første Deel/8: 239755 notes · TVD 0.0094 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 20001, survivors 2)
+- Kierkegaard: Enten — Eller. Anden Deel: 509 notes · TVD 0.0769 DANISH FREQUENCY · KEY HOLDS (conc 87.9%) · PROSE REPEATS ONLY (reps 8, survivors 0)
+- Kierkegaard: Enten — Eller. Anden Deel/1: 268823 notes · TVD 0.0082 DANISH FREQUENCY · NO KEY (conc 22.4%) · MUSICAL PHRASE (reps 20003, survivors 10)
+- Kierkegaard: Enten — Eller. Anden Deel/2: 310960 notes · TVD 0.0068 DANISH FREQUENCY · NO KEY (conc 27.2%) · MUSICAL PHRASE (reps 20005, survivors 6)
+- Kierkegaard: Enten — Eller. Anden Deel/3: 25401 notes · TVD 0.0294 DANISH FREQUENCY · NO KEY (conc 0.0%) · MUSICAL PHRASE (reps 2075, survivors 4)
+READING VERDICT: UNBUILT as a hidden ABC tune (ordinal_value)
+  key-holds: 1; not-frequency: 0; musical-phrase units: 19; survivors total: 69
+  SURVIVOR [Andersen: Fyrtøiet] EDBDBGDEEEEEG len 13 x5 — Fyrtøiet q3 — med Prindsessen
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Andersen: Fyrtøiet] DBDBGDEEEEEG len 12 x7 — Fyrtøiet q3 — med Prindsessen
+    HYBRID — verbatim share: 6/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.09 (baseline: letter-shuffle max 2, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Andersen: Prindsessen paa Ærten] GBDBGDEEEEE len 11 x10 — Prindsessen paa Ærten q1 — en Prindsesse
+    HYBRID — verbatim share: 8/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Andersen: Tommelise] EAEEGEDBGGEDE len 13 x5 — Tommelise q1 — Solen skinnede
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.05 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Andersen: Den lille Havfrue] EDEGEBEEEAAAFDGEE len 17 x4 — Den lille Havfrue q2 — svømmede den lille Havfrue længer
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Andersen: Den lille Havfrue] EFDEAGGDDEDEAAD len 15 x4 — Den lille Havfrue q2 — blive tre hundrede Aar
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Andersen: De vilde Svaner] EBAGFEEDEDCADFED len 16 x3 — De vilde Svaner q3 — elleve Pantserskjorter
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Andersen: De vilde Svaner] BAGFEEDEDCADFE len 14 x8 — De vilde Svaner q3 — Pantserskjorter
+    HYBRID — verbatim share: 0/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Andersen: Den grimme Ælling] DEGEFADDEE len 10 x7 — Den grimme Ælling q2 — den stakkels
+    HYBRID — verbatim share: 6/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 5.01 (baseline: letter-shuffle max 2, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Andersen: Den lille Pige med Svovlstikkerne] EAAAEEFBDDED len 12 x8 — Den lille Pige med Svovlstikkerne q1 — Svovlstikkerne
+    HYBRID — verbatim share: 0/8 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 7, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Andersen: De røde Skoe] DAGDEEEDAED len 11 x4 — De røde Skoe q3 — Dandseskoe Da
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 0.44 (baseline: letter-shuffle max 2, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel] EFADFAFFED len 10 x13 — Enten — Eller. Første Deel q1 — de Forfattere
+    HYBRID — verbatim share: 0/13 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 9.32 (baseline: letter-shuffle max 2, word-shuffle max 12, controls seed 777, 10+10) · RESIDUE: 13 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel] DGGDEBEBAEEGBEGGEGCEGEFAGD len 26 x2 — Enten — Eller. Første Deel q4 — kunde blive en Pengegjenstand
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=26: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/1] GEDDDEEBGEDGGEFGEDBAD len 21 x2 — Enten — Eller. Første Deel/1 q2 — ulykkelige Kunstnerpar
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/1] FFEGGEEDE len 9 x16 — Enten — Eller. Første Deel/1 q1 — ulykkeligt Menneske
+    HYBRID — verbatim share: 11/16 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 146.6 (baseline: letter-shuffle max 3, word-shuffle max 15, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/1] EDAEDEEEEFEGBGGEEGE len 19 x2 — Enten — Eller. Første Deel/1 q1 — er aldeles meningsløs
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] CEAEEBEDEFDEFBDBGGEEEED len 23 x4 — Enten — Eller. Første Deel/2 q1 — classiske Frembringelse det
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] DEGGEGGDEDEGGEEEE len 17 x7 — Enten — Eller. Første Deel/2 q1 — denne Undersøgelse
+    HYBRID — verbatim share: 5/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] EFEAGDEEEBG len 11 x36 — Enten — Eller. Første Deel/2 q1 — det Sandselige
+    HYBRID — verbatim share: 0/36 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 99.04 (baseline: letter-shuffle max 3, word-shuffle max 34, controls seed 777, 10+10) · RESIDUE: 36 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] EDEAGDEEEBGAEDEG len 16 x9 — Enten — Eller. Første Deel/2 q1 — er Sandseligheden
+    HYBRID — verbatim share: 3/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 8, controls seed 777, 10+10) · RESIDUE: 6 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] AAGDEEBGBEEFEFFEFE len 18 x5 — Enten — Eller. Første Deel/2 q1 — aandelig bestemmet er
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/2] AAGDEEBGBEEFEFFEF len 17 x12 — Enten — Eller. Første Deel/2 q1 — aandelig bestemmet
+    HYBRID — verbatim share: 10/12 occurrences on one identical word-core · chance share: expected colliding pairs at L=17: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/3] DEFEECBAGEBEEFEFFEEEED len 22 x2 — Enten — Eller. Første Deel/3 q3 — Reflexions Bestemmelse det
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/4] DGGEFGEDBEDFDEFEFBEEEEA len 23 x2 — Enten — Eller. Første Deel/4 q1 — kunstnerisk fremstille saa
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=23: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/4] EDEGDEFEEDFEDE len 14 x11 — Enten — Eller. Første Deel/4 q1 — kalde den reflekterede
+    HYBRID — verbatim share: 10/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.19 (baseline: letter-shuffle max 0, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/4] AEGDEEDCFDEBGAED len 16 x9 — Enten — Eller. Første Deel/4 q1 — hendes Kjærlighed
+    HYBRID — verbatim share: 7/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=16: 0.01 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/4] GDEEDCFDEBGAED len 14 x10 — Enten — Eller. Første Deel/4 q1 — hendes Kjærlighed
+    HYBRID — verbatim share: 8/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.19 (baseline: letter-shuffle max 0, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/4] GEDDDEEBGDCFDEBGAED len 19 x6 — Enten — Eller. Første Deel/4 q1 — ulykkelig Kjærligheds
+    HYBRID — verbatim share: 5/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/4] DEEBGDCFDEBGAED len 15 x7 — Enten — Eller. Første Deel/4 q1 — ulykkelig Kjærligheds
+    HYBRID — verbatim share: 5/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.03 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] GEDDDEEBGEBGDBABDGAEBFEF len 24 x5 — Enten — Eller. Første Deel/5 q2 — ulykkelige Individualiteter
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=24: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] GEDDDEEBGE len 10 x63 — Enten — Eller. Første Deel/5 q1 — Ulykkeligste
+    HYBRID — verbatim share: 0/63 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 8.99 (baseline: letter-shuffle max 2, word-shuffle max 62, controls seed 777, 10+10) · RESIDUE: 63 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] AAABEGDEBGDBABDGAEBFEFEDA len 25 x2 — Enten — Eller. Første Deel/5 q2 — haabende Individualitet skal
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=25: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] AAABEGDEBGDBABDGAEBFEF len 22 x6 — Enten — Eller. Første Deel/5 q2 — haabende Individualitet
+    HYBRID — verbatim share: 5/6 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] EDBGDDEGDEBGDBABDGAEBFEFED len 26 x2 — Enten — Eller. Første Deel/5 q2 — erindrende Individualiteter
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=26: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] EDBGDDEGDEBGDBABDGAEBFEFE len 25 x3 — Enten — Eller. Første Deel/5 q2 — erindrende Individualiteter
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=25: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] EDBGDDEGDEBGDBABDGAEBFEF len 24 x4 — Enten — Eller. Første Deel/5 q2 — erindrende Individualiteter
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=24: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] EGDEBGDBABDGAEBFEFEDA len 21 x3 — Enten — Eller. Første Deel/5 q2 — haabende Individualitet skal
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/5] EGDEBGDBABDGAEBFEF len 18 x10 — Enten — Eller. Første Deel/5 q2 — erindrende Individualiteter
+    HYBRID — verbatim share: 8/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] EDEGFGDEFEDCFDEBGAEDE len 21 x4 — Enten — Eller. Første Deel/6 q1 — Deel Den første Kjærlighed Lystspil
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] GCEGDCEGDEEEEEECEGEG len 20 x3 — Enten — Eller. Første Deel/6 q3 — Gjenkjendelsesscenen
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] GCEGDCEGDEEEEEECEGE len 19 x4 — Enten — Eller. Første Deel/6 q3 — Gjenkjendelsesscenen
+    HYBRID — verbatim share: 2/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] AFDEGFGDEFEDCFDEBGAEDE len 22 x3 — Enten — Eller. Første Deel/6 q2 — af den første Kjærligheds
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] AFDEGFGDEFEDCFDEBGAED len 21 x7 — Enten — Eller. Første Deel/6 q1 — om den første Kjærlighed
+    HYBRID — verbatim share: 2/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] FDEGFGDEFEDCFDEBGAED len 20 x9 — Enten — Eller. Første Deel/6 q1 — betitlet den første Kjærlighed
+    HYBRID — verbatim share: 8/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] GDEGFGDEFEDCFDEBGAEDE len 21 x5 — Enten — Eller. Første Deel/6 q2 — kun den første Kjærlighed er
+    HYBRID — verbatim share: 4/5 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] EGDEDEGFGDEFEDCFDEBGAEDE len 24 x2 — Enten — Eller. Første Deel/6 q2 — følgende den første Kjærlighed er
+    HYBRID — verbatim share: 1/2 occurrences on one identical word-core · chance share: expected colliding pairs at L=24: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 0, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/6] DEDEGFGDEFEDCFDEBGAED len 21 x3 — Enten — Eller. Første Deel/6 q1 — Stykke den første Kjærlighed
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/8] DEFBGFEDEEEAGFE len 15 x25 — Enten — Eller. Første Deel/8 q1 — det Interessante
+    HYBRID — verbatim share: 20/25 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.22 (baseline: letter-shuffle max 0, word-shuffle max 17, controls seed 777, 10+10) · RESIDUE: 5 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Første Deel/8] DEFBGFEDEEEAGF len 14 x26 — Enten — Eller. Første Deel/8 q1 — det Interessante
+    HYBRID — verbatim share: 23/26 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 1.22 (baseline: letter-shuffle max 2, word-shuffle max 18, controls seed 777, 10+10) · RESIDUE: 3 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EDCFDEBGAED len 11 x301 — Enten — Eller. Anden Deel/1 q1 — religieus Kjærligheds
+    HYBRID — verbatim share: 252/301 occurrences on one identical word-core · chance share: expected colliding pairs at L=11: 284.67 (baseline: letter-shuffle max 3, word-shuffle max 216, controls seed 777, 10+10) · RESIDUE: 49 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EDDEGFGDEFEDCFDEBGAEDEAF len 24 x3 — Enten — Eller. Anden Deel/1 q2 — Kjærlighed Den første Kjærligheds Væsen
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=24: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] DEGFGDEFEDCFDEBGAEDEEE len 22 x4 — Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed slet
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] DEGFGDEFEDCFDEBGAEDE len 20 x34 — Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds
+    HYBRID — verbatim share: 19/34 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 12, controls seed 777, 10+10) · RESIDUE: 15 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] DEGFGDEFEDCFDEBGAED len 19 x121 — Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed
+    HYBRID — verbatim share: 103/121 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 18 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EGFGDEFEDCFDEBGAEDE len 19 x35 — Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds
+    HYBRID — verbatim share: 19/35 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 16 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EGFGDEFEDCFDEBGAED len 18 x124 — Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed
+    HYBRID — verbatim share: 105/124 occurrences on one identical word-core · chance share: expected colliding pairs at L=18: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 19, controls seed 777, 10+10) · RESIDUE: 19 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] DEFDEGFGDEFEDCFDEBGAED len 22 x4 — Enten — Eller. Anden Deel/1 q1 — Ordet den første Kjærlighed
+    HYBRID — verbatim share: 3/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=22: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] EFDEGFGDEFEDCFDEBGAED len 21 x9 — Enten — Eller. Anden Deel/1 q1 — Ordet den første Kjærlighed
+    HYBRID — verbatim share: 8/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=21: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 6, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/1] FEDCFDEBGAED len 12 x149 — Enten — Eller. Anden Deel/1 q1 — første Kjærlighed
+    HYBRID — verbatim share: 132/149 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 52.2 (baseline: letter-shuffle max 3, word-shuffle max 130, controls seed 777, 10+10) · RESIDUE: 17 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/2] BEDEAGEBGAEDEGE len 15 x25 — Enten — Eller. Anden Deel/2 q1 — Personlighedens
+    HYBRID — verbatim share: 14/25 occurrences on one identical word-core · chance share: expected colliding pairs at L=15: 0.45 (baseline: letter-shuffle max 2, word-shuffle max 22, controls seed 777, 10+10) · RESIDUE: 11 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/2] BGAEDEGEBEEFEFFEEEE len 19 x7 — Enten — Eller. Anden Deel/2 q1 — Nødvendighedens Bestemmelse
+    HYBRID — verbatim share: 5/7 occurrences on one identical word-core · chance share: expected colliding pairs at L=19: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 5, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/2] FEDEFAAEDFFEGGEEDEEB len 20 x10 — Enten — Eller. Anden Deel/2 q3 — Det er ethvert Menneskes Bestemmelse
+    HYBRID — verbatim share: 9/10 occurrences on one identical word-core · chance share: expected colliding pairs at L=20: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/2] EFFEGGEEDE len 10 x191 — Enten — Eller. Anden Deel/2 q1 — noget Menneske
+    HYBRID — verbatim share: 130/191 occurrences on one identical word-core · chance share: expected colliding pairs at L=10: 2142.7 (baseline: letter-shuffle max 4, word-shuffle max 102, controls seed 777, 10+10) · RESIDUE: 61 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/2] EBAEAGEDGEEEE len 13 x64 — Enten — Eller. Anden Deel/2 q1 — Livsanskuelse
+    HYBRID — verbatim share: 56/64 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 13.33 (baseline: letter-shuffle max 2, word-shuffle max 62, controls seed 777, 10+10) · RESIDUE: 8 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/2] GEDDDEEBGEBGDBABDGAEBFEFE len 25 x3 — Enten — Eller. Anden Deel/2 q2 — ulykkelige Individualiteter
+    HYBRID — verbatim share: 2/3 occurrences on one identical word-core · chance share: expected colliding pairs at L=25: 0.0 (baseline: letter-shuffle max 0, word-shuffle max 2, controls seed 777, 10+10) · RESIDUE: 1 occurrence(s) — the residue fails the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/3] FFEGGEEDE len 9 x22 — Enten — Eller. Anden Deel/3 q1 — af Mennesker
+    HYBRID — verbatim share: 15/22 occurrences on one identical word-core · chance share: expected colliding pairs at L=9: 73.76 (baseline: letter-shuffle max 3, word-shuffle max 18, controls seed 777, 10+10) · RESIDUE: 7 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/3] GDEFABBDGGEEBG len 14 x4 — Enten — Eller. Anden Deel/3 q1 — Dig Det Opbyggelige
+    HYBRID — verbatim share: 2/4 occurrences on one identical word-core · chance share: expected colliding pairs at L=14: 0.02 (baseline: letter-shuffle max 0, word-shuffle max 3, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/3] DEFABBDGGEEBG len 13 x9 — Enten — Eller. Anden Deel/3 q1 — Det Opbyggelige
+    HYBRID — verbatim share: 7/9 occurrences on one identical word-core · chance share: expected colliding pairs at L=13: 0.08 (baseline: letter-shuffle max 0, word-shuffle max 4, controls seed 777, 10+10) · RESIDUE: 2 occurrence(s) — the residue faces the composition test on its own.
+  SURVIVOR [Kierkegaard: Enten — Eller. Anden Deel/3] EFABBDGGEEBG len 12 x11 — Enten — Eller. Anden Deel/3 q1 — Det Opbyggelige
+    HYBRID — verbatim share: 0/11 occurrences on one identical word-core · chance share: expected colliding pairs at L=12: 0.45 (baseline: letter-shuffle max 2, word-shuffle max 8, controls seed 777, 10+10) · RESIDUE: 11 occurrence(s) — the residue faces the composition test on its own.
+
+WROTE abc_battery_output.txt + per-reading JSON + data/streams/ (RAW == RECONSTRUCTED)

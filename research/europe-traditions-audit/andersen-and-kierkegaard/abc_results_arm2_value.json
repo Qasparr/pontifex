@@ -1,0 +1,3870 @@
+{
+ "reading": "arm2_value",
+ "units": [
+  {
+   "unit": "Andersen: Fyrtøiet",
+   "notes": 10482,
+   "distribution": {
+    "notes": 10482,
+    "counts": {
+     "A": 2017,
+     "B": 1632,
+     "C": 949,
+     "D": 1445,
+     "E": 2592,
+     "F": 1310,
+     "G": 537
+    },
+    "pct": {
+     "A": 19.2,
+     "B": 15.6,
+     "C": 9.1,
+     "D": 13.8,
+     "E": 24.7,
+     "F": 12.5,
+     "G": 5.1
+    },
+    "chi2": 59.24,
+    "chi2_p": 6.41281092415451e-11,
+    "tvd": 0.028,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 24.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.028
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 516,
+    "sieve_i_identical_core": 326,
+    "sieve_ii_formula_coverage": 16,
+    "testable_after_i_ii": 68,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 34.58,
+     "expected_pairs_L10": 0.97,
+     "distinct_repeats_L8plus": 516
+    },
+    "survivors": [
+     {
+      "phrase": "EDDCBEDFEFFEE",
+      "length": 13,
+      "occurrences": 5,
+      "first_source": "Fyrtøiet q3 — med Prindsessen",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Prindsessen paa Ærten",
+   "notes": 1551,
+   "distribution": {
+    "notes": 1551,
+    "counts": {
+     "A": 251,
+     "B": 210,
+     "C": 170,
+     "D": 228,
+     "E": 424,
+     "F": 187,
+     "G": 81
+    },
+    "pct": {
+     "A": 16.2,
+     "B": 13.5,
+     "C": 11.0,
+     "D": 14.7,
+     "E": 27.3,
+     "F": 12.1,
+     "G": 5.2
+    },
+    "chi2": 11.61,
+    "chi2_p": 0.0712499343344167,
+    "tvd": 0.0388,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 27.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 51.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0388
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 33,
+    "sieve_i_identical_core": 20,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 8,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.84,
+     "expected_pairs_L10": 0.02,
+     "distinct_repeats_L8plus": 33
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Den lille Idas blomster",
+   "notes": 11439,
+   "distribution": {
+    "notes": 11439,
+    "counts": {
+     "A": 1825,
+     "B": 1910,
+     "C": 1131,
+     "D": 1570,
+     "E": 2826,
+     "F": 1618,
+     "G": 559
+    },
+    "pct": {
+     "A": 16.0,
+     "B": 16.7,
+     "C": 9.9,
+     "D": 13.7,
+     "E": 24.7,
+     "F": 14.1,
+     "G": 4.9
+    },
+    "chi2": 25.11,
+    "chi2_p": 0.0003261381935382361,
+    "tvd": 0.0205,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 24.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 46.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0205
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 628,
+    "sieve_i_identical_core": 382,
+    "sieve_ii_formula_coverage": 23,
+    "testable_after_i_ii": 90,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 36.55,
+     "expected_pairs_L10": 1.0,
+     "distinct_repeats_L8plus": 628
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Tommelise",
+   "notes": 16691,
+   "distribution": {
+    "notes": 16691,
+    "counts": {
+     "A": 2857,
+     "B": 2711,
+     "C": 1518,
+     "D": 2496,
+     "E": 4003,
+     "F": 2389,
+     "G": 717
+    },
+    "pct": {
+     "A": 17.1,
+     "B": 16.2,
+     "C": 9.1,
+     "D": 15.0,
+     "E": 24.0,
+     "F": 14.3,
+     "G": 4.3
+    },
+    "chi2": 76.15,
+    "chi2_p": 2.2206987915700254e-14,
+    "tvd": 0.03,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 24.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 14.6,
+    "stability_criteria_met": true,
+    "tvd": 0.03
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1061,
+    "sieve_i_identical_core": 640,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 142,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 80.88,
+     "expected_pairs_L10": 2.23,
+     "distinct_repeats_L8plus": 1061
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Den uartige Dreng",
+   "notes": 3003,
+   "distribution": {
+    "notes": 3003,
+    "counts": {
+     "A": 545,
+     "B": 444,
+     "C": 309,
+     "D": 422,
+     "E": 741,
+     "F": 361,
+     "G": 181
+    },
+    "pct": {
+     "A": 18.1,
+     "B": 14.8,
+     "C": 10.3,
+     "D": 14.1,
+     "E": 24.7,
+     "F": 12.0,
+     "G": 6.0
+    },
+    "chi2": 16.63,
+    "chi2_p": 0.010735636625194367,
+    "tvd": 0.0296,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 24.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0296
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 63,
+    "sieve_i_identical_core": 52,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 1,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 2.36,
+     "expected_pairs_L10": 0.06,
+     "distinct_repeats_L8plus": 63
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Den lille Havfrue",
+   "notes": 34730,
+   "distribution": {
+    "notes": 34730,
+    "counts": {
+     "A": 5748,
+     "B": 5510,
+     "C": 3203,
+     "D": 5095,
+     "E": 8988,
+     "F": 4643,
+     "G": 1543
+    },
+    "pct": {
+     "A": 16.6,
+     "B": 15.9,
+     "C": 9.2,
+     "D": 14.7,
+     "E": 25.9,
+     "F": 13.4,
+     "G": 4.4
+    },
+    "chi2": 62.87,
+    "chi2_p": 1.1755065517579992e-11,
+    "tvd": 0.0156,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 46.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0156
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2720,
+    "sieve_i_identical_core": 1438,
+    "sieve_ii_formula_coverage": 64,
+    "testable_after_i_ii": 412,
+    "sieve_iii_control_survivors": 17,
+    "sieve_iv_word_carried": 12,
+    "collision_census": {
+     "expected_pairs_L8": 409.02,
+     "expected_pairs_L10": 11.74,
+     "distinct_repeats_L8plus": 2720
+    },
+    "survivors": [
+     {
+      "phrase": "FDEEFBFFEAADFCDEFABE",
+      "length": 20,
+      "occurrences": 2,
+      "first_source": "Den lille Havfrue q3 — af den lille Havfrue som nu",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DEEFBFFEAADFCDEFA",
+      "length": 17,
+      "occurrences": 7,
+      "first_source": "Den lille Havfrue q3 — Den lille Havfrue sang",
+      "hybrid": {
+       "verbatim_share": "6/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EEFBFFEAADFCDEFAB",
+      "length": 17,
+      "occurrences": 3,
+      "first_source": "Den lille Havfrue q3 — en lille Havfrue som",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EEFBFFEAADFCDEFA",
+      "length": 16,
+      "occurrences": 8,
+      "first_source": "Den lille Havfrue q3 — Den lille Havfrue sang",
+      "hybrid": {
+       "verbatim_share": "6/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EAADFCDE",
+      "length": 8,
+      "occurrences": 47,
+      "first_source": "Den lille Havfrue q1 — lille Havfrue",
+      "hybrid": {
+       "verbatim_share": "42/47 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 409.02,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 38
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Keiserens nye Klæder",
+   "notes": 6379,
+   "distribution": {
+    "notes": 6379,
+    "counts": {
+     "A": 931,
+     "B": 1100,
+     "C": 683,
+     "D": 830,
+     "E": 1706,
+     "F": 806,
+     "G": 323
+    },
+    "pct": {
+     "A": 14.6,
+     "B": 17.2,
+     "C": 10.7,
+     "D": 13.0,
+     "E": 26.7,
+     "F": 12.6,
+     "G": 5.1
+    },
+    "chi2": 45.33,
+    "chi2_p": 4.015273752096587e-08,
+    "tvd": 0.039,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 26.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 74.3,
+    "stability_criteria_met": true,
+    "tvd": 0.039
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 255,
+    "sieve_i_identical_core": 164,
+    "sieve_ii_formula_coverage": 7,
+    "testable_after_i_ii": 33,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 13.82,
+     "expected_pairs_L10": 0.4,
+     "distinct_repeats_L8plus": 255
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Den standhaftige Tinsoldat",
+   "notes": 6351,
+   "distribution": {
+    "notes": 6351,
+    "counts": {
+     "A": 1124,
+     "B": 1113,
+     "C": 561,
+     "D": 865,
+     "E": 1603,
+     "F": 829,
+     "G": 256
+    },
+    "pct": {
+     "A": 17.7,
+     "B": 17.5,
+     "C": 8.8,
+     "D": 13.6,
+     "E": 25.2,
+     "F": 13.1,
+     "G": 4.0
+    },
+    "chi2": 37.48,
+    "chi2_p": 1.4194654471308315e-06,
+    "tvd": 0.0279,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 63.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0279
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 236,
+    "sieve_i_identical_core": 127,
+    "sieve_ii_formula_coverage": 6,
+    "testable_after_i_ii": 48,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 14.54,
+     "expected_pairs_L10": 0.42,
+     "distinct_repeats_L8plus": 236
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: De vilde Svaner",
+   "notes": 24461,
+   "distribution": {
+    "notes": 24461,
+    "counts": {
+     "A": 4005,
+     "B": 3809,
+     "C": 2336,
+     "D": 3730,
+     "E": 6424,
+     "F": 3111,
+     "G": 1046
+    },
+    "pct": {
+     "A": 16.4,
+     "B": 15.6,
+     "C": 9.5,
+     "D": 15.2,
+     "E": 26.3,
+     "F": 12.7,
+     "G": 4.3
+    },
+    "chi2": 73.9,
+    "chi2_p": 6.467041573458236e-14,
+    "tvd": 0.0221,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 26.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 49.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0221
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1603,
+    "sieve_i_identical_core": 830,
+    "sieve_ii_formula_coverage": 22,
+    "testable_after_i_ii": 182,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 212.55,
+     "expected_pairs_L10": 6.17,
+     "distinct_repeats_L8plus": 1603
+    },
+    "survivors": [
+     {
+      "phrase": "DAEBFECFCBACBE",
+      "length": 14,
+      "occurrences": 8,
+      "first_source": "De vilde Svaner q3 — Pantserskjorter",
+      "hybrid": {
+       "verbatim_share": "0/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.01,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 8,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Nattergalen",
+   "notes": 14072,
+   "distribution": {
+    "notes": 14072,
+    "counts": {
+     "A": 2319,
+     "B": 2206,
+     "C": 1462,
+     "D": 1727,
+     "E": 3596,
+     "F": 1894,
+     "G": 868
+    },
+    "pct": {
+     "A": 16.5,
+     "B": 15.7,
+     "C": 10.4,
+     "D": 12.3,
+     "E": 25.6,
+     "F": 13.5,
+     "G": 6.2
+    },
+    "chi2": 94.43,
+    "chi2_p": 3.638241299101409e-18,
+    "tvd": 0.0243,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 11.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0243
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 666,
+    "sieve_i_identical_core": 427,
+    "sieve_ii_formula_coverage": 16,
+    "testable_after_i_ii": 80,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 53.84,
+     "expected_pairs_L10": 1.46,
+     "distinct_repeats_L8plus": 666
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Den grimme Ælling",
+   "notes": 13640,
+   "distribution": {
+    "notes": 13640,
+    "counts": {
+     "A": 2283,
+     "B": 2037,
+     "C": 1304,
+     "D": 1928,
+     "E": 3474,
+     "F": 1783,
+     "G": 831
+    },
+    "pct": {
+     "A": 16.7,
+     "B": 14.9,
+     "C": 9.6,
+     "D": 14.1,
+     "E": 25.5,
+     "F": 13.1,
+     "G": 6.1
+    },
+    "chi2": 47.6,
+    "chi2_p": 1.4174248199015526e-08,
+    "tvd": 0.0136,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 13.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0136
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 590,
+    "sieve_i_identical_core": 368,
+    "sieve_ii_formula_coverage": 5,
+    "testable_after_i_ii": 45,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 51.31,
+     "expected_pairs_L10": 1.4,
+     "distinct_repeats_L8plus": 590
+    },
+    "survivors": [
+     {
+      "phrase": "DEEFBACCEF",
+      "length": 10,
+      "occurrences": 7,
+      "first_source": "Den grimme Ælling q2 — den stakkels",
+      "hybrid": {
+       "verbatim_share": "6/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 1.4,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Sneedronningen",
+   "notes": 45600,
+   "distribution": {
+    "notes": 45600,
+    "counts": {
+     "A": 7736,
+     "B": 6972,
+     "C": 4768,
+     "D": 6420,
+     "E": 11494,
+     "F": 5857,
+     "G": 2353
+    },
+    "pct": {
+     "A": 17.0,
+     "B": 15.3,
+     "C": 10.5,
+     "D": 14.1,
+     "E": 25.2,
+     "F": 12.8,
+     "G": 5.2
+    },
+    "chi2": 50.4,
+    "chi2_p": 3.9076878378414235e-09,
+    "tvd": 0.0129,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0129
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 3749,
+    "sieve_i_identical_core": 2051,
+    "sieve_ii_formula_coverage": 59,
+    "testable_after_i_ii": 432,
+    "sieve_iii_control_survivors": 6,
+    "sieve_iv_word_carried": 6,
+    "collision_census": {
+     "expected_pairs_L8": 588.03,
+     "expected_pairs_L10": 16.13,
+     "distinct_repeats_L8plus": 3749
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Den lille Pige med Svovlstikkerne",
+   "notes": 3756,
+   "distribution": {
+    "notes": 3756,
+    "counts": {
+     "A": 604,
+     "B": 588,
+     "C": 362,
+     "D": 579,
+     "E": 939,
+     "F": 496,
+     "G": 188
+    },
+    "pct": {
+     "A": 16.1,
+     "B": 15.7,
+     "C": 9.6,
+     "D": 15.4,
+     "E": 25.0,
+     "F": 13.2,
+     "G": 5.0
+    },
+    "chi2": 5.35,
+    "chi2_p": 0.5000154457282855,
+    "tvd": 0.0134,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0134
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 87,
+    "sieve_i_identical_core": 48,
+    "sieve_ii_formula_coverage": 3,
+    "testable_after_i_ii": 16,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 4.02,
+     "expected_pairs_L10": 0.11,
+     "distinct_repeats_L8plus": 87
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: De røde Skoe",
+   "notes": 8533,
+   "distribution": {
+    "notes": 8533,
+    "counts": {
+     "A": 1436,
+     "B": 1240,
+     "C": 855,
+     "D": 1258,
+     "E": 2221,
+     "F": 1058,
+     "G": 465
+    },
+    "pct": {
+     "A": 16.8,
+     "B": 14.5,
+     "C": 10.0,
+     "D": 14.7,
+     "E": 26.0,
+     "F": 12.4,
+     "G": 5.4
+    },
+    "chi2": 21.05,
+    "chi2_p": 0.001794818148941272,
+    "tvd": 0.0207,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 26.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 36.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0207
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 386,
+    "sieve_i_identical_core": 238,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 36,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 22.31,
+     "expected_pairs_L10": 0.62,
+     "distinct_repeats_L8plus": 386
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Grantræet",
+   "notes": 12312,
+   "distribution": {
+    "notes": 12312,
+    "counts": {
+     "A": 1893,
+     "B": 2114,
+     "C": 1336,
+     "D": 1735,
+     "E": 2983,
+     "F": 1575,
+     "G": 676
+    },
+    "pct": {
+     "A": 15.4,
+     "B": 17.2,
+     "C": 10.9,
+     "D": 14.1,
+     "E": 24.2,
+     "F": 12.8,
+     "G": 5.5
+    },
+    "chi2": 59.88,
+    "chi2_p": 4.7563573610193666e-11,
+    "tvd": 0.0304,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 24.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 47.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0304
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 568,
+    "sieve_i_identical_core": 365,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 44,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 37.42,
+     "expected_pairs_L10": 0.99,
+     "distinct_repeats_L8plus": 568
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Klods-Hans",
+   "notes": 5037,
+   "distribution": {
+    "notes": 5037,
+    "counts": {
+     "A": 979,
+     "B": 761,
+     "C": 547,
+     "D": 682,
+     "E": 1219,
+     "F": 578,
+     "G": 271
+    },
+    "pct": {
+     "A": 19.4,
+     "B": 15.1,
+     "C": 10.9,
+     "D": 13.5,
+     "E": 24.2,
+     "F": 11.5,
+     "G": 5.4
+    },
+    "chi2": 47.3,
+    "chi2_p": 1.6318992237120047e-08,
+    "tvd": 0.0422,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 24.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0422
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 139,
+    "sieve_i_identical_core": 105,
+    "sieve_ii_formula_coverage": 3,
+    "testable_after_i_ii": 6,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 7.07,
+     "expected_pairs_L10": 0.19,
+     "distinct_repeats_L8plus": 139
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Flaskehalsen",
+   "notes": 14543,
+   "distribution": {
+    "notes": 14543,
+    "counts": {
+     "A": 2311,
+     "B": 2387,
+     "C": 1429,
+     "D": 2029,
+     "E": 3671,
+     "F": 2028,
+     "G": 688
+    },
+    "pct": {
+     "A": 15.9,
+     "B": 16.4,
+     "C": 9.8,
+     "D": 14.0,
+     "E": 25.2,
+     "F": 13.9,
+     "G": 4.7
+    },
+    "chi2": 22.0,
+    "chi2_p": 0.001209082442808056,
+    "tvd": 0.0153,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 43.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0153
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 682,
+    "sieve_i_identical_core": 386,
+    "sieve_ii_formula_coverage": 15,
+    "testable_after_i_ii": 75,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 63.04,
+     "expected_pairs_L10": 1.75,
+     "distinct_repeats_L8plus": 682
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel",
+   "notes": 22298,
+   "distribution": {
+    "notes": 22298,
+    "counts": {
+     "A": 3340,
+     "B": 4427,
+     "C": 2270,
+     "D": 2751,
+     "E": 5463,
+     "F": 2995,
+     "G": 1052
+    },
+    "pct": {
+     "A": 15.0,
+     "B": 19.9,
+     "C": 10.2,
+     "D": 12.3,
+     "E": 24.5,
+     "F": 13.4,
+     "G": 4.7
+    },
+    "chi2": 12.53,
+    "chi2_p": 0.05112126230125057,
+    "tvd": 0.0097,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 24.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 88.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0097
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1232,
+    "sieve_i_identical_core": 577,
+    "sieve_ii_formula_coverage": 48,
+    "testable_after_i_ii": 180,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 155.64,
+     "expected_pairs_L10": 4.38,
+     "distinct_repeats_L8plus": 1232
+    },
+    "survivors": [
+     {
+      "phrase": "CDEDEBFBDEEEDEEGEGBEEFBAEDDE",
+      "length": 28,
+      "occurrences": 2,
+      "first_source": "Enten — Eller. Første Deel q4 — kunde blive en Pengegjenstand Vel",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/1",
+   "notes": 35736,
+   "distribution": {
+    "notes": 35736,
+    "counts": {
+     "A": 5230,
+     "B": 6769,
+     "C": 3862,
+     "D": 4380,
+     "E": 8924,
+     "F": 4654,
+     "G": 1917
+    },
+    "pct": {
+     "A": 14.6,
+     "B": 18.9,
+     "C": 10.8,
+     "D": 12.3,
+     "E": 25.0,
+     "F": 13.0,
+     "G": 5.4
+    },
+    "chi2": 39.25,
+    "chi2_p": 6.396163380558524e-07,
+    "tvd": 0.0106,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 8.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0106
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2149,
+    "sieve_i_identical_core": 874,
+    "sieve_ii_formula_coverage": 43,
+    "testable_after_i_ii": 261,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 371.53,
+     "expected_pairs_L10": 10.26,
+     "distinct_repeats_L8plus": 2149
+    },
+    "survivors": [
+     {
+      "phrase": "DFACCEFBGECDEFBEECDAC",
+      "length": 21,
+      "occurrences": 2,
+      "first_source": "Enten — Eller. Første Deel/1 q2 — ulykkelige Kunstnerpar",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ECAFDEFEFBEEBEGFFAFBE",
+      "length": 21,
+      "occurrences": 2,
+      "first_source": "Enten — Eller. Første Deel/1 q1 — er aldeles meningsløs Jeg",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/2",
+   "notes": 158830,
+   "distribution": {
+    "notes": 158830,
+    "counts": {
+     "A": 23561,
+     "B": 30860,
+     "C": 16804,
+     "D": 19392,
+     "E": 39975,
+     "F": 21533,
+     "G": 6705
+    },
+    "pct": {
+     "A": 14.8,
+     "B": 19.4,
+     "C": 10.6,
+     "D": 12.2,
+     "E": 25.2,
+     "F": 13.6,
+     "G": 4.2
+    },
+    "chi2": 200.01,
+    "chi2_p": 1.8910327545049888e-40,
+    "tvd": 0.0115,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 62.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0115
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 20001,
+    "sieve_i_identical_core": 8093,
+    "sieve_ii_formula_coverage": 534,
+    "testable_after_i_ii": 5355,
+    "sieve_iii_control_survivors": 22,
+    "sieve_iv_word_carried": 16,
+    "collision_census": {
+     "expected_pairs_L8": 8537.68,
+     "expected_pairs_L10": 244.89,
+     "distinct_repeats_L8plus": 20001
+    },
+    "survivors": [
+     {
+      "phrase": "ECFAFFBFCEFCEBBCBEGEFFE",
+      "length": 23,
+      "occurrences": 3,
+      "first_source": "Enten — Eller. Første Deel/2 q1 — den classiske Frembringelse",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CFAFFBFCEFCEBBCBEGEFFE",
+      "length": 22,
+      "occurrences": 4,
+      "first_source": "Enten — Eller. Første Deel/2 q1 — classiske Frembringelse",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AAEDEFBGBEFBEBBEB",
+      "length": 17,
+      "occurrences": 12,
+      "first_source": "Enten — Eller. Første Deel/2 q1 — aandelig bestemmet",
+      "hybrid": {
+       "verbatim_share": "10/12 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EBFAEDFEFBG",
+      "length": 11,
+      "occurrences": 37,
+      "first_source": "Enten — Eller. Første Deel/2 q1 — det Sandselige",
+      "hybrid": {
+       "verbatim_share": "0/37 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 41.47,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 35
+       },
+       "residue_occurrences": 37,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ECFAEDFEFBGAEDEEFA",
+      "length": 18,
+      "occurrences": 5,
+      "first_source": "Enten — Eller. Første Deel/2 q1 — er Sandseligheden først",
+      "hybrid": {
+       "verbatim_share": "3/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ECFAEDFEFBGAEDEEF",
+      "length": 17,
+      "occurrences": 8,
+      "first_source": "Enten — Eller. Første Deel/2 q1 — er Sandseligheden først",
+      "hybrid": {
+       "verbatim_share": "3/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/3",
+   "notes": 46953,
+   "distribution": {
+    "notes": 46953,
+    "counts": {
+     "A": 6699,
+     "B": 8976,
+     "C": 4948,
+     "D": 5670,
+     "E": 11993,
+     "F": 6521,
+     "G": 2146
+    },
+    "pct": {
+     "A": 14.3,
+     "B": 19.1,
+     "C": 10.5,
+     "D": 12.1,
+     "E": 25.5,
+     "F": 13.9,
+     "G": 4.6
+    },
+    "chi2": 48.0,
+    "chi2_p": 1.1797735220797538e-08,
+    "tvd": 0.0142,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 52.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0142
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 4474,
+    "sieve_i_identical_core": 2010,
+    "sieve_ii_formula_coverage": 146,
+    "testable_after_i_ii": 909,
+    "sieve_iii_control_survivors": 17,
+    "sieve_iv_word_carried": 15,
+    "collision_census": {
+     "expected_pairs_L8": 740.57,
+     "expected_pairs_L10": 21.2,
+     "distinct_repeats_L8plus": 4474
+    },
+    "survivors": [
+     {
+      "phrase": "ECAFFBDECEEDEBAGBEC",
+      "length": 19,
+      "occurrences": 4,
+      "first_source": "Enten — Eller. Første Deel/3 q4 — de kolliderende Magter",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EDECAFFBDECEEDEBAGBEC",
+      "length": 21,
+      "occurrences": 3,
+      "first_source": "Enten — Eller. Første Deel/3 q4 — sympathetiske de kolliderende Magter",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/4",
+   "notes": 85849,
+   "distribution": {
+    "notes": 85849,
+    "counts": {
+     "A": 13284,
+     "B": 15602,
+     "C": 9133,
+     "D": 10695,
+     "E": 21437,
+     "F": 11657,
+     "G": 4041
+    },
+    "pct": {
+     "A": 15.5,
+     "B": 18.2,
+     "C": 10.6,
+     "D": 12.5,
+     "E": 25.0,
+     "F": 13.6,
+     "G": 4.7
+    },
+    "chi2": 70.54,
+    "chi2_p": 3.1709492686800514e-13,
+    "tvd": 0.0114,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 8.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0114
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 9933,
+    "sieve_i_identical_core": 4262,
+    "sieve_ii_formula_coverage": 195,
+    "testable_after_i_ii": 1731,
+    "sieve_iii_control_survivors": 18,
+    "sieve_iv_word_carried": 13,
+    "collision_census": {
+     "expected_pairs_L8": 2209.35,
+     "expected_pairs_L10": 61.48,
+     "distinct_repeats_L8plus": 9933
+    },
+    "survivors": [
+     {
+      "phrase": "CDEFBEECBFCFCEBFBBFFEFA",
+      "length": 23,
+      "occurrences": 2,
+      "first_source": "Enten — Eller. Første Deel/4 q1 — kunstnerisk fremstille saa",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EDEECEFFECBECE",
+      "length": 14,
+      "occurrences": 9,
+      "first_source": "Enten — Eller. Første Deel/4 q1 — kalde den reflekterede",
+      "hybrid": {
+       "verbatim_share": "8/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.05,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DFACCEFBGCBFCFBGAED",
+      "length": 19,
+      "occurrences": 6,
+      "first_source": "Enten — Eller. Første Deel/4 q1 — ulykkelig Kjærligheds",
+      "hybrid": {
+       "verbatim_share": "5/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AEEDEFCBFCFBGAED",
+      "length": 16,
+      "occurrences": 9,
+      "first_source": "Enten — Eller. Første Deel/4 q1 — hendes Kjærlighed",
+      "hybrid": {
+       "verbatim_share": "7/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EDEFCBFCFBGAED",
+      "length": 14,
+      "occurrences": 10,
+      "first_source": "Enten — Eller. Første Deel/4 q1 — hendes Kjærlighed",
+      "hybrid": {
+       "verbatim_share": "8/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.05,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/5",
+   "notes": 20118,
+   "distribution": {
+    "notes": 20118,
+    "counts": {
+     "A": 3133,
+     "B": 3704,
+     "C": 2238,
+     "D": 2428,
+     "E": 5096,
+     "F": 2622,
+     "G": 897
+    },
+    "pct": {
+     "A": 15.6,
+     "B": 18.4,
+     "C": 11.1,
+     "D": 12.1,
+     "E": 25.3,
+     "F": 13.0,
+     "G": 4.5
+    },
+    "chi2": 33.87,
+    "chi2_p": 7.143459008112639e-06,
+    "tvd": 0.0185,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 22.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0185
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1220,
+    "sieve_i_identical_core": 632,
+    "sieve_ii_formula_coverage": 44,
+    "testable_after_i_ii": 234,
+    "sieve_iii_control_survivors": 14,
+    "sieve_iv_word_carried": 7,
+    "collision_census": {
+     "expected_pairs_L8": 129.72,
+     "expected_pairs_L10": 3.67,
+     "distinct_repeats_L8plus": 1220
+    },
+    "survivors": [
+     {
+      "phrase": "EDFACCEFBGEBEDBDBDDAFBBEBE",
+      "length": 26,
+      "occurrences": 3,
+      "first_source": "Enten — Eller. Første Deel/5 q2 — erindrende ulykkelige Individualiteter",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DFACCEFBGEBEDBDBDDAFBBEBE",
+      "length": 25,
+      "occurrences": 5,
+      "first_source": "Enten — Eller. Første Deel/5 q2 — ulykkelige Individualiteter",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EAAABEEDEBEDBDBDDAFBBEBE",
+      "length": 24,
+      "occurrences": 2,
+      "first_source": "Enten — Eller. Første Deel/5 q2 — den haabende Individualitet Naar",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EAAABEEDEBEDBDBDDAFBBEB",
+      "length": 23,
+      "occurrences": 6,
+      "first_source": "Enten — Eller. Første Deel/5 q2 — den haabende Individualitet",
+      "hybrid": {
+       "verbatim_share": "5/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EECBEDCEEDEBEDBDBDDAFBBEB",
+      "length": 25,
+      "occurrences": 4,
+      "first_source": "Enten — Eller. Første Deel/5 q2 — de erindrende Individualiteter",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EEDEBEDBDBDDAFBBEB",
+      "length": 18,
+      "occurrences": 10,
+      "first_source": "Enten — Eller. Første Deel/5 q2 — erindrende Individualiteter",
+      "hybrid": {
+       "verbatim_share": "8/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FACFBAEDDFACCEFBG",
+      "length": 17,
+      "occurrences": 5,
+      "first_source": "Enten — Eller. Første Deel/5 q2 — Forstand ulykkelig",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/6",
+   "notes": 85502,
+   "distribution": {
+    "notes": 85502,
+    "counts": {
+     "A": 13165,
+     "B": 16202,
+     "C": 9270,
+     "D": 9961,
+     "E": 21633,
+     "F": 11605,
+     "G": 3666
+    },
+    "pct": {
+     "A": 15.4,
+     "B": 18.9,
+     "C": 10.8,
+     "D": 11.7,
+     "E": 25.3,
+     "F": 13.6,
+     "G": 4.3
+    },
+    "chi2": 164.47,
+    "chi2_p": 6.691989103176286e-33,
+    "tvd": 0.0163,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 26.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0163
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 9971,
+    "sieve_i_identical_core": 4294,
+    "sieve_ii_formula_coverage": 273,
+    "testable_after_i_ii": 2125,
+    "sieve_iii_control_survivors": 19,
+    "sieve_iv_word_carried": 12,
+    "collision_census": {
+     "expected_pairs_L8": 2457.0,
+     "expected_pairs_L10": 70.35,
+     "distinct_repeats_L8plus": 9971
+    },
+    "survivors": [
+     {
+      "phrase": "FDEEFACFBECBFCFBGAEDF",
+      "length": 21,
+      "occurrences": 3,
+      "first_source": "Enten — Eller. Første Deel/6 q1 — Deel Den første Kjærlighed Lystspil",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EFACFBECBFCFBGAEDFAB",
+      "length": 20,
+      "occurrences": 3,
+      "first_source": "Enten — Eller. Første Deel/6 q1 — min første Kjærlighed som",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EDEEFACFBECBFCFBGAED",
+      "length": 20,
+      "occurrences": 7,
+      "first_source": "Enten — Eller. Første Deel/6 q1 — see den første Kjærlighed",
+      "hybrid": {
+       "verbatim_share": "6/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DEDEEFACFBECBFCFBGAED",
+      "length": 21,
+      "occurrences": 3,
+      "first_source": "Enten — Eller. Første Deel/6 q2 — kun den første Kjærlighed",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GBEECBEEDEFFEFFCEEEE",
+      "length": 20,
+      "occurrences": 3,
+      "first_source": "Enten — Eller. Første Deel/6 q3 — Gjenkjendelsesscenen",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GBEECBEEDEFFEFFCEEE",
+      "length": 19,
+      "occurrences": 4,
+      "first_source": "Enten — Eller. Første Deel/6 q3 — Gjenkjendelsesscenen",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GDEEFACFBECBFCFBGAED",
+      "length": 20,
+      "occurrences": 3,
+      "first_source": "Enten — Eller. Første Deel/6 q2 — dog den første Kjærligheds",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/7",
+   "notes": 28080,
+   "distribution": {
+    "notes": 28080,
+    "counts": {
+     "A": 4222,
+     "B": 5308,
+     "C": 2956,
+     "D": 3343,
+     "E": 7223,
+     "F": 3750,
+     "G": 1278
+    },
+    "pct": {
+     "A": 15.0,
+     "B": 18.9,
+     "C": 10.5,
+     "D": 11.9,
+     "E": 25.7,
+     "F": 13.4,
+     "G": 4.6
+    },
+    "chi2": 23.43,
+    "chi2_p": 0.0006634790690937326,
+    "tvd": 0.0111,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 78.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0111
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1780,
+    "sieve_i_identical_core": 789,
+    "sieve_ii_formula_coverage": 37,
+    "testable_after_i_ii": 305,
+    "sieve_iii_control_survivors": 4,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 270.61,
+     "expected_pairs_L10": 7.79,
+     "distinct_repeats_L8plus": 1780
+    },
+    "survivors": [
+     {
+      "phrase": "BEDFABBEF",
+      "length": 9,
+      "occurrences": 51,
+      "first_source": "Enten — Eller. Første Deel/7 q1 — kjedsommelige",
+      "hybrid": {
+       "verbatim_share": "0/51 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 45.91,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 50
+       },
+       "residue_occurrences": 51,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BEDFABBE",
+      "length": 8,
+      "occurrences": 53,
+      "first_source": "Enten — Eller. Første Deel/7 q1 — kjedsommelige",
+      "hybrid": {
+       "verbatim_share": "0/53 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 270.61,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 52
+       },
+       "residue_occurrences": 53,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEFBGCBEDFABBEFBGAEDE",
+      "length": 21,
+      "occurrences": 3,
+      "first_source": "Enten — Eller. Første Deel/7 q1 — fordærvelig Kjedsommelighed er",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/8",
+   "notes": 239744,
+   "distribution": {
+    "notes": 239744,
+    "counts": {
+     "A": 36136,
+     "B": 45287,
+     "C": 24875,
+     "D": 30040,
+     "E": 60046,
+     "F": 31354,
+     "G": 12006
+    },
+    "pct": {
+     "A": 15.1,
+     "B": 18.9,
+     "C": 10.4,
+     "D": 12.5,
+     "E": 25.0,
+     "F": 13.1,
+     "G": 5.0
+    },
+    "chi2": 70.72,
+    "chi2_p": 2.9120364113993194e-13,
+    "tvd": 0.0063,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 20.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0063
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 20001,
+    "sieve_i_identical_core": 7660,
+    "sieve_ii_formula_coverage": 476,
+    "testable_after_i_ii": 6018,
+    "sieve_iii_control_survivors": 7,
+    "sieve_iv_word_carried": 4,
+    "collision_census": {
+     "expected_pairs_L8": 17558.57,
+     "expected_pairs_L10": 490.9,
+     "distinct_repeats_L8plus": 20001
+    },
+    "survivors": [
+     {
+      "phrase": "DEBBEBECEFFAEBE",
+      "length": 15,
+      "occurrences": 23,
+      "first_source": "Enten — Eller. Første Deel/8 q1 — det Interessante",
+      "hybrid": {
+       "verbatim_share": "20/23 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.06,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 17
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEBBEBECEFFAEB",
+      "length": 14,
+      "occurrences": 24,
+      "first_source": "Enten — Eller. Første Deel/8 q1 — Livet interessant",
+      "hybrid": {
+       "verbatim_share": "23/24 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.38,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 20
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "EBBEBECEFFAEBE",
+      "length": 14,
+      "occurrences": 24,
+      "first_source": "Enten — Eller. Første Deel/8 q1 — det Interessante",
+      "hybrid": {
+       "verbatim_share": "20/24 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.38,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 20
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel",
+   "notes": 509,
+   "distribution": {
+    "notes": 509,
+    "counts": {
+     "A": 73,
+     "B": 94,
+     "C": 59,
+     "D": 58,
+     "E": 127,
+     "F": 82,
+     "G": 16
+    },
+    "pct": {
+     "A": 14.3,
+     "B": 18.5,
+     "C": 11.6,
+     "D": 11.4,
+     "E": 25.0,
+     "F": 16.1,
+     "G": 3.1
+    },
+    "chi2": 7.2,
+    "chi2_p": 0.30316429854509297,
+    "tvd": 0.0396,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.0,
+    "segments": 4,
+    "segment_agreement_pct": 75.0,
+    "tonal_concentration_pct": 2.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0396
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 8,
+    "sieve_i_identical_core": 7,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.09,
+     "expected_pairs_L10": 0.0,
+     "distinct_repeats_L8plus": 8
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "notes": 268813,
+   "distribution": {
+    "notes": 268813,
+    "counts": {
+     "A": 39038,
+     "B": 51408,
+     "C": 27735,
+     "D": 34714,
+     "E": 65876,
+     "F": 36390,
+     "G": 13652
+    },
+    "pct": {
+     "A": 14.5,
+     "B": 19.1,
+     "C": 10.3,
+     "D": 12.9,
+     "E": 24.5,
+     "F": 13.5,
+     "G": 5.1
+    },
+    "chi2": 182.43,
+    "chi2_p": 1.0345574180456638e-36,
+    "tvd": 0.0107,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 24.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 9.9,
+    "stability_criteria_met": true,
+    "tvd": 0.0107
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 20001,
+    "sieve_i_identical_core": 8055,
+    "sieve_ii_formula_coverage": 664,
+    "testable_after_i_ii": 6763,
+    "sieve_iii_control_survivors": 50,
+    "sieve_iv_word_carried": 35,
+    "collision_census": {
+     "expected_pairs_L8": 20776.44,
+     "expected_pairs_L10": 572.13,
+     "distinct_repeats_L8plus": 20001
+    },
+    "survivors": [
+     {
+      "phrase": "DEEFACFBECBFCFBGAEDFFEB",
+      "length": 23,
+      "occurrences": 4,
+      "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed slet",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DEEFACFBECBFCFBGAEDFA",
+      "length": 21,
+      "occurrences": 12,
+      "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds og",
+      "hybrid": {
+       "verbatim_share": "9/12 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEEFACFBECBFCFBGAEDF",
+      "length": 20,
+      "occurrences": 28,
+      "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds",
+      "hybrid": {
+       "verbatim_share": "14/28 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 9
+       },
+       "residue_occurrences": 14,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEEFACFBECBFCFBGAED",
+      "length": 19,
+      "occurrences": 120,
+      "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed",
+      "hybrid": {
+       "verbatim_share": "103/120 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 18
+       },
+       "residue_occurrences": 17,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EEFACFBECBFCFBGAEDFA",
+      "length": 20,
+      "occurrences": 14,
+      "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds og",
+      "hybrid": {
+       "verbatim_share": "11/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 9
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EEFACFBECBFCFBGAEDF",
+      "length": 19,
+      "occurrences": 30,
+      "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds",
+      "hybrid": {
+       "verbatim_share": "16/30 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 18
+       },
+       "residue_occurrences": 14,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EEFACFBECBFCFBGAED",
+      "length": 18,
+      "occurrences": 130,
+      "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed",
+      "hybrid": {
+       "verbatim_share": "110/130 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 18
+       },
+       "residue_occurrences": 20,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "CEBDEEFACFBECBFCFBGAED",
+      "length": 22,
+      "occurrences": 5,
+      "first_source": "Enten — Eller. Anden Deel/1 q2 — ikke i den første Kjærlighed",
+      "hybrid": {
+       "verbatim_share": "3/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EBDEEFACFBECBFCFBGAED",
+      "length": 21,
+      "occurrences": 14,
+      "first_source": "Enten — Eller. Anden Deel/1 q1 — Ordet den første Kjærlighed",
+      "hybrid": {
+       "verbatim_share": "8/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BDEEFACFBECBFCFBGAEDF",
+      "length": 21,
+      "occurrences": 7,
+      "first_source": "Enten — Eller. Anden Deel/1 q1 — om den første Kjærlighed som",
+      "hybrid": {
+       "verbatim_share": "4/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FACFBECBFCFBGAEDF",
+      "length": 17,
+      "occurrences": 37,
+      "first_source": "Enten — Eller. Anden Deel/1 q1 — første Kjærligheds",
+      "hybrid": {
+       "verbatim_share": "21/37 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 19
+       },
+       "residue_occurrences": 16,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FBECBFCFBGAEDF",
+      "length": 14,
+      "occurrences": 38,
+      "first_source": "Enten — Eller. Anden Deel/1 q1 — første Kjærligheds",
+      "hybrid": {
+       "verbatim_share": "21/38 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.43,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 27
+       },
+       "residue_occurrences": 17,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FDEEFACFBECBFCFBGAED",
+      "length": 20,
+      "occurrences": 14,
+      "first_source": "Enten — Eller. Anden Deel/1 q1 — Scribes den første Kjærlighed",
+      "hybrid": {
+       "verbatim_share": "11/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 9
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EFACFBECBFCFBGAEDF",
+      "length": 18,
+      "occurrences": 35,
+      "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds",
+      "hybrid": {
+       "verbatim_share": "19/35 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 18
+       },
+       "residue_occurrences": 16,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EFACFBECBFCFBGAED",
+      "length": 17,
+      "occurrences": 140,
+      "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed",
+      "hybrid": {
+       "verbatim_share": "123/140 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 19
+       },
+       "residue_occurrences": 17,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/2",
+   "notes": 310950,
+   "distribution": {
+    "notes": 310950,
+    "counts": {
+     "A": 46264,
+     "B": 59497,
+     "C": 31472,
+     "D": 39731,
+     "E": 77067,
+     "F": 41706,
+     "G": 15213
+    },
+    "pct": {
+     "A": 14.9,
+     "B": 19.1,
+     "C": 10.1,
+     "D": 12.8,
+     "E": 24.8,
+     "F": 13.4,
+     "G": 4.9
+    },
+    "chi2": 71.68,
+    "chi2_p": 1.8493059796898126e-13,
+    "tvd": 0.0055,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 24.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 20.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0055
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 20004,
+    "sieve_i_identical_core": 8685,
+    "sieve_ii_formula_coverage": 645,
+    "testable_after_i_ii": 6878,
+    "sieve_iii_control_survivors": 19,
+    "sieve_iv_word_carried": 15,
+    "collision_census": {
+     "expected_pairs_L8": 29423.29,
+     "expected_pairs_L10": 821.82,
+     "distinct_repeats_L8plus": 20004
+    },
+    "survivors": [
+     {
+      "phrase": "BGAEDEEFBEFBEBBEFFE",
+      "length": 19,
+      "occurrences": 7,
+      "first_source": "Enten — Eller. Anden Deel/2 q1 — Nødvendighedens Bestemmelse",
+      "hybrid": {
+       "verbatim_share": "5/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FBDFAEFCDEFFE",
+      "length": 13,
+      "occurrences": 64,
+      "first_source": "Enten — Eller. Anden Deel/2 q1 — Livsanskuelse",
+      "hybrid": {
+       "verbatim_share": "56/64 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3.84,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 58
+       },
+       "residue_occurrences": 8,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEBAFBEEEBEEEEFCEFBG",
+      "length": 20,
+      "occurrences": 14,
+      "first_source": "Enten — Eller. Anden Deel/2 q3 — det Almeen Menneskelige",
+      "hybrid": {
+       "verbatim_share": "13/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AFBBEDEFBGBBEEEEFCE",
+      "length": 19,
+      "occurrences": 15,
+      "first_source": "Enten — Eller. Anden Deel/2 q4 — ualmindeligt Menneske",
+      "hybrid": {
+       "verbatim_share": "14/15 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/3",
+   "notes": 25401,
+   "distribution": {
+    "notes": 25401,
+    "counts": {
+     "A": 3778,
+     "B": 4660,
+     "C": 2597,
+     "D": 3966,
+     "E": 6081,
+     "F": 3041,
+     "G": 1278
+    },
+    "pct": {
+     "A": 14.9,
+     "B": 18.3,
+     "C": 10.2,
+     "D": 15.6,
+     "E": 23.9,
+     "F": 12.0,
+     "G": 5.0
+    },
+    "chi2": 253.75,
+    "chi2_p": 6.486539276904185e-52,
+    "tvd": 0.0332,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 23.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0332
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1735,
+    "sieve_i_identical_core": 981,
+    "sieve_ii_formula_coverage": 57,
+    "testable_after_i_ii": 253,
+    "sieve_iii_control_survivors": 4,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 175.3,
+     "expected_pairs_L10": 4.76,
+     "distinct_repeats_L8plus": 1735
+    },
+    "survivors": [
+     {
+      "phrase": "BBEEEEFCE",
+      "length": 9,
+      "occurrences": 21,
+      "first_source": "Enten — Eller. Anden Deel/3 q1 — intet Menneske",
+      "hybrid": {
+       "verbatim_share": "15/21 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 28.89,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 19
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EBADBAGGEFBG",
+      "length": 12,
+      "occurrences": 11,
+      "first_source": "Enten — Eller. Anden Deel/3 q1 — Det Opbyggelige",
+      "hybrid": {
+       "verbatim_share": "0/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.13,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 11,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [],
+ "notfreq_units": [],
+ "musical_units": [
+  "Andersen: Fyrtøiet",
+  "Andersen: Den lille Havfrue",
+  "Andersen: De vilde Svaner",
+  "Andersen: Den grimme Ælling",
+  "Kierkegaard: Enten — Eller. Første Deel",
+  "Kierkegaard: Enten — Eller. Første Deel/1",
+  "Kierkegaard: Enten — Eller. Første Deel/2",
+  "Kierkegaard: Enten — Eller. Første Deel/3",
+  "Kierkegaard: Enten — Eller. Første Deel/4",
+  "Kierkegaard: Enten — Eller. Første Deel/5",
+  "Kierkegaard: Enten — Eller. Første Deel/6",
+  "Kierkegaard: Enten — Eller. Første Deel/7",
+  "Kierkegaard: Enten — Eller. Første Deel/8",
+  "Kierkegaard: Enten — Eller. Anden Deel/1",
+  "Kierkegaard: Enten — Eller. Anden Deel/2",
+  "Kierkegaard: Enten — Eller. Anden Deel/3"
+ ],
+ "survivors": [
+  {
+   "unit": "Andersen: Fyrtøiet",
+   "phrase": "EDDCBEDFEFFEE",
+   "length": 13,
+   "occurrences": 5,
+   "first_source": "Fyrtøiet q3 — med Prindsessen",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Andersen: Den lille Havfrue",
+   "phrase": "FDEEFBFFEAADFCDEFABE",
+   "length": 20,
+   "occurrences": 2,
+   "first_source": "Den lille Havfrue q3 — af den lille Havfrue som nu",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Andersen: Den lille Havfrue",
+   "phrase": "DEEFBFFEAADFCDEFA",
+   "length": 17,
+   "occurrences": 7,
+   "first_source": "Den lille Havfrue q3 — Den lille Havfrue sang",
+   "hybrid": {
+    "verbatim_share": "6/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Andersen: Den lille Havfrue",
+   "phrase": "EEFBFFEAADFCDEFAB",
+   "length": 17,
+   "occurrences": 3,
+   "first_source": "Den lille Havfrue q3 — en lille Havfrue som",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Andersen: Den lille Havfrue",
+   "phrase": "EEFBFFEAADFCDEFA",
+   "length": 16,
+   "occurrences": 8,
+   "first_source": "Den lille Havfrue q3 — Den lille Havfrue sang",
+   "hybrid": {
+    "verbatim_share": "6/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Andersen: Den lille Havfrue",
+   "phrase": "EAADFCDE",
+   "length": 8,
+   "occurrences": 47,
+   "first_source": "Den lille Havfrue q1 — lille Havfrue",
+   "hybrid": {
+    "verbatim_share": "42/47 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 409.02,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 38
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Andersen: De vilde Svaner",
+   "phrase": "DAEBFECFCBACBE",
+   "length": 14,
+   "occurrences": 8,
+   "first_source": "De vilde Svaner q3 — Pantserskjorter",
+   "hybrid": {
+    "verbatim_share": "0/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.01,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 8,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Andersen: Den grimme Ælling",
+   "phrase": "DEEFBACCEF",
+   "length": 10,
+   "occurrences": 7,
+   "first_source": "Den grimme Ælling q2 — den stakkels",
+   "hybrid": {
+    "verbatim_share": "6/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 1.4,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel",
+   "phrase": "CDEDEBFBDEEEDEEGEGBEEFBAEDDE",
+   "length": 28,
+   "occurrences": 2,
+   "first_source": "Enten — Eller. Første Deel q4 — kunde blive en Pengegjenstand Vel",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/1",
+   "phrase": "DFACCEFBGECDEFBEECDAC",
+   "length": 21,
+   "occurrences": 2,
+   "first_source": "Enten — Eller. Første Deel/1 q2 — ulykkelige Kunstnerpar",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/1",
+   "phrase": "ECAFDEFEFBEEBEGFFAFBE",
+   "length": 21,
+   "occurrences": 2,
+   "first_source": "Enten — Eller. Første Deel/1 q1 — er aldeles meningsløs Jeg",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/2",
+   "phrase": "ECFAFFBFCEFCEBBCBEGEFFE",
+   "length": 23,
+   "occurrences": 3,
+   "first_source": "Enten — Eller. Første Deel/2 q1 — den classiske Frembringelse",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/2",
+   "phrase": "CFAFFBFCEFCEBBCBEGEFFE",
+   "length": 22,
+   "occurrences": 4,
+   "first_source": "Enten — Eller. Første Deel/2 q1 — classiske Frembringelse",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/2",
+   "phrase": "AAEDEFBGBEFBEBBEB",
+   "length": 17,
+   "occurrences": 12,
+   "first_source": "Enten — Eller. Første Deel/2 q1 — aandelig bestemmet",
+   "hybrid": {
+    "verbatim_share": "10/12 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/2",
+   "phrase": "EBFAEDFEFBG",
+   "length": 11,
+   "occurrences": 37,
+   "first_source": "Enten — Eller. Første Deel/2 q1 — det Sandselige",
+   "hybrid": {
+    "verbatim_share": "0/37 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 41.47,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 35
+    },
+    "residue_occurrences": 37,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/2",
+   "phrase": "ECFAEDFEFBGAEDEEFA",
+   "length": 18,
+   "occurrences": 5,
+   "first_source": "Enten — Eller. Første Deel/2 q1 — er Sandseligheden først",
+   "hybrid": {
+    "verbatim_share": "3/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/2",
+   "phrase": "ECFAEDFEFBGAEDEEF",
+   "length": 17,
+   "occurrences": 8,
+   "first_source": "Enten — Eller. Første Deel/2 q1 — er Sandseligheden først",
+   "hybrid": {
+    "verbatim_share": "3/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/3",
+   "phrase": "ECAFFBDECEEDEBAGBEC",
+   "length": 19,
+   "occurrences": 4,
+   "first_source": "Enten — Eller. Første Deel/3 q4 — de kolliderende Magter",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/3",
+   "phrase": "EDECAFFBDECEEDEBAGBEC",
+   "length": 21,
+   "occurrences": 3,
+   "first_source": "Enten — Eller. Første Deel/3 q4 — sympathetiske de kolliderende Magter",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/4",
+   "phrase": "CDEFBEECBFCFCEBFBBFFEFA",
+   "length": 23,
+   "occurrences": 2,
+   "first_source": "Enten — Eller. Første Deel/4 q1 — kunstnerisk fremstille saa",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/4",
+   "phrase": "EDEECEFFECBECE",
+   "length": 14,
+   "occurrences": 9,
+   "first_source": "Enten — Eller. Første Deel/4 q1 — kalde den reflekterede",
+   "hybrid": {
+    "verbatim_share": "8/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.05,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/4",
+   "phrase": "DFACCEFBGCBFCFBGAED",
+   "length": 19,
+   "occurrences": 6,
+   "first_source": "Enten — Eller. Første Deel/4 q1 — ulykkelig Kjærligheds",
+   "hybrid": {
+    "verbatim_share": "5/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/4",
+   "phrase": "AEEDEFCBFCFBGAED",
+   "length": 16,
+   "occurrences": 9,
+   "first_source": "Enten — Eller. Første Deel/4 q1 — hendes Kjærlighed",
+   "hybrid": {
+    "verbatim_share": "7/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/4",
+   "phrase": "EDEFCBFCFBGAED",
+   "length": 14,
+   "occurrences": 10,
+   "first_source": "Enten — Eller. Første Deel/4 q1 — hendes Kjærlighed",
+   "hybrid": {
+    "verbatim_share": "8/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.05,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/5",
+   "phrase": "EDFACCEFBGEBEDBDBDDAFBBEBE",
+   "length": 26,
+   "occurrences": 3,
+   "first_source": "Enten — Eller. Første Deel/5 q2 — erindrende ulykkelige Individualiteter",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/5",
+   "phrase": "DFACCEFBGEBEDBDBDDAFBBEBE",
+   "length": 25,
+   "occurrences": 5,
+   "first_source": "Enten — Eller. Første Deel/5 q2 — ulykkelige Individualiteter",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/5",
+   "phrase": "EAAABEEDEBEDBDBDDAFBBEBE",
+   "length": 24,
+   "occurrences": 2,
+   "first_source": "Enten — Eller. Første Deel/5 q2 — den haabende Individualitet Naar",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/5",
+   "phrase": "EAAABEEDEBEDBDBDDAFBBEB",
+   "length": 23,
+   "occurrences": 6,
+   "first_source": "Enten — Eller. Første Deel/5 q2 — den haabende Individualitet",
+   "hybrid": {
+    "verbatim_share": "5/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/5",
+   "phrase": "EECBEDCEEDEBEDBDBDDAFBBEB",
+   "length": 25,
+   "occurrences": 4,
+   "first_source": "Enten — Eller. Første Deel/5 q2 — de erindrende Individualiteter",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/5",
+   "phrase": "EEDEBEDBDBDDAFBBEB",
+   "length": 18,
+   "occurrences": 10,
+   "first_source": "Enten — Eller. Første Deel/5 q2 — erindrende Individualiteter",
+   "hybrid": {
+    "verbatim_share": "8/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/5",
+   "phrase": "FACFBAEDDFACCEFBG",
+   "length": 17,
+   "occurrences": 5,
+   "first_source": "Enten — Eller. Første Deel/5 q2 — Forstand ulykkelig",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/6",
+   "phrase": "FDEEFACFBECBFCFBGAEDF",
+   "length": 21,
+   "occurrences": 3,
+   "first_source": "Enten — Eller. Første Deel/6 q1 — Deel Den første Kjærlighed Lystspil",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/6",
+   "phrase": "EFACFBECBFCFBGAEDFAB",
+   "length": 20,
+   "occurrences": 3,
+   "first_source": "Enten — Eller. Første Deel/6 q1 — min første Kjærlighed som",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/6",
+   "phrase": "EDEEFACFBECBFCFBGAED",
+   "length": 20,
+   "occurrences": 7,
+   "first_source": "Enten — Eller. Første Deel/6 q1 — see den første Kjærlighed",
+   "hybrid": {
+    "verbatim_share": "6/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/6",
+   "phrase": "DEDEEFACFBECBFCFBGAED",
+   "length": 21,
+   "occurrences": 3,
+   "first_source": "Enten — Eller. Første Deel/6 q2 — kun den første Kjærlighed",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/6",
+   "phrase": "GBEECBEEDEFFEFFCEEEE",
+   "length": 20,
+   "occurrences": 3,
+   "first_source": "Enten — Eller. Første Deel/6 q3 — Gjenkjendelsesscenen",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/6",
+   "phrase": "GBEECBEEDEFFEFFCEEE",
+   "length": 19,
+   "occurrences": 4,
+   "first_source": "Enten — Eller. Første Deel/6 q3 — Gjenkjendelsesscenen",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/6",
+   "phrase": "GDEEFACFBECBFCFBGAED",
+   "length": 20,
+   "occurrences": 3,
+   "first_source": "Enten — Eller. Første Deel/6 q2 — dog den første Kjærligheds",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/7",
+   "phrase": "BEDFABBEF",
+   "length": 9,
+   "occurrences": 51,
+   "first_source": "Enten — Eller. Første Deel/7 q1 — kjedsommelige",
+   "hybrid": {
+    "verbatim_share": "0/51 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 45.91,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 50
+    },
+    "residue_occurrences": 51,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/7",
+   "phrase": "BEDFABBE",
+   "length": 8,
+   "occurrences": 53,
+   "first_source": "Enten — Eller. Første Deel/7 q1 — kjedsommelige",
+   "hybrid": {
+    "verbatim_share": "0/53 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 270.61,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 52
+    },
+    "residue_occurrences": 53,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/7",
+   "phrase": "DEFBGCBEDFABBEFBGAEDE",
+   "length": 21,
+   "occurrences": 3,
+   "first_source": "Enten — Eller. Første Deel/7 q1 — fordærvelig Kjedsommelighed er",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/8",
+   "phrase": "DEBBEBECEFFAEBE",
+   "length": 15,
+   "occurrences": 23,
+   "first_source": "Enten — Eller. Første Deel/8 q1 — det Interessante",
+   "hybrid": {
+    "verbatim_share": "20/23 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.06,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 17
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/8",
+   "phrase": "DEBBEBECEFFAEB",
+   "length": 14,
+   "occurrences": 24,
+   "first_source": "Enten — Eller. Første Deel/8 q1 — Livet interessant",
+   "hybrid": {
+    "verbatim_share": "23/24 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.38,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 20
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/8",
+   "phrase": "EBBEBECEFFAEBE",
+   "length": 14,
+   "occurrences": 24,
+   "first_source": "Enten — Eller. Første Deel/8 q1 — det Interessante",
+   "hybrid": {
+    "verbatim_share": "20/24 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.38,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 20
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "DEEFACFBECBFCFBGAEDFFEB",
+   "length": 23,
+   "occurrences": 4,
+   "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed slet",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "DEEFACFBECBFCFBGAEDFA",
+   "length": 21,
+   "occurrences": 12,
+   "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds og",
+   "hybrid": {
+    "verbatim_share": "9/12 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "DEEFACFBECBFCFBGAEDF",
+   "length": 20,
+   "occurrences": 28,
+   "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds",
+   "hybrid": {
+    "verbatim_share": "14/28 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 9
+    },
+    "residue_occurrences": 14,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "DEEFACFBECBFCFBGAED",
+   "length": 19,
+   "occurrences": 120,
+   "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed",
+   "hybrid": {
+    "verbatim_share": "103/120 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 18
+    },
+    "residue_occurrences": 17,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "EEFACFBECBFCFBGAEDFA",
+   "length": 20,
+   "occurrences": 14,
+   "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds og",
+   "hybrid": {
+    "verbatim_share": "11/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 9
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "EEFACFBECBFCFBGAEDF",
+   "length": 19,
+   "occurrences": 30,
+   "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds",
+   "hybrid": {
+    "verbatim_share": "16/30 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 18
+    },
+    "residue_occurrences": 14,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "EEFACFBECBFCFBGAED",
+   "length": 18,
+   "occurrences": 130,
+   "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed",
+   "hybrid": {
+    "verbatim_share": "110/130 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 18
+    },
+    "residue_occurrences": 20,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "CEBDEEFACFBECBFCFBGAED",
+   "length": 22,
+   "occurrences": 5,
+   "first_source": "Enten — Eller. Anden Deel/1 q2 — ikke i den første Kjærlighed",
+   "hybrid": {
+    "verbatim_share": "3/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "EBDEEFACFBECBFCFBGAED",
+   "length": 21,
+   "occurrences": 14,
+   "first_source": "Enten — Eller. Anden Deel/1 q1 — Ordet den første Kjærlighed",
+   "hybrid": {
+    "verbatim_share": "8/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "BDEEFACFBECBFCFBGAEDF",
+   "length": 21,
+   "occurrences": 7,
+   "first_source": "Enten — Eller. Anden Deel/1 q1 — om den første Kjærlighed som",
+   "hybrid": {
+    "verbatim_share": "4/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "FACFBECBFCFBGAEDF",
+   "length": 17,
+   "occurrences": 37,
+   "first_source": "Enten — Eller. Anden Deel/1 q1 — første Kjærligheds",
+   "hybrid": {
+    "verbatim_share": "21/37 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 19
+    },
+    "residue_occurrences": 16,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "FBECBFCFBGAEDF",
+   "length": 14,
+   "occurrences": 38,
+   "first_source": "Enten — Eller. Anden Deel/1 q1 — første Kjærligheds",
+   "hybrid": {
+    "verbatim_share": "21/38 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.43,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 27
+    },
+    "residue_occurrences": 17,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "FDEEFACFBECBFCFBGAED",
+   "length": 20,
+   "occurrences": 14,
+   "first_source": "Enten — Eller. Anden Deel/1 q1 — Scribes den første Kjærlighed",
+   "hybrid": {
+    "verbatim_share": "11/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 9
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "EFACFBECBFCFBGAEDF",
+   "length": 18,
+   "occurrences": 35,
+   "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærligheds",
+   "hybrid": {
+    "verbatim_share": "19/35 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 18
+    },
+    "residue_occurrences": 16,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "EFACFBECBFCFBGAED",
+   "length": 17,
+   "occurrences": 140,
+   "first_source": "Enten — Eller. Anden Deel/1 q1 — den første Kjærlighed",
+   "hybrid": {
+    "verbatim_share": "123/140 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 19
+    },
+    "residue_occurrences": 17,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/2",
+   "phrase": "BGAEDEEFBEFBEBBEFFE",
+   "length": 19,
+   "occurrences": 7,
+   "first_source": "Enten — Eller. Anden Deel/2 q1 — Nødvendighedens Bestemmelse",
+   "hybrid": {
+    "verbatim_share": "5/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/2",
+   "phrase": "FBDFAEFCDEFFE",
+   "length": 13,
+   "occurrences": 64,
+   "first_source": "Enten — Eller. Anden Deel/2 q1 — Livsanskuelse",
+   "hybrid": {
+    "verbatim_share": "56/64 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3.84,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 58
+    },
+    "residue_occurrences": 8,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/2",
+   "phrase": "DEBAFBEEEBEEEEFCEFBG",
+   "length": 20,
+   "occurrences": 14,
+   "first_source": "Enten — Eller. Anden Deel/2 q3 — det Almeen Menneskelige",
+   "hybrid": {
+    "verbatim_share": "13/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/2",
+   "phrase": "AFBBEDEFBGBBEEEEFCE",
+   "length": 19,
+   "occurrences": 15,
+   "first_source": "Enten — Eller. Anden Deel/2 q4 — ualmindeligt Menneske",
+   "hybrid": {
+    "verbatim_share": "14/15 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/3",
+   "phrase": "BBEEEEFCE",
+   "length": 9,
+   "occurrences": 21,
+   "first_source": "Enten — Eller. Anden Deel/3 q1 — intet Menneske",
+   "hybrid": {
+    "verbatim_share": "15/21 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 28.89,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 19
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/3",
+   "phrase": "EBADBAGGEFBG",
+   "length": 12,
+   "occurrences": 11,
+   "first_source": "Enten — Eller. Anden Deel/3 q1 — Det Opbyggelige",
+   "hybrid": {
+    "verbatim_share": "0/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.13,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 11,
+    "residue_faces": true
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (arm2_value)"
+}

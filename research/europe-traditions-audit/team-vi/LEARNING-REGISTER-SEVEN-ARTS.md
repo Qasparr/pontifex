@@ -140,6 +140,11 @@ bench reads a progression, not a rumour.
 - **Found:** Faust DTA first editions seated hashed diplomatic entire (I 28,621 spoken words/28 scenes; II 44,788/26); Luther witness seated honestly in modernized dress (66 books, 31,168 verses, 697,863 words; core Psalms+NT 207,459, remainder 490,404 queued) with Septembertestament 1522 and 1545 OCR witnesses hashed; clean diplomatic 1545 NOT-SEATED as corpus with gate proof, queued QB7-2 — no revised text called 1545.
 - **Handed forward:** witness-at-its-parting form (orthography/canon/order partings printed in the seat itself) for Source 8's Danish seats.
 
+### Source 8 — Andersen's Eventyr and Kierkegaard's Enten–Eller (FINAL)
+- **Read:** Sources 1–7 entire; charter Source 8; course 26 parting.
+- **Found:** Andersen 17/156 tales seated period dress (54,900 words; Lille Claus hole named, remainder 139 queued); Enten–Eller both Deele entire Reitzel 1878 witness (288,163 words, hashed); å glyph 0, aa 18,391; adl.dk/sks.dk roads failed at coordinates, SKS NOT-SEATED with gate proof.
+- **Handed forward:** program closes; QB8-1…QB8-6 queued; Basbøll L26, Grønnum L20, Swedish/Norwegian doors QUEUED printed.
+
 ## II. LOGICA — the courts, and the law of mixed survivors
 
 ### Source 1 — Homer
@@ -226,6 +231,11 @@ bench reads a progression, not a rumour.
 - **Found:** 36 claims VERIFIED 15 PARTED 16 DESCRIBED 1 NOT-SEATED 1 FAILS 3; straw phrase counted once 1522, dropped after 1534; allein durch den Glauben once entire; Verweile doch once per part; Mehr Licht DESCRIBED; German bank NOT-SEATED with proof, DERIVED bank seated, W empty chair counted 25,035; absolute preservation FAILS, bounded verifies.
 - **Handed forward:** counted-once as proof form (stroern, allein, Verweile) beside counted-zero.
 
+### Source 8 — Andersen and Kierkegaard
+- **Read:** Sources 1–7 courts; gate-proof order.
+- **Found:** 36 claims VERIFIED 19 · PARTED 14 · DESCRIBED 1 · NOT-SEATED 1 · FAILS 1; zero points 25/26/27 at ə/ɐ+ɒ, 156/157 inclusion, two/three stages, aa/å 1948.
+- **Handed forward:** eight-source totals recomputed in closing column; no gate without proof entire program.
+
 ## III. RHETORICA — the program's voice
 
 ### Source 1 — Homer
@@ -292,6 +302,11 @@ bench reads a progression, not a rumour.
 - **Read:** Source 6 announcement form; charter Section III.
 - **Found:** announcement published on profile 61588642692745 (timeline checked first, no duplicate): https://facebook.com/61588642692745/posts/pfbid0phR3uru3BgeGbFpCt5mY3GyUf6ibeJN288tFg4AyJ62W1zwk3nswJptYYr5pdhkhl/
 - **Handed forward:** same discipline Source 8.
+
+### Source 8 — Andersen and Kierkegaard
+- **Read:** Sources 1–7 voice; Teacher's Edition law.
+- **Found:** MAGVS PDF 14pp; announcement seat below; program-close note lawful at firing if timeline confirms 8 of 8.
+- **Handed forward:** closing column is the program's voice of record.
 
 ## IV. ARITHMETICA — the banks and their numbers
 
@@ -367,6 +382,11 @@ bench reads a progression, not a rumour.
 - **Found:** BIBEL 30 ordinal-30 DERIVED; GLAUBEN=GOTT 62; LICHT 52 both books; STROERN=EVANGELIUM=OFFENBARUNG 109; DOLMETSCHEN 118; VOLK=GEIST=GOETHE 60; KERKER=BROCKEN=WAGNER 68; WORT=WEIBLICHE 76 both Agrippa-unseated on W; no 93/436 exact, absence printed.
 - **Handed forward:** German VALUE DERIVED tier discipline; empty-chair words print unseated.
 
+### Source 8 — Andersen and Kierkegaard
+- **Read:** Sources 1–7 banks.
+- **Found:** Danish bank DERIVED (ordinal-29 + Agrippa-on-Danish; æ=a+e, ø=o, å=a reasoning printed; W unseated, WILHELM 82/UNSEATED); ÆLLING=HAVFRUE=81, ANGEST=HJERTE=66, ELLER counted 999.
+- **Handed forward:** constructed-tier convergences labelled entire.
+
 ## V. GEOMETRIA — orders, structures, plates
 
 ### Source 1 — Homer
@@ -441,6 +461,11 @@ bench reads a progression, not a rumour.
 - **Read:** Source 6 TABVLA; German alphabet seat reasoning.
 - **Found:** German 30 dealt mod 7; DIN 5007-1/2 and interleaved orders printed as parting seats; W empty chair at scale (25,035 VALUE drops), Q/X near-empty; paired and transmission tables entire. No plate struck (seat printed empty, tables carry structure).
 - **Handed forward:** appended-chair alphabet form for Source 8's Danish 29/30 seat.
+
+### Source 8 — Andersen and Kierkegaard
+- **Read:** Sources 1–7 orders; course 26 seat list.
+- **Found:** ORDER-29 æøå-at-end vs period aa order printed; TABVLA 29 seats reasoning inline; course 26 table carried.
+- **Handed forward:** Swedish/Norwegian order seats stay queued doors.
 
 ## VI. MVSICA — the notation question itself
 
@@ -525,6 +550,11 @@ bench reads a progression, not a rumour.
 - **Found:** four readings UNBUILT both works (filter 490,614 max TVD 0.0554, 1 key over German frequency; ORDER 1,315,743 max TVD 0.0326; VALUE DERIVED 1,290,708 max TVD 0.0409, W drops 25,035; ordinal identical to ORDER measured; NOT-freq/BUILT 0; 260 survivors formula-accounted modal>=1/2 232, residue none, no Deep Dive with proof). Frequency Court pooled same work across three-century parting.
 - **Handed forward:** same-work companion pool stands; Luther remainder QB7-1 and diplomatic core QB7-2 carry their own gates.
 
+### Source 8 — Andersen and Kierkegaard
+- **Read:** Sources 1–7 ABC; native-tongue instrument.
+- **Found:** four readings UNBUILT both works (filter 630,785 max TVD 0.0862; ORDER 1,561,427 0.0769; VALUE 1,561,363 — 64 w-letters fewer — 0.0422; ordinal identical measured; NOT-freq/BUILT 0; 210 survivors modal>=1/2 183, residue formula-accounted, no Deep Dive with proof).
+- **Handed forward:** ABC column closes 8 of 8, no BUILT promoted entire program.
+
 ## VII. ASTRONOMIA — the faces, proven
 
 ### Source 1 — Homer
@@ -588,6 +618,11 @@ bench reads a progression, not a rumour.
 - **Read:** DE421 mechanism; Sources 1-6 faces.
 - **Found:** face 2026-12-14 11:00 America/Detroit Sol 22°40' Sagittarius Luna 23°41' Aquarius dies Lunae Moon 10/Day 18 Anno V:xii; Luna motion 23°10'->23°41' across morning.
 - **Handed forward:** same-day face discipline stands for Source 8.
+
+### Source 8 — Andersen and Kierkegaard
+- **Read:** DE421 mechanism; Sources 1–7 faces.
+- **Found:** face 2026-12-14 11:11 America/Detroit Sol 22°41' Sagittarius Luna 23°47' Aquarius dies Lunae Moon 10/Day 18 Anno V:xii; Luna motion 23°10'->23°47' across morning.
+- **Handed forward:** same-day face discipline closes with the program.
 
 ## VIII. THE FORWARD BLOB LEDGER — the Layer Law's column of record
 
@@ -750,9 +785,62 @@ Doors: vowel-ledger L14 "The Luther Bible (1545)" and L14 "Goethe — Faust" QUE
 
 ---
 
+### Source 8 — Andersen's Eventyr and Kierkegaard's Enten–Eller (6 blobs queued)
+
+- **QB8-1** — Andersen remainder entire (139 tales of 156, incl. Lille Claus seat). Provenance: CORPUS-SEAT §III.
+- **QB8-2** — Enten–Eller 1843 first-edition diplomatic seat against 1878 witness. Provenance: AK-36.
+- **QB8-3** — SKS text-layer seat under reached licence; lifts AK-28 gate. Provenance: CORPUS-SEAT §I.
+- **QB8-4** — Frygt og Bæven + Gjentagelsen 1843 corpora. Provenance: AK-21/22.
+- **QB8-5** — Af en endnu Levendes Papirer 1838 corpus. Provenance: AK-13.
+- **QB8-6** — Tællelyset seat + 156/157 inclusion census. Provenance: AK-01/10.
+
+Doors: vowel-ledger L26 "Andersen — Eventyr" and L26
+"Kierkegaard — Enten–Eller" QUEUED -> COMPLETE on landing,
+cross-referenced in the ledger files (CSV + JSON), marked not
+vanished. L26 Basbøll, L20 Grønnum list, Swedish (L17/L18)
+and Norwegian (L19) doors stay QUEUED, printed.
+
+---
+
+## IX. THE PROGRAM-CLOSING COLUMN — EIGHT SOURCES ENTIRE
+
+Recomputed from the eight folders' tallies of record at
+Source 8's strike (never from memory):
+
+| Source | V | P | D | NS | F | Claims |
+|---|---|---|---|---|---|---|
+| 1 Homer | 17 | 14 | 2 | 1 | 2 | 36 |
+| 2 Hesiod-Orphic | 16 | 15 | 1 | 1 | 3 | 36 |
+| 3 Septuagint | 23 | 9 | 2 | 1 | 1 | 36 |
+| 4 Aeneid-Lucretius | 18 | 14 | 2 | 1 | 1 | 36 |
+| 5 Latin Relay | 14 | 8 | 5 | 2 | 7 | 36 |
+| 6 Roland-Villon | 11 | 13 | 1 | 1 | 10 | 36 |
+| 7 Luther-Faust | 15 | 16 | 1 | 1 | 3 | 36 |
+| 8 Andersen-Kierkegaard | 19 | 14 | 1 | 1 | 1 | 36 |
+| **TOTAL** | **133** | **103** | **15** | **9** | **28** | **288** |
+
+Doors: charter opened 13 vowel-ledger doors + F-1 + F-3 =
+15; all 15 landed COMPLETE as far as law allows (Source 5's
+Picatrix remainder QB5-4 queued under its copyright gate).
+Doors remaining QUEUED, printed entire: L7 Greek New
+Testament · L9 six tongues census · L11 Olivétan · L12
+English seats (Chaucer, First Folio, Milton, 1611/F-10) ·
+L14 Grimm · L15 Nibelungenlied · L16 Rabelais, Baudelaire ·
+L17 Strindberg · L18 Gustav Vasa Bible, Lagerlöf · L19
+Ibsen, Hamsun · L20 Grønnum list · L21 Idiotikon, Gotthelf ·
+L26 Basbøll; Team V QV-12/QV-14 queued; Counter-Intuitive
+F-2, F-4…F-9 untouched non-European. Blobs queued entire:
+QB1 8 + QA1 2, QB2–QB8 6 each = 52 forward blobs, Layer Law
+standing. ABC: eight sources, four readings each, no BUILT
+promoted, no Deep Dive fired. The Europe leg closes 8 of 8;
+Africa is the roadmap's next leg, unopened, awaiting the
+founder's word.
+
+---
+
 ## Colophon
 
-Opened at Source 1's strike under the Europe charter; Sources 2–7
+Opened at Source 1's strike under the Europe charter; Sources 2–8
 seated 2026-12-14 under every art; each source
 adds its entry under every art it carries, empty seats printed
 empty. Exclusive authorship as headed. Method of Science. Aim of

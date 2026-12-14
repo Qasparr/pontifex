@@ -1,0 +1,1935 @@
+{
+ "reading": "latin_filter",
+ "units": [
+  {
+   "unit": "Andersen: Fyrtøiet",
+   "notes": 4275,
+   "distribution": {
+    "notes": 4275,
+    "counts": {
+     "A": 971,
+     "B": 100,
+     "C": 8,
+     "D": 802,
+     "E": 1708,
+     "F": 149,
+     "G": 537
+    },
+    "pct": {
+     "A": 22.7,
+     "B": 2.3,
+     "C": 0.2,
+     "D": 18.8,
+     "E": 40.0,
+     "F": 3.5,
+     "G": 12.6
+    },
+    "chi2": 39.24,
+    "chi2_p": 6.415079975688794e-07,
+    "tvd": 0.0391,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 40.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0391
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 231,
+    "sieve_i_identical_core": 8,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 24,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 214.56,
+     "expected_pairs_L10": 14.94,
+     "distinct_repeats_L8plus": 231
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Prindsessen paa Ærten",
+   "notes": 627,
+   "distribution": {
+    "notes": 627,
+    "counts": {
+     "A": 135,
+     "B": 9,
+     "C": 1,
+     "D": 116,
+     "E": 265,
+     "F": 20,
+     "G": 81
+    },
+    "pct": {
+     "A": 21.5,
+     "B": 1.4,
+     "C": 0.2,
+     "D": 18.5,
+     "E": 42.3,
+     "F": 3.2,
+     "G": 12.9
+    },
+    "chi2": 7.67,
+    "chi2_p": 0.26358058883406865,
+    "tvd": 0.0329,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 42.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 12.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0329
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 10,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 6.68,
+     "expected_pairs_L10": 0.51,
+     "distinct_repeats_L8plus": 10
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Den lille Idas blomster",
+   "notes": 4548,
+   "distribution": {
+    "notes": 4548,
+    "counts": {
+     "A": 848,
+     "B": 177,
+     "C": 10,
+     "D": 900,
+     "E": 1909,
+     "F": 145,
+     "G": 559
+    },
+    "pct": {
+     "A": 18.6,
+     "B": 3.9,
+     "C": 0.2,
+     "D": 19.8,
+     "E": 42.0,
+     "F": 3.2,
+     "G": 12.3
+    },
+    "chi2": 32.09,
+    "chi2_p": 1.5716623088254102e-05,
+    "tvd": 0.0182,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 42.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 64.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0182
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 255,
+    "sieve_i_identical_core": 11,
+    "sieve_ii_formula_coverage": 4,
+    "testable_after_i_ii": 35,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 272.32,
+     "expected_pairs_L10": 19.51,
+     "distinct_repeats_L8plus": 255
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Tommelise",
+   "notes": 6601,
+   "distribution": {
+    "notes": 6601,
+    "counts": {
+     "A": 1333,
+     "B": 231,
+     "C": 2,
+     "D": 1315,
+     "E": 2700,
+     "F": 312,
+     "G": 708
+    },
+    "pct": {
+     "A": 20.2,
+     "B": 3.5,
+     "C": 0.0,
+     "D": 19.9,
+     "E": 40.9,
+     "F": 4.7,
+     "G": 10.7
+    },
+    "chi2": 40.87,
+    "chi2_p": 3.066245624906246e-07,
+    "tvd": 0.0255,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 40.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 26.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0255
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 457,
+    "sieve_i_identical_core": 13,
+    "sieve_ii_formula_coverage": 6,
+    "testable_after_i_ii": 64,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 493.53,
+     "expected_pairs_L10": 34.05,
+     "distinct_repeats_L8plus": 457
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Den uartige Dreng",
+   "notes": 1318,
+   "distribution": {
+    "notes": 1318,
+    "counts": {
+     "A": 311,
+     "B": 28,
+     "C": 3,
+     "D": 261,
+     "E": 487,
+     "F": 47,
+     "G": 181
+    },
+    "pct": {
+     "A": 23.6,
+     "B": 2.1,
+     "C": 0.2,
+     "D": 19.8,
+     "E": 36.9,
+     "F": 3.6,
+     "G": 13.7
+    },
+    "chi2": 26.7,
+    "chi2_p": 0.000164814260126364,
+    "tvd": 0.062,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 36.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.062
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 35,
+    "sieve_i_identical_core": 5,
+    "sieve_ii_formula_coverage": 5,
+    "testable_after_i_ii": 4,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 13.97,
+     "expected_pairs_L10": 0.88,
+     "distinct_repeats_L8plus": 35
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Den lille Havfrue",
+   "notes": 14066,
+   "distribution": {
+    "notes": 14066,
+    "counts": {
+     "A": 2625,
+     "B": 431,
+     "C": 6,
+     "D": 2768,
+     "E": 6127,
+     "F": 569,
+     "G": 1540
+    },
+    "pct": {
+     "A": 18.7,
+     "B": 3.1,
+     "C": 0.0,
+     "D": 19.7,
+     "E": 43.6,
+     "F": 4.0,
+     "G": 10.9
+    },
+    "chi2": 52.45,
+    "chi2_p": 1.513666921818464e-09,
+    "tvd": 0.0242,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 91.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0242
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1949,
+    "sieve_i_identical_core": 27,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 585,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 3510.43,
+     "expected_pairs_L10": 270.93,
+     "distinct_repeats_L8plus": 1949
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Keiserens nye Klæder",
+   "notes": 2714,
+   "distribution": {
+    "notes": 2714,
+    "counts": {
+     "A": 464,
+     "B": 74,
+     "C": 12,
+     "D": 490,
+     "E": 1264,
+     "F": 89,
+     "G": 321
+    },
+    "pct": {
+     "A": 17.1,
+     "B": 2.7,
+     "C": 0.4,
+     "D": 18.1,
+     "E": 46.6,
+     "F": 3.3,
+     "G": 11.8
+    },
+    "chi2": 53.64,
+    "chi2_p": 8.708704556892232e-10,
+    "tvd": 0.0514,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 46.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 94.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0514
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 154,
+    "sieve_i_identical_core": 9,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 16,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 207.58,
+     "expected_pairs_L10": 17.98,
+     "distinct_repeats_L8plus": 154
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Den standhaftige Tinsoldat",
+   "notes": 2628,
+   "distribution": {
+    "notes": 2628,
+    "counts": {
+     "A": 606,
+     "B": 96,
+     "C": 5,
+     "D": 512,
+     "E": 1046,
+     "F": 107,
+     "G": 256
+    },
+    "pct": {
+     "A": 23.1,
+     "B": 3.7,
+     "C": 0.2,
+     "D": 19.5,
+     "E": 39.8,
+     "F": 4.1,
+     "G": 9.7
+    },
+    "chi2": 38.78,
+    "chi2_p": 7.905990595202197e-07,
+    "tvd": 0.0452,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 39.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 18.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0452
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 76,
+    "sieve_i_identical_core": 4,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 7,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 76.32,
+     "expected_pairs_L10": 5.23,
+     "distinct_repeats_L8plus": 76
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: De vilde Svaner",
+   "notes": 10100,
+   "distribution": {
+    "notes": 10100,
+    "counts": {
+     "A": 1787,
+     "B": 336,
+     "C": 6,
+     "D": 2122,
+     "E": 4422,
+     "F": 385,
+     "G": 1042
+    },
+    "pct": {
+     "A": 17.7,
+     "B": 3.3,
+     "C": 0.1,
+     "D": 21.0,
+     "E": 43.8,
+     "F": 3.8,
+     "G": 10.3
+    },
+    "chi2": 92.52,
+    "chi2_p": 9.053267662800757e-18,
+    "tvd": 0.0428,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 61.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0428
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1127,
+    "sieve_i_identical_core": 10,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 260,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1942.77,
+     "expected_pairs_L10": 152.62,
+     "distinct_repeats_L8plus": 1127
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Nattergalen",
+   "notes": 5978,
+   "distribution": {
+    "notes": 5978,
+    "counts": {
+     "A": 1225,
+     "B": 125,
+     "C": 30,
+     "D": 1005,
+     "E": 2477,
+     "F": 251,
+     "G": 865
+    },
+    "pct": {
+     "A": 20.5,
+     "B": 2.1,
+     "C": 0.5,
+     "D": 16.8,
+     "E": 41.4,
+     "F": 4.2,
+     "G": 14.5
+    },
+    "chi2": 164.43,
+    "chi2_p": 6.833742894046572e-33,
+    "tvd": 0.0421,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 41.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0421
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 429,
+    "sieve_i_identical_core": 17,
+    "sieve_ii_formula_coverage": 24,
+    "testable_after_i_ii": 62,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 434.85,
+     "expected_pairs_L10": 30.54,
+     "distinct_repeats_L8plus": 429
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Den grimme Ælling",
+   "notes": 5919,
+   "distribution": {
+    "notes": 5919,
+    "counts": {
+     "A": 1206,
+     "B": 135,
+     "C": 5,
+     "D": 1169,
+     "E": 2335,
+     "F": 238,
+     "G": 831
+    },
+    "pct": {
+     "A": 20.4,
+     "B": 2.3,
+     "C": 0.1,
+     "D": 19.7,
+     "E": 39.4,
+     "F": 4.0,
+     "G": 14.0
+    },
+    "chi2": 44.31,
+    "chi2_p": 6.40587189461837e-08,
+    "tvd": 0.0328,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 39.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0328
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 419,
+    "sieve_i_identical_core": 7,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 50,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 342.95,
+     "expected_pairs_L10": 22.81,
+     "distinct_repeats_L8plus": 419
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Sneedronningen",
+   "notes": 18982,
+   "distribution": {
+    "notes": 18982,
+    "counts": {
+     "A": 3715,
+     "B": 540,
+     "C": 15,
+     "D": 3721,
+     "E": 7933,
+     "F": 712,
+     "G": 2346
+    },
+    "pct": {
+     "A": 19.6,
+     "B": 2.8,
+     "C": 0.1,
+     "D": 19.6,
+     "E": 41.8,
+     "F": 3.8,
+     "G": 12.4
+    },
+    "chi2": 13.14,
+    "chi2_p": 0.04080583125567415,
+    "tvd": 0.0052,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 41.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0052
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 2730,
+    "sieve_i_identical_core": 38,
+    "sieve_ii_formula_coverage": 40,
+    "testable_after_i_ii": 706,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 4917.96,
+     "expected_pairs_L10": 355.48,
+     "distinct_repeats_L8plus": 2730
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Den lille Pige med Svovlstikkerne",
+   "notes": 1514,
+   "distribution": {
+    "notes": 1514,
+    "counts": {
+     "A": 292,
+     "B": 38,
+     "C": 3,
+     "D": 320,
+     "E": 613,
+     "F": 60,
+     "G": 188
+    },
+    "pct": {
+     "A": 19.3,
+     "B": 2.5,
+     "C": 0.2,
+     "D": 21.1,
+     "E": 40.5,
+     "F": 4.0,
+     "G": 12.4
+    },
+    "chi2": 4.33,
+    "chi2_p": 0.6316280674467389,
+    "tvd": 0.0211,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 40.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0211
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 32,
+    "sieve_i_identical_core": 1,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 3,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 26.32,
+     "expected_pairs_L10": 1.82,
+     "distinct_repeats_L8plus": 32
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: De røde Skoe",
+   "notes": 3542,
+   "distribution": {
+    "notes": 3542,
+    "counts": {
+     "A": 612,
+     "B": 85,
+     "C": 6,
+     "D": 755,
+     "E": 1487,
+     "F": 132,
+     "G": 465
+    },
+    "pct": {
+     "A": 17.3,
+     "B": 2.4,
+     "C": 0.2,
+     "D": 21.3,
+     "E": 42.0,
+     "F": 3.7,
+     "G": 13.1
+    },
+    "chi2": 24.54,
+    "chi2_p": 0.00041601287096019345,
+    "tvd": 0.0315,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 42.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 3.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0315
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 207,
+    "sieve_i_identical_core": 8,
+    "sieve_ii_formula_coverage": 11,
+    "testable_after_i_ii": 21,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 180.32,
+     "expected_pairs_L10": 13.2,
+     "distinct_repeats_L8plus": 207
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Grantræet",
+   "notes": 5103,
+   "distribution": {
+    "notes": 5103,
+    "counts": {
+     "A": 955,
+     "B": 130,
+     "C": 2,
+     "D": 960,
+     "E": 2171,
+     "F": 211,
+     "G": 674
+    },
+    "pct": {
+     "A": 18.7,
+     "B": 2.5,
+     "C": 0.0,
+     "D": 18.8,
+     "E": 42.5,
+     "F": 4.1,
+     "G": 13.2
+    },
+    "chi2": 16.93,
+    "chi2_p": 0.00955930478439903,
+    "tvd": 0.021,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 42.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 32.3,
+    "stability_criteria_met": true,
+    "tvd": 0.021
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 298,
+    "sieve_i_identical_core": 8,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 33,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 380.05,
+     "expected_pairs_L10": 27.93,
+     "distinct_repeats_L8plus": 298
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Klods-Hans",
+   "notes": 2198,
+   "distribution": {
+    "notes": 2198,
+    "counts": {
+     "A": 500,
+     "B": 46,
+     "C": 4,
+     "D": 428,
+     "E": 856,
+     "F": 93,
+     "G": 271
+    },
+    "pct": {
+     "A": 22.7,
+     "B": 2.1,
+     "C": 0.2,
+     "D": 19.5,
+     "E": 38.9,
+     "F": 4.2,
+     "G": 12.3
+    },
+    "chi2": 22.48,
+    "chi2_p": 0.000990386874238553,
+    "tvd": 0.0386,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 38.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0386
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 86,
+    "sieve_i_identical_core": 12,
+    "sieve_ii_formula_coverage": 9,
+    "testable_after_i_ii": 8,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 48.23,
+     "expected_pairs_L10": 3.22,
+     "distinct_repeats_L8plus": 86
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Andersen: Flaskehalsen",
+   "notes": 5972,
+   "distribution": {
+    "notes": 5972,
+    "counts": {
+     "A": 1221,
+     "B": 182,
+     "C": 9,
+     "D": 1115,
+     "E": 2446,
+     "F": 317,
+     "G": 682
+    },
+    "pct": {
+     "A": 20.4,
+     "B": 3.0,
+     "C": 0.2,
+     "D": 18.7,
+     "E": 41.0,
+     "F": 5.3,
+     "G": 11.4
+    },
+    "chi2": 39.51,
+    "chi2_p": 5.696313657720153e-07,
+    "tvd": 0.0254,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 41.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 5.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0254
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 389,
+    "sieve_i_identical_core": 5,
+    "sieve_ii_formula_coverage": 5,
+    "testable_after_i_ii": 43,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 385.45,
+     "expected_pairs_L10": 26.28,
+     "distinct_repeats_L8plus": 389
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel",
+   "notes": 9167,
+   "distribution": {
+    "notes": 9167,
+    "counts": {
+     "A": 1755,
+     "B": 316,
+     "C": 40,
+     "D": 1592,
+     "E": 3889,
+     "F": 526,
+     "G": 1049
+    },
+    "pct": {
+     "A": 19.1,
+     "B": 3.4,
+     "C": 0.4,
+     "D": 17.4,
+     "E": 42.4,
+     "F": 5.7,
+     "G": 11.4
+    },
+    "chi2": 35.38,
+    "chi2_p": 3.64151965605781e-06,
+    "tvd": 0.0232,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 42.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 18.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0232
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 685,
+    "sieve_i_identical_core": 23,
+    "sieve_ii_formula_coverage": 13,
+    "testable_after_i_ii": 86,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1001.42,
+     "expected_pairs_L10": 69.97,
+     "distinct_repeats_L8plus": 685
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/1",
+   "notes": 14596,
+   "distribution": {
+    "notes": 14596,
+    "counts": {
+     "A": 2545,
+     "B": 469,
+     "C": 75,
+     "D": 2585,
+     "E": 6349,
+     "F": 669,
+     "G": 1904
+    },
+    "pct": {
+     "A": 17.4,
+     "B": 3.2,
+     "C": 0.5,
+     "D": 17.7,
+     "E": 43.5,
+     "F": 4.6,
+     "G": 13.0
+    },
+    "chi2": 34.82,
+    "chi2_p": 4.673258381763857e-06,
+    "tvd": 0.0191,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 34.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0191
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1556,
+    "sieve_i_identical_core": 20,
+    "sieve_ii_formula_coverage": 24,
+    "testable_after_i_ii": 265,
+    "sieve_iii_control_survivors": 5,
+    "sieve_iv_word_carried": 5,
+    "collision_census": {
+     "expected_pairs_L8": 3109.66,
+     "expected_pairs_L10": 228.57,
+     "distinct_repeats_L8plus": 1556
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/2",
+   "notes": 63008,
+   "distribution": {
+    "notes": 63008,
+    "counts": {
+     "A": 12020,
+     "B": 1884,
+     "C": 490,
+     "D": 11431,
+     "E": 27426,
+     "F": 3099,
+     "G": 6658
+    },
+    "pct": {
+     "A": 19.1,
+     "B": 3.0,
+     "C": 0.8,
+     "D": 18.1,
+     "E": 43.5,
+     "F": 4.9,
+     "G": 10.6
+    },
+    "chi2": 333.65,
+    "chi2_p": 4.994912380169528e-69,
+    "tvd": 0.0192,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 24.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0192
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 13845,
+    "sieve_i_identical_core": 153,
+    "sieve_ii_formula_coverage": 124,
+    "testable_after_i_ii": 5310,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 61793.67,
+     "expected_pairs_L10": 4615.7,
+     "distinct_repeats_L8plus": 13845
+    },
+    "survivors": [
+     {
+      "phrase": "EDEFEGAAEDE",
+      "length": 11,
+      "occurrences": 14,
+      "first_source": "Enten — Eller. Første Deel/2 q1 — de det Foregaaende",
+      "hybrid": {
+       "verbatim_share": "10/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 1261.49,
+        "letter_shuffle_max": 13,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/3",
+   "notes": 18615,
+   "distribution": {
+    "notes": 18615,
+    "counts": {
+     "A": 3086,
+     "B": 604,
+     "C": 109,
+     "D": 3543,
+     "E": 8256,
+     "F": 886,
+     "G": 2131
+    },
+    "pct": {
+     "A": 16.6,
+     "B": 3.2,
+     "C": 0.6,
+     "D": 19.0,
+     "E": 44.4,
+     "F": 4.8,
+     "G": 11.4
+    },
+    "chi2": 50.93,
+    "chi2_p": 3.060183893669215e-09,
+    "tvd": 0.022,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 44.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 71.8,
+    "stability_criteria_met": true,
+    "tvd": 0.022
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 2623,
+    "sieve_i_identical_core": 52,
+    "sieve_ii_formula_coverage": 35,
+    "testable_after_i_ii": 701,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 5978.03,
+     "expected_pairs_L10": 458.16,
+     "distinct_repeats_L8plus": 2623
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/4",
+   "notes": 34058,
+   "distribution": {
+    "notes": 34058,
+    "counts": {
+     "A": 6148,
+     "B": 1118,
+     "C": 85,
+     "D": 6153,
+     "E": 14701,
+     "F": 1836,
+     "G": 4017
+    },
+    "pct": {
+     "A": 18.1,
+     "B": 3.3,
+     "C": 0.2,
+     "D": 18.1,
+     "E": 43.2,
+     "F": 5.4,
+     "G": 11.8
+    },
+    "chi2": 76.5,
+    "chi2_p": 1.8860845451086374e-14,
+    "tvd": 0.0094,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 44.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0094
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5834,
+    "sieve_i_identical_core": 73,
+    "sieve_ii_formula_coverage": 85,
+    "testable_after_i_ii": 1574,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 16105.24,
+     "expected_pairs_L10": 1169.11,
+     "distinct_repeats_L8plus": 5834
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/5",
+   "notes": 7901,
+   "distribution": {
+    "notes": 7901,
+    "counts": {
+     "A": 1524,
+     "B": 285,
+     "C": 16,
+     "D": 1383,
+     "E": 3439,
+     "F": 359,
+     "G": 895
+    },
+    "pct": {
+     "A": 19.3,
+     "B": 3.6,
+     "C": 0.2,
+     "D": 17.5,
+     "E": 43.5,
+     "F": 4.5,
+     "G": 11.3
+    },
+    "chi2": 37.11,
+    "chi2_p": 1.6785782083609833e-06,
+    "tvd": 0.022,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 47.4,
+    "stability_criteria_met": true,
+    "tvd": 0.022
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 749,
+    "sieve_i_identical_core": 24,
+    "sieve_ii_formula_coverage": 17,
+    "testable_after_i_ii": 189,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 975.33,
+     "expected_pairs_L10": 72.92,
+     "distinct_repeats_L8plus": 749
+    },
+    "survivors": [
+     {
+      "phrase": "EDEAABEDEDDAE",
+      "length": 13,
+      "occurrences": 3,
+      "first_source": "Enten — Eller. Første Deel/5 q2 — betragte den haabende Individualitet",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 1.49,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/6",
+   "notes": 33841,
+   "distribution": {
+    "notes": 33841,
+    "counts": {
+     "A": 6672,
+     "B": 874,
+     "C": 416,
+     "D": 5692,
+     "E": 14725,
+     "F": 1812,
+     "G": 3650
+    },
+    "pct": {
+     "A": 19.7,
+     "B": 2.6,
+     "C": 1.2,
+     "D": 16.8,
+     "E": 43.5,
+     "F": 5.4,
+     "G": 10.8
+    },
+    "chi2": 712.75,
+    "chi2_p": 1.081544870903526e-150,
+    "tvd": 0.0342,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 13.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0342
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 5649,
+    "sieve_i_identical_core": 72,
+    "sieve_ii_formula_coverage": 58,
+    "testable_after_i_ii": 1600,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 17053.53,
+     "expected_pairs_L10": 1259.8,
+     "distinct_repeats_L8plus": 5649
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/7",
+   "notes": 11573,
+   "distribution": {
+    "notes": 11573,
+    "counts": {
+     "A": 2259,
+     "B": 411,
+     "C": 59,
+     "D": 2036,
+     "E": 4999,
+     "F": 544,
+     "G": 1265
+    },
+    "pct": {
+     "A": 19.5,
+     "B": 3.6,
+     "C": 0.5,
+     "D": 17.6,
+     "E": 43.2,
+     "F": 4.7,
+     "G": 10.9
+    },
+    "chi2": 40.35,
+    "chi2_p": 3.8908545170658e-07,
+    "tvd": 0.0209,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 34.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0209
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 1204,
+    "sieve_i_identical_core": 20,
+    "sieve_ii_formula_coverage": 17,
+    "testable_after_i_ii": 310,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1950.21,
+     "expected_pairs_L10": 143.26,
+     "distinct_repeats_L8plus": 1204
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/8",
+   "notes": 96590,
+   "distribution": {
+    "notes": 96590,
+    "counts": {
+     "A": 17303,
+     "B": 2964,
+     "C": 461,
+     "D": 17516,
+     "E": 41670,
+     "F": 4807,
+     "G": 11869
+    },
+    "pct": {
+     "A": 17.9,
+     "B": 3.1,
+     "C": 0.5,
+     "D": 18.1,
+     "E": 43.1,
+     "F": 5.0,
+     "G": 12.3
+    },
+    "chi2": 45.25,
+    "chi2_p": 4.1798087717633953e-08,
+    "tvd": 0.008,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 17.1,
+    "stability_criteria_met": true,
+    "tvd": 0.008
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 20001,
+    "sieve_i_identical_core": 104,
+    "sieve_ii_formula_coverage": 98,
+    "testable_after_i_ii": 9489,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 130300.22,
+     "expected_pairs_L10": 9472.65,
+     "distinct_repeats_L8plus": 20001
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel",
+   "notes": 203,
+   "distribution": {
+    "notes": 203,
+    "counts": {
+     "A": 36,
+     "B": 13,
+     "C": 7,
+     "D": 31,
+     "E": 92,
+     "F": 8,
+     "G": 16
+    },
+    "pct": {
+     "A": 17.7,
+     "B": 6.4,
+     "C": 3.4,
+     "D": 15.3,
+     "E": 45.3,
+     "F": 3.9,
+     "G": 7.9
+    },
+    "chi2": 50.47,
+    "chi2_p": 3.7773197483180174e-09,
+    "tvd": 0.0862,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 45.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 65.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0862
+   },
+   "key_verdict": "KEY HOLDS",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 3,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 0,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 0.59,
+     "expected_pairs_L10": 0.04,
+     "distinct_repeats_L8plus": 3
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "notes": 109674,
+   "distribution": {
+    "notes": 109674,
+    "counts": {
+     "A": 18939,
+     "B": 3309,
+     "C": 396,
+     "D": 21404,
+     "E": 46748,
+     "F": 5315,
+     "G": 13563
+    },
+    "pct": {
+     "A": 17.3,
+     "B": 3.0,
+     "C": 0.4,
+     "D": 19.5,
+     "E": 42.6,
+     "F": 4.8,
+     "G": 12.4
+    },
+    "chi2": 259.21,
+    "chi2_p": 4.402119235266646e-53,
+    "tvd": 0.019,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 42.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.5,
+    "stability_criteria_met": true,
+    "tvd": 0.019
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 20001,
+    "sieve_i_identical_core": 111,
+    "sieve_ii_formula_coverage": 168,
+    "testable_after_i_ii": 11144,
+    "sieve_iii_control_survivors": 29,
+    "sieve_iv_word_carried": 25,
+    "collision_census": {
+     "expected_pairs_L8": 160782.42,
+     "expected_pairs_L10": 11561.2,
+     "distinct_repeats_L8plus": 20001
+    },
+    "survivors": [
+     {
+      "phrase": "EEEEDEGEABEGEGED",
+      "length": 16,
+      "occurrences": 3,
+      "first_source": "Enten — Eller. Anden Deel/1 q4 — evindelige Einerlei det ægteskabelige ængstende",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 4.3,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EEEDEGEABEGEGEDE",
+      "length": 16,
+      "occurrences": 3,
+      "first_source": "Enten — Eller. Anden Deel/1 q3 — sande siikre Svæven Den ægteskabelige Kjærlighed viser",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 4.3,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EEEDEGEABEGEGED",
+      "length": 15,
+      "occurrences": 5,
+      "first_source": "Enten — Eller. Anden Deel/1 q3 — sande siikre Svæven Den ægteskabelige Kjærlighed",
+      "hybrid": {
+       "verbatim_share": "1/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 16.03,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EEDEGEABEGEGEDE",
+      "length": 15,
+      "occurrences": 6,
+      "first_source": "Enten — Eller. Anden Deel/1 q3 — betragtet er den ægteskabelige Kjærlighed ikke",
+      "hybrid": {
+       "verbatim_share": "1/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 16.03,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/2",
+   "notes": 124942,
+   "distribution": {
+    "notes": 124942,
+    "counts": {
+     "A": 22975,
+     "B": 3501,
+     "C": 368,
+     "D": 23389,
+     "E": 53798,
+     "F": 5783,
+     "G": 15128
+    },
+    "pct": {
+     "A": 18.4,
+     "B": 2.8,
+     "C": 0.3,
+     "D": 18.7,
+     "E": 43.1,
+     "F": 4.6,
+     "G": 12.1
+    },
+    "chi2": 202.56,
+    "chi2_p": 5.423502493281295e-41,
+    "tvd": 0.0085,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 43.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0085
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 20002,
+    "sieve_i_identical_core": 126,
+    "sieve_ii_formula_coverage": 187,
+    "testable_after_i_ii": 12142,
+    "sieve_iii_control_survivors": 4,
+    "sieve_iv_word_carried": 4,
+    "collision_census": {
+     "expected_pairs_L8": 232835.47,
+     "expected_pairs_L10": 17207.34,
+     "distinct_repeats_L8plus": 20002
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/3",
+   "notes": 10532,
+   "distribution": {
+    "notes": 10532,
+    "counts": {
+     "A": 1899,
+     "B": 272,
+     "C": 8,
+     "D": 2338,
+     "E": 4292,
+     "F": 447,
+     "G": 1276
+    },
+    "pct": {
+     "A": 18.0,
+     "B": 2.6,
+     "C": 0.1,
+     "D": 22.2,
+     "E": 40.8,
+     "F": 4.2,
+     "G": 12.1
+    },
+    "chi2": 145.6,
+    "chi2_p": 6.583261128660356e-29,
+    "tvd": 0.04,
+    "test3": "DANISH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 40.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.04
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1035,
+    "sieve_i_identical_core": 41,
+    "sieve_ii_formula_coverage": 34,
+    "testable_after_i_ii": 186,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 1347.33,
+     "expected_pairs_L10": 94.59,
+     "distinct_repeats_L8plus": 1035
+    },
+    "survivors": [
+     {
+      "phrase": "DEDAGEDEAEEDEADAD",
+      "length": 17,
+      "occurrences": 2,
+      "first_source": "Enten — Eller. Anden Deel/3 q3 — Tilfælde nødsagedes at erkjende hvad man det",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.01,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [
+  "Andersen: Keiserens nye Klæder",
+  "Kierkegaard: Enten — Eller. Anden Deel"
+ ],
+ "notfreq_units": [],
+ "musical_units": [
+  "Kierkegaard: Enten — Eller. Første Deel/2",
+  "Kierkegaard: Enten — Eller. Første Deel/5",
+  "Kierkegaard: Enten — Eller. Anden Deel/1",
+  "Kierkegaard: Enten — Eller. Anden Deel/3"
+ ],
+ "survivors": [
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/2",
+   "phrase": "EDEFEGAAEDE",
+   "length": 11,
+   "occurrences": 14,
+   "first_source": "Enten — Eller. Første Deel/2 q1 — de det Foregaaende",
+   "hybrid": {
+    "verbatim_share": "10/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 1261.49,
+     "letter_shuffle_max": 13,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Første Deel/5",
+   "phrase": "EDEAABEDEDDAE",
+   "length": 13,
+   "occurrences": 3,
+   "first_source": "Enten — Eller. Første Deel/5 q2 — betragte den haabende Individualitet",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 1.49,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "EEEEDEGEABEGEGED",
+   "length": 16,
+   "occurrences": 3,
+   "first_source": "Enten — Eller. Anden Deel/1 q4 — evindelige Einerlei det ægteskabelige ængstende",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 4.3,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "EEEDEGEABEGEGEDE",
+   "length": 16,
+   "occurrences": 3,
+   "first_source": "Enten — Eller. Anden Deel/1 q3 — sande siikre Svæven Den ægteskabelige Kjærlighed viser",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 4.3,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "EEEDEGEABEGEGED",
+   "length": 15,
+   "occurrences": 5,
+   "first_source": "Enten — Eller. Anden Deel/1 q3 — sande siikre Svæven Den ægteskabelige Kjærlighed",
+   "hybrid": {
+    "verbatim_share": "1/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 16.03,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/1",
+   "phrase": "EEDEGEABEGEGEDE",
+   "length": 15,
+   "occurrences": 6,
+   "first_source": "Enten — Eller. Anden Deel/1 q3 — betragtet er den ægteskabelige Kjærlighed ikke",
+   "hybrid": {
+    "verbatim_share": "1/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 16.03,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Kierkegaard: Enten — Eller. Anden Deel/3",
+   "phrase": "DEDAGEDEAEEDEADAD",
+   "length": 17,
+   "occurrences": 2,
+   "first_source": "Enten — Eller. Anden Deel/3 q3 — Tilfælde nødsagedes at erkjende hvad man det",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.01,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (latin_filter)"
+}
