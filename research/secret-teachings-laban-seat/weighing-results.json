@@ -1,0 +1,87 @@
+{
+  "latin_script": {
+    "KABBALIST": {
+      "ordinal": 77,
+      "agrippa": 235
+    },
+    "CABALISTIQUE": {
+      "ordinal": 119,
+      "agrippa": 510
+    },
+    "TABLE CABALISTIQUE": {
+      "ordinal": 159,
+      "agrippa": 638
+    },
+    "MASON": {
+      "ordinal": 62,
+      "agrippa": 211
+    },
+    "MACON": {
+      "ordinal": 46,
+      "agrippa": 124
+    },
+    "STONE": {
+      "ordinal": 73,
+      "agrippa": 285
+    },
+    "STONES": {
+      "ordinal": 92,
+      "agrippa": 375
+    },
+    "PIERRE": {
+      "ordinal": 71,
+      "agrippa": 239
+    },
+    "PIEDRA": {
+      "ordinal": 53,
+      "agrippa": 159
+    },
+    "NUMBER": {
+      "ordinal": 73,
+      "agrippa": 357
+    },
+    "PRINCIPLES": {
+      "ordinal": 121,
+      "agrippa": 376
+    },
+    "NUMBER PRINCIPLES": {
+      "ordinal": 194,
+      "agrippa": 733
+    },
+    "WORDS": {
+      "ordinal": 79,
+      "agrippa": 224
+    },
+    "CABALISTA": {
+      "ordinal": 68,
+      "agrippa": 227
+    },
+    "PALABRAS": {
+      "ordinal": 70,
+      "agrippa": 255
+    },
+    "LABAN": {
+      "ordinal": 30,
+      "agrippa": 64
+    },
+    "RENE LABAN": {
+      "ordinal": 72,
+      "agrippa": 194
+    }
+  },
+  "hebrew_mispar_hechrechi": {
+    "קבלה": 137,
+    "מקובל": 178,
+    "אבן": 53,
+    "מספר": 380,
+    "מילה": 85,
+    "מילים": 130,
+    "בונה": 63
+  },
+  "checks": {
+    "KABBALIST_ordinal_is_77": true,
+    "NUMBER_equals_STONE_ordinal": true,
+    "PIEDRA_equals_EVEN_53": true,
+    "STONES_ordinal_is_92_not_93": true
+  }
+}
