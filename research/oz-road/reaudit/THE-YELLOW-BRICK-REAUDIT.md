@@ -95,3 +95,6 @@ Generated from the check table of record (build/bricks_reaudit.py); the same tab
 Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice. Right of claim hereby reserved and coined under the authority of the Living Man.
 
 93 — Live, Love, and let Love, Live.
+
+### Brick 31 · RULED — the bound set (2026-12-14)
+RULED, disposition marked never vanished: the parting above stands as filed; the founder ruled the finale's form 2026-12-14 10:14 EST — "That's the play then" — accepting the desk's recommendation (bound set over single PDF: updates revise one volume, delivery lighter, architecture already parts three ways; the single-PDF form survives as the bookstore edition). Executed same day: three volumes built and shelved beside the single-volume bookstore edition — I. The Dictionary (3,739 pp), II. The Companion (1,397 pp), III. The Apparatus (21 pp) — at bookshop editions/blacks-law/. Print-road bricks 17–20, 25–30 stand as checked; their object is now the bound set's print road. The Pig Latin verdict, when it lands, revises Volume III only.
