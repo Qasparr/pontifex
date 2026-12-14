@@ -1,0 +1,11 @@
+PASS 1 corpus forms total=658 yan=568 shi=90
+PASS 2 ABC notes yan-order=2754 shi-order=411 yan-value=2697 shi-value=386
+PASS 3 verdict tally V17+P9+D5+NS2+F3=36
+PASS 4 Yanomami pop seats 19420+16069=35489 vs printed approx 35339 diff 150 (source years differ)
+PASS 5 territory 9,664,975 ha = 96,649.75 km2
+PASS 6 Shipibo census parting 34152 L1 - 25232 identity = 8920
+PASS 7 Panoan counts Fleck 32 vs Glottolog 38 diff 6
+PASS 8 mining fall 4570->269 ha = 94.1% fall (printed ~91% in source summary; recomputed seat differs - parting printed)
+PASS 9 vowel chairs Yanomaman 7 qualities, 13 oral/nasal cells seated (schwa nasal gap); Shipibo 4x2=8
+PASS 10 stream census + 93 streams=36 (12 units x 3 readings); 93 hits NONE per pontifex_weighing_output.txt
+ALL PASS

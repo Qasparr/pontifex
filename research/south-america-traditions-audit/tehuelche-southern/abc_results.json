@@ -1,0 +1,368 @@
+{
+  "order": {
+    "arm": "order",
+    "total_notes": 351,
+    "pooled_freq": {
+      "A": 0.3618,
+      "B": 0.0912,
+      "C": 0.0427,
+      "D": 0.0997,
+      "E": 0.1652,
+      "F": 0.1026,
+      "G": 0.1368
+    },
+    "max_tvd": 0.3431,
+    "not_frequency_units": 9,
+    "keys": 0,
+    "phrase_units": 0,
+    "built_units": [],
+    "verdict": "UNBUILT",
+    "rows": [
+      {
+        "unit": "Tehuelche-pronouns",
+        "notes": 35,
+        "dropped": 0,
+        "stream": "BAADBAAEABAFAAFDFAFEAFAFAAFDFAFEAFA",
+        "tvd": 0.3093,
+        "modal": 0.4571,
+        "phrase_max": 2,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Tehuelche-names",
+        "notes": 41,
+        "dropped": 0,
+        "stream": "AAGEDDAABEGAAGBDEGDFEAGEECAECAAGFEAGEECAE",
+        "tvd": 0.1896,
+        "modal": 0.2927,
+        "phrase_max": 2,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Tehuelche-numerals",
+        "notes": 46,
+        "dropped": 0,
+        "stream": "CAACAEGCAGCEGDAAAEDAAACEEEGACAACAEGCAGCEGDAAAE",
+        "tvd": 0.2627,
+        "modal": 0.3913,
+        "phrase_max": 2,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Selknam-names",
+        "notes": 32,
+        "dropped": 0,
+        "stream": "EEEDGAFAGAAGABACAAGDAGEEEDGAFAGA",
+        "tvd": 0.1292,
+        "modal": 0.375,
+        "phrase_max": 2,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Selknam-hain",
+        "notes": 42,
+        "dropped": 0,
+        "stream": "AABGDEADEFEGAADGBEGBADBDAADBEGAABGDEADEFEG",
+        "tvd": 0.2245,
+        "modal": 0.2619,
+        "phrase_max": 2,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Selknam-people",
+        "notes": 34,
+        "dropped": 0,
+        "stream": "EEEDGAFAGABAAADGBEGDEADEFEGEEEDGAF",
+        "tvd": 0.2391,
+        "modal": 0.2941,
+        "phrase_max": 1,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Yaghan-names",
+        "notes": 33,
+        "dropped": 0,
+        "stream": "DAFAGADAGAAGDAGAGDGFADAFAGADAGAAG",
+        "tvd": 0.3431,
+        "modal": 0.4545,
+        "phrase_max": 2,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Yaghan-sea",
+        "notes": 44,
+        "dropped": 0,
+        "stream": "FADAEAFBBCABEAFABBFAFAEAFAGAEEEAACAEEADAFAGA",
+        "tvd": 0.1664,
+        "modal": 0.4091,
+        "phrase_max": 1,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Yaghan-word",
+        "notes": 44,
+        "dropped": 0,
+        "stream": "FAFBAEABBGAFABABBAEABBFAFBAEABBGAFABABDAFAGA",
+        "tvd": 0.3263,
+        "modal": 0.3864,
+        "phrase_max": 2,
+        "key": false,
+        "built": false
+      }
+    ]
+  },
+  "value": {
+    "arm": "value",
+    "total_notes": 337,
+    "pooled_freq": {
+      "A": 0.3798,
+      "B": 0.178,
+      "C": 0.1128,
+      "D": 0.0326,
+      "E": 0.2077,
+      "F": 0.0801,
+      "G": 0.0089
+    },
+    "max_tvd": 0.3094,
+    "not_frequency_units": 9,
+    "keys": 1,
+    "phrase_units": 1,
+    "built_units": [],
+    "verdict": "UNBUILT",
+    "rows": [
+      {
+        "unit": "Tehuelche-pronouns",
+        "notes": 33,
+        "dropped": 2,
+        "stream": "BAACAAFAABAABCBABFABABAABCBABFABA",
+        "tvd": 0.3005,
+        "modal": 0.4848,
+        "phrase_max": 2,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Tehuelche-names",
+        "notes": 41,
+        "dropped": 0,
+        "stream": "AAEECCAABEEAAEBCEECBEADEFCAECAAEBEADEFCAE",
+        "tvd": 0.2367,
+        "modal": 0.3415,
+        "phrase_max": 2,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Tehuelche-numerals",
+        "notes": 46,
+        "dropped": 0,
+        "stream": "CAACAEEBAEBEECAAAFCAAABEAEEACAACAEEBAEBEECAAAF",
+        "tvd": 0.1709,
+        "modal": 0.413,
+        "phrase_max": 2,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Selknam-names",
+        "notes": 31,
+        "dropped": 1,
+        "stream": "FEFCEABAEAAEAACAAECAEFEFCEABAEA",
+        "tvd": 0.1708,
+        "modal": 0.3871,
+        "phrase_max": 2,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Selknam-hain",
+        "notes": 40,
+        "dropped": 2,
+        "stream": "AABECFACEBEEAACDEEDACBCAACEEAABECFACEBEE",
+        "tvd": 0.2234,
+        "modal": 0.3,
+        "phrase_max": 2,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Selknam-people",
+        "notes": 32,
+        "dropped": 2,
+        "stream": "FEFCEABAEAAAACDEECFACEBEEFEFCEAB",
+        "tvd": 0.248,
+        "modal": 0.3125,
+        "phrase_max": 1,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Yaghan-names",
+        "notes": 28,
+        "dropped": 5,
+        "stream": "ABAEAAGAAEAGAECDBAABAEAAGAAE",
+        "tvd": 0.2805,
+        "modal": 0.5357,
+        "phrase_max": 2,
+        "key": true,
+        "built": false
+      },
+      {
+        "unit": "Yaghan-sea",
+        "notes": 43,
+        "dropped": 1,
+        "stream": "BACAFABBBCABFABABBBABAFABAEAFEFAACAEFAABAEA",
+        "tvd": 0.2284,
+        "modal": 0.4186,
+        "phrase_max": 1,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Yaghan-word",
+        "notes": 43,
+        "dropped": 1,
+        "stream": "BABBAFADBEABADABBAFADBBABBAFADBEABADABABAEA",
+        "tvd": 0.3094,
+        "modal": 0.3953,
+        "phrase_max": 3,
+        "key": false,
+        "built": false
+      }
+    ]
+  },
+  "latin": {
+    "arm": "latin",
+    "total_notes": 119,
+    "pooled_freq": {
+      "A": 0.6303,
+      "B": 0.0084,
+      "C": 0.084,
+      "D": 0.0,
+      "E": 0.2521,
+      "F": 0.0,
+      "G": 0.0252
+    },
+    "max_tvd": 0.5308,
+    "not_frequency_units": 8,
+    "keys": 5,
+    "phrase_units": 2,
+    "built_units": [
+      "Tehuelche-pronouns",
+      "Yaghan-word"
+    ],
+    "verdict": "BUILT",
+    "rows": [
+      {
+        "unit": "Tehuelche-pronouns",
+        "notes": 11,
+        "dropped": 24,
+        "stream": "AAAAAAAAAAA",
+        "tvd": 0.4074,
+        "modal": 1.0,
+        "phrase_max": 4,
+        "key": true,
+        "built": true
+      },
+      {
+        "unit": "Tehuelche-names",
+        "notes": 15,
+        "dropped": 26,
+        "stream": "AEAEAEEECECEECE",
+        "tvd": 0.5308,
+        "modal": 0.6,
+        "phrase_max": 1,
+        "key": true,
+        "built": false
+      },
+      {
+        "unit": "Tehuelche-numerals",
+        "notes": 18,
+        "dropped": 28,
+        "stream": "CCEAEAAAAEECCEAEAA",
+        "tvd": 0.2585,
+        "modal": 0.4444,
+        "phrase_max": 1,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Selknam-names",
+        "notes": 8,
+        "dropped": 24,
+        "stream": "EAAACEAA",
+        "tvd": 0.0439,
+        "modal": 0.625,
+        "phrase_max": 1,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Selknam-hain",
+        "notes": 11,
+        "dropped": 31,
+        "stream": "AEEAEAAEAEE",
+        "tvd": 0.3232,
+        "modal": 0.5455,
+        "phrase_max": 1,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Selknam-people",
+        "notes": 9,
+        "dropped": 25,
+        "stream": "EAAAEEEEA",
+        "tvd": 0.3283,
+        "modal": 0.5556,
+        "phrase_max": 1,
+        "key": false,
+        "built": false
+      },
+      {
+        "unit": "Yaghan-names",
+        "notes": 16,
+        "dropped": 17,
+        "stream": "AAAAGAAGAAAAAAGA",
+        "tvd": 0.3981,
+        "modal": 0.8125,
+        "phrase_max": 1,
+        "key": true,
+        "built": false
+      },
+      {
+        "unit": "Yaghan-sea",
+        "notes": 17,
+        "dropped": 27,
+        "stream": "AABCAAAAEAACEAAAA",
+        "tvd": 0.1863,
+        "modal": 0.7059,
+        "phrase_max": 1,
+        "key": true,
+        "built": false
+      },
+      {
+        "unit": "Yaghan-word",
+        "notes": 14,
+        "dropped": 30,
+        "stream": "AAAAAAAAAAAAAA",
+        "tvd": 0.419,
+        "modal": 1.0,
+        "phrase_max": 7,
+        "key": true,
+        "built": true
+      }
+    ]
+  },
+  "control_seed777": {
+    "shuffled_tvd_vs_pooled": 0.0
+  }
+}

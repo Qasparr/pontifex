@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+# =====================================================================
+# 93
+# Epigraph: "Each word weighed in its own tongue; the purpose is
+# the bridge." — house gematria doctrine, 2026-10-07.
+# GUARANI_ABC_BATTERY.PY — South America Source 3. Four readings:
+# Latin-filter of record; ARM1 ORDER achegety-33 dealt mod7;
+# ARM2 VALUE Agrippa-on-Guarani DERIVED (digraphs ligature-sum,
+# nasal/ñ/g̃ fold to base, puso unseated dropped+counted);
+# ordinal-33 convergence witness. Units: 16 gn-witness articles.
+# PD Anchieta/Montoya seats are mixed metalanguage and are NOT
+# ABC units — printed boundary, counted in CORPUS-SEAT only.
+# Courts: TVD vs pooled-other (floor 0.10), key (modal>=20%,
+# segment agreement>=2/3, tonal>=50%, TVD>=0.05), phrase
+# (8-note gram >=3x), controls seed 777. BUILT iff one unit
+# holds NOT-frequency + KEY + phrase together; catch fires
+# Deep Dive unasked.
+# Authorship attributed exclusively to Johnathan 'Qasparr' Monroe
+# (Greek, -ARR, All Rights Reserved, Without Prejudice)
+# XIV day of December, Dies Lunae, Sol in Sagittarius,
+# Anno V:xii e.n. (2026 e.v.)
+# Scientific Illuminism — Method of Science, Aim of Religion
+# All Rights Reserved without Prejudice.
+# Under the Authority of the Living Man, standing in his Reservation.
+# EE-ARR-FR 1.2 — Free to Learn, Visible Credit, Billions Clause
+# =====================================================================
+import json, random, re
+from collections import Counter
+from pathlib import Path
+from guarani_corpus import GT33, AGRIPPA, ORDINAL, fold, tokenize_letters, load_witness
+
+HERE = Path(__file__).resolve().parent
+NOTES = "ABCDEFG"; FIFTH = dict(zip(NOTES, "EFGABCD"))
+ORDER = {c: NOTES[i % 7] for i, c in enumerate(GT33)}
+VALUE = {c: NOTES[(AGRIPPA[c] - 1) % 7] for c in GT33 if c in AGRIPPA}
+
+
+def stream(text, mode):
+    letters, _ = tokenize_letters(text)
+    if mode == "order":
+        return "".join(ORDER[c] for c in letters)
+    if mode == "ordinal":
+        return "".join(NOTES[(ORDINAL[c] - 1) % 7] for c in letters)
+    if mode == "value":
+        return "".join(VALUE[c] for c in letters if c in VALUE)
+    if mode == "latin":
+        # filter of record: raw a-g glyphs only, digraphs split,
+        # nasal/acute folded by glyph loss — its blindness printed
+        t = fold(text)
+        t = "".join(ch for ch in __import__("unicodedata").normalize("NFD", t)
+                    if __import__("unicodedata").category(ch) != "Mn")
+        return "".join(c.upper() for c in t if c in "abcdefg")
+    raise ValueError(mode)
+
+
+def tvd(s, ref):
+    c = Counter(s); n = len(s) or 1
+    return sum(abs(c.get(L, 0) / n - ref[L]) for L in NOTES) / 2
+
+
+def key_test(s, ref, segments):
+    c = Counter(s); mode, mn = c.most_common(1)[0]; share = mn / len(s)
+    agree = sum(1 for seg in segments
+                if seg and Counter(seg).most_common(1)[0][0] == mode) / max(1, len(segments))
+    devs = {L: c.get(L, 0) / len(s) - ref[L] for L in NOTES}
+    pos = sum(max(0, d) for d in devs.values())
+    tonal = (max(0, devs[mode]) + max(0, devs[FIFTH[mode]])) / pos if pos else 0
+    return (bool(share >= 0.20 and agree >= 2 / 3 and tonal >= 0.50
+                 and tvd(s, ref) >= 0.05),
+            mode, round(100 * share, 1), round(100 * agree, 1), round(100 * tonal, 1))
+
+
+def phrase_test(s):
+    grams = Counter(s[i:i + 8] for i in range(len(s) - 7))
+    top = grams.most_common(1)[0] if grams else ("", 0)
+    return top[1] >= 3, top
+
+
+def main():
+    U = [(f"Witness-{t}", txt) for t, txt in load_witness()]
+    results = {}
+    for mode in ["latin", "order", "value", "ordinal"]:
+        streams = [stream(t, mode) for _, t in U]
+        pooled = Counter("".join(streams)); total = sum(pooled.values())
+        pct = {L: round(100 * pooled.get(L, 0) / total, 1) for L in NOTES}
+        rows = []; built = []
+        for idx, ((label, _), s) in enumerate(zip(U, streams)):
+            other = Counter()
+            for j, s2 in enumerate(streams):
+                if j != idx:
+                    other.update(s2)
+            ot = sum(other.values()); ref = {L: other.get(L, 0) / ot for L in NOTES}
+            d = tvd(s, ref)
+            segs = [s[i * len(s) // 4:(i + 1) * len(s) // 4] for i in range(4)]
+            kh, note, share, agree, tonal = key_test(s, ref, segs) if s else (False, "-", 0, 0, 0)
+            ph, top = phrase_test(s)
+            notfreq = d >= 0.10
+            if notfreq and kh and ph:
+                built.append(label)
+            rows.append({"unit": label, "notes": len(s), "tvd": round(d, 4),
+                         "not_frequency": notfreq, "key": kh, "modal": note,
+                         "modal_pct": share, "seg_agree_pct": agree,
+                         "tonal_pct": tonal, "phrase": ph,
+                         "top8": top[0], "top8_n": top[1]})
+        rng = random.Random(777); base = list("".join(streams))
+        ref = {L: pooled.get(L, 0) / total for L in NOTES}; ctrl = []
+        for _ in range(10):
+            rng.shuffle(base); ctrl.append(round(tvd("".join(base[:20000]), ref), 4))
+        verdict = "BUILT" if built else "UNBUILT"
+        results[mode] = {"notes": total, "pct": pct,
+                         "max_tvd": max(r["tvd"] for r in rows),
+                         "not_frequency_units": sum(r["not_frequency"] for r in rows),
+                         "key_units": sum(r["key"] for r in rows),
+                         "phrase_units": sum(r["phrase"] for r in rows),
+                         "built_units": built, "verdict": verdict,
+                         "controls_tvd": ctrl, "rows": rows}
+        print(mode, total, pct, "maxTVD", results[mode]["max_tvd"],
+              "NOTfreq", results[mode]["not_frequency_units"],
+              "keys", results[mode]["key_units"],
+              "phrase", results[mode]["phrase_units"], verdict, built)
+        for r in rows:
+            print(" ", r)
+        sd = HERE / "data" / "streams"; sd.mkdir(parents=True, exist_ok=True)
+        for (label, _), s in zip(U, streams):
+            fn = re.sub(r"[^A-Za-z0-9]+", "-", label) + f"__{mode}.txt"
+            (sd / fn).write_text(s)
+    (HERE / "abc_results.json").write_text(
+        json.dumps(results, indent=2, ensure_ascii=False))
+    print("ORDER map", ORDER); print("VALUE map", VALUE)
+
+
+if __name__ == "__main__":
+    main()
+
+# =====================================================================
+# 93 — Live, Love, and let Love, Live.
+# =====================================================================

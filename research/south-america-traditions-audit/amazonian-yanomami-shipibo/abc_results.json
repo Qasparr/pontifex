@@ -1,0 +1,859 @@
+{
+ "yanomami-order": {
+  "notes": 2754,
+  "units": 10,
+  "pooled_dist": {
+   "A": 0.3257,
+   "B": 0.0832,
+   "C": 0.1761,
+   "D": 0.0686,
+   "E": 0.1242,
+   "F": 0.1318,
+   "G": 0.0904
+  },
+  "max_tvd": 0.1405,
+  "not_frequency": 4,
+  "keys": 10,
+  "phrase_units": 2,
+  "built": [
+   "asjp-yanomami-sanima",
+   "asjp-yanomami-sanuma"
+  ],
+  "rows": [
+   {
+    "unit": "asjp-yanomami-ninam",
+    "notes": 256,
+    "foreign": 10,
+    "dropped_unseated": 0,
+    "tvd": 0.0513,
+    "key": true,
+    "top_gram": "GAAFEBEA",
+    "gram_count": 1,
+    "built": false,
+    "dist": {
+     "A": 0.3164,
+     "B": 0.0859,
+     "C": 0.1914,
+     "D": 0.0938,
+     "E": 0.0938,
+     "F": 0.125,
+     "G": 0.0938
+    }
+   },
+   {
+    "unit": "asjp-yanomami-sanima",
+    "notes": 226,
+    "foreign": 6,
+    "dropped_unseated": 0,
+    "tvd": 0.1319,
+    "key": true,
+    "top_gram": "AAAAAAAA",
+    "gram_count": 3,
+    "built": true,
+    "dist": {
+     "A": 0.4115,
+     "B": 0.0708,
+     "C": 0.1814,
+     "D": 0.0398,
+     "E": 0.0442,
+     "F": 0.1549,
+     "G": 0.0973
+    }
+   },
+   {
+    "unit": "asjp-yanomami-sanuma",
+    "notes": 271,
+    "foreign": 12,
+    "dropped_unseated": 0,
+    "tvd": 0.1327,
+    "key": true,
+    "top_gram": "AAAAAAAA",
+    "gram_count": 3,
+    "built": true,
+    "dist": {
+     "A": 0.369,
+     "B": 0.0701,
+     "C": 0.1661,
+     "D": 0.0738,
+     "E": 0.048,
+     "F": 0.203,
+     "G": 0.0701
+    }
+   },
+   {
+    "unit": "asjp-yanomami-shirishana",
+    "notes": 217,
+    "foreign": 14,
+    "dropped_unseated": 0,
+    "tvd": 0.0742,
+    "key": true,
+    "top_gram": "GAAFEBEA",
+    "gram_count": 1,
+    "built": false,
+    "dist": {
+     "A": 0.2903,
+     "B": 0.1106,
+     "C": 0.1705,
+     "D": 0.0829,
+     "E": 0.0968,
+     "F": 0.1336,
+     "G": 0.1152
+    }
+   },
+   {
+    "unit": "asjp-yanomami-yanam",
+    "notes": 172,
+    "foreign": 0,
+    "dropped_unseated": 0,
+    "tvd": 0.0572,
+    "key": true,
+    "top_gram": "FADAFAAA",
+    "gram_count": 1,
+    "built": false,
+    "dist": {
+     "A": 0.314,
+     "B": 0.1337,
+     "C": 0.1628,
+     "D": 0.0698,
+     "E": 0.1221,
+     "F": 0.1337,
+     "G": 0.064
+    }
+   },
+   {
+    "unit": "asjp-yanomami-yanam_2",
+    "notes": 233,
+    "foreign": 0,
+    "dropped_unseated": 0,
+    "tvd": 0.0517,
+    "key": true,
+    "top_gram": "GAAAFAFA",
+    "gram_count": 1,
+    "built": false,
+    "dist": {
+     "A": 0.3562,
+     "B": 0.0858,
+     "C": 0.1631,
+     "D": 0.0558,
+     "E": 0.1116,
+     "F": 0.1459,
+     "G": 0.0815
+    }
+   },
+   {
+    "unit": "asjp-yanomami-yanomam",
+    "notes": 235,
+    "foreign": 0,
+    "dropped_unseated": 0,
+    "tvd": 0.0696,
+    "key": true,
+    "top_gram": "EABCAAAE",
+    "gram_count": 2,
+    "built": false,
+    "dist": {
+     "A": 0.3447,
+     "B": 0.0638,
+     "C": 0.1915,
+     "D": 0.0936,
+     "E": 0.0936,
+     "F": 0.1362,
+     "G": 0.0766
+    }
+   },
+   {
+    "unit": "asjp-yanomami-yanomame",
+    "notes": 258,
+    "foreign": 1,
+    "dropped_unseated": 0,
+    "tvd": 0.0949,
+    "key": true,
+    "top_gram": "ECDCAAGC",
+    "gram_count": 2,
+    "built": false,
+    "dist": {
+     "A": 0.314,
+     "B": 0.0465,
+     "C": 0.2442,
+     "D": 0.062,
+     "E": 0.1279,
+     "F": 0.1008,
+     "G": 0.1047
+    }
+   },
+   {
+    "unit": "asjp-yanomami-yanomami",
+    "notes": 218,
+    "foreign": 0,
+    "dropped_unseated": 0,
+    "tvd": 0.1023,
+    "key": true,
+    "top_gram": "EADADCAA",
+    "gram_count": 1,
+    "built": false,
+    "dist": {
+     "A": 0.3211,
+     "B": 0.0596,
+     "C": 0.2339,
+     "D": 0.0596,
+     "E": 0.1606,
+     "F": 0.0917,
+     "G": 0.0734
+    }
+   },
+   {
+    "unit": "wiktionary-yanomamo",
+    "notes": 668,
+    "foreign": 0,
+    "dropped_unseated": 0,
+    "tvd": 0.1405,
+    "key": true,
+    "top_gram": "DFEADABA",
+    "gram_count": 2,
+    "built": false,
+    "dist": {
+     "A": 0.2859,
+     "B": 0.0973,
+     "C": 0.1317,
+     "D": 0.0629,
+     "E": 0.2051,
+     "F": 0.1153,
+     "G": 0.1018
+    }
+   }
+  ],
+  "control_tvd": 0.0
+ },
+ "yanomami-value": {
+  "notes": 2697,
+  "units": 10,
+  "pooled_dist": {
+   "A": 0.3648,
+   "B": 0.2399,
+   "C": 0.1346,
+   "D": 0.0871,
+   "E": 0.1316,
+   "F": 0.0367,
+   "G": 0.0052
+  },
+  "max_tvd": 0.1623,
+  "not_frequency": 3,
+  "keys": 10,
+  "phrase_units": 1,
+  "built": [
+   "wiktionary-yanomamo"
+  ],
+  "rows": [
+   {
+    "unit": "asjp-yanomami-ninam",
+    "notes": 250,
+    "foreign": 10,
+    "dropped_unseated": 6,
+    "tvd": 0.0864,
+    "key": true,
+    "top_gram": "CABBAEAA",
+    "gram_count": 1,
+    "built": false,
+    "dist": {
+     "A": 0.312,
+     "B": 0.248,
+     "C": 0.14,
+     "D": 0.152,
+     "E": 0.12,
+     "F": 0.028,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-yanomami-sanima",
+    "notes": 225,
+    "foreign": 6,
+    "dropped_unseated": 1,
+    "tvd": 0.0667,
+    "key": true,
+    "top_gram": "ACAABACA",
+    "gram_count": 2,
+    "built": false,
+    "dist": {
+     "A": 0.3511,
+     "B": 0.2844,
+     "C": 0.1067,
+     "D": 0.08,
+     "E": 0.1244,
+     "F": 0.0533,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-yanomami-sanuma",
+    "notes": 264,
+    "foreign": 12,
+    "dropped_unseated": 7,
+    "tvd": 0.1049,
+    "key": true,
+    "top_gram": "FAABACEA",
+    "gram_count": 1,
+    "built": false,
+    "dist": {
+     "A": 0.3523,
+     "B": 0.2879,
+     "C": 0.072,
+     "D": 0.0985,
+     "E": 0.1174,
+     "F": 0.072,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-yanomami-shirishana",
+    "notes": 210,
+    "foreign": 14,
+    "dropped_unseated": 7,
+    "tvd": 0.0778,
+    "key": true,
+    "top_gram": "CABBAEAA",
+    "gram_count": 1,
+    "built": false,
+    "dist": {
+     "A": 0.3619,
+     "B": 0.2476,
+     "C": 0.1524,
+     "D": 0.1333,
+     "E": 0.0905,
+     "F": 0.0143,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-yanomami-yanam",
+    "notes": 168,
+    "foreign": 0,
+    "dropped_unseated": 4,
+    "tvd": 0.0832,
+    "key": true,
+    "top_gram": "FAAFABAB",
+    "gram_count": 1,
+    "built": false,
+    "dist": {
+     "A": 0.3393,
+     "B": 0.2083,
+     "C": 0.1369,
+     "D": 0.0714,
+     "E": 0.1845,
+     "F": 0.0595,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-yanomami-yanam_2",
+    "notes": 228,
+    "foreign": 0,
+    "dropped_unseated": 5,
+    "tvd": 0.0969,
+    "key": true,
+    "top_gram": "CABAFAFA",
+    "gram_count": 1,
+    "built": false,
+    "dist": {
+     "A": 0.3333,
+     "B": 0.2544,
+     "C": 0.1491,
+     "D": 0.0351,
+     "E": 0.1711,
+     "F": 0.057,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-yanomami-yanomam",
+    "notes": 231,
+    "foreign": 0,
+    "dropped_unseated": 4,
+    "tvd": 0.1069,
+    "key": true,
+    "top_gram": "BEBEBEBE",
+    "gram_count": 2,
+    "built": false,
+    "dist": {
+     "A": 0.2944,
+     "B": 0.2857,
+     "C": 0.1126,
+     "D": 0.0909,
+     "E": 0.1429,
+     "F": 0.0736,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-yanomami-yanomame",
+    "notes": 253,
+    "foreign": 1,
+    "dropped_unseated": 5,
+    "tvd": 0.0726,
+    "key": true,
+    "top_gram": "EABACECA",
+    "gram_count": 2,
+    "built": false,
+    "dist": {
+     "A": 0.332,
+     "B": 0.2332,
+     "C": 0.1383,
+     "D": 0.087,
+     "E": 0.1937,
+     "F": 0.0158,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-yanomami-yanomami",
+    "notes": 213,
+    "foreign": 0,
+    "dropped_unseated": 5,
+    "tvd": 0.0879,
+    "key": true,
+    "top_gram": "AAADEBAC",
+    "gram_count": 1,
+    "built": false,
+    "dist": {
+     "A": 0.4085,
+     "B": 0.2254,
+     "C": 0.1127,
+     "D": 0.0751,
+     "E": 0.169,
+     "F": 0.0094,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "wiktionary-yanomamo",
+    "notes": 655,
+    "foreign": 0,
+    "dropped_unseated": 13,
+    "tvd": 0.1623,
+    "key": true,
+    "top_gram": "CAAACAAA",
+    "gram_count": 3,
+    "built": true,
+    "dist": {
+     "A": 0.4366,
+     "B": 0.1939,
+     "C": 0.1695,
+     "D": 0.0702,
+     "E": 0.0901,
+     "F": 0.0183,
+     "G": 0.0214
+    }
+   }
+  ],
+  "control_tvd": 0.0
+ },
+ "yanomami-latin": {
+  "notes": 687,
+  "units": 10,
+  "pooled_dist": {
+   "A": 0.7686,
+   "B": 0.0015,
+   "C": 0.0349,
+   "D": 0.0,
+   "E": 0.1747,
+   "F": 0.0204,
+   "G": 0.0
+  },
+  "max_tvd": 0.1893,
+  "not_frequency": 5,
+  "keys": 9,
+  "phrase_units": 9,
+  "built": [
+   "asjp-yanomami-sanima",
+   "asjp-yanomami-yanam",
+   "asjp-yanomami-yanomam",
+   "asjp-yanomami-yanomame",
+   "asjp-yanomami-yanomami"
+  ],
+  "rows": [
+   {
+    "unit": "asjp-yanomami-ninam",
+    "notes": 57,
+    "foreign": 10,
+    "dropped_unseated": 0,
+    "tvd": 0.0238,
+    "key": false,
+    "top_gram": "AAAAAAAA",
+    "gram_count": 10,
+    "built": false,
+    "dist": {
+     "A": 0.7719,
+     "B": 0.0,
+     "C": 0.0526,
+     "D": 0.0,
+     "E": 0.1754,
+     "F": 0.0,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-yanomami-sanima",
+    "notes": 67,
+    "foreign": 6,
+    "dropped_unseated": 0,
+    "tvd": 0.1185,
+    "key": true,
+    "top_gram": "AAAAAAAA",
+    "gram_count": 12,
+    "built": true,
+    "dist": {
+     "A": 0.7761,
+     "B": 0.0,
+     "C": 0.1343,
+     "D": 0.0,
+     "E": 0.0896,
+     "F": 0.0,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-yanomami-sanuma",
+    "notes": 71,
+    "foreign": 12,
+    "dropped_unseated": 0,
+    "tvd": 0.0853,
+    "key": true,
+    "top_gram": "AAAAAAAA",
+    "gram_count": 16,
+    "built": false,
+    "dist": {
+     "A": 0.8451,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0,
+     "E": 0.1549,
+     "F": 0.0,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-yanomami-shirishana",
+    "notes": 48,
+    "foreign": 14,
+    "dropped_unseated": 0,
+    "tvd": 0.061,
+    "key": true,
+    "top_gram": "AAAAAAAA",
+    "gram_count": 8,
+    "built": false,
+    "dist": {
+     "A": 0.7708,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0,
+     "E": 0.2292,
+     "F": 0.0,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-yanomami-yanam",
+    "notes": 52,
+    "foreign": 0,
+    "dropped_unseated": 0,
+    "tvd": 0.1893,
+    "key": true,
+    "top_gram": "AAAEAAAA",
+    "gram_count": 3,
+    "built": true,
+    "dist": {
+     "A": 0.6154,
+     "B": 0.0,
+     "C": 0.0962,
+     "D": 0.0,
+     "E": 0.2885,
+     "F": 0.0,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-yanomami-yanam_2",
+    "notes": 62,
+    "foreign": 0,
+    "dropped_unseated": 0,
+    "tvd": 0.0857,
+    "key": true,
+    "top_gram": "AAAAAAAC",
+    "gram_count": 2,
+    "built": false,
+    "dist": {
+     "A": 0.7419,
+     "B": 0.0,
+     "C": 0.1129,
+     "D": 0.0,
+     "E": 0.1452,
+     "F": 0.0,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-yanomami-yanomam",
+    "notes": 57,
+    "foreign": 0,
+    "dropped_unseated": 0,
+    "tvd": 0.1691,
+    "key": true,
+    "top_gram": "AAAAAAAA",
+    "gram_count": 6,
+    "built": true,
+    "dist": {
+     "A": 0.7018,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0,
+     "E": 0.1228,
+     "F": 0.1754,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-yanomami-yanomame",
+    "notes": 51,
+    "foreign": 1,
+    "dropped_unseated": 0,
+    "tvd": 0.1213,
+    "key": true,
+    "top_gram": "AAAAAAAA",
+    "gram_count": 11,
+    "built": true,
+    "dist": {
+     "A": 0.8627,
+     "B": 0.0196,
+     "C": 0.0,
+     "D": 0.0,
+     "E": 0.1176,
+     "F": 0.0,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-yanomami-yanomami",
+    "notes": 46,
+    "foreign": 0,
+    "dropped_unseated": 0,
+    "tvd": 0.1083,
+    "key": true,
+    "top_gram": "AAAAAAAA",
+    "gram_count": 13,
+    "built": true,
+    "dist": {
+     "A": 0.8696,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0,
+     "E": 0.1304,
+     "F": 0.0,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "wiktionary-yanomamo",
+    "notes": 176,
+    "foreign": 0,
+    "dropped_unseated": 0,
+    "tvd": 0.0662,
+    "key": true,
+    "top_gram": "AAAAAAAA",
+    "gram_count": 32,
+    "built": false,
+    "dist": {
+     "A": 0.7557,
+     "B": 0.0,
+     "C": 0.0,
+     "D": 0.0,
+     "E": 0.2216,
+     "F": 0.0227,
+     "G": 0.0
+    }
+   }
+  ],
+  "control_tvd": 0.0
+ },
+ "shipibo-order": {
+  "notes": 411,
+  "units": 2,
+  "pooled_dist": {
+   "A": 0.2579,
+   "B": 0.1436,
+   "C": 0.0827,
+   "D": 0.1582,
+   "E": 0.2117,
+   "F": 0.0852,
+   "G": 0.0608
+  },
+  "max_tvd": 0.1419,
+  "not_frequency": 2,
+  "keys": 2,
+  "phrase_units": 0,
+  "built": [],
+  "rows": [
+   {
+    "unit": "asjp-shipibo-konibo",
+    "notes": 160,
+    "foreign": 7,
+    "dropped_unseated": 0,
+    "tvd": 0.1419,
+    "key": true,
+    "top_gram": "EEAEEAAE",
+    "gram_count": 1,
+    "built": false,
+    "dist": {
+     "A": 0.2188,
+     "B": 0.1437,
+     "C": 0.1375,
+     "D": 0.1875,
+     "E": 0.1938,
+     "F": 0.0875,
+     "G": 0.0312
+    }
+   },
+   {
+    "unit": "asjp-shipibo-shipibo",
+    "notes": 251,
+    "foreign": 29,
+    "dropped_unseated": 0,
+    "tvd": 0.1419,
+    "key": true,
+    "top_gram": "GEBAEEDE",
+    "gram_count": 2,
+    "built": false,
+    "dist": {
+     "A": 0.2829,
+     "B": 0.1434,
+     "C": 0.0478,
+     "D": 0.1394,
+     "E": 0.2231,
+     "F": 0.0837,
+     "G": 0.0797
+    }
+   }
+  ],
+  "control_tvd": 0.0
+ },
+ "shipibo-value": {
+  "notes": 386,
+  "units": 2,
+  "pooled_dist": {
+   "A": 0.3161,
+   "B": 0.329,
+   "C": 0.1036,
+   "D": 0.0259,
+   "E": 0.171,
+   "F": 0.0544,
+   "G": 0.0
+  },
+  "max_tvd": 0.1624,
+  "not_frequency": 2,
+  "keys": 2,
+  "phrase_units": 0,
+  "built": [],
+  "rows": [
+   {
+    "unit": "asjp-shipibo-konibo",
+    "notes": 150,
+    "foreign": 7,
+    "dropped_unseated": 10,
+    "tvd": 0.1624,
+    "key": true,
+    "top_gram": "BAABAABB",
+    "gram_count": 1,
+    "built": false,
+    "dist": {
+     "A": 0.3733,
+     "B": 0.2533,
+     "C": 0.08,
+     "D": 0.0267,
+     "E": 0.2067,
+     "F": 0.06,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-shipibo-shipibo",
+    "notes": 236,
+    "foreign": 29,
+    "dropped_unseated": 15,
+    "tvd": 0.1624,
+    "key": true,
+    "top_gram": "EBBBBBBB",
+    "gram_count": 1,
+    "built": false,
+    "dist": {
+     "A": 0.2797,
+     "B": 0.3771,
+     "C": 0.1186,
+     "D": 0.0254,
+     "E": 0.1483,
+     "F": 0.0508,
+     "G": 0.0
+    }
+   }
+  ],
+  "control_tvd": 0.0
+ },
+ "shipibo-latin": {
+  "notes": 166,
+  "units": 2,
+  "pooled_dist": {
+   "A": 0.4819,
+   "B": 0.1205,
+   "C": 0.1145,
+   "D": 0.012,
+   "E": 0.2651,
+   "F": 0.0,
+   "G": 0.006
+  },
+  "max_tvd": 0.1548,
+  "not_frequency": 2,
+  "keys": 2,
+  "phrase_units": 0,
+  "built": [],
+  "rows": [
+   {
+    "unit": "asjp-shipibo-konibo",
+    "notes": 66,
+    "foreign": 7,
+    "dropped_unseated": 0,
+    "tvd": 0.1548,
+    "key": true,
+    "top_gram": "AAAEBCCA",
+    "gram_count": 1,
+    "built": false,
+    "dist": {
+     "A": 0.4394,
+     "B": 0.0758,
+     "C": 0.1515,
+     "D": 0.0303,
+     "E": 0.303,
+     "F": 0.0,
+     "G": 0.0
+    }
+   },
+   {
+    "unit": "asjp-shipibo-shipibo",
+    "notes": 100,
+    "foreign": 29,
+    "dropped_unseated": 0,
+    "tvd": 0.1548,
+    "key": true,
+    "top_gram": "EBBABAAB",
+    "gram_count": 1,
+    "built": false,
+    "dist": {
+     "A": 0.51,
+     "B": 0.15,
+     "C": 0.09,
+     "D": 0.0,
+     "E": 0.24,
+     "F": 0.0,
+     "G": 0.01
+    }
+   }
+  ],
+  "control_tvd": 0.0
+ }
+}

@@ -1,0 +1,36 @@
+gn-witness chars 86617 sha 001820a98571 words 11376 native-letters 65977
+ counts {'a': 11348, 'ã': 681, 'ch': 423, 'e': 7990, 'ẽ': 565, 'g': 1591, 'g̃': 96, 'h': 2336, 'i': 4511, 'ĩ': 306, 'j': 1031, 'k': 1982, 'l': 941, 'm': 1344, 'mb': 830, 'n': 1122, 'nd': 449, 'ng': 178, 'nt': 197, 'ñ': 1079, 'o': 5111, 'õ': 142, 'p': 2971, 'r': 4148, 'rr': 89, 's': 1419, 't': 2550, 'u': 4525, 'ũ': 92, 'v': 2152, 'y': 2163, 'ỹ': 61, "'": 1554}
+ vowels 37495 56.83 % nasal-vowels 1847 4.93 % of vowels y+ỹ 2224
+ acute-stress folded 2746 {'á': 776, 'é': 968, 'í': 350, 'ó': 336, 'ú': 160, 'ý': 156}
+ foreign [('c', 706), ('d', 517), ('b', 175), ('f', 148), ('z', 107), ('x', 55), ('q', 27), ('w', 25), ('ü', 6), ('ô', 4), ('î', 3), ('ï', 3), ('ה', 2), ('º', 2), ('ő', 2)] foreign-total 1789
+gn-witness native-words 10056 end-vowel 9587 95.34 % cluster-words 334 3.32 %
+ unit Avañe'ẽ 14347 9a07a7a4836f
+ unit Guarani 18085 80e974875ef5
+ unit Paraguái 5271 82630f989b71
+ unit Paraguay 9746 ab16364101c1
+ unit Ñamandu 821 09b597e0649e
+ unit Mandi'o 1358 6507c2002a3f
+ unit Kuarahy 1814 699b5b126392
+ unit Ñe'ẽ 3472 e3779fdb79fe
+ unit Jagua 1541 7af83667b6ba
+ unit Terere 2713 7cc2a7d00a43
+ unit Tupã 1208 2bf196d3e4d2
+ unit Aña 871 6f3bf460f56f
+ unit León Cadogan 5013 5ab29b7064a4
+ unit Tupi ñeꞌẽaty 1824 2290967ad255
+ unit Tetãvore Guaira 15763 6409e534c824
+ unit Uruguái 2755 ef3aa452a886
+anchieta1595 chars 159816 sha 44a84e4f2d3b words 25851 native-letters 100392
+ counts {'a': 12630, 'ã': 934, 'ch': 94, 'e': 14449, 'ẽ': 0, 'g': 1584, 'g̃': 0, 'h': 865, 'i': 8147, 'ĩ': 0, 'j': 721, 'k': 59, 'l': 2587, 'm': 5809, 'mb': 345, 'n': 3989, 'nd': 826, 'ng': 263, 'nt': 767, 'ñ': 0, 'o': 12647, 'õ': 166, 'p': 3933, 'r': 7130, 'rr': 74, 's': 7381, 't': 5822, 'u': 6656, 'ũ': 0, 'v': 1702, 'y': 637, 'ỹ': 0, "'": 175}
+ vowels 56266 56.05 % nasal-vowels 1100 1.95 % of vowels y+ỹ 637
+ acute-stress folded 2462 {'á': 829, 'é': 699, 'í': 299, 'ó': 286, 'ú': 349, 'ý': 0}
+ foreign [('c', 4395), ('d', 3259), ('b', 1679), ('q', 1284), ('f', 1182), ('ç', 1084), ('x', 646), ('z', 546), ('ê', 489), ('ô', 271), ('â', 240), ('è', 121), ('ò', 118), ('à', 88), ('w', 81)] foreign-total 15483
+anchieta1595 native-words 14349 end-vowel 8950 62.37 % cluster-words 3011 20.98 %
+montoya1639 chars 289854 sha a502c3690009 words 42533 native-letters 184607
+ counts {'a': 21783, 'ã': 0, 'ch': 669, 'e': 25248, 'ẽ': 0, 'g': 2590, 'g̃': 0, 'h': 2427, 'i': 22770, 'ĩ': 0, 'j': 629, 'k': 358, 'l': 7671, 'm': 9379, 'mb': 747, 'n': 10253, 'nd': 1317, 'ng': 528, 'nt': 2087, 'ñ': 646, 'o': 16865, 'õ': 0, 'p': 6729, 'r': 13908, 'rr': 266, 's': 8121, 't': 11185, 'u': 13158, 'ũ': 0, 'v': 2910, 'y': 2211, 'ỹ': 0, "'": 152}
+ vowels 102035 55.27 % nasal-vowels 0 0.0 % of vowels y+ỹ 2211
+ acute-stress folded 6928 {'á': 1141, 'é': 1334, 'í': 3455, 'ó': 611, 'ú': 387, 'ý': 0}
+ foreign [('f', 7608), ('c', 7224), ('d', 6226), ('b', 3782), ('q', 2440), ('x', 1146), ('ü', 450), ('z', 421), ('w', 98)] foreign-total 29395
+montoya1639 native-words 20228 end-vowel 10396 51.39 % cluster-words 4406 21.78 %
+negation-shape candidates (nd/n-...-i): 44 ['ndikatuigui', 'ndaipori', 'ndatuichai', 'ndohechaukai', 'ndaijojahai', 'ndaikatui', 'ndoguerekoi', 'ndojapoi', "ndo'ui", 'ndojapoi', 'ndojejapoi', 'ndojaheiri', "ndo'ui", 'ndohejai', 'ndohejai', 'ndaikatui', 'ndaikatui', 'ndojuavyi', "ndaha'ei", "ndaha'ei"]
+ñande 26 ore 2 che 0 nde 2
