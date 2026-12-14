@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The Mosaic Course Dial — Hybrid POC</title>
+<style>
+body{background:#201c26;color:#ece2cc;font-family:Georgia,serif;margin:0;padding:24px}
+h1{color:#e8c87a;text-align:center} .sub{text-align:center;color:#cbb}
+.wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:center}
+.panel{background:#2c2636;border:1px solid #8a6d2f;border-radius:14px;padding:18px;max-width:520px}
+button{background:#5a1e1e;color:#f3ecda;border:1px solid #b8860b;border-radius:8px;
+ padding:8px 12px;margin:4px;cursor:pointer;font-family:Georgia,serif}
+input[type=range]{width:100%} .read{font-size:1.05em;line-height:1.55}
+.credit{font-size:.95em;line-height:1.5} b{color:#e8c87a}
+</style></head><body>
+<h1>THE MOSAIC COURSE DIAL — HYBRID PROOF OF CONCEPT</h1>
+<p class="sub">HORA CERTA · LITTERAE SEPARATAE · LVX RENATA<br>
+Wall, hour fan and mottos credited to <b>Hcc Laborie</b> (Learning Latin);
+courses, selector and Thelemic calibration are the house implementation.</p>
+<div class="wrap">
+<div class="panel"><canvas id="dial" width="640" height="640"></canvas></div>
+<div class="panel">
+<div id="presets"></div>
+<label>Hour of day (civil clock, America/Detroit)
+<input id="hour" type="range" min="5" max="20" step="0.05" value="10.5"></label>
+<label>Day of year <input id="doy" type="range" min="1" max="365" step="1" value="348"></label>
+<div class="read" id="read"></div>
+<hr><div class="credit">
+<p><b>How theirs helped ours:</b> a shadow law our dial never had,
+single-glance legibility, wall permanence, solar honesty, motto
+integration as composition.</p>
+<p><b>How ours may help theirs:</b> a teaching office for the wall —
+the shadow selects the vowel course; a Thelemic date calibration
+(Sol · Luna · dies · Moon/Day · Anno, DE421 faces on the presets);
+an equation-of-time correction table; surveyed geometry with stated
+tolerances and a kill condition.</p>
+<p>Neither dial is claimed built. This POC proves geometry and
+readout at Kalamazoo φ=42.29°, λ=−85.58°. Tolerance test worst
+recovered-time error: <b id="worst"></b> min against ±5 min stated.</p>
+<p>All Rights Reserved without Prejudice. Under the Authority of the
+Living Man, standing in his Reservation. 93 — Live, Love, and let
+Love, Live.</p></div></div></div>
+<script>
+const DATA = {"presets": [{"label": "Today \u2014 build day", "civil": "2026-12-14T10:30:00-05:00", "ast_hours": 9.872, "correction_min": -37.7, "theta_deg": -24.74, "course": 10, "course_float": 10.02, "thelemic_face": "Sol in 22\u00b0 39' Sagittarius (262\u00b0 39' ecliptical), Luna in 23\u00b0 26' Aquarius (323\u00b0 26' ecliptical), dies Lunae, Moon 10 / Day 18 of 28, Anno V:xii e.n.", "anno": "Anno V:xii e.n.", "count": "Moon 10 / Day 18 of 28", "dies": "dies Lunae", "sol": "22\u00b0 39' Sagittarius (262\u00b0 39' ecliptical)", "luna": "23\u00b0 26' Aquarius (323\u00b0 26' ecliptical)"}, {"label": "Today \u2014 meridian", "civil": "2026-12-14T12:00:00-05:00", "ast_hours": 11.372, "correction_min": -37.7, "theta_deg": -7.0, "course": 12, "course_float": 12.12, "thelemic_face": "Sol in 22\u00b0 43' Sagittarius (262\u00b0 43' ecliptical), Luna in 24\u00b0 11' Aquarius (324\u00b0 11' ecliptical), dies Lunae, Moon 10 / Day 18 of 28, Anno V:xii e.n.", "anno": "Anno V:xii e.n.", "count": "Moon 10 / Day 18 of 28", "dies": "dies Lunae", "sol": "22\u00b0 43' Sagittarius (262\u00b0 43' ecliptical)", "luna": "24\u00b0 11' Aquarius (324\u00b0 11' ecliptical)"}, {"label": "Winter solstice 2026", "civil": "2026-12-21T12:00:00-05:00", "ast_hours": 11.318, "correction_min": -40.9, "theta_deg": -7.61, "course": 12, "course_float": 12.04, "thelemic_face": "Sol in 29\u00b0 50' Sagittarius (269\u00b0 50' ecliptical), Luna in 26\u00b0 38' Taurus (56\u00b0 38' ecliptical), dies Lunae, Moon 10 / Day 25 of 28, Anno V:xii e.n.", "anno": "Anno V:xii e.n.", "count": "Moon 10 / Day 25 of 28", "dies": "dies Lunae", "sol": "29\u00b0 50' Sagittarius (269\u00b0 50' ecliptical)", "luna": "26\u00b0 38' Taurus (56\u00b0 38' ecliptical)"}, {"label": "Vernal equinox 2027", "civil": "2027-03-20T12:00:00-04:00", "ast_hours": 10.159, "correction_min": -110.5, "theta_deg": -21.16, "course": 10, "course_float": 10.42, "thelemic_face": "Sol in 29\u00b0 49' Pisces (359\u00b0 49' ecliptical), Luna in 6\u00b0 14' Virgo (156\u00b0 14' ecliptical), dies Saturnii, Moon 1 / Day 1 of 28, Anno V:xiii e.n.", "anno": "Anno V:xiii e.n.", "count": "Moon 1 / Day 1 of 28", "dies": "dies Saturnii", "sol": "29\u00b0 49' Pisces (359\u00b0 49' ecliptical)", "luna": "6\u00b0 14' Virgo (156\u00b0 14' ecliptical)"}, {"label": "Summer solstice 2027", "civil": "2027-06-21T10:30:00-04:00", "ast_hours": 8.771, "correction_min": -103.8, "theta_deg": -39.84, "course": 8, "course_float": 8.48, "thelemic_face": "Sol in 0\u00b0 01' Cancer (90\u00b0 01' ecliptical), Luna in 28\u00b0 16' Capricorn (298\u00b0 16' ecliptical), dies Lunae, Moon 4 / Day 10 of 28, Anno V:xiii e.n.", "anno": "Anno V:xiii e.n.", "count": "Moon 4 / Day 10 of 28", "dies": "dies Lunae", "sol": "0\u00b0 01' Cancer (90\u00b0 01' ecliptical)", "luna": "28\u00b0 16' Capricorn (298\u00b0 16' ecliptical)"}, {"label": "Their horizon \u2014 winter solstice 2027", "civil": "2027-12-21T12:00:00-05:00", "ast_hours": 11.318, "correction_min": -40.9, "theta_deg": -7.61, "course": 12, "course_float": 12.04, "thelemic_face": "Sol in 29\u00b0 35' Sagittarius (269\u00b0 35' ecliptical), Luna in 16\u00b0 30' Libra (196\u00b0 30' ecliptical), dies Martis, Moon 10 / Day 25 of 28, Anno V:xiii e.n.", "anno": "Anno V:xiii e.n.", "count": "Moon 10 / Day 25 of 28", "dies": "dies Martis", "sol": "29\u00b0 35' Sagittarius (269\u00b0 35' ecliptical)", "luna": "16\u00b0 30' Libra (196\u00b0 30' ecliptical)"}], "phi": 42.29, "lon": -85.58, "worst_min": 1.35};
+const PHI=DATA.phi, LON=DATA.lon;
+const ROMAN={7:'VII',8:'VIII',9:'IX',10:'X',11:'XI',12:'XII',13:'I',14:'II',15:'III',16:'IIII',17:'V'};
+let faceLine = DATA.presets[0].thelemic_face;
+function theta(ast){const H=15*(ast-12)*Math.PI/180;
+ return Math.atan(Math.cos(PHI*Math.PI/180)*Math.tan(H))*180/Math.PI;}
+function eot(doy){const B=2*Math.PI/365*(doy-81);
+ return 9.87*Math.sin(2*B)-7.53*Math.cos(B)-1.5*Math.sin(B);}
+function course(ast){const f=6+7*Math.max(0,1-Math.abs(ast-12)/5);
+ return Math.max(6,Math.min(13,Math.round(f)));}
+function fmt(h){const hh=Math.floor(h),mm=Math.round((h-hh)*60);
+ return String(hh).padStart(2,'0')+':'+String(mm).padStart(2,'0');}
+function draw(){
+ const hour=parseFloat(document.getElementById('hour').value);
+ const doy=parseInt(document.getElementById('doy').value);
+ const dst=(doy>=70&&doy<=308)?60:0; // approx statute seat, labelled
+ const corr=eot(doy)+4*(LON+75)-dst;
+ const ast=hour+corr/60, c=course(ast);
+ const cv=document.getElementById('dial'),x=cv.getContext('2d');
+ x.clearRect(0,0,640,640);x.fillStyle='#f3ecda';
+ x.beginPath();x.roundRect(20,20,600,600,24);x.fill();
+ x.strokeStyle='#782828';x.lineWidth=5;x.stroke();
+ const cx=320,cy=380,R=250;
+ for(let i=0;i<8;i++){const r=R*(0.42+0.075*i),lit=(6+i===c);
+  x.beginPath();x.arc(cx,cy,r,Math.PI,2*Math.PI);
+  x.strokeStyle=lit?'#b22222':'#968c78';x.lineWidth=lit?12:3;x.stroke();
+  x.fillStyle=lit?'#b22222':'#5a503c';x.font='20px Georgia';
+  x.fillText(String(6+i),cx+r*Math.cos(3.4)-8,cy+r*Math.sin(3.4));}
+ x.font='bold 26px Georgia';
+ for(let h=7;h<=17;h++){const t=theta(h)*Math.PI/180;
+  x.beginPath();x.moveTo(cx,cy);
+  x.lineTo(cx+R*Math.sin(t),cy-R*Math.cos(t));
+  x.strokeStyle='#28231e';x.lineWidth=3;x.stroke();
+  x.fillStyle='#28231e';
+  x.fillText(ROMAN[h],cx+(R+26)*Math.sin(t)-14,cy-(R+26)*Math.cos(t)+8);}
+ const tc=theta(Math.max(7,Math.min(17,ast)))*Math.PI/180;
+ x.beginPath();x.moveTo(cx,cy);
+ x.lineTo(cx+R*0.98*Math.sin(tc),cy-R*0.98*Math.cos(tc));
+ x.strokeStyle='rgba(30,26,45,.85)';x.lineWidth=16;x.stroke();
+ x.beginPath();x.arc(cx,cy,40,0,7);x.fillStyle='#b8860b';x.fill();
+ x.fillStyle='#3c2805';x.font='bold 20px Georgia';
+ 'AEIOU'.split('').forEach((v,k)=>{const a=-Math.PI/2+72*k*Math.PI/180;
+  x.fillText(v,cx+24*Math.cos(a)-7,cy+24*Math.sin(a)+7);});
+ x.fillStyle='#5a1e1e';x.font='bold 24px Georgia';x.textAlign='center';
+ x.fillText('HORA CERTA · LITTERAE SEPARATAE · LVX RENATA',cx,600);
+ x.textAlign='left';
+ document.getElementById('read').innerHTML=
+  'Civil clock <b>'+fmt(hour)+'</b> · correction <b>'+corr.toFixed(1)+
+  ' min</b> (EoT + longitude + statute)<br>Apparent solar time <b>'+
+  fmt(ast)+'</b> · shadow angle <b>'+theta(ast).toFixed(2)+'°</b><br>'+
+  'Course lit by shadow: <b>'+c+'</b> of 6–13<br>Thelemic calibration: '+
+  faceLine;
+}
+const box=document.getElementById('presets');
+DATA.presets.forEach(p=>{const b=document.createElement('button');
+ b.textContent=p.label;b.onclick=()=>{faceLine=p.thelemic_face;
+  const d=new Date(p.civil);
+  document.getElementById('hour').value=d.getHours()+d.getMinutes()/60;
+  const start=new Date(d.getFullYear(),0,0);
+  document.getElementById('doy').value=
+   Math.floor((d-start)/86400000);draw();};box.appendChild(b);});
+document.getElementById('worst').textContent=DATA.worst_min;
+document.getElementById('hour').oninput=draw;
+document.getElementById('doy').oninput=draw;
+draw();
+</script></body></html>
