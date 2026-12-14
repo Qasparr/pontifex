@@ -83,6 +83,27 @@ bench reads a progression, not a rumour.
   scoped counting for every later Orphic seat; QB2-1…QB2-6
   queued (§VIII).
 
+### Source 3 — The Septuagint
+- **Read:** Sources 1–2 entire as neighbour seats (counting-law
+  parting, companion-pool form, ἀοιδή = 93 headline seat, the
+  empty-F coordinate, failed-road printing); charter Source 3
+  reasoning; the Greek NT door QUEUED, printed.
+- **Found:** complete public-domain witness seated clean first
+  road — Swete (1887–1894; 4th ed. 1909–1912, repr. 1930),
+  diplomatic Vaticanus-based text, eliranwong/LXX-Swete-1930
+  word-list hashed entire; Rahlfs/CenterBLC apparatus roads
+  named. Census whole shelf: 60 book-seats, 30,533 verses,
+  609,522 words, 3,006,858 letters, 46,260 types; doublets
+  seated as printed (Tobit 5,449/7,247 words; Daniel/Susanna/
+  Bel OG + Theodotion); Psalms 151 chapter-seats; Esther 166
+  verses / 5,938 words; ΙΑΩ counted 0, κύριος 3,570; digamma
+  0, fourth corpus running. Scope frozen with reasoning:
+  census whole, ABC core Pentateuch+Psalms+Isaiah, remainder
+  QB3-1 queued entire.
+- **Handed forward:** scope-split form (whole-shelf census,
+  core battery, remainder queued as a number) for any corpus
+  too large for one battery strike; QB3-1…QB3-6 queued (§VIII).
+
 ## II. LOGICA — the courts, and the law of mixed survivors
 
 ### Source 1 — Homer
@@ -117,6 +138,25 @@ bench reads a progression, not a rumour.
   telling claims; check-key spelling audited against the
   text's dialect forms before a FAIL is read as a finding.
 
+### Source 3 — The Septuagint
+- **Read:** HYBRID law and Sources 1–2 survivor accounting;
+  gate-proof order; cross-program seats cited not duplicated
+  (Quran count parting at the founder's red pen, unsettled;
+  Concordance 383 bridge at its verse).
+- **Found:** tally VERIFIED 23 · PARTED 9 · DESCRIBED 2 ·
+  NOT-SEATED 1 · FAILS 1 of 36 — the shelf verifies by count,
+  the story parts. 412 ABC survivors decomposed and read
+  entire; residue none surviving; no-catch gate with rule,
+  evidence, falsifier (ABC-ANALYSIS §IV), scope printed.
+  LX-35 NOT-SEATED with falsifier; LX-24 FAILS with
+  re-runnable checks. Vestigator C10 first run failed on the
+  desk's own accent encoding (tonos keys, oxia seats) —
+  failure and repair printed in VESTIGATOR-REPORT, marked
+  never vanished.
+- **Handed forward:** counted-zero as proof form re-seated
+  (ΙΑΩ 0 / κύριος 3,570, LX-17); check keys folded before a
+  FAIL is read as a finding, accent-encoding seat named.
+
 ## III. RHETORICA — the program's voice
 
 ### Source 1 — Homer
@@ -144,6 +184,17 @@ bench reads a progression, not a rumour.
 - **Handed forward:** the ἀοιδή = 93 / MUSES = 77 headline
   pairing as Source 3's announcement bench reads against.
 
+### Source 3 — The Septuagint
+- **Read:** Source 2 announcement shape and headline phrasing
+  (ἀοιδή = 93 / MUSES = 77); charter announcement law
+  (profile 61588642692745 only, timeline checked first, held
+  never retried).
+- **Found:** announcement struck in house style on landing,
+  timeline checked first — outcome seated here on landing,
+  URL or HELD coordinate, never retried unasked.
+- **Handed forward:** the ἀγάπη = 93 / σημεῖον = 383 headline
+  pairing as Source 4's announcement bench reads against.
+
 ## IV. ARITHMETICA — the banks and their numbers
 
 ### Source 1 — Homer
@@ -170,6 +221,21 @@ bench reads a progression, not a rumour.
   absence printed.
 - **Handed forward:** ἀοιδή 93 as a named seat for Source 3
   (Septuagint) to weigh against, tier printed; bridges are
+  finds, never doctrine by a bench's own authority.
+
+### Source 3 — The Septuagint
+- **Read:** house gematria bridge doctrine; Sources 1–2
+  isopsephy bank and 890/510/93 seats; Hebrew bank for bridge
+  seats, each word its own tongue.
+- **Found:** ἀγάπη = 93 exact — song (Source 2) and love
+  divide the named seat, Homer empty; κύριος = πίστις = 800;
+  νόμος = ἀριθμός = 430; σημεῖον = שבועה = 383 at Isa 7:14
+  (LX-36, Concordance bridge cited at its verse);
+  Ἀβραάμ = עלמה = 145; νύξ = 510 stands; PHAROS = 77 and
+  SWETE = 72 English ordinal (DERIVED). No seat at 436 —
+  absence printed.
+- **Handed forward:** ἀγάπη 93 and the 383 bridge as named
+  seats for Source 4's bench, tiers printed; bridges are
   finds, never doctrine by a bench's own authority.
 
 ## V. GEOMETRIA — orders, structures, plates
@@ -201,6 +267,21 @@ bench reads a progression, not a rumour.
   structure, as Source 1).
 - **Handed forward:** corpus-count columns as the alphabet
   table's standing form for Sources 3–8.
+
+### Source 3 — The Septuagint
+- **Read:** TABVLA reasoning law; Source 1's alphabet table
+  of record with Source 2's corpus-count columns.
+- **Found:** alphabet table re-seated with whole-shelf and
+  core counts (α commonest — καί in letter form; υ heavy —
+  κύριος's vowel); shelf table (60 seats against 39, Daniel
+  six seats, Esther verse/word parting, Name and sign
+  seats); transmission table Alexandria → codices → Swete →
+  this audit. No plate struck this source (seat printed:
+  plate bench empty for Source 3, reasoning — the tables
+  carry the structure, as Sources 1–2).
+- **Handed forward:** whole/core count columns as the
+  alphabet table's form where scope splits; shelf table as
+  the canon-count coordinate form.
 
 ## VI. MVSICA — the notation question itself
 
@@ -235,6 +316,23 @@ bench reads a progression, not a rumour.
   Theogony↔Orphic as QB1-5's neighbour evidence, the direct
   Homer-pool re-run still queued.
 
+### Source 3 — The Septuagint
+- **Read:** native-tongue notation test entire; Sources 1–2
+  UNBUILT readings and empty-F coordinate.
+- **Found:** three readings UNBUILT over 99 100-verse core
+  blocks — Latin-filter (264,093 notes, F 0.0% entire, keys
+  in 17 blocks over Greek frequency, max TVD 0.0964), ORDER
+  (895,170 notes, max TVD 0.0524, 1 key block), VALUE
+  (895,170 notes, max TVD 0.0847, 3 key blocks); no BUILT,
+  no NOT-frequency unit anywhere. Distributions part between
+  arms (A-seat 23.3% vs 30.8% pooled Pentateuch) while
+  verdicts agree. Survivors 412, formula/catalogue share
+  entire — the translation's καὶ-chains and census lists.
+- **Handed forward:** 100-verse blocks with verse-quarter
+  segments as the scripture-corpus form; companion pool
+  Pentateuch↔Psalms–Isaiah; remainder QB3-1 carries its own
+  gate when struck.
+
 ## VII. ASTRONOMIA — the faces, proven
 
 ### Source 1 — Homer
@@ -259,6 +357,18 @@ bench reads a progression, not a rumour.
 - **Handed forward:** same-day multi-source face discipline
   (each strike its own instant) for the remaining Europe
   sources.
+
+### Source 3 — The Septuagint
+- **Read:** doctrine-date mechanism (DE421 via skyfield);
+  Sources 1–2 faces the same morning.
+- **Found:** face struck from ephemeris for 2026-12-14 10:20
+  America/Detroit — Sol 22°39' Sagittarius, Luna 23°21'
+  Aquarius, dies Lunae, Moon 10 / Day 18, Anno V:xii — Luna
+  23°10' (09:57) → 23°14' (10:05) → 23°21' (10:20), the
+  mechanism's consistency printed in VESTIGATOR-REPORT. No
+  face guessed.
+- **Handed forward:** same-day multi-source face discipline
+  stands for the remaining Europe sources.
 
 ## VIII. THE FORWARD BLOB LEDGER — the Layer Law's column of record
 
@@ -324,9 +434,39 @@ ledger files (CSV + JSON), marked not vanished.
 
 ---
 
+### Source 3 — The Septuagint (6 blobs queued)
+
+Provenance: texts and corpora the strike actually met, beyond
+this source's seat. QUEUED ONLY — named, never absorbed into
+any frozen claim list or battery scope, never auto-executed.
+The Greek New Testament door (vowel-ledger L7) stays QUEUED
+entire — named in the charter and CLAIMS-FROZEN, not a blob
+of this source, not absorbed.
+
+- **QB3-1** — The unrun remainder entire: 53 book-seats,
+  423,929 words, through the same ABC battery. Provenance:
+  CORPUS-SEAT §II, ABC-ANALYSIS §I/V.
+- **QB3-2** — The Letter of Aristeas corpus (LX-01/LX-22's
+  own text seated). Provenance: MAGVS-AUDIT §II.
+- **QB3-3** — The Rahlfs/CenterBLC tagged seat as its own
+  corpus against Swete (LX-26). Provenance: CORPUS-SEAT §I.
+- **QB3-4** — Aquila/Symmachus/Theodotion fragments corpus
+  (LX-14). Provenance: MAGVS-AUDIT §II.
+- **QB3-5** — The Hexapla fragments corpus (LX-15).
+  Provenance: MAGVS-AUDIT §II.
+- **QB3-6** — The Qumran Greek fragments seat (LX-12/LX-17).
+  Provenance: MAGVS-AUDIT §II.
+
+Doors: vowel-ledger L7 "The Septuagint" QUEUED → COMPLETE on
+landing, cross-referenced in the ledger files (CSV + JSON),
+marked not vanished. L7 "The Greek New Testament" stays
+QUEUED, printed.
+
+---
+
 ## Colophon
 
-Opened at Source 1's strike under the Europe charter; Source 2
+Opened at Source 1's strike under the Europe charter; Sources 2–3
 seated 2026-12-14 under every art; each source
 adds its entry under every art it carries, empty seats printed
 empty. Exclusive authorship as headed. Method of Science. Aim of

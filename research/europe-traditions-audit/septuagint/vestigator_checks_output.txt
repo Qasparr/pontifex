@@ -1,0 +1,14 @@
+THE SEPTUAGINT — VESTIGATOR CHECKS (C1-C10)
+================================================================
+C1 shelf census PASS — 60 book-seats, 30533 verses, 609522 words; Psalms 151 chapter-seats; Esther 166 verses; Jeremiah 28,828 words; Tobit doublets 5,449 / 7,247 words (LX-06/07/09/10/32)
+C2 core census PASS — core 9633 verses / 185593 words; Pentateuch 5809 / 123955; remainder 53 seats / 423,929 words queued QB3-1
+C3 letter/type census PASS — whole 3006858 letters, 46260 folded types; core 895170 letters; alphabet table counts recomputed (alpha 366,936; psi 6,382)
+C4 named-seat census PASS — kurios 3,570 / kuriou 2,457 / theos 1,755; parthenos 19 of 78 parthen- forms; semeion 61; egeneto 831; IAO 0 (LX-17/18/27/36)
+C5 empty chairs PASS — digamma/koppa/sampi counts {'ϝ': 0, 'Ϝ': 0, 'ϟ': 0, 'ϡ': 0} in seated files entire — fourth corpus running
+C6 corpus hashes PASS — both seated files byte-identical to CORPUS-SEAT hashes (492,973 + 11,660,409 bytes)
+C7 RAW == RECONSTRUCTED PASS — 297/297 streams (99 units x 3 readings) rebuilt byte for byte
+C8 battery legs PASS — latin (built/key/notfreq/survivors/maxTVD) (0, 17, 0, 73, 0.0964); ORDER (0, 1, 0, 170, 0.0524); VALUE (0, 3, 0, 169, 0.0847) — no-catch gate evidence
+C9 Pontifex agreements PASS — agape = 93; kurios = pistis = 800; nomos = arithmos = 430; semeion = shevuah = 383 (LX-36); Abraam = almah = 145; parthenos 515; Tetragrammaton 26
+C10 named verses PASS — Gen 1:1 EN ARCHE; Gen 5:3 Adam 230; Gen 11:12 second Cainan; Ex 12:40 Egypt-and-Canaan 435; Isa 7:14 semeion + parthenos; Ps 151:1 outside the number (LX-10/18/19/33/36)
+
+VESTIGATOR SCORE: 10/10 PASS
