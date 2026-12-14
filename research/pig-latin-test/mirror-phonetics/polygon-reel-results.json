@@ -1,0 +1,145 @@
+{
+ "count_3_to_16_inclusive": 14,
+ "rows": [
+  {
+   "n": 3,
+   "name": "TRIANGLE",
+   "interior_angle_deg": 60.0,
+   "interior_sum_deg": 180,
+   "ordinal": 86,
+   "denunciation": "iangletray"
+  },
+  {
+   "n": 4,
+   "name": "QUADRILATERAL",
+   "interior_angle_deg": 90.0,
+   "interior_sum_deg": 360,
+   "ordinal": 139,
+   "denunciation": "uadrilateralqay"
+  },
+  {
+   "n": 5,
+   "name": "PENTAGON",
+   "interior_angle_deg": 108.0,
+   "interior_sum_deg": 540,
+   "ordinal": 92,
+   "denunciation": "entagonpay"
+  },
+  {
+   "n": 6,
+   "name": "HEXAGON",
+   "interior_angle_deg": 120.0,
+   "interior_sum_deg": 720,
+   "ordinal": 74,
+   "denunciation": "exagonhay"
+  },
+  {
+   "n": 7,
+   "name": "HEPTAGON",
+   "interior_angle_deg": 128.57142857142858,
+   "interior_sum_deg": 900,
+   "ordinal": 86,
+   "denunciation": "eptagonhay"
+  },
+  {
+   "n": 8,
+   "name": "OCTAGON",
+   "interior_angle_deg": 135.0,
+   "interior_sum_deg": 1080,
+   "ordinal": 75,
+   "denunciation": "octagonway"
+  },
+  {
+   "n": 9,
+   "name": "NONAGON",
+   "interior_angle_deg": 140.0,
+   "interior_sum_deg": 1260,
+   "ordinal": 80,
+   "denunciation": "onagonnay"
+  },
+  {
+   "n": 10,
+   "name": "DECAGON",
+   "interior_angle_deg": 144.0,
+   "interior_sum_deg": 1440,
+   "ordinal": 49,
+   "denunciation": "ecagonday"
+  },
+  {
+   "n": 11,
+   "name": "HENDECAGON",
+   "interior_angle_deg": 147.27272727272728,
+   "interior_sum_deg": 1620,
+   "ordinal": 76,
+   "denunciation": "endecagonhay"
+  },
+  {
+   "n": 12,
+   "name": "DODECAGON",
+   "interior_angle_deg": 150.0,
+   "interior_sum_deg": 1800,
+   "ordinal": 68,
+   "denunciation": "odecagonday"
+  },
+  {
+   "n": 13,
+   "name": "TRIDECAGON",
+   "interior_angle_deg": 152.30769230769232,
+   "interior_sum_deg": 1980,
+   "ordinal": 96,
+   "denunciation": "idecagontray"
+  },
+  {
+   "n": 14,
+   "name": "TETRADECAGON",
+   "interior_angle_deg": 154.28571428571428,
+   "interior_sum_deg": 2160,
+   "ordinal": 113,
+   "denunciation": "etradecagontay"
+  },
+  {
+   "n": 15,
+   "name": "PENTADECAGON",
+   "interior_angle_deg": 156.0,
+   "interior_sum_deg": 2340,
+   "ordinal": 105,
+   "denunciation": "entadecagonpay"
+  },
+  {
+   "n": 16,
+   "name": "HEXADECAGON",
+   "interior_angle_deg": 157.5,
+   "interior_sum_deg": 2520,
+   "ordinal": 87,
+   "denunciation": "exadecagonhay"
+  }
+ ],
+ "weighings": {
+  "POLYGON": 104,
+  "POLYGONS": 123,
+  "GEOMETRY": 108,
+  "TRIANGLE": 86,
+  "HEXADECAGON": 87,
+  "QVADRILATERAL": 140,
+  "QUADRILATERAL": 139,
+  "TETRAGON": 100,
+  "ENNEAGON": 75,
+  "NONAGON": 80
+ },
+ "denunciation": {
+  "POLYGON": "olygonpay",
+  "TRIANGLE": "iangletray",
+  "HEXADECAGON": "exadecagonhay"
+ },
+ "constructible_gauss_wantzel_3_16": [
+  3,
+  4,
+  5,
+  6,
+  8,
+  10,
+  12,
+  15,
+  16
+ ]
+}
