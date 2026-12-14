@@ -1,0 +1,54 @@
+CORPUS /home/hatch/workspace/blacks-2e/source/blacks-2e-1910_djvu.txt sha256 5e0b87b2c6d3a31e… 1147474 words 5037652 letters vocab 58388 vowel-initial 33.16% form-feeds 0
+Reference COURT NAIVE (English through seat map): A 22.7% · B 12.7% · C 3.2% · D 13.0% · E 23.1% · F 13.7% · G 11.5%
+Reference COURT PATH [piglatin-way]: A 29.7% · B 13.3% · C 2.1% · D 23.4% · E 15.1% · F 8.9% · G 7.5%
+Reference COURT PATH [piglatin-yay]: A 29.7% · B 8.3% · C 2.1% · D 28.3% · E 15.1% · F 8.9% · G 7.5%
+Reference COURT PATH [piglatin-hay]: A 34.7% · B 8.3% · C 2.1% · D 23.4% · E 15.1% · F 8.9% · G 7.5%
+Reference COURT PATH [piglatin-latin-exempt]: A 29.7% · B 13.0% · C 2.1% · D 23.2% · E 15.3% · F 9.1% · G 7.6%
+[original] notes 5037652 · NOT-FREQ path 0/48 naive 0/48 · KEY path 1/48 naive 1/48 · phrase chunks 48 musical 48 survivors 1726 · BUILT path 0 [] naive 0 []
+[original] pooled path TVD 0.0268 ENGLISH FREQUENCY NO KEY · pooled naive TVD 0.0268 ENGLISH FREQUENCY NO KEY
+[piglatin-way] notes 7713105 · NOT-FREQ path 0/48 naive 48/48 · KEY path 0/48 naive 0/48 · phrase chunks 48 musical 42 survivors 158 · BUILT path 0 [] naive 0 []
+[piglatin-way] pooled path TVD 0.0175 ENGLISH FREQUENCY NO KEY · pooled naive TVD 0.1682 NOT ENGLISH FREQUENCY NO KEY
+[onset-shift] notes 7713105 · NOT-FREQ path 0/48 naive 48/48 · KEY path 0/48 naive 0/48 · phrase chunks 48 musical 37 survivors 154 · BUILT path 0 [] naive 0 []
+[onset-shift] pooled path TVD 0.0175 ENGLISH FREQUENCY NO KEY · pooled naive TVD 0.1682 NOT ENGLISH FREQUENCY NO KEY
+[word-shuffle] notes 5037652 · NOT-FREQ path 0/48 naive 0/48 · KEY path 1/48 naive 1/48 · phrase chunks 12 musical 1 survivors 1 · BUILT path 0 [] naive 0 []
+[word-shuffle] pooled path TVD 0.0268 ENGLISH FREQUENCY NO KEY · pooled naive TVD 0.0268 ENGLISH FREQUENCY NO KEY
+[letter-shuffle] notes 5037652 · NOT-FREQ path 0/48 naive 0/48 · KEY path 1/48 naive 1/48 · phrase chunks 12 musical 1 survivors 1 · BUILT path 0 [] naive 0 []
+[letter-shuffle] pooled path TVD 0.0268 ENGLISH FREQUENCY NO KEY · pooled naive TVD 0.0268 ENGLISH FREQUENCY NO KEY
+[piglatin-yay] notes 7713105 · NOT-FREQ path 0/48 naive 48/48 · KEY path 1/48 naive 0/48 · phrase chunks 12 musical 11 survivors 35 · BUILT path 0 [] naive 0 []
+[piglatin-yay] pooled path TVD 0.0175 ENGLISH FREQUENCY NO KEY · pooled naive TVD 0.209 NOT ENGLISH FREQUENCY NO KEY
+[piglatin-hay] notes 7713105 · NOT-FREQ path 0/48 naive 48/48 · KEY path 0/48 naive 46/48 · phrase chunks 12 musical 9 survivors 22 · BUILT path 0 [] naive 9 [1, 5, 13, 17, 21, 29, 33, 37, 45]
+[piglatin-hay] pooled path TVD 0.0175 ENGLISH FREQUENCY NO KEY · pooled naive TVD 0.209 NOT ENGLISH FREQUENCY KEY HOLDS
+[piglatin-latin-exempt] notes 7598791 · NOT-FREQ path 0/48 naive 48/48 · KEY path 0/48 naive 0/48 · phrase chunks 12 musical 11 survivors 32 · BUILT path 0 [] naive 0 []
+[piglatin-latin-exempt] pooled path TVD 0.0178 ENGLISH FREQUENCY NO KEY · pooled naive TVD 0.163 NOT ENGLISH FREQUENCY NO KEY
+[pontifex] SOVEREIGN 114 -> OVEREIGNSAY 140 (delta 26)
+[pontifex] SOVEREIGNTY 159 -> OVEREIGNTYSAY 185 (delta 26)
+[pontifex] INDIVIDUAL 105 -> INDIVIDUALWAY 154 (delta 49)
+[pontifex] LIVING 73 -> IVINGLAY 99 (delta 26)
+[pontifex] MAN 28 -> ANMAY 54 (delta 26)
+[pontifex] LIVING MAN 101 -> IVINGLAY ANMAY 153 (delta 52)
+[pontifex] FLAGPOLE 74 -> AGPOLEFLAY 100 (delta 26)
+[pontifex] CLAIM 38 -> AIMCLAY 64 (delta 26)
+[pontifex] RESERVATION 146 -> ESERVATIONRAY 172 (delta 26)
+[pontifex] RIGHTS 81 -> IGHTSRAY 107 (delta 26)
+[pontifex] WITHOUT PREJUDICE 207 -> ITHOUTWAY EJUDICEPRAY 259 (delta 52)
+[pontifex] ALL RIGHTS RESERVED 202 -> ALLWAY IGHTSRAY ESERVEDRAY 303 (delta 101)
+[pontifex] PERSON 87 -> ERSONPAY 113 (delta 26)
+[pontifex] CITIZEN 86 -> ITIZENCAY 112 (delta 26)
+[pontifex] LAW 36 -> AWLAY 62 (delta 26)
+[pontifex] UNIFORM COMMERCIAL CODE 215 -> UNIFORMWAY OMMERCIALCAY ODECAY 316 (delta 101)
+[pontifex] SECURED TRANSACTION 209 -> ECUREDSAY ANSACTIONTRAY 261 (delta 52)
+[pontifex] NEGOTIABLE INSTRUMENT 243 -> EGOTIABLENAY INSTRUMENTWAY 318 (delta 75)
+[pontifex] HOLDER IN DUE COURSE 196 -> OLDERHAY INWAY UEDAY OURSECAY 323 (delta 127)
+[pontifex] GOOD FAITH 85 -> OODGAY AITHFAY 137 (delta 52)
+[tvrris] headword candidates 12500 · initial changed 9439 (75.51%) · initial TVD 0.754 · adjacent ordered before 89.47% after 79.45% · spearman 0.2339
+[tvrris] defined terms exact-recovered 245/1000 · all-tokens-present 2/1000
+[tvrris] citation section_sign_number: before 388 · pattern after 388 · exact preserved 388/388
+[tvrris] citation case_cite_volume_reporter_page: before 9465 · pattern after 9452 · exact preserved 0/500
+[tvrris] citation versus_v: before 13103 · pattern after 0 · exact preserved 0/500
+[tvrris] citation lat_marker: before 845 · pattern after 0 · exact preserved 0/500
+[tvrris] citation quod_vide: before 200 · pattern after 0 · exact preserved 0/200
+[tvrris] citation digest: before 692 · pattern after 0 · exact preserved 0/500
+[tvrris] citation institutes: before 549 · pattern after 0 · exact preserved 0/500
+[tvrris] citation ucc: before 0 · pattern after 0 · exact preserved 0/0
+[tvrris] vocab 58388 types -> 57821 transformed · ambiguous forms 551 · source types ambiguous 1118 (1.91%) · tokens ambiguous 26.78%
+CORRECTION (same day, marked not vanished): defined-term substring 245/1000 is a vowel-prefix artifact; boundary token-sequence exact recovered 2/1000.

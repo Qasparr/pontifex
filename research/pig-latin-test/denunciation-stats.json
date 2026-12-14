@@ -1,0 +1,1094 @@
+{
+ "entries": 13145,
+ "types": {
+  "abbreviation": 141,
+  "numeral": 16,
+  "multiword": 3954,
+  "Latin": 1412,
+  "single": 7615,
+  "Greek": 7
+ },
+ "flags": {
+  "is_multiword": 4609,
+  "is_hyphenated": 407,
+  "is_latin_marked": 1416,
+  "is_greek_marked": 7,
+  "ocr_digit": 413,
+  "vowel_initial": 3132,
+  "ends_us_um": 991,
+  "contains_ae_oe": 119
+ },
+ "ambiguity": {
+  "combined": 17,
+  "combined_pct": 0.13,
+  "transform_collision_rows": 8,
+  "existing_headword_rows": 9,
+  "collision_groups": 4,
+  "collision_examples": {
+   "agerway": [
+    "ager",
+    "wager"
+   ],
+   "ageway": [
+    "age",
+    "wage"
+   ],
+   "eaplay": [
+    "leap",
+    "plea"
+   ],
+   "isthay": [
+    "hist",
+    "this"
+   ]
+  },
+  "existing_examples": [
+   [
+    "AIR",
+    "AIRWAY"
+   ],
+   [
+    "B",
+    "BAY"
+   ],
+   [
+    "FR",
+    "FRAY"
+   ],
+   [
+    "FR",
+    "FRAY"
+   ],
+   [
+    "K",
+    "KAY"
+   ],
+   [
+    "P",
+    "PAY"
+   ],
+   [
+    "B",
+    "BAY"
+   ],
+   [
+    "REST, 17",
+    "ESTRAY, 17"
+   ],
+   [
+    "B",
+    "BAY"
+   ]
+  ],
+  "uniquely_decodable_pct": 99.94
+ },
+ "latin": {
+  "marked": 1416,
+  "vowel_initial": 286,
+  "ends_us_um": 292,
+  "ae_oe": 12,
+  "onset_ge2": 217,
+  "onset_ge3": 26,
+  "onset_dist": {
+   "0": 286,
+   "1": 913,
+   "2": 191,
+   "8": 1,
+   "4": 7,
+   "3": 18
+  },
+  "expanded_heuristic_unmarked": 1083,
+  "examples": [
+   [
+    "A",
+    "AWAY"
+   ],
+   [
+    "A. D",
+    "AWAY. DAY"
+   ],
+   [
+    "A LATERE",
+    "AWAY ATERELAY"
+   ],
+   [
+    "A UBEIXIS",
+    "AWAY UBEIXISWAY"
+   ],
+   [
+    "A ME",
+    "AWAY EMAY"
+   ],
+   [
+    "A PAXATIO",
+    "AWAY AXATIOPAY"
+   ],
+   [
+    "A RESPONSES",
+    "AWAY ESPONSESRAY"
+   ],
+   [
+    "A RETRO",
+    "AWAY ETRORAY"
+   ],
+   [
+    "A RUBRO AD NIGRUM",
+    "AWAY UBRORAY ADWAY IGRUMNAY"
+   ],
+   [
+    "A VINCULO MATRIMONII",
+    "AWAY INCULOVAY ATRIMONIIMAY"
+   ],
+   [
+    "AB AOTIS",
+    "ABWAY AOTISWAY"
+   ],
+   [
+    "AB EPI8TOUS",
+    "ABWAY EPIWAY8OUSTAY"
+   ],
+   [
+    "AB EXTRA",
+    "ABWAY EXTRAWAY"
+   ],
+   [
+    "AB INITIO",
+    "ABWAY INITIOWAY"
+   ],
+   [
+    "AB INITIO MUNDI",
+    "ABWAY INITIOWAY UNDIMAY"
+   ],
+   [
+    "AB INTESTATO",
+    "ABWAY INTESTATOWAY"
+   ],
+   [
+    "AB INVITO",
+    "ABWAY INVITOWAY"
+   ],
+   [
+    "ABAMITA",
+    "ABAMITAWAY"
+   ],
+   [
+    "ABARNABE",
+    "ABARNABEWAY"
+   ],
+   [
+    "ABATAMENTIIM",
+    "ABATAMENTIIMWAY"
+   ]
+  ],
+  "ae_oe_examples": [
+   [
+    "ACOEDAS AD VICE COMITEM",
+    "ACOEDASWAY ADWAY ICEVAY OMITEMCAY"
+   ],
+   [
+    "FERAE NATURAE",
+    "ERAEFAY ATURAENAY"
+   ],
+   [
+    "JAOENS",
+    "AOENSJAY"
+   ],
+   [
+    "JUDAEUS, JUDEUS",
+    "UDAEUSJAY, UDEUSJAY"
+   ],
+   [
+    "JURISINOEPTOR",
+    "URISINOEPTORJAY"
+   ],
+   [
+    "MAEA",
+    "AEAMAY"
+   ],
+   [
+    "NEMINE OONTRADIOENTE",
+    "EMINENAY OONTRADIOENTEWAY"
+   ],
+   [
+    "NUCES COLLIOERE",
+    "UCESNAY OLLIOERECAY"
+   ],
+   [
+    "PER 8AETUM",
+    "ERPAY 8AETUMWAY"
+   ],
+   [
+    "RETRACTUS AQUAE",
+    "ETRACTUSRAY AQUAEWAY"
+   ],
+   [
+    "SAEVITIA",
+    "AEVITIASAY"
+   ],
+   [
+    "VEXATA QUAE8TIO",
+    "EXATAVAY AEQUAY8IOTAY"
+   ]
+  ],
+  "us_um_examples": [
+   [
+    "A RUBRO AD NIGRUM",
+    "AWAY UBRORAY ADWAY IGRUMNAY"
+   ],
+   [
+    "AB EPI8TOUS",
+    "ABWAY EPIWAY8OUSTAY"
+   ],
+   [
+    "ABIGEATUS",
+    "ABIGEATUSWAY"
+   ],
+   [
+    "ABIGEUS",
+    "ABIGEUSWAY"
+   ],
+   [
+    "ABORTUS",
+    "ABORTUSWAY"
+   ],
+   [
+    "ACTUM",
+    "ACTUMWAY"
+   ],
+   [
+    "AD PIOS USUS",
+    "ADWAY IOSPAY USUSWAY"
+   ],
+   [
+    "ADVENTITIUS",
+    "ADVENTITIUSWAY"
+   ],
+   [
+    "JERARIUM",
+    "ERARIUMJAY"
+   ],
+   [
+    "AGIIXARIUS",
+    "AGIIXARIUSWAY"
+   ],
+   [
+    "ALDERM ANNUS",
+    "ALDERMWAY ANNUSWAY"
+   ],
+   [
+    "ALIENUS",
+    "ALIENUSWAY"
+   ]
+  ]
+ },
+ "pronunciation": {
+  "front_matter_chars": 15874,
+  "front_matter_has_pronunciation_key": false,
+  "front_matter_tables": [
+   "A TABLE "
+  ],
+  "pronun_occurrences_whole_corpus": 5,
+  "pronounced_occurrences": 37,
+  "diacritic_counts": {
+   "macron (āēīōū)": 0,
+   "breve (ăĕĭŏŭ)": 0,
+   "diaeresis (äëïöü)": 0,
+   "acute/grave (áéíóúàè)": 0,
+   "stress marks (´`)": 0,
+   "schwa (ə)": 0
+  },
+  "greek_script_chars": 0,
+  "headword_parentheticals": 89,
+  "parenthetical_openers_top": [
+   [
+    "Lat",
+    21
+   ],
+   [
+    "1)",
+    8
+   ],
+   [
+    "From",
+    7
+   ],
+   [
+    "Let",
+    4
+   ],
+   [
+    "Fr",
+    3
+   ],
+   [
+    "That",
+    2
+   ],
+   [
+    "Eat",
+    2
+   ],
+   [
+    "It",
+    2
+   ],
+   [
+    "He",
+    2
+   ],
+   [
+    "Otherwise",
+    2
+   ],
+   [
+    "Ten",
+    2
+   ],
+   [
+    "L",
+    2
+   ]
+  ],
+  "respellings_seated": 0,
+  "phonetic_glosses": [
+   {
+    "term": "GAN GIATORI",
+    "body_opening": "Officers  in  ancient  times whose  business  it  was  to  examine  weights and  measures.  Skene.  G ANTELOPE,  (pronounced  “gauntlett.”) A military  punishme"
+   }
+  ]
+ },
+ "respelling_probe": [
+  {
+   "term": "SOVEREIGN",
+   "respelling_constructed": "sŏv´er-ĭn",
+   "denunciated_respelling": "sayŏvay´erway-ĭnay",
+   "marks_in": {
+    "hyphen": 1,
+    "stress": 1,
+    "macron": 0,
+    "breve": 2,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "marks_out": {
+    "hyphen": 1,
+    "stress": 1,
+    "macron": 0,
+    "breve": 2,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "components_in": 2,
+   "suffixes_added": 3
+  },
+  {
+   "term": "RESERVATION",
+   "respelling_constructed": "rĕz-er-vā´shŭn",
+   "denunciated_respelling": "rayĕzay-erway-vayā´shayŭnay",
+   "marks_in": {
+    "hyphen": 2,
+    "stress": 1,
+    "macron": 1,
+    "breve": 2,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "marks_out": {
+    "hyphen": 2,
+    "stress": 1,
+    "macron": 1,
+    "breve": 2,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "components_in": 3,
+   "suffixes_added": 3
+  },
+  {
+   "term": "CERTIORARI",
+   "respelling_constructed": "sûr-shē-ō-rä´rē",
+   "denunciated_respelling": "sayûray-shayē-ō-rayä´rayē",
+   "marks_in": {
+    "hyphen": 3,
+    "stress": 1,
+    "macron": 3,
+    "breve": 0,
+    "diaeresis": 1,
+    "circumflex": 1
+   },
+   "marks_out": {
+    "hyphen": 3,
+    "stress": 1,
+    "macron": 3,
+    "breve": 0,
+    "diaeresis": 1,
+    "circumflex": 1
+   },
+   "components_in": 4,
+   "suffixes_added": 1
+  },
+  {
+   "term": "HABEAS CORPUS",
+   "respelling_constructed": "hā´bē-ăs kôr´pŭs",
+   "denunciated_respelling": "hayā´bayē-ăsay kayôray´payŭsay",
+   "marks_in": {
+    "hyphen": 1,
+    "stress": 2,
+    "macron": 2,
+    "breve": 2,
+    "diaeresis": 0,
+    "circumflex": 1
+   },
+   "marks_out": {
+    "hyphen": 1,
+    "stress": 2,
+    "macron": 2,
+    "breve": 2,
+    "diaeresis": 0,
+    "circumflex": 1
+   },
+   "components_in": 3,
+   "suffixes_added": 3
+  },
+  {
+   "term": "MANDAMUS",
+   "respelling_constructed": "măn-dā´mŭs",
+   "denunciated_respelling": "mayănay-dayā´mayŭsay",
+   "marks_in": {
+    "hyphen": 1,
+    "stress": 1,
+    "macron": 1,
+    "breve": 2,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "marks_out": {
+    "hyphen": 1,
+    "stress": 1,
+    "macron": 1,
+    "breve": 2,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "components_in": 2,
+   "suffixes_added": 2
+  },
+  {
+   "term": "SUBPOENA",
+   "respelling_constructed": "sŭb-pē´nă",
+   "denunciated_respelling": "sayŭbay-payē´nayă",
+   "marks_in": {
+    "hyphen": 1,
+    "stress": 1,
+    "macron": 1,
+    "breve": 2,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "marks_out": {
+    "hyphen": 1,
+    "stress": 1,
+    "macron": 1,
+    "breve": 2,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "components_in": 2,
+   "suffixes_added": 1
+  },
+  {
+   "term": "IOTA",
+   "respelling_constructed": "ī-ō´tă",
+   "denunciated_respelling": "ī-ō´tayă",
+   "marks_in": {
+    "hyphen": 1,
+    "stress": 1,
+    "macron": 2,
+    "breve": 1,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "marks_out": {
+    "hyphen": 1,
+    "stress": 1,
+    "macron": 2,
+    "breve": 1,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "components_in": 2,
+   "suffixes_added": 0
+  },
+  {
+   "term": "FLAGPOLE",
+   "respelling_constructed": "flăg´pōl",
+   "denunciated_respelling": "flayăgay´payōlay",
+   "marks_in": {
+    "hyphen": 0,
+    "stress": 1,
+    "macron": 1,
+    "breve": 1,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "marks_out": {
+    "hyphen": 0,
+    "stress": 1,
+    "macron": 1,
+    "breve": 1,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "components_in": 1,
+   "suffixes_added": 2
+  },
+  {
+   "term": "LIVING MAN",
+   "respelling_constructed": "lĭv´ĭng măn",
+   "denunciated_respelling": "layĭvay´ĭngay mayănay",
+   "marks_in": {
+    "hyphen": 0,
+    "stress": 1,
+    "macron": 0,
+    "breve": 3,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "marks_out": {
+    "hyphen": 0,
+    "stress": 1,
+    "macron": 0,
+    "breve": 3,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "components_in": 2,
+   "suffixes_added": 3
+  },
+  {
+   "term": "GAUNTLET (the one gloss)",
+   "respelling_constructed": "gauntlett",
+   "denunciated_respelling": "auntlettgay",
+   "marks_in": {
+    "hyphen": 0,
+    "stress": 0,
+    "macron": 0,
+    "breve": 0,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "marks_out": {
+    "hyphen": 0,
+    "stress": 0,
+    "macron": 0,
+    "breve": 0,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "components_in": 1,
+   "suffixes_added": 1
+  },
+  {
+   "term": "NAÏVE (diaeresis seat)",
+   "respelling_constructed": "nä-ēv´",
+   "denunciated_respelling": "nayä-ēvay´",
+   "marks_in": {
+    "hyphen": 1,
+    "stress": 1,
+    "macron": 1,
+    "breve": 0,
+    "diaeresis": 1,
+    "circumflex": 0
+   },
+   "marks_out": {
+    "hyphen": 1,
+    "stress": 1,
+    "macron": 1,
+    "breve": 0,
+    "diaeresis": 1,
+    "circumflex": 0
+   },
+   "components_in": 2,
+   "suffixes_added": 1
+  },
+  {
+   "term": "QUEUE (qu seat)",
+   "respelling_constructed": "kū",
+   "denunciated_respelling": "kayū",
+   "marks_in": {
+    "hyphen": 0,
+    "stress": 0,
+    "macron": 1,
+    "breve": 0,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "marks_out": {
+    "hyphen": 0,
+    "stress": 0,
+    "macron": 1,
+    "breve": 0,
+    "diaeresis": 0,
+    "circumflex": 0
+   },
+   "components_in": 1,
+   "suffixes_added": 0
+  }
+ ],
+ "appendix": {
+  "appendix_offset": 7708059,
+  "candidates": 4206
+ },
+ "failure_examples": {
+  "numeral": [
+   [
+    "A 1",
+    "AWAY 1"
+   ],
+   [
+    "B O W Y E R 8",
+    "BAY OWAY WAY YAY EWAY RAY 8"
+   ],
+   [
+    "C E 8 S E T PROCESSUS",
+    "CAY EWAY 8 SAY EWAY TAY OCESSUSPRAY"
+   ],
+   [
+    "DE 8 ALVA GARDIA",
+    "EDAY 8 ALVAWAY ARDIAGAY"
+   ],
+   [
+    "DUPLY, 17",
+    "UPLYDAY, 17"
+   ],
+   [
+    "DURESS, 17",
+    "URESSDAY, 17"
+   ],
+   [
+    "FORCED 8 ALE",
+    "ORCEDFAY 8 ALEWAY"
+   ],
+   [
+    "I 1",
+    "IWAY 1"
+   ],
+   [
+    "I 1180",
+    "IWAY 1180"
+   ],
+   [
+    "I 1",
+    "IWAY 1"
+   ],
+   [
+    "I 2",
+    "IWAY 2"
+   ],
+   [
+    "RATIONAL IB 118 MVI8IS",
+    "ATIONALRAY IBWAY 118 IMVAY8ISWAY"
+   ]
+  ],
+  "abbreviation": [
+   [
+    "A",
+    "AWAY"
+   ],
+   [
+    "A. D",
+    "AWAY. DAY"
+   ],
+   [
+    "A. S",
+    "AWAY. SAY"
+   ],
+   [
+    "M. R",
+    "MAY. RAY"
+   ],
+   [
+    "L",
+    "LAY"
+   ],
+   [
+    "O",
+    "OWAY"
+   ],
+   [
+    "B",
+    "BAY"
+   ],
+   [
+    "B. C",
+    "BAY. CAY"
+   ],
+   [
+    "B. E",
+    "BAY. EWAY"
+   ],
+   [
+    "B. F",
+    "BAY. FAY"
+   ],
+   [
+    "B. B",
+    "BAY. BAY"
+   ],
+   [
+    "Z",
+    "ZAY"
+   ]
+  ],
+  "ocr_digit": [
+   [
+    "A 1",
+    "AWAY 1"
+   ],
+   [
+    "AB ANT1QUO",
+    "ABWAY ANTWAY1OQUAY"
+   ],
+   [
+    "AB EPI8TOUS",
+    "ABWAY EPIWAY8OUSTAY"
+   ],
+   [
+    "ACORE8CERE",
+    "ACOREWAY8ERECAY"
+   ],
+   [
+    "AD CU8TUM",
+    "ADWAY UCAY8UMTAY"
+   ],
+   [
+    "AD EXH1EREDATIONEM",
+    "ADWAY EXHWAY1EREDATIONEMWAY"
+   ],
+   [
+    "AD QU1ERIMONIAM",
+    "ADWAY QUAY1ERIMONIAMWAY"
+   ],
+   [
+    "ADMI88IONALI8",
+    "ADMIWAY88IONALIWAY8"
+   ],
+   [
+    "ADMITTENDO IN 80CI7TM",
+    "ADMITTENDOWAY INWAY 80ICAY7TMAY"
+   ],
+   [
+    "AD VIS ARE, ADVI8ARI",
+    "ADWAY ISVAY AREWAY, ADVIWAY8ARIWAY"
+   ],
+   [
+    "ADVOCA8SIE",
+    "ADVOCAWAY8IESAY"
+   ],
+   [
+    "AFF1DARI",
+    "AFFWAY1ARIDAY"
+   ]
+  ],
+  "hyphenated": [
+   [
+    "ABLE-BODIED",
+    "ABLEWAY-ODIEDBAY"
+   ],
+   [
+    "ACCOUNT-BOOK",
+    "ACCOUNTWAY-OOKBAY"
+   ],
+   [
+    "AIR-WAY",
+    "AIRWAY-AYWAY"
+   ],
+   [
+    "ALE-HOUSE",
+    "ALEWAY-OUSEHAY"
+   ],
+   [
+    "ALE-STAKE",
+    "ALEWAY-AKESTAY"
+   ],
+   [
+    "ALER -A DIEU",
+    "ALERWAY -AWAY IEUDAY"
+   ],
+   [
+    "ANGLO-INDIAN",
+    "ANGLOWAY-INDIANWAY"
+   ],
+   [
+    "ANNUITY-TAX",
+    "ANNUITYWAY-AXTAY"
+   ],
+   [
+    "ARISTO-DEMOCRACY",
+    "ARISTOWAY-EMOCRACYDAY"
+   ],
+   [
+    "ARVIL-SUPPER",
+    "ARVILWAY-UPPERSAY"
+   ],
+   [
+    "AWAY-GOING CROP",
+    "AWAYWAY-OINGGAY OPCRAY"
+   ],
+   [
+    "B AIR-MAN",
+    "BAY AIRWAY-ANMAY"
+   ]
+  ],
+  "x_initial": [
+   [
+    "XL",
+    "XLAY"
+   ],
+   [
+    "XBERNAGIUM",
+    "ERNAGIUMXBAY"
+   ],
+   [
+    "XKENILD STREET",
+    "ENILDXKAY EETSTRAY"
+   ],
+   [
+    "XLLATA ET INVECTA",
+    "ATAXLLAY ETWAY INVECTAWAY"
+   ],
+   [
+    "XMPIGNORATA",
+    "IGNORATAXMPAY"
+   ],
+   [
+    "XX EQUITY",
+    "XXAY EQUITYWAY"
+   ],
+   [
+    "XX ESSE",
+    "XXAY ESSEWAY"
+   ],
+   [
+    "XX EVIDENCE",
+    "XXAY EVIDENCEWAY"
+   ],
+   [
+    "XX EXITU",
+    "XXAY EXITUWAY"
+   ],
+   [
+    "XX EXTREMIS",
+    "XXAY EXTREMISWAY"
+   ],
+   [
+    "XX FACIE CURIAS",
+    "XXAY ACIEFAY URIASCAY"
+   ],
+   [
+    "XX FACIE ECCXESIAB",
+    "XXAY ACIEFAY ECCXESIABWAY"
+   ]
+  ],
+  "y_initial": [
+   [
+    "Y",
+    "YAY"
+   ],
+   [
+    "Y",
+    "YAY"
+   ],
+   [
+    "YA ET NAY",
+    "AYAY ETWAY AYNAY"
+   ],
+   [
+    "YACHT",
+    "ACHTYAY"
+   ],
+   [
+    "YARD",
+    "ARDYAY"
+   ],
+   [
+    "YEA AND NAY",
+    "EAYAY ANDWAY AYNAY"
+   ],
+   [
+    "YEAR",
+    "EARYAY"
+   ],
+   [
+    "YEAS AND NAYS",
+    "EASYAY ANDWAY AYSNAY"
+   ],
+   [
+    "YE ME",
+    "EYAY EMAY"
+   ],
+   [
+    "YEOMAN",
+    "EOMANYAY"
+   ],
+   [
+    "YOKELET",
+    "OKELETYAY"
+   ],
+   [
+    "YORK, CUSTOM OF",
+    "ORKYAY, USTOMCAY OFWAY"
+   ]
+  ],
+  "silent_kn_wr_ps": [
+   [
+    "KNAVESHIP",
+    "AVESHIPKNAY"
+   ],
+   [
+    "KNIGHT",
+    "IGHTKNAY"
+   ],
+   [
+    "KNIGHT-MARSHAL",
+    "IGHTKNAY-ARSHALMAY"
+   ],
+   [
+    "KNIGHT-SERVICE",
+    "IGHTKNAY-ERVICESAY"
+   ],
+   [
+    "KNIGHTENCOCRT",
+    "IGHTENCOCRTKNAY"
+   ],
+   [
+    "KNIGHTENGUILD",
+    "IGHTENGUILDKNAY"
+   ],
+   [
+    "KNOCK DOWN",
+    "OCKKNAY OWNDAY"
+   ],
+   [
+    "KNOT",
+    "OTKNAY"
+   ],
+   [
+    "KNOW ALL MEN",
+    "OWKNAY ALLWAY ENMAY"
+   ],
+   [
+    "KNOWINGLY",
+    "OWINGLYKNAY"
+   ],
+   [
+    "KNOWLEDGE",
+    "OWLEDGEKNAY"
+   ],
+   [
+    "PSEUDOCYESIS",
+    "EUDOCYESISPSAY"
+   ]
+  ],
+  "greek": [
+   [
+    "AREOPAGITE",
+    "AREOPAGITEWAY"
+   ],
+   [
+    "BASILEUS",
+    "ASILEUSBAY"
+   ],
+   [
+    "BASILICA",
+    "ASILICABAY"
+   ],
+   [
+    "HEGVXEN OS",
+    "EGVXENHAY OSWAY"
+   ],
+   [
+    "IOTA",
+    "IOTAWAY"
+   ],
+   [
+    "NAULUM",
+    "AULUMNAY"
+   ],
+   [
+    "SYNOD",
+    "YNODSAY"
+   ]
+  ],
+  "multiword": [
+   [
+    "A AVER ET TENER",
+    "AWAY AVERWAY ETWAY ENERTAY"
+   ],
+   [
+    "A CUE IDLE TTE",
+    "AWAY UECAY IDLEWAY ETTAY"
+   ],
+   [
+    "A FORFAIT ET SANS GARANTXE",
+    "AWAY ORFAITFAY ETWAY ANSSAY ARANTXEGAY"
+   ],
+   [
+    "A FORTIORI",
+    "AWAY ORTIORIFAY"
+   ],
+   [
+    "A GRATIA",
+    "AWAY ATIAGRAY"
+   ],
+   [
+    "A MENS A ET THORO",
+    "AWAY ENSMAY AWAY ETWAY OROTHAY"
+   ],
+   [
+    "A N ATIVTTATE",
+    "AWAY NAY ATIVTTATEWAY"
+   ],
+   [
+    "A POSTERIORI",
+    "AWAY OSTERIORIPAY"
+   ],
+   [
+    "A PRENDRE",
+    "AWAY ENDREPRAY"
+   ],
+   [
+    "A PRIORI",
+    "AWAY IORIPRAY"
+   ],
+   [
+    "A QUO",
+    "AWAY OQUAY"
+   ],
+   [
+    "A RENDRE",
+    "AWAY ENDRERAY"
+   ]
+  ]
+ },
+ "worked": {
+  "SOVEREIGN": "OVEREIGNSAY",
+  "LIVING MAN": "IVINGLAY ANMAY",
+  "FLAGPOLE": "AGPOLEFLAY",
+  "RESERVATION": "ESERVATIONRAY",
+  "CERTIORARI": "ERTIORARICAY",
+  "IOTA": "IOTAWAY",
+  "U.S.": "UWAY.SAY.",
+  "HABEAS CORPUS": "ABEASHAY ORPUSCAY",
+  "MANDAMUS": "ANDAMUSMAY",
+  "SUBPOENA": "UBPOENASAY",
+  "ALL RIGHTS RESERVED": "ALLWAY IGHTSRAY ESERVEDRAY",
+  "WITHOUT PREJUDICE": "ITHOUTWAY EJUDICEPRAY",
+  "X": "XAY",
+  "Y": "YAY",
+  "KNIGHT": "IGHTKNAY",
+  "QUEUE": "EUEQUAY",
+  "ABLE-BODIED": "ABLEWAY-ODIEDBAY",
+  "A. D.": "AWAY. DAY."
+ }
+}
