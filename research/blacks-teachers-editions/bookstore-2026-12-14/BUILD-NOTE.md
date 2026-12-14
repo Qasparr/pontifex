@@ -23,3 +23,22 @@ Vol III Apparatus 21 pp / 1.3 MB — builder build_blacks_bound_set.py in the
 bookshop editions seat. Set price $59 desk-seated (three objects, revision road;
 ~1.14c/page against the single volume's ~0.95c; founder's pen revises), note
 BLACKS LAW SET. Pig Latin verdict seat pending in Vol III.IV.
+
+Cover/binding/table plates seated 2026-12-14 by founder's order
+("Update the Black's Law Dictionary 2nd Edition Revised Teacher's
+Edition Set with proper Cover and Binding Plates and Any Visual
+plates of the Tables of Pronunciation and Denunciation into the
+Proper Volumes"). Builder: bookshop editions/blacks-law/
+build_blacks_plates.py; plate PDFs + PNGs in editions/blacks-law/
+plates/ (16 plates). Seats: cover + binding before front matter in
+every volume and the single volume; pronunciation cross-reference
+in Vol. I; set plate in Vol. III front apparatus; pronunciation
+plates Vol. III §VIII and single §VIII; denunciation plates Vol.
+III §IX and single §IX. Denunciation table had landed entire
+(13,145 rows) in research/pig-latin-test; no duplication. The 1910
+pronunciation seat prints empty with proof (0 respellings /
+13,145; one gloss GANTELOPE) — no later-edition table imported.
+New counts: Vol. I 3,742 pp · Vol. II 1,399 pp · Vol. III 30 pp ·
+single 5,157 pp. Footers re-resolved; cover/binding plates count
+in totals and carry no text-page footer. Prices unchanged ($59
+set / $49 single). No announcement ordered or made.
