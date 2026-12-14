@@ -138,10 +138,9 @@ bench reads a progression, not a rumour.
   law (profile 61588642692745 only, timeline checked first,
   held never retried).
 - **Found:** announcement struck in house style on landing,
-  timeline checked first — URL or HELD coordinate seated here
-  on completion of the announcement step (see §VIII doors
-  line; if HELD, the coordinate prints and is never retried
-  unasked).
+  timeline checked first, approval granted:
+  https://facebook.com/61588642692745/posts/pfbid02ArjBbpqyEpz3EBxS4hbJoQhDWJkZxSzPnAQKVJUeyqhgtyYdZb44U2t6qj747v76l/
+  (profile 61588642692745 only, as chartered).
 - **Handed forward:** the ἀοιδή = 93 / MUSES = 77 headline
   pairing as Source 3's announcement bench reads against.
 
