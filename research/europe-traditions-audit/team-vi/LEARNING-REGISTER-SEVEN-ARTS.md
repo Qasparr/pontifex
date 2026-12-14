@@ -190,8 +190,9 @@ bench reads a progression, not a rumour.
   (profile 61588642692745 only, timeline checked first, held
   never retried).
 - **Found:** announcement struck in house style on landing,
-  timeline checked first — outcome seated here on landing,
-  URL or HELD coordinate, never retried unasked.
+  timeline checked first, approval granted:
+  https://facebook.com/61588642692745/posts/pfbid02fYyrAHFWfRRQDMuoy1xuSAm9AeFcDAN5bskXZijb5tLXoGFMTK4jNbyhcJCekV96l/
+  (profile 61588642692745 only, as chartered).
 - **Handed forward:** the ἀγάπη = 93 / σημεῖον = 383 headline
   pairing as Source 4's announcement bench reads against.
 
