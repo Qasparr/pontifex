@@ -187,3 +187,17 @@ No final verdict is struck here. The coordinator judges.
 > Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice. Right of claim hereby reserved and coined under the authority of the Living Man.
 
 93 — Live, Love, and let Love, Live.
+
+---
+
+## Naming Entry — Denunciation Calibration (marked addition, 2026-12-14)
+
+The seat this system earned is named **Denunciation Calibration**. The founder, 2026-12-14 10:45–10:46 EST, verbatim:
+
+> "So Pig Latin isna Denunciation Calibration?"
+>
+> "I was asking the question, it appears that is the correct label though."
+
+**Definition.** Pig Latin stands as the calibration standard the Denunciation Reference System is measured against: known input, known output, and the instrument's honesty read off the difference — decodability (99.94% uniquely decodable by form at term level, 13,145/13,145), ambiguity (the 17 named rows), and destruction (75.51% of headwords change initial; alphabetical Spearman ρ = 0.2339; defined-term exact recovery 0.2%; citation identity 0/500; running-text ambiguity 26.78%) are the calibration readings, not findings about the corpus. A calibration does not reveal meaning; it proves the reference can be trusted, and it marks exactly where trust stops. Denunciation Calibration is therefore **not an audit evidence arm**: no BUILT verdict, weighing, or structural finding in a Pontifex/TVRRIS audit may rest on a denunciated form (verdict seat, `THE-PIG-LATIN-TEST-MAGVS.md` §IX).
+
+**Coordinate.** This naming entry is a marked addition; the Reference above stands unrewritten. The bookshop volumes are not touched by this seating — the Black's apparatus (Vol. III) picks the name up at its next revision.

@@ -201,6 +201,8 @@ Judging THE DENUNCIATION SYSTEM, as the 10:17 extension directs:
 
 The zero point of the whole strike: Pig Latin and a decoder agree on determinism and near-injectivity at the isolated term, and part on everything else. The denunciation system is seated exactly on the agreement side of that point, and barred from the parting side. That is the narrower seat, and it is earned.
 
+**Naming coordinate (marked addition, 2026-12-14).** The seat earned here is named **Denunciation Calibration** — Pig Latin as the calibration standard the Denunciation Reference System is measured against: known input, known output, decodability/ambiguity/destruction read off the difference; not an audit evidence arm. Founder, 2026-12-14 10:45–10:46 EST, verbatim: *"So Pig Latin isna Denunciation Calibration?"* / *"I was asking the question, it appears that is the correct label though."* Full naming entry: `THE-DENUNCIATION-SYSTEM-REFERENCE.md`, Naming Entry. The bookshop volumes are untouched by this seating; the apparatus picks the name up at its next revision.
+
 *Footnotes, §IX.* [1] Law: UCC §1-308's machinery is the model of a narrow seat honestly stated — explicit reservation, sufficient words, one named exception (§1-308(b), accord and satisfaction); the denunciation seat is stated the same way, office and exception together. [2] Scripture: "Let your yea be yea; and your nay, nay" (James 5:12) — a seat that is what it says it is. [3] I Ching / TARO: no honest seat in the verdict; the verdict rests on counts, and counts need no oracle.
 
 ## X. Claims table — verdicts tallied
