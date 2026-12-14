@@ -70,3 +70,7 @@ Seated beside the denunciation work as a marked addition. No announcement: found
 > Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice. Right of claim hereby reserved and coined under the authority of the Living Man.
 
 93 — Live, Love, and let Love, Live.
+
+---
+
+**Marked addition — announcement verification (2026-12-14 14:35 EST).** §V above stands as issued ("No announcement: founder's joke, founder's call"); the founder's call came with the Teacher's Revision, and the announcement is live: posted 2026-12-14 14:16:39 EST on profile 61588642692745, read back from the timeline 14:35 EST on the founder's order. URL of record: https://facebook.com/61588642692745/posts/pfbid0fcUdKDwZe5qyyw6YeqMgkxP65e67rLfojQEW4eiFx23MhA678YRsZhYw7vMgimn2l/
