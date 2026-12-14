@@ -106,3 +106,9 @@ Handed-forward blobs: QB2-1 Knibb-basis TEI (lifts GK-36),
 QB2-2 EOTCed vs ed1 variants, QB2-3 Kebra labels+appendix seat,
 QB2-4 Jubilees entire-survival pair, QB2-5 Beta Israel reception,
 QB2-6 Ethiopic numerals in-corpus census. Queued only, none absorbed.
+
+## Source 6 — Hausa and Igbo (landed 2026-12-14)
+- Read: Africa charter §II.6/§III; native-tongue ABC instrument; Europe Source 8 pattern.
+- Found: 36 claims V26·P6·D0·NS2·F2. Hausa Boko 80,520 letters, Igbo Ọnwụ 22,980; Hausa native ABC UNBUILT, Igbo scoped BUILT (Abia/Uche) with Deep Dive promotion FAILS; filter manufactures keys both tongues. Ajami machine corpus + open ilu corpus NOT-SEATED with proof/falsifier. boko=kuka=ọjị=51 CONSTRUCTED.
+- Seven arts: GRAMMATICA (Boko-28/Ọnwụ-36 orders), RHETORICA (ilu/tatsuniya formulae), LOGICA (five verdicts, zero-point), ARITHMETICA (Pontifex DERIVED banks), MVSICA (ABC arms), GEOMETRIA (TABVLA partings), ASTRONOMIA seat empty this strike, printed.
+- Forward blobs QUEUED: QB6-1 tale/proverb ABC at scale; QB6-2 Ajami corpus+arm; QB6-3 Asma'u corpus; QB6-4 Kano Chronicle diplomatic; QB6-5 Nsibidi strike; QB6-6 Igbo dialect corpora. None absorbed.
