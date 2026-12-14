@@ -1,0 +1,190 @@
+{
+ "f(-5)": 3081,
+ "f(-3)": 1081,
+ "g(-5)": 3079,
+ "g(-3)": 1079,
+ "f_diff": 2000,
+ "g_diff": 2000,
+ "2000_factor": [
+  16,
+  125,
+  2000
+ ],
+ "f_factorizes": true,
+ "f_prime_values_-20_20": [],
+ "g_prime_examples": {
+  "-5": [
+   3079,
+   true,
+   440
+  ],
+  "-4": [
+   1951,
+   true,
+   297
+  ],
+  "-3": [
+   1079,
+   false,
+   null
+  ],
+  "-2": [
+   463,
+   true,
+   90
+  ],
+  "-1": [
+   103,
+   true,
+   27
+  ],
+  "0": [
+   -1,
+   false,
+   null
+  ],
+  "1": [
+   151,
+   true,
+   36
+  ],
+  "2": [
+   559,
+   false,
+   null
+  ],
+  "3": [
+   1223,
+   true,
+   200
+  ],
+  "4": [
+   2143,
+   true,
+   324
+  ],
+  "5": [
+   3319,
+   true,
+   467
+  ],
+  "6": [
+   4751,
+   true,
+   640
+  ],
+  "7": [
+   6439,
+   false,
+   null
+  ]
+ },
+ "151_index": 36,
+ "1223_index": 200,
+ "g_eq_151": [
+  1
+ ],
+ "g_eq_1223": [
+  3
+ ],
+ "run_199_210n": [
+  [
+   199,
+   true
+  ],
+  [
+   409,
+   true
+  ],
+  [
+   619,
+   true
+  ],
+  [
+   829,
+   true
+  ],
+  [
+   1039,
+   true
+  ],
+  [
+   1249,
+   true
+  ],
+  [
+   1459,
+   true
+  ],
+  [
+   1669,
+   true
+  ],
+  [
+   1879,
+   true
+  ],
+  [
+   2089,
+   true
+  ]
+ ],
+ "run_center": 1144.0,
+ "1000+144": 1144,
+ "1144_factors": [
+  2,
+  4,
+  8,
+  11,
+  13,
+  22,
+  26,
+  44,
+  52,
+  88,
+  104,
+  143,
+  286,
+  572
+ ],
+ "f(-1)": 105,
+ "T14": 105,
+ "1144-105": 1039,
+ "1144+105": 1249,
+ "pair_prime": [
+  true,
+  true
+ ],
+ "pair_sum": 2288,
+ "288": 288,
+ "2000-16": 1984,
+ "64x31": 1984,
+ "777_identity": "1984",
+ "561_T33": 561,
+ "561_factors": [
+  3,
+  11,
+  17,
+  33,
+  51,
+  187
+ ],
+ "561_carmichael": true,
+ "31-13": 18,
+ "13_eq": 13,
+ "1000+122": 1122,
+ "ord_SHTUKI": 88,
+ "ord_SHTUKA": 80,
+ "ord_DUODECIMAL": 87,
+ "ord_DVODECIMAL": 88,
+ "ord_PRIME": 61,
+ "ord_FULL": 51,
+ "ord_FVLL": 52,
+ "ord_KEPLER": 67,
+ "ord_CARMICHAEL": 73,
+ "den_shtuki": "ukishtay",
+ "den_shtuka": "ukashtay",
+ "den_duodecimal": "uodecimalday",
+ "v_operator_duodecimal": 1,
+ "v_operator_full": 1
+}
