@@ -174,3 +174,37 @@ gate proofs · ARITHMETICA — Pontifex banks, TVD/key numbers ·
 GEOMETRIA — sign-shape strata table · MVSICA — ABC arms, key
 that holds over frequency · ASTRONOMIA — date face recomputed
 (Vestigator 10); no bench beyond the face this strike.
+
+## Source 7 — Swahili: Utendi wa Tambuka and Al-Inkishafi (landed 2026-12-14)
+
+**Read:** Africa charter Source 7; native-tongue instrument;
+Europe Source 8 form; Stigand/Taylor 1915 entire.
+**Found:** 36 claims frozen, **VERIFIED 20 · PARTED 11 ·
+DESCRIBED 2 · NOT-SEATED 1 · FAILS 2**. Inkishafi both
+recensions seated+hashed from PD Stigand/Taylor 1915 (south
+1,558w to stanza 73, north 1,251w from stanza 8; djvu sha256
+83f18b2c). Tambuka entire NOT-SEATED with reasoning+proof+
+falsifier (3 Archive roads empty; opening stanza exhibit
+seated, no translation substituted); Ajami ABC arm NOT-SEATED
+on same proof, no back-transliteration. 5-vowel coordinate
+counted entire (a2470 e598 i1619 o437 u917; q/x 0); native
+w 612 unseated in Agrippa VALUE. ABC four readings UNBUILT
+(filter 3,804 maxTVD 0.0957; ORDER-24 12,231/0.0501; VALUE
+11,619/0.057; ordinal == ORDER measured; 80 survivors
+formula-accounted, no Deep Dive with proof). Pontifex
+DERIVED: INKISHAFI 85, TAMBUKA 67, MOYO 66 ordinal-24;
+Arabic loans beside abjad. Vestigator 10/10. PDF 12 pp,
+THE-SWAHILI-TAMBUKA-AND-INKISHAFI-AUDIT-MAGVS.pdf, sha256
+6d80bd63.
+**Handed forward (Layer Law, QUEUED only):** QB7-1 Tambuka
+full-text seat, lifts SW-11 · QB7-2 Ajami-script corpus,
+abjad arms · QB7-3 Hamziya 1652 earliest-text seat · QB7-4
+Inkishafi 70/73/77/79 recension census · QB7-5 Sikujua
+Ajami corpus · QB7-6 coastal letters in Portuguese archives.
+**Seven arts:** GRAMMATICA — 24-letter order, 5-vowel/3-sign
+parting · RHETORICA — verdicts at coordinates · LOGICA —
+conjunction court, gate proofs · ARITHMETICA — Pontifex
+banks, TVD/key numbers · GEOMETRIA — script succession
+table · MVSICA — ABC arms parted by the w-chair ·
+ASTRONOMIA — date face recomputed (Vestigator); no bench
+beyond the face this strike.
