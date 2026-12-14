@@ -1,0 +1,68 @@
+{
+ "set": [
+  {
+   "term": "QURAN",
+   "denunciation": "ANQURAY",
+   "ordinal": 71,
+   "initial_letter_changed": true,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "NARUQ",
+   "denunciation": "ARUQNAY",
+   "ordinal": 71,
+   "initial_letter_changed": true,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "NARUTO",
+   "denunciation": "ARUTONAY",
+   "ordinal": 89,
+   "initial_letter_changed": true,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  },
+  {
+   "term": "NARUTOMAKI",
+   "denunciation": "ARUTOMAKINAY",
+   "ordinal": 123,
+   "initial_letter_changed": true,
+   "length_delta": 2,
+   "collides_with_blacks_table": false
+  }
+ ],
+ "within_set_uniquely_decodable": 1.0,
+ "table_reference_forms_indexed": 13031,
+ "english_calibration_universal_program": 0.9841,
+ "latin_mirror": {
+  "quran_reversed": "NARUQ",
+  "seat_matches_naruq_vs_naruto": 4,
+  "seats_shorter": 5,
+  "seats_longer": 6,
+  "shared_prefix": "NARU",
+  "multiset_overlap": 4
+ },
+ "ordinal_bridge": {
+  "NARUQ": 71,
+  "NARUTO": 89,
+  "shared_prefix_NARU": 54,
+  "Q_seat": 17,
+  "TO_seats": 35
+ },
+ "gojuon_mint": {
+  "ナルト": 82,
+  "breakdown_ナルト": {
+   "ナ": 21,
+   "ル": 41,
+   "ト": 20
+  },
+  "ナルク_constructed_nearest_dress_of_NARUQ": 70,
+  "breakdown_ナルク": {
+   "ナ": 21,
+   "ル": 41,
+   "ク": 8
+  }
+ }
+}

@@ -245,3 +245,7 @@ denunciated form in any tongue is audit evidence.
 ---
 
 **Marked addition, 2026-12-14 (founder's observation 14:29 EST):** the QURAN / N IRAQ mirror second look — weighed and calibrated at `mirror-phonetics/THE-QURAN-N-IRAQ-MIRROR-SEAT.md`. Mirror holds in Latin dress (3/5 seats), parts in Arabic script (1/4) at hamza and ʿayn; QURAN/QUR'AN collide under denunciation (hamza mark destroyed). Correspondence tier; boundary unchanged.
+
+---
+
+**Marked addition, 2026-12-14 (founder's question 14:32 EST):** the NARUQ / NARUTO mirror — weighed and calibrated at `mirror-phonetics/THE-NARUQ-NARUTO-MIRROR-SEAT.md`. Resemblance holds at the shared prefix NARU (4/5 seats), parts at the tail, at Japanese syllable law, and at the documented etymology (鳴門 strait → whirlpool → narutomaki → character); no reference in the record. Correspondence tier; boundary unchanged.
