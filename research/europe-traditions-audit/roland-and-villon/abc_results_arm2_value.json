@@ -1,0 +1,1299 @@
+{
+ "reading": "arm2_value",
+ "units": [
+  {
+   "unit": "Roland block 1",
+   "notes": 14774,
+   "distribution": {
+    "notes": 14774,
+    "counts": {
+     "A": 1662,
+     "B": 2826,
+     "C": 1803,
+     "D": 1945,
+     "E": 3717,
+     "F": 2473,
+     "G": 348
+    },
+    "pct": {
+     "A": 11.2,
+     "B": 19.1,
+     "C": 12.2,
+     "D": 13.2,
+     "E": 25.2,
+     "F": 16.7,
+     "G": 2.4
+    },
+    "chi2": 12.41,
+    "chi2_p": 0.05345351836810448,
+    "tvd": 0.0098,
+    "test3": "FRENCH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 17.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0098
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 644,
+    "sieve_i_identical_core": 335,
+    "sieve_ii_formula_coverage": 29,
+    "testable_after_i_ii": 91,
+    "sieve_iii_control_survivors": 7,
+    "sieve_iv_word_carried": 4,
+    "collision_census": {
+     "expected_pairs_L8": 88.87,
+     "expected_pairs_L10": 2.67,
+     "distinct_repeats_L8plus": 644
+    },
+    "survivors": [
+     {
+      "phrase": "FBCEBFBACFBFBEF",
+      "length": 15,
+      "occurrences": 4,
+      "first_source": "Roland block 1 quarter 1 — Li reis Marsilie la",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FBCEBFBACFBFBE",
+      "length": 14,
+      "occurrences": 10,
+      "first_source": "Roland block 1 quarter 1 — Li reis Marsilie",
+      "hybrid": {
+       "verbatim_share": "7/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BCEBFBACFBFBEF",
+      "length": 14,
+      "occurrences": 5,
+      "first_source": "Roland block 1 quarter 1 — Li reis Marsilie la",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Roland block 2",
+   "notes": 14896,
+   "distribution": {
+    "notes": 14896,
+    "counts": {
+     "A": 1699,
+     "B": 2901,
+     "C": 1897,
+     "D": 1853,
+     "E": 3744,
+     "F": 2481,
+     "G": 321
+    },
+    "pct": {
+     "A": 11.4,
+     "B": 19.5,
+     "C": 12.7,
+     "D": 12.4,
+     "E": 25.1,
+     "F": 16.7,
+     "G": 2.2
+    },
+    "chi2": 3.51,
+    "chi2_p": 0.7430489077995659,
+    "tvd": 0.0057,
+    "test3": "FRENCH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 23.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0057
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 700,
+    "sieve_i_identical_core": 358,
+    "sieve_ii_formula_coverage": 30,
+    "testable_after_i_ii": 111,
+    "sieve_iii_control_survivors": 6,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 93.15,
+     "expected_pairs_L10": 2.82,
+     "distinct_repeats_L8plus": 700
+    },
+    "survivors": [
+     {
+      "phrase": "BCADBFBBACFBFBEF",
+      "length": 16,
+      "occurrences": 3,
+      "first_source": "Roland block 2 quarter 1 — AOI Ço dist Marsilies",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DBFBBACFBFBEF",
+      "length": 13,
+      "occurrences": 4,
+      "first_source": "Roland block 2 quarter 1 — dist Marsilies",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.01,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AEBBACFBFBE",
+      "length": 11,
+      "occurrences": 6,
+      "first_source": "Roland block 2 quarter 1 — olifant Marsilies",
+      "hybrid": {
+       "verbatim_share": "5/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.49,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BFBEBDECECE",
+      "length": 11,
+      "occurrences": 6,
+      "first_source": "Roland block 2 quarter 2 — AOI Li empereres",
+      "hybrid": {
+       "verbatim_share": "5/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.49,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Roland block 3",
+   "notes": 14818,
+   "distribution": {
+    "notes": 14818,
+    "counts": {
+     "A": 1784,
+     "B": 2898,
+     "C": 1917,
+     "D": 1848,
+     "E": 3568,
+     "F": 2522,
+     "G": 281
+    },
+    "pct": {
+     "A": 12.0,
+     "B": 19.6,
+     "C": 12.9,
+     "D": 12.5,
+     "E": 24.1,
+     "F": 17.0,
+     "G": 1.9
+    },
+    "chi2": 22.11,
+    "chi2_p": 0.0011587391093586547,
+    "tvd": 0.0157,
+    "test3": "FRENCH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 24.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 10.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0157
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 689,
+    "sieve_i_identical_core": 379,
+    "sieve_ii_formula_coverage": 47,
+    "testable_after_i_ii": 76,
+    "sieve_iii_control_survivors": 7,
+    "sieve_iv_word_carried": 6,
+    "collision_census": {
+     "expected_pairs_L8": 85.35,
+     "expected_pairs_L10": 2.53,
+     "distinct_repeats_L8plus": 689
+    },
+    "survivors": [
+     {
+      "phrase": "DBFBFACCEDEFGDE",
+      "length": 15,
+      "occurrences": 3,
+      "first_source": "Roland block 3 quarter 3 — Dist l arcevesque",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Roland block 4",
+   "notes": 14772,
+   "distribution": {
+    "notes": 14772,
+    "counts": {
+     "A": 1774,
+     "B": 2915,
+     "C": 1876,
+     "D": 1837,
+     "E": 3617,
+     "F": 2437,
+     "G": 316
+    },
+    "pct": {
+     "A": 12.0,
+     "B": 19.7,
+     "C": 12.7,
+     "D": 12.4,
+     "E": 24.5,
+     "F": 16.5,
+     "G": 2.1
+    },
+    "chi2": 12.69,
+    "chi2_p": 0.048225629724519714,
+    "tvd": 0.0134,
+    "test3": "FRENCH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 24.5,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 22.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0134
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 650,
+    "sieve_i_identical_core": 308,
+    "sieve_ii_formula_coverage": 38,
+    "testable_after_i_ii": 81,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 85.78,
+     "expected_pairs_L10": 2.55,
+     "distinct_repeats_L8plus": 650
+    },
+    "survivors": [
+     {
+      "phrase": "FBACCEDEFGDE",
+      "length": 12,
+      "occurrences": 4,
+      "first_source": "Roland block 4 quarter 1 — li arcevesque",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.08,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Roland block 5",
+   "notes": 14673,
+   "distribution": {
+    "notes": 14673,
+    "counts": {
+     "A": 1574,
+     "B": 2801,
+     "C": 1750,
+     "D": 2014,
+     "E": 3708,
+     "F": 2489,
+     "G": 337
+    },
+    "pct": {
+     "A": 10.7,
+     "B": 19.1,
+     "C": 11.9,
+     "D": 13.7,
+     "E": 25.3,
+     "F": 17.0,
+     "G": 2.3
+    },
+    "chi2": 33.73,
+    "chi2_p": 7.597264878188893e-06,
+    "tvd": 0.0179,
+    "test3": "FRENCH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 16.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0179
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 608,
+    "sieve_i_identical_core": 289,
+    "sieve_ii_formula_coverage": 38,
+    "testable_after_i_ii": 91,
+    "sieve_iii_control_survivors": 5,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 91.09,
+     "expected_pairs_L10": 2.76,
+     "distinct_repeats_L8plus": 608
+    },
+    "survivors": [
+     {
+      "phrase": "BFACCEDEFGDE",
+      "length": 12,
+      "occurrences": 7,
+      "first_source": "Roland block 5 quarter 1 — quant l arcevesque",
+      "hybrid": {
+       "verbatim_share": "6/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.08,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DBFBFACCEDEFGDE",
+      "length": 15,
+      "occurrences": 3,
+      "first_source": "Roland block 5 quarter 2 — Dist l arcevesque",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "FBFACCEDEFGDE",
+      "length": 13,
+      "occurrences": 5,
+      "first_source": "Roland block 5 quarter 2 — Dist l arcevesque",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.01,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Roland block 6",
+   "notes": 14667,
+   "distribution": {
+    "notes": 14667,
+    "counts": {
+     "A": 1623,
+     "B": 2947,
+     "C": 1775,
+     "D": 1896,
+     "E": 3714,
+     "F": 2402,
+     "G": 310
+    },
+    "pct": {
+     "A": 11.1,
+     "B": 20.1,
+     "C": 12.1,
+     "D": 12.9,
+     "E": 25.3,
+     "F": 16.4,
+     "G": 2.1
+    },
+    "chi2": 12.01,
+    "chi2_p": 0.061751655278982374,
+    "tvd": 0.0134,
+    "test3": "FRENCH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 81.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0134
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 613,
+    "sieve_i_identical_core": 271,
+    "sieve_ii_formula_coverage": 30,
+    "testable_after_i_ii": 89,
+    "sieve_iii_control_survivors": 4,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 96.09,
+     "expected_pairs_L10": 2.95,
+     "distinct_repeats_L8plus": 613
+    },
+    "survivors": [
+     {
+      "phrase": "EECEECEFDAF",
+      "length": 11,
+      "occurrences": 5,
+      "first_source": "Roland block 6 quarter 1 — en Rencesvals",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.52,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Roland block 7",
+   "notes": 14797,
+   "distribution": {
+    "notes": 14797,
+    "counts": {
+     "A": 1748,
+     "B": 2823,
+     "C": 1804,
+     "D": 1748,
+     "E": 3704,
+     "F": 2709,
+     "G": 261
+    },
+    "pct": {
+     "A": 11.8,
+     "B": 19.1,
+     "C": 12.2,
+     "D": 11.8,
+     "E": 25.0,
+     "F": 18.3,
+     "G": 1.8
+    },
+    "chi2": 50.57,
+    "chi2_p": 3.6101042543010074e-09,
+    "tvd": 0.0209,
+    "test3": "FRENCH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0209
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 737,
+    "sieve_i_identical_core": 375,
+    "sieve_ii_formula_coverage": 43,
+    "testable_after_i_ii": 108,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 99.15,
+     "expected_pairs_L10": 3.06,
+     "distinct_repeats_L8plus": 737
+    },
+    "survivors": [
+     {
+      "phrase": "BFBEBDECECE",
+      "length": 11,
+      "occurrences": 8,
+      "first_source": "Roland block 7 quarter 1 — AOI Li emperere",
+      "hybrid": {
+       "verbatim_share": "6/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.54,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FBEBDECECE",
+      "length": 10,
+      "occurrences": 10,
+      "first_source": "Roland block 7 quarter 1 — Li emperere",
+      "hybrid": {
+       "verbatim_share": "7/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 3.06,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 9
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Roland block 8",
+   "notes": 14866,
+   "distribution": {
+    "notes": 14866,
+    "counts": {
+     "A": 1655,
+     "B": 2896,
+     "C": 1873,
+     "D": 1879,
+     "E": 3829,
+     "F": 2432,
+     "G": 302
+    },
+    "pct": {
+     "A": 11.1,
+     "B": 19.5,
+     "C": 12.6,
+     "D": 12.6,
+     "E": 25.8,
+     "F": 16.4,
+     "G": 2.0
+    },
+    "chi2": 9.46,
+    "chi2_p": 0.14926604662840492,
+    "tvd": 0.0106,
+    "test3": "FRENCH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 25.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 82.3,
+    "stability_criteria_met": true,
+    "tvd": 0.0106
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 615,
+    "sieve_i_identical_core": 286,
+    "sieve_ii_formula_coverage": 30,
+    "testable_after_i_ii": 66,
+    "sieve_iii_control_survivors": 7,
+    "sieve_iv_word_carried": 6,
+    "collision_census": {
+     "expected_pairs_L8": 100.3,
+     "expected_pairs_L10": 3.1,
+     "distinct_repeats_L8plus": 615
+    },
+    "survivors": [
+     {
+      "phrase": "EBFBEBDECECE",
+      "length": 12,
+      "occurrences": 4,
+      "first_source": "Roland block 8 quarter 1 — turnent Li emperere",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.1,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Testament block 1",
+   "notes": 12522,
+   "distribution": {
+    "notes": 12522,
+    "counts": {
+     "A": 1869,
+     "B": 2304,
+     "C": 1243,
+     "D": 1743,
+     "E": 3092,
+     "F": 1943,
+     "G": 328
+    },
+    "pct": {
+     "A": 14.9,
+     "B": 18.4,
+     "C": 9.9,
+     "D": 13.9,
+     "E": 24.7,
+     "F": 15.5,
+     "G": 2.6
+    },
+    "chi2": 10.53,
+    "chi2_p": 0.1041943477017237,
+    "tvd": 0.0105,
+    "test3": "FRENCH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 24.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 41.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0105
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 305,
+    "sieve_i_identical_core": 109,
+    "sieve_ii_formula_coverage": 5,
+    "testable_after_i_ii": 27,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 57.51,
+     "expected_pairs_L10": 1.68,
+     "distinct_repeats_L8plus": 305
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Testament block 2",
+   "notes": 12845,
+   "distribution": {
+    "notes": 12845,
+    "counts": {
+     "A": 1944,
+     "B": 2339,
+     "C": 1384,
+     "D": 1736,
+     "E": 3199,
+     "F": 1916,
+     "G": 327
+    },
+    "pct": {
+     "A": 15.1,
+     "B": 18.2,
+     "C": 10.8,
+     "D": 13.5,
+     "E": 24.9,
+     "F": 14.9,
+     "G": 2.5
+    },
+    "chi2": 6.09,
+    "chi2_p": 0.4128897634909108,
+    "tvd": 0.0086,
+    "test3": "FRENCH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 24.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 51.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0086
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 306,
+    "sieve_i_identical_core": 119,
+    "sieve_ii_formula_coverage": 5,
+    "testable_after_i_ii": 20,
+    "sieve_iii_control_survivors": 3,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 59.85,
+     "expected_pairs_L10": 1.75,
+     "distinct_repeats_L8plus": 306
+    },
+    "survivors": [
+     {
+      "phrase": "EFAAEEEFBEF",
+      "length": 11,
+      "occurrences": 4,
+      "first_source": "Testament block 2 quarter 1 — femmes honnestes",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.3,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Testament block 3",
+   "notes": 13355,
+   "distribution": {
+    "notes": 13355,
+    "counts": {
+     "A": 2037,
+     "B": 2363,
+     "C": 1425,
+     "D": 1855,
+     "E": 3288,
+     "F": 2008,
+     "G": 379
+    },
+    "pct": {
+     "A": 15.3,
+     "B": 17.7,
+     "C": 10.7,
+     "D": 13.9,
+     "E": 24.6,
+     "F": 15.0,
+     "G": 2.8
+    },
+    "chi2": 8.65,
+    "chi2_p": 0.19454577592861697,
+    "tvd": 0.0102,
+    "test3": "FRENCH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 24.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0102
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 339,
+    "sieve_i_identical_core": 135,
+    "sieve_ii_formula_coverage": 14,
+    "testable_after_i_ii": 27,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 60.05,
+     "expected_pairs_L10": 1.72,
+     "distinct_repeats_L8plus": 339
+    },
+    "survivors": [
+     {
+      "phrase": "FBCEBEAAEDE",
+      "length": 11,
+      "occurrences": 4,
+      "first_source": "Testament block 3 quarter 2 — maistre Jehan de",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.29,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Testament block 4",
+   "notes": 12808,
+   "distribution": {
+    "notes": 12808,
+    "counts": {
+     "A": 1919,
+     "B": 2331,
+     "C": 1369,
+     "D": 1691,
+     "E": 3127,
+     "F": 2030,
+     "G": 341
+    },
+    "pct": {
+     "A": 15.0,
+     "B": 18.2,
+     "C": 10.7,
+     "D": 13.2,
+     "E": 24.4,
+     "F": 15.8,
+     "G": 2.7
+    },
+    "chi2": 8.54,
+    "chi2_p": 0.201366874109781,
+    "tvd": 0.0103,
+    "test3": "FRENCH FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 24.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 10.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0103
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 285,
+    "sieve_i_identical_core": 110,
+    "sieve_ii_formula_coverage": 6,
+    "testable_after_i_ii": 15,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 56.78,
+     "expected_pairs_L10": 1.64,
+     "distinct_repeats_L8plus": 285
+    },
+    "survivors": []
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [],
+ "notfreq_units": [],
+ "musical_units": [
+  "Roland block 1",
+  "Roland block 2",
+  "Roland block 3",
+  "Roland block 4",
+  "Roland block 5",
+  "Roland block 6",
+  "Roland block 7",
+  "Roland block 8",
+  "Testament block 2",
+  "Testament block 3"
+ ],
+ "survivors": [
+  {
+   "unit": "Roland block 1",
+   "phrase": "FBCEBFBACFBFBEF",
+   "length": 15,
+   "occurrences": 4,
+   "first_source": "Roland block 1 quarter 1 — Li reis Marsilie la",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Roland block 1",
+   "phrase": "FBCEBFBACFBFBE",
+   "length": 14,
+   "occurrences": 10,
+   "first_source": "Roland block 1 quarter 1 — Li reis Marsilie",
+   "hybrid": {
+    "verbatim_share": "7/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Roland block 1",
+   "phrase": "BCEBFBACFBFBEF",
+   "length": 14,
+   "occurrences": 5,
+   "first_source": "Roland block 1 quarter 1 — Li reis Marsilie la",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Roland block 2",
+   "phrase": "BCADBFBBACFBFBEF",
+   "length": 16,
+   "occurrences": 3,
+   "first_source": "Roland block 2 quarter 1 — AOI Ço dist Marsilies",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Roland block 2",
+   "phrase": "DBFBBACFBFBEF",
+   "length": 13,
+   "occurrences": 4,
+   "first_source": "Roland block 2 quarter 1 — dist Marsilies",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.01,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Roland block 2",
+   "phrase": "AEBBACFBFBE",
+   "length": 11,
+   "occurrences": 6,
+   "first_source": "Roland block 2 quarter 1 — olifant Marsilies",
+   "hybrid": {
+    "verbatim_share": "5/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.49,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Roland block 2",
+   "phrase": "BFBEBDECECE",
+   "length": 11,
+   "occurrences": 6,
+   "first_source": "Roland block 2 quarter 2 — AOI Li empereres",
+   "hybrid": {
+    "verbatim_share": "5/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.49,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Roland block 3",
+   "phrase": "DBFBFACCEDEFGDE",
+   "length": 15,
+   "occurrences": 3,
+   "first_source": "Roland block 3 quarter 3 — Dist l arcevesque",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Roland block 4",
+   "phrase": "FBACCEDEFGDE",
+   "length": 12,
+   "occurrences": 4,
+   "first_source": "Roland block 4 quarter 1 — li arcevesque",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.08,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Roland block 5",
+   "phrase": "BFACCEDEFGDE",
+   "length": 12,
+   "occurrences": 7,
+   "first_source": "Roland block 5 quarter 1 — quant l arcevesque",
+   "hybrid": {
+    "verbatim_share": "6/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.08,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Roland block 5",
+   "phrase": "DBFBFACCEDEFGDE",
+   "length": 15,
+   "occurrences": 3,
+   "first_source": "Roland block 5 quarter 2 — Dist l arcevesque",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Roland block 5",
+   "phrase": "FBFACCEDEFGDE",
+   "length": 13,
+   "occurrences": 5,
+   "first_source": "Roland block 5 quarter 2 — Dist l arcevesque",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.01,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Roland block 6",
+   "phrase": "EECEECEFDAF",
+   "length": 11,
+   "occurrences": 5,
+   "first_source": "Roland block 6 quarter 1 — en Rencesvals",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.52,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Roland block 7",
+   "phrase": "BFBEBDECECE",
+   "length": 11,
+   "occurrences": 8,
+   "first_source": "Roland block 7 quarter 1 — AOI Li emperere",
+   "hybrid": {
+    "verbatim_share": "6/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.54,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Roland block 7",
+   "phrase": "FBEBDECECE",
+   "length": 10,
+   "occurrences": 10,
+   "first_source": "Roland block 7 quarter 1 — Li emperere",
+   "hybrid": {
+    "verbatim_share": "7/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 3.06,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 9
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Roland block 8",
+   "phrase": "EBFBEBDECECE",
+   "length": 12,
+   "occurrences": 4,
+   "first_source": "Roland block 8 quarter 1 — turnent Li emperere",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.1,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Testament block 2",
+   "phrase": "EFAAEEEFBEF",
+   "length": 11,
+   "occurrences": 4,
+   "first_source": "Testament block 2 quarter 1 — femmes honnestes",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.3,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Testament block 3",
+   "phrase": "FBCEBEAAEDE",
+   "length": 11,
+   "occurrences": 4,
+   "first_source": "Testament block 3 quarter 2 — maistre Jehan de",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.29,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (arm2_value)"
+}

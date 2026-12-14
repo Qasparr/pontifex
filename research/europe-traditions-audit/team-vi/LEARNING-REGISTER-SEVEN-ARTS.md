@@ -130,6 +130,11 @@ bench reads a progression, not a rumour.
 - **Found:** Barnabas Italian seated from Ragg 1907 PD (1,526 paras, 81,876 words, 371,986 letters, classifier OCR scoped, hashed); Picatrix Latin corpus NOT-SEATED copyright gate with proof (Pingree 1986 © Warburg, no PD transcription reached, falsifier named).
 - **Handed forward:** classifier-extraction + running-head drop form; QB5-1 clean transcription queued.
 
+### Source 6 — Roland and Villon
+- **Read:** Sources 1-5; charter Source 6 reasoning; Olivetan door QUEUED.
+- **Found:** Bedier 1922 Roland seated hashed (4,006 poem-block lines, 3,997 verse lines, 118,281 letters; 4,002 numbering parts, RV-01) with Oxford diplomatic transcription witness (long s 6,138, tironian et 506); Jannet 1876 Testament seated hashed (2,023 lines exact, 51,530 letters, 171 numbered huitains) with Lais witness (320 lines, 40 huitains, 1456). Longnon/Thuasne apparatus named, not seated.
+- **Handed forward:** edition-numbering vs seated-lineation parting form; QB6-1 diplomatic stream queued.
+
 ## II. LOGICA — the courts, and the law of mixed survivors
 
 ### Source 1 — Homer
@@ -206,6 +211,11 @@ bench reads a progression, not a rumour.
 - **Found:** 36 claims VERIFIED 14 PARTED 8 DESCRIBED 5 NOT-SEATED 2 FAILS 7; translators NOT-SEATED on Pingree's own question marks; absolute preservation FAILS, bounded verifies.
 - **Handed forward:** copyright FAILS-with-proof form for modern-edition seats.
 
+### Source 6 — Roland and Villon
+- **Read:** Sources 1-5 courts; gate-proof order.
+- **Found:** 36 claims VERIFIED 11 PARTED 13 DESCRIBED 1 NOT-SEATED 1 FAILS 10; Basques/Saracens zero point; pendus counted 0; French bank NOT-SEATED with proof, DERIVED bank seated; absolute preservation FAILS, bounded verifies.
+- **Handed forward:** counted-zero as proof form re-seated (pendus 0, Testament W 0).
+
 ## III. RHETORICA — the program's voice
 
 ### Source 1 — Homer
@@ -262,6 +272,11 @@ bench reads a progression, not a rumour.
 - **Read:** Source 4 announcement form; charter §III.
 - **Found:** announced profile 61588642692745 only, timeline checked first, approval granted: https://facebook.com/61588642692745/posts/pfbid02K3MZGcvVw84RBHHSrzijrGDA5XhHKq98UqbicA9QqByCsRnm7y1iHpuXb5VCepgrl/
 - **Handed forward:** same discipline Sources 6–8.
+
+### Source 6 — Roland and Villon
+- **Read:** Source 5 announcement form; charter Section III.
+- **Found:** announcement pending landing (profile 61588642692745 only, timeline checked first; expired/denied leaves HELD, never retried).
+- **Handed forward:** same discipline Sources 7-8.
 
 ## IV. ARITHMETICA — the banks and their numbers
 
@@ -327,6 +342,11 @@ bench reads a progression, not a rumour.
 - **Found:** PICATRIX 100 ordinal; CASTILIA=PERFECTA=PINGREE 74; MACHOMETO 93, EVGENIO 77 Italian DERIVED; PROFETA=GIUBILEO 302 Agrippa-DERIVED.
 - **Handed forward:** Italian VALUE DERIVED tier discipline.
 
+### Source 6 — Roland and Villon
+- **Read:** Source 5 DERIVED bank discipline; French 26 vs period 23 seat.
+- **Found:** OLIFANT 77 ordinal DERIVED; ROLLANT=BLANCANDRIN 92; RENCESVALS=SEIGNEVRS 118; SARRAGVCE=THIBAVLT 94; no 93/436 exact, absence printed.
+- **Handed forward:** French VALUE DERIVED tier discipline.
+
 ## V. GEOMETRIA — orders, structures, plates
 
 ### Source 1 — Homer
@@ -391,6 +411,11 @@ bench reads a progression, not a rumour.
 - **Read:** Source 4 TABVLA; relay transmission tables.
 - **Found:** Italian 21 dealt mod 7 exact three a seat; foreign chairs J/K/W/X/Y counted; W drops in VALUE (252).
 - **Handed forward:** exact-division alphabet coordinate.
+
+### Source 6 — Roland and Villon
+- **Read:** Source 5 TABVLA; French alphabet seat reasoning.
+- **Found:** French 26 dealt mod 7; empty/foreign chairs K/W/Y counted both strata; W drops in VALUE (18); paired and transmission tables entire. No plate struck (seat printed empty, tables carry structure).
+- **Handed forward:** edition-glyph inventory as alphabet-seat reasoning form.
 
 ## VI. MVSICA — the notation question itself
 
@@ -465,6 +490,11 @@ bench reads a progression, not a rumour.
 - **Found:** Barnabas Italian four readings UNBUILT (filter 127,534 max TVD 0.0338; ORDER 371,986 0.0151; VALUE DERIVED 371,734 0.0228; ordinal 0.0180; keys/NOT-freq 0; 198 survivors formula-accounted modal>=1/2 124, residue none, no Deep Dive with proof). Picatrix arms NOT-SEATED copyright gate.
 - **Handed forward:** lawful-seat-carries-question form when a paired corpus gates.
 
+### Source 6 — Roland and Villon
+- **Read:** Sources 1-5 ABC; native-tongue instrument.
+- **Found:** four readings UNBUILT both strata (filter 58,471 max TVD 0.0289; ORDER 169,811 0.0223; VALUE DERIVED 169,793 0.0209; ordinal identical to ORDER measured; keys/NOT-freq 0; 42 survivors formula-accounted modal>=1/2 42/42, residue none, no Deep Dive with proof). Frequency Court pooled same work across three-century parting.
+- **Handed forward:** same-work companion pool for paired strata; Lais unit QB6-2 queued.
+
 ## VII. ASTRONOMIA — the faces, proven
 
 ### Source 1 — Homer
@@ -517,6 +547,11 @@ bench reads a progression, not a rumour.
 ### Source 5 — The Latin Relay
 - **Read:** DE421 mechanism; Sources 1–4 faces.
 - **Found:** face 2026-12-14 10:40 America/Detroit Sol 22°39' Sagittarius Luna 23°31' Aquarius dies Lunae Moon 10/Day 18 Anno V:xii; Luna motion 23°10'→23°31' across morning.
+- **Handed forward:** same-day face discipline stands.
+
+### Source 6 — Roland and Villon
+- **Read:** DE421 mechanism; Sources 1-5 faces.
+- **Found:** face 2026-12-14 10:45 America/Detroit Sol 22°40' Sagittarius Luna 23°34' Aquarius dies Lunae Moon 10/Day 18 Anno V:xii; Luna motion 23°10'->23°34' across morning.
 - **Handed forward:** same-day face discipline stands.
 
 ## VIII. THE FORWARD BLOB LEDGER — the Layer Law's column of record
@@ -654,9 +689,22 @@ Doors: Counter-Intuitive F-1 TAKEN/COMPLETE and F-3 TAKEN as far as law allows (
 
 ---
 
+### Source 6 — Roland and Villon (6 seats queued)
+
+- **QB6-1** — Diplomatic Oxford stream seat against Bedier edition stream. Provenance: CORPUS-SEAT Section I.
+- **QB6-2** — Lais ABC unit seat beside Testament blocks. Provenance: ABC-ANALYSIS Section I.
+- **QB6-3** — Argot ballades corpus (six/seven, Stockholm acrostic). Provenance: RV-31.
+- **QB6-4** — Villon manuscript seats corpus (Stockholm, Paris witnesses). Provenance: CORPUS-SEAT Section II.
+- **QB6-5** — Gautier eclectic Roland corpus against Bedier seat. Provenance: RV-15.
+- **QB6-6** — Olivetan Bible door (L11) QUEUED by charter, printed, not absorbed; French scripture seat for a later strike. Provenance: charter Source 6.
+
+Doors: vowel-ledger L11 "La Chanson de Roland" and L11 "Villon — the Testament" QUEUED -> COMPLETE on landing, cross-referenced in the ledger files (CSV + JSON), marked not vanished. L11 Olivetan Bible stays QUEUED, printed.
+
+---
+
 ## Colophon
 
-Opened at Source 1's strike under the Europe charter; Sources 2–5
+Opened at Source 1's strike under the Europe charter; Sources 2–6
 seated 2026-12-14 under every art; each source
 adds its entry under every art it carries, empty seats printed
 empty. Exclusive authorship as headed. Method of Science. Aim of
