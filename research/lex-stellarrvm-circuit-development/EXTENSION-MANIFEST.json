@@ -1,0 +1,194 @@
+{
+  "instrument": "LEX STELLARRVM FAMILIA — CIRCUIT DEVELOPMENT",
+  "date": "2026-12-14",
+  "core_tongues": [
+    "English",
+    "Spanish",
+    "Japanese",
+    "Korean",
+    "Latin",
+    "Greek",
+    "Hebrew",
+    "Arabic",
+    "French",
+    "German",
+    "Russian",
+    "Mandarin"
+  ],
+  "coverage": {
+    "core": 12,
+    "branches_C12_2": 66,
+    "triads_C12_3": 220,
+    "note": "Extensions are face seats, not new core tongues; 66/220 unchanged. Roster change is founder's pen."
+  },
+  "faces": [
+    "Text",
+    "CJK",
+    "Braille",
+    "Sign-HamNoSys",
+    "Sign-SignWriting",
+    "Code-Mono",
+    "Display"
+  ],
+  "extensions": [
+    {
+      "id": "EXT-TEXT-INDIC",
+      "face": "Text",
+      "seat": "Indic shaping extension",
+      "tongues": [
+        "Punjabi/Gurmukhi",
+        "Sanskrit/Devanagari",
+        "Prakrit (native stream NOT-SEATED)"
+      ],
+      "reasoning": "Matras, virama, bindi/tippi/addak/nukta reorder; a cmap census cannot seat shaping. Ik Onkar U+0A74 is the test glyph; the audit PDF body face carried no Gurmukhi — proven black-block risk.",
+      "tier": "DERIVED",
+      "status": "SEATED-SPEC"
+    },
+    {
+      "id": "EXT-TEXT-RTL-JOIN",
+      "face": "Text",
+      "seat": "RTL joining extension",
+      "tongues": [
+        "Arabic/Ajami (Hausa, Swahili, Yoruba strata)",
+        "N'Ko",
+        "Avestan Din Dabireh"
+      ],
+      "reasoning": "Joining + RTL + vowel-sign squeeze (Ajami 3 signs for 5-7 qualities) is one engineering seat with per-tongue tables; N'Ko marks tone+nasal where Bambara Latin does not.",
+      "tier": "DERIVED",
+      "status": "SEATED-SPEC"
+    },
+    {
+      "id": "EXT-TEXT-ABUGIDA-GRID",
+      "face": "Text",
+      "seat": "Abugida/syllabary grid extension",
+      "tongues": [
+        "Ge'ez fidäl 26x7",
+        "Cherokee 85",
+        "Inuit syllabics 104",
+        "Canadian syllabics (Ojibwe seat)"
+      ],
+      "reasoning": "Vowel lives in glyph order/orientation, not a separate letter; grid metrics and orientation seats differ from alphabetic Text. Ge'ez/Coptic glyphs already built (358/384, 123/128 cmap) though retired from roster.",
+      "tier": "DERIVED",
+      "status": "SEATED-SPEC"
+    },
+    {
+      "id": "EXT-TEXT-TONE",
+      "face": "Text",
+      "seat": "Tone-mark layer",
+      "tongues": [
+        "Yoruba 3",
+        "Dan 5 (dialect 9-11)",
+        "Hausa unwritten",
+        "Igbo+downstep",
+        "Diné high-marked",
+        "Manding 2",
+        "Tlingit/Haida register"
+      ],
+      "reasoning": "Tone seated-but-unwritten/optional across legs; a face claiming these tongues without a tone layer claims less than the tongue. Layer is tongue-scoped; Danish stød sits beside as suprasegmental, not tone.",
+      "tier": "DERIVED",
+      "status": "SEATED-SPEC"
+    },
+    {
+      "id": "EXT-TEXT-CLICK-APPARATUS",
+      "face": "Text",
+      "seat": "Click apparatus notation (not orthography)",
+      "tongues": [
+        "Taa (!Xóõ) course 31",
+        "Juǀ'hoan parted 22/30/46"
+      ],
+      "reasoning": "Clicks seat as phonology; Traill notation is apparatus, no community alphabet of record in evidence; three Ju orthographies part, tone unmarked in all. Seat the apparatus honestly; claim no orthography.",
+      "tier": "CONSTRUCTED",
+      "status": "PARTED"
+    },
+    {
+      "id": "EXT-TEXT-TIFINAGH",
+      "face": "Text",
+      "seat": "Tifinagh combining seat",
+      "tongues": [
+        "Amazigh/Tamazight 33 chairs"
+      ],
+      "reasoning": "Labialised gʷ/kʷ = letter + U+2D6F combining; schwa chair seated-but-0.024% sounded; abjad-to-alphabet strata part. Emblem ⵣ routes to Display.",
+      "tier": "DERIVED",
+      "status": "SEATED-SPEC"
+    },
+    {
+      "id": "EXT-CODEMONO-CHAIR",
+      "face": "Code-Mono",
+      "seat": "Chair-aware width + apostrophe-chair table",
+      "tongues": [
+        "ng/ch/sh/tl/tł' digraph chairs",
+        "ʻokina/fakau'a/'eta/saltillo/ejective '",
+        "Diné stacked diacritics",
+        "Pitjantjatjara/Tlingit underline"
+      ],
+      "reasoning": "Digraph = one chair, two cells; one ASCII apostrophe cannot carry glottal, ejective and length seats. Counted-drop law: drop + count, never zero-fill (Samoan 434, Tongan 3, Mi'kmaq 553).",
+      "tier": "DERIVED",
+      "status": "SEATED-SPEC"
+    },
+    {
+      "id": "EXT-DISPLAY-GLYPH-TIER",
+      "face": "Display",
+      "seat": "Glyph/record tier ladder",
+      "tongues": [
+        "Maya/Cherokee/Inuit full writing",
+        "rongorongo undeciphered",
+        "khipu decimal data",
+        "wampum/winter-count/Mi'kmaq glyphs mnemonic"
+      ],
+      "reasoning": "Display may render all tiers; only full writing may be read as text. Maya 2-D glyph-block composition is the hardest Display seat. Blurring tiers is the failure each audit printed against.",
+      "tier": "DERIVED",
+      "status": "SEATED-SPEC"
+    },
+    {
+      "id": "EXT-CJK-ANALOGY",
+      "face": "CJK",
+      "seat": "Syllabary width/grid analogy (no glyph transfer)",
+      "tongues": [
+        "Cherokee 85",
+        "Inuit 104",
+        "Maya ~80 syllables"
+      ],
+      "reasoning": "CJK seats Han+kana from audit; Hangul glyph-built 99.9% but tongue NOT-SEATED in circuit. Grid lessons transfer, glyphs do not.",
+      "tier": "DERIVED",
+      "status": "PARTED"
+    }
+  ],
+  "not_seated": [
+    {
+      "seat": "Braille language tables",
+      "proof": "Braille Patterns 100% in ABC face; zero braille code evidence in 48 audit folders",
+      "lift": "per-tongue braille code from its own authority; tone/click/subdot tongues first"
+    },
+    {
+      "seat": "Sign-HamNoSys face",
+      "proof": "HamNoSys not encoded in Unicode; U+1D800-1DAAF is SignWriting range, misassigned in update",
+      "lift": "founder decision: PUA/private encoding or notation-renderer seat; signed corpus from holders"
+    },
+    {
+      "seat": "Sign-SignWriting build",
+      "proof": "0.0% coverage every built face; 672 assigned chars; genuinely 2-D",
+      "lift": "2-D renderer seat + signed corpus (PNG Sign Language, Aboriginal auxiliary are existence seats only)"
+    },
+    {
+      "seat": "Rongorongo reading",
+      "proof": "undeciphered VERIFIED, decipherments FAIL",
+      "lift": "predictive decipherment"
+    },
+    {
+      "seat": "Khipu phonetic reading",
+      "proof": "decimal knot law VERIFIED; phonetic encoding FAILS (QQ-22)",
+      "lift": "non-decimal variables court with predictive test"
+    },
+    {
+      "seat": "Korean tongue seat",
+      "proof": "Hangul glyphs 99.9% census; no Korean audit folder in circuit",
+      "lift": "Korean audit seat"
+    },
+    {
+      "seat": "Code verbs office (Cleopatra)",
+      "proof": "not in examined Familia evidence",
+      "lift": "founder seating or source exhibit"
+    }
+  ],
+  "cleopatra_test": "5 mother vowels A E I O U verify as anchor subset (Fiji/Maori/Hawaiian course 5+length); circuit courses run 3 (Andean/Australian/Inuit/Chon) to 31 (Taa), multipliers length/nasal/tone/creak/colour (Dine 4->32, Yucatec 5->20, Marshallese consonant-colour). Cleopatra-5 is a seat, not the law."
+}
