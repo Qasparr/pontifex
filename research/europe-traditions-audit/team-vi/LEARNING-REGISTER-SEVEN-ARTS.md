@@ -260,7 +260,7 @@ bench reads a progression, not a rumour.
 
 ### Source 5 — The Latin Relay
 - **Read:** Source 4 announcement form; charter §III.
-- **Found:** announcement seat pending at register writing; profile 61588642692745 only, timeline first, HELD if expired/denied, never retry. (URL/HELD seated by follow-up commit if granted.)
+- **Found:** announced profile 61588642692745 only, timeline checked first, approval granted: https://facebook.com/61588642692745/posts/pfbid02K3MZGcvVw84RBHHSrzijrGDA5XhHKq98UqbicA9QqByCsRnm7y1iHpuXb5VCepgrl/
 - **Handed forward:** same discipline Sources 6–8.
 
 ## IV. ARITHMETICA — the banks and their numbers
