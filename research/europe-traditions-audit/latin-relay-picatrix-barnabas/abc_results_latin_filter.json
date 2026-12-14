@@ -1,0 +1,823 @@
+{
+ "reading": "latin_filter",
+ "units": [
+  {
+   "unit": "Barnabas-IT block 1",
+   "notes": 10814,
+   "distribution": {
+    "notes": 10814,
+    "counts": {
+     "A": 3202,
+     "B": 311,
+     "C": 1040,
+     "D": 1448,
+     "E": 4013,
+     "F": 313,
+     "G": 487
+    },
+    "pct": {
+     "A": 29.6,
+     "B": 2.9,
+     "C": 9.6,
+     "D": 13.4,
+     "E": 37.1,
+     "F": 2.9,
+     "G": 4.5
+    },
+    "chi2": 35.35,
+    "chi2_p": 3.682647462550911e-06,
+    "tvd": 0.0197,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 37.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 18.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0197
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 708,
+    "sieve_i_identical_core": 7,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 72,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 1085.73,
+     "expected_pairs_L10": 71.27,
+     "distinct_repeats_L8plus": 708
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 2",
+   "notes": 10694,
+   "distribution": {
+    "notes": 10694,
+    "counts": {
+     "A": 3406,
+     "B": 365,
+     "C": 1114,
+     "D": 1359,
+     "E": 3763,
+     "F": 294,
+     "G": 393
+    },
+    "pct": {
+     "A": 31.8,
+     "B": 3.4,
+     "C": 10.4,
+     "D": 12.7,
+     "E": 35.2,
+     "F": 2.7,
+     "G": 3.7
+    },
+    "chi2": 66.07,
+    "chi2_p": 2.6133748697862513e-12,
+    "tvd": 0.0338,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 35.2,
+    "segments": 4,
+    "segment_agreement_pct": 75.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0338
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 599,
+    "sieve_i_identical_core": 6,
+    "sieve_ii_formula_coverage": 10,
+    "testable_after_i_ii": 38,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1038.0,
+     "expected_pairs_L10": 67.75,
+     "distinct_repeats_L8plus": 599
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 3",
+   "notes": 10714,
+   "distribution": {
+    "notes": 10714,
+    "counts": {
+     "A": 3113,
+     "B": 442,
+     "C": 1156,
+     "D": 1411,
+     "E": 3783,
+     "F": 304,
+     "G": 505
+    },
+    "pct": {
+     "A": 29.1,
+     "B": 4.1,
+     "C": 10.8,
+     "D": 13.2,
+     "E": 35.3,
+     "F": 2.8,
+     "G": 4.7
+    },
+    "chi2": 37.04,
+    "chi2_p": 1.7281321352203167e-06,
+    "tvd": 0.019,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 35.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 34.8,
+    "stability_criteria_met": true,
+    "tvd": 0.019
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 442,
+    "sieve_i_identical_core": 4,
+    "sieve_ii_formula_coverage": 1,
+    "testable_after_i_ii": 41,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 692.43,
+     "expected_pairs_L10": 40.81,
+     "distinct_repeats_L8plus": 442
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 4",
+   "notes": 10714,
+   "distribution": {
+    "notes": 10714,
+    "counts": {
+     "A": 3114,
+     "B": 328,
+     "C": 1172,
+     "D": 1395,
+     "E": 3881,
+     "F": 346,
+     "G": 478
+    },
+    "pct": {
+     "A": 29.1,
+     "B": 3.1,
+     "C": 10.9,
+     "D": 13.0,
+     "E": 36.2,
+     "F": 3.2,
+     "G": 4.5
+    },
+    "chi2": 13.09,
+    "chi2_p": 0.041666601265147006,
+    "tvd": 0.0119,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 36.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0119
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 526,
+    "sieve_i_identical_core": 3,
+    "sieve_ii_formula_coverage": 5,
+    "testable_after_i_ii": 38,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 835.62,
+     "expected_pairs_L10": 51.62,
+     "distinct_repeats_L8plus": 526
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 5",
+   "notes": 11015,
+   "distribution": {
+    "notes": 11015,
+    "counts": {
+     "A": 3242,
+     "B": 324,
+     "C": 1183,
+     "D": 1372,
+     "E": 4097,
+     "F": 333,
+     "G": 464
+    },
+    "pct": {
+     "A": 29.4,
+     "B": 2.9,
+     "C": 10.7,
+     "D": 12.5,
+     "E": 37.2,
+     "F": 3.0,
+     "G": 4.2
+    },
+    "chi2": 19.1,
+    "chi2_p": 0.003996878641878606,
+    "tvd": 0.0144,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 37.2,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 34.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0144
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 617,
+    "sieve_i_identical_core": 10,
+    "sieve_ii_formula_coverage": 8,
+    "testable_after_i_ii": 52,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1102.8,
+     "expected_pairs_L10": 72.01,
+     "distinct_repeats_L8plus": 617
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 6",
+   "notes": 10674,
+   "distribution": {
+    "notes": 10674,
+    "counts": {
+     "A": 2931,
+     "B": 349,
+     "C": 1128,
+     "D": 1384,
+     "E": 4088,
+     "F": 319,
+     "G": 475
+    },
+    "pct": {
+     "A": 27.5,
+     "B": 3.3,
+     "C": 10.6,
+     "D": 13.0,
+     "E": 38.3,
+     "F": 3.0,
+     "G": 4.5
+    },
+    "chi2": 20.95,
+    "chi2_p": 0.0018700612216659763,
+    "tvd": 0.02,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 38.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 81.2,
+    "stability_criteria_met": true,
+    "tvd": 0.02
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 636,
+    "sieve_i_identical_core": 2,
+    "sieve_ii_formula_coverage": 4,
+    "testable_after_i_ii": 67,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 1,
+    "collision_census": {
+     "expected_pairs_L8": 985.62,
+     "expected_pairs_L10": 63.57,
+     "distinct_repeats_L8plus": 636
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 7",
+   "notes": 10666,
+   "distribution": {
+    "notes": 10666,
+    "counts": {
+     "A": 2943,
+     "B": 356,
+     "C": 1069,
+     "D": 1427,
+     "E": 4095,
+     "F": 354,
+     "G": 422
+    },
+    "pct": {
+     "A": 27.6,
+     "B": 3.3,
+     "C": 10.0,
+     "D": 13.4,
+     "E": 38.4,
+     "F": 3.3,
+     "G": 4.0
+    },
+    "chi2": 23.02,
+    "chi2_p": 0.0007906692726571509,
+    "tvd": 0.0225,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 38.4,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 78.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0225
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 574,
+    "sieve_i_identical_core": 4,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 61,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 1023.88,
+     "expected_pairs_L10": 66.69,
+     "distinct_repeats_L8plus": 574
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 8",
+   "notes": 10731,
+   "distribution": {
+    "notes": 10731,
+    "counts": {
+     "A": 3027,
+     "B": 374,
+     "C": 1204,
+     "D": 1424,
+     "E": 3926,
+     "F": 350,
+     "G": 426
+    },
+    "pct": {
+     "A": 28.2,
+     "B": 3.5,
+     "C": 11.2,
+     "D": 13.3,
+     "E": 36.6,
+     "F": 3.3,
+     "G": 4.0
+    },
+    "chi2": 8.15,
+    "chi2_p": 0.22741883585021266,
+    "tvd": 0.0099,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 36.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 1.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0099
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 561,
+    "sieve_i_identical_core": 6,
+    "sieve_ii_formula_coverage": 2,
+    "testable_after_i_ii": 40,
+    "sieve_iii_control_survivors": 0,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 808.81,
+     "expected_pairs_L10": 49.52,
+     "distinct_repeats_L8plus": 561
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 9",
+   "notes": 10263,
+   "distribution": {
+    "notes": 10263,
+    "counts": {
+     "A": 2731,
+     "B": 414,
+     "C": 1105,
+     "D": 1361,
+     "E": 3889,
+     "F": 365,
+     "G": 398
+    },
+    "pct": {
+     "A": 26.6,
+     "B": 4.0,
+     "C": 10.8,
+     "D": 13.3,
+     "E": 37.9,
+     "F": 3.6,
+     "G": 3.9
+    },
+    "chi2": 44.38,
+    "chi2_p": 6.213479917501091e-08,
+    "tvd": 0.0262,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 37.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 66.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0262
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 471,
+    "sieve_i_identical_core": 4,
+    "sieve_ii_formula_coverage": 6,
+    "testable_after_i_ii": 48,
+    "sieve_iii_control_survivors": 4,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 751.89,
+     "expected_pairs_L10": 46.22,
+     "distinct_repeats_L8plus": 471
+    },
+    "survivors": [
+     {
+      "phrase": "EADEEADEDE",
+      "length": 10,
+      "occurrences": 4,
+      "first_source": "Barnabas-IT block 9 quarter 3 — magiore ladri sette quando pen dete",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 46.22,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AAAAADADEEA",
+      "length": 11,
+      "occurrences": 3,
+      "first_source": "Barnabas-IT block 9 quarter 4 — ua alia lauanda di siloe he lauati",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 11.46,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 10",
+   "notes": 11005,
+   "distribution": {
+    "notes": 11005,
+    "counts": {
+     "A": 3123,
+     "B": 498,
+     "C": 1170,
+     "D": 1408,
+     "E": 4038,
+     "F": 323,
+     "G": 445
+    },
+    "pct": {
+     "A": 28.4,
+     "B": 4.5,
+     "C": 10.6,
+     "D": 12.8,
+     "E": 36.7,
+     "F": 2.9,
+     "G": 4.0
+    },
+    "chi2": 46.03,
+    "chi2_p": 2.915688462518544e-08,
+    "tvd": 0.0118,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 36.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 99.2,
+    "stability_criteria_met": true,
+    "tvd": 0.0118
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 534,
+    "sieve_i_identical_core": 15,
+    "sieve_ii_formula_coverage": 21,
+    "testable_after_i_ii": 60,
+    "sieve_iii_control_survivors": 13,
+    "sieve_iv_word_carried": 12,
+    "collision_census": {
+     "expected_pairs_L8": 848.18,
+     "expected_pairs_L10": 51.89,
+     "distinct_repeats_L8plus": 534
+    },
+    "survivors": [
+     {
+      "phrase": "EAAAAAACE",
+      "length": 9,
+      "occurrences": 7,
+      "first_source": "Barnabas-IT block 10 quarter 1 — pressenza sta la anima mia che",
+      "hybrid": {
+       "verbatim_share": "6/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 209.78,
+        "letter_shuffle_max": 5,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 11",
+   "notes": 11112,
+   "distribution": {
+    "notes": 11112,
+    "counts": {
+     "A": 3305,
+     "B": 460,
+     "C": 1111,
+     "D": 1425,
+     "E": 3983,
+     "F": 387,
+     "G": 441
+    },
+    "pct": {
+     "A": 29.7,
+     "B": 4.1,
+     "C": 10.0,
+     "D": 12.8,
+     "E": 35.8,
+     "F": 3.5,
+     "G": 4.0
+    },
+    "chi2": 36.8,
+    "chi2_p": 1.9246147667584754e-06,
+    "tvd": 0.0221,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 35.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 31.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0221
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "PROSE REPEATS ONLY",
+   "phrases": {
+    "distinct_maximal_repeats": 552,
+    "sieve_i_identical_core": 5,
+    "sieve_ii_formula_coverage": 0,
+    "testable_after_i_ii": 54,
+    "sieve_iii_control_survivors": 2,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 878.99,
+     "expected_pairs_L10": 53.99,
+     "distinct_repeats_L8plus": 552
+    },
+    "survivors": []
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 12",
+   "notes": 9132,
+   "distribution": {
+    "notes": 9132,
+    "counts": {
+     "A": 2533,
+     "B": 219,
+     "C": 1060,
+     "D": 1342,
+     "E": 3340,
+     "F": 287,
+     "G": 351
+    },
+    "pct": {
+     "A": 27.7,
+     "B": 2.4,
+     "C": 11.6,
+     "D": 14.7,
+     "E": 36.6,
+     "F": 3.1,
+     "G": 3.8
+    },
+    "chi2": 71.16,
+    "chi2_p": 2.366468799919424e-13,
+    "tvd": 0.028,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 36.6,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.028
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 413,
+    "sieve_i_identical_core": 4,
+    "sieve_ii_formula_coverage": 5,
+    "testable_after_i_ii": 46,
+    "sieve_iii_control_survivors": 1,
+    "sieve_iv_word_carried": 0,
+    "collision_census": {
+     "expected_pairs_L8": 611.56,
+     "expected_pairs_L10": 37.85,
+     "distinct_repeats_L8plus": 413
+    },
+    "survivors": [
+     {
+      "phrase": "ABECAEEBAFAEEEECE",
+      "length": 17,
+      "occurrences": 2,
+      "first_source": "Barnabas-IT block 12 quarter 3 — gabrielo michaelle Bafaele he nriello che",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [],
+ "notfreq_units": [],
+ "musical_units": [
+  "Barnabas-IT block 9",
+  "Barnabas-IT block 10",
+  "Barnabas-IT block 12"
+ ],
+ "survivors": [
+  {
+   "unit": "Barnabas-IT block 9",
+   "phrase": "EADEEADEDE",
+   "length": 10,
+   "occurrences": 4,
+   "first_source": "Barnabas-IT block 9 quarter 3 — magiore ladri sette quando pen dete",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 46.22,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 9",
+   "phrase": "AAAAADADEEA",
+   "length": 11,
+   "occurrences": 3,
+   "first_source": "Barnabas-IT block 9 quarter 4 — ua alia lauanda di siloe he lauati",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 11.46,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 10",
+   "phrase": "EAAAAAACE",
+   "length": 9,
+   "occurrences": 7,
+   "first_source": "Barnabas-IT block 10 quarter 1 — pressenza sta la anima mia che",
+   "hybrid": {
+    "verbatim_share": "6/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 209.78,
+     "letter_shuffle_max": 5,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 12",
+   "phrase": "ABECAEEBAFAEEEECE",
+   "length": 17,
+   "occurrences": 2,
+   "first_source": "Barnabas-IT block 12 quarter 3 — gabrielo michaelle Bafaele he nriello che",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (latin_filter)"
+}

@@ -125,6 +125,11 @@ bench reads a progression, not a rumour.
   display / edition quotation distinction; QB4-1…QB4-6 queued
   (§VIII).
 
+### Source 5 — The Latin Relay (Picatrix / Barnabas)
+- **Read:** Sources 1–4; Arabic Picatrix (32 claims) and Barnabas (26) audits; Possibility Map §VI F-1/F-3.
+- **Found:** Barnabas Italian seated from Ragg 1907 PD (1,526 paras, 81,876 words, 371,986 letters, classifier OCR scoped, hashed); Picatrix Latin corpus NOT-SEATED copyright gate with proof (Pingree 1986 © Warburg, no PD transcription reached, falsifier named).
+- **Handed forward:** classifier-extraction + running-head drop form; QB5-1 clean transcription queued.
+
 ## II. LOGICA — the courts, and the law of mixed survivors
 
 ### Source 1 — Homer
@@ -196,6 +201,11 @@ bench reads a progression, not a rumour.
   later Latin-script source; check keys counted in line texts,
   never raw markup.
 
+### Source 5 — The Latin Relay
+- **Read:** Sources 1–4 courts; gate-proof order.
+- **Found:** 36 claims VERIFIED 14 PARTED 8 DESCRIBED 5 NOT-SEATED 2 FAILS 7; translators NOT-SEATED on Pingree's own question marks; absolute preservation FAILS, bounded verifies.
+- **Handed forward:** copyright FAILS-with-proof form for modern-edition seats.
+
 ## III. RHETORICA — the program's voice
 
 ### Source 1 — Homer
@@ -247,6 +257,11 @@ bench reads a progression, not a rumour.
 - **Handed forward:** the ARMA VIRVMQVE CANO = 1000 /
   VIRGIL = 77 / MEMMIUS = 93 headline pairing as Source 5's
   announcement bench reads against.
+
+### Source 5 — The Latin Relay
+- **Read:** Source 4 announcement form; charter §III.
+- **Found:** announcement seat pending at register writing; profile 61588642692745 only, timeline first, HELD if expired/denied, never retry. (URL/HELD seated by follow-up commit if granted.)
+- **Handed forward:** same discipline Sources 6–8.
 
 ## IV. ARITHMETICA — the banks and their numbers
 
@@ -307,6 +322,11 @@ bench reads a progression, not a rumour.
   find's form for Source 5's Latin relay; bridges are finds,
   never doctrine by a bench's own authority.
 
+### Source 5 — The Latin Relay
+- **Read:** Source 4 Latin banks; Italian 21-letter order.
+- **Found:** PICATRIX 100 ordinal; CASTILIA=PERFECTA=PINGREE 74; MACHOMETO 93, EVGENIO 77 Italian DERIVED; PROFETA=GIUBILEO 302 Agrippa-DERIVED.
+- **Handed forward:** Italian VALUE DERIVED tier discipline.
+
 ## V. GEOMETRIA — orders, structures, plates
 
 ### Source 1 — Homer
@@ -366,6 +386,11 @@ bench reads a progression, not a rumour.
 - **Handed forward:** empty-chair rows for glyphs later than
   the authors as the alphabet table's form for Latin-script
   sources.
+
+### Source 5 — The Latin Relay
+- **Read:** Source 4 TABVLA; relay transmission tables.
+- **Found:** Italian 21 dealt mod 7 exact three a seat; foreign chairs J/K/W/X/Y counted; W drops in VALUE (252).
+- **Handed forward:** exact-division alphabet coordinate.
 
 ## VI. MVSICA — the notation question itself
 
@@ -435,6 +460,11 @@ bench reads a progression, not a rumour.
   VALUE is the degenerate map) for Source 5's Latin seats;
   companion pool epic↔didactic stands.
 
+### Source 5 — The Latin Relay
+- **Read:** Sources 1–4 ABC; native-tongue instrument.
+- **Found:** Barnabas Italian four readings UNBUILT (filter 127,534 max TVD 0.0338; ORDER 371,986 0.0151; VALUE DERIVED 371,734 0.0228; ordinal 0.0180; keys/NOT-freq 0; 198 survivors formula-accounted modal>=1/2 124, residue none, no Deep Dive with proof). Picatrix arms NOT-SEATED copyright gate.
+- **Handed forward:** lawful-seat-carries-question form when a paired corpus gates.
+
 ## VII. ASTRONOMIA — the faces, proven
 
 ### Source 1 — Homer
@@ -483,6 +513,11 @@ bench reads a progression, not a rumour.
   VESTIGATOR-REPORT. No face guessed.
 - **Handed forward:** same-day multi-source face discipline
   stands for the remaining Europe sources.
+
+### Source 5 — The Latin Relay
+- **Read:** DE421 mechanism; Sources 1–4 faces.
+- **Found:** face 2026-12-14 10:40 America/Detroit Sol 22°39' Sagittarius Luna 23°31' Aquarius dies Lunae Moon 10/Day 18 Anno V:xii; Luna motion 23°10'→23°31' across morning.
+- **Handed forward:** same-day face discipline stands.
 
 ## VIII. THE FORWARD BLOB LEDGER — the Layer Law's column of record
 
@@ -606,9 +641,22 @@ not vanished.
 
 ---
 
+### Source 5 — The Latin Relay: Picatrix and Barnabas (6 blobs queued)
+
+- **QB5-1** — Clean Barnabas Italian transcription seat against Ragg OCR. Provenance: CORPUS-SEAT §I.
+- **QB5-2** — Sydney Spanish transcript corpus. Provenance: LR-25.
+- **QB5-3** — Castilian fragments corpus (Reg. lat. 1283a). Provenance: LR-02.
+- **QB5-4** — Lawful Latin Picatrix transcription seat (PD MS transcription or Warburg licence; lifts LR-18). Provenance: CORPUS-SEAT §II.
+- **QB5-5** — Kraków 793 plates corpus. Provenance: LR-14/17.
+- **QB5-6** — Diatessaron harmony kin corpus. Provenance: MAGVS §II.
+
+Doors: Counter-Intuitive F-1 TAKEN/COMPLETE and F-3 TAKEN as far as law allows (corpus remainder QB5-4) on landing, Possibility Map §VI updated marked not vanished.
+
+---
+
 ## Colophon
 
-Opened at Source 1's strike under the Europe charter; Sources 2–4
+Opened at Source 1's strike under the Europe charter; Sources 2–5
 seated 2026-12-14 under every art; each source
 adds its entry under every art it carries, empty seats printed
 empty. Exclusive authorship as headed. Method of Science. Aim of

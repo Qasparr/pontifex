@@ -1,0 +1,3151 @@
+{
+ "reading": "arm1_order",
+ "units": [
+  {
+   "unit": "Barnabas-IT block 1",
+   "notes": 31374,
+   "distribution": {
+    "notes": 31374,
+    "counts": {
+     "A": 4567,
+     "B": 5562,
+     "C": 4822,
+     "D": 4004,
+     "E": 7244,
+     "F": 3749,
+     "G": 1426
+    },
+    "pct": {
+     "A": 14.6,
+     "B": 17.7,
+     "C": 15.4,
+     "D": 12.8,
+     "E": 23.1,
+     "F": 11.9,
+     "G": 4.5
+    },
+    "chi2": 29.95,
+    "chi2_p": 4.021999650937e-05,
+    "tvd": 0.0122,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 23.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 77.8,
+    "stability_criteria_met": true,
+    "tvd": 0.0122
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1941,
+    "sieve_i_identical_core": 933,
+    "sieve_ii_formula_coverage": 34,
+    "testable_after_i_ii": 274,
+    "sieve_iii_control_survivors": 6,
+    "sieve_iv_word_carried": 3,
+    "collision_census": {
+     "expected_pairs_L8": 235.47,
+     "expected_pairs_L10": 6.19,
+     "distinct_repeats_L8plus": 1941
+    },
+    "survivors": [
+     {
+      "phrase": "BBCCGFCEB",
+      "length": 9,
+      "occurrences": 17,
+      "first_source": "Barnabas-IT block 1 quarter 1 — Bissposero",
+      "hybrid": {
+       "verbatim_share": "9/17 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 38.19,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 13
+       },
+       "residue_occurrences": 8,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AABBDBCCEBBCFBDBAD",
+      "length": 18,
+      "occurrences": 5,
+      "first_source": "Barnabas-IT block 1 quarter 2 — habi missericordia di",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "ABBDBCCEBBCFBDBA",
+      "length": 16,
+      "occurrences": 6,
+      "first_source": "Barnabas-IT block 1 quarter 2 — habi missericordia",
+      "hybrid": {
+       "verbatim_share": "4/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 2",
+   "notes": 31060,
+   "distribution": {
+    "notes": 31060,
+    "counts": {
+     "A": 5159,
+     "B": 5537,
+     "C": 4810,
+     "D": 3898,
+     "E": 6512,
+     "F": 3782,
+     "G": 1362
+    },
+    "pct": {
+     "A": 16.6,
+     "B": 17.8,
+     "C": 15.5,
+     "D": 12.5,
+     "E": 21.0,
+     "F": 12.2,
+     "G": 4.4
+    },
+    "chi2": 67.13,
+    "chi2_p": 1.5864755033884482e-12,
+    "tvd": 0.015,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 21.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.6,
+    "stability_criteria_met": true,
+    "tvd": 0.015
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1822,
+    "sieve_i_identical_core": 830,
+    "sieve_ii_formula_coverage": 32,
+    "testable_after_i_ii": 319,
+    "sieve_iii_control_survivors": 25,
+    "sieve_iv_word_carried": 12,
+    "collision_census": {
+     "expected_pairs_L8": 205.08,
+     "expected_pairs_L10": 5.24,
+     "distinct_repeats_L8plus": 1822
+    },
+    "survivors": [
+     {
+      "phrase": "BBCCGFCEBECC",
+      "length": 12,
+      "occurrences": 13,
+      "first_source": "Barnabas-IT block 2 quarter 1 — Bisspose iessa",
+      "hybrid": {
+       "verbatim_share": "9/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.13,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BBCCGFCEBE",
+      "length": 10,
+      "occurrences": 14,
+      "first_source": "Barnabas-IT block 2 quarter 1 — Bisspose iessa",
+      "hybrid": {
+       "verbatim_share": "9/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 5.24,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 9
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BBCCGFCEB",
+      "length": 9,
+      "occurrences": 26,
+      "first_source": "Barnabas-IT block 2 quarter 1 — Bisspose iessa",
+      "hybrid": {
+       "verbatim_share": "14/26 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 32.77,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 12,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BCCGFCEBECC",
+      "length": 11,
+      "occurrences": 14,
+      "first_source": "Barnabas-IT block 2 quarter 1 — Bisspose iessa",
+      "hybrid": {
+       "verbatim_share": "0/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.84,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 9
+       },
+       "residue_occurrences": 14,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BCCGFCEBE",
+      "length": 9,
+      "occurrences": 15,
+      "first_source": "Barnabas-IT block 2 quarter 1 — Bisspose iessa",
+      "hybrid": {
+       "verbatim_share": "0/15 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 32.77,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 15,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "CGFCEBECC",
+      "length": 9,
+      "occurrences": 15,
+      "first_source": "Barnabas-IT block 2 quarter 1 — Bisspose iessa",
+      "hybrid": {
+       "verbatim_share": "0/15 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 32.77,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 15,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "AFBEEEBBDACAE",
+      "length": 13,
+      "occurrences": 13,
+      "first_source": "Barnabas-IT block 2 quarter 1 — dicho in uerita che",
+      "hybrid": {
+       "verbatim_share": "12/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AFBEEEBBDA",
+      "length": 10,
+      "occurrences": 15,
+      "first_source": "Barnabas-IT block 2 quarter 1 — dicho in uerita",
+      "hybrid": {
+       "verbatim_share": "13/15 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 5.24,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 9
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FBBCCGFCEB",
+      "length": 10,
+      "occurrences": 10,
+      "first_source": "Barnabas-IT block 2 quarter 1 — maestro rissposero",
+      "hybrid": {
+       "verbatim_share": "7/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 5.24,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 9
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FBBCCGFCE",
+      "length": 9,
+      "occurrences": 15,
+      "first_source": "Barnabas-IT block 2 quarter 1 — maestro rissposero",
+      "hybrid": {
+       "verbatim_share": "12/15 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 32.77,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BADBCCEBBCAFBDBADBC",
+      "length": 19,
+      "occurrences": 2,
+      "first_source": "Barnabas-IT block 2 quarter 2 — abia misserichordia disse",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BADBCCEBBCAFBDBA",
+      "length": 16,
+      "occurrences": 4,
+      "first_source": "Barnabas-IT block 2 quarter 2 — abia misserichordia",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CEBBCAFBDBA",
+      "length": 11,
+      "occurrences": 10,
+      "first_source": "Barnabas-IT block 2 quarter 2 — misserichordia",
+      "hybrid": {
+       "verbatim_share": "0/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.84,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 9
+       },
+       "residue_occurrences": 10,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 3",
+   "notes": 31390,
+   "distribution": {
+    "notes": 31390,
+    "counts": {
+     "A": 4680,
+     "B": 5896,
+     "C": 4841,
+     "D": 3909,
+     "E": 6847,
+     "F": 3758,
+     "G": 1459
+    },
+    "pct": {
+     "A": 14.9,
+     "B": 18.8,
+     "C": 15.4,
+     "D": 12.5,
+     "E": 21.8,
+     "F": 12.0,
+     "G": 4.6
+    },
+    "chi2": 31.42,
+    "chi2_p": 2.1078895053715267e-05,
+    "tvd": 0.0126,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 21.8,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 89.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0126
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1843,
+    "sieve_i_identical_core": 901,
+    "sieve_ii_formula_coverage": 22,
+    "testable_after_i_ii": 274,
+    "sieve_iii_control_survivors": 20,
+    "sieve_iv_word_carried": 13,
+    "collision_census": {
+     "expected_pairs_L8": 220.91,
+     "expected_pairs_L10": 5.72,
+     "distinct_repeats_L8plus": 1843
+    },
+    "survivors": [
+     {
+      "phrase": "BFEEBBCCGFCEBECCECFE",
+      "length": 20,
+      "occurrences": 2,
+      "first_source": "Barnabas-IT block 3 quarter 1 — horatione Bisspose iessn considerate",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BBCCGFCEBECCEBFEBDBC",
+      "length": 20,
+      "occurrences": 2,
+      "first_source": "Barnabas-IT block 3 quarter 3 — Bisspose iessu io ui dicbo",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BBCCGFCEB",
+      "length": 9,
+      "occurrences": 13,
+      "first_source": "Barnabas-IT block 3 quarter 1 — Bisspose iessn",
+      "hybrid": {
+       "verbatim_share": "8/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 35.54,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 5,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BDBCAFBEEEBBDACA",
+      "length": 16,
+      "occurrences": 6,
+      "first_source": "Barnabas-IT block 3 quarter 2 — ui dicho in uerita che",
+      "hybrid": {
+       "verbatim_share": "5/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DBCAFBEEEBBDACA",
+      "length": 15,
+      "occurrences": 7,
+      "first_source": "Barnabas-IT block 3 quarter 2 — dicho in uerita che",
+      "hybrid": {
+       "verbatim_share": "6/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "AEDACAFDEDFAEEFEDBFDBDB",
+      "length": 23,
+      "occurrences": 2,
+      "first_source": "Barnabas-IT block 3 quarter 1 — he machometo he nontio di dig'",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CCABFEBDBCAFBEEEBBDA",
+      "length": 20,
+      "occurrences": 2,
+      "first_source": "Barnabas-IT block 3 quarter 3 — iessa io ni dicho in nerita",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 4",
+   "notes": 31979,
+   "distribution": {
+    "notes": 31979,
+    "counts": {
+     "A": 4805,
+     "B": 5869,
+     "C": 4823,
+     "D": 3950,
+     "E": 7138,
+     "F": 3897,
+     "G": 1497
+    },
+    "pct": {
+     "A": 15.0,
+     "B": 18.4,
+     "C": 15.1,
+     "D": 12.4,
+     "E": 22.3,
+     "F": 12.2,
+     "G": 4.7
+    },
+    "chi2": 17.4,
+    "chi2_p": 0.007929044206757527,
+    "tvd": 0.0097,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 71.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0097
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2101,
+    "sieve_i_identical_core": 925,
+    "sieve_ii_formula_coverage": 21,
+    "testable_after_i_ii": 396,
+    "sieve_iii_control_survivors": 44,
+    "sieve_iv_word_carried": 40,
+    "collision_census": {
+     "expected_pairs_L8": 232.17,
+     "expected_pairs_L10": 6.03,
+     "distinct_repeats_L8plus": 2101
+    },
+    "survivors": [
+     {
+      "phrase": "BAABBDBCCEBBCAFBDBACFGBADB",
+      "length": 26,
+      "occurrences": 2,
+      "first_source": "Barnabas-IT block 4 quarter 2 — nosstri habi misseri choidia sopra di",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BAABBDBCCEBBCAFBDBACFGBA",
+      "length": 24,
+      "occurrences": 3,
+      "first_source": "Barnabas-IT block 4 quarter 2 — nosstri habi misseri choidia sopra",
+      "hybrid": {
+       "verbatim_share": "1/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EBBCAFBDBA",
+      "length": 10,
+      "occurrences": 11,
+      "first_source": "Barnabas-IT block 4 quarter 1 — misserichordia",
+      "hybrid": {
+       "verbatim_share": "0/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 6.03,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 11,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DBGADBBEFCCDBBAABBDBCCEBBCAFBDBACFGBA",
+      "length": 37,
+      "occurrences": 2,
+      "first_source": "Barnabas-IT block 4 quarter 2 — di pa dri nosstri habi misseri choidia sopra",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 5",
+   "notes": 31898,
+   "distribution": {
+    "notes": 31898,
+    "counts": {
+     "A": 5090,
+     "B": 5481,
+     "C": 5019,
+     "D": 3878,
+     "E": 7103,
+     "F": 3857,
+     "G": 1470
+    },
+    "pct": {
+     "A": 16.0,
+     "B": 17.2,
+     "C": 15.7,
+     "D": 12.2,
+     "E": 22.3,
+     "F": 12.1,
+     "G": 4.6
+    },
+    "chi2": 26.32,
+    "chi2_p": 0.00019401107434768178,
+    "tvd": 0.0118,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.3,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 6.5,
+    "stability_criteria_met": true,
+    "tvd": 0.0118
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2129,
+    "sieve_i_identical_core": 958,
+    "sieve_ii_formula_coverage": 30,
+    "testable_after_i_ii": 387,
+    "sieve_iii_control_survivors": 25,
+    "sieve_iv_word_carried": 20,
+    "collision_census": {
+     "expected_pairs_L8": 227.93,
+     "expected_pairs_L10": 5.9,
+     "distinct_repeats_L8plus": 2129
+    },
+    "survivors": [
+     {
+      "phrase": "GFDEEDEAEDBCCEBBCAFBDBFCCF",
+      "length": 26,
+      "occurrences": 2,
+      "first_source": "Barnabas-IT block 5 quarter 3 — potente he misserichordiosso",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CGFCEBECC",
+      "length": 9,
+      "occurrences": 16,
+      "first_source": "Barnabas-IT block 5 quarter 2 — Sisspose iessu",
+      "hybrid": {
+       "verbatim_share": "0/16 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 36.66,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 15
+       },
+       "residue_occurrences": 16,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DBCCEBBCAFBDBADBD",
+      "length": 17,
+      "occurrences": 4,
+      "first_source": "Barnabas-IT block 5 quarter 2 — misserichordia di dig",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DBCCEBBCAFBDB",
+      "length": 13,
+      "occurrences": 15,
+      "first_source": "Barnabas-IT block 5 quarter 2 — misserichordia",
+      "hybrid": {
+       "verbatim_share": "0/15 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 15,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "CEBBCAFBDB",
+      "length": 10,
+      "occurrences": 16,
+      "first_source": "Barnabas-IT block 5 quarter 2 — misserichordia",
+      "hybrid": {
+       "verbatim_share": "0/16 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 5.9,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 15
+       },
+       "residue_occurrences": 16,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 6",
+   "notes": 31222,
+   "distribution": {
+    "notes": 31222,
+    "counts": {
+     "A": 4701,
+     "B": 5461,
+     "C": 4817,
+     "D": 3970,
+     "E": 7080,
+     "F": 3686,
+     "G": 1507
+    },
+    "pct": {
+     "A": 15.1,
+     "B": 17.5,
+     "C": 15.4,
+     "D": 12.7,
+     "E": 22.7,
+     "F": 11.8,
+     "G": 4.8
+    },
+    "chi2": 21.1,
+    "chi2_p": 0.0017576352181589375,
+    "tvd": 0.0103,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.7,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 51.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0103
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2018,
+    "sieve_i_identical_core": 889,
+    "sieve_ii_formula_coverage": 29,
+    "testable_after_i_ii": 419,
+    "sieve_iii_control_survivors": 16,
+    "sieve_iv_word_carried": 11,
+    "collision_census": {
+     "expected_pairs_L8": 219.1,
+     "expected_pairs_L10": 5.67,
+     "distinct_repeats_L8plus": 2018
+    },
+    "survivors": [
+     {
+      "phrase": "ECBCDEEDBCAFDFDBGFBDA",
+      "length": 21,
+      "occurrences": 2,
+      "first_source": "Barnabas-IT block 6 quarter 1 — che si smentichomo di portare",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BCGFEDBFB",
+      "length": 9,
+      "occurrences": 22,
+      "first_source": "Barnabas-IT block 6 quarter 1 — il pontifice",
+      "hybrid": {
+       "verbatim_share": "21/22 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 35.26,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BBCCGFCEBECC",
+      "length": 12,
+      "occurrences": 10,
+      "first_source": "Barnabas-IT block 6 quarter 1 — Bisspose iessa",
+      "hybrid": {
+       "verbatim_share": "6/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.15,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 8
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BBCCGFCEB",
+      "length": 9,
+      "occurrences": 19,
+      "first_source": "Barnabas-IT block 6 quarter 1 — Risspose il",
+      "hybrid": {
+       "verbatim_share": "9/19 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 35.26,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 14
+       },
+       "residue_occurrences": 10,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BBCCGFCE",
+      "length": 8,
+      "occurrences": 25,
+      "first_source": "Barnabas-IT block 6 quarter 1 — Risspose",
+      "hybrid": {
+       "verbatim_share": "13/25 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 219.1,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 24
+       },
+       "residue_occurrences": 12,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 7",
+   "notes": 30850,
+   "distribution": {
+    "notes": 30850,
+    "counts": {
+     "A": 4734,
+     "B": 5377,
+     "C": 4467,
+     "D": 3944,
+     "E": 7106,
+     "F": 3844,
+     "G": 1378
+    },
+    "pct": {
+     "A": 15.3,
+     "B": 17.4,
+     "C": 14.5,
+     "D": 12.8,
+     "E": 23.0,
+     "F": 12.5,
+     "G": 4.5
+    },
+    "chi2": 40.42,
+    "chi2_p": 3.760938804053156e-07,
+    "tvd": 0.0148,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 23.0,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 56.6,
+    "stability_criteria_met": true,
+    "tvd": 0.0148
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1839,
+    "sieve_i_identical_core": 803,
+    "sieve_ii_formula_coverage": 30,
+    "testable_after_i_ii": 320,
+    "sieve_iii_control_survivors": 16,
+    "sieve_iv_word_carried": 6,
+    "collision_census": {
+     "expected_pairs_L8": 223.57,
+     "expected_pairs_L10": 5.85,
+     "distinct_repeats_L8plus": 1839
+    },
+    "survivors": [
+     {
+      "phrase": "GEBCAEBEEEBBDAFGEBE",
+      "length": 19,
+      "occurrences": 2,
+      "first_source": "Barnabas-IT block 7 quarter 1 — perche in nerita ogninno",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BBCCGFCEB",
+      "length": 9,
+      "occurrences": 21,
+      "first_source": "Barnabas-IT block 7 quarter 1 — Bisspose iessa",
+      "hybrid": {
+       "verbatim_share": "8/21 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 36.17,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 16
+       },
+       "residue_occurrences": 13,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BBCCGFCE",
+      "length": 8,
+      "occurrences": 26,
+      "first_source": "Barnabas-IT block 7 quarter 1 — Bisspose",
+      "hybrid": {
+       "verbatim_share": "12/26 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 223.57,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 25
+       },
+       "residue_occurrences": 14,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EGEBDBCCEBBCAFBDBA",
+      "length": 18,
+      "occurrences": 3,
+      "first_source": "Barnabas-IT block 7 quarter 1 — sibene per misseri chordia",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DBCCEBBCAFBDBADBD",
+      "length": 17,
+      "occurrences": 3,
+      "first_source": "Barnabas-IT block 7 quarter 1 — misseri chordia di mo",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DBCCEBBCAFBDB",
+      "length": 13,
+      "occurrences": 10,
+      "first_source": "Barnabas-IT block 7 quarter 1 — misseri chordia",
+      "hybrid": {
+       "verbatim_share": "0/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 8
+       },
+       "residue_occurrences": 10,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DBCCEBBCAFB",
+      "length": 11,
+      "occurrences": 11,
+      "first_source": "Barnabas-IT block 7 quarter 1 — misseri chordia",
+      "hybrid": {
+       "verbatim_share": "0/11 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.95,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 9
+       },
+       "residue_occurrences": 11,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "CEBBCAFBDBA",
+      "length": 11,
+      "occurrences": 10,
+      "first_source": "Barnabas-IT block 7 quarter 1 — misseri chordia",
+      "hybrid": {
+       "verbatim_share": "0/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.95,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 9
+       },
+       "residue_occurrences": 10,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "CEBBCAFBDB",
+      "length": 10,
+      "occurrences": 12,
+      "first_source": "Barnabas-IT block 7 quarter 1 — misseri chordia",
+      "hybrid": {
+       "verbatim_share": "0/12 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 5.85,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 12,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "CAEGEBDBCCEBBCAFBDBA",
+      "length": 20,
+      "occurrences": 2,
+      "first_source": "Barnabas-IT block 7 quarter 3 — che per misserichordia",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 8",
+   "notes": 31757,
+   "distribution": {
+    "notes": 31757,
+    "counts": {
+     "A": 4779,
+     "B": 5637,
+     "C": 5006,
+     "D": 3846,
+     "E": 7197,
+     "F": 3820,
+     "G": 1472
+    },
+    "pct": {
+     "A": 15.0,
+     "B": 17.8,
+     "C": 15.8,
+     "D": 12.1,
+     "E": 22.7,
+     "F": 12.0,
+     "G": 4.6
+    },
+    "chi2": 16.19,
+    "chi2_p": 0.012756130443788543,
+    "tvd": 0.0098,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.7,
+    "segments": 4,
+    "segment_agreement_pct": 75.0,
+    "tonal_concentration_pct": 50.7,
+    "stability_criteria_met": true,
+    "tvd": 0.0098
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1950,
+    "sieve_i_identical_core": 858,
+    "sieve_ii_formula_coverage": 41,
+    "testable_after_i_ii": 280,
+    "sieve_iii_control_survivors": 20,
+    "sieve_iv_word_carried": 16,
+    "collision_census": {
+     "expected_pairs_L8": 234.96,
+     "expected_pairs_L10": 6.14,
+     "distinct_repeats_L8plus": 1950
+    },
+    "survivors": [
+     {
+      "phrase": "DBCCEBBCAFBDBA",
+      "length": 14,
+      "occurrences": 4,
+      "first_source": "Barnabas-IT block 8 quarter 1 — misserichordia",
+      "hybrid": {
+       "verbatim_share": "3/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CEBBCAFBDBA",
+      "length": 11,
+      "occurrences": 6,
+      "first_source": "Barnabas-IT block 8 quarter 1 — misserichordia",
+      "hybrid": {
+       "verbatim_share": "0/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.99,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 6,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "CEBBCAFBDB",
+      "length": 10,
+      "occurrences": 7,
+      "first_source": "Barnabas-IT block 8 quarter 1 — misserichordia",
+      "hybrid": {
+       "verbatim_share": "0/7 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 6.14,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 6
+       },
+       "residue_occurrences": 7,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "ACBACAEBGBECCEEG",
+      "length": 16,
+      "occurrences": 3,
+      "first_source": "Barnabas-IT block 8 quarter 1 — alia chni pressenza",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 9",
+   "notes": 30990,
+   "distribution": {
+    "notes": 30990,
+    "counts": {
+     "A": 4521,
+     "B": 5514,
+     "C": 4997,
+     "D": 3897,
+     "E": 6790,
+     "F": 3982,
+     "G": 1289
+    },
+    "pct": {
+     "A": 14.6,
+     "B": 17.8,
+     "C": 16.1,
+     "D": 12.6,
+     "E": 21.9,
+     "F": 12.8,
+     "G": 4.2
+    },
+    "chi2": 49.19,
+    "chi2_p": 6.820313677512454e-09,
+    "tvd": 0.0151,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 21.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0151
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 2015,
+    "sieve_i_identical_core": 928,
+    "sieve_ii_formula_coverage": 36,
+    "testable_after_i_ii": 429,
+    "sieve_iii_control_survivors": 45,
+    "sieve_iv_word_carried": 38,
+    "collision_census": {
+     "expected_pairs_L8": 216.69,
+     "expected_pairs_L10": 5.62,
+     "distinct_repeats_L8plus": 2015
+    },
+    "survivors": [
+     {
+      "phrase": "EBCCAFBEEFCCDBF",
+      "length": 15,
+      "occurrences": 3,
+      "first_source": "Barnabas-IT block 9 quarter 1 — chusstodite il chore uosstro",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BCCGFCCEBECC",
+      "length": 12,
+      "occurrences": 8,
+      "first_source": "Barnabas-IT block 9 quarter 3 — Bissposse iessa",
+      "hybrid": {
+       "verbatim_share": "0/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.15,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 8,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EBCGBFEBEEA",
+      "length": 11,
+      "occurrences": 8,
+      "first_source": "Barnabas-IT block 9 quarter 2 — Bisspoee il giouine hor",
+      "hybrid": {
+       "verbatim_share": "5/8 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.9,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 7
+       },
+       "residue_occurrences": 3,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BEDEBCCDBAEC",
+      "length": 12,
+      "occurrences": 6,
+      "first_source": "Barnabas-IT block 9 quarter 1 — Be de issdraelle",
+      "hybrid": {
+       "verbatim_share": "4/6 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.15,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "DEBCCDBAECCE",
+      "length": 12,
+      "occurrences": 10,
+      "first_source": "Barnabas-IT block 9 quarter 1 — de issdraelle",
+      "hybrid": {
+       "verbatim_share": "8/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.15,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 5
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "CGFCCEBCGBFEBEEAFFBADECCF",
+      "length": 25,
+      "occurrences": 2,
+      "first_source": "Barnabas-IT block 9 quarter 2 — Bissposse il giouine ho fratello",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CGFCCEBCGBFEBEEA",
+      "length": 16,
+      "occurrences": 3,
+      "first_source": "Barnabas-IT block 9 quarter 2 — Bissposse il giouine andiamo",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 10",
+   "notes": 31197,
+   "distribution": {
+    "notes": 31197,
+    "counts": {
+     "A": 4993,
+     "B": 5570,
+     "C": 4761,
+     "D": 3974,
+     "E": 6843,
+     "F": 3665,
+     "G": 1391
+    },
+    "pct": {
+     "A": 16.0,
+     "B": 17.9,
+     "C": 15.3,
+     "D": 12.7,
+     "E": 21.9,
+     "F": 11.7,
+     "G": 4.5
+    },
+    "chi2": 19.32,
+    "chi2_p": 0.0036617336127319376,
+    "tvd": 0.0099,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 21.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 11.1,
+    "stability_criteria_met": true,
+    "tvd": 0.0099
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1960,
+    "sieve_i_identical_core": 911,
+    "sieve_ii_formula_coverage": 49,
+    "testable_after_i_ii": 399,
+    "sieve_iii_control_survivors": 24,
+    "sieve_iv_word_carried": 15,
+    "collision_census": {
+     "expected_pairs_L8": 218.63,
+     "expected_pairs_L10": 5.66,
+     "distinct_repeats_L8plus": 1960
+    },
+    "survivors": [
+     {
+      "phrase": "DFBBCCGFCEBFCBDBCCEGFCBC",
+      "length": 24,
+      "occurrences": 3,
+      "first_source": "Barnabas-IT block 10 quarter 1 — tatto rissposero li dissepoli si",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BBCCGFCCEBECC",
+      "length": 13,
+      "occurrences": 10,
+      "first_source": "Barnabas-IT block 10 quarter 1 — Bissposse iessu",
+      "hybrid": {
+       "verbatim_share": "9/10 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 8
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BBCCGFCCEB",
+      "length": 10,
+      "occurrences": 13,
+      "first_source": "Barnabas-IT block 10 quarter 1 — Bissposse iessu",
+      "hybrid": {
+       "verbatim_share": "9/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 5.66,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 12
+       },
+       "residue_occurrences": 4,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "FBEEDBFACBACAEBGBECCEEG",
+      "length": 23,
+      "occurrences": 2,
+      "first_source": "Barnabas-IT block 10 quarter 1 — Vine dio alia chui pressenza",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "CAGBEDECCDBEADBFEE",
+      "length": 18,
+      "occurrences": 3,
+      "first_source": "Barnabas-IT block 10 quarter 1 — la pre desstinatione",
+      "hybrid": {
+       "verbatim_share": "2/3 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 2
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "GBEDECCDBEADBFEE",
+      "length": 16,
+      "occurrences": 5,
+      "first_source": "Barnabas-IT block 10 quarter 1 — pre desstinatione",
+      "hybrid": {
+       "verbatim_share": "4/5 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 4
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "DBEADBFE",
+      "length": 8,
+      "occurrences": 18,
+      "first_source": "Barnabas-IT block 10 quarter 1 — desstinatione",
+      "hybrid": {
+       "verbatim_share": "0/18 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 218.63,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 17
+       },
+       "residue_occurrences": 18,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "GBEDECDBEADBFE",
+      "length": 14,
+      "occurrences": 9,
+      "first_source": "Barnabas-IT block 10 quarter 1 — predestinatione",
+      "hybrid": {
+       "verbatim_share": "0/9 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 8
+       },
+       "residue_occurrences": 9,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "CEDBEEEDABEECCEDF",
+      "length": 17,
+      "occurrences": 4,
+      "first_source": "Barnabas-IT block 10 quarter 1 — pole dinentaie elleto",
+      "hybrid": {
+       "verbatim_share": "2/4 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 3
+       },
+       "residue_occurrences": 2,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 11",
+   "notes": 31474,
+   "distribution": {
+    "notes": 31474,
+    "counts": {
+     "A": 4939,
+     "B": 5659,
+     "C": 4755,
+     "D": 4018,
+     "E": 6900,
+     "F": 3856,
+     "G": 1347
+    },
+    "pct": {
+     "A": 15.7,
+     "B": 18.0,
+     "C": 15.1,
+     "D": 12.8,
+     "E": 21.9,
+     "F": 12.3,
+     "G": 4.3
+    },
+    "chi2": 13.5,
+    "chi2_p": 0.03574069379341397,
+    "tvd": 0.0093,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 21.9,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 21.4,
+    "stability_criteria_met": true,
+    "tvd": 0.0093
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1828,
+    "sieve_i_identical_core": 845,
+    "sieve_ii_formula_coverage": 27,
+    "testable_after_i_ii": 284,
+    "sieve_iii_control_survivors": 14,
+    "sieve_iv_word_carried": 9,
+    "collision_census": {
+     "expected_pairs_L8": 223.24,
+     "expected_pairs_L10": 5.78,
+     "distinct_repeats_L8plus": 1828
+    },
+    "survivors": [
+     {
+      "phrase": "DBCCEBBCAFBDB",
+      "length": 13,
+      "occurrences": 12,
+      "first_source": "Barnabas-IT block 11 quarter 1 — misserichordia",
+      "hybrid": {
+       "verbatim_share": "0/12 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.02,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 10
+       },
+       "residue_occurrences": 12,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "CCEBBCAFBDB",
+      "length": 11,
+      "occurrences": 13,
+      "first_source": "Barnabas-IT block 11 quarter 1 — misserichordia",
+      "hybrid": {
+       "verbatim_share": "0/13 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.93,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 11
+       },
+       "residue_occurrences": 13,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "CEBBCAFBDB",
+      "length": 10,
+      "occurrences": 14,
+      "first_source": "Barnabas-IT block 11 quarter 1 — misserichordia",
+      "hybrid": {
+       "verbatim_share": "0/14 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 5.78,
+        "letter_shuffle_max": 2,
+        "word_shuffle_max": 13
+       },
+       "residue_occurrences": 14,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "EBBCAFBDB",
+      "length": 9,
+      "occurrences": 17,
+      "first_source": "Barnabas-IT block 11 quarter 1 — misserichordia",
+      "hybrid": {
+       "verbatim_share": "0/17 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 35.93,
+        "letter_shuffle_max": 3,
+        "word_shuffle_max": 15
+       },
+       "residue_occurrences": 17,
+       "residue_faces": true
+      }
+     },
+     {
+      "phrase": "BBCAFBDB",
+      "length": 8,
+      "occurrences": 19,
+      "first_source": "Barnabas-IT block 11 quarter 1 — misserichordia",
+      "hybrid": {
+       "verbatim_share": "0/19 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 223.24,
+        "letter_shuffle_max": 4,
+        "word_shuffle_max": 17
+       },
+       "residue_occurrences": 19,
+       "residue_faces": true
+      }
+     }
+    ]
+   },
+   "built": false
+  },
+  {
+   "unit": "Barnabas-IT block 12",
+   "notes": 26795,
+   "distribution": {
+    "notes": 26795,
+    "counts": {
+     "A": 4049,
+     "B": 4628,
+     "C": 4374,
+     "D": 3459,
+     "E": 5917,
+     "F": 3285,
+     "G": 1083
+    },
+    "pct": {
+     "A": 15.1,
+     "B": 17.3,
+     "C": 16.3,
+     "D": 12.9,
+     "E": 22.1,
+     "F": 12.3,
+     "G": 4.0
+    },
+    "chi2": 37.97,
+    "chi2_p": 1.137769931938786e-06,
+    "tvd": 0.0143,
+    "test3": "ITALIAN FREQUENCY"
+   },
+   "key": {
+    "modal_note": "E",
+    "fifth": "B",
+    "modal_share_pct": 22.1,
+    "segments": 4,
+    "segment_agreement_pct": 100.0,
+    "tonal_concentration_pct": 0.0,
+    "stability_criteria_met": true,
+    "tvd": 0.0143
+   },
+   "key_verdict": "NO KEY",
+   "phrases_verdict": "MUSICAL PHRASE",
+   "phrases": {
+    "distinct_maximal_repeats": 1836,
+    "sieve_i_identical_core": 829,
+    "sieve_ii_formula_coverage": 36,
+    "testable_after_i_ii": 316,
+    "sieve_iii_control_survivors": 4,
+    "sieve_iv_word_carried": 2,
+    "collision_census": {
+     "expected_pairs_L8": 165.26,
+     "expected_pairs_L10": 4.3,
+     "distinct_repeats_L8plus": 1836
+    },
+    "survivors": [
+     {
+      "phrase": "FGEBEEFCAECAFEDADBEEBA",
+      "length": 22,
+      "occurrences": 2,
+      "first_source": "Barnabas-IT block 12 quarter 2 — ogniuno che chon taminera",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     },
+     {
+      "phrase": "BDADFACDBBGBEDBCAAEAEF",
+      "length": 22,
+      "occurrences": 2,
+      "first_source": "Barnabas-IT block 12 quarter 4 — rissusoitato altri predichanano",
+      "hybrid": {
+       "verbatim_share": "1/2 occurrences on one identical word-core",
+       "chance_share": {
+        "expected_colliding_pairs_at_L": 0.0,
+        "letter_shuffle_max": 0,
+        "word_shuffle_max": 0
+       },
+       "residue_occurrences": 1,
+       "residue_faces": false
+      }
+     }
+    ]
+   },
+   "built": false
+  }
+ ],
+ "built_units": [],
+ "key_units": [],
+ "notfreq_units": [],
+ "musical_units": [
+  "Barnabas-IT block 1",
+  "Barnabas-IT block 2",
+  "Barnabas-IT block 3",
+  "Barnabas-IT block 4",
+  "Barnabas-IT block 5",
+  "Barnabas-IT block 6",
+  "Barnabas-IT block 7",
+  "Barnabas-IT block 8",
+  "Barnabas-IT block 9",
+  "Barnabas-IT block 10",
+  "Barnabas-IT block 11",
+  "Barnabas-IT block 12"
+ ],
+ "survivors": [
+  {
+   "unit": "Barnabas-IT block 1",
+   "phrase": "BBCCGFCEB",
+   "length": 9,
+   "occurrences": 17,
+   "first_source": "Barnabas-IT block 1 quarter 1 — Bissposero",
+   "hybrid": {
+    "verbatim_share": "9/17 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 38.19,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 13
+    },
+    "residue_occurrences": 8,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 1",
+   "phrase": "AABBDBCCEBBCFBDBAD",
+   "length": 18,
+   "occurrences": 5,
+   "first_source": "Barnabas-IT block 1 quarter 2 — habi missericordia di",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 1",
+   "phrase": "ABBDBCCEBBCFBDBA",
+   "length": 16,
+   "occurrences": 6,
+   "first_source": "Barnabas-IT block 1 quarter 2 — habi missericordia",
+   "hybrid": {
+    "verbatim_share": "4/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 2",
+   "phrase": "BBCCGFCEBECC",
+   "length": 12,
+   "occurrences": 13,
+   "first_source": "Barnabas-IT block 2 quarter 1 — Bisspose iessa",
+   "hybrid": {
+    "verbatim_share": "9/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.13,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 2",
+   "phrase": "BBCCGFCEBE",
+   "length": 10,
+   "occurrences": 14,
+   "first_source": "Barnabas-IT block 2 quarter 1 — Bisspose iessa",
+   "hybrid": {
+    "verbatim_share": "9/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 5.24,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 9
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 2",
+   "phrase": "BBCCGFCEB",
+   "length": 9,
+   "occurrences": 26,
+   "first_source": "Barnabas-IT block 2 quarter 1 — Bisspose iessa",
+   "hybrid": {
+    "verbatim_share": "14/26 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 32.77,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 12,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 2",
+   "phrase": "BCCGFCEBECC",
+   "length": 11,
+   "occurrences": 14,
+   "first_source": "Barnabas-IT block 2 quarter 1 — Bisspose iessa",
+   "hybrid": {
+    "verbatim_share": "0/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.84,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 9
+    },
+    "residue_occurrences": 14,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 2",
+   "phrase": "BCCGFCEBE",
+   "length": 9,
+   "occurrences": 15,
+   "first_source": "Barnabas-IT block 2 quarter 1 — Bisspose iessa",
+   "hybrid": {
+    "verbatim_share": "0/15 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 32.77,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 15,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 2",
+   "phrase": "CGFCEBECC",
+   "length": 9,
+   "occurrences": 15,
+   "first_source": "Barnabas-IT block 2 quarter 1 — Bisspose iessa",
+   "hybrid": {
+    "verbatim_share": "0/15 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 32.77,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 15,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 2",
+   "phrase": "AFBEEEBBDACAE",
+   "length": 13,
+   "occurrences": 13,
+   "first_source": "Barnabas-IT block 2 quarter 1 — dicho in uerita che",
+   "hybrid": {
+    "verbatim_share": "12/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 2",
+   "phrase": "AFBEEEBBDA",
+   "length": 10,
+   "occurrences": 15,
+   "first_source": "Barnabas-IT block 2 quarter 1 — dicho in uerita",
+   "hybrid": {
+    "verbatim_share": "13/15 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 5.24,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 9
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 2",
+   "phrase": "FBBCCGFCEB",
+   "length": 10,
+   "occurrences": 10,
+   "first_source": "Barnabas-IT block 2 quarter 1 — maestro rissposero",
+   "hybrid": {
+    "verbatim_share": "7/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 5.24,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 9
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 2",
+   "phrase": "FBBCCGFCE",
+   "length": 9,
+   "occurrences": 15,
+   "first_source": "Barnabas-IT block 2 quarter 1 — maestro rissposero",
+   "hybrid": {
+    "verbatim_share": "12/15 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 32.77,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 2",
+   "phrase": "BADBCCEBBCAFBDBADBC",
+   "length": 19,
+   "occurrences": 2,
+   "first_source": "Barnabas-IT block 2 quarter 2 — abia misserichordia disse",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 2",
+   "phrase": "BADBCCEBBCAFBDBA",
+   "length": 16,
+   "occurrences": 4,
+   "first_source": "Barnabas-IT block 2 quarter 2 — abia misserichordia",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 2",
+   "phrase": "CEBBCAFBDBA",
+   "length": 11,
+   "occurrences": 10,
+   "first_source": "Barnabas-IT block 2 quarter 2 — misserichordia",
+   "hybrid": {
+    "verbatim_share": "0/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.84,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 9
+    },
+    "residue_occurrences": 10,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 3",
+   "phrase": "BFEEBBCCGFCEBECCECFE",
+   "length": 20,
+   "occurrences": 2,
+   "first_source": "Barnabas-IT block 3 quarter 1 — horatione Bisspose iessn considerate",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 3",
+   "phrase": "BBCCGFCEBECCEBFEBDBC",
+   "length": 20,
+   "occurrences": 2,
+   "first_source": "Barnabas-IT block 3 quarter 3 — Bisspose iessu io ui dicbo",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 3",
+   "phrase": "BBCCGFCEB",
+   "length": 9,
+   "occurrences": 13,
+   "first_source": "Barnabas-IT block 3 quarter 1 — Bisspose iessn",
+   "hybrid": {
+    "verbatim_share": "8/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 35.54,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 5,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 3",
+   "phrase": "BDBCAFBEEEBBDACA",
+   "length": 16,
+   "occurrences": 6,
+   "first_source": "Barnabas-IT block 3 quarter 2 — ui dicho in uerita che",
+   "hybrid": {
+    "verbatim_share": "5/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 3",
+   "phrase": "DBCAFBEEEBBDACA",
+   "length": 15,
+   "occurrences": 7,
+   "first_source": "Barnabas-IT block 3 quarter 2 — dicho in uerita che",
+   "hybrid": {
+    "verbatim_share": "6/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 3",
+   "phrase": "AEDACAFDEDFAEEFEDBFDBDB",
+   "length": 23,
+   "occurrences": 2,
+   "first_source": "Barnabas-IT block 3 quarter 1 — he machometo he nontio di dig'",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 3",
+   "phrase": "CCABFEBDBCAFBEEEBBDA",
+   "length": 20,
+   "occurrences": 2,
+   "first_source": "Barnabas-IT block 3 quarter 3 — iessa io ni dicho in nerita",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 4",
+   "phrase": "BAABBDBCCEBBCAFBDBACFGBADB",
+   "length": 26,
+   "occurrences": 2,
+   "first_source": "Barnabas-IT block 4 quarter 2 — nosstri habi misseri choidia sopra di",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 4",
+   "phrase": "BAABBDBCCEBBCAFBDBACFGBA",
+   "length": 24,
+   "occurrences": 3,
+   "first_source": "Barnabas-IT block 4 quarter 2 — nosstri habi misseri choidia sopra",
+   "hybrid": {
+    "verbatim_share": "1/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 4",
+   "phrase": "EBBCAFBDBA",
+   "length": 10,
+   "occurrences": 11,
+   "first_source": "Barnabas-IT block 4 quarter 1 — misserichordia",
+   "hybrid": {
+    "verbatim_share": "0/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 6.03,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 11,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 4",
+   "phrase": "DBGADBBEFCCDBBAABBDBCCEBBCAFBDBACFGBA",
+   "length": 37,
+   "occurrences": 2,
+   "first_source": "Barnabas-IT block 4 quarter 2 — di pa dri nosstri habi misseri choidia sopra",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 5",
+   "phrase": "GFDEEDEAEDBCCEBBCAFBDBFCCF",
+   "length": 26,
+   "occurrences": 2,
+   "first_source": "Barnabas-IT block 5 quarter 3 — potente he misserichordiosso",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 5",
+   "phrase": "CGFCEBECC",
+   "length": 9,
+   "occurrences": 16,
+   "first_source": "Barnabas-IT block 5 quarter 2 — Sisspose iessu",
+   "hybrid": {
+    "verbatim_share": "0/16 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 36.66,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 15
+    },
+    "residue_occurrences": 16,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 5",
+   "phrase": "DBCCEBBCAFBDBADBD",
+   "length": 17,
+   "occurrences": 4,
+   "first_source": "Barnabas-IT block 5 quarter 2 — misserichordia di dig",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 5",
+   "phrase": "DBCCEBBCAFBDB",
+   "length": 13,
+   "occurrences": 15,
+   "first_source": "Barnabas-IT block 5 quarter 2 — misserichordia",
+   "hybrid": {
+    "verbatim_share": "0/15 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 15,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 5",
+   "phrase": "CEBBCAFBDB",
+   "length": 10,
+   "occurrences": 16,
+   "first_source": "Barnabas-IT block 5 quarter 2 — misserichordia",
+   "hybrid": {
+    "verbatim_share": "0/16 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 5.9,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 15
+    },
+    "residue_occurrences": 16,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 6",
+   "phrase": "ECBCDEEDBCAFDFDBGFBDA",
+   "length": 21,
+   "occurrences": 2,
+   "first_source": "Barnabas-IT block 6 quarter 1 — che si smentichomo di portare",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 6",
+   "phrase": "BCGFEDBFB",
+   "length": 9,
+   "occurrences": 22,
+   "first_source": "Barnabas-IT block 6 quarter 1 — il pontifice",
+   "hybrid": {
+    "verbatim_share": "21/22 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 35.26,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 6",
+   "phrase": "BBCCGFCEBECC",
+   "length": 12,
+   "occurrences": 10,
+   "first_source": "Barnabas-IT block 6 quarter 1 — Bisspose iessa",
+   "hybrid": {
+    "verbatim_share": "6/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.15,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 8
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 6",
+   "phrase": "BBCCGFCEB",
+   "length": 9,
+   "occurrences": 19,
+   "first_source": "Barnabas-IT block 6 quarter 1 — Risspose il",
+   "hybrid": {
+    "verbatim_share": "9/19 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 35.26,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 14
+    },
+    "residue_occurrences": 10,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 6",
+   "phrase": "BBCCGFCE",
+   "length": 8,
+   "occurrences": 25,
+   "first_source": "Barnabas-IT block 6 quarter 1 — Risspose",
+   "hybrid": {
+    "verbatim_share": "13/25 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 219.1,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 24
+    },
+    "residue_occurrences": 12,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 7",
+   "phrase": "GEBCAEBEEEBBDAFGEBE",
+   "length": 19,
+   "occurrences": 2,
+   "first_source": "Barnabas-IT block 7 quarter 1 — perche in nerita ogninno",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 7",
+   "phrase": "BBCCGFCEB",
+   "length": 9,
+   "occurrences": 21,
+   "first_source": "Barnabas-IT block 7 quarter 1 — Bisspose iessa",
+   "hybrid": {
+    "verbatim_share": "8/21 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 36.17,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 16
+    },
+    "residue_occurrences": 13,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 7",
+   "phrase": "BBCCGFCE",
+   "length": 8,
+   "occurrences": 26,
+   "first_source": "Barnabas-IT block 7 quarter 1 — Bisspose",
+   "hybrid": {
+    "verbatim_share": "12/26 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 223.57,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 25
+    },
+    "residue_occurrences": 14,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 7",
+   "phrase": "EGEBDBCCEBBCAFBDBA",
+   "length": 18,
+   "occurrences": 3,
+   "first_source": "Barnabas-IT block 7 quarter 1 — sibene per misseri chordia",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 7",
+   "phrase": "DBCCEBBCAFBDBADBD",
+   "length": 17,
+   "occurrences": 3,
+   "first_source": "Barnabas-IT block 7 quarter 1 — misseri chordia di mo",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 7",
+   "phrase": "DBCCEBBCAFBDB",
+   "length": 13,
+   "occurrences": 10,
+   "first_source": "Barnabas-IT block 7 quarter 1 — misseri chordia",
+   "hybrid": {
+    "verbatim_share": "0/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 8
+    },
+    "residue_occurrences": 10,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 7",
+   "phrase": "DBCCEBBCAFB",
+   "length": 11,
+   "occurrences": 11,
+   "first_source": "Barnabas-IT block 7 quarter 1 — misseri chordia",
+   "hybrid": {
+    "verbatim_share": "0/11 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.95,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 9
+    },
+    "residue_occurrences": 11,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 7",
+   "phrase": "CEBBCAFBDBA",
+   "length": 11,
+   "occurrences": 10,
+   "first_source": "Barnabas-IT block 7 quarter 1 — misseri chordia",
+   "hybrid": {
+    "verbatim_share": "0/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.95,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 9
+    },
+    "residue_occurrences": 10,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 7",
+   "phrase": "CEBBCAFBDB",
+   "length": 10,
+   "occurrences": 12,
+   "first_source": "Barnabas-IT block 7 quarter 1 — misseri chordia",
+   "hybrid": {
+    "verbatim_share": "0/12 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 5.85,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 12,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 7",
+   "phrase": "CAEGEBDBCCEBBCAFBDBA",
+   "length": 20,
+   "occurrences": 2,
+   "first_source": "Barnabas-IT block 7 quarter 3 — che per misserichordia",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 8",
+   "phrase": "DBCCEBBCAFBDBA",
+   "length": 14,
+   "occurrences": 4,
+   "first_source": "Barnabas-IT block 8 quarter 1 — misserichordia",
+   "hybrid": {
+    "verbatim_share": "3/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 8",
+   "phrase": "CEBBCAFBDBA",
+   "length": 11,
+   "occurrences": 6,
+   "first_source": "Barnabas-IT block 8 quarter 1 — misserichordia",
+   "hybrid": {
+    "verbatim_share": "0/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.99,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 6,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 8",
+   "phrase": "CEBBCAFBDB",
+   "length": 10,
+   "occurrences": 7,
+   "first_source": "Barnabas-IT block 8 quarter 1 — misserichordia",
+   "hybrid": {
+    "verbatim_share": "0/7 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 6.14,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 6
+    },
+    "residue_occurrences": 7,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 8",
+   "phrase": "ACBACAEBGBECCEEG",
+   "length": 16,
+   "occurrences": 3,
+   "first_source": "Barnabas-IT block 8 quarter 1 — alia chni pressenza",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 9",
+   "phrase": "EBCCAFBEEFCCDBF",
+   "length": 15,
+   "occurrences": 3,
+   "first_source": "Barnabas-IT block 9 quarter 1 — chusstodite il chore uosstro",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 9",
+   "phrase": "BCCGFCCEBECC",
+   "length": 12,
+   "occurrences": 8,
+   "first_source": "Barnabas-IT block 9 quarter 3 — Bissposse iessa",
+   "hybrid": {
+    "verbatim_share": "0/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.15,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 8,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 9",
+   "phrase": "EBCGBFEBEEA",
+   "length": 11,
+   "occurrences": 8,
+   "first_source": "Barnabas-IT block 9 quarter 2 — Bisspoee il giouine hor",
+   "hybrid": {
+    "verbatim_share": "5/8 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.9,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 7
+    },
+    "residue_occurrences": 3,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 9",
+   "phrase": "BEDEBCCDBAEC",
+   "length": 12,
+   "occurrences": 6,
+   "first_source": "Barnabas-IT block 9 quarter 1 — Be de issdraelle",
+   "hybrid": {
+    "verbatim_share": "4/6 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.15,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 9",
+   "phrase": "DEBCCDBAECCE",
+   "length": 12,
+   "occurrences": 10,
+   "first_source": "Barnabas-IT block 9 quarter 1 — de issdraelle",
+   "hybrid": {
+    "verbatim_share": "8/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.15,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 5
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 9",
+   "phrase": "CGFCCEBCGBFEBEEAFFBADECCF",
+   "length": 25,
+   "occurrences": 2,
+   "first_source": "Barnabas-IT block 9 quarter 2 — Bissposse il giouine ho fratello",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 9",
+   "phrase": "CGFCCEBCGBFEBEEA",
+   "length": 16,
+   "occurrences": 3,
+   "first_source": "Barnabas-IT block 9 quarter 2 — Bissposse il giouine andiamo",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 10",
+   "phrase": "DFBBCCGFCEBFCBDBCCEGFCBC",
+   "length": 24,
+   "occurrences": 3,
+   "first_source": "Barnabas-IT block 10 quarter 1 — tatto rissposero li dissepoli si",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 10",
+   "phrase": "BBCCGFCCEBECC",
+   "length": 13,
+   "occurrences": 10,
+   "first_source": "Barnabas-IT block 10 quarter 1 — Bissposse iessu",
+   "hybrid": {
+    "verbatim_share": "9/10 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 8
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 10",
+   "phrase": "BBCCGFCCEB",
+   "length": 10,
+   "occurrences": 13,
+   "first_source": "Barnabas-IT block 10 quarter 1 — Bissposse iessu",
+   "hybrid": {
+    "verbatim_share": "9/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 5.66,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 12
+    },
+    "residue_occurrences": 4,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 10",
+   "phrase": "FBEEDBFACBACAEBGBECCEEG",
+   "length": 23,
+   "occurrences": 2,
+   "first_source": "Barnabas-IT block 10 quarter 1 — Vine dio alia chui pressenza",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 10",
+   "phrase": "CAGBEDECCDBEADBFEE",
+   "length": 18,
+   "occurrences": 3,
+   "first_source": "Barnabas-IT block 10 quarter 1 — la pre desstinatione",
+   "hybrid": {
+    "verbatim_share": "2/3 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 2
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 10",
+   "phrase": "GBEDECCDBEADBFEE",
+   "length": 16,
+   "occurrences": 5,
+   "first_source": "Barnabas-IT block 10 quarter 1 — pre desstinatione",
+   "hybrid": {
+    "verbatim_share": "4/5 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 4
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 10",
+   "phrase": "DBEADBFE",
+   "length": 8,
+   "occurrences": 18,
+   "first_source": "Barnabas-IT block 10 quarter 1 — desstinatione",
+   "hybrid": {
+    "verbatim_share": "0/18 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 218.63,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 17
+    },
+    "residue_occurrences": 18,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 10",
+   "phrase": "GBEDECDBEADBFE",
+   "length": 14,
+   "occurrences": 9,
+   "first_source": "Barnabas-IT block 10 quarter 1 — predestinatione",
+   "hybrid": {
+    "verbatim_share": "0/9 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 8
+    },
+    "residue_occurrences": 9,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 10",
+   "phrase": "CEDBEEEDABEECCEDF",
+   "length": 17,
+   "occurrences": 4,
+   "first_source": "Barnabas-IT block 10 quarter 1 — pole dinentaie elleto",
+   "hybrid": {
+    "verbatim_share": "2/4 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 3
+    },
+    "residue_occurrences": 2,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 11",
+   "phrase": "DBCCEBBCAFBDB",
+   "length": 13,
+   "occurrences": 12,
+   "first_source": "Barnabas-IT block 11 quarter 1 — misserichordia",
+   "hybrid": {
+    "verbatim_share": "0/12 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.02,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 10
+    },
+    "residue_occurrences": 12,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 11",
+   "phrase": "CCEBBCAFBDB",
+   "length": 11,
+   "occurrences": 13,
+   "first_source": "Barnabas-IT block 11 quarter 1 — misserichordia",
+   "hybrid": {
+    "verbatim_share": "0/13 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.93,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 11
+    },
+    "residue_occurrences": 13,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 11",
+   "phrase": "CEBBCAFBDB",
+   "length": 10,
+   "occurrences": 14,
+   "first_source": "Barnabas-IT block 11 quarter 1 — misserichordia",
+   "hybrid": {
+    "verbatim_share": "0/14 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 5.78,
+     "letter_shuffle_max": 2,
+     "word_shuffle_max": 13
+    },
+    "residue_occurrences": 14,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 11",
+   "phrase": "EBBCAFBDB",
+   "length": 9,
+   "occurrences": 17,
+   "first_source": "Barnabas-IT block 11 quarter 1 — misserichordia",
+   "hybrid": {
+    "verbatim_share": "0/17 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 35.93,
+     "letter_shuffle_max": 3,
+     "word_shuffle_max": 15
+    },
+    "residue_occurrences": 17,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 11",
+   "phrase": "BBCAFBDB",
+   "length": 8,
+   "occurrences": 19,
+   "first_source": "Barnabas-IT block 11 quarter 1 — misserichordia",
+   "hybrid": {
+    "verbatim_share": "0/19 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 223.24,
+     "letter_shuffle_max": 4,
+     "word_shuffle_max": 17
+    },
+    "residue_occurrences": 19,
+    "residue_faces": true
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 12",
+   "phrase": "FGEBEEFCAECAFEDADBEEBA",
+   "length": 22,
+   "occurrences": 2,
+   "first_source": "Barnabas-IT block 12 quarter 2 — ogniuno che chon taminera",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  },
+  {
+   "unit": "Barnabas-IT block 12",
+   "phrase": "BDADFACDBBGBEDBCAAEAEF",
+   "length": 22,
+   "occurrences": 2,
+   "first_source": "Barnabas-IT block 12 quarter 4 — rissusoitato altri predichanano",
+   "hybrid": {
+    "verbatim_share": "1/2 occurrences on one identical word-core",
+    "chance_share": {
+     "expected_colliding_pairs_at_L": 0.0,
+     "letter_shuffle_max": 0,
+     "word_shuffle_max": 0
+    },
+    "residue_occurrences": 1,
+    "residue_faces": false
+   }
+  }
+ ],
+ "verdict": "UNBUILT as a hidden ABC tune (arm1_order)"
+}

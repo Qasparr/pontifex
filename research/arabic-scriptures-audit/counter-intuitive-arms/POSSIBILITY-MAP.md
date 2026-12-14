@@ -160,9 +160,9 @@ Commissioned as a separate strike (the Vowel Circles, circling the Cleopatra 5: 
 
 | # | Blob (by name) | Layer that reveals it | Tongue | Seat it would take |
 |---|---|---|---|---|
-| F-1 | The Gospel of Barnabas — the Italian manuscript text (Vienna, ÖNB Cod. 2662) | Latin-filter row / Latin corpora | Italian | The native Latin bases at stations I–XI entire; the seated blob is Ragg's 1907 English, a witness layer |
+| F-1 | The Gospel of Barnabas — the Italian manuscript text (Vienna, ÖNB Cod. 2662) | Latin-filter row / Latin corpora | Italian | **TAKEN/COMPLETE 2026-12-14** — Europe Source 5 (`europe-traditions-audit/latin-relay-picatrix-barnabas/`): Italian seated from Ragg 1907 PD parallel text (81,876 words), ORDER Italian-21 + VALUE Agrippa-DERIVED + filter + ordinal UNBUILT entire, max TVD 0.0338. Prior form preserved: the seated blob was Ragg's 1907 English, a witness layer |
 | F-2 | The Picatrix — Ritter's Arabic text of the Ghayat al-Hakim | Latin corpora | Arabic | The native Arabic bases, stations I–XI (stands NOT REACHED) |
-| F-3 | The Picatrix — Pingree's Latin edition | Latin corpora | Latin | The native Latin bases, stations I–XI (stands NOT REACHED) |
+| F-3 | The Picatrix — Pingree's Latin edition | Latin corpora | Latin | **TAKEN 2026-12-14 as far as law allows** — Europe Source 5: claims/Pontifex/TABVLA/reception weighed entire; native Latin ABC corpus NOT-SEATED at copyright coordinate (Pingree 1986 © Warburg, no PD Latin transcription reached; reasoning+proof+falsifier in CORPUS-SEAT §II, LR-18 FAILS). Remainder queued QB5-4 (PD MS transcription or licence). Prior form preserved: stands NOT REACHED |
 | F-4 | Shams al-Ma'arif — a clean, non-OCR witness of the printed Kubra | Native Arabic arms | Arabic | The same seats as the OCR blob, without the corruption coordinate |
 | F-5 | The Hadith — the other five of the Six Books (Muslim, Abu Dawud, al-Tirmidhi, al-Nasa'i, Ibn Majah) and the Four Books (al-Kafi and its companions) | Native Arabic arms | Arabic | Stations I–XI per book; the program seated Bukhari entire only |
 | F-6 | The Nag Hammadi codices — the 51 tractates beyond the Gospel of Thomas | Native Coptic arms | Coptic | Stations I–XI per tractate; Thomas alone was processed to a corpus |
