@@ -38,7 +38,8 @@ for line in md.splitlines():
     else:
         pdf.set_font("DejaVu", "", 10.5)
         pdf.multi_cell(0, 6, line, new_x=XPos.LMARGIN, new_y=YPos.NEXT)
-for p in ["PLATE-I-THE-SEATS.png", "PLATE-II-TABVLA.png"]:
+import glob
+for p in ["PLATE-I-THE-SEATS.png", "PLATE-II-TABVLA.png"] + sorted(os.path.basename(x) for x in glob.glob(os.path.join(HERE,"plates","PLATE-51-*.png"))):
     pdf.add_page(); pdf.image(os.path.join(HERE, "plates", p), x=15, w=180)
 out = os.path.join(HERE, "THE-51-BANK-THESIS-MAGVS.pdf")
 pdf.output(out); print(out, pdf.page_no(), "pages")

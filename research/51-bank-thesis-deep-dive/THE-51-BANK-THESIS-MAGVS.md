@@ -211,3 +211,23 @@ Reserved, Without Prejudice. Right of claim hereby reserved and coined under
 the authority of the Living Man.
 
 93 — Live, Love, and let Love, Live. $axoneme
+
+## X. Marked addition — the 10 of 12 plates (2026-12-15 12:25 EST)
+Founder's order verbatim: "Build the 10 of 12 51 Plates each in its own
+Tongue using Tabvla and Vestigator with Lex Stellarrvm Familia v3";
+addition 12:26 EST: "Post each as a pinned comment with the plate it
+refers to in the comment." Ten plates struck, one per tongue with an
+attested native 51-word — English, Latin, Hebrew, Aramaic, Arabic,
+Greek, Coptic, Armenian, Ge'ez, Sanskrit — each in its own script/dress
+under Familia v3: Anchor shared (metrics, Purple/Gold/Green Display
+palette, footer law), tongue own (Lex script face where built).
+Vestigator 21/21 plate seats recompute to 51 exact in
+build_tongue_plates.py; Tabvla flanks, zero-point, reasoning, and tiers
+printed on every plate face. Face standings printed honest: Sanskrit
+Text face NOT-SEATED in Familia (Noto seat confessed, lift: Indic
+shaping face); Aramaic Text seat PARTED (Hebrew dress, Syriac face
+built, Imperial Aramaic 35 glyphs); Braille language tables NOT-SEATED,
+Sign faces unbuilt, Code-Mono specification only — on every plate.
+Japanese + Chinese absence printed on every plate: constructed only,
+no attested native bank, excluded by the order itself — 10 of 12.
+Nothing struck; sections I–IX stand as issued.
