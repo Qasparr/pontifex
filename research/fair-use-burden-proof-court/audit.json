@@ -16,9 +16,29 @@
     "CENTERPIECE": 103,
     "BURDEN": 64,
     "PROOF": 70,
-    "GATE": 33
+    "GATE": 33,
+    "MARTIAN": 76,
+    "MARIN": 55,
+    "OBJECT": 55,
+    "MARS": 51,
+    "MELANATED": 75,
+    "ANT": 35,
+    "VEHICLE": 64
   },
-  "vestigator": "7/7 Tabvla seats recompute exact; claim tally 14 exact",
+  "vestigator": "14/14 Tabvla seats recompute exact; claim tallies 14 + 12 exact",
+  "marked_addition_2026_12_15_1253": {
+    "claims_frozen": 12,
+    "verdicts": {
+      "VERIFIED": 5,
+      "DESCRIBED": 1,
+      "NOT-SEATED": 3,
+      "FAILS": 3
+    },
+    "word_seat": "MARIN frame 55; MARVIN 77 = frame+V22; MARTIAN 76 = frame+T20+A1; divergence 1",
+    "mother_vowels": "anchor-only A/I both, no departure, no traversal, final N anchor; V-as-U triad correspondence",
+    "provenance": "Jones 1948 unnamed, Marvin named 1979; Mars helmet/skirt attested; ant-black attested; melanated intent NOT-SEATED; Mars-symbol-on-costume NOT-SEATED",
+    "gate": "centerpiece/HNIC/mascot holds; proportionate decoding object conditionally liftable; word-only open"
+  },
   "boundary": {
     "open": [
       "name",

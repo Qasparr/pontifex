@@ -38,6 +38,14 @@ TABVLA = {
     "BURDEN": 64,
     "PROOF": 70,
     "GATE": 33,
+    # Marked addition 2026-12-15 12:53 EST, Marvin clue court:
+    "MARTIAN": 76,      # flank seat, divergence 1 from MARVIN, never rounded
+    "MARIN": 55,        # shared ordered frame of MARVIN/MARTIAN
+    "OBJECT": 55,       # object-examined office, equal to frame, correspondence
+    "MARS": 51,         # the Bank seat
+    "MELANATED": 75,    # founder reading of the black face, weighed not crowned
+    "ANT": 35,          # Jones record reading, ant-black
+    "VEHICLE": 64,      # vehicle office, boundary against OBJECT
 }
 for word, expected in TABVLA.items():
     got = weigh(word)
@@ -45,6 +53,8 @@ for word, expected in TABVLA.items():
 
 CLAIMS = {"VERIFIED": 6, "PARTED": 3, "DESCRIBED": 1, "NOT-SEATED": 1, "FAILS": 3}
 assert sum(CLAIMS.values()) == 14, "claim tally parts"
+ADDITION_CLAIMS = {"VERIFIED": 5, "DESCRIBED": 1, "NOT-SEATED": 3, "FAILS": 3}
+assert sum(ADDITION_CLAIMS.values()) == 12, "addition tally parts"
 
 audit = {
     "instrument": "THE FAIR USE BURDEN-OF-PROOF COURT — MAGVS",
@@ -52,7 +62,14 @@ audit = {
     "claims_frozen": 14,
     "verdicts": CLAIMS,
     "tabvla_ordinal": TABVLA,
-    "vestigator": "7/7 Tabvla seats recompute exact; claim tally 14 exact",
+    "vestigator": "14/14 Tabvla seats recompute exact; claim tallies 14 + 12 exact",
+    "marked_addition_2026_12_15_1253": {
+        "claims_frozen": 12, "verdicts": ADDITION_CLAIMS,
+        "word_seat": "MARIN frame 55; MARVIN 77 = frame+V22; MARTIAN 76 = frame+T20+A1; divergence 1",
+        "mother_vowels": "anchor-only A/I both, no departure, no traversal, final N anchor; V-as-U triad correspondence",
+        "provenance": "Jones 1948 unnamed, Marvin named 1979; Mars helmet/skirt attested; ant-black attested; melanated intent NOT-SEATED; Mars-symbol-on-costume NOT-SEATED",
+        "gate": "centerpiece/HNIC/mascot holds; proportionate decoding object conditionally liftable; word-only open",
+    },
     "boundary": {
         "open": ["name", "reference", "citation", "criticism", "idea of a Martian commander",
                  "original Heru-Ra-Ha figure"],
@@ -147,7 +164,16 @@ for line in md.splitlines():
     else:
         pdf.set_font("DejaVu", "", 10.5)
         pdf.multi_cell(0, 6, line, new_x=XPos.LMARGIN, new_y=YPos.NEXT)
-for p in ["PLATE-I-THE-BOUNDARY.png", "PLATE-II-FACTORS-TABVLA.png"]:
+plate("PLATE-III-MARVIN-CLUE.png", "PLATE III — THE MARVIN CLUE, MARKED ADDITION", [
+    ("HOLDS", GREEN, "MARIN frame 55 = OBJECT 55", "MARVIN 77, MARTIAN 76, divergence 1. Anchor vowels only, final N anchor. Correspondence tier."),
+    ("HOLDS", GREEN, "Mars design attested, Jones record", "Tufted helmet of Mars, metal skirt, ant-black face, no mouth. Named Marvin only in 1979."),
+    ("PARTS", RED, "Melanated intent NOT-SEATED", "Black face true; creator record says ant-black. Reading stands as founder decoding, lift printed."),
+    ("PARTS", RED, "Probably not yours FAILS on proof", "Elements free; selection and arrangement protectable. Warner studio character from birth, 1948."),
+    ("NARROWS", GOLD, "Object examined: gate narrows", "Proportionate decoding plate conditionally liftable. Campbell target, Warhol conjure-up, Suntrust."),
+    ("HOLDS", RED, "Centerpiece / HNIC vehicle: gate holds", "Purpose is factor one, not definition. No formula seats fair use in advance."),
+], "MARS 51 · MELANATED 75 · ANT 35 · VEHICLE 64 against OBJECT 55")
+
+for p in ["PLATE-I-THE-BOUNDARY.png", "PLATE-II-FACTORS-TABVLA.png", "PLATE-III-MARVIN-CLUE.png"]:
     pdf.add_page(); pdf.image(os.path.join(PLATES, p), x=15, w=180)
 out = os.path.join(HERE, "THE-FAIR-USE-BURDEN-OF-PROOF-COURT-MAGVS.pdf")
 pdf.output(out)

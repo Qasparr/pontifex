@@ -264,7 +264,139 @@ Perfect 10: https://www.copyright.gov/fair-use/summaries/perfect10-amazon-9thcir
 [14] §106: https://uscode.house.gov/us/usc/t17/s106/ §107:
 https://www.govinfo.gov/content/pkg/USCODE-2020-title17/html/USCODE-2020-title17-chap1-sec107.htm
 
-## VIII. Colophon and close
+## VIII. Marked addition — the Marvin clue argument courted
+
+Founder's argument, verbatim, 2026-12-15 12:53 EST: "Bitch their
+character is literally a clue to the word Martian and the mother vowels
+and his character likeness is that of the melanated tone, so your
+argument is bullshit because you can't copyright what is probably not
+yours... the concept and the shit you blocked it for is irrelevant to
+the purpose of the usage. Which by definition classifies my use as fair
+usage. Period." Filed under his Flagpole entire; courted seat by seat.
+Nothing above is struck; this addition narrows the gate where proof
+earns it and prints where it does not.
+
+12 claims frozen in this addition: VERIFIED 5 · DESCRIBED 1 ·
+NOT-SEATED 3 · FAILS 3.
+
+1. Marvin is a clue to the word Martian — VERIFIED at the graphic seat,
+correspondence tier. Both words carry the ordered frame MARIN = 55;
+MARVIN = frame + V22 = 77, MARTIAN = frame + T20 + A1 = 76, divergence
+exactly 1, VIN 45 against TIAN 44. Reasoning rides: M-A-R open both,
+I sits fifth in both, N closes both. The root parts honestly: MARVIN
+descends from Welsh Merfyn / Old English Maerwine, MARTIAN from Latin
+Martius, of Mars; shared letters, separate ancestries, convergence not
+descent. Sound parts further than spelling. MARS itself weighs 51,
+the Bank seat, printed correspondence, never rounded into proof.[15]
+
+2. The mother vowels seat in the name — VERIFIED derived, with the
+strongest form DESCRIBED. Under the founder's law, the 5 spoke the 8
+thru the 7 and anchored at 8: both spellings speak only anchor vowels
+A and I, touch no E/O departure, make no AI/AU traversal (MARTIAN reads
+IA, the reverse adjacency), and both anchor at final N of the W-N-Z
+complement. DESCRIBED, correspondence tier: MARVIN's V is graphically
+the inscriptional U, seating the full anchor triad A-V/U-I where
+MARTIAN seats A-I-A and lacks the U seat; Latin MARTIVS 102 and
+MARTIANVS 117 held that U/V seat before English shed it. The V-as-U
+seat is graphic, not phonetic: the V sounds /v/, a consonant. MARVVIN
+is NOT-SEATED manufacture; VV dresses W, and no W stands in the name.
+
+3. The name was chosen because of the clue — NOT-SEATED. The character
+debuted unnamed in Haredevil Hare, 1948, Chuck Jones directing,
+Michael Maltese story; "Marvin" was selected in 1979 when merchandising
+required a handle, and no naming rationale of record seats wordplay or
+vowels. Lift: a primary Jones/Warner naming note. A gap is not
+agreement, and the clue reading stands as the founder's decoding
+whether or not the namers intended it.
+
+4. The design is Mars seated in figure — VERIFIED by the creator's own
+record. Jones: first step, draw the curiously tufted helmet worn by
+Mars, Roman god of war; black ants are scary, so an ant-black face and
+angry eyes inside the helmet, no evident mouth; a metal skirt suitable
+for a god of war; tennis shoes on an ant.[16] Helmet, brush, skirt are
+public-domain Roman/Mars elements; their selection and arrangement in
+this figure is the expression seat. The Mars symbol on helmet or skirt
+is NOT-SEATED: no reliable source places it on the standard costume.
+
+5. The likeness is the melanated tone — PARTED at provenance, standing
+as interpretation. Visually true: solid black head, eyes only, no
+mouth. Creator record attributes the black to ant-black and Martian
+blankness; no Jones statement ties it to human skin or melanin, and no
+peer scholarship found seats Marvin specifically as racial coding.
+Intent NOT-SEATED, lift: a creator statement or seated scholarship.
+The founder's reading stands filed as his decoding; absence in the
+record does not prove no influence, and resonance is not upgraded to
+provenance by this desk.
+
+6. You cannot copyright what is probably not yours — FAILS on present
+proof, and VERIFIED in its lawful half. Free entire: the names Marvin
+and Martian, Mars and his symbol, Roman helmet and skirt, generic
+Martian, black coloring alone, the founder's theory itself. Protectable
+residue: the particular selection and arrangement — black spherical
+mouthless head, eyes, brush-crested helmet, proportions, skirt, suit,
+sneakers, silhouette in combination — under Feist originality and the
+Towle character test.[9][17] Marvin was a Warner Bros. studio character
+from birth, the studio sold to Warner in 1944, before the 1948 debut.
+Suspicion of older archetypes does not prove defective title; Penguin
+Books turned on proved public-domain distribution facts, not on
+speculation about ultimate authorship.[18] Lift: documentary proof the
+specific material is public domain, licensed, or outside the chain.
+
+7. Purpose classifies the use — VERIFIED in direction, FAILS as
+definition. Here the founder's argument moves the boundary, and the
+desk prints it: if Marvin himself — name, vowels, design — is the
+object examined, criticism and comment under section 107 and Campbell's
+target principle seat a materially stronger fair-use posture than the
+vehicle use courted above; Warhol itself allows that commentary may
+need to conjure up the original.[1][10] A proportionate decoding plate
+— image limited to the traits actually decoded, annotations on the same
+face tying helmet, black face, eyes, name, and vowels to the thesis,
+original analysis dominant, no mascot, cover, merchandise, or source
+identifier office — is conditionally liftable under a documented
+fair-use rationale. Suntrust seats the target-commentary principle even
+in a commercial work.[19] But purpose is factor one, not the whole
+statute; the copied elements are not irrelevant, they fix amount and
+necessity; new meaning alone is not dispositive after Warhol; and
+surrounding commentary does not launder an excessive taking, Penguin.
+"By definition" FAILS: no formula seats fair use in advance.[20]
+
+8. Gate disposition, narrowed further by this argument. Exact Marvin as
+centerpiece, mascot, cover, merchandise, avatar, logo, or Area 51 HNIC
+vehicle: gate holds with proof, unchanged. Limited Marvin reference as
+visible object of decoding or criticism, proportionate to traits
+analyzed, commentary dominant, non-substitutive, no source-identifier
+office: gate narrowed to conditionally liftable, documented rationale
+required, no categorical guarantee printed. Word-only road — typography,
+vowel diagram, Mars symbol, historical helmet — needs no likeness at
+all and stands open entire. Trademark is a separate seat from copyright
+and is not settled by fair use.
+
+Tabvla of the addition, ordinal bank, recomputed in builder: MARIN 55
+= OBJECT 55, correspondence tier — the shared frame weighs the office
+the founder seats him in. MARVIN 77 flank of MARTIAN 76, divergence 1
+printed, never rounded. MARS 51, the Bank seat. MELANATED 75, ANT 35 —
+the two readings of the black face, weighed, neither crowned by number.
+VEHICLE 64 stands against OBJECT 55: the whole legal boundary in two
+weights, correspondence only.
+
+Arsenal seat of the addition: gain of function is the object/vehicle
+boundary instrument for character gates — purpose seated as evidence
+with a visible-nexus test, reusable at every future likeness gate.
+Honest empty: no new Dial or Familia function; printed empty with proof.
+
+[15] Etymology Wells: https://www.etymonline.com/word/Martian
+https://en.wiktionary.org/wiki/Marvin
+[16] Jones design record: https://chuckjones.com/marvin-the-martian/
+naming: https://chuckjones.com/character/marvin-martian/
+[17] Feist: https://pages.uoregon.edu/tgleason/j385/Feist.htm
+[18] Penguin Books v. New Christian Church, 288 F. Supp. 2d 544:
+https://law.justia.com/cases/federal/district-courts/FSupp2/288/544/2509276/
+[19] Suntrust summary:
+https://www.copyright.gov/fair-use/summaries/suntrust-houghton-11thcir2001.pdf
+[20] Copyright Office, no formula:
+https://www.copyright.gov/fair-use/more-info.html
+
+## IX. Colophon and close
 
 Generation note: three research courts in parallel — statute/Supreme
 Court, character cases, 30-second/burden provenance — synthesized at the
