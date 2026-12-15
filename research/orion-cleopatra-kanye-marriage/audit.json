@@ -1,0 +1,212 @@
+{
+  "hub_spokes": {
+    "N": 0.0,
+    "NE": 45.0,
+    "E": 90.0,
+    "SE": 135.0,
+    "S": 180.0,
+    "SW": 225.0,
+    "W": 270.0,
+    "NW": 315.0
+  },
+  "compass_west": [
+    "W",
+    270.0
+  ],
+  "procyon_correction_deg": 3.2804,
+  "course_display": [
+    {
+      "course": 6,
+      "spoke": "N",
+      "azimuth_deg": 0.0,
+      "tier": "CONSTRUCTED display only \u2014 course is temporal, spoke azimuthal"
+    },
+    {
+      "course": 7,
+      "spoke": "NE",
+      "azimuth_deg": 45.0,
+      "tier": "CONSTRUCTED display only \u2014 course is temporal, spoke azimuthal"
+    },
+    {
+      "course": 8,
+      "spoke": "E",
+      "azimuth_deg": 90.0,
+      "tier": "CONSTRUCTED display only \u2014 course is temporal, spoke azimuthal"
+    },
+    {
+      "course": 9,
+      "spoke": "SE",
+      "azimuth_deg": 135.0,
+      "tier": "CONSTRUCTED display only \u2014 course is temporal, spoke azimuthal"
+    },
+    {
+      "course": 10,
+      "spoke": "S",
+      "azimuth_deg": 180.0,
+      "tier": "CONSTRUCTED display only \u2014 course is temporal, spoke azimuthal"
+    },
+    {
+      "course": 11,
+      "spoke": "SW",
+      "azimuth_deg": 225.0,
+      "tier": "CONSTRUCTED display only \u2014 course is temporal, spoke azimuthal"
+    },
+    {
+      "course": 12,
+      "spoke": "W",
+      "azimuth_deg": 270.0,
+      "tier": "CONSTRUCTED display only \u2014 course is temporal, spoke azimuthal"
+    },
+    {
+      "course": 13,
+      "spoke": "NW",
+      "azimuth_deg": 315.0,
+      "tier": "CONSTRUCTED display only \u2014 course is temporal, spoke azimuthal"
+    }
+  ],
+  "triangle_sides_deg": {
+    "Alnitak-Saiph": 7.9202,
+    "Alnitak-Rigel": 9.0423,
+    "Saiph-Rigel": 8.3337
+  },
+  "m42_center": {
+    "to_vertex_deg": {
+      "Alnitak": 3.7085,
+      "Saiph": 5.2774,
+      "Rigel": 5.8675
+    },
+    "centroid_offset_deg": 1.2358
+  },
+  "belt_plate_ly": {
+    "A_traditional_textbook": {
+      "Mintaka": 1200.0,
+      "Alnilam": 2000.0,
+      "Alnitak": 1260.0
+    },
+    "B_hipparcos_derived": {
+      "Mintaka": 915.0,
+      "Alnilam": 1340.0,
+      "Alnitak": 817.0
+    },
+    "C_gaia_era_revised": {
+      "Mintaka": 692.0,
+      "Alnilam": 1977.0,
+      "Alnitak": 1260.0
+    }
+  },
+  "belt_variance": {
+    "Mintaka": {
+      "values_ly": [
+        1200.0,
+        915.0,
+        692.0
+      ],
+      "range_ly": 508.0,
+      "mean_ly_statistic_only": 935.6667,
+      "stdev_ly": 207.9044,
+      "relative_spread": 0.5429
+    },
+    "Alnilam": {
+      "values_ly": [
+        2000.0,
+        1340.0,
+        1977.0
+      ],
+      "range_ly": 660.0,
+      "mean_ly_statistic_only": 1772.3333,
+      "stdev_ly": 305.85,
+      "relative_spread": 0.3724
+    },
+    "Alnitak": {
+      "values_ly": [
+        1260.0,
+        817.0,
+        1260.0
+      ],
+      "range_ly": 443.0,
+      "mean_ly_statistic_only": 1112.3333,
+      "stdev_ly": 208.8322,
+      "relative_spread": 0.3983
+    }
+  },
+  "clock_kahn": {
+    "ratios_seated": [
+      [
+        13,
+        8
+      ],
+      [
+        10,
+        6
+      ],
+      [
+        7,
+        4
+      ]
+    ],
+    "values": [
+      1.625,
+      1.666667,
+      1.75
+    ]
+  },
+  "mother_vowels": [
+    "A",
+    "E",
+    "I",
+    "O",
+    "U"
+  ],
+  "course_by_ast": {
+    "7": 6,
+    "8": 7,
+    "9": 9,
+    "10": 10,
+    "11": 12,
+    "12": 13,
+    "13": 12,
+    "14": 10,
+    "15": 9,
+    "16": 7,
+    "17": 6
+  },
+  "shadow_angle_deg_kalamazoo": {
+    "7": -70.09,
+    "8": -52.03,
+    "9": -36.49,
+    "10": -23.13,
+    "11": -11.21,
+    "12": 0.0,
+    "13": 11.21,
+    "14": 23.13,
+    "15": 36.49,
+    "16": 52.03,
+    "17": 70.09
+  },
+  "denunciation": {
+    "kanye": "anyekay",
+    "cleopatra": "eopatraclay",
+    "verdict": "DECODER YE: Dec 13 seat DESCRIBED; Dec 14 Pig Latin Test \u2014 decoder claim FAILS audit seat (ABC 0/48), earns Denunciation Calibration. Both printed, neither smoothed."
+  },
+  "wells": [
+    "astronomy",
+    "mythology_culture",
+    "law_locale",
+    "music_genres",
+    "classical",
+    "measurement"
+  ],
+  "inquiries_tier": "CONSTRUCTED",
+  "inquiries_original": "NOT-SEATED (lift: founder uploads original inquiries text)",
+  "sky_clock_demo": {
+    "signature": "4646c641dba790a0730d934b094af8b24c30ad6bca3c9bb86d284dc86ec9c504",
+    "verify": true,
+    "chain": [
+      true,
+      1
+    ],
+    "face_provenance": "LOW-PRECISION stdlib approximation \u2014 NOT DE421",
+    "sol_longitude_deg": 263.5153
+  },
+  "built_vs_unbuilt": "Code BUILT. Sky observation UNBUILT until a real night is logged and verified. Belt single distance UNBUILT."
+}
