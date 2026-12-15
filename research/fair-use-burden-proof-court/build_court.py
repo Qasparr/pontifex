@@ -46,6 +46,15 @@ TABVLA = {
     "MELANATED": 75,    # founder reading of the black face, weighed not crowned
     "ANT": 35,          # Jones record reading, ant-black
     "VEHICLE": 64,      # vehicle office, boundary against OBJECT
+    # Marked addition 2026-12-15 14:44 EST, Skeletor/Marvin parity court:
+    "SKELETOR": 105,    # comparator character seat
+    "MATTEL": 71,       # comparator owner seat
+    "WARNER": 79,       # owner = FAIR USE = REFERENCE = DUMBASS, correspondence
+    "DUMBASS": 79,      # caption seat of Exhibit B
+    "CONTENT": 91,      # founder's word, 91 register correspondence only
+    "CONCEPT": 76,      # concept seat = MARTIAN 76
+    "PARITY": 89,       # flank of 93 standing, never rounded
+    "MEME": 36,         # register seat
 }
 for word, expected in TABVLA.items():
     got = weigh(word)
@@ -55,6 +64,8 @@ CLAIMS = {"VERIFIED": 6, "PARTED": 3, "DESCRIBED": 1, "NOT-SEATED": 1, "FAILS": 
 assert sum(CLAIMS.values()) == 14, "claim tally parts"
 ADDITION_CLAIMS = {"VERIFIED": 5, "DESCRIBED": 1, "NOT-SEATED": 3, "FAILS": 3}
 assert sum(ADDITION_CLAIMS.values()) == 12, "addition tally parts"
+PARITY_CLAIMS = {"VERIFIED": 5, "PARTED": 3, "DESCRIBED": 1, "NOT-SEATED": 1, "FAILS": 2}
+assert sum(PARITY_CLAIMS.values()) == 12, "parity tally parts"
 
 audit = {
     "instrument": "THE FAIR USE BURDEN-OF-PROOF COURT — MAGVS",
@@ -62,7 +73,15 @@ audit = {
     "claims_frozen": 14,
     "verdicts": CLAIMS,
     "tabvla_ordinal": TABVLA,
-    "vestigator": "14/14 Tabvla seats recompute exact; claim tallies 14 + 12 exact",
+    "vestigator": "22/22 Tabvla seats recompute exact; claim tallies 14 + 12 + 12 exact",
+    "marked_addition_2026_12_15_1444_parity": {
+        "claims_frozen": 12, "verdicts": PARITY_CLAIMS,
+        "founder_point": "if they can use Skeletor for their memes. I can use Marvin for my content. Its the same fair use concept.",
+        "parity": "same section 107 test VERIFIED; B3 identical-form parity exact as equal unadjudicated risk; A never adjudicated fair use",
+        "parts": "B1 branded/bookshop-adjacent centerpiece parts at commerciality, emblem office, derivative market (Warhol/ComicMix/Griner); tolerated use != fair use/license (Wu/Petrella); Mattel inaction cannot bind Warner; no selective-enforcement defense seated",
+        "stronger": "B2 decoding object stronger than A (Campbell target, Suntrust, Walking Mountain), conditionally liftable",
+        "gate": "B3 no gate beyond A's own risk, no permission seated; B2 conditionally liftable; B1 holds with proof",
+    },
     "marked_addition_2026_12_15_1253": {
         "claims_frozen": 12, "verdicts": ADDITION_CLAIMS,
         "word_seat": "MARIN frame 55; MARVIN 77 = frame+V22; MARTIAN 76 = frame+T20+A1; divergence 1",
@@ -173,7 +192,16 @@ plate("PLATE-III-MARVIN-CLUE.png", "PLATE III — THE MARVIN CLUE, MARKED ADDITI
     ("HOLDS", RED, "Centerpiece / HNIC vehicle: gate holds", "Purpose is factor one, not definition. No formula seats fair use in advance."),
 ], "MARS 51 · MELANATED 75 · ANT 35 · VEHICLE 64 against OBJECT 55")
 
-for p in ["PLATE-I-THE-BOUNDARY.png", "PLATE-II-FACTORS-TABVLA.png", "PLATE-III-MARVIN-CLUE.png"]:
+plate("PLATE-IV-SKELETOR-MARVIN-PARITY.png", "PLATE IV — SKELETOR / MARVIN PARITY COURT", [
+    ("HOLDS", GREEN, "Same concept, same test — VERIFIED", "One statute, four factors, no meme exception, no individual discount. Founder correct at the concept seat."),
+    ("HOLDS", GREEN, "Identical form = identical score", "Meme-register Marvin scores as Anisa's Skeletor meme scores: equal unadjudicated risk, not seated permission."),
+    ("PARTS", RED, "Everyone doing it — FAILS, Griner", "8th Cir. 2024: mass noncommercial sharing is no justification for commercial meme use."),
+    ("PARTS", RED, "Tolerated is not licensed — Wu, Petrella", "Mattel silence cannot bind Warner. No selective-enforcement defense seated on these facts."),
+    ("PARTS", RED, "Branded centerpiece parts from meme", "Bookshop adjacency, emblem office, derivative market. Mattel licenses Skeletor humor to brands."),
+    ("NARROWS", GOLD, "Decoding object outranks the meme", "Marvin examined beats Skeletor as vehicle: Campbell target, Suntrust, Walking Mountain. Conditionally liftable."),
+], "WARNER 79 = FAIR USE 79 · CONTENT 91 · PARITY 89 flank")
+
+for p in ["PLATE-I-THE-BOUNDARY.png", "PLATE-II-FACTORS-TABVLA.png", "PLATE-III-MARVIN-CLUE.png", "PLATE-IV-SKELETOR-MARVIN-PARITY.png"]:
     pdf.add_page(); pdf.image(os.path.join(PLATES, p), x=15, w=180)
 out = os.path.join(HERE, "THE-FAIR-USE-BURDEN-OF-PROOF-COURT-MAGVS.pdf")
 pdf.output(out)

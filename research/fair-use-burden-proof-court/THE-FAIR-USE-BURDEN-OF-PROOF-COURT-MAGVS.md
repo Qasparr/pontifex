@@ -396,7 +396,193 @@ https://www.copyright.gov/fair-use/summaries/suntrust-houghton-11thcir2001.pdf
 [20] Copyright Office, no formula:
 https://www.copyright.gov/fair-use/more-info.html
 
-## IX. Colophon and close
+## IX. Marked addition — the Skeletor/Marvin parity court
+
+Founder's point, verbatim, 2026-12-15 14:44 EST: "Still avoided the
+point that if they can use Skeletor for their memes. I can use Marvin
+for my content. Its the same fair use concept." Filed under his
+Flagpole entire; the point is not avoided here, it is located seat by
+seat. Nothing above is struck. The comparator of record: Anisa's
+2026-12-12 post, Skeletor action-figure photograph, caption "I SEE
+WHAT THE PROBLEM IS HERE.. I'M TALKING IN ENGLISH, AND YOU'RE LISTENING
+IN DUMBASS", 193 reactions, personal register, no sale or brand of
+record; monetization, photo authorship, and figure generation remain
+NOT-SEATED, image file unretrieved (Exhibits B and C). Skeletor is
+Mattel's: Masters of the Universe toy line 1982, sculpt first,
+Filmation cartoon 1983 after — reverse of Marvin's cartoon-first
+provenance, parity holding at delineated-character protection either
+way.[21] Four uses frozen: A, Anisa's meme, Skeletor as insult
+vehicle, not object of critique; B1, exact Marvin centerpiece/HNIC
+vehicle in the branded house ecosystem with bookshop adjacency, no
+direct sale assumed; B2, proportionate Marvin decoding plate, object
+examined; B3, meme-register Marvin post identical in form to A —
+personal, noncommercial, caption vehicle, no branding or sale.
+
+12 claims frozen in this addition: VERIFIED 5 · PARTED 3 ·
+DESCRIBED 1 · NOT-SEATED 1 · FAILS 2.
+
+1. The same fair-use concept governs both — VERIFIED, and it is the
+founder's load-bearing half. One statute, section 107, four factors,
+case-specific, no meme exception and no individual discount; a Marvin
+use materially like a Skeletor use is judged by the identical test
+whoever posts it. Same concept: seated entire.
+
+2. Parity holds exact at identical form — VERIFIED. B3 scores as A
+scores, factor by factor: F1 mixed leaning adverse (noncommercial
+helps; vehicle office hurts, Campbell's satire seat, Penguin Books);
+F2 adverse both, delineated creative characters; F3 adverse both,
+whole figure, the qualitative heart, Kelly thumbnails distinguished;
+F4 favorable-to-neutral both on single-post facts. Poster identity is
+not a section 107 factor. What transfers at B3 is the same
+unadjudicated risk class — not a seated permission, because A itself
+has never been adjudicated fair use.
+
+3. Anisa's post standing proves they can use Skeletor — NOT-SEATED as
+a legal proposition, DESCRIBED as an observed post. Survival is
+compatible with fair use, license, non-detection, delayed enforcement,
+or deliberate toleration; the record selects none. No Mattel fan/meme
+permission policy was found; Mattel terms grant no license by
+implication. Lift: a Mattel policy, license, or adjudication — which
+would still seat Mattel/Skeletor only, not Warner/Marvin.
+
+4. Memes are categorically fair use — FAILS. No blanket meme
+exception exists in United States law; scholarship argues many memes
+should prevail, and argument is not adjudication. The one modern
+adjudicated meme seat, Griner v. King, 104 F.4th 1 (8th Cir. 2024),
+rejected fair use for the Success Kid meme in campaign fundraising
+and drew the line in terms: noncommercial memes are often fair use;
+commercial meme use needs a particularly compelling justification.[22]
+
+5. Everyone else is doing it, therefore covered — FAILS, in Griner's
+own words: the fact that everyone else is doing it is not a compelling
+justification, precisely because most of the billions of other uses
+were noncommercial. Mass tolerated sharing does not bridge into
+commercial or branded exploitation. This is the exact coordinate where
+the parity syllogism parts: A is noncommercial personal register; B1
+is branded, bookshop-adjacent, emblem office.
+
+6. Tolerated use equals fair use or license — FAILS as stated, the
+distinction VERIFIED. Tolerated use, Wu's term of record, is use the
+owner may know of and presently not enforce, retaining the right to
+change course; fair use is non-infringement by statute; license is
+permission granted.[23] Petrella seats the owner's prerogative: hardly
+incumbent on copyright owners to challenge each and every actionable
+infringement.[24] Mattel's own record is selective enforcement, not
+abandonment: CKY cease-and-desist, Skeletor.com enforcement, the
+Walking Mountain suit brought and lost on parody facts.[25] Cross-owner
+parity fails entire: Mattel's choices cannot waive Warner's rights in
+a different character; no privity, no shared copyright, no
+equal-treatment rule between owners.
+
+7. Selective enforcement as a defense — PARTED. No general defense
+seats: you let her do it is not a section 107 factor. Narrow equitable
+seats exist in doctrine — estoppel, acquiescence, implied license,
+laches, misuse — and none seats on these facts: estoppel needs the
+owner's misleading conduct toward this defendant plus reasonable
+detrimental reliance; laches cannot bar damages inside the limitations
+window after Petrella; implied license needs Warner conduct conveying
+consent to the founder; abandonment needs intent plus overt act, and
+copyright is not lost by failure to police. Platform differential
+treatment — A left standing, a Marvin use refused — is evidence for
+the Gate Ledger interference record, hindrance label standing; it is
+not a copyright defense against Warner. Lift: documented Warner-side
+encouragement, asset provision, or no-action assurance to the founder
+plus reliance.
+
+8. B1 parity with A — PARTED, against B1 at three seats. Commerciality:
+brand attraction, audience building, and sales-funnel adjacency are
+commercial character evidence under section 107(1) even with no direct
+sale of the plate; Warhol and ComicMix weigh same-purpose commercial
+borrowing, Griner stricter standards for commercial memes.
+Office: centerpiece/emblem taking exceeds one-off caption vehicle in
+qualitative amount, Air Pirates boundary. Market: character art and
+derivative licensing are the potential market courted, and Mattel
+proves the structure — GEICO and MoneySuperMarket licensed Skeletor
+humor under brand parameters, the fan-born Skeletor Facts meme became
+licensed Funko merchandise, Skelebration invited fan content inside a
+Mattel campaign.[26] Humor welcome under license when a brand sells
+with it: that is the B1 side of the line. Trademark risk likewise
+rises only at B1, where Marvin could read as house mark or endorsement;
+Rogers and Walking Mountain shelter critique, not emblem.
+
+9. B2 stands stronger than A — VERIFIED. The decoding plate needs no
+parity with Anisa; it outranks her seat. Marvin as object examined is
+Campbell's target principle and Suntrust's protected critique, and
+Mattel itself lost the closest toy-photograph case, Walking Mountain,
+where sold Barbie photographs parodied what Barbie embodies.[25]
+Commerciality weighs, never automatically defeats. Conditions of
+record stand: proportionate image, trait-by-trait annotation on the
+same face, analysis dominant, no mascot, cover, merchandise, avatar,
+or source-identifier office, documented rationale kept with the plate.
+Stronger, not automatically cleared; no categorical guarantee printed.
+
+10. The photograph seat — VERIFIED two layers. A figure photograph is
+a derivative work: photographer owns the photo's original aspects,
+Mattel retains sculpt and character; buying the figure owns plastic,
+not IP. If Anisa reposted another's photo she may own neither layer
+but the caption. A cartoon still removes the photographer layer and
+copies cartoon expression directly; neither road is clean by form.
+Staging that comments on the character helps factor one, Walking
+Mountain; a hero shot captioned at the reader comments on the
+audience, vehicle office, weaker under Campbell.
+
+11. The EU meme seat — PARTED. Article 17(7) of the Digital Single
+Market Directive requires Member States to protect qualifying uploads
+for quotation, criticism, review, caricature, parody, or pastiche, and
+Deckmyn seats parody evoking a work with humour or mockery under fair
+balance.[27] A real statutory seat, stronger than enforcement custom,
+for qualifying EU uploads. It is not a blanket meme right, does not
+bind Warner by Mattel's practice, and does not authorize a United
+States commercial plate because the same image could be uploaded in
+the EU.
+
+12. Gate disposition — DESCRIBED, narrowed at one seat, held at
+another. B3, meme-register Marvin identical in form to A: no desk gate
+beyond A's own unadjudicated risk, and no permission seated; parity
+exact as equal risk, equal concept, equal test. B2, decoding object:
+conditionally liftable as seated above, stronger than the meme it was
+compared against. B1, centerpiece/HNIC vehicle in branded ecosystem:
+gate holds with proof, parity failing at commercial adjacency, emblem
+office, and derivative market. Reference, citation, word-only, and
+original-figure roads remain open entire, needing no parity argument
+at all. The founder's concept seat stands verified; the categorical
+therefore-covered seat fails at Griner's coordinate. Same test;
+result does not transfer, because no result was ever seated for A.
+
+Tabvla of the addition, ordinal bank, recomputed in builder: WARNER 79
+= FAIR USE 79 = REFERENCE 79 = DUMBASS 79, correspondence tier — owner,
+doctrine, open road, and caption weigh one seat, crowning nothing.
+CONTENT 91 joins the 91 register as correspondence only. CONCEPT 76 =
+MARTIAN 76, the concept seat weighing the word itself. PARITY 89 flank
+of 93 standing, never rounded. SKELETOR 105, MATTEL 71, MEME 36,
+MARVIN 77 flank of MARTIAN 76 as before. No manufactured 93.
+
+Arsenal seat of the addition: gain of function is the
+parity-coordinate instrument — identical-form matching separated from
+upward parting (target critique) and downward parting (branded
+vehicle), with tolerated-use, selective-enforcement, and cross-owner
+seats printed; reusable at every future they-can-so-I-can gate. Honest
+empty: no new Dial or Familia function; printed empty with proof.
+
+[21] Skeletor provenance: https://en.wikipedia.org/wiki/Masters_of_the_Universe
+https://battleramblog.com/masters-of-the-universe-timeline-1979-1987/
+https://battleramblog.com/skeletor-evil-lord-of-destruction-2018/
+[22] Griner v. King: https://law.justia.com/cases/federal/appellate-courts/ca8/22-3623/22-3623-2024-06-07.html
+Copyright Office summary: https://copyright.gov/fair-use/summaries/Griner-v-King-104-F-4th-1-8th-Cir-2024.pdf
+[23] Wu, Tolerated Use: https://scholarship.law.columbia.edu/faculty_scholarship/1534/
+[24] Petrella v. MGM: https://www.law.cornell.edu/supremecourt/text/12-1315
+[25] Mattel enforcement and Walking Mountain:
+https://www.copyright.gov/fair-use/summaries/mattel-walkingmountain-9thcir2003.pdf
+https://ipwatchdog.com/2023/08/09/pink-letter-law-courtroom-barbie-helped-shape-ip-law/
+[26] Licensed Skeletor humor:
+https://www.martinagency.com/news/news/why-is-he-man-fighting-for-the-power-of-geico-thank-80s-nostalgia-and-old-school-animation
+https://www.licenseglobal.com/character/moneysupermarketcom-features-skeletor
+https://knowyourmeme.com/memes/skeletor-facts
+[27] EU DSM Directive and Deckmyn:
+https://eur-lex.europa.eu/eli/dir/2019/790
+https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62013CA0201
+
+## X. Colophon and close
 
 Generation note: three research courts in parallel — statute/Supreme
 Court, character cases, 30-second/burden provenance — synthesized at the
