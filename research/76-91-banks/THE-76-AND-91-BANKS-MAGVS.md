@@ -53,13 +53,14 @@ seating both numbers), script (one lexeme in two scripts/banks), tongue
 (a word crossing tongues), or frame (a shared letter-frame linking a
 neighbouring seat). Joints are correspondence, never proof of intent.
 
-## III. The 76 Bank — 17 seats
+## III. The 76 Bank — 19 seats
 
 English ordinal: ◆ MARTIAN 76 (MARIN 55 frame + T20+A1; joint to MARVIN 77
 flank and MARS 51) [3]; ◆ PATENT 76 (land-patent court; law register joint
 to MARTIAN of record) [4]; ◆ CONCEPT 76 (parity court; bank-to-bank joint
 to CONTENT 91) [3]; CASTOR 76 (Orion marriage supporting seat) [5];
-RECEIPT 76 (tribunal testimony measurement); FICTION 76 (Wellz annex seat).
+RECEIPT 76 (tribunal testimony measurement); FICTION 76 (Wellz annex seat);
+◆ עבד 76 (ebed, servant, Hebrew abjad joint) [19]; ◆ KWANZA 76 (Swahili first, Tupac phrase court seat of same evening, tongue joint) [18].
 
 Latin ordinal inscriptional: ◆ NATVRA 76 and ◆ RERVM 76 (Aeneid/Lucretius
 audit, paired exact, flank of 77) [6]; ◆ CONIVM 76 (777 hemlock seat,
@@ -76,7 +77,7 @@ paired exact, Ø seats 28).
 76 stands one below 77 — AXONEME's seat — and the founder's signature
 arithmetic carries it: 17 + 76 = 93 [10]. Flank printed, never rounded.
 
-## IV. The 91 Bank — 18 seats
+## IV. The 91 Bank — 20 seats
 
 English ordinal register: ◆ YAHVVEH 91 (the Name in inscriptional dress,
 VV joint, +21 over YAHWEH 70; CONSTRUCTED dress, arithmetic exact) [11];
@@ -86,7 +87,8 @@ exact) [9]; ◆ CLEOPATRA 91 (Greek name, ordinal bank, Orion marriage) [5];
 SPINOR 91 (eight-corners Dirac deep dive) [13]; JIM CROW 91 (register seat
 of record); ◆ DECEPTION 91 (Exhibit C; bank-to-bank joint to the MARTIAN
 76 chain) [14]; ◆ CONTENT 91 (parity court; bank-to-bank joint to CONCEPT
-76) [3]; DARKNESS 91 and MIRROR 91 (Sphinx/Pyramidasphere register seats).
+76) [3]; DARKNESS 91 and MIRROR 91 (Sphinx/Pyramidasphere register seats);
+◆ ሥርዓት 91 (ser'at, ordinance, Ge'ez halehame joint) [20]; ◆ MTOMBWE 91 (Swahili rendering seat, Tupac phrase court, tongue joint) [18].
 
 Latin ordinal: ◆ CASSIUS 91 (tribunal testimony; joint to the אמן seal);
 ◆ VARIVS 91 and ◆ PARACLETO 91 (Europe audit seats, inscriptional).
@@ -113,13 +115,33 @@ marked as ordered.
 
 ## VI. Tabvla and Vestigator
 
-Tabvla: 76 Bank 17 seats, 91 Bank 18 seats, 35 total, each recomputed
+Tabvla: 76 Bank 19 seats, 91 Bank 20 seats, 39 total, each recomputed
 from letters in its own bank table in the builder (ordinal, Greek,
-Hebrew, Arabic, Agrippa, Danish). Vestigator: 35/35 recompute exact;
-builder refuses shipment on mismatch. Joints marked: 14 of 17 at 76,
-15 of 18 at 91. Correspondence tier entire; no manufactured 93.
+Hebrew, Arabic, Agrippa, Danish). Vestigator: 39/39 recompute exact;
+builder refuses shipment on mismatch. Joints marked: 16 of 19 at 76,
+17 of 20 at 91. Correspondence tier entire; no manufactured 93.
 
-## VII. Arsenal seat
+## VIII. The founder's guess — sealed prediction court
+
+Sealed prediction, frozen before court, 2026-12-15 18:21 EST, founder's
+words verbatim: "My guess is geez and Hebrew and latin and greek will all
+agree on skme of them." (skme = some.) Court: Ge'ez, Hebrew, Latin, Greek
+seats at 76 and 91. Kill condition: any one of the four tongues seating
+neither Bank kills the guess entire.
+
+Coordinates: Latin seats both Banks (NATVRA/RERVM/CONIVM/AVRVM 76;
+CASSIUS/VARIVS/PARACLETO 91). Hebrew seats both (עבד 76; אמן and באבלון
+91). Greek seats 76 (Ἀθήνη); no Greek 91 seat stands in the register —
+parting coordinate printed, lift is a seated Greek 91 word. Ge'ez seats
+91 (ሥርዓት, halehame 5+6+70+10); no Ge'ez 76 seat stands in the register —
+parting coordinate printed, lift is a seated Ge'ez 76 word.
+
+Outcome: HELD. All four tongues agree on some of them — each seats at
+least one Bank, Latin and Hebrew both. Stronger reading parted: no single
+Bank holds all four tongues; 76 lacks Ge'ez, 91 lacks Greek. The guess
+stands exactly as far as its words reach, no farther.
+
+## IX. Arsenal seat
 
 House Arsenal vigilance, standing law 2026-12-14: gain seated — the
 joint-marking instrument, distinguishing bank-to-bank, script, tongue,
@@ -140,7 +162,10 @@ record, 1776 = 93. [11] YAHVVEH seat, gnosis/Iao inquiry. [12] Hercules/
 Heraclius seat. [13] Eight Corners Dirac Deep Dive (SPINOR). [14] Exhibit
 C MAGVS (DECEPTION). [15] Complete-plates Hebrew audit (אמן). [16]
 Babalon the Great seat (באבלון). [17] Twelve-tongues Arabic values
-(بابلون). Scripture seat: Amen, אמן, the seal-word of the Tower Audit
+(بابلون). [18] Tupac Swahili Phrase MAGVS, 2026-12-15 (KWANZA, MTOMBWE),
+seated same evening and folded in by marked revision. [19] עבד, servant,
+Hebrew lexicon seat, abjad 70+2+4. [20] ሥርዓት, ordinance, Ge'ez lexicon
+seat, halehame table of record (twelve-tongues geez-halehame-values). Scripture seat: Amen, אמן, the seal-word of the Tower Audit
 record. Classical seats: Athena, Hercules, Cleopatra, Saturn. Law seat:
 PATENT. Hip-hop/oral seat: DETROIT and JIM CROW as register words of the
 founder's city and record; no maxim fabricated where the well is dry.

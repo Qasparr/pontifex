@@ -34,7 +34,8 @@ PLATES = os.path.join(HERE, "plates"); os.makedirs(PLATES, exist_ok=True)
 def ordinal(w):  # Latin-script ordinal, native for English/Latin/German/Danish seats
     return sum(ord(c) - 64 for c in w.upper() if "A" <= c <= "Z")
 GREEK = {"α":1,"θ":9,"η":8,"ν":50}
-HEBREW = {"א":1,"ב":2,"ו":6,"ל":30,"מ":40,"ן":50}
+HEBREW = {"א":1,"ב":2,"ד":4,"ו":6,"ל":30,"מ":40,"ן":50,"ע":70}
+GEEZ = {"ሥ":5,"ር":6,"ዓ":70,"ት":10}  # vowel forms resolve to base values
 ARABIC = {"ا":1,"ب":2,"ز":7,"ح":8,"ل":30,"و":6,"ن":50}
 AGRIPPA = {"E":5,"F":6,"M":30,"R":80}
 def table_sum(w, t): return sum(t[c] for c in w)
@@ -59,6 +60,8 @@ S76 = [
  ("WORT","German ordinal","DERIVED",True,"Luther/Faust audit seat; German bank joint",ordinal("WORT"),76),
  ("WEIBLICHE","German ordinal","DERIVED",True,"paired with WORT exact, same audit",ordinal("WEIBLICHE"),76),
  ("FRYGT","Danish ordinal","DERIVED",True,"Andersen/Kierkegaard audit; Danish bank joint",danish("FRYGT"),76),
+ ("עבד","Hebrew abjad","ATTESTED",True,"ebed, servant; Hebrew joint at 76",table_sum("עבד",HEBREW),76),
+ ("KWANZA","English ordinal","DERIVED",True,"Swahili first; Tupac phrase court seat, tongue joint",ordinal("KWANZA"),76),
  ("ØIEBLIK","Danish ordinal","DERIVED",True,"paired with FRYGT exact; Ø seats 28",danish("ØIEBLIK"),76),
 ]
 S91 = [
@@ -79,6 +82,8 @@ S91 = [
  ("بابلون","Arabic abjad","CONSTRUCTED",True,"Babalon Arabic dress; joint pair with Hebrew seat",table_sum("بابلون",ARABIC),91),
  ("FER","Agrippa","DERIVED",True,"French carrier word, Agrippa bank joint",table_sum("FER",AGRIPPA),91),
  ("VARIVS","Latin ordinal, inscriptional","DERIVED",True,"Aeneid audit seat; Latin bank joint",ordinal("VARIVS"),91),
+ ("ሥርዓት","Ge'ez halehame","ATTESTED",True,"ser'at, ordinance; Ge'ez joint at 91",table_sum("ሥርዓት",GEEZ),91),
+ ("MTOMBWE","English ordinal","DERIVED",True,"Swahili rendering seat, Tupac phrase court; tongue joint",ordinal("MTOMBWE"),91),
  ("PARACLETO","Latin ordinal","DERIVED",True,"Latin relay audit seat; Latin bank joint",ordinal("PARACLETO"),91),
 ]
 for rows in (S76, S91):
@@ -109,6 +114,8 @@ def font(s,b=False): return ImageFont.truetype(SB if b else S,s)
 def name_font(text,s=37):
     if any("\u0590"<=c<="\u05ff" for c in text):
         return ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoSerifHebrew-Bold.ttf",s)
+    if any("\u1200"<=c<="\u137f" for c in text):
+        return ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoSansEthiopic-Bold.ttf",s)
     if any("\u0600"<=c<="\u06ff" for c in text):
         return ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf",s)
     return font(s,True)
@@ -134,9 +141,9 @@ def plate(fname,title,rows,footer):
     d.text((800,H-68),"93 — Live, Love, and let Love, Live. $axoneme",font=font(27),fill=MUTED,anchor="ma")
     img.save(os.path.join(PLATES,fname)); print(fname, "rows", len(rows), "last y", y)
 plate("PLATE-I-THE-76-BANK.png","PLATE I — THE 76 BANK",S76,
-      "Vestigator: 17/17 recompute exact · flank of 77, never rounded")
+      "Vestigator: 19/19 recompute exact · flank of 77, never rounded")
 plate("PLATE-II-THE-91-BANK.png","PLATE II — THE 91 BANK",S91,
-      "Vestigator: 18/18 recompute exact · 91 = 7 x 13, flank of 93")
+      "Vestigator: 20/20 recompute exact · 91 = 7 x 13, flank of 93")
 
 # --- Teacher's Revision PDF -------------------------------------------------
 md=open(os.path.join(HERE,"THE-76-AND-91-BANKS-MAGVS.md")).read()
@@ -148,7 +155,8 @@ pdf=PDF(); pdf.set_auto_page_break(True,20)
 pdf.add_font("DejaVu","",S); pdf.add_font("DejaVu","B",SB); pdf.add_font("DejaVu","I",S)
 pdf.add_font("NotoHebrew","","/usr/share/fonts/truetype/noto/NotoSerifHebrew-Regular.ttf")
 pdf.add_font("NotoArabic","","/usr/share/fonts/truetype/noto/NotoSansArabic-Regular.ttf")
-pdf.set_fallback_fonts(["NotoHebrew","NotoArabic"])
+pdf.add_font("NotoEthiopic","","/usr/share/fonts/truetype/noto/NotoSansEthiopic-Regular.ttf")
+pdf.set_fallback_fonts(["NotoHebrew","NotoArabic","NotoEthiopic"])
 pdf.add_page(); logo=os.path.expanduser("~/workspace/templates/doctrine-logo.png")
 if os.path.exists(logo): pdf.image(logo,x=85,w=40); pdf.ln(42)
 for line in md.splitlines():
