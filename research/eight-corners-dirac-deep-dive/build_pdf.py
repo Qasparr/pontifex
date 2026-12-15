@@ -1,0 +1,30 @@
+#!/usr/bin/env python3
+# 93 — Teacher's Revision PDF builder. Authorship attributed exclusively to
+# Johnathan 'Qasparr' Monroe (Greek, -ARR, All Rights Reserved, Without Prejudice).
+# MECHANISM: fpdf2, logo head, Roman sections from MAGVS md, plates, resolving
+# footers via alias. DOCTRINE: reasoning rides with assignment; tiers printed.
+import os
+from fpdf import FPDF, XPos, YPos
+HERE=os.path.dirname(os.path.abspath(__file__))
+md=open(os.path.join(HERE,'THE-EIGHT-CORNERS-DIRAC-DEEP-DIVE-MAGVS.md')).read()
+class PDF(FPDF):
+    def footer(self):
+        self.set_y(-15); self.set_font('DejaVu','',8)
+        self.cell(0,10,f"— {self.page_no()} of {{nb}} — | All Rights Reserved, Without Prejudice | Flagpole of Claim and Coinage reserved",align='C')
+pdf=PDF(); pdf.set_auto_page_break(True,20)
+pdf.add_font('DejaVu','',"/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf")
+pdf.add_font('DejaVu','B',"/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf")
+pdf.add_page()
+logo=os.path.expanduser('~/workspace/templates/doctrine-logo.png')
+if os.path.exists(logo): pdf.image(logo,x=85,w=40); pdf.ln(42)
+for line in md.splitlines():
+    line=line.strip()
+    if not line: pdf.ln(3); continue
+    if line.startswith('# '): pdf.set_font('DejaVu','B',17); pdf.multi_cell(0,9,line[2:],new_x=XPos.LMARGIN,new_y=YPos.NEXT,align='C')
+    elif line.startswith('## '): pdf.ln(4); pdf.set_font('DejaVu','B',13); pdf.multi_cell(0,8,line[3:],new_x=XPos.LMARGIN,new_y=YPos.NEXT)
+    else: pdf.set_font('DejaVu','',10.5); pdf.multi_cell(0,6,line,new_x=XPos.LMARGIN,new_y=YPos.NEXT)
+for p in ['PLATE-I-THE-SEATS.png','PLATE-II-TABVLA.png']:
+    pdf.add_page(); pdf.image(os.path.join(HERE,'plates',p),x=15,w=180)
+out=os.path.join(HERE,'THE-EIGHT-CORNERS-DIRAC-DEEP-DIVE-MAGVS.pdf')
+pdf.output(out); print(out, pdf.page_no())
+# Colophon: ARR/WP. Method of Science. Aim of Religion. 93 — Live, Love, and let Love, Live.

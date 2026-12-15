@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "A2=-I": true,
+    "K2=-I": true,
+    "AK2=-I": true,
+    "AK=-KA": true,
+    "K4=I": true,
+    "sphere_J2=-I_200pts": true,
+    "a_nonzero_fails": true,
+    "spinor_map_norm_exact": true,
+    "spinor_map_uses_each_corner_once": true,
+    "U1_circle_orthogonal": true,
+    "dimensions_R8_H2_C4": true
+  },
+  "all_pass": true,
+  "weighings_ordinal": {
+    "CUBE": 31,
+    "CORNERS": 92,
+    "EIGHT": 49,
+    "DIRAC": 35,
+    "QUATERNION": 134,
+    "SPHERE": 71,
+    "SPINOR": 91,
+    "IMAGINARY": 97,
+    "CIRCLE": 50,
+    "ELECTRON": 92,
+    "QVANTVM_dress_QUANTUM": [
+      107,
+      109
+    ]
+  },
+  "denunciation": {
+    "CUBE": "UBECAY",
+    "DIRAC": "IRACDAY",
+    "SPHERE": "ERESPHAY",
+    "SPINOR": "INORSPAY"
+  }
+}
