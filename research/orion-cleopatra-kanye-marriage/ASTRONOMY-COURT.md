@@ -169,3 +169,18 @@ All Rights Reserved without Prejudice.
 Under the Authority of the Living Man, standing in his Reservation.
 
 93 — Live, Love, and let Love, Live.
+
+---
+
+## MARKED REVISION — THE OU SEAT (2026-12-15)
+
+Appended at the founder's correction, nothing struck: the table above
+prints "O/U would stand unseated" under a forced stones-to-vowels
+mapping. Founder's argument of record: "Only thing i can argue is the
+Part on the mother tongue's vowels cause ou is seated." Courted entire
+in `../pig-latin-test/mirror-phonetics/THE-OU-SEAT.md`: **ou is seated**
+— seat kind parts by tongue (Greek ου / French ou mother U, Portuguese
+ou mother O, Swahili O+U two mothers, English /oʊ/ O→U trajectory).
+**OU = OV** under inscriptional law, 36→37; OV 37 = COCOA 37 = GLIDE 37
+exact. The 3 ≠ 5 count parting stands; ou's seat stands with it. Desk
+error owned.

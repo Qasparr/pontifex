@@ -171,7 +171,7 @@ def plate_marriage():
         ("HOLDS", "Sopdet consort of Sah/Orion; Cleopatra Nea Isis",
          "parts: Cleopatra-as-Sopdet not attested"),
         ("PARTS", "Mother vowels 5 ≠ spokes 8 — no mapping",
-         "3 stones ≠ 5 petals; O/U unseated"),
+         "3 stones ≠ 5 petals; ou SEATED — OU = OV 36→37"),
         ("PARTS", "DECODER YE — FAILS audit seat, calibration earned",
          "Orion adds no evidence; verdict unmoved"),
         ("91", "CLEOPATRA = 91 = YAHVVEH = HERCULES = DETROIT",
@@ -185,6 +185,11 @@ def plate_marriage():
         d.text((300, y), line, font=F(SERIFB, 33), fill=INK)
         d.text((300, y + 48), sub, font=F(SANS, 28), fill=(90, 85, 75))
         y += 165
+    d.text((W // 2, H - 145), "MARKED REVISION 2026-12-15 — ou is seated; "
+           "OU = OV (36→37)",
+           font=F(SERIFB, 28), fill=RED, anchor="ma")
+    d.text((W // 2, H - 112), "founder correct, desk error owned",
+           font=F(SERIFB, 26), fill=RED, anchor="ma")
     d.text((W // 2, H - 80), "no forced marriage · boundaries printed · "
            "93 — Live, Love, and let Love, Live.",
            font=F(SERIFB, 30), fill=INK, anchor="ma")
@@ -288,6 +293,25 @@ SECTIONS = [
      "Honest empty seats: WELLS and FAMILIA gain no new key or "
      "pairing from this strike — proof is sections II-V, which "
      "seat no well-key or branch."),
+    ("VIII. MARKED REVISION — THE OU SEAT (2026-12-15)",
+     "Appended at the founder's correction, nothing struck: the "
+     "original section III wording and Plate III as first issued "
+     "printed O/U as standing unseated under a forced stones-to-"
+     "vowels mapping, and the plate's shorthand read as ou itself "
+     "unseated. Founder's argument of record: \"Only thing i can "
+     "argue is the Part on the mother tongue's vowels cause ou is "
+     "seated.\" Courted entire in THE-OU-SEAT.md beside the Mirror-"
+     "Phonetics MAGVS: verdict, the founder is right — ou is "
+     "seated; what parts is the kind of seat, tongue by tongue "
+     "(Greek ου and French ou as mother U, Portuguese ou as mother "
+     "O, Swahili O+U two mothers in hiatus, English /oʊ/ one "
+     "trajectory nucleus O travelling to the U anchor). His "
+     "equation seated: OU = OV under inscriptional law, 36 to 37 "
+     "on the ordinal bank, OV 37 = COCOA 37 = GLIDE 37 exact. "
+     "Plate III regenerated as marked revision printing the "
+     "correction on its face; Plates I and II checked and carry "
+     "no unseated implication. The 5/8/3 count parting stands; "
+     "ou's seat stands with it. Desk error owned."),
     ("THE FOUR-ELEMENT TEST",
      "Inputs: Orion Estate Arsenal README; CLEOPATRA/KANYE synergy "
      "rebuild; hybrid dial POC; J2000 coordinates; catalog values "

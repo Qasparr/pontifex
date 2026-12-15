@@ -104,3 +104,15 @@ Colophon: built 2026-12-15 by the desk under founder order. Exclusive
 authorship as above. Method of Science. Aim of Religion.
 Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice. Right of claim hereby reserved and coined under the authority of the Living Man.
 93 — Live, Love, and let Love, Live.
+
+---
+
+## MARKED REVISION — THE OU SEAT (2026-12-15)
+
+Appended at the founder's correction, nothing struck: Plate III as
+first issued printed "O/U unseated," reading as ou itself unseated.
+Founder correct: **ou is seated**, **OU = OV** under inscriptional law
+(36→37, OV = COCOA = GLIDE 37 exact), courted in
+`../pig-latin-test/mirror-phonetics/THE-OU-SEAT.md`. Plate III
+regenerated as marked revision; Plates I/II checked, no unseated
+implication. Desk error owned.
