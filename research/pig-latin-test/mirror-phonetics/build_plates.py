@@ -81,8 +81,11 @@ def plate_one() -> str:
     b.append(txt(450, 452, "MI'KMAQ  /ˈmiːɡəˌmɑː/  —  m-ɡ-m, no kV.kV, no reduplication", 20, fill=RED, bold=True))
     b.append(txt(450, 486, "\"MI KMAQ\" split spelling manufactures the two-beat hard-k shape", 16, italic=True))
     b.append(txt(450, 524, "ZERO POINT: the mirror holds in the orthographic frame, parts at the pronunciation", 15, bold=True))
+    # Marked revision 2026-12-15: founder's OU argument courted, founder correct.
+    b.append(txt(450, 556, "CORRECTION (2026-12-15): ou is seated — ou·ou, the O→U trajectory seated twice", 14, fill=RED, bold=True))
+    b.append(txt(450, 578, "OU = OV under inscriptional law (36→37) · OV = COCOA = GLIDE 37 exact", 14, italic=True))
     return plate("PLATE I — THE MIRROR FRAME",
-                 "kV.kV reduplication, and where it parts", "\n".join(b))
+                 "kV.kV reduplication, and where it parts", "\n".join(b), h=660)
 
 
 def plate_two() -> str:
@@ -150,7 +153,7 @@ def png_twins() -> None:
         return img, d
 
     # Plate I
-    img, d = canvas(930, "PLATE I — THE MIRROR FRAME",
+    img, d = canvas(990, "PLATE I — THE MIRROR FRAME",
                     "kV.kV reduplication, and where it parts")
     for cx, word, ipa, v in [(405, "CUCKOO", "/ˈkʊk.uː/", "ʊ · uː"),
                               (945, "COCOA", "/ˈkoʊ.koʊ/", "oʊ · oʊ")]:
@@ -168,6 +171,11 @@ def png_twins() -> None:
            font=font("Italic", 24), fill=ink, anchor="mm")
     d.text((W // 2, 786), "ZERO POINT: the mirror holds in the orthographic frame, parts at the pronunciation",
            font=font("Bold", 22), fill=ink, anchor="mm")
+    # Marked revision 2026-12-15: founder's OU argument courted, founder correct.
+    d.text((W // 2, 834), "CORRECTION (2026-12-15): ou is seated — ou·ou, the O->U trajectory seated twice",
+           font=font("Bold", 21), fill=red, anchor="mm")
+    d.text((W // 2, 868), "OU = OV under inscriptional law (36->37) · OV = COCOA = GLIDE 37 exact",
+           font=font("Italic", 21), fill=ink, anchor="mm")
     img.save(PLATES / "PLATE-I-MIRROR-FRAME.png")
 
     # Plate II
