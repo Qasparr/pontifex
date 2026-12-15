@@ -1,0 +1,32 @@
+{
+  "weighings_ordinal": {
+    "OU": 36,
+    "OV": 37,
+    "COCOA": 37,
+    "CUCKOO": 68,
+    "CACAO": 23,
+    "MOTHER": 79,
+    "VOWEL": 77,
+    "DIPHTHONG": 101,
+    "GLIDE": 37,
+    "ANCHOR": 59,
+    "COURSE": 81
+  },
+  "denunciation": {
+    "OU": "OUYAY",
+    "OV": "OVYAY",
+    "COCOA": "OCOACAY",
+    "CUCKOO": "UCKOOCAY"
+  },
+  "greek_ou_isopsephy": {
+    "omicron": 70,
+    "upsilon": 400,
+    "ou_total": 470
+  },
+  "checks": {
+    "OV_equals_COCOA_37": true,
+    "OU_36_flank": true,
+    "CUCKOO_68": true,
+    "V_operator_plus1": true
+  }
+}
