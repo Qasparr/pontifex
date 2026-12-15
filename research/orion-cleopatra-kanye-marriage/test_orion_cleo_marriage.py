@@ -104,6 +104,17 @@ class TestCleoSeat(unittest.TestCase):
     def test_mother_vowels_five(self):
         self.assertEqual(cleo_seat.MOTHER_VOWELS, ("A", "E", "I", "O", "U"))
 
+    def test_five_spoke_eight_thru_seven_anchored_at_eight(self):
+        m = hub_plate.mother_spoke_mapping()
+        self.assertEqual(m["founder_mapping"],
+                         "The 5 spoke the 8 thru the 7 and anchored at 8")
+        self.assertEqual(len(m["five_mothers"]), 5)
+        self.assertEqual(len(m["three_anchors"]), 3)
+        self.assertEqual(len(m["thru_seven"]), 7)
+        self.assertEqual(len(m["anchored_at_eight"]), 8)
+        self.assertEqual(len(m["spokes"]), 8)
+        self.assertIn("display only", m["tier"])
+
     def test_denunciation_not_decoder(self):
         self.assertEqual(cleo_seat.denunciate("kanye"), "anyekay")
         self.assertIn("FAILS", cleo_seat.DECODER_VERDICT)

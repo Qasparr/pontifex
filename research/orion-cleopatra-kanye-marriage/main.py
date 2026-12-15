@@ -43,6 +43,7 @@ def demo():
     out["clock_kahn"] = {"ratios_seated": cleo_seat.CLOCK_KAHN,
                          "values": [round(r, 6) for r in cleo_seat.clock_kahn_ratios()]}
     out["mother_vowels"] = cleo_seat.MOTHER_VOWELS
+    out["mother_spoke_mapping"] = hub_plate.mother_spoke_mapping()
     out["course_by_ast"] = {str(h): cleo_seat.course_of_hour(h) for h in range(7, 18)}
     out["shadow_angle_deg_kalamazoo"] = {str(h): round(cleo_seat.shadow_angle_deg(h), 2)
                                          for h in range(7, 18)}

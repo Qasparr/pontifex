@@ -157,6 +157,55 @@
     "O",
     "U"
   ],
+  "mother_spoke_mapping": {
+    "founder_mapping": "The 5 spoke the 8 thru the 7 and anchored at 8",
+    "five_mothers": [
+      "A",
+      "E",
+      "I",
+      "O",
+      "U"
+    ],
+    "three_anchors": [
+      "I",
+      "A",
+      "U"
+    ],
+    "two_departures": [
+      "E",
+      "O"
+    ],
+    "thru_seven": [
+      "A",
+      "E",
+      "I",
+      "O",
+      "U",
+      "AI",
+      "AU"
+    ],
+    "anchored_at_eight": [
+      "A",
+      "E",
+      "I",
+      "O",
+      "U",
+      "W",
+      "N",
+      "Z"
+    ],
+    "spokes": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+    ],
+    "tier": "DESCRIBED/CONSTRUCTED correspondence \u2014 count and office seat; direction identity display only"
+  },
   "course_by_ast": {
     "7": 6,
     "8": 7,

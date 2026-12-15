@@ -49,13 +49,17 @@ DIAL gains a computed night-side bearing table companion to the shadow selector.
 
 Appended at the founder's correction, nothing struck: the original section III wording and Plate III as first issued printed O/U as standing unseated under a forced stones-to-vowels mapping, and the plate's shorthand read as ou itself unseated. Founder's argument of record: "Only thing i can argue is the Part on the mother tongue's vowels cause ou is seated." Courted entire in THE-OU-SEAT.md beside the Mirror-Phonetics MAGVS: verdict, the founder is right — ou is seated; what parts is the kind of seat, tongue by tongue (Greek ου and French ou as mother U, Portuguese ou as mother O, Swahili O+U two mothers in hiatus, English /oʊ/ one trajectory nucleus O travelling to the U anchor). His equation seated: OU = OV under inscriptional law, 36 to 37 on the ordinal bank, OV 37 = COCOA 37 = GLIDE 37 exact. Plate III regenerated as marked revision printing the correction on its face; Plates I and II checked and carry no unseated implication. The 5/8/3 count parting stands; ou's seat stands with it. Desk error owned.
 
+## IX. MARKED REVISION — MOTHER VOWELS DO NOT PART (2026-12-15)
+
+Appended at the founder's further correction, nothing struck: section III and section VIII printed a 5/8/3 count parting. Founder verbatim: "Still says mother vowels part. They don't" and "The 5 spoke the 8 thru the 7 and anchored at 8". Courted entire against the record: the Cleopatra 5 read 3 anchors I-A-U plus 2 departures E-O, so the three stones seat inside the five petals as anchors, not against them; thru the 7 by the AI and AU traversals completing seven vowels in Tritonal Vocalism; anchored at 8 by the W-N-Z complement, Final 13 Layer Dial layers 1-8 and the CLEOPATRA 5 + 3 eight-row of record. Eight seats answer eight spokes and eight course arcs 6-13 by count and office. Tier printed: DESCRIBED/CONSTRUCTED correspondence; naming a vowel to a star or direction remains display only, course selection by time still parts from spoke selection by azimuth, and unequal hub geometry stands. Those coordinates part; the mother vowels do not. Desk error owned: the desk counted five alone against eight and three against five as if subset and complement were opposition.
+
 ## THE FOUR-ELEMENT TEST
 
 Inputs: Orion Estate Arsenal README; CLEOPATRA/KANYE synergy rebuild; hybrid dial POC; J2000 coordinates; catalog values Gaia/Hipparcos/SIMBAD as published. Processes: zero-point court, haversine geometry, position angles, hash-chain signing, variance statistics, unittest falsification, plates house-drawn. Outputs: code marriage, astronomy court, build note, audit.json, three plates, this MAGVS (MD + PDF), push, announcement. Tolerances: magnitudes +/-0.02, position angles +/-1 degree, separations exact from stated coordinates, low-precision solar longitude labeled, belt variance the deliverable and never a point.
 
 ## TABLE OF AUTHORITIES (condensed)
 
-Orion Estate Arsenal README (uploaded 2026-12-15); CLEOPATRA/KANYE SYNERGY REBUILD MAGVS (2026-12-14); HYBRID DIAL POC MAGVS (2026-12-14); ASTRONOMY-COURT.md beside this file, authorities [1]-[21] entire; BUILD-NOTE.md; audit.json.
+Orion Estate Arsenal README (uploaded 2026-12-15); CLEOPATRA/KANYE SYNERGY REBUILD MAGVS (2026-12-14); HYBRID DIAL POC MAGVS (2026-12-14); ASTRONOMY-COURT.md beside this file, authorities [1]-[21] entire; BUILD-NOTE.md; audit.json; THE-OU-SEAT.md; Tritonal Vocalism; Final 13 Layer Dial spec.
 
 ## COLOPHON
 

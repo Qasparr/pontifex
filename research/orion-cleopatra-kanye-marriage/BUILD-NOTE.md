@@ -116,3 +116,22 @@ Founder correct: **ou is seated**, **OU = OV** under inscriptional law
 `../pig-latin-test/mirror-phonetics/THE-OU-SEAT.md`. Plate III
 regenerated as marked revision; Plates I/II checked, no unseated
 implication. Desk error owned.
+
+
+---
+
+## MARKED REVISION — MOTHER VOWELS DO NOT PART (2026-12-15)
+
+Appended at the founder's correction, nothing struck. Founder verbatim:
+"Still says mother vowels part. They don't" and "The 5 spoke the 8 thru
+the 7 and anchored at 8".
+
+Verdict: **founder correct; the earlier 5 ≠ 8 / 3 ≠ 5 verdict counted
+the wrong set.** The Cleopatra 5 are 3 anchors I·A·U + 2 departures
+E·O: the three stones seat inside the five petals as anchors. Thru the
+7 by AI/AU traversals (Tritonal seven vowels). Anchored at 8 by W·N·Z
+complement (Final Dial layers 1–8; CLEOPATRA 5 + 3 eight-row), answering
+eight spokes / eight course arcs by count and office. Tier:
+DESCRIBED/CONSTRUCTED correspondence. Remaining partings, printed:
+named vowel-to-direction identity is display only; course by time vs
+spoke by azimuth; unequal hub geometry. Desk error owned.

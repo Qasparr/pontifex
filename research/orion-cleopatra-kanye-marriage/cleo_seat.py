@@ -26,6 +26,16 @@ Course 13 at the meridian, course 6 at the fan edges (AST 7 and 17).
 import math
 
 MOTHER_VOWELS = ("A", "E", "I", "O", "U")  # Cleopatra 5 anchor
+# DOCTRINE (marked revision 2026-12-15): founder verbatim, "Still says
+# mother vowels part. They don't" and "The 5 spoke the 8 thru the 7 and
+# anchored at 8". MECHANISM: the five read 3 anchors + 2 departures;
+# thru the 7 by AI/AU traversals; anchored at 8 by W/N/Z complement.
+ANCHOR_VOWELS = ("I", "A", "U")       # three stones inside five petals
+DEPARTURE_VOWELS = ("E", "O")         # mid departures completing five
+TRAVERSALS = ("AI", "AU")             # thru the 7: 5 + 2 = 7 vowels
+SPOKE_COMPLEMENT = ("W", "N", "Z")    # anchored at 8: 5 + 3 = 8 seats
+EIGHT_SEATS = MOTHER_VOWELS + SPOKE_COMPLEMENT
+FOUNDER_MAPPING = "The 5 spoke the 8 thru the 7 and anchored at 8"
 CLOCK_KAHN = ((13, 8), (10, 6), (7, 4))
 COMPASS_WEST_DEG = 270.0  # azimuth of west, degrees from north
 COURSES = tuple(range(6, 14))  # 6..13, eight arcs

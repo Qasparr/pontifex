@@ -18,6 +18,13 @@ Marriage seats, with partings printed:
   only, never identity. The code returns it labeled as such.
 - Mother vowels A·E·I·O·U (five) do NOT seat on eight spokes; no
   mapping is offered. PARTING: 5 != 8, printed, not smoothed.
+  MARKED REVISION 2026-12-15: that verdict counted the wrong set.
+  Founder verbatim: "Still says mother vowels part. They don't";
+  "The 5 spoke the 8 thru the 7 and anchored at 8". The five are
+  3 anchors + 2 departures, completed thru 7 by AI/AU traversals,
+  anchored at 8 by W/N/Z complement (Final Dial layers 1-8;
+  CLEOPATRA 5 + 3). Individual direction identity remains
+  CONSTRUCTED display, never attested identity. Desk error owned.
 MECHANISM: Procyon correction = position-angle offset of Procyon
 (alpha CMi, J2000 RA 07h39m18s Dec +05d13m) from the Orion hub center
 (Betelgeuse alpha Ori J2000 RA 05h55m10s Dec +07d24m), computed, so the
@@ -72,3 +79,22 @@ def procyon_correction_deg():
 
 # Full Inquiries: I-02, I-05, I-07, I-08 (see inquiries.py)
 # 93 — Live, Love, and let Love, Live.
+
+
+def mother_spoke_mapping():
+    """DOCTRINE: founder mapping seated, tier printed.
+    MECHANISM: 5 mothers (3 anchors + 2 departures) thru 7
+    (+ AI/AU traversals) anchored at 8 (+ W/N/Z complement).
+    The eight seats map to eight spokes by count/office; assigning
+    a named vowel to a named star/direction is display only."""
+    seats = ("A", "E", "I", "O", "U", "W", "N", "Z")
+    return {
+        "founder_mapping": "The 5 spoke the 8 thru the 7 and anchored at 8",
+        "five_mothers": ("A", "E", "I", "O", "U"),
+        "three_anchors": ("I", "A", "U"),
+        "two_departures": ("E", "O"),
+        "thru_seven": ("A", "E", "I", "O", "U", "AI", "AU"),
+        "anchored_at_eight": seats,
+        "spokes": tuple(name for name, _ in SPOKES),
+        "tier": "DESCRIBED/CONSTRUCTED correspondence — count and office seat; direction identity display only",
+    }
