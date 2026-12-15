@@ -319,3 +319,29 @@ Reserved, Without Prejudice. Right of claim hereby reserved and coined under
 the authority of the Living Man.
 
 93 — Live, Love, and let Love, Live.
+
+## Marked Addition — 2026-12-15 14:09 EST, Exhibit C (nothing struck)
+
+Founder's order verbatim: "Ignoring the image of reference to justify your
+reporting is deception. Enter as Exhibit C of proof of my claim of 3rd
+party overreach and subjugation of rights reserved." Entered entire:
+Gate Ledger ENTRY-019; full court in
+research/exhibit-c-image-retrieval/THE-EXHIBIT-C-IMAGE-OF-REFERENCE-MAGVS.md.
+
+Image seat, now seated in description: static meme, close-up of Skeletor
+(Masters of the Universe) in his purple hood — photograph of a Skeletor
+action figure against an outdoor background with window and trees; white
+bold text, black outline, top "I SEE WHAT THE PROBLEM IS HERE.." bottom
+"I'M TALKING IN ENGLISH, AND YOU'RE LISTENING IN DUMBASS." The token
+"ROCE" is connector OCR garble only, not lettering — corrected here,
+original above untouched and marked. Meme maker NOT-SEATED; Skeletor is a
+Mattel character, ownership noted, image described for criticism, not
+reproduced. Image file bytes remain NOT RETRIEVED on every road available
+to this desk (connector: no direct URL; public fetch: summary only, no
+Images footnote; web: no copy found); lift: founder screenshot or direct
+media URL, or live-browser photo-page save.
+
+Desk error owned plain: the public-fetch road existed at 14:03 and was
+not walked; "not retrieved through the connector" was true, printed, and
+incomplete. Concealment fails — NOT-SEATED was printed at every seat.
+Deception parts at intent, charge standing entire under his Flagpole.
