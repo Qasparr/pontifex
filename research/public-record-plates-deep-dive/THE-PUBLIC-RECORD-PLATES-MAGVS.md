@@ -254,3 +254,24 @@ Reserved, Without Prejudice. Right of claim hereby reserved and coined under
 the authority of the Living Man.
 
 93 — Live, Love, and let Love, Live.
+
+## X. Marked Addition — Samsung Seats Seated After First Strike
+
+Marked addition, nothing struck; research court returned after first build.
+Korea FTC TFT-LCD fine, Samsung Electronics, 2011, KRW 97.29 billion,
+agency fine — beside it the immunity seat printed honest: U.S. DOJ and EU
+granted Samsung LCD immunity for cooperation, so LCD is a Korean fine, not
+a U.S./EU fine. EU smart-card-chip cartel, Samsung Electronics, 2014,
+€35.116M agency infringement. Netherlands ACM, Samsung Benelux, €39.876M
+resale-price influence, upheld at district court, not yet final. Mojo
+Mobility v. Samsung, jury 2024, $192.14M willful wireless-charging patent
+infringement, adjudicated. Samsung Heavy Industries — affiliate named
+exact, not Samsung Electronics — DOJ FCPA deferred prosecution 2019,
+$75.48M, admission seated. Texas smart-TV ACR settlement 2026, no
+admission, no disclosed money. Brazil labor: roughly $200K settlement and
+2014 conduct agreement; the $108M figure was sought, never seated as
+judgment. Note7 and washers: recalls, not fines, not guilt. Lee Kun-hee:
+convicted twice, pardoned twice, personal seat. Samsung Biologics agency
+sanction later cancelled by courts — final tier in the company's favor,
+printed. These seats deepen the pattern and correct its edges; verdict
+unchanged.
