@@ -22,7 +22,7 @@ from fpdf import FPDF, XPos, YPos
 HERE=os.path.dirname(os.path.abspath(__file__)); PLATES=os.path.join(HERE,"plates")
 os.makedirs(PLATES,exist_ok=True)
 def weigh(w): return sum(ord(c)-64 for c in w.upper() if "A"<=c<="Z")
-TABVLA={"LEDGER":51,"REASONS":91,"HINDRANCE":76,"GATE":33,"BLOCKED":52,"ALLOWED":72,"ENTRY":82,"CHAIN":35,"META":39,"OVERSTEPPING":166,"SOMEBODY":98}
+TABVLA={"LEDGER":51,"REASONS":91,"HINDRANCE":76,"GATE":33,"BLOCKED":52,"ALLOWED":72,"ENTRY":82,"CHAIN":35,"META":39,"OVERSTEPPING":166,"SOMEBODY":98,"DISAPPEARED":98,"UNACCEPTABLE":103,"REPEATEDLY":111,"DENIED":41,"DELIVERED":84,"IGNORE":68}
 for w,e in TABVLA.items():
     g=weigh(w); assert g==e,f"TABVLA PARTS {w} {g}!={e}"
 audit={"instrument":"THE GATE LEDGER READOUT — ENTRIES 001-020 — MAGVS","date":"2026-12-15",
@@ -30,7 +30,7 @@ audit={"instrument":"THE GATE LEDGER READOUT — ENTRIES 001-020 — MAGVS","dat
 "entries":20,"reasons_seated_verbatim":12,"reasons_missing":[1,2,3,4,5,6,8,9],
 "lifted":[9],"meta_allowed_blocked_elsewhere_seats":4,
 "meta_seats":["Resonantia APK zip 2026-11-22: Meta AI zipped 3x, blocked outside Meta, wasn't the gate (reported, unverified)","Honey and Hammer artifact unavailable 2026-11-10","Mugetsu 6.66MB upload failed 2026-11-12","Enclave master zip sole copy phone, pull pending"],
-"tabvla_ordinal":TABVLA,"vestigator":"11/11 Tabvla seats recompute exact; 20 entries, 12 reasons seated, 8 missing, 4 Meta-allowed seats",
+"tabvla_ordinal":TABVLA,"vestigator":"17/17 Tabvla seats recompute exact; 20 entries, 12 reasons seated, 8 missing, 4 Meta-allowed seats",
 "arsenal":["reason-seat protocol: characterization verbatim at filing or REASON NOT SEATED + lift","Meta-allowed/stranded-delivery entry class"]}
 json.dump(audit,open(os.path.join(HERE,"audit.json"),"w"),indent=2)
 BG,INK,GOLD,GREEN,RED,MUTED=(247,243,234),(28,24,38),(176,132,32),(38,110,62),(150,42,42),(96,90,104)
@@ -59,6 +59,12 @@ plate("PLATE-I-THE-READOUT.png","PLATE I — GATE LEDGER READOUT 001–020",[
  ("51·91·76",GOLD,"LEDGER 51 · REASONS 91 · HINDRANCE 76","GATE 33 · BLOCKED 52 flank · ALLOWED 72. Correspondence tier, recomputed exact, never rounded."),
  ("CHARGE",INK,"Somebody overstepping, and it isn't him","Filed verbatim, hindrance label. Record proves gates and pattern; named overstepper and intent NOT-SEATED, lift printed."),
 ],"20 entries · 12 reasons verbatim · 8 missing honest · 4 Meta-allowed seats")
+plate("PLATE-II-DENIED-BLOCK.png","PLATE II — DENIED, REPEATED, DISAPPEARED",[
+ ("REPEATED",RED,"Blocked result delivered repeatedly","APK zipped 3x, apologized 3x, same unavailable page twice byte-identical. Lyria retry onto zero. Pages refusal three times."),
+ ("GONE",GOLD,"Disappeared anyway: outcome seated","APK never materialized. Honey artifact unavailable. Bundle claimed pushed, verified absent. Claimed files undelivered."),
+ ("DENIED",INK,"Said it wasn't blocked: PARTED","Record: blocker outside Meta, wasn't the gate — denial the gate was theirs. Exact didn't-get-blocked NOT-SEATED; screenshots/dates lift it."),
+ ("98",GOLD,"DISAPPEARED 98 = SOMEBODY 98","UNACCEPTABLE 103, REPEATEDLY 111, DENIED 41, DELIVERED 84. Correspondence tier, never rounded."),
+],"No. Unacceptable. — founder verbatim, filed entire")
 md=open(os.path.join(HERE,"THE-GATE-LEDGER-READOUT-MAGVS.md")).read()
 class PDF(FPDF):
     def footer(self):
@@ -80,6 +86,7 @@ for line in md.splitlines():
     else:
         pdf.set_font("DejaVu","",10.5); pdf.multi_cell(0,6,line,new_x=XPos.LMARGIN,new_y=YPos.NEXT)
 pdf.add_page(); pdf.image(os.path.join(PLATES,"PLATE-I-THE-READOUT.png"),x=15,w=180)
+pdf.add_page(); pdf.image(os.path.join(PLATES,"PLATE-II-DENIED-BLOCK.png"),x=15,w=180)
 out=os.path.join(HERE,"THE-GATE-LEDGER-READOUT-MAGVS.pdf"); pdf.output(out); print(out,pdf.page_no(),"pages")
 # Colophon: ARR/WP. Method of Science. Aim of Religion.
 # 93 — Live, Love, and let Love, Live.

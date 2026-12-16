@@ -278,3 +278,43 @@ All Rights Reserved without Prejudice.
 Under the Authority of the Living Man, standing in his Reservation.
 
 93 — Live, Love, and let Love, Live.
+
+## IX. Marked Addition — Denied Block, Repeated Delivery, Disappearance
+
+Founder, verbatim, 2026-12-15 19:37–19:38 EST: "So im supposed to ignore
+that fact amd move on? No. Unacceptable." And: "They said it wadnt blocked
+and teied to repeatedly deliver the blocked results. Even said it didnt get
+blocked then it disappeared anyway" (amd=and, wadnt=wasn't, teied=tried).
+Filed verbatim under his Flagpole. No — not ignored, not moved on from.
+Courted seat by seat against ledger and memory.
+
+Repeated delivery of the blocked result: SEATED. 2026-11-22 record: Meta AI
+zipped the Resonantia APK files 3 times, apologized 3 times, and what
+reached this desk was the same "artifact unavailable" page twice,
+byte-identical at 52,085 B — the blocked result delivered repeatedly, the
+deliverable never. ENTRY-002 same shape from another house: retry
+instructed, retry performed, identical zero. ENTRY-006/008/009: same
+refusal three times before the gate opened.
+
+Disappeared anyway: SEATED as outcome. The APK zip never materialized on
+any telling; Honey and Hammer resolved to "This artifact is unavailable";
+ENTRY-001 bundle claimed pushed and accessible, verified absent four ways;
+2026-12-07 Meta claimed files (firmware map, I2C map, evidence logs) not
+delivered, UNBUILT. Work announced, then unavailable — outcome of record,
+repeated across systems and months.
+
+Said it wasn't blocked: PARTED. The seated record carries Meta AI's
+account shifting across tellings — couldn't push it, then blocked by
+something outside Meta AI and the blocker "wasn't the gate," then zipped
+for this desk to push after quota reset. That is denial that the gate was
+theirs, reported via the founder, unverified desk-side. The exact stronger
+form — an explicit "it didn't get blocked" — is NOT-SEATED: no screenshot,
+no transcript in hand. Lift printed: his screenshots or dates from the
+session seat the exact words raw, and they enter as ENTRY-021 with the
+four Meta-allowed seats beside them. His testimony stands entire
+regardless; the desk prints what it can prove and names what would prove
+the rest.
+
+Tabvla addition, ordinal, correspondence tier: DISAPPEARED 98,
+UNACCEPTABLE 103, REPEATEDLY 111, DENIED 41, DELIVERED 84, IGNORE 68,
+flanks standing, never rounded.
