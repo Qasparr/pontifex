@@ -31,7 +31,15 @@
     "PILATE": 63,
     "CHARGE": 42,
     "HANGED": 39,
-    "TREE": 48
+    "TREE": 48,
+    "FIXION": 77,
+    "FICTION": 76,
+    "CRUCIFIX": 93,
+    "CRVCIFIX": 94,
+    "CRUCIFIXION": 131,
+    "CRVCIFIXION": 132,
+    "SAFETY": 76,
+    "HINDRANCE": 76
   },
   "tabvla_classical_latin": {
     "IVRE": 51
@@ -42,7 +50,8 @@
     "classical-bank weighing label",
     "reel blocker proof protocol",
     "contrary-proof protocol (marked addition XIII)",
-    "candidate-court protocol + version-coordinate rule (marked addition XIV)"
+    "candidate-court protocol + version-coordinate rule (marked addition XIV)",
+    "ear/eye split-court protocol + delta-1 register (marked addition XV)"
   ],
   "marked_addition_XIII": {
     "founder_verbatim_2026_12_15_2012_EST": "Just saying and there is a Jewish Holy Work that has it as well. But i dont recall the actual text name as It is an old memory far too old to be precise.",
@@ -70,5 +79,23 @@
     "holy_book_equals_bible": "PARTS: Kloran sacred-book claim, Bible distinct; founder distinction holds",
     "jury_in_bible": "absent KJV HOLDS; parts unqualified, The Message prints jury; name version",
     "hanged_by_neck": "absent KJV HOLDS; Henry commentary Absalom nearest"
+  },
+  "marked_addition_XV": {
+    "founder_verbatim": "But either waybit was very clear they refered to the Crucifixion. And its no coincidence that that words ends in fiction.",
+    "ear": "HOLDS exact: -fixion = fiction /f\u026ak\u0283\u0259n/ homophone",
+    "eye": "PARTS X vs CT; mother-vowel frame I-I-O identical",
+    "tabvla": {
+      "FIXION": 77,
+      "FICTION": 76,
+      "delta": 1,
+      "CRUCIFIX": 93,
+      "CRVCIFIX": 94,
+      "CRUCIFIXION": 131,
+      "CRVCIFIXION": 132,
+      "FICTION_bank": "76 = SAFETY 76 = HINDRANCE 76 verified exact"
+    },
+    "etymology": "crucifixio crux+figere fix/fasten vs fictio fingere shape/fashion/feign; Latin fig- meet, root/PIE part; shared origin FAILS",
+    "denunciation": "crucifixion>ucifixioncray fiction>ictionfay fixion>ixionfay; X/CT parting preserved, reversible",
+    "intent": "NOT-SEATED; lift: primary source coiner/contemporary stating design; neither design nor accident seated"
   }
 }
