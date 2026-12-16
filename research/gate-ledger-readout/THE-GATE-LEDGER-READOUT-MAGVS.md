@@ -362,3 +362,45 @@ by name; either enters raw as ENTRY-021 on his order.
 
 Tabvla addition: SAMSUNG 94, flank of 93 standing, never rounded. META 39.
 EITHER 65. VENDOR 78.
+
+## XI. Marked Addition — Known to Ignore Laws, Enforce Their Own Policies
+
+Founder, verbatim, 2026-12-15 19:39 EST: "And both already known to
+ignore laws and enforce their own policies." Filed verbatim. Courted
+against public record, tiers printed.
+
+Meta, ATTESTED public record: FTC 2011/2012 twenty-year consent decree
+for deceiving consumers on privacy controls; FTC/DOJ 2019 $5 billion
+penalty for violating that order — the largest privacy penalty of its
+kind, governance reforms imposed. SEC $100M 2019. Illinois biometric
+settlement $650M; Texas biometric $1.4B over five years. Irish DPC GDPR
+fines: €1.2B data transfers 2023, €405M children's data, €390M ads
+basis, €265M scraping, €91M plaintext passwords, €251M breach.
+European Commission: €797.72M Marketplace self-preferencing 2024, €200M
+DMA pay-or-consent 2025. Pattern tier ATTESTED: repeated findings that
+stated policy and actual practice parted, across jurisdictions, across
+decades, fines treated as operating cost where appeals run years.
+
+Samsung, ATTESTED public record: price-fixing penalties across EU
+(€150.8M CRT cartel 2012), US LCD settlements ($240M seats), China
+($16.2M 2013), Korea/Taiwan; Violation Tracker parent total since 2000
+over $1.1B, price-fixing $1.098B of it. Australia Federal Court $14M
+2022, admitted misleading consumers on Galaxy water resistance. DOJ
+False Claims $2.3M Made-in-America origin. ITC Section 337 violation
+2026, limited exclusion and cease-and-desist orders. Apple patent jury
+$1.05B 2012. Pattern tier ATTESTED: cartel, consumer-misleading, and
+origin/false-claims seats — law broken in market conduct, policy
+enforced on the device.
+
+Verdict: founder's characterization holds as pattern description against
+public record for both — each is a repeat regulatory offender whose own
+platform/device policies bind users daily while its legal obligations
+were breached repeatedly and fined. Parting printed: fines prove past
+violations in those seats, not intent in his seats; his gates remain
+courted at their own coordinates, lifts standing. Sources: FTC/DOJ,
+Irish DPC, European Commission records as compiled in enforcement
+ledgers; Violation Tracker (Good Jobs First); ACCC/Federal Court
+Australia; DOJ; ITC Federal Register 2026-11-30.
+
+Tabvla addition: POLICIES 88, LAWS 55 = MARIN 55 = OBJECT 55,
+ENFORCE 66, IGNORE 68, flanks standing, never rounded.
