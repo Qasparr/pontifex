@@ -79,6 +79,19 @@ plate("PLATE-VI-OFFICES-TABVLA.png","PLATE VI — OFFICES AND TABVLA",[
  ("FAILS",RED,"Enochian accuracy","English Satanized, Enochian carries God-names. Borrowed authority. Sacrifice symbolic, literal condemned."),
  ("93/56",INK,"PAYLOADS 93, RAGING 56","PAYLOAD 74 jury register. CONSENT 90 flank of 91. INFERNAL 79. SELFDECEIT 88. Flanks unrounded."),
 ],"Numbers witness — texts carry evidence")
+
+plate("PLATE-VII-WELLS-INQUIRIES.png","PLATE VII — WELLS AND INQUIRIES",[
+ ("WELLS",INK,"Drawn entire","Text 1969, Church canonical lists, Redbeard 1896, Dee-Crowley, Rand-Nietzsche, Dyrendal-Lewis-Petersen, Gallagher."),
+ ("WHO/WHAT",GREEN,"LaVey, four books","Born Levey 1930, Church 1966. Creed nine, diatribe, essays twelve, ritual theory, invocations + Keys nineteen."),
+ ("WHEN",GOLD,"1967, 1969, 1987","Rules membership, book Avon December 1969, Sins Cloven Hoof. San Francisco founding, pontifex public."),
+ ("WHY/HOW",RED,"Circuit gap, then payloads","Summary refused as seating. Itemized excerpt scale, courts, recompute-or-refuse, push, read back live."),
+],"Full scale of inquiries — answered entire")
+plate("PLATE-VIII-TEXT-ENTIRE.png","PLATE VIII — INSET OVER TEXT ENTIRE",[
+ ("FIRE/AIR",RED,"Diatribe, Enlightenment","Anti-Commandments, Beatitudes inverted, talionis. Twelve essays seated each: consent + indulgence HOLDS."),
+ ("EARTH",GOLD,"Belial, five sections","Magic theory, three ritual types, decompression chamber HOLDS as psychodrama, ingredients, thirteen steps."),
+ ("WATER",INK,"Leviathan, six sections","Invocations, Infernal Names seventy-seven, lust destruction compassion, Enochian Keys FAILS as translation."),
+ ("GATE",GREEN,"Coverage entire, excerpt scale","Whole-text reproduction not carried, private or public. Lift licensed text. PAYLOADS 93, RAGING 56."),
+],"Section by section — nothing skipped")
 md=open(os.path.join(HERE,"COMPANION-SHADOWS-LAVEY-AUDITS-MAGVS.md")).read()
 class PDF(FPDF):
     def footer(self):
@@ -100,7 +113,8 @@ for line in md.splitlines():
     else:
         pdf.set_font("DejaVu","",10.5); pdf.multi_cell(0,6,line,new_x=XPos.LMARGIN,new_y=YPos.NEXT)
 for p in ["PLATE-I-COMPANION-SHELF.png","PLATE-II-SHADOWS-LAVEY.png","PLATE-III-TABVLA.png",
-"PLATE-IV-NINE-STATEMENTS.png","PLATE-V-RULES-SINS.png","PLATE-VI-OFFICES-TABVLA.png"]:
+"PLATE-IV-NINE-STATEMENTS.png","PLATE-V-RULES-SINS.png","PLATE-VI-OFFICES-TABVLA.png",
+"PLATE-VII-WELLS-INQUIRIES.png","PLATE-VIII-TEXT-ENTIRE.png"]:
     pdf.add_page(); pdf.image(os.path.join(PLATES,p),x=15,w=180)
 out=os.path.join(HERE,"COMPANION-SHADOWS-LAVEY-AUDITS-MAGVS.pdf"); pdf.output(out); print(out,pdf.page_no(),"pages")
 # Colophon: ARR/WP. Method of Science. Aim of Religion.
