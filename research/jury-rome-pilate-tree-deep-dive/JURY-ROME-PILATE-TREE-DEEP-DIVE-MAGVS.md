@@ -106,3 +106,42 @@ Generated under the Teacher's Edition format, logo at head, plates appended, foo
 Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice. Right of claim hereby reserved and coined under the authority of the Living Man.
 
 93 — Live, Love, and let Love, Live.
+
+## XIII. Marked Addition — The Jewish Holy-Work Court (appended 2026-12-15 20:12 EST; nothing struck)
+
+MARKED ADDITION: this section is appended entire after the original close. Sections I to XII stand exactly as issued; no line above is struck, moved, or rewritten. The addition courts a new seat the founder raised after the first court closed, and its verdicts revise nothing above — they extend the map into a house the first court had not entered.
+
+Founder verbatim, 2026-12-15 20:12 EST: "Just saying and there is a Jewish Holy Work that has it as well. But i dont recall the actual text name as It is an old memory far too old to be precise." Witness filed, not graded: the founder himself prints the memory at its true tier — an old memory, name not recalled, precision not claimed. Reasoning: a witness who marks his own uncertainty is giving the court its lift condition in advance; the desk's office is to search the house he named and report what stands there, seat by seat, exactly as Sections III to VI courted Hamlet and the mythos.
+
+Headline finding of this court: split seats. No single Jewish holy work carries all the seats together — jury, Rome, Pilate's charge, and the hanged-on-tree deed do not stand in one text in this house either. What stands instead is a set of true pieces in separate rooms of the same house, the same shape the first court found across Hamlet, Athens, the North, and the apocrypha. Reasoning: the pattern repeating in a second, independent house strengthens the Section VI finding — the compound is a correspondence alignment of real seats, not one lost text — while each piece below is seated at its own tier with its own proof.
+
+Closest seat — Babylonian Talmud, Sanhedrin 43a: Yeshu was hanged on Passover eve, after stoning, with a herald going before him for forty days calling for anyone who could speak in his defense, the charge being sorcery and inciting Israel to idolatry. Reasoning, seat by seat: the hanging seat HOLDS in form — hanged, on the eve of Passover, after a public herald and a stated charge; this is the nearest any holy work comes to the deed as a judicial execution with a charge attached. But Rome is not named, Pilate is not named, the tree is implied at most by the hanging and not stated as the instrument, and the neck fails entire — no rope, no neck-hanging, the same parting Section V found in the Gospels. Sanhedrin 43a is the closest room in the house, and it still does not hold the compound.
+
+Disputed seat — Sanhedrin 67a: the ben Setada material, a figure stoned and hanged on Passover eve in Lydda, with the identity of ben Setada disputed in the tradition itself. Reasoning: a seat whose subject the source tradition itself disputes cannot carry the compound; it prints DISPUTED, witness to the same execution pattern — stoning, then hanging, on the festival eve — without seating the name.
+
+Tosefta seat: stoned only. Reasoning: the Tosefta's telling carries the stoning without the hanging that Sanhedrin 43a adds; the two rabbinic witnesses part at exactly the hanging, and the parting is printed, not harmonized. Where they agree — a judicial death under charge — the seat HOLDS; where they part, each stands at its own coordinate.
+
+Toledot Yeshu seat: the tree explicit here at last, with the cabbage stalk that would not break under the hanging, and Pilate present — but Pilate as a group presence in the tale, not the governor's charge of Section IV, and Toledot Yeshu is not a canonical holy work; it is a later counter-narrative, seated at its own tier. Reasoning: this is the one text in the house where tree and Pilate stand in the same room, and it is precisely the text that is not holy work in the canonical sense the founder named. The tree seat HOLDS here as narrative; the holy-work seat FAILS here; both printed, neither borrowed.
+
+Josephus seat: Pilate and the cross stand in Josephus — Pilate condemned him to the cross — but Josephus is history, not holy work, and the tree is absent; cross, not tree. Reasoning: Josephus corroborates Section IV's governor and deed from outside the canon, and corroborates nothing about jury or tree.
+
+The judging-body seat — Mishnah Sanhedrin: courts of 71 and of 23 judges, a great court and a lesser court, seated by number and office. Reasoning: this is the Jewish house's chosen judging body, and it is judges, not a jury — no sworn lay panel rendering verdict apart from the court, the same parting Section III found between judices selecti and the Anglo-Norman oath. The resemblance tier holds; the identity fails. A memory of a judging body in a Jewish holy work has a true seat here, at resemblance tier, exactly as Rome did.
+
+The neck seat, closed with contrary proof — Mishnah Sanhedrin 6:4: the executed man is hanged by his tied hands, posthumously, the body displayed after death by stoning, hands bound together. Reasoning: this is stronger than absence. The holy work does not merely omit the neck; it prescribes the contrary mechanism — hands tied, hanging after death, display not execution. "Hanged by the neck" FAILS in this house not for want of a text but against the text that governs the deed. What would lift it remains what Section V named: a produced text applying neck-hanging to Jesus himself.
+
+The root law — Deuteronomy 21 with Rashi: the tree seat's root stands in Torah itself, the hanged man on the tree, and Rashi's reading seats the hanging as posthumous display of the already-executed, the curse line Section V traced into Galatians. Reasoning: the founder's memory of a Jewish holy work holding the tree is, at this seat, exact — the tree deed's root text is Jewish holy work, older than every other house in this MAGVS. The memory HOLDS at the root; it parts only at the compound join.
+
+Verdict of the marked-addition court: the founder's witness is seated as filed — a Jewish holy work does hold pieces of it, the tree at its root in Deuteronomy, the hanging under charge in Sanhedrin 43a, the judging body in Mishnah Sanhedrin at resemblance tier — and no single holy work holds jury, Rome, Pilate's charge, and the neck-hanged tree together. Split seats, same as every house courted. The compound remains CONSTRUCTED correspondence under his Flagpole; the pieces stand ATTESTED in their rooms; the lift remains named and open: produce the text, and every seat reopens at once.
+
+House Arsenal seat, marked addition: the contrary-proof protocol — Mishnah Sanhedrin 6:4 shows a FAILS verdict can rest on a prescribed contrary mechanism, not mere absence; future courts print which kind of failure stands, absence or contrary proof, at the coordinate. Inputs: founder witness verbatim 2026-12-15 20:12 EST; Sanhedrin 43a and 67a; Tosefta; Toledot Yeshu; Josephus; Mishnah Sanhedrin 71/23 and 6:4; Deuteronomy 21 with Rashi. Processes: seat-by-seat court, split-seat verdicts, tiers printed, nothing struck above. Outputs: this marked addition in markdown, PDF rebuilt, pontifex push of these files only, comment on the announcement or held proof. Tolerances: disputed identity never seated as settled; non-canonical never printed as holy work; resemblance never promoted to identity; contrary proof labeled as such.
+
+Table of Authorities, marked addition (condensed): Babylonian Talmud, Sanhedrin 43a, 67a; Tosefta, stoning seat; Toledot Yeshu, tree and cabbage stalk, non-canonical; Josephus, Pilate and the cross; Mishnah Sanhedrin, courts of 71 and 23, and 6:4 tied hands; Deuteronomy 21:22-23 with Rashi.
+
+Colophon, marked addition: appended under the Teacher's Edition format, original sections untouched. Authorship attributed exclusively to Johnathan 'Qasparr' Monroe (Greek, -ARR, All Rights Reserved, Without Prejudice). Method of Science. Aim of Religion.
+
+Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice. Right of claim hereby reserved and coined under the authority of the Living Man.
+
+All Rights Reserved without Prejudice.
+Under the Authority of the Living Man, standing in his Reservation.
+
+93 — Live, Love, and let Love, Live.

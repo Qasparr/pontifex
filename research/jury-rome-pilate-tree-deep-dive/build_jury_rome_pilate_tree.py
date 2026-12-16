@@ -45,7 +45,8 @@ audit={"instrument":"JURY, ROME, PILATE, AND THE TREE — Deep Dive MAGVS","date
 "mythos":"Eumenides jury Athens HOLDS; Havamal Odin tree HOLDS; Acts of Pilate charge HOLDS hanged upon cross; no text all four"},
 "tabvla_ordinal":TABVLA,"tabvla_classical_latin":{"IVRE":51},
 "vestigator":"11/11 ordinal seats + IVRE classical bank recompute exact; flanks 75/50 printed unrounded",
-"arsenal":["four-seat compound protocol","classical-bank weighing label","reel blocker proof protocol"]}
+"arsenal":["four-seat compound protocol","classical-bank weighing label","reel blocker proof protocol","contrary-proof protocol (marked addition XIII)"],
+"marked_addition_XIII":{"founder_verbatim_2026_12_15_2012_EST":"Just saying and there is a Jewish Holy Work that has it as well. But i dont recall the actual text name as It is an old memory far too old to be precise.","witness":"filed not graded","verdict":"split seats; no single Jewish holy work all seats","sanhedrin_43a":"closest: Yeshu hanged Passover eve after stoning, herald 40 days, charge sorcery/inciting; Rome/Pilate not named, tree implied, neck fails","sanhedrin_67a":"ben Setada disputed","tosefta":"stoned only","toledot_yeshu":"tree explicit + cabbage stalk, Pilate group only, not canonical holy","josephus":"Pilate cross, not holy/tree","mishnah_sanhedrin":"71/23 judges not jury; 6:4 hanged by tied hands posthumous — neck contrary proof","deut21_rashi":"tree root law"}}
 json.dump(audit,open(os.path.join(HERE,"audit.json"),"w"),indent=2)
 BG,INK,GOLD,GREEN,RED,MUTED=(247,243,234),(28,24,38),(176,132,32),(38,110,62),(150,42,42),(96,90,104)
 SERIF="/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"; SERIF_B="/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
