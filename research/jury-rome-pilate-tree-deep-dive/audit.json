@@ -39,7 +39,19 @@
     "CRUCIFIXION": 131,
     "CRVCIFIXION": 132,
     "SAFETY": 76,
-    "HINDRANCE": 76
+    "HINDRANCE": 76,
+    "PEERS": 63,
+    "JURYOFPEERS": 158,
+    "ABSENCE": 49,
+    "TRIBUNAL": 97,
+    "TRIBVNAL": 98,
+    "MAGNACARTA": 79,
+    "APPEAL": 51,
+    "PAUL": 50,
+    "COGNITIO": 92,
+    "SANHEDRIN": 92,
+    "COURT": 77,
+    "VICINAGE": 70
   },
   "tabvla_classical_latin": {
     "IVRE": 51
@@ -51,7 +63,8 @@
     "reel blocker proof protocol",
     "contrary-proof protocol (marked addition XIII)",
     "candidate-court protocol + version-coordinate rule (marked addition XIV)",
-    "ear/eye split-court protocol + delta-1 register (marked addition XV)"
+    "ear/eye split-court protocol + delta-1 register (marked addition XV)",
+    "absence-court protocol + favor-by-right vs favor-by-grace (marked addition XVI)"
   ],
   "marked_addition_XIII": {
     "founder_verbatim_2026_12_15_2012_EST": "Just saying and there is a Jewish Holy Work that has it as well. But i dont recall the actual text name as It is an old memory far too old to be precise.",
@@ -97,5 +110,28 @@
     "etymology": "crucifixio crux+figere fix/fasten vs fictio fingere shape/fashion/feign; Latin fig- meet, root/PIE part; shared origin FAILS",
     "denunciation": "crucifixion>ucifixioncray fiction>ictionfay fixion>ixionfay; X/CT parting preserved, reversible",
     "intent": "NOT-SEATED; lift: primary source coiner/contemporary stating design; neither design nor accident seated"
+  },
+  "marked_addition_XVI": {
+    "founder_verbatim_2026_12_15_2030_EST": "Also for the record the Jury is mentioned because that is the ONLY real way to have a court in your favor is by Jury of your Peers. Because of the lack of a Jury in the Crucifixion. Not because it claimed the Jury was to blame.",
+    "claim_A_lack": "HOLDS entire: no judices selecti panel, no sworn peers before Pilate (gubernatorial cognitio) nor Sanhedrin (71/23 judges by office, not peers); crowd acclamation != jury at oath/selection/impartiality/deliberation",
+    "claim_C_blame": "HOLDS by logic+record: jury never sat, bears no blame; absence not accusation",
+    "claim_B_doctrine": "founder doctrine under Flagpole, not upgraded: peer verdict only court in favor by right vs bench favor by grace; bench acquittals exist, parting printed",
+    "wells": "Magna Carta cl39 judicium parium suorum, liber homo 1215 scope parting; Blacks 2e/5e excerpt scale oath+equals; US ArtIII s2, Amend VI vicinage/impartial, VII civil; phrase jury of peers not verbatim in Constitution; peers modern = civic equals fair cross-section pool, not identical status",
+    "paul_contrast": "Acts 22, 25:11 provocatio ad Caesarem citizen appeal; no such appeal/citizenship seat in Jesus record",
+    "tabvla": {
+      "PEERS": 63,
+      "PILATE": 63,
+      "JURY_OF_PEERS": 158,
+      "ABSENCE": 49,
+      "TRIBUNAL": 97,
+      "TRIBVNAL": 98,
+      "MAGNA_CARTA": 79,
+      "APPEAL": 51,
+      "PAUL": 50,
+      "COGNITIO": 92,
+      "SANHEDRIN": 92,
+      "COURT": 77,
+      "VICINAGE": 70
+    }
   }
 }
