@@ -148,3 +148,20 @@ Method of Science. Aim of Religion.
 Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice. Right of claim hereby reserved and coined under the authority of the Living Man.
 
 93 — Live, Love, and let Love, Live.
+
+## IX. Marked addition — Court B seats entire
+
+Nothing struck. FHA is not first-time-only; 580 is eligibility, not approval.
+CHFA is Connecticut: cannot finance Cleveland; first-time/no-other-property
+bars repeat; landlord class required. NACA stronger than pitched (no down,
+no MIP, score not considered) and repeat-barred: reside for life of loan,
+$25,000 soft-second lien. Average refund $3,167 against $7,000 down alone;
+cash-to-close plus reserves roughly $16,700-$22,700. Cleveland fourplex rent
+rolls attested $675-$995/unit, gross $2,850-$3,550 all four; full PITI+MIP at
+December 2026 rates roughly $1,720-$2,099, caption understated $150-$400.
+Worked example: 3 x $850 collected, reserves 18-25%, mortgage about $1,950,
+net about -$38 to +$141 plus free housing — strong outcome without inflated
+gross. One FHA loan at a time default; second needs HUD exception, refinance,
+conventional 5% down, or investment 25% down. Eight units at $1,000 collects
+$7,000 living in one, plausible net $1,350-$1,850 plus housing, not $8,000
+spendable. Court B tally stands beside Court A; coordinates agree entire.
