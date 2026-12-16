@@ -1,0 +1,58 @@
+{
+  "tongue": "Chamorro (CHamoru)",
+  "module": "chamorro",
+  "arm": "native-phonology",
+  "chairs": 24,
+  "units": 2,
+  "notes": 543,
+  "pct": {
+    "A": 31.9,
+    "B": 10.9,
+    "C": 13.3,
+    "D": 23.2,
+    "E": 11.0,
+    "F": 7.9,
+    "G": 1.8
+  },
+  "foreign_total": 0,
+  "instrument": "BUILT",
+  "composition": "UNBUILT",
+  "verdict": "UNBUILT",
+  "max_tvd": 0.2893,
+  "not_frequency_units": 2,
+  "key_units": 2,
+  "phrase_units": 0,
+  "built_units": [],
+  "rows": [
+    {
+      "unit": "chamorro-old-numerals-terms",
+      "notes": 320,
+      "tvd": 0.2893,
+      "not_frequency": true,
+      "key": true,
+      "modal": "A",
+      "modal_pct": 38.1,
+      "seg_agree_pct": 100.0,
+      "tonal_pct": 67.6,
+      "phrase": false,
+      "top8": "ACCDCFEA",
+      "top8_n": 2,
+      "foreign": 0
+    },
+    {
+      "unit": "chamorro-spanish-loan-numerals",
+      "notes": 223,
+      "tvd": 0.2893,
+      "not_frequency": true,
+      "key": true,
+      "modal": "D",
+      "modal_pct": 33.2,
+      "seg_agree_pct": 75.0,
+      "tonal_pct": 58.5,
+      "phrase": false,
+      "top8": "BADADCDB",
+      "top8_n": 2,
+      "foreign": 0
+    }
+  ]
+}

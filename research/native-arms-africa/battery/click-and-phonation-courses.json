@@ -1,0 +1,32 @@
+{
+  "taa-vowel-phonation": {
+    "arm": "taa-vowel-phonation",
+    "instrument": "BUILT",
+    "composition_verdict": "NOT-SEATED",
+    "reasoning": "No running native text seated; phoneme/series lists are not a stream.",
+    "proof": "CORPUS-SEAT gate: Traill dictionary modern copyright apparatus; no licensed Taa/Ju/Dinka corpus reached.",
+    "lift": "Licensed machine-readable corpus (dictionary data release, DoBeS access, community corpus) seats the stream and the battery runs."
+  },
+  "ju-vowel-phonation": {
+    "arm": "ju-vowel-phonation",
+    "instrument": "BUILT",
+    "composition_verdict": "NOT-SEATED",
+    "reasoning": "No running native text seated; phoneme/series lists are not a stream.",
+    "proof": "CORPUS-SEAT gate: Traill dictionary modern copyright apparatus; no licensed Taa/Ju/Dinka corpus reached.",
+    "lift": "Licensed machine-readable corpus (dictionary data release, DoBeS access, community corpus) seats the stream and the battery runs."
+  },
+  "dinka": {
+    "arm": "dinka",
+    "instrument": "BUILT",
+    "composition_verdict": "NOT-SEATED",
+    "reasoning": "No running native text seated; phoneme/series lists are not a stream.",
+    "proof": "CORPUS-SEAT gate: Traill dictionary modern copyright apparatus; no licensed Taa/Ju/Dinka corpus reached.",
+    "lift": "Licensed machine-readable corpus (dictionary data release, DoBeS access, community corpus) seats the stream and the battery runs."
+  },
+  "click-influx": {
+    "instrument": "NOT-SEATED",
+    "reasoning": "Click influx/accompaniment inventory is not seated in the audit record; only vowel phonation courses are.",
+    "proof": "TABVLA/CORPUS-SEAT seat vowel series entire; no click consonant grid, accompaniment series, or orthography of record seated.",
+    "lift": "Seat Traill/Ju consonant grids (influx x accompaniment) from a lawful source; clicks then take their own axis, never folded."
+  }
+}

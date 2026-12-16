@@ -1,0 +1,164 @@
+{
+  "quran": {
+    "verdict": "BUILT",
+    "notes": 601548,
+    "units": 114,
+    "max_tvd": 0.1641,
+    "not_frequency_units": 6,
+    "key_units": 9,
+    "phrase_units": 101,
+    "built_units": [
+      "Surah 91 الشمس"
+    ],
+    "pct": {
+      "A": 45.9,
+      "B": 21.6,
+      "C": 11.6,
+      "D": 4.5,
+      "E": 2.4,
+      "F": 2.3,
+      "G": 11.7
+    },
+    "foreign_counted_total": 0,
+    "roundtrip_first_unit": {
+      "unit": "Surah 1 الفاتحة",
+      "notes": 249,
+      "exact_percent": 100.0,
+      "identical": true
+    }
+  },
+  "hadith": {
+    "verdict": "UNBUILT",
+    "notes": 3708528,
+    "units": 98,
+    "max_tvd": 0.0362,
+    "not_frequency_units": 0,
+    "key_units": 0,
+    "phrase_units": 98,
+    "built_units": [],
+    "pct": {
+      "A": 44.7,
+      "B": 22.0,
+      "C": 12.0,
+      "D": 5.3,
+      "E": 3.4,
+      "F": 1.5,
+      "G": 11.0
+    },
+    "foreign_counted_total": 74546,
+    "roundtrip_first_unit": {
+      "unit": "Kitab 0",
+      "notes": 229205,
+      "exact_percent": 100.0,
+      "identical": true
+    }
+  },
+  "arabic-bible": {
+    "verdict": "UNBUILT",
+    "notes": 3382204,
+    "units": 66,
+    "max_tvd": 0.0387,
+    "not_frequency_units": 0,
+    "key_units": 0,
+    "phrase_units": 66,
+    "built_units": [],
+    "pct": {
+      "A": 42.8,
+      "B": 21.5,
+      "C": 13.0,
+      "D": 5.5,
+      "E": 3.2,
+      "F": 2.7,
+      "G": 11.3
+    },
+    "foreign_counted_total": 200,
+    "roundtrip_first_unit": {
+      "unit": "02-GEN",
+      "notes": 160797,
+      "exact_percent": 100.0,
+      "identical": true
+    }
+  },
+  "shams-al-maarif": {
+    "verdict": "UNBUILT",
+    "notes": 1089315,
+    "units": 24,
+    "max_tvd": 0.0378,
+    "not_frequency_units": 0,
+    "key_units": 0,
+    "phrase_units": 24,
+    "built_units": [],
+    "pct": {
+      "A": 37.4,
+      "B": 29.0,
+      "C": 6.4,
+      "D": 10.1,
+      "E": 5.3,
+      "F": 3.9,
+      "G": 7.9
+    },
+    "foreign_counted_total": 7849,
+    "roundtrip_first_unit": {
+      "unit": "Kubra OCR block 1/24",
+      "notes": 45969,
+      "exact_percent": 100.0,
+      "identical": true
+    }
+  },
+  "nag-hammadi": {
+    "verdict": "UNBUILT",
+    "notes": 16850,
+    "units": 115,
+    "max_tvd": 0.2039,
+    "not_frequency_units": 48,
+    "key_units": 30,
+    "phrase_units": 10,
+    "built_units": [],
+    "pct": {
+      "A": 28.7,
+      "B": 10.0,
+      "C": 13.3,
+      "D": 25.0,
+      "E": 19.1,
+      "F": 3.9,
+      "G": 0.0
+    },
+    "foreign_counted_total": 504,
+    "roundtrip_first_unit": {
+      "unit": "Logion 0",
+      "notes": 63,
+      "exact_percent": 100.0,
+      "identical": true
+    }
+  },
+  "suhuf": {
+    "verdict": "NO CORPUS (micro-corpus descriptive: UNBUILT)",
+    "notes": 264,
+    "units": 1,
+    "max_tvd": 0.0639,
+    "pct": {
+      "A": 44.3,
+      "B": 23.1,
+      "C": 15.9,
+      "D": 3.8,
+      "E": 3.0,
+      "F": 0.0,
+      "G": 9.8
+    },
+    "foreign_counted_total": 0,
+    "built_units": [],
+    "not_frequency_units": 0,
+    "key_units": 0,
+    "phrase_units": 1
+  },
+  "gospel-of-barnabas": {
+    "verdict": "NOT-SEATED (instrument BUILT: italian_arm)",
+    "proof": "own tongue Italian; seated corpus is Ragg 1907 English; reachable Italian is interleaved OCR, parted road in audit",
+    "lift": "seated Italian manuscript-tradition text in corpus seat"
+  },
+  "picatrix": {
+    "verdict": "NOT-SEATED (instruments BUILT: arabic_arm + latin_arm)",
+    "proof": "Ghaya Arabic (Ritter) and Pingree Latin NOT REACHED; seated layers are copyright English translations (2002/2019), gate never crossed",
+    "lift": "lawful seated Ritter Arabic or Pingree Latin text"
+  }
+}

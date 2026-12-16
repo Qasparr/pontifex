@@ -1,0 +1,72 @@
+{
+ "familia_cmap_before": {
+  "LexStellarrvm-ABC.ttf": 3447,
+  "LexStellarrvm-Arabic.ttf": 1122,
+  "LexStellarrvm-Armenian.ttf": 104,
+  "LexStellarrvm-Coptic.ttf": 188,
+  "LexStellarrvm-Cyrillic.ttf": 3447,
+  "LexStellarrvm-Geez.ttf": 505,
+  "LexStellarrvm-Georgian.ttf": 186,
+  "LexStellarrvm-Glagolitic.ttf": 141,
+  "LexStellarrvm-Greek.ttf": 3447,
+  "LexStellarrvm-Hebrew.ttf": 145,
+  "LexStellarrvm-Japanese.ttf": 16732,
+  "LexStellarrvm-Korean.ttf": 23174,
+  "LexStellarrvm-Latin.ttf": 3447,
+  "LexStellarrvm-Manus.ttf": 3507,
+  "LexStellarrvm-Script.ttf": 3450,
+  "LexStellarrvm.ttf": 3447
+ },
+ "seats": {
+  "Cherokee": {
+   "file": "LexStellarrvm-Cherokee.ttf",
+   "base": "Noto Sans Cherokee",
+   "license": "OFL-1.1",
+   "chairs_needed": 86,
+   "cmap_after": 186,
+   "bytes": 96392,
+   "sha256": "d0b9f3671860c8e569d3123a1763e4ccb9eeae6e4c04a93a028699fdae91f557",
+   "version_id5": "Version 3.000; Lex Stellarrvm Familia v3 update seat; house build 2026-12-16; source face: Noto Sans Cherokee"
+  },
+  "CanadianAboriginal": {
+   "file": "LexStellarrvm-CanadianAboriginal.ttf",
+   "base": "Noto Sans Canadian Aboriginal",
+   "license": "OFL-1.1",
+   "chairs_needed": 111,
+   "cmap_after": 722,
+   "bytes": 88356,
+   "sha256": "83490823b08efed8067ff49983d8b39c383dfbab49fa6a7317352c15efe9b7d8",
+   "version_id5": "Version 3.000; Lex Stellarrvm Familia v3 update seat; house build 2026-12-16; source face: Noto Sans Canadian Aboriginal"
+  },
+  "Tifinagh": {
+   "file": "LexStellarrvm-Tifinagh.ttf",
+   "base": "Noto Sans Tifinagh",
+   "license": "OFL-1.1",
+   "chairs_needed": 33,
+   "cmap_after": 76,
+   "bytes": 41004,
+   "sha256": "37a63fdfe758c8a1199031e073d988a28c56eea87b093aa42ba3f179c4ad6815",
+   "version_id5": "Version 3.000; Lex Stellarrvm Familia v3 update seat; house build 2026-12-16; source face: Noto Sans Tifinagh"
+  },
+  "EgyptianHieroglyphs": {
+   "file": "LexStellarrvm-EgyptianHieroglyphs.ttf",
+   "base": "Noto Sans Egyptian Hieroglyphs",
+   "license": "OFL-1.1",
+   "chairs_needed": 24,
+   "cmap_after": 1078,
+   "bytes": 587552,
+   "sha256": "8289e69c03b04dbb580e0ad449a5fcde9a2210acfe7e9c442bdcebf9168c6121",
+   "version_id5": "Version 3.000; Lex Stellarrvm Familia v3 update seat; house build 2026-12-16; source face: Noto Sans Egyptian Hieroglyphs"
+  },
+  "Gurmukhi": {
+   "file": "LexStellarrvm-Gurmukhi.ttf",
+   "base": "Noto Sans Gurmukhi",
+   "license": "OFL-1.1",
+   "chairs_needed": 1,
+   "cmap_after": 154,
+   "bytes": 54652,
+   "sha256": "6a59a91e8b024939dd7bc3d799fa4e55b8b99d77494447348e83551f136dae30",
+   "version_id5": "Version 3.000; Lex Stellarrvm Familia v3 update seat; house build 2026-12-16; source face: Noto Sans Gurmukhi"
+  }
+ }
+}

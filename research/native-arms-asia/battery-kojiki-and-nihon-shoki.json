@@ -1,0 +1,71 @@
+{
+  "source": "kojiki-and-nihon-shoki",
+  "tongue": "Japanese (kana seat)",
+  "arm": "native-phonology",
+  "chairs_in_inventory": 41,
+  "chairs_sounded": 138294,
+  "foreign_counted": {
+    "・": 7
+  },
+  "criteria": "frozen Aymara courts: TVD>=0.10, key, 8-gram>=3 conjunction per unit",
+  "notes": 138294,
+  "pct": {
+    "A": 17.2,
+    "B": 0.0,
+    "C": 19.1,
+    "D": 26.1,
+    "E": 10.2,
+    "F": 18.3,
+    "G": 9.2
+  },
+  "max_tvd": 0.015,
+  "not_frequency_units": 0,
+  "key_units": 0,
+  "phrase_units": 3,
+  "built_units": [],
+  "verdict": "UNBUILT",
+  "rows": [
+    {
+      "unit": "Kojiki (Aozora kana seat) vol. 1 (upper)",
+      "notes": 50502,
+      "tvd": 0.015,
+      "not_frequency": false,
+      "key": false,
+      "modal": "D",
+      "modal_pct": 26.9,
+      "seg_agree_pct": 100.0,
+      "tonal_pct": 100.0,
+      "phrase": true,
+      "top8": "DACAACGC",
+      "top8_n": 139
+    },
+    {
+      "unit": "Kojiki (Aozora kana seat) vol. 2 (middle)",
+      "notes": 53826,
+      "tvd": 0.0066,
+      "not_frequency": false,
+      "key": false,
+      "modal": "D",
+      "modal_pct": 25.9,
+      "seg_agree_pct": 100.0,
+      "tonal_pct": 0.0,
+      "phrase": true,
+      "top8": "DACAACGC",
+      "top8_n": 118
+    },
+    {
+      "unit": "Kojiki (Aozora kana seat) vol. 3 (lower)",
+      "notes": 33966,
+      "tvd": 0.0141,
+      "not_frequency": false,
+      "key": false,
+      "modal": "D",
+      "modal_pct": 25.1,
+      "seg_agree_pct": 100.0,
+      "tonal_pct": 0.0,
+      "phrase": true,
+      "top8": "DACAACGC",
+      "top8_n": 86
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "coptic": {
+    "arm": "coptic",
+    "instrument": "BUILT",
+    "units": 6,
+    "notes": 16849,
+    "pct": {
+      "A": 14.3,
+      "B": 10.0,
+      "C": 18.5,
+      "D": 39.8,
+      "E": 5.7,
+      "F": 11.7,
+      "G": 0.0
+    },
+    "max_tvd": 0.056,
+    "not_frequency_units": 0,
+    "key_units": 0,
+    "phrase_units": 6,
+    "built_units": [],
+    "composition_verdict": "UNBUILT",
+    "criteria": "TVD>=0.10 + key(modal>=20%,seg>=2/3,tonal>=50%,TVD>=0.05) + 8-gram>=3, conjunction in one unit",
+    "rows": [
+      {
+        "unit": "thomas-block-1",
+        "notes": 3487,
+        "tvd": 0.0254,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 41.0,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 60.4,
+        "phrase": true,
+        "top8": "CDEDCDED",
+        "top8_n": 8
+      },
+      {
+        "unit": "thomas-block-2",
+        "notes": 3124,
+        "tvd": 0.0299,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 41.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 77.3,
+        "phrase": true,
+        "top8": "CDEDCDED",
+        "top8_n": 9
+      },
+      {
+        "unit": "thomas-block-3",
+        "notes": 2494,
+        "tvd": 0.0076,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 40.0,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 27.9,
+        "phrase": true,
+        "top8": "CDEDCDED",
+        "top8_n": 13
+      },
+      {
+        "unit": "thomas-block-4",
+        "notes": 3122,
+        "tvd": 0.056,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 35.9,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 12.0,
+        "phrase": true,
+        "top8": "CDEDCDED",
+        "top8_n": 11
+      },
+      {
+        "unit": "thomas-block-5",
+        "notes": 2136,
+        "tvd": 0.0203,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 40.1,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 36.0,
+        "phrase": true,
+        "top8": "CDEDCDED",
+        "top8_n": 12
+      },
+      {
+        "unit": "thomas-block-6",
+        "notes": 2486,
+        "tvd": 0.0176,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 40.1,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 33.3,
+        "phrase": true,
+        "top8": "CDEDCDED",
+        "top8_n": 15
+      }
+    ]
+  },
+  "egyptian-uniliteral": {
+    "arm": "egyptian-uniliteral",
+    "instrument": "BUILT",
+    "composition_verdict": "NOT-SEATED",
+    "reasoning": "Instrument built (24 uniliteral chairs); running sign corpus not seated locally -- TLA dump was analysed and hashed, not republished in the audit folder.",
+    "proof": "CORPUS-SEAT: CC BY-SA TLA v18, 12,773 sentences, 182,121 signs; only derived streams seated locally, which are ORDER notes, not signs.",
+    "lift": "Re-fetch TLA under its licence, hash on arrival, run battery on uniliteral sign stream; full-sign arm also needs a seated biliteral/logogram sound inventory."
+  }
+}

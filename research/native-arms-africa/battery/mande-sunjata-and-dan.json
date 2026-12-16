@@ -1,0 +1,66 @@
+{
+  "manding": {
+    "arm": "manding",
+    "instrument": "BUILT",
+    "composition_verdict": "NOT-SEATED",
+    "reasoning": "Exhibit micro-corpus only; full native corpora NOT-SEATED in audit (MD-23/MD-24).",
+    "proof": "175/100 exhibit tokens against no seated frequency baseline; conjunction leg 1 cannot seat.",
+    "lift": "Licensed machine-readable Sunjata/Dan corpus seated and hashed; battery re-runs without new commission.",
+    "exhibit_notes": 175,
+    "exhibit_modal": [
+      [
+        "F",
+        55
+      ]
+    ],
+    "exhibit_top8": [
+      [
+        "DBDEFDFF",
+        1
+      ]
+    ],
+    "stats": {
+      "arm": "manding",
+      "chairs_seated": 54,
+      "notes": 175,
+      "chair_tokens": 175,
+      "foreign_counted": {},
+      "foreign_total": 0,
+      "normalizations": 0,
+      "roundtrip_exact_percent": 100.0,
+      "roundtrip_sequence_identical": true
+    }
+  },
+  "dan": {
+    "arm": "dan",
+    "instrument": "BUILT",
+    "composition_verdict": "NOT-SEATED",
+    "reasoning": "Exhibit micro-corpus only; full native corpora NOT-SEATED in audit (MD-23/MD-24).",
+    "proof": "175/100 exhibit tokens against no seated frequency baseline; conjunction leg 1 cannot seat.",
+    "lift": "Licensed machine-readable Sunjata/Dan corpus seated and hashed; battery re-runs without new commission.",
+    "exhibit_notes": 99,
+    "exhibit_modal": [
+      [
+        "D",
+        27
+      ]
+    ],
+    "exhibit_top8": [
+      [
+        "CABABCFD",
+        1
+      ]
+    ],
+    "stats": {
+      "arm": "dan",
+      "chairs_seated": 129,
+      "notes": 99,
+      "chair_tokens": 100,
+      "foreign_counted": {},
+      "foreign_total": 0,
+      "normalizations": 0,
+      "roundtrip_exact_percent": 100.0,
+      "roundtrip_sequence_identical": true
+    }
+  }
+}
