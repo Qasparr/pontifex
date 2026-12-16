@@ -1,0 +1,3 @@
+# PILOT INSERTS — FATIHA, BAQARAH 2:1-5, IKHLAS
+Full inserts inset in PILOT-ARABIC-TEACHERS.pdf §§II-III: text seat own literal English, corroboration own-tongue then English (Ps 103:8, Matt 6, Brihadaranyaka, Isa 30; Heb 11:1, Prov 1:7, Dhammapada provisional, Matt 5:17; Shema, Isa 40:25, Chandogya, 1 Cor 8), law with counter-precedents, literature/performance, Wells tables, verdicts tiers+falsifiers, opposite seats (sonship parts 112:3, Malik variant, Alif Lam Mim NOT-SEATED, borrowing NOT-SEATED).
+Tabvla recomputed ordinal: QURAN 71, FATIHA 45, IKHLAS 60, ALFATIHA 58, ALIKHLAS 73, QVRAN 72 inscriptional +1. Correspondence tier.
