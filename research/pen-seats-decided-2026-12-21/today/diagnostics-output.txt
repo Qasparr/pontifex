@@ -1,0 +1,31 @@
+PASS 1A key census 90/90 IDs keyed — missing=[]
+PASS 1A student scope 32
+PASS 1A encoding 1215
+PASS 1A encoding 1628
+PASS 1A encoding 1689
+PASS 1A encoding 1748
+PASS 1A encoding 1865
+PASS 1A encoding 1868
+PASS 1A supplement marked, issued form untouched stated
+PASS 2A hold fire date
+PASS 3A prices 9/12/18/33
+PASS 3A Letter canonical, hardcover deferred marked
+PASS 3A supplement hash in registry
+PASS 4D(C) layers + four elements
+PASS 5 verifier absent = NOT-SEATED
+PASS 5 prototype sovereignty clean
+PASS 5 prototype seals all present
+PASS 5 prototype epoch-labelled + /2 marker
+PASS 5 prototype honestly PARTED from original claim
+PASS 5 verifier VERIFIED path on matching receipt
+PASS 6B cents +31.77
+PASS 7A frame 126/378/756
+PASS 7A biology FAILED marked in crowning
+PASS invocation byte-exact 01-LIBERTY-OZ-TEACHER-KEY-SUPPLEMENT.md
+PASS invocation byte-exact 02-03-RELEASE-HOLD-AND-LISTING-REGISTRY.md
+PASS invocation byte-exact 04-JOR-EL-OFFICE-SPEC.md
+PASS invocation byte-exact 05-ENCLAVE-FALLBACK-RECORD.md
+PASS invocation byte-exact 06-07-TUNING-LAW-AND-FRAME-CROWNING.md
+PASS invocation byte-exact 08-COMMENT-RESULT.md
+
+29/29 PASS ALL GREEN

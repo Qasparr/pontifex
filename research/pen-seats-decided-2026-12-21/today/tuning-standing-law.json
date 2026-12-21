@@ -1,0 +1,27 @@
+{
+  "seat": "6B",
+  "law": "432 Hz standing Master of Engine Complete/Tritonal path; 440 Hz standing default elsewhere; +31.77c printed at every crossing",
+  "cents_440_vs_432": 31.7667,
+  "seats_432_master": [
+    "resonance/studio/engine_complete.py MASTER_TUNING_HZ=432.0",
+    "resonance/studio/engine_seats.py EngineMaster",
+    "resonance/studio/tritonal_enclave.py tuning(root=432.0)",
+    "resonance/studio/tritone.py HOUSE_FIELD_HZ=432.0"
+  ],
+  "crossing_instruments": [
+    "resonance/studio/crystal_import.py HOUSE_A4=432.0 PAGE_A4=440.0 re-grounding printed per track"
+  ],
+  "seats_440_default": [
+    "resonance/studio/four_powers.py HOUSE_TUNING_HZ=440.0",
+    "resonance/core/notes.py A4_FREQ=440.0",
+    "resonance/studio/arpeggio.py tuning_hz default 440.0 cents printed",
+    "pipeline/performance carry spec tuning_hz with reference printed"
+  ],
+  "descriptive_only_432": [
+    "acoustics.py",
+    "eightoeight.py",
+    "persona.py"
+  ],
+  "lift_to_6A": "ear-seated 432-vs-440 A/B verdict, seated verbatim, then ruling",
+  "falsifier": "any silent default parting from its ruled seat"
+}

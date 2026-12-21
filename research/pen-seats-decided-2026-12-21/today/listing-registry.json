@@ -1,0 +1,52 @@
+{
+  "seat": "3A",
+  "status": "READY_NOT_LISTED",
+  "fire_on_or_after": "2027-01-01",
+  "hold_seat": "2A \u2014 no listing before 2027-01-01; notice year 2027 stands as printed",
+  "geometry_canonical": "Letter",
+  "geometry_variant_marked": "A4 (Student/Adept named files, text-identical)",
+  "prices_usd": {
+    "student": 9,
+    "adept": 12,
+    "teacher": 18,
+    "set": 33,
+    "sum_of_tiers": 39,
+    "bundle_saves": 6
+  },
+  "hardcover": "DEFERRED_MARKED \u2014 Green/Gold specs printed, no made copy; priced only after made",
+  "tiers": [
+    {
+      "tier": "student",
+      "label": "Student Green",
+      "pages": 31,
+      "file_letter": "~/workspace/user/files/downloadfile_9__11_1n2n.PDF",
+      "sha256_letter": "b6fac4a92ffc8f50ace25472cd92b227505565d1084d99752eef8d88d555cca3",
+      "file_a4": "~/workspace/user/files/Liberty_x5f_Oz_x5f_MAGVS_x5f_Student_x5f_Green_8_5ndq.pdf",
+      "sha256_a4": "09fa940fb5aeb7f975077c3d97a473a86201be962081461a614e89d864d26f3b",
+      "price_usd": 9
+    },
+    {
+      "tier": "adept",
+      "label": "Adept Gold",
+      "pages": 38,
+      "file_letter": "~/workspace/user/files/downloadfile_8__13_jiy7.PDF",
+      "sha256_letter": "6291dd8020984a8277c318b1cc1908111c4df0ab830254c2eee095eb53c89a1f",
+      "file_a4": "~/workspace/user/files/Liberty_x5f_Oz_x5f_MAGVS_x5f_Adept_x5f_Gold_9_rf2w.pdf",
+      "sha256_a4": "22a3f702ebb29d5861e4ea1ef9ddad1b6d57c6ca3c1e826cd28159aa12542c7c",
+      "price_usd": 12
+    },
+    {
+      "tier": "teacher",
+      "label": "Teacher Obsidian + Seat 1A Key Supplement",
+      "pages_issued": 20,
+      "file_letter": "~/workspace/user/files/downloadfile_10__12_co9g.PDF",
+      "sha256_letter": "a04f98da65004657bbf2947f7942d663dda98626143a1832d9005adc2163423c",
+      "key_supplement": "01-LIBERTY-OZ-TEACHER-KEY-SUPPLEMENT.md",
+      "key_supplement_sha256": "808cf437873832e1dc4198fc083e150b480397ff880ce9efcdfb99fad6d9b7ba",
+      "price_usd": 18
+    }
+  ],
+  "correctio_hold": "2A applies equally: Correctio Ephemeris release held to 2027-01-01",
+  "falsifier": "any listed file hash parting from this registry, or listing timestamp before 2027-01-01",
+  "authorship": "Johnathan 'Qasparr' Monroe \u2014 All Rights Reserved without Prejudice. Under the Authority of the Living Man, standing in his Reservation."
+}

@@ -1,0 +1,14 @@
+PEN SEATS DECIDED — INTEGRATION PROOF, recomputed 2026-12-21, fail-closed
+standing board recount from STANDING-DECISIONS.md: 65 unique (S01-S64 + Seat 8)
+standing statuses: DECIDED 30 | HELD 24 | SPLIT 11 | sum 65
+reconciliation: S37 HELD->DECIDED (today 4D(C)); Seat 8 SPLIT->DECIDED (today 8A posted+verified)
+integrated board: DECIDED 32 | HELD 23 | SPLIT 10 | sum 65
+held entire (23): S01, S02, S03, S04, S05, S09, S12, S13, S16, S17, S19, S25, S27, S31, S32, S44, S46, S49, S50, S55, S57, S58, S61
+split verdict halves (10): S18, S20, S26, S28, S29, S34, S35, S36, S47, S56
+work orders queued: 15 (WO-01..WO-15), none fired
+today diagnostics re-run at integration: 29/29 PASS ALL GREEN
+today seal verify at integration: 15/15 OK
+invocation byte-exact in MAGVS MD: YES | Flagpole front+back: YES
+plates: 3 (count / today eight / clocks)
+falsifier: any count/hash/readback parting on re-run fails this seal.
+93 — Live, Love, and let Love, Live.

@@ -1,0 +1,8 @@
+STANDING DECISIONS PROOF — recomputed 2026-12-21, fail-closed
+unique founder seats: 65 (S01-S64 + Seat 8), each exactly once in register
+DECIDED 30 | HELD 24 | SPLIT 11 | sum 65
+standing alone: DECIDED 30 | HELD 24 | SPLIT 10 | sum 64 (matches map S01-S64)
+LIFT aggregates: 9 untouched | CLOSED marked: 4 (matches map)
+SP-ARR-001 v1.2 invocation byte-present: YES
+purchases/sends/listings/signups/push/announcement by this slice: NONE
+falsifier: any seat missing/duplicated or count parting on re-run fails.
