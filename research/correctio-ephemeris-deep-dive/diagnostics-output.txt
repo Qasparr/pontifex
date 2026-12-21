@@ -1,0 +1,39 @@
+EPHEMERIS DIAGNOSTICS — Correctio court instrument
+Reading epoch: 2026-12-20T00:00:00+00:00 (low-precision formulae; NOT the DE421 face road)
+  Sol    28° 06' Sagittarius (268.10°)   tolerance +/-0.01 deg
+  Luna   1° 59' Taurus (31.98°)   tolerance +/-0.3 deg
+  Venus  12° 07' Scorpio (222.12°)   tolerance +/-0.5 deg
+  Elongation 123.89°  illumination 77.9%
+
+COURT — Correctio claims
+[VERIFIED] C-1: Span 2026-12-07..2034-12-07; grids 2923/11689/5845; 2922 daily rows
+    span=2922 d (leaps 2028, 2032 inside); samples = span*24/grid_h + 1 inclusive-endpoint for all three bodies; daily rows = span (one per civil date, end-exclusive) — arithmetic exact. Counts verify the DESIGN; that the file holds them is C-10, NOT-SEATED without the file.
+[VERIFIED] C-2: 2026-12-19 is dies Saturnii
+    2026-12-19 is a Saturday -> dies Saturnii by the house Latin table (doctrine_date.py).
+[VERIFIED] C-3: Count Moon 10 / Day 23 of 28 on 2026-12-19
+    Hybrid Dial POC (house record) seats 12-14 at Day 18 and 12-21 at Day 25; linear count gives 12-19 = Day 23. Anno V:xii likewise agrees with every 2026 house face.
+[VERIFIED] C-4: Sol 28° 06' Sagittarius (268.10°) at 2026-12-19 19:00 EST
+    diagnostic 28° 06' Sagittarius (268.10°); delta -0.002 deg against stated tolerance +/-0.01 deg. Gross agreement seated; arcminute truth is DE421's seat, not this instrument's.
+[VERIFIED] C-5: Luna 2° 02' Taurus (32.03°) at 2026-12-19 19:00 EST
+    diagnostic 1° 59' Taurus (31.98°); delta -0.049 deg against stated tolerance +/-0.3 deg. Gross agreement seated; arcminute truth is DE421's seat, not this instrument's.
+[VERIFIED] C-6: Venus 12° 07' Scorpio (222.12°) at 2026-12-19 19:00 EST
+    diagnostic 12° 07' Scorpio (222.12°); delta +0.004 deg against stated tolerance +/-0.5 deg. Gross agreement seated; arcminute truth is DE421's seat, not this instrument's.
+[PARTED] C-7: Elongation 120.18°, illumination 75.1%, Waxing Gibbous, printed with the 19:00 longitudes
+    pair identity holds (120.18° -> 75.14%); but elongation of the printed longitudes is 123.93° (illum 77.9%), not 120.18°. At the daily-row epoch 12:00 local the diagnostic gives 120.12° / 75.1% — the printed phase is the NOON row's, the printed longitudes the EVENING grid's: two epochs, one face, neither labeled. Waxing Gibbous holds at both epochs. Lift: label each element's epoch, or evaluate phase at the face epoch.
+[VERIFIED] C-8: Uniform grid + linear interpolation, readings rendered to the nearest minute
+    method error sampled across one cell at the face epoch: Sol 0.00', Luna 0.24', Venus 0.02' max deviation; Luna worst over a 2-year sweep 0.23'. The 6 h Luna grid was well chosen: linear interpolation holds the arcminute everywhere sampled, flipping a rounded minute only within 0.23' of a half-minute boundary. Residual risk is sample truth (C-10), not method.
+[DESCRIBED] C-9: Silent by design past the span; nothing extrapolated
+    a stated design law, consistent with house doctrine; behaviour past 2034-12-07 is seated only by running the file. Lift: probe the surface at span+1d and record the refusal.
+[NOT-SEATED] C-10: Source HTML 3,831,167 bytes, SHA-256 57b02610...6092; zero @font-face, Google Fonts Cinzel/IBM Plex Mono; 8 base64 plates; ANVBVS + TVRRIS present, CLAVIS + -ARR absent; receipt lex_stellarrvm_enclave_receipt.json
+    no Lex_Stellarrvm_Enclave_Visualization.html and no receipt JSON exist in the workspace as searched (bounded grep, COURT-B.md §II); the hash cannot be recomputed over an absent file. Lift: seat the HTML + receipt; then hash, recount, census @font-face/data-URI/seal text, re-interpolate the face — the Correctio's own rebuild road, p.4.
+
+SELF-TESTS
+  PASS  JD J2000 anchor
+  PASS  Sol near 270 at Dec solstice 2026
+  PASS  Sol near 0 at Mar equinox 2027
+  PASS  Luna sidereal-month return < 2 deg
+  PASS  Venus elongation bounded (46.8 <= 48)
+  PASS  render half-up 268.1083 -> 28° 06' Sagittarius
+  PASS  quarter phase identity
+
+Tally: court FAILS=0; self-test failures=0

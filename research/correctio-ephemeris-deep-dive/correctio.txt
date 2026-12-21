@@ -1,0 +1,101 @@
+Scientific Illuminism Doctrine
+      ANVBVS · CLAVIS LINGVARVM · TVRRIS VERITATIS
+
+       CORRECTIO ADDENDUM
+   Lex Stellarrvm Enclave Visualization, audited and seated
+         Sol and Luna ephemeris: UNBUILT to BUILT
+
+
+
+
+ Scientific Illuminism Doctrine · Correctio · ANVBVS · CLAVIS LINGVARVM · TVRRIS VERITATIS · -ARR   1
+                       Plate XIII. Correctio, Ephemeris Seated.
+
+
+
+
+Scientific Illuminism Doctrine · Correctio · ANVBVS · CLAVIS LINGVARVM · TVRRIS VERITATIS · -ARR   2
+I. What Was Seated
+The uploaded surface, Lex Stellarrvm Enclave Visualization, seats the CLEO Desk
+Ephemeris whole inside the page: format cleo-desk-ephemeris/1, DE421 apparent
+geocentric     ecliptic  longitudes    of   date, span    2026-12-07T00:00:00Z       to
+2034-12-07T00:00:00Z. The page consumes the table by uniform grid lookup and linear
+interpolation, reads the count from daily rows on Detroit civil dates, and is silent by
+design past the span. Nothing is extrapolated.
+
+Body                          Grid                                                        Samples
+
+Sol                           24 h                                                        2,923
+
+Luna                          6h                                                          11,689
+
+Venus                         12 h                                                        5,845
+
+Daily rows                    Detroit civil dates, evaluated 12:00 local                  2,922
+
+
+II. The Face, Read From the Seated Table
+Evening reference, 2026-12-19 19:00 EST, Detroit. The daily row gives the count and
+phase; the grids give the longitudes, rendered to the nearest minute, half up, by the file's
+own convention.
+
+Seat                                 Reading
+
+Dies                                 dies Saturnii
+
+Count                                Moon 10 / Day 23 of 28
+
+Anno                                 Anno V:xii e.n.
+
+Sol                                  28° 06' Sagittarius (268° 06')
+
+Luna                                 2° 02' Taurus (32° 02')
+
+Venus                                12° 07' Scorpio (222° 07')
+
+Elongation and illumination          120.18°, 75.1%, Waxing Gibbous
+
+
+III. Vestigator Findings
+◆ Ephemeris: BUILT. The Doctrine build recorded Sol and Luna UNBUILT, ephemeris
+not pulled and not guessed. That entry is now corrected by receipt, not by assertion: the
+table is present, counted, and hashed.
+◆ True face: still UNBUILT. This file loads Cinzel and IBM Plex Mono from Google
+Fonts. It carries zero @font-face rules and embeds no Lex Stellarrvm Familia TTF. Style
+and register are present; the true face is not, and is not claimed. The external font link is
+also the file's only outside dependency.
+◆ Seals noted. ANVBVS and TVRRIS VERITATIS are present in the file. CLAVIS
+LINGVARVM and the -ARR mark are not present in its text. Recorded as measured,
+
+             Scientific Illuminism Doctrine · Correctio · ANVBVS · CLAVIS LINGVARVM · TVRRIS VERITATIS · -ARR   3
+neither praised nor blamed.
+◆ Embedded plates. Eight base64 data URIs ride inside the surface, so its plate layer
+travels with the file.
+
+IV. TRVVTH Ledger, Corrected
+Kind                Seated
+
+BUILT               CLEO Desk Ephemeris whole; Sol, Luna, Venus grids; 2,922 daily rows; face read
+                    for dies Saturnii, Moon 10 / Day 23, Anno V:xii e.n.; Plate XIII
+
+UNBUILT             Lex Stellarrvm Familia TTF embedding; Black's verbatim text; UCC, USC,
+                    Michigan, Kalamazoo bearing
+
+NO CLAIM            No legal, cryptographic, audio, or doctrinal authority is carried by this Correctio
+
+
+Verification
+Source file seated as Lex_Stellarrvm_Enclave_Visualization.html, 3831167 bytes, SHA-256
+57b02610e46c1ed181efeb333052da3e34e195d13cd1da145eae7b776cf46092.               Receipt:
+lex_stellarrvm_enclave_receipt.json. Rebuild from raw: hash the file, parse the CLEO
+table, recount the samples and daily rows, re-interpolate the face. MEASURE, SIGN,
+VERIFY.
+            Bleats Publishing Group - Copyright 2027 Johnathan 'Qasparr' Monroe -ARR
+  Under the Authority of the Living Man, Standing in HIS Reservation. All Rights Reserved, without
+                                             Prejudice.
+
+
+
+
+           Scientific Illuminism Doctrine · Correctio · ANVBVS · CLAVIS LINGVARVM · TVRRIS VERITATIS · -ARR   4
+
