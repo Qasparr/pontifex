@@ -45,6 +45,14 @@ chart.bar(["unity", "war"], [89, 42], "bars.png", title="Two weighings")
 there, re-sync here, never edit silently). `cipher.py` ships only schemes
 verified against sources; anything unverifiable raises instead of guessing.
 
+## `delivery_vault/`
+
+The Delivery Vault (FLAGS spec, COURT-B B-SPEC-1) + Empty Share Auditor
+(B-SPEC-3) + BRANCH_PLATES_66 manifest validator (B-SPEC-2) + Entry 00 /
+Author Seal / Guest Witness schema seats (B-SPEC-4/5/6), built 2026-12-21.
+Hash-chained artifact delivery under the manual Gate Ledger — synergy, not
+duplicate. See `delivery_vault/README.md`; proof is its 21-test battery.
+
 ## `scripts/`
 
 Replayable diagnostic and reporting scripts from the research sprints,
