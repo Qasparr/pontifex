@@ -1,0 +1,7799 @@
+{
+  "spec": "BATTERY-SPEC.md frozen criteria unchanged; court() imported from native-arms-north-america",
+  "ojibwe": {
+    "arm": "native-phonology",
+    "instrument": "BUILT",
+    "chairs_seated": 25,
+    "units": 9,
+    "notes": 163033,
+    "pct": {
+      "A": 34.3,
+      "B": 10.9,
+      "C": 22.8,
+      "D": 13.8,
+      "E": 4.3,
+      "F": 12.2,
+      "G": 1.7
+    },
+    "max_tvd": 0.0736,
+    "not_frequency_units": 0,
+    "key_units": 0,
+    "phrase_units": 5,
+    "built_units": [],
+    "verdict": "UNBUILT",
+    "rows": [
+      {
+        "unit": "opd-speaker-nj",
+        "notes": 62982,
+        "tvd": 0.0295,
+        "not_frequency": false,
+        "key": false,
+        "modal": "A",
+        "modal_pct": 35.2,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 63.3,
+        "phrase": true,
+        "top8": "AFAGCFAA",
+        "top8_n": 40,
+        "margins": {
+          "tvd_over_0.10": -0.0705,
+          "tvd_over_0.05": -0.0205,
+          "modal_pct_over_20": 15.2,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 13.3,
+          "top8_n_over_3": 37
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "opd-speaker-es",
+        "notes": 77867,
+        "tvd": 0.0266,
+        "not_frequency": false,
+        "key": false,
+        "modal": "A",
+        "modal_pct": 33.4,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "AACACBBA",
+        "top8_n": 44,
+        "margins": {
+          "tvd_over_0.10": -0.0734,
+          "tvd_over_0.05": -0.0234,
+          "modal_pct_over_20": 13.4,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 41
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "opd-speaker-rg",
+        "notes": 17545,
+        "tvd": 0.0235,
+        "not_frequency": false,
+        "key": false,
+        "modal": "A",
+        "modal_pct": 35.2,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 40.0,
+        "phrase": true,
+        "top8": "ACADAACD",
+        "top8_n": 19,
+        "margins": {
+          "tvd_over_0.10": -0.0765,
+          "tvd_over_0.05": -0.0265,
+          "modal_pct_over_20": 15.2,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -10.0,
+          "top8_n_over_3": 16
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "opd-speaker-lw",
+        "notes": 1349,
+        "tvd": 0.0219,
+        "not_frequency": false,
+        "key": false,
+        "modal": "A",
+        "modal_pct": 34.5,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 12.2,
+        "phrase": true,
+        "top8": "CCDAAAAA",
+        "top8_n": 3,
+        "margins": {
+          "tvd_over_0.10": -0.0781,
+          "tvd_over_0.05": -0.0281,
+          "modal_pct_over_20": 14.5,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -37.8,
+          "top8_n_over_3": 0
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "opd-speaker-gh",
+        "notes": 1966,
+        "tvd": 0.0172,
+        "not_frequency": false,
+        "key": false,
+        "modal": "A",
+        "modal_pct": 35.2,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 57.0,
+        "phrase": true,
+        "top8": "AAAAAAAF",
+        "top8_n": 3,
+        "margins": {
+          "tvd_over_0.10": -0.0828,
+          "tvd_over_0.05": -0.0328,
+          "modal_pct_over_20": 15.2,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 7.0,
+          "top8_n_over_3": 0
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "opd-speaker-gj",
+        "notes": 590,
+        "tvd": 0.0709,
+        "not_frequency": false,
+        "key": false,
+        "modal": "A",
+        "modal_pct": 29.2,
+        "seg_agree_pct": 75.0,
+        "tonal_pct": 15.5,
+        "phrase": false,
+        "top8": "BBAAFBAG",
+        "top8_n": 2,
+        "margins": {
+          "tvd_over_0.10": -0.0291,
+          "tvd_over_0.05": 0.0209,
+          "modal_pct_over_20": 9.2,
+          "seg_agree_pct_over_66.7": 8.3,
+          "tonal_pct_over_50": -34.5,
+          "top8_n_over_3": -1
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": false
+        }
+      },
+      {
+        "unit": "opd-speaker-lsa",
+        "notes": 238,
+        "tvd": 0.0367,
+        "not_frequency": false,
+        "key": false,
+        "modal": "A",
+        "modal_pct": 34.0,
+        "seg_agree_pct": 75.0,
+        "tonal_pct": 8.0,
+        "phrase": false,
+        "top8": "ACAABAAC",
+        "top8_n": 2,
+        "margins": {
+          "tvd_over_0.10": -0.0633,
+          "tvd_over_0.05": -0.0133,
+          "modal_pct_over_20": 14.0,
+          "seg_agree_pct_over_66.7": 8.3,
+          "tonal_pct_over_50": -42.0,
+          "top8_n_over_3": -1
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": false
+        }
+      },
+      {
+        "unit": "opd-speaker-ls",
+        "notes": 448,
+        "tvd": 0.0459,
+        "not_frequency": false,
+        "key": false,
+        "modal": "A",
+        "modal_pct": 37.9,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 79.1,
+        "phrase": false,
+        "top8": "FBBADAAF",
+        "top8_n": 2,
+        "margins": {
+          "tvd_over_0.10": -0.0541,
+          "tvd_over_0.05": -0.0041,
+          "modal_pct_over_20": 17.9,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 29.1,
+          "top8_n_over_3": -1
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": false
+        }
+      },
+      {
+        "unit": "opd-speaker-blank",
+        "notes": 48,
+        "tvd": 0.0736,
+        "not_frequency": false,
+        "key": false,
+        "modal": "A",
+        "modal_pct": 33.3,
+        "seg_agree_pct": 75.0,
+        "tonal_pct": 0.0,
+        "phrase": false,
+        "top8": "AFCBBADC",
+        "top8_n": 1,
+        "margins": {
+          "tvd_over_0.10": -0.0264,
+          "tvd_over_0.05": 0.0236,
+          "modal_pct_over_20": 13.3,
+          "seg_agree_pct_over_66.7": 8.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": -2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": false
+        }
+      }
+    ],
+    "nearest": [
+      {
+        "unit": "opd-speaker-nj",
+        "notes": 62982,
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        },
+        "tvd": 0.0295,
+        "modal": "A",
+        "modal_pct": 35.2,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 63.3,
+        "top8": "AFAGCFAA",
+        "top8_n": 40,
+        "margins": {
+          "tvd_over_0.10": -0.0705,
+          "tvd_over_0.05": -0.0205,
+          "modal_pct_over_20": 15.2,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 13.3,
+          "top8_n_over_3": 37
+        }
+      },
+      {
+        "unit": "opd-speaker-rg",
+        "notes": 17545,
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        },
+        "tvd": 0.0235,
+        "modal": "A",
+        "modal_pct": 35.2,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 40.0,
+        "top8": "ACADAACD",
+        "top8_n": 19,
+        "margins": {
+          "tvd_over_0.10": -0.0765,
+          "tvd_over_0.05": -0.0265,
+          "modal_pct_over_20": 15.2,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -10.0,
+          "top8_n_over_3": 16
+        }
+      },
+      {
+        "unit": "opd-speaker-lw",
+        "notes": 1349,
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        },
+        "tvd": 0.0219,
+        "modal": "A",
+        "modal_pct": 34.5,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 12.2,
+        "top8": "CCDAAAAA",
+        "top8_n": 3,
+        "margins": {
+          "tvd_over_0.10": -0.0781,
+          "tvd_over_0.05": -0.0281,
+          "modal_pct_over_20": 14.5,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -37.8,
+          "top8_n_over_3": 0
+        }
+      },
+      {
+        "unit": "opd-speaker-gh",
+        "notes": 1966,
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        },
+        "tvd": 0.0172,
+        "modal": "A",
+        "modal_pct": 35.2,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 57.0,
+        "top8": "AAAAAAAF",
+        "top8_n": 3,
+        "margins": {
+          "tvd_over_0.10": -0.0828,
+          "tvd_over_0.05": -0.0328,
+          "modal_pct_over_20": 15.2,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 7.0,
+          "top8_n_over_3": 0
+        }
+      },
+      {
+        "unit": "opd-speaker-es",
+        "notes": 77867,
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        },
+        "tvd": 0.0266,
+        "modal": "A",
+        "modal_pct": 33.4,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "top8": "AACACBBA",
+        "top8_n": 44,
+        "margins": {
+          "tvd_over_0.10": -0.0734,
+          "tvd_over_0.05": -0.0234,
+          "modal_pct_over_20": 13.4,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 41
+        }
+      },
+      {
+        "unit": "opd-speaker-ls",
+        "notes": 448,
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": false
+        },
+        "tvd": 0.0459,
+        "modal": "A",
+        "modal_pct": 37.9,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 79.1,
+        "top8": "FBBADAAF",
+        "top8_n": 2,
+        "margins": {
+          "tvd_over_0.10": -0.0541,
+          "tvd_over_0.05": -0.0041,
+          "modal_pct_over_20": 17.9,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 29.1,
+          "top8_n_over_3": -1
+        }
+      }
+    ],
+    "catch_dissection": {},
+    "controls_tvd_seed777": [
+      0.0039,
+      0.0067,
+      0.0055,
+      0.008,
+      0.0087,
+      0.0059,
+      0.006,
+      0.0042,
+      0.0047,
+      0.0077
+    ],
+    "unit_meta": {
+      "opd-speaker-nj": {
+        "sentences": 1808,
+        "speaker": "nj",
+        "notes": 62982,
+        "chairs_present": [
+          "'",
+          "a",
+          "aa",
+          "b",
+          "ch",
+          "d",
+          "e",
+          "g",
+          "h",
+          "i",
+          "ii",
+          "j",
+          "k",
+          "m",
+          "n",
+          "o",
+          "oo",
+          "p",
+          "s",
+          "sh",
+          "t",
+          "w",
+          "y",
+          "z",
+          "zh"
+        ],
+        "foreign": {
+          "r": 14,
+          "u": 5,
+          "l": 5,
+          "c": 3
+        },
+        "foreign_total": 27,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "opd-speaker-es": {
+        "sentences": 2136,
+        "speaker": "es",
+        "notes": 77867,
+        "chairs_present": [
+          "'",
+          "a",
+          "aa",
+          "b",
+          "ch",
+          "d",
+          "e",
+          "g",
+          "h",
+          "i",
+          "ii",
+          "j",
+          "k",
+          "m",
+          "n",
+          "o",
+          "oo",
+          "p",
+          "s",
+          "sh",
+          "t",
+          "w",
+          "y",
+          "z",
+          "zh"
+        ],
+        "foreign": {
+          "u": 2,
+          "l": 2,
+          "c": 1
+        },
+        "foreign_total": 5,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "opd-speaker-rg": {
+        "sentences": 516,
+        "speaker": "rg",
+        "notes": 17545,
+        "chairs_present": [
+          "'",
+          "a",
+          "aa",
+          "b",
+          "ch",
+          "d",
+          "e",
+          "g",
+          "h",
+          "i",
+          "ii",
+          "j",
+          "k",
+          "m",
+          "n",
+          "o",
+          "oo",
+          "p",
+          "s",
+          "sh",
+          "t",
+          "w",
+          "y",
+          "z",
+          "zh"
+        ],
+        "foreign": {
+          "u": 3,
+          "r": 2,
+          "v": 2,
+          "f": 1,
+          "c": 1
+        },
+        "foreign_total": 9,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "opd-speaker-lw": {
+        "sentences": 60,
+        "speaker": "lw",
+        "notes": 1349,
+        "chairs_present": [
+          "'",
+          "a",
+          "aa",
+          "b",
+          "ch",
+          "d",
+          "e",
+          "g",
+          "h",
+          "i",
+          "ii",
+          "j",
+          "k",
+          "m",
+          "n",
+          "o",
+          "oo",
+          "p",
+          "s",
+          "sh",
+          "t",
+          "w",
+          "y",
+          "z",
+          "zh"
+        ],
+        "foreign": {},
+        "foreign_total": 0,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "opd-speaker-gh": {
+        "sentences": 82,
+        "speaker": "gh",
+        "notes": 1966,
+        "chairs_present": [
+          "'",
+          "a",
+          "aa",
+          "b",
+          "ch",
+          "d",
+          "e",
+          "g",
+          "h",
+          "i",
+          "ii",
+          "j",
+          "k",
+          "m",
+          "n",
+          "o",
+          "oo",
+          "p",
+          "s",
+          "sh",
+          "t",
+          "w",
+          "y",
+          "z",
+          "zh"
+        ],
+        "foreign": {},
+        "foreign_total": 0,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "opd-speaker-gj": {
+        "sentences": 23,
+        "speaker": "gj",
+        "notes": 590,
+        "chairs_present": [
+          "'",
+          "a",
+          "aa",
+          "b",
+          "ch",
+          "d",
+          "e",
+          "g",
+          "h",
+          "i",
+          "ii",
+          "j",
+          "k",
+          "m",
+          "n",
+          "o",
+          "oo",
+          "p",
+          "s",
+          "sh",
+          "t",
+          "w",
+          "y",
+          "z",
+          "zh"
+        ],
+        "foreign": {},
+        "foreign_total": 0,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "opd-speaker-lsa": {
+        "sentences": 7,
+        "speaker": "lsa",
+        "notes": 238,
+        "chairs_present": [
+          "'",
+          "a",
+          "aa",
+          "b",
+          "ch",
+          "d",
+          "e",
+          "g",
+          "h",
+          "i",
+          "ii",
+          "j",
+          "k",
+          "m",
+          "n",
+          "o",
+          "oo",
+          "p",
+          "s",
+          "sh",
+          "t",
+          "w",
+          "z",
+          "zh"
+        ],
+        "foreign": {},
+        "foreign_total": 0,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "opd-speaker-ls": {
+        "sentences": 11,
+        "speaker": "ls",
+        "notes": 448,
+        "chairs_present": [
+          "'",
+          "a",
+          "aa",
+          "b",
+          "ch",
+          "d",
+          "e",
+          "g",
+          "i",
+          "ii",
+          "j",
+          "k",
+          "m",
+          "n",
+          "o",
+          "oo",
+          "p",
+          "s",
+          "sh",
+          "t",
+          "w",
+          "y",
+          "z",
+          "zh"
+        ],
+        "foreign": {},
+        "foreign_total": 0,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "opd-speaker-blank": {
+        "sentences": 2,
+        "speaker": "blank",
+        "notes": 48,
+        "chairs_present": [
+          "a",
+          "aa",
+          "b",
+          "d",
+          "e",
+          "g",
+          "i",
+          "ii",
+          "k",
+          "n",
+          "o",
+          "t",
+          "w",
+          "y",
+          "z",
+          "zh"
+        ],
+        "foreign": {},
+        "foreign_total": 0,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      }
+    },
+    "foreign_total": 41,
+    "roundtrip_exact_units": 9
+  },
+  "mohawk": {
+    "arm": "native-phonology",
+    "instrument": "BUILT",
+    "chairs_seated": 21,
+    "units": 90,
+    "notes": 374277,
+    "pct": {
+      "A": 22.0,
+      "B": 21.8,
+      "C": 11.2,
+      "D": 31.5,
+      "E": 0.0,
+      "F": 7.6,
+      "G": 5.9
+    },
+    "max_tvd": 0.1245,
+    "not_frequency_units": 1,
+    "key_units": 0,
+    "phrase_units": 90,
+    "built_units": [],
+    "verdict": "UNBUILT",
+    "rows": [
+      {
+        "unit": "tatoeba-moh-75",
+        "notes": 1657,
+        "tvd": 0.1245,
+        "not_frequency": true,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 24.7,
+        "seg_agree_pct": 50.0,
+        "tonal_pct": 14.1,
+        "phrase": true,
+        "top8": "ADDGFBCA",
+        "top8_n": 4,
+        "margins": {
+          "tvd_over_0.10": 0.0245,
+          "tvd_over_0.05": 0.0745,
+          "modal_pct_over_20": 4.7,
+          "seg_agree_pct_over_66.7": -16.7,
+          "tonal_pct_over_50": -35.9,
+          "top8_n_over_3": 1
+        },
+        "legs": {
+          "not_frequency": true,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-01",
+        "notes": 2173,
+        "tvd": 0.0673,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 27.7,
+        "seg_agree_pct": 50.0,
+        "tonal_pct": 39.4,
+        "phrase": true,
+        "top8": "BDCBGAAB",
+        "top8_n": 25,
+        "margins": {
+          "tvd_over_0.10": -0.0327,
+          "tvd_over_0.05": 0.0173,
+          "modal_pct_over_20": 7.7,
+          "seg_agree_pct_over_66.7": -16.7,
+          "tonal_pct_over_50": -10.6,
+          "top8_n_over_3": 22
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-02",
+        "notes": 2675,
+        "tvd": 0.0233,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.2,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 9.2,
+        "phrase": true,
+        "top8": "ABBAFDAA",
+        "top8_n": 8,
+        "margins": {
+          "tvd_over_0.10": -0.0767,
+          "tvd_over_0.05": -0.0267,
+          "modal_pct_over_20": 11.2,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -40.8,
+          "top8_n_over_3": 5
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-03",
+        "notes": 1807,
+        "tvd": 0.0279,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 29.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 21.7,
+        "phrase": true,
+        "top8": "ABDADADC",
+        "top8_n": 4,
+        "margins": {
+          "tvd_over_0.10": -0.0721,
+          "tvd_over_0.05": -0.0221,
+          "modal_pct_over_20": 9.7,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -28.3,
+          "top8_n_over_3": 1
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-04",
+        "notes": 2288,
+        "tvd": 0.0259,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.0,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 74.7,
+        "phrase": true,
+        "top8": "DADDFBDC",
+        "top8_n": 6,
+        "margins": {
+          "tvd_over_0.10": -0.0741,
+          "tvd_over_0.05": -0.0241,
+          "modal_pct_over_20": 11.0,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 24.7,
+          "top8_n_over_3": 3
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-05",
+        "notes": 4390,
+        "tvd": 0.0164,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.1,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 38.1,
+        "phrase": true,
+        "top8": "FABDGCAF",
+        "top8_n": 9,
+        "margins": {
+          "tvd_over_0.10": -0.0836,
+          "tvd_over_0.05": -0.0336,
+          "modal_pct_over_20": 12.1,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -11.9,
+          "top8_n_over_3": 6
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-06",
+        "notes": 3899,
+        "tvd": 0.0181,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.8,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 69.7,
+        "phrase": true,
+        "top8": "DDCDBDAA",
+        "top8_n": 9,
+        "margins": {
+          "tvd_over_0.10": -0.0819,
+          "tvd_over_0.05": -0.0319,
+          "modal_pct_over_20": 12.8,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 19.7,
+          "top8_n_over_3": 6
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-07",
+        "notes": 2750,
+        "tvd": 0.0225,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.9,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "AACCDDGA",
+        "top8_n": 6,
+        "margins": {
+          "tvd_over_0.10": -0.0775,
+          "tvd_over_0.05": -0.0275,
+          "modal_pct_over_20": 10.9,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 3
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-08",
+        "notes": 3064,
+        "tvd": 0.0385,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.3,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 88.7,
+        "phrase": true,
+        "top8": "ADDBBADC",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0615,
+          "tvd_over_0.05": -0.0115,
+          "modal_pct_over_20": 12.3,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 38.7,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-09",
+        "notes": 3910,
+        "tvd": 0.0071,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.5,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 28.7,
+        "phrase": true,
+        "top8": "BABBDDDD",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0929,
+          "tvd_over_0.05": -0.0429,
+          "modal_pct_over_20": 11.5,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -21.3,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-10",
+        "notes": 3865,
+        "tvd": 0.0338,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 33.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 65.4,
+        "phrase": true,
+        "top8": "DDCACCDD",
+        "top8_n": 12,
+        "margins": {
+          "tvd_over_0.10": -0.0662,
+          "tvd_over_0.05": -0.0162,
+          "modal_pct_over_20": 13.7,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 15.4,
+          "top8_n_over_3": 9
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-11",
+        "notes": 2802,
+        "tvd": 0.0256,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 33.9,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 94.5,
+        "phrase": true,
+        "top8": "BDADADCD",
+        "top8_n": 4,
+        "margins": {
+          "tvd_over_0.10": -0.0744,
+          "tvd_over_0.05": -0.0244,
+          "modal_pct_over_20": 13.9,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 44.5,
+          "top8_n_over_3": 1
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-12",
+        "notes": 5308,
+        "tvd": 0.0147,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.6,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 32.0,
+        "phrase": true,
+        "top8": "DADDFBDC",
+        "top8_n": 12,
+        "margins": {
+          "tvd_over_0.10": -0.0853,
+          "tvd_over_0.05": -0.0353,
+          "modal_pct_over_20": 10.6,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -18.0,
+          "top8_n_over_3": 9
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-13",
+        "notes": 6204,
+        "tvd": 0.021,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.6,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 41.3,
+        "phrase": true,
+        "top8": "AFBBADBB",
+        "top8_n": 9,
+        "margins": {
+          "tvd_over_0.10": -0.079,
+          "tvd_over_0.05": -0.029,
+          "modal_pct_over_20": 11.6,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -8.7,
+          "top8_n_over_3": 6
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-14",
+        "notes": 3295,
+        "tvd": 0.0302,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.4,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 96.3,
+        "phrase": true,
+        "top8": "BABBDDDA",
+        "top8_n": 4,
+        "margins": {
+          "tvd_over_0.10": -0.0698,
+          "tvd_over_0.05": -0.0198,
+          "modal_pct_over_20": 12.4,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 46.3,
+          "top8_n_over_3": 1
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-15",
+        "notes": 3984,
+        "tvd": 0.0115,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.2,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 33.8,
+        "phrase": true,
+        "top8": "BDGDBABB",
+        "top8_n": 4,
+        "margins": {
+          "tvd_over_0.10": -0.0885,
+          "tvd_over_0.05": -0.0385,
+          "modal_pct_over_20": 11.2,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -16.2,
+          "top8_n_over_3": 1
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-16",
+        "notes": 2980,
+        "tvd": 0.0118,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.9,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "ABDGCAFB",
+        "top8_n": 7,
+        "margins": {
+          "tvd_over_0.10": -0.0882,
+          "tvd_over_0.05": -0.0382,
+          "modal_pct_over_20": 10.9,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 4
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-17",
+        "notes": 2718,
+        "tvd": 0.0232,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 33.6,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 92.5,
+        "phrase": true,
+        "top8": "ABBADDCD",
+        "top8_n": 6,
+        "margins": {
+          "tvd_over_0.10": -0.0768,
+          "tvd_over_0.05": -0.0268,
+          "modal_pct_over_20": 13.6,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 42.5,
+          "top8_n_over_3": 3
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-18",
+        "notes": 3724,
+        "tvd": 0.0138,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.0,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 30.6,
+        "phrase": true,
+        "top8": "FABDGCAF",
+        "top8_n": 10,
+        "margins": {
+          "tvd_over_0.10": -0.0862,
+          "tvd_over_0.05": -0.0362,
+          "modal_pct_over_20": 11.0,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -19.4,
+          "top8_n_over_3": 7
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-19",
+        "notes": 3220,
+        "tvd": 0.0132,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.4,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 67.8,
+        "phrase": true,
+        "top8": "BFABDGCA",
+        "top8_n": 7,
+        "margins": {
+          "tvd_over_0.10": -0.0868,
+          "tvd_over_0.05": -0.0368,
+          "modal_pct_over_20": 12.4,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 17.8,
+          "top8_n_over_3": 4
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-20",
+        "notes": 3116,
+        "tvd": 0.0388,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 28.6,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "FABCAFDB",
+        "top8_n": 7,
+        "margins": {
+          "tvd_over_0.10": -0.0612,
+          "tvd_over_0.05": -0.0112,
+          "modal_pct_over_20": 8.6,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 4
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-21",
+        "notes": 4690,
+        "tvd": 0.0171,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.8,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "DADDFBDC",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0829,
+          "tvd_over_0.05": -0.0329,
+          "modal_pct_over_20": 10.8,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-22",
+        "notes": 3836,
+        "tvd": 0.0235,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 29.6,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "BACCDBAD",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0765,
+          "tvd_over_0.05": -0.0265,
+          "modal_pct_over_20": 9.6,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-23",
+        "notes": 4234,
+        "tvd": 0.0244,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.9,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 56.2,
+        "phrase": true,
+        "top8": "AACBADDD",
+        "top8_n": 9,
+        "margins": {
+          "tvd_over_0.10": -0.0756,
+          "tvd_over_0.05": -0.0256,
+          "modal_pct_over_20": 12.9,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 6.2,
+          "top8_n_over_3": 6
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-24",
+        "notes": 4991,
+        "tvd": 0.0168,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "DADDFBDC",
+        "top8_n": 6,
+        "margins": {
+          "tvd_over_0.10": -0.0832,
+          "tvd_over_0.05": -0.0332,
+          "modal_pct_over_20": 10.7,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 3
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-25",
+        "notes": 4315,
+        "tvd": 0.0233,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 29.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "FADCDDAF",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0767,
+          "tvd_over_0.05": -0.0267,
+          "modal_pct_over_20": 9.7,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-26",
+        "notes": 7088,
+        "tvd": 0.0052,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.5,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 42.7,
+        "phrase": true,
+        "top8": "DADDFBDC",
+        "top8_n": 8,
+        "margins": {
+          "tvd_over_0.10": -0.0948,
+          "tvd_over_0.05": -0.0448,
+          "modal_pct_over_20": 11.5,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -7.3,
+          "top8_n_over_3": 5
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-27",
+        "notes": 5832,
+        "tvd": 0.0495,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 33.3,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 66.2,
+        "phrase": true,
+        "top8": "DADDFBDC",
+        "top8_n": 7,
+        "margins": {
+          "tvd_over_0.10": -0.0505,
+          "tvd_over_0.05": -0.0005,
+          "modal_pct_over_20": 13.3,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 16.2,
+          "top8_n_over_3": 4
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-28",
+        "notes": 1952,
+        "tvd": 0.0182,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.6,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 5.9,
+        "phrase": true,
+        "top8": "DDCACCDD",
+        "top8_n": 4,
+        "margins": {
+          "tvd_over_0.10": -0.0818,
+          "tvd_over_0.05": -0.0318,
+          "modal_pct_over_20": 11.6,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -44.1,
+          "top8_n_over_3": 1
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-mark-01",
+        "notes": 3919,
+        "tvd": 0.0193,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 46.3,
+        "phrase": true,
+        "top8": "DFDDBBAF",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0807,
+          "tvd_over_0.05": -0.0307,
+          "modal_pct_over_20": 10.7,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -3.7,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-mark-02",
+        "notes": 3011,
+        "tvd": 0.0206,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.4,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 40.2,
+        "phrase": true,
+        "top8": "DBDDDCBD",
+        "top8_n": 6,
+        "margins": {
+          "tvd_over_0.10": -0.0794,
+          "tvd_over_0.05": -0.0294,
+          "modal_pct_over_20": 10.4,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -9.8,
+          "top8_n_over_3": 3
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-mark-03",
+        "notes": 3058,
+        "tvd": 0.0196,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.2,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 44.2,
+        "phrase": true,
+        "top8": "DFDDBBAF",
+        "top8_n": 7,
+        "margins": {
+          "tvd_over_0.10": -0.0804,
+          "tvd_over_0.05": -0.0304,
+          "modal_pct_over_20": 10.2,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -5.8,
+          "top8_n_over_3": 4
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-mark-04",
+        "notes": 3720,
+        "tvd": 0.0113,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.3,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 10.7,
+        "phrase": true,
+        "top8": "BCBAFBDD",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0887,
+          "tvd_over_0.05": -0.0387,
+          "modal_pct_over_20": 11.3,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -39.3,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-mark-05",
+        "notes": 3884,
+        "tvd": 0.0216,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.5,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 29.4,
+        "phrase": true,
+        "top8": "AFBBFDDF",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0784,
+          "tvd_over_0.05": -0.0284,
+          "modal_pct_over_20": 10.5,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -20.6,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-mark-06",
+        "notes": 5899,
+        "tvd": 0.0145,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.0,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 59.4,
+        "phrase": true,
+        "top8": "DADDFBDC",
+        "top8_n": 7,
+        "margins": {
+          "tvd_over_0.10": -0.0855,
+          "tvd_over_0.05": -0.0355,
+          "modal_pct_over_20": 12.0,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 9.4,
+          "top8_n_over_3": 4
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-mark-07",
+        "notes": 3548,
+        "tvd": 0.0067,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 95.7,
+        "phrase": true,
+        "top8": "DCADAFDA",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0933,
+          "tvd_over_0.05": -0.0433,
+          "modal_pct_over_20": 11.7,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 45.7,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-mark-08",
+        "notes": 3684,
+        "tvd": 0.0103,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.9,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 17.0,
+        "phrase": true,
+        "top8": "ABBADDCD",
+        "top8_n": 7,
+        "margins": {
+          "tvd_over_0.10": -0.0897,
+          "tvd_over_0.05": -0.0397,
+          "modal_pct_over_20": 10.9,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -33.0,
+          "top8_n_over_3": 4
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-mark-09",
+        "notes": 4886,
+        "tvd": 0.0095,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.0,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 66.6,
+        "phrase": true,
+        "top8": "DDCACCDD",
+        "top8_n": 6,
+        "margins": {
+          "tvd_over_0.10": -0.0905,
+          "tvd_over_0.05": -0.0405,
+          "modal_pct_over_20": 12.0,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 16.6,
+          "top8_n_over_3": 3
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-mark-10",
+        "notes": 5201,
+        "tvd": 0.0211,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 56.1,
+        "phrase": true,
+        "top8": "BBADDCDF",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0789,
+          "tvd_over_0.05": -0.0289,
+          "modal_pct_over_20": 12.7,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 6.1,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-mark-11",
+        "notes": 3220,
+        "tvd": 0.0135,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.0,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 38.6,
+        "phrase": true,
+        "top8": "DADDFBDC",
+        "top8_n": 7,
+        "margins": {
+          "tvd_over_0.10": -0.0865,
+          "tvd_over_0.05": -0.0365,
+          "modal_pct_over_20": 12.0,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -11.4,
+          "top8_n_over_3": 4
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-mark-12",
+        "notes": 4675,
+        "tvd": 0.0143,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "DDCACCDD",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0857,
+          "tvd_over_0.05": -0.0357,
+          "modal_pct_over_20": 10.7,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-mark-13",
+        "notes": 3661,
+        "tvd": 0.0281,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.1,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "CFDBABAF",
+        "top8_n": 6,
+        "margins": {
+          "tvd_over_0.10": -0.0719,
+          "tvd_over_0.05": -0.0219,
+          "modal_pct_over_20": 11.1,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 3
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-mark-14",
+        "notes": 7184,
+        "tvd": 0.0181,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.2,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 39.9,
+        "phrase": true,
+        "top8": "DDCGBDDA",
+        "top8_n": 9,
+        "margins": {
+          "tvd_over_0.10": -0.0819,
+          "tvd_over_0.05": -0.0319,
+          "modal_pct_over_20": 12.2,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -10.1,
+          "top8_n_over_3": 6
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-mark-15",
+        "notes": 4233,
+        "tvd": 0.0358,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 33.6,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 97.4,
+        "phrase": true,
+        "top8": "DADDFBDC",
+        "top8_n": 7,
+        "margins": {
+          "tvd_over_0.10": -0.0642,
+          "tvd_over_0.05": -0.0142,
+          "modal_pct_over_20": 13.6,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 47.4,
+          "top8_n_over_3": 4
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-mark-16",
+        "notes": 1763,
+        "tvd": 0.0193,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.2,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 34.3,
+        "phrase": true,
+        "top8": "DADBBDGC",
+        "top8_n": 3,
+        "margins": {
+          "tvd_over_0.10": -0.0807,
+          "tvd_over_0.05": -0.0307,
+          "modal_pct_over_20": 12.2,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -15.7,
+          "top8_n_over_3": 0
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-01",
+        "notes": 7019,
+        "tvd": 0.0106,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.8,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 99.6,
+        "phrase": true,
+        "top8": "ABBDCAAB",
+        "top8_n": 10,
+        "margins": {
+          "tvd_over_0.10": -0.0894,
+          "tvd_over_0.05": -0.0394,
+          "modal_pct_over_20": 11.8,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 49.6,
+          "top8_n_over_3": 7
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-02",
+        "notes": 4941,
+        "tvd": 0.0192,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.8,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 14.4,
+        "phrase": true,
+        "top8": "DADDFBDC",
+        "top8_n": 9,
+        "margins": {
+          "tvd_over_0.10": -0.0808,
+          "tvd_over_0.05": -0.0308,
+          "modal_pct_over_20": 10.8,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -35.6,
+          "top8_n_over_3": 6
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-03",
+        "notes": 3216,
+        "tvd": 0.032,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 29.2,
+        "seg_agree_pct": 75.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "AABDCBGA",
+        "top8_n": 15,
+        "margins": {
+          "tvd_over_0.10": -0.068,
+          "tvd_over_0.05": -0.018,
+          "modal_pct_over_20": 9.2,
+          "seg_agree_pct_over_66.7": 8.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 12
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-04",
+        "notes": 4301,
+        "tvd": 0.0161,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.0,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 50.5,
+        "phrase": true,
+        "top8": "DADDFBDC",
+        "top8_n": 9,
+        "margins": {
+          "tvd_over_0.10": -0.0839,
+          "tvd_over_0.05": -0.0339,
+          "modal_pct_over_20": 12.0,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 0.5,
+          "top8_n_over_3": 6
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-05",
+        "notes": 4143,
+        "tvd": 0.0089,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.5,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 50.2,
+        "phrase": true,
+        "top8": "BAGABBGA",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0911,
+          "tvd_over_0.05": -0.0411,
+          "modal_pct_over_20": 11.5,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 0.2,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-06",
+        "notes": 5383,
+        "tvd": 0.0253,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 33.1,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 63.5,
+        "phrase": true,
+        "top8": "DBDBDADB",
+        "top8_n": 10,
+        "margins": {
+          "tvd_over_0.10": -0.0747,
+          "tvd_over_0.05": -0.0247,
+          "modal_pct_over_20": 13.1,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 13.5,
+          "top8_n_over_3": 7
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-07",
+        "notes": 5715,
+        "tvd": 0.0121,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.1,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 87.5,
+        "phrase": true,
+        "top8": "AGADDBBA",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0879,
+          "tvd_over_0.05": -0.0379,
+          "modal_pct_over_20": 12.1,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 37.5,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-08",
+        "notes": 6432,
+        "tvd": 0.0302,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.4,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 30.8,
+        "phrase": true,
+        "top8": "BACCDBAD",
+        "top8_n": 4,
+        "margins": {
+          "tvd_over_0.10": -0.0698,
+          "tvd_over_0.05": -0.0198,
+          "modal_pct_over_20": 12.4,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -19.2,
+          "top8_n_over_3": 1
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-09",
+        "notes": 6369,
+        "tvd": 0.0117,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.9,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 12.1,
+        "phrase": true,
+        "top8": "DCADADDF",
+        "top8_n": 6,
+        "margins": {
+          "tvd_over_0.10": -0.0883,
+          "tvd_over_0.05": -0.0383,
+          "modal_pct_over_20": 10.9,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -37.9,
+          "top8_n_over_3": 3
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-10",
+        "notes": 4407,
+        "tvd": 0.0156,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.5,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 100.0,
+        "phrase": true,
+        "top8": "DDCAAGDD",
+        "top8_n": 7,
+        "margins": {
+          "tvd_over_0.10": -0.0844,
+          "tvd_over_0.05": -0.0344,
+          "modal_pct_over_20": 12.5,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 50.0,
+          "top8_n_over_3": 4
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-11",
+        "notes": 6146,
+        "tvd": 0.0132,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.9,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 30.1,
+        "phrase": true,
+        "top8": "GABCDCAA",
+        "top8_n": 7,
+        "margins": {
+          "tvd_over_0.10": -0.0868,
+          "tvd_over_0.05": -0.0368,
+          "modal_pct_over_20": 11.9,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -19.9,
+          "top8_n_over_3": 4
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-12",
+        "notes": 6198,
+        "tvd": 0.0184,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 33.2,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 94.9,
+        "phrase": true,
+        "top8": "DDCACCDD",
+        "top8_n": 10,
+        "margins": {
+          "tvd_over_0.10": -0.0816,
+          "tvd_over_0.05": -0.0316,
+          "modal_pct_over_20": 13.2,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 44.9,
+          "top8_n_over_3": 7
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-13",
+        "notes": 3692,
+        "tvd": 0.0291,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.5,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 33.8,
+        "phrase": true,
+        "top8": "DADDFBDC",
+        "top8_n": 9,
+        "margins": {
+          "tvd_over_0.10": -0.0709,
+          "tvd_over_0.05": -0.0209,
+          "modal_pct_over_20": 12.5,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -16.2,
+          "top8_n_over_3": 6
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-14",
+        "notes": 3360,
+        "tvd": 0.0189,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 79.9,
+        "phrase": true,
+        "top8": "DAGBBDAB",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0811,
+          "tvd_over_0.05": -0.0311,
+          "modal_pct_over_20": 12.7,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 29.9,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-15",
+        "notes": 3361,
+        "tvd": 0.0202,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.9,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 33.8,
+        "phrase": true,
+        "top8": "AAAGADDB",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0798,
+          "tvd_over_0.05": -0.0298,
+          "modal_pct_over_20": 11.9,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -16.2,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-16",
+        "notes": 3645,
+        "tvd": 0.0281,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.9,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 31.4,
+        "phrase": true,
+        "top8": "DDDDFDBA",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0719,
+          "tvd_over_0.05": -0.0219,
+          "modal_pct_over_20": 11.9,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -18.6,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-17",
+        "notes": 3500,
+        "tvd": 0.0128,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 61.9,
+        "phrase": true,
+        "top8": "DBACDBBA",
+        "top8_n": 7,
+        "margins": {
+          "tvd_over_0.10": -0.0872,
+          "tvd_over_0.05": -0.0372,
+          "modal_pct_over_20": 11.7,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 11.9,
+          "top8_n_over_3": 4
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-18",
+        "notes": 4107,
+        "tvd": 0.0173,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.2,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 40.1,
+        "phrase": true,
+        "top8": "DDDAGBBD",
+        "top8_n": 7,
+        "margins": {
+          "tvd_over_0.10": -0.0827,
+          "tvd_over_0.05": -0.0327,
+          "modal_pct_over_20": 12.2,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -9.9,
+          "top8_n_over_3": 4
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-19",
+        "notes": 4298,
+        "tvd": 0.0086,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.9,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 44.1,
+        "phrase": true,
+        "top8": "BDDACAAB",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0914,
+          "tvd_over_0.05": -0.0414,
+          "modal_pct_over_20": 11.9,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -5.9,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-20",
+        "notes": 4294,
+        "tvd": 0.0168,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.2,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "DCABGABA",
+        "top8_n": 6,
+        "margins": {
+          "tvd_over_0.10": -0.0832,
+          "tvd_over_0.05": -0.0332,
+          "modal_pct_over_20": 10.2,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 3
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-21",
+        "notes": 3745,
+        "tvd": 0.0349,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.9,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "DADDFBDC",
+        "top8_n": 6,
+        "margins": {
+          "tvd_over_0.10": -0.0651,
+          "tvd_over_0.05": -0.0151,
+          "modal_pct_over_20": 10.9,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 3
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-22",
+        "notes": 6775,
+        "tvd": 0.0107,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.9,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "DDDAGBBD",
+        "top8_n": 8,
+        "margins": {
+          "tvd_over_0.10": -0.0893,
+          "tvd_over_0.05": -0.0393,
+          "modal_pct_over_20": 10.9,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 5
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-23",
+        "notes": 4986,
+        "tvd": 0.0327,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 34.4,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 90.9,
+        "phrase": true,
+        "top8": "DADDFBDC",
+        "top8_n": 6,
+        "margins": {
+          "tvd_over_0.10": -0.0673,
+          "tvd_over_0.05": -0.0173,
+          "modal_pct_over_20": 14.4,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 40.9,
+          "top8_n_over_3": 3
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-luke-24",
+        "notes": 4364,
+        "tvd": 0.0158,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 27.7,
+        "phrase": true,
+        "top8": "DDCACCDD",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0842,
+          "tvd_over_0.05": -0.0342,
+          "modal_pct_over_20": 11.7,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -22.3,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-01",
+        "notes": 4662,
+        "tvd": 0.016,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.0,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 1.3,
+        "phrase": true,
+        "top8": "ABDADADC",
+        "top8_n": 7,
+        "margins": {
+          "tvd_over_0.10": -0.084,
+          "tvd_over_0.05": -0.034,
+          "modal_pct_over_20": 11.0,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -48.7,
+          "top8_n_over_3": 4
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-02",
+        "notes": 2333,
+        "tvd": 0.0242,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 96.4,
+        "phrase": true,
+        "top8": "ABBADDCD",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0758,
+          "tvd_over_0.05": -0.0258,
+          "modal_pct_over_20": 12.7,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 46.4,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-03",
+        "notes": 3790,
+        "tvd": 0.0245,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.8,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 27.3,
+        "phrase": true,
+        "top8": "FABDGCAF",
+        "top8_n": 9,
+        "margins": {
+          "tvd_over_0.10": -0.0755,
+          "tvd_over_0.05": -0.0255,
+          "modal_pct_over_20": 10.8,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -22.7,
+          "top8_n_over_3": 6
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-04",
+        "notes": 5190,
+        "tvd": 0.0171,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.3,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 50.0,
+        "phrase": true,
+        "top8": "DAGBBDAB",
+        "top8_n": 10,
+        "margins": {
+          "tvd_over_0.10": -0.0829,
+          "tvd_over_0.05": -0.0329,
+          "modal_pct_over_20": 12.3,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 0.0,
+          "top8_n_over_3": 7
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-05",
+        "notes": 4870,
+        "tvd": 0.0195,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.5,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "ABBDCBGA",
+        "top8_n": 8,
+        "margins": {
+          "tvd_over_0.10": -0.0805,
+          "tvd_over_0.05": -0.0305,
+          "modal_pct_over_20": 10.5,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 5
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-06",
+        "notes": 6554,
+        "tvd": 0.0183,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 56.0,
+        "phrase": true,
+        "top8": "FABDGCAF",
+        "top8_n": 12,
+        "margins": {
+          "tvd_over_0.10": -0.0817,
+          "tvd_over_0.05": -0.0317,
+          "modal_pct_over_20": 10.7,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 6.0,
+          "top8_n_over_3": 9
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-07",
+        "notes": 5167,
+        "tvd": 0.0208,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.8,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 64.4,
+        "phrase": true,
+        "top8": "DADDFBDC",
+        "top8_n": 10,
+        "margins": {
+          "tvd_over_0.10": -0.0792,
+          "tvd_over_0.05": -0.0292,
+          "modal_pct_over_20": 12.8,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 14.4,
+          "top8_n_over_3": 7
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-08",
+        "notes": 6319,
+        "tvd": 0.0154,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.4,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 13.5,
+        "phrase": true,
+        "top8": "ABBDDDDD",
+        "top8_n": 9,
+        "margins": {
+          "tvd_over_0.10": -0.0846,
+          "tvd_over_0.05": -0.0346,
+          "modal_pct_over_20": 10.4,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -36.5,
+          "top8_n_over_3": 6
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-09",
+        "notes": 4175,
+        "tvd": 0.0243,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.8,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "BBCBDABB",
+        "top8_n": 11,
+        "margins": {
+          "tvd_over_0.10": -0.0757,
+          "tvd_over_0.05": -0.0257,
+          "modal_pct_over_20": 10.8,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 8
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-10",
+        "notes": 3863,
+        "tvd": 0.0214,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 29.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "DDBBGDFD",
+        "top8_n": 7,
+        "margins": {
+          "tvd_over_0.10": -0.0786,
+          "tvd_over_0.05": -0.0286,
+          "modal_pct_over_20": 9.7,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 4
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-11",
+        "notes": 5195,
+        "tvd": 0.0245,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.4,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 54.3,
+        "phrase": true,
+        "top8": "GBBDABBD",
+        "top8_n": 9,
+        "margins": {
+          "tvd_over_0.10": -0.0755,
+          "tvd_over_0.05": -0.0255,
+          "modal_pct_over_20": 12.4,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 4.3,
+          "top8_n_over_3": 6
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-12",
+        "notes": 5040,
+        "tvd": 0.0171,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.0,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 9.0,
+        "phrase": true,
+        "top8": "ACCDDDDC",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0829,
+          "tvd_over_0.05": -0.0329,
+          "modal_pct_over_20": 11.0,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -41.0,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-13",
+        "notes": 3668,
+        "tvd": 0.0101,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.4,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "BDDDAGBB",
+        "top8_n": 8,
+        "margins": {
+          "tvd_over_0.10": -0.0899,
+          "tvd_over_0.05": -0.0399,
+          "modal_pct_over_20": 11.4,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 5
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-14",
+        "notes": 3019,
+        "tvd": 0.0408,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 28.3,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "BBAFBCGA",
+        "top8_n": 10,
+        "margins": {
+          "tvd_over_0.10": -0.0592,
+          "tvd_over_0.05": -0.0092,
+          "modal_pct_over_20": 8.3,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 7
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-15",
+        "notes": 2567,
+        "tvd": 0.0306,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 29.5,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 19.8,
+        "phrase": true,
+        "top8": "ABBAFBCG",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0694,
+          "tvd_over_0.05": -0.0194,
+          "modal_pct_over_20": 9.5,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -30.2,
+          "top8_n_over_3": 2
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-16",
+        "notes": 3290,
+        "tvd": 0.0396,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 29.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "DAACFDBA",
+        "top8_n": 6,
+        "margins": {
+          "tvd_over_0.10": -0.0604,
+          "tvd_over_0.05": -0.0104,
+          "modal_pct_over_20": 9.7,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 3
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-17",
+        "notes": 2527,
+        "tvd": 0.0445,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.0,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 11.6,
+        "phrase": true,
+        "top8": "DDCFCACC",
+        "top8_n": 6,
+        "margins": {
+          "tvd_over_0.10": -0.0555,
+          "tvd_over_0.05": -0.0055,
+          "modal_pct_over_20": 12.0,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -38.4,
+          "top8_n_over_3": 3
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-18",
+        "notes": 4440,
+        "tvd": 0.0165,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 32.0,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 51.4,
+        "phrase": true,
+        "top8": "BADDCGBD",
+        "top8_n": 9,
+        "margins": {
+          "tvd_over_0.10": -0.0835,
+          "tvd_over_0.05": -0.0335,
+          "modal_pct_over_20": 12.0,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 1.4,
+          "top8_n_over_3": 6
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-19",
+        "notes": 4721,
+        "tvd": 0.0303,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 30.9,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 50.9,
+        "phrase": true,
+        "top8": "DCDABBDD",
+        "top8_n": 11,
+        "margins": {
+          "tvd_over_0.10": -0.0697,
+          "tvd_over_0.05": -0.0197,
+          "modal_pct_over_20": 10.9,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 0.9,
+          "top8_n_over_3": 8
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-20",
+        "notes": 3216,
+        "tvd": 0.0124,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 44.0,
+        "phrase": true,
+        "top8": "ABBDDDBA",
+        "top8_n": 4,
+        "margins": {
+          "tvd_over_0.10": -0.0876,
+          "tvd_over_0.05": -0.0376,
+          "modal_pct_over_20": 11.7,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -6.0,
+          "top8_n_over_3": 1
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      },
+      {
+        "unit": "onasakenrat1880-john-21",
+        "notes": 2961,
+        "tvd": 0.0055,
+        "not_frequency": false,
+        "key": false,
+        "modal": "D",
+        "modal_pct": 31.0,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 0.0,
+        "phrase": true,
+        "top8": "DDDAGBBD",
+        "top8_n": 8,
+        "margins": {
+          "tvd_over_0.10": -0.0945,
+          "tvd_over_0.05": -0.0445,
+          "modal_pct_over_20": 11.0,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": -50.0,
+          "top8_n_over_3": 5
+        },
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        }
+      }
+    ],
+    "nearest": [
+      {
+        "unit": "tatoeba-moh-75",
+        "notes": 1657,
+        "legs": {
+          "not_frequency": true,
+          "key": false,
+          "phrase": true
+        },
+        "tvd": 0.1245,
+        "modal": "D",
+        "modal_pct": 24.7,
+        "seg_agree_pct": 50.0,
+        "tonal_pct": 14.1,
+        "top8": "ADDGFBCA",
+        "top8_n": 4,
+        "margins": {
+          "tvd_over_0.10": 0.0245,
+          "tvd_over_0.05": 0.0745,
+          "modal_pct_over_20": 4.7,
+          "seg_agree_pct_over_66.7": -16.7,
+          "tonal_pct_over_50": -35.9,
+          "top8_n_over_3": 1
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-01",
+        "notes": 2173,
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        },
+        "tvd": 0.0673,
+        "modal": "D",
+        "modal_pct": 27.7,
+        "seg_agree_pct": 50.0,
+        "tonal_pct": 39.4,
+        "top8": "BDCBGAAB",
+        "top8_n": 25,
+        "margins": {
+          "tvd_over_0.10": -0.0327,
+          "tvd_over_0.05": 0.0173,
+          "modal_pct_over_20": 7.7,
+          "seg_agree_pct_over_66.7": -16.7,
+          "tonal_pct_over_50": -10.6,
+          "top8_n_over_3": 22
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-27",
+        "notes": 5832,
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        },
+        "tvd": 0.0495,
+        "modal": "D",
+        "modal_pct": 33.3,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 66.2,
+        "top8": "DADDFBDC",
+        "top8_n": 7,
+        "margins": {
+          "tvd_over_0.10": -0.0505,
+          "tvd_over_0.05": -0.0005,
+          "modal_pct_over_20": 13.3,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 16.2,
+          "top8_n_over_3": 4
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-08",
+        "notes": 3064,
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        },
+        "tvd": 0.0385,
+        "modal": "D",
+        "modal_pct": 32.3,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 88.7,
+        "top8": "ADDBBADC",
+        "top8_n": 5,
+        "margins": {
+          "tvd_over_0.10": -0.0615,
+          "tvd_over_0.05": -0.0115,
+          "modal_pct_over_20": 12.3,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 38.7,
+          "top8_n_over_3": 2
+        }
+      },
+      {
+        "unit": "onasakenrat1880-mark-15",
+        "notes": 4233,
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        },
+        "tvd": 0.0358,
+        "modal": "D",
+        "modal_pct": 33.6,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 97.4,
+        "top8": "DADDFBDC",
+        "top8_n": 7,
+        "margins": {
+          "tvd_over_0.10": -0.0642,
+          "tvd_over_0.05": -0.0142,
+          "modal_pct_over_20": 13.6,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 47.4,
+          "top8_n_over_3": 4
+        }
+      },
+      {
+        "unit": "onasakenrat1880-matthew-10",
+        "notes": 3865,
+        "legs": {
+          "not_frequency": false,
+          "key": false,
+          "phrase": true
+        },
+        "tvd": 0.0338,
+        "modal": "D",
+        "modal_pct": 33.7,
+        "seg_agree_pct": 100.0,
+        "tonal_pct": 65.4,
+        "top8": "DDCACCDD",
+        "top8_n": 12,
+        "margins": {
+          "tvd_over_0.10": -0.0662,
+          "tvd_over_0.05": -0.0162,
+          "modal_pct_over_20": 13.7,
+          "seg_agree_pct_over_66.7": 33.3,
+          "tonal_pct_over_50": 15.4,
+          "top8_n_over_3": 9
+        }
+      }
+    ],
+    "catch_dissection": {},
+    "controls_tvd_seed777": [
+      0.0119,
+      0.0066,
+      0.0084,
+      0.0081,
+      0.0084,
+      0.0066,
+      0.0069,
+      0.0055,
+      0.0067,
+      0.0069
+    ],
+    "unit_meta": {
+      "tatoeba-moh-75": {
+        "sentences": 75,
+        "source": "tatoeba",
+        "notes": 1657,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "e:",
+          "en",
+          "en:",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "ó": 63,
+          "á": 50,
+          "é": 33,
+          "í": 24,
+          "à": 17,
+          "è": 3,
+          "ò": 3
+        },
+        "foreign_total": 193,
+        "normalizations": 1,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-01": {
+        "book": "matthew",
+        "chapter": 1,
+        "boundary": "book-start",
+        "lines": [
+          35,
+          148
+        ],
+        "figure8_to_w": 29,
+        "notes": 2173,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "m": 30,
+          "b": 29,
+          "l": 28,
+          "c": 26,
+          "d": 22,
+          "j": 22,
+          "z": 13,
+          "u": 9,
+          "v": 5,
+          "p": 4,
+          "2": 2,
+          "•": 1,
+          "0": 1
+        },
+        "foreign_total": 192,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-02": {
+        "book": "matthew",
+        "chapter": 2,
+        "boundary": "heading",
+        "lines": [
+          148,
+          276
+        ],
+        "figure8_to_w": 72,
+        "notes": 2675,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 18,
+          "d": 9,
+          "m": 9,
+          "b": 5,
+          "g": 5,
+          "j": 4,
+          "p": 4,
+          "0": 2,
+          "c": 2,
+          "z": 2,
+          "u": 1,
+          "v": 1
+        },
+        "foreign_total": 62,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-03": {
+        "book": "matthew",
+        "chapter": 3,
+        "boundary": "heading",
+        "lines": [
+          276,
+          366
+        ],
+        "figure8_to_w": 47,
+        "notes": 1807,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "b": 11,
+          "j": 7,
+          "l": 7,
+          "u": 6,
+          "d": 5,
+          "m": 2,
+          "6": 2,
+          "0": 1,
+          "p": 1,
+          "1": 1,
+          "c": 1,
+          "g": 1
+        },
+        "foreign_total": 45,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-04": {
+        "book": "matthew",
+        "chapter": 4,
+        "boundary": "heading",
+        "lines": [
+          366,
+          483
+        ],
+        "figure8_to_w": 48,
+        "notes": 2288,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "b": 45,
+          "l": 33,
+          "d": 7,
+          "p": 6,
+          "u": 5,
+          "g": 5,
+          "z": 5,
+          "j": 4,
+          "m": 3,
+          "0": 2,
+          "c": 2,
+          "1": 1,
+          "f": 1
+        },
+        "foreign_total": 119,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-05": {
+        "book": "matthew",
+        "chapter": 5,
+        "boundary": "heading",
+        "lines": [
+          483,
+          701
+        ],
+        "figure8_to_w": 69,
+        "notes": 4390,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "o:",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 23,
+          "j": 4,
+          "0": 4,
+          "b": 3,
+          "c": 2,
+          "2": 2,
+          "m": 2,
+          "1": 1,
+          "p": 1,
+          "f": 1,
+          "3": 1,
+          "g": 1,
+          "u": 1,
+          "v": 1
+        },
+        "foreign_total": 47,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-06": {
+        "book": "matthew",
+        "chapter": 6,
+        "boundary": "heading",
+        "lines": [
+          701,
+          875
+        ],
+        "figure8_to_w": 60,
+        "notes": 3899,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 8,
+          "b": 3,
+          "m": 3,
+          "j": 3,
+          "f": 2,
+          "0": 2,
+          "6": 1,
+          "c": 1,
+          "g": 1,
+          "2": 1,
+          "u": 1
+        },
+        "foreign_total": 26,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-07": {
+        "book": "matthew",
+        "chapter": 7,
+        "boundary": "heading",
+        "lines": [
+          875,
+          1001
+        ],
+        "figure8_to_w": 38,
+        "notes": 2750,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "b": 5,
+          "l": 4,
+          "j": 2,
+          "f": 2,
+          "d": 2,
+          "0": 1,
+          "c": 1
+        },
+        "foreign_total": 17,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-08": {
+        "book": "matthew",
+        "chapter": 8,
+        "boundary": "verse-restart",
+        "lines": [
+          1001,
+          1148
+        ],
+        "figure8_to_w": 30,
+        "notes": 3064,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "b": 101,
+          "l": 19,
+          "c": 5,
+          "m": 4,
+          "g": 2,
+          "j": 2,
+          "0": 2,
+          "d": 2,
+          "p": 1,
+          "5": 1,
+          "2": 1,
+          "4": 1
+        },
+        "foreign_total": 141,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-09": {
+        "book": "matthew",
+        "chapter": 9,
+        "boundary": "heading",
+        "lines": [
+          1148,
+          1334
+        ],
+        "figure8_to_w": 113,
+        "notes": 3910,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 16,
+          "b": 10,
+          "0": 5,
+          "p": 3,
+          "d": 3,
+          "v": 2,
+          "1": 1,
+          "f": 1,
+          "j": 1,
+          "q": 1,
+          "3": 1
+        },
+        "foreign_total": 44,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-10": {
+        "book": "matthew",
+        "chapter": 10,
+        "boundary": "heading",
+        "lines": [
+          1334,
+          1518
+        ],
+        "figure8_to_w": 37,
+        "notes": 3865,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 8,
+          "b": 7,
+          "m": 6,
+          "p": 4,
+          "f": 3,
+          "d": 2,
+          "0": 2,
+          "c": 1,
+          "g": 1,
+          "3": 1
+        },
+        "foreign_total": 35,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-11": {
+        "book": "matthew",
+        "chapter": 11,
+        "boundary": "heading",
+        "lines": [
+          1518,
+          1656
+        ],
+        "figure8_to_w": 28,
+        "notes": 2802,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 9,
+          "m": 4,
+          "j": 3,
+          "0": 3,
+          "d": 3,
+          "b": 2,
+          "1": 2,
+          "c": 2,
+          "2": 1,
+          "p": 1,
+          "5": 1
+        },
+        "foreign_total": 31,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-12": {
+        "book": "matthew",
+        "chapter": 12,
+        "boundary": "heading",
+        "lines": [
+          1656,
+          1910
+        ],
+        "figure8_to_w": 127,
+        "notes": 5308,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "i:",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 14,
+          "b": 8,
+          "0": 4,
+          "p": 4,
+          "d": 4,
+          "j": 4,
+          "v": 3,
+          "u": 3,
+          "c": 3,
+          "f": 2,
+          "m": 2,
+          "6": 1,
+          "q": 1,
+          "3": 1,
+          "7": 1
+        },
+        "foreign_total": 55,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-13": {
+        "book": "matthew",
+        "chapter": 13,
+        "boundary": "heading",
+        "lines": [
+          1910,
+          2198
+        ],
+        "figure8_to_w": 48,
+        "notes": 6204,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "b": 32,
+          "l": 13,
+          "0": 8,
+          "m": 2,
+          "c": 1,
+          "f": 1,
+          "3": 1,
+          "j": 1,
+          "u": 1,
+          "d": 1
+        },
+        "foreign_total": 61,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-14": {
+        "book": "matthew",
+        "chapter": 14,
+        "boundary": "heading",
+        "lines": [
+          2198,
+          2366
+        ],
+        "figure8_to_w": 31,
+        "notes": 3295,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 20,
+          "b": 8,
+          "d": 6,
+          "0": 4,
+          "p": 3,
+          "f": 3,
+          "•": 1,
+          "m": 1,
+          "c": 1,
+          "j": 1,
+          "g": 1
+        },
+        "foreign_total": 49,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-15": {
+        "book": "matthew",
+        "chapter": 15,
+        "boundary": "heading",
+        "lines": [
+          2366,
+          2551
+        ],
+        "figure8_to_w": 88,
+        "notes": 3984,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 19,
+          "0": 5,
+          "d": 5,
+          "p": 3,
+          "j": 3,
+          "m": 3,
+          "b": 3,
+          "c": 2,
+          "g": 2,
+          "u": 1,
+          "v": 1,
+          "f": 1,
+          "6": 1
+        },
+        "foreign_total": 49,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-16": {
+        "book": "matthew",
+        "chapter": 16,
+        "boundary": "heading",
+        "lines": [
+          2551,
+          2697
+        ],
+        "figure8_to_w": 48,
+        "notes": 2980,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "en",
+          "h",
+          "i",
+          "i:",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "b": 36,
+          "l": 13,
+          "p": 6,
+          "u": 5,
+          "d": 4,
+          "0": 4,
+          "j": 4,
+          "m": 3,
+          "c": 2,
+          "2": 2,
+          "f": 1,
+          "7": 1
+        },
+        "foreign_total": 81,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-17": {
+        "book": "matthew",
+        "chapter": 17,
+        "boundary": "heading",
+        "lines": [
+          2697,
+          2828
+        ],
+        "figure8_to_w": 22,
+        "notes": 2718,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 25,
+          "m": 6,
+          "c": 4,
+          "f": 4,
+          "b": 2,
+          "j": 2,
+          "p": 2,
+          "d": 2,
+          "•": 1,
+          "0": 1,
+          "4": 1,
+          "g": 1
+        },
+        "foreign_total": 51,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-18": {
+        "book": "matthew",
+        "chapter": 18,
+        "boundary": "heading",
+        "lines": [
+          2828,
+          3004
+        ],
+        "figure8_to_w": 57,
+        "notes": 3724,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 11,
+          "b": 10,
+          "c": 3,
+          "m": 3,
+          "j": 2,
+          "0": 2,
+          "p": 2,
+          "u": 2,
+          "f": 1,
+          "x": 1,
+          "2": 1,
+          "v": 1
+        },
+        "foreign_total": 39,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-19": {
+        "book": "matthew",
+        "chapter": 19,
+        "boundary": "heading",
+        "lines": [
+          3004,
+          3158
+        ],
+        "figure8_to_w": 50,
+        "notes": 3220,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 12,
+          "u": 5,
+          "0": 4,
+          "m": 3,
+          "b": 3,
+          "c": 3,
+          "j": 2,
+          "d": 2,
+          "f": 2,
+          "q": 1,
+          "p": 1
+        },
+        "foreign_total": 38,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-20": {
+        "book": "matthew",
+        "chapter": 20,
+        "boundary": "heading",
+        "lines": [
+          3158,
+          3300
+        ],
+        "figure8_to_w": 92,
+        "notes": 3116,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 14,
+          "d": 6,
+          "0": 5,
+          "j": 5,
+          "m": 4,
+          "b": 4,
+          "c": 2,
+          "u": 2,
+          "v": 2,
+          "f": 1,
+          "x": 1,
+          "6": 1,
+          "3": 1,
+          "z": 1,
+          "2": 1
+        },
+        "foreign_total": 50,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-21": {
+        "book": "matthew",
+        "chapter": 21,
+        "boundary": "heading",
+        "lines": [
+          3300,
+          3530
+        ],
+        "figure8_to_w": 144,
+        "notes": 4690,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "b": 40,
+          "l": 24,
+          "d": 5,
+          "j": 4,
+          "u": 4,
+          "0": 4,
+          "v": 3,
+          "m": 2,
+          "p": 2,
+          "f": 2,
+          "g": 1,
+          "c": 1,
+          "z": 1,
+          "x": 1
+        },
+        "foreign_total": 94,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-22": {
+        "book": "matthew",
+        "chapter": 22,
+        "boundary": "heading",
+        "lines": [
+          3530,
+          3733
+        ],
+        "figure8_to_w": 117,
+        "notes": 3836,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 16,
+          "b": 13,
+          "c": 10,
+          "d": 6,
+          "p": 3,
+          "0": 3,
+          "u": 3,
+          "v": 3,
+          "f": 2,
+          "m": 2,
+          "2": 1,
+          "9": 1,
+          "j": 1
+        },
+        "foreign_total": 64,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-23": {
+        "book": "matthew",
+        "chapter": 23,
+        "boundary": "verse-restart",
+        "lines": [
+          3733,
+          3927
+        ],
+        "figure8_to_w": 82,
+        "notes": 4234,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "c": 15,
+          "l": 13,
+          "p": 11,
+          "b": 6,
+          "m": 3,
+          "0": 3,
+          "j": 3,
+          "u": 2,
+          "f": 1,
+          "d": 1,
+          "3": 1,
+          "4": 1,
+          "z": 1
+        },
+        "foreign_total": 61,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-24": {
+        "book": "matthew",
+        "chapter": 24,
+        "boundary": "heading",
+        "lines": [
+          3927,
+          4175
+        ],
+        "figure8_to_w": 92,
+        "notes": 4991,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "c": 71,
+          "b": 29,
+          "l": 19,
+          "m": 9,
+          "0": 6,
+          "u": 6,
+          "d": 3,
+          "j": 3,
+          "f": 3,
+          "1": 2,
+          "v": 1,
+          "g": 1
+        },
+        "foreign_total": 153,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-25": {
+        "book": "matthew",
+        "chapter": 25,
+        "boundary": "heading",
+        "lines": [
+          4175,
+          4385
+        ],
+        "figure8_to_w": 110,
+        "notes": 4315,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "c": 24,
+          "l": 15,
+          "b": 14,
+          "u": 4,
+          "0": 3,
+          "2": 2,
+          "j": 2,
+          "g": 1,
+          "m": 1,
+          "1": 1,
+          "d": 1
+        },
+        "foreign_total": 68,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-26": {
+        "book": "matthew",
+        "chapter": 26,
+        "boundary": "heading",
+        "lines": [
+          4385,
+          4730
+        ],
+        "figure8_to_w": 113,
+        "notes": 7088,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "b": 71,
+          "l": 55,
+          "c": 51,
+          "j": 7,
+          "u": 7,
+          "0": 6,
+          "f": 5,
+          "m": 5,
+          "v": 3,
+          "g": 3,
+          "z": 2,
+          "p": 2,
+          "d": 1,
+          "3": 1,
+          "5": 1
+        },
+        "foreign_total": 220,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-27": {
+        "book": "matthew",
+        "chapter": 27,
+        "boundary": "heading",
+        "lines": [
+          4730,
+          5025
+        ],
+        "figure8_to_w": 106,
+        "notes": 5832,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "o:",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "b": 122,
+          "l": 102,
+          "c": 95,
+          "u": 16,
+          "m": 12,
+          "f": 12,
+          "p": 10,
+          "j": 10,
+          "0": 5,
+          "v": 4,
+          "1": 3,
+          "g": 3,
+          "5": 3,
+          "6": 2,
+          "d": 2,
+          "3": 2,
+          "4": 2,
+          "•": 1,
+          "2": 1,
+          "7": 1,
+          "z": 1
+        },
+        "foreign_total": 409,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-matthew-28": {
+        "book": "matthew",
+        "chapter": 28,
+        "boundary": "heading",
+        "lines": [
+          5025,
+          5126
+        ],
+        "figure8_to_w": 78,
+        "notes": 1952,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "c": 22,
+          "l": 14,
+          "0": 4,
+          "g": 3,
+          "j": 2,
+          "m": 2,
+          "d": 1,
+          "9": 1,
+          "v": 1,
+          "2": 1
+        },
+        "foreign_total": 51,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-mark-01": {
+        "book": "mark",
+        "chapter": 1,
+        "boundary": "book-start",
+        "lines": [
+          5131,
+          5332
+        ],
+        "figure8_to_w": 115,
+        "notes": 3919,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 26,
+          "m": 11,
+          "c": 7,
+          "u": 7,
+          "b": 7,
+          "j": 5,
+          "d": 4,
+          "z": 2,
+          "p": 2,
+          "f": 2,
+          "5": 1,
+          "x": 1
+        },
+        "foreign_total": 75,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-mark-02": {
+        "book": "mark",
+        "chapter": 2,
+        "boundary": "heading",
+        "lines": [
+          5332,
+          5476
+        ],
+        "figure8_to_w": 45,
+        "notes": 3011,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "b": 50,
+          "l": 11,
+          "p": 5,
+          "m": 4,
+          "v": 4,
+          "c": 2,
+          "d": 2,
+          "f": 1,
+          "u": 1,
+          "0": 1,
+          "j": 1,
+          "2": 1
+        },
+        "foreign_total": 83,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-mark-03": {
+        "book": "mark",
+        "chapter": 3,
+        "boundary": "heading",
+        "lines": [
+          5476,
+          5639
+        ],
+        "figure8_to_w": 78,
+        "notes": 3058,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 28,
+          "m": 11,
+          "d": 10,
+          "p": 5,
+          "j": 5,
+          "u": 5,
+          "b": 5,
+          "c": 3,
+          "g": 2,
+          "z": 2,
+          "f": 1
+        },
+        "foreign_total": 77,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-mark-04": {
+        "book": "mark",
+        "chapter": 4,
+        "boundary": "heading",
+        "lines": [
+          5639,
+          5826
+        ],
+        "figure8_to_w": 98,
+        "notes": 3720,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 9,
+          "m": 4,
+          "b": 2,
+          "2": 1,
+          "c": 1,
+          "g": 1
+        },
+        "foreign_total": 18,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-mark-05": {
+        "book": "mark",
+        "chapter": 5,
+        "boundary": "heading",
+        "lines": [
+          5826,
+          6020
+        ],
+        "figure8_to_w": 128,
+        "notes": 3884,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 29,
+          "m": 6,
+          "c": 4,
+          "b": 2,
+          "u": 2,
+          "6": 1,
+          "d": 1,
+          "p": 1,
+          "j": 1,
+          "f": 1
+        },
+        "foreign_total": 48,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-mark-06": {
+        "book": "mark",
+        "chapter": 6,
+        "boundary": "heading",
+        "lines": [
+          6020,
+          6298
+        ],
+        "figure8_to_w": 135,
+        "notes": 5899,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 15,
+          "d": 12,
+          "b": 12,
+          "m": 9,
+          "c": 5,
+          "f": 4,
+          "j": 2,
+          "u": 1,
+          "g": 1,
+          "z": 1
+        },
+        "foreign_total": 62,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-mark-07": {
+        "book": "mark",
+        "chapter": 7,
+        "boundary": "heading",
+        "lines": [
+          6298,
+          6472
+        ],
+        "figure8_to_w": 67,
+        "notes": 3548,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 13,
+          "p": 7,
+          "c": 6,
+          "m": 5,
+          "b": 2,
+          "d": 2,
+          "3": 2,
+          "j": 1,
+          "u": 1,
+          "g": 1
+        },
+        "foreign_total": 40,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-mark-08": {
+        "book": "mark",
+        "chapter": 8,
+        "boundary": "heading",
+        "lines": [
+          6472,
+          6656
+        ],
+        "figure8_to_w": 98,
+        "notes": 3684,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 14,
+          "p": 7,
+          "b": 6,
+          "m": 5,
+          "d": 4,
+          "c": 3,
+          "u": 2,
+          "4": 1,
+          "j": 1
+        },
+        "foreign_total": 43,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-mark-09": {
+        "book": "mark",
+        "chapter": 9,
+        "boundary": "verse-restart",
+        "lines": [
+          6656,
+          6893
+        ],
+        "figure8_to_w": 148,
+        "notes": 4886,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 29,
+          "b": 10,
+          "m": 8,
+          "c": 6,
+          "j": 3,
+          "f": 3,
+          "v": 2,
+          "g": 1,
+          "u": 1
+        },
+        "foreign_total": 63,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-mark-10": {
+        "book": "mark",
+        "chapter": 10,
+        "boundary": "heading",
+        "lines": [
+          6893,
+          7145
+        ],
+        "figure8_to_w": 79,
+        "notes": 5201,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "b": 42,
+          "l": 34,
+          "m": 11,
+          "j": 7,
+          "d": 7,
+          "c": 6,
+          "u": 5,
+          "z": 2,
+          "v": 2,
+          "p": 1,
+          "f": 1,
+          "2": 1
+        },
+        "foreign_total": 119,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-mark-11": {
+        "book": "mark",
+        "chapter": 11,
+        "boundary": "heading",
+        "lines": [
+          7145,
+          7309
+        ],
+        "figure8_to_w": 65,
+        "notes": 3220,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 25,
+          "m": 10,
+          "c": 5,
+          "j": 4,
+          "u": 4,
+          "b": 4,
+          "f": 2,
+          "1": 2,
+          "p": 1,
+          "g": 1,
+          "v": 1
+        },
+        "foreign_total": 59,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-mark-12": {
+        "book": "mark",
+        "chapter": 12,
+        "boundary": "heading",
+        "lines": [
+          7309,
+          7532
+        ],
+        "figure8_to_w": 95,
+        "notes": 4675,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "b": 31,
+          "l": 17,
+          "c": 8,
+          "m": 7,
+          "f": 5,
+          "j": 3,
+          "d": 2,
+          "p": 1,
+          "1": 1,
+          "6": 1,
+          "u": 1,
+          "v": 1
+        },
+        "foreign_total": 78,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-mark-13": {
+        "book": "mark",
+        "chapter": 13,
+        "boundary": "heading",
+        "lines": [
+          7532,
+          7708
+        ],
+        "figure8_to_w": 60,
+        "notes": 3661,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 10,
+          "m": 3,
+          "c": 3,
+          "f": 2,
+          "v": 2,
+          "d": 2,
+          "j": 2,
+          "b": 1,
+          "3": 1,
+          "u": 1,
+          "p": 1
+        },
+        "foreign_total": 28,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-mark-14": {
+        "book": "mark",
+        "chapter": 14,
+        "boundary": "heading",
+        "lines": [
+          7708,
+          8057
+        ],
+        "figure8_to_w": 178,
+        "notes": 7184,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 27,
+          "m": 11,
+          "b": 6,
+          "c": 4,
+          "g": 4,
+          "f": 2,
+          "©": 2,
+          "u": 1,
+          "j": 1,
+          "p": 1,
+          "v": 1,
+          "z": 1
+        },
+        "foreign_total": 61,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-mark-15": {
+        "book": "mark",
+        "chapter": 15,
+        "boundary": "heading",
+        "lines": [
+          8057,
+          8271
+        ],
+        "figure8_to_w": 79,
+        "notes": 4233,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 38,
+          "b": 36,
+          "m": 13,
+          "p": 10,
+          "c": 4,
+          "g": 3,
+          "u": 2,
+          "0": 1,
+          "x": 1,
+          "d": 1,
+          "f": 1,
+          "©": 1,
+          "v": 1,
+          "j": 1
+        },
+        "foreign_total": 113,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-mark-16": {
+        "book": "mark",
+        "chapter": 16,
+        "boundary": "heading",
+        "lines": [
+          8271,
+          8365
+        ],
+        "figure8_to_w": 32,
+        "notes": 1763,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 12,
+          "m": 3,
+          "g": 2,
+          "z": 1,
+          "u": 1
+        },
+        "foreign_total": 19,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-01": {
+        "book": "luke",
+        "chapter": 1,
+        "boundary": "book-start",
+        "lines": [
+          8371,
+          8719
+        ],
+        "figure8_to_w": 66,
+        "notes": 7019,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "i:",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 25,
+          "b": 23,
+          "c": 11,
+          "u": 9,
+          "j": 7,
+          "d": 6,
+          "p": 2,
+          "m": 2,
+          "f": 2,
+          "7": 2,
+          "g": 1,
+          "z": 1,
+          "6": 1
+        },
+        "foreign_total": 92,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-02": {
+        "book": "luke",
+        "chapter": 2,
+        "boundary": "heading",
+        "lines": [
+          8719,
+          8963
+        ],
+        "figure8_to_w": 85,
+        "notes": 4941,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 26,
+          "u": 14,
+          "m": 12,
+          "j": 11,
+          "c": 5,
+          "b": 5,
+          "g": 3,
+          "z": 3,
+          "5": 1,
+          "d": 1,
+          "0": 1,
+          "f": 1,
+          "p": 1
+        },
+        "foreign_total": 84,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-03": {
+        "book": "luke",
+        "chapter": 3,
+        "boundary": "heading",
+        "lines": [
+          8963,
+          9133
+        ],
+        "figure8_to_w": 33,
+        "notes": 3216,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 35,
+          "m": 31,
+          "d": 18,
+          "j": 16,
+          "b": 16,
+          "u": 13,
+          "c": 13,
+          "p": 9,
+          "g": 5,
+          "v": 3,
+          "z": 3,
+          "1": 2,
+          "6": 1,
+          "x": 1
+        },
+        "foreign_total": 166,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-04": {
+        "book": "luke",
+        "chapter": 4,
+        "boundary": "heading",
+        "lines": [
+          9133,
+          9352
+        ],
+        "figure8_to_w": 72,
+        "notes": 4301,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 33,
+          "b": 18,
+          "u": 7,
+          "m": 7,
+          "c": 6,
+          "j": 3,
+          "g": 3,
+          "p": 3,
+          "d": 2,
+          "z": 2,
+          "©": 1,
+          "3": 1
+        },
+        "foreign_total": 86,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-05": {
+        "book": "luke",
+        "chapter": 5,
+        "boundary": "heading",
+        "lines": [
+          9352,
+          9545
+        ],
+        "figure8_to_w": 111,
+        "notes": 4143,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 28,
+          "c": 11,
+          "b": 9,
+          "m": 9,
+          "u": 4,
+          "p": 4,
+          "j": 3,
+          "g": 2,
+          "d": 2,
+          "f": 2,
+          "2": 2,
+          "v": 2,
+          "z": 1,
+          "x": 1,
+          "1": 1
+        },
+        "foreign_total": 81,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-06": {
+        "book": "luke",
+        "chapter": 6,
+        "boundary": "heading",
+        "lines": [
+          9545,
+          9793
+        ],
+        "figure8_to_w": 28,
+        "notes": 5383,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 46,
+          "b": 33,
+          "u": 11,
+          "c": 10,
+          "d": 6,
+          "p": 5,
+          "m": 4,
+          "j": 4,
+          "v": 2,
+          "x": 1,
+          "z": 1,
+          "1": 1,
+          "6": 1,
+          "f": 1,
+          "q": 1,
+          "2": 1
+        },
+        "foreign_total": 128,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-07": {
+        "book": "luke",
+        "chapter": 7,
+        "boundary": "heading",
+        "lines": [
+          9793,
+          10045
+        ],
+        "figure8_to_w": 133,
+        "notes": 5715,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 29,
+          "c": 10,
+          "b": 6,
+          "p": 6,
+          "u": 5,
+          "m": 4,
+          "j": 3,
+          "9": 3,
+          "v": 2,
+          "d": 1,
+          "1": 1,
+          "f": 1,
+          "3": 1
+        },
+        "foreign_total": 72,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-08": {
+        "book": "luke",
+        "chapter": 8,
+        "boundary": "heading",
+        "lines": [
+          10045,
+          10342
+        ],
+        "figure8_to_w": 143,
+        "notes": 6432,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 47,
+          "b": 17,
+          "u": 9,
+          "j": 9,
+          "c": 8,
+          "f": 4,
+          "d": 3,
+          "g": 2,
+          "p": 1,
+          "9": 1,
+          "m": 1,
+          "v": 1,
+          "x": 1
+        },
+        "foreign_total": 104,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-09": {
+        "book": "luke",
+        "chapter": 9,
+        "boundary": "heading",
+        "lines": [
+          10342,
+          10645
+        ],
+        "figure8_to_w": 140,
+        "notes": 6369,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 43,
+          "c": 20,
+          "b": 12,
+          "u": 11,
+          "f": 7,
+          "m": 6,
+          "d": 3,
+          "j": 3,
+          "v": 1,
+          "4": 1,
+          "g": 1,
+          "p": 1
+        },
+        "foreign_total": 109,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-10": {
+        "book": "luke",
+        "chapter": 10,
+        "boundary": "heading",
+        "lines": [
+          10645,
+          10854
+        ],
+        "figure8_to_w": 64,
+        "notes": 4407,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 16,
+          "c": 8,
+          "m": 8,
+          "u": 7,
+          "b": 4,
+          "d": 4,
+          "f": 2,
+          "j": 2,
+          "p": 1,
+          "0": 1,
+          "v": 1,
+          "4": 1,
+          "2": 1,
+          "1": 1,
+          "9": 1
+        },
+        "foreign_total": 58,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-11": {
+        "book": "luke",
+        "chapter": 11,
+        "boundary": "heading",
+        "lines": [
+          10854,
+          11123
+        ],
+        "figure8_to_w": 149,
+        "notes": 6146,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 18,
+          "b": 11,
+          "u": 7,
+          "p": 7,
+          "j": 5,
+          "c": 4,
+          "z": 4,
+          "f": 2,
+          "m": 2,
+          "•": 1,
+          "2": 1,
+          "3": 1
+        },
+        "foreign_total": 63,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-12": {
+        "book": "luke",
+        "chapter": 12,
+        "boundary": "heading",
+        "lines": [
+          11123,
+          11422
+        ],
+        "figure8_to_w": 41,
+        "notes": 6198,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 13,
+          "u": 7,
+          "c": 6,
+          "m": 2,
+          "b": 2,
+          "f": 2,
+          "p": 1,
+          "6": 1,
+          "j": 1,
+          "2": 1,
+          "3": 1,
+          "5": 1
+        },
+        "foreign_total": 38,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-13": {
+        "book": "luke",
+        "chapter": 13,
+        "boundary": "heading",
+        "lines": [
+          11422,
+          11594
+        ],
+        "figure8_to_w": 73,
+        "notes": 3692,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "b": 41,
+          "l": 24,
+          "u": 8,
+          "j": 7,
+          "m": 7,
+          "c": 6,
+          "d": 3,
+          "g": 2,
+          "p": 2,
+          "1": 1,
+          "f": 1,
+          "•": 1
+        },
+        "foreign_total": 103,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-14": {
+        "book": "luke",
+        "chapter": 14,
+        "boundary": "heading",
+        "lines": [
+          11594,
+          11751
+        ],
+        "figure8_to_w": 33,
+        "notes": 3360,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 13,
+          "p": 2,
+          "u": 2,
+          "c": 2,
+          "f": 2,
+          "v": 1
+        },
+        "foreign_total": 22,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-15": {
+        "book": "luke",
+        "chapter": 15,
+        "boundary": "heading",
+        "lines": [
+          11751,
+          11915
+        ],
+        "figure8_to_w": 55,
+        "notes": 3361,
+        "chairs_present": [
+          "a",
+          "a:",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 10,
+          "c": 4,
+          "u": 3,
+          "b": 2,
+          "3": 1,
+          "p": 1,
+          "j": 1,
+          "d": 1
+        },
+        "foreign_total": 23,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-16": {
+        "book": "luke",
+        "chapter": 16,
+        "boundary": "heading",
+        "lines": [
+          11915,
+          12086
+        ],
+        "figure8_to_w": 102,
+        "notes": 3645,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "b": 62,
+          "l": 11,
+          "m": 10,
+          "z": 5,
+          "u": 3,
+          "c": 3,
+          "2": 1,
+          "•": 1,
+          "p": 1
+        },
+        "foreign_total": 97,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-17": {
+        "book": "luke",
+        "chapter": 17,
+        "boundary": "heading",
+        "lines": [
+          12086,
+          12268
+        ],
+        "figure8_to_w": 22,
+        "notes": 3500,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 19,
+          "b": 6,
+          "u": 5,
+          "c": 4,
+          "m": 4,
+          "d": 2,
+          "j": 2,
+          "g": 1,
+          "f": 1,
+          "p": 1
+        },
+        "foreign_total": 45,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-18": {
+        "book": "luke",
+        "chapter": 18,
+        "boundary": "heading",
+        "lines": [
+          12268,
+          12464
+        ],
+        "figure8_to_w": 82,
+        "notes": 4107,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 21,
+          "c": 4,
+          "u": 3,
+          "j": 3,
+          "p": 2,
+          "f": 2,
+          "2": 2,
+          "m": 2,
+          "0": 1,
+          "g": 1,
+          "4": 1,
+          "z": 1
+        },
+        "foreign_total": 43,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-19": {
+        "book": "luke",
+        "chapter": 19,
+        "boundary": "heading",
+        "lines": [
+          12464,
+          12677
+        ],
+        "figure8_to_w": 68,
+        "notes": 4298,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 27,
+          "c": 9,
+          "j": 6,
+          "b": 5,
+          "u": 4,
+          "m": 4,
+          "z": 3,
+          "f": 3,
+          "g": 2,
+          "2": 2,
+          "p": 2,
+          "v": 2,
+          "9": 1
+        },
+        "foreign_total": 70,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-20": {
+        "book": "luke",
+        "chapter": 20,
+        "boundary": "heading",
+        "lines": [
+          12677,
+          12886
+        ],
+        "figure8_to_w": 114,
+        "notes": 4294,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 13,
+          "c": 8,
+          "b": 4,
+          "j": 3,
+          "2": 3,
+          "m": 3,
+          "u": 2,
+          "3": 2,
+          "0": 1,
+          "d": 1,
+          "•": 1
+        },
+        "foreign_total": 41,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-21": {
+        "book": "luke",
+        "chapter": 21,
+        "boundary": "heading",
+        "lines": [
+          12886,
+          13069
+        ],
+        "figure8_to_w": 92,
+        "notes": 3745,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 14,
+          "u": 8,
+          "c": 7,
+          "j": 5,
+          "m": 3,
+          "b": 2,
+          "d": 1,
+          "v": 1,
+          "x": 1
+        },
+        "foreign_total": 42,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-22": {
+        "book": "luke",
+        "chapter": 22,
+        "boundary": "heading",
+        "lines": [
+          13069,
+          13396
+        ],
+        "figure8_to_w": 185,
+        "notes": 6775,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "en:",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 21,
+          "c": 8,
+          "b": 5,
+          "u": 5,
+          "m": 3,
+          "5": 2,
+          "7": 1,
+          "j": 1,
+          "d": 1,
+          "v": 1,
+          "•": 1,
+          "f": 1,
+          "x": 1,
+          "q": 1
+        },
+        "foreign_total": 52,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-23": {
+        "book": "luke",
+        "chapter": 23,
+        "boundary": "heading",
+        "lines": [
+          13396,
+          13652
+        ],
+        "figure8_to_w": 63,
+        "notes": 4986,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 51,
+          "p": 10,
+          "b": 10,
+          "u": 9,
+          "c": 8,
+          "d": 8,
+          "j": 6,
+          "g": 6,
+          "m": 5,
+          "f": 1,
+          "q": 1,
+          "1": 1,
+          "©": 1,
+          "6": 1,
+          "v": 1
+        },
+        "foreign_total": 119,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-luke-24": {
+        "book": "luke",
+        "chapter": 24,
+        "boundary": "heading",
+        "lines": [
+          13652,
+          13868
+        ],
+        "figure8_to_w": 75,
+        "notes": 4364,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 20,
+          "m": 11,
+          "u": 9,
+          "b": 8,
+          "j": 7,
+          "c": 4,
+          "v": 1,
+          "g": 1,
+          "p": 1,
+          "z": 1,
+          "f": 1
+        },
+        "foreign_total": 64,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-01": {
+        "book": "john",
+        "chapter": 1,
+        "boundary": "book-start",
+        "lines": [
+          13873,
+          14101
+        ],
+        "figure8_to_w": 66,
+        "notes": 4662,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 32,
+          "p": 12,
+          "b": 6,
+          "m": 5,
+          "d": 4,
+          "j": 3,
+          "0": 2,
+          "c": 2,
+          "z": 2,
+          "6": 1,
+          "2": 1,
+          "u": 1,
+          "x": 1,
+          "g": 1
+        },
+        "foreign_total": 73,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-02": {
+        "book": "john",
+        "chapter": 2,
+        "boundary": "heading",
+        "lines": [
+          14101,
+          14220
+        ],
+        "figure8_to_w": 37,
+        "notes": 2333,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 21,
+          "j": 4,
+          "c": 3,
+          "u": 3,
+          "m": 3,
+          "g": 2,
+          "p": 1,
+          "2": 1,
+          "5": 1,
+          "b": 1,
+          "q": 1
+        },
+        "foreign_total": 41,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-03": {
+        "book": "john",
+        "chapter": 3,
+        "boundary": "heading",
+        "lines": [
+          14220,
+          14407
+        ],
+        "figure8_to_w": 19,
+        "notes": 3790,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 12,
+          "j": 6,
+          "d": 5,
+          "c": 4,
+          "m": 4,
+          "b": 3,
+          "p": 2,
+          "u": 2,
+          "5": 1,
+          "v": 1,
+          "3": 1,
+          "4": 1,
+          "1": 1
+        },
+        "foreign_total": 43,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-04": {
+        "book": "john",
+        "chapter": 4,
+        "boundary": "heading",
+        "lines": [
+          14407,
+          14660
+        ],
+        "figure8_to_w": 58,
+        "notes": 5190,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 40,
+          "j": 12,
+          "m": 11,
+          "g": 8,
+          "b": 8,
+          "u": 7,
+          "c": 6,
+          "d": 3,
+          "p": 2,
+          "f": 1,
+          "6": 1,
+          "v": 1
+        },
+        "foreign_total": 100,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-05": {
+        "book": "john",
+        "chapter": 5,
+        "boundary": "heading",
+        "lines": [
+          14660,
+          14887
+        ],
+        "figure8_to_w": 70,
+        "notes": 4870,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "i:",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 22,
+          "c": 8,
+          "u": 5,
+          "m": 5,
+          "b": 5,
+          "j": 1,
+          "d": 1,
+          "2": 1,
+          "f": 1,
+          "6": 1
+        },
+        "foreign_total": 50,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-06": {
+        "book": "john",
+        "chapter": 6,
+        "boundary": "heading",
+        "lines": [
+          14887,
+          15212
+        ],
+        "figure8_to_w": 50,
+        "notes": 6554,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 40,
+          "b": 12,
+          "p": 9,
+          "m": 8,
+          "d": 4,
+          "c": 4,
+          "u": 3,
+          "f": 2,
+          "j": 2,
+          "g": 1,
+          "•": 1,
+          "v": 1,
+          "6": 1
+        },
+        "foreign_total": 88,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-07": {
+        "book": "john",
+        "chapter": 7,
+        "boundary": "heading",
+        "lines": [
+          15212,
+          15465
+        ],
+        "figure8_to_w": 62,
+        "notes": 5167,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 30,
+          "m": 8,
+          "g": 7,
+          "j": 6,
+          "b": 6,
+          "u": 4,
+          "p": 4,
+          "d": 3,
+          "c": 3,
+          "f": 1,
+          "q": 1,
+          "v": 1,
+          "2": 1,
+          "6": 1
+        },
+        "foreign_total": 76,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-08": {
+        "book": "john",
+        "chapter": 8,
+        "boundary": "heading",
+        "lines": [
+          15465,
+          15755
+        ],
+        "figure8_to_w": 127,
+        "notes": 6319,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 28,
+          "b": 18,
+          "m": 13,
+          "c": 9,
+          "p": 3,
+          "6": 3,
+          "f": 3,
+          "2": 2,
+          "j": 2,
+          "v": 1,
+          "u": 1,
+          "d": 1,
+          "1": 1,
+          "3": 1
+        },
+        "foreign_total": 86,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-09": {
+        "book": "john",
+        "chapter": 9,
+        "boundary": "heading",
+        "lines": [
+          15755,
+          15964
+        ],
+        "figure8_to_w": 127,
+        "notes": 4175,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 21,
+          "m": 4,
+          "p": 4,
+          "j": 3,
+          "c": 1,
+          "g": 1,
+          "u": 1,
+          "b": 1,
+          "d": 1
+        },
+        "foreign_total": 37,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-10": {
+        "book": "john",
+        "chapter": 10,
+        "boundary": "heading",
+        "lines": [
+          15964,
+          16156
+        ],
+        "figure8_to_w": 81,
+        "notes": 3863,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 28,
+          "b": 9,
+          "j": 3,
+          "c": 3,
+          "d": 2,
+          "u": 2,
+          "m": 2,
+          "■": 1,
+          "1": 1,
+          "3": 1
+        },
+        "foreign_total": 52,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-11": {
+        "book": "john",
+        "chapter": 11,
+        "boundary": "heading",
+        "lines": [
+          16156,
+          16424
+        ],
+        "figure8_to_w": 44,
+        "notes": 5195,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "o:",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 40,
+          "m": 14,
+          "z": 8,
+          "b": 5,
+          "p": 5,
+          "j": 4,
+          "d": 4,
+          "u": 3,
+          "f": 3,
+          "c": 2,
+          "4": 2,
+          "7": 1
+        },
+        "foreign_total": 91,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-12": {
+        "book": "john",
+        "chapter": 12,
+        "boundary": "heading",
+        "lines": [
+          16424,
+          16668
+        ],
+        "figure8_to_w": 106,
+        "notes": 5040,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "b": 57,
+          "l": 34,
+          "p": 11,
+          "z": 5,
+          "d": 5,
+          "c": 3,
+          "m": 2,
+          "j": 2,
+          "u": 2,
+          "g": 2,
+          "0": 2,
+          "v": 1,
+          "2": 1,
+          "f": 1
+        },
+        "foreign_total": 128,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-13": {
+        "book": "john",
+        "chapter": 13,
+        "boundary": "heading",
+        "lines": [
+          16668,
+          16845
+        ],
+        "figure8_to_w": 50,
+        "notes": 3668,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "l": 30,
+          "b": 8,
+          "m": 6,
+          "u": 2,
+          "c": 1,
+          "j": 1,
+          "1": 1,
+          "6": 1,
+          "3": 1
+        },
+        "foreign_total": 51,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-14": {
+        "book": "john",
+        "chapter": 14,
+        "boundary": "heading",
+        "lines": [
+          16845,
+          17001
+        ],
+        "figure8_to_w": 48,
+        "notes": 3019,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 13,
+          "p": 6,
+          "j": 3,
+          "u": 3,
+          "c": 2,
+          "b": 1,
+          "6": 1,
+          "d": 1
+        },
+        "foreign_total": 30,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-15": {
+        "book": "john",
+        "chapter": 15,
+        "boundary": "heading",
+        "lines": [
+          17001,
+          17127
+        ],
+        "figure8_to_w": 27,
+        "notes": 2567,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "b": 8,
+          "l": 4,
+          "c": 3,
+          "u": 2,
+          "j": 2,
+          "m": 1,
+          "d": 1
+        },
+        "foreign_total": 21,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-16": {
+        "book": "john",
+        "chapter": 16,
+        "boundary": "heading",
+        "lines": [
+          17127,
+          17292
+        ],
+        "figure8_to_w": 94,
+        "notes": 3290,
+        "chairs_present": [
+          "'",
+          "a",
+          "a:",
+          "e",
+          "en",
+          "en:",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 4,
+          "b": 3,
+          "u": 2,
+          "4": 1,
+          "z": 1,
+          "2": 1,
+          "d": 1
+        },
+        "foreign_total": 13,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-17": {
+        "book": "john",
+        "chapter": 17,
+        "boundary": "heading",
+        "lines": [
+          17292,
+          17417
+        ],
+        "figure8_to_w": 30,
+        "notes": 2527,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 5,
+          "b": 2,
+          "c": 1,
+          "d": 1
+        },
+        "foreign_total": 9,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-18": {
+        "book": "john",
+        "chapter": 18,
+        "boundary": "heading",
+        "lines": [
+          17417,
+          17626
+        ],
+        "figure8_to_w": 45,
+        "notes": 4440,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 44,
+          "b": 26,
+          "p": 11,
+          "c": 8,
+          "m": 4,
+          "z": 2,
+          "d": 1,
+          "u": 1,
+          "0": 1,
+          "3": 1,
+          "j": 1,
+          "f": 1,
+          "g": 1,
+          "v": 1
+        },
+        "foreign_total": 103,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-19": {
+        "book": "john",
+        "chapter": 19,
+        "boundary": "heading",
+        "lines": [
+          17626,
+          17855
+        ],
+        "figure8_to_w": 105,
+        "notes": 4721,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 55,
+          "p": 17,
+          "c": 11,
+          "b": 9,
+          "u": 5,
+          "g": 3,
+          "v": 1,
+          "z": 1,
+          "2": 1,
+          "d": 1,
+          "m": 1
+        },
+        "foreign_total": 105,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-20": {
+        "book": "john",
+        "chapter": 20,
+        "boundary": "heading",
+        "lines": [
+          17855,
+          18013
+        ],
+        "figure8_to_w": 45,
+        "notes": 3216,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "e:",
+          "en",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "r",
+          "s",
+          "t",
+          "w"
+        ],
+        "foreign": {
+          "l": 27,
+          "b": 11,
+          "m": 5,
+          "u": 2,
+          "d": 2,
+          "c": 2,
+          "0": 1,
+          "f": 1,
+          "j": 1,
+          "x": 1
+        },
+        "foreign_total": 53,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      },
+      "onasakenrat1880-john-21": {
+        "book": "john",
+        "chapter": 21,
+        "boundary": "heading",
+        "lines": [
+          18013,
+          18151
+        ],
+        "figure8_to_w": 34,
+        "notes": 2961,
+        "chairs_present": [
+          "'",
+          "a",
+          "e",
+          "en",
+          "en:",
+          "h",
+          "i",
+          "k",
+          "n",
+          "o",
+          "on",
+          "on:",
+          "r",
+          "s",
+          "t",
+          "w",
+          "y"
+        ],
+        "foreign": {
+          "b": 38,
+          "l": 36,
+          "m": 9,
+          "c": 6,
+          "j": 5,
+          "d": 4,
+          "f": 3,
+          "g": 1,
+          "z": 1,
+          "v": 1,
+          "2": 1,
+          "4": 1,
+          "p": 1,
+          "1": 1,
+          "5": 1
+        },
+        "foreign_total": 109,
+        "normalizations": 0,
+        "roundtrip_exact": true
+      }
+    },
+    "foreign_total": 6692,
+    "roundtrip_exact_units": 90
+  },
+  "mohawk_segmentation_audit": [
+    {
+      "book": "matthew",
+      "chapters_found": 28,
+      "chapters_expected": 28,
+      "boundaries": [
+        [
+          35,
+          "book-start"
+        ],
+        [
+          148,
+          "heading"
+        ],
+        [
+          276,
+          "heading"
+        ],
+        [
+          366,
+          "heading"
+        ],
+        [
+          483,
+          "heading"
+        ],
+        [
+          701,
+          "heading"
+        ],
+        [
+          875,
+          "heading"
+        ],
+        [
+          1001,
+          "verse-restart"
+        ],
+        [
+          1148,
+          "heading"
+        ],
+        [
+          1334,
+          "heading"
+        ],
+        [
+          1518,
+          "heading"
+        ],
+        [
+          1656,
+          "heading"
+        ],
+        [
+          1910,
+          "heading"
+        ],
+        [
+          2198,
+          "heading"
+        ],
+        [
+          2366,
+          "heading"
+        ],
+        [
+          2551,
+          "heading"
+        ],
+        [
+          2697,
+          "heading"
+        ],
+        [
+          2828,
+          "heading"
+        ],
+        [
+          3004,
+          "heading"
+        ],
+        [
+          3158,
+          "heading"
+        ],
+        [
+          3300,
+          "heading"
+        ],
+        [
+          3530,
+          "heading"
+        ],
+        [
+          3733,
+          "verse-restart"
+        ],
+        [
+          3927,
+          "heading"
+        ],
+        [
+          4175,
+          "heading"
+        ],
+        [
+          4385,
+          "heading"
+        ],
+        [
+          4730,
+          "heading"
+        ],
+        [
+          5025,
+          "heading"
+        ]
+      ]
+    },
+    {
+      "book": "mark",
+      "chapters_found": 16,
+      "chapters_expected": 16,
+      "boundaries": [
+        [
+          5131,
+          "book-start"
+        ],
+        [
+          5332,
+          "heading"
+        ],
+        [
+          5476,
+          "heading"
+        ],
+        [
+          5639,
+          "heading"
+        ],
+        [
+          5826,
+          "heading"
+        ],
+        [
+          6020,
+          "heading"
+        ],
+        [
+          6298,
+          "heading"
+        ],
+        [
+          6472,
+          "heading"
+        ],
+        [
+          6656,
+          "verse-restart"
+        ],
+        [
+          6893,
+          "heading"
+        ],
+        [
+          7145,
+          "heading"
+        ],
+        [
+          7309,
+          "heading"
+        ],
+        [
+          7532,
+          "heading"
+        ],
+        [
+          7708,
+          "heading"
+        ],
+        [
+          8057,
+          "heading"
+        ],
+        [
+          8271,
+          "heading"
+        ]
+      ]
+    },
+    {
+      "book": "luke",
+      "chapters_found": 24,
+      "chapters_expected": 24,
+      "boundaries": [
+        [
+          8371,
+          "book-start"
+        ],
+        [
+          8719,
+          "heading"
+        ],
+        [
+          8963,
+          "heading"
+        ],
+        [
+          9133,
+          "heading"
+        ],
+        [
+          9352,
+          "heading"
+        ],
+        [
+          9545,
+          "heading"
+        ],
+        [
+          9793,
+          "heading"
+        ],
+        [
+          10045,
+          "heading"
+        ],
+        [
+          10342,
+          "heading"
+        ],
+        [
+          10645,
+          "heading"
+        ],
+        [
+          10854,
+          "heading"
+        ],
+        [
+          11123,
+          "heading"
+        ],
+        [
+          11422,
+          "heading"
+        ],
+        [
+          11594,
+          "heading"
+        ],
+        [
+          11751,
+          "heading"
+        ],
+        [
+          11915,
+          "heading"
+        ],
+        [
+          12086,
+          "heading"
+        ],
+        [
+          12268,
+          "heading"
+        ],
+        [
+          12464,
+          "heading"
+        ],
+        [
+          12677,
+          "heading"
+        ],
+        [
+          12886,
+          "heading"
+        ],
+        [
+          13069,
+          "heading"
+        ],
+        [
+          13396,
+          "heading"
+        ],
+        [
+          13652,
+          "heading"
+        ]
+      ]
+    },
+    {
+      "book": "john",
+      "chapters_found": 21,
+      "chapters_expected": 21,
+      "boundaries": [
+        [
+          13873,
+          "book-start"
+        ],
+        [
+          14101,
+          "heading"
+        ],
+        [
+          14220,
+          "heading"
+        ],
+        [
+          14407,
+          "heading"
+        ],
+        [
+          14660,
+          "heading"
+        ],
+        [
+          14887,
+          "heading"
+        ],
+        [
+          15212,
+          "heading"
+        ],
+        [
+          15465,
+          "heading"
+        ],
+        [
+          15755,
+          "heading"
+        ],
+        [
+          15964,
+          "heading"
+        ],
+        [
+          16156,
+          "heading"
+        ],
+        [
+          16424,
+          "heading"
+        ],
+        [
+          16668,
+          "heading"
+        ],
+        [
+          16845,
+          "heading"
+        ],
+        [
+          17001,
+          "heading"
+        ],
+        [
+          17127,
+          "heading"
+        ],
+        [
+          17292,
+          "heading"
+        ],
+        [
+          17417,
+          "heading"
+        ],
+        [
+          17626,
+          "heading"
+        ],
+        [
+          17855,
+          "heading"
+        ],
+        [
+          18013,
+          "heading"
+        ]
+      ]
+    }
+  ]
+}
