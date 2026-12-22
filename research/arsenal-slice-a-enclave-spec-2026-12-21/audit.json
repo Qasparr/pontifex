@@ -1,0 +1,253 @@
+{
+ "slice": "A enclave/spec",
+ "date": "2026-12-21",
+ "inventory": [
+  {
+   "seat": "Knox/TEE shim PQVTPM",
+   "before": "SPEC+BOUNDARY",
+   "after": "SPEC-instrument BUILT; shim on A16 UNBUILT",
+   "coordinate": "samsungknoxxxedtf-out/{README,toolbox,knox-ndk-toolbox}",
+   "lift": "Samsung dev acct (SDK) + device attestation; fuse/bypass boundary is design"
+  },
+  {
+   "seat": "Host build-everything",
+   "before": "SPEC",
+   "after": "SPEC-instrument BUILT (gate evaluator+preflight); host UNBUILT",
+   "coordinate": "samsungknoxxxedtf-out/{HOST-DRAFT,BOOTSTRAP}.md",
+   "lift": "KVM iron + TPM2/SecureBoot/virt/storage/media gates + boot log"
+  },
+  {
+   "seat": "AVD staging",
+   "before": "BUILT staging",
+   "after": "census re-verified; launch script STALE (kernel exists, system image missing)",
+   "coordinate": "~/workspace/avd/{STATUS.md,clean.avd/config.ini,launch-qemu-aarch64.sh}",
+   "lift": "AOSP system image + qemu + /dev/kvm"
+  },
+  {
+   "seat": "Hip-Hop doctrines",
+   "before": "SPEC/source-only",
+   "after": "kit BUILT; triad claims EMPTY-NOT-SEATED",
+   "coordinate": "pontifex/research/cleopatra-kanye-attestation/{DOSSIER.md,uploads/NEGRVM*.pdf}",
+   "lift": "founder names claims+source+page+reasoning"
+  },
+  {
+   "seat": "$$QASH (S08)",
+   "before": "SPEC+BOUNDARY",
+   "after": "gated testnet model BUILT; issuance UNBUILT/gated",
+   "coordinate": "pen-seats-decided-2026-12-21 S08 open-not-doctrine",
+   "lift": "licensed-professional seat + founder ruling; real value needs new instrument"
+  },
+  {
+   "seat": "equal-field/ABRAHADABRA/BruceLee/1001/banks-queue",
+   "before": "UNBUILT->instrument BUILT (prior slice)",
+   "after": "not re-built here",
+   "coordinate": "unbuilt-parts-2026-12-21/slice-c-standing",
+   "lift": "offices/pen seats stand"
+  },
+  {
+   "seat": "Tookie/VPAN/Roadrunner/1avvc7vYDM",
+   "before": "NOT-SEATED",
+   "after": "unchanged, not invented",
+   "coordinate": "week-arsenal-recovery SLICE-A/B/C",
+   "lift": "founder scope/definition/source re-deposit"
+  },
+  {
+   "seat": "SINVSYSV->chamber join, silicon gate keys, AIMP UI",
+   "before": "UNBUILT/SPEC/BOUNDARY",
+   "after": "unchanged this slice",
+   "coordinate": "week-arsenal-recovery SLICE-B",
+   "lift": "founder spec/definition; AIMP wall is AIMP's"
+  },
+  {
+   "seat": "Aligned Path, Kon 77 (Resonantia BUILT14/NS2)",
+   "before": "NOT-SEATED",
+   "after": "unchanged",
+   "coordinate": "MEMORY + completion audit",
+   "lift": "founder definitions"
+  },
+  {
+   "seat": "Native composition 37+11, catch dives 8",
+   "before": "UNBUILT/NOT-SEATED",
+   "after": "unchanged this slice",
+   "coordinate": "unbuilt-parts master + slice-c harness",
+   "lift": "held-out corpora; dives owed"
+  }
+ ],
+ "knox": {
+  "weighings": {
+   "PQVTPM": 104,
+   "KNOX": 64,
+   "SHIM": 49,
+   "TEE": 30,
+   "VAULT": 76,
+   "MOUTH": 77,
+   "ENCLAVE": 62,
+   "HOST": 62
+  },
+  "mouth_block": {
+   "rows": 25,
+   "tiers": {
+    "default": 9,
+    "review": 6,
+    "never": 10
+   },
+   "never_violations": [],
+   "verdict": "HOLDS"
+  },
+  "registry_census": {
+   "slots": 49,
+   "occupied": 0,
+   "free": 49,
+   "label": "SPEC"
+  },
+  "boundary_ops_refused": [
+   "bypass_boot_chain",
+   "disable_security_stack",
+   "export_private_key",
+   "extract_root_key",
+   "sideload_ta",
+   "trip_knox_fuse"
+  ],
+  "measurement_chain_head": "db7114ed820fc0dd1cc8df28f836f059edcc9603c05dff8dbb69e58fd04479d1",
+  "chain_verifies": true
+ },
+ "host_avd": {
+  "weighings": {
+   "HOST": 62,
+   "ENCLAVE": 62,
+   "AVD": 27,
+   "QEMU": 56,
+   "KERNEL": 65
+  },
+  "census": {
+   "firmware_edk2": {
+    "path": "/home/hatch/workspace/avd/edk2/QEMU_EFI-AARCH64.fd",
+    "exists": true,
+    "bytes": 2097152
+   },
+   "kernel_image": {
+    "path": "/home/hatch/workspace/avd/img/root/Image-7.3-avd",
+    "exists": true,
+    "bytes": 52726272
+   },
+   "sdcard_qcow2": {
+    "path": "/home/hatch/workspace/avd/img/sdcard-256g.qcow2",
+    "exists": true,
+    "bytes": 200704
+   },
+   "system_image": {
+    "path": "/home/hatch/workspace/avd/img/root/system-android17.img",
+    "exists": false,
+    "bytes": null
+   },
+   "config_ini": {
+    "path": "/home/hatch/workspace/avd/clean.avd/config.ini",
+    "exists": true,
+    "bytes": 2057
+   },
+   "launch_script": {
+    "path": "/home/hatch/workspace/avd/launch-qemu-aarch64.sh",
+    "exists": true,
+    "bytes": 2614
+   },
+   "_stale_notes": [
+    "launch script calls kernel NOT-YET-BUILT; Image-7.3-avd exists (52726272 B) \u2014 script stale, marked not vanished"
+   ],
+   "_verdict": "STAGING-BUILT",
+   "_missing": [
+    "system_image"
+   ]
+  },
+  "readiness": {
+   "ready": false,
+   "blockers": [
+    "missing:system_image",
+    "no /dev/kvm (TCG only \u2014 very slow or fail)"
+   ],
+   "census_verdict": "STAGING-BUILT",
+   "label": "SPEC (host) / staging census above; boot unproven without boot log"
+  },
+  "host_gates_default": "SPEC",
+  "config": {
+   "avd.ini.encoding": "UTF-8",
+   "AvdId": "clean_aosp_17",
+   "avd.ini.displayname": "Clean AOSP 17 (userdebug)",
+   "abi.type": "arm64-v8a",
+   "hw.cpu.arch": "arm64",
+   "hw.device.name": "pixel_7",
+   "hw.device.manufacturer": "Google",
+   "hw.lcd.density": "360",
+   "hw.lcd.width": "1080",
+   "hw.lcd.height": "2340",
+   "hw.ramSize": "4096",
+   "hw.sdCard": "yes",
+   "sdcard.path": "../img/sdcard-256g.qcow2",
+   "sdcard.size": "256G",
+   "disk.dataPartition.size": "8G",
+   "image.sysdir.1": "../img/root/system-android17/",
+   "kernel.path": "../img/root/Image-7.3-avd",
+   "kernel.parameters": "console=ttyAMA0,38400 androidboot.hardware=virt",
+   "bios.path": "../edk2/QEMU_EFI-AARCH64.fd",
+   "hw.device.transport": "qemu-virt",
+   "qemu.machine": "virt",
+   "qemu.cpu": "max",
+   "qemu.memory": "4096"
+  }
+ },
+ "hiphop": {
+  "weighings": {
+   "HIPHOP": 72,
+   "NEGRVM": 79,
+   "ALBVM": 50,
+   "REDRVM": 80,
+   "KANYE": 56,
+   "CLEOPATRA": 91,
+   "FLOW": 56,
+   "RHYME": 69
+  },
+  "sources": {
+   "sources": [
+    {
+     "path": "/home/hatch/workspace/pontifex/research/cleopatra-kanye-attestation/uploads/NEGRVM_ALBVM_REDRVM_The_Alchemical_Triad_of_Hip-Hop-1_2_c0sq.pdf",
+     "exists": true,
+     "bytes": 11234,
+     "sha256": "1d34cad3a4ce5e634b1f3e4475d2dc8d9f6841fe6f00bcd1608253fd1d615946"
+    },
+    {
+     "path": "/home/hatch/workspace/pontifex/research/cleopatra-kanye-attestation/uploads/NEGRVM_ALBVM_REDRVM_The_Alchemical_Triad_of_Hip-Hop_8_z1jg.pdf",
+     "exists": true,
+     "bytes": 11234,
+     "sha256": "1d34cad3a4ce5e634b1f3e4475d2dc8d9f6841fe6f00bcd1608253fd1d615946"
+    }
+   ],
+   "duplicate_groups": {
+    "1d34cad3a4ce5e634b1f3e4475d2dc8d9f6841fe6f00bcd1608253fd1d615946": [
+     "/home/hatch/workspace/pontifex/research/cleopatra-kanye-attestation/uploads/NEGRVM_ALBVM_REDRVM_The_Alchemical_Triad_of_Hip-Hop-1_2_c0sq.pdf",
+     "/home/hatch/workspace/pontifex/research/cleopatra-kanye-attestation/uploads/NEGRVM_ALBVM_REDRVM_The_Alchemical_Triad_of_Hip-Hop_8_z1jg.pdf"
+    ]
+   },
+   "note": "duplicates marked, neither vanished (DOSSIER sII)"
+  },
+  "slots": {
+   "NEGRVM": "EMPTY-NOT-SEATED",
+   "ALBVM": "EMPTY-NOT-SEATED",
+   "REDRVM": "EMPTY-NOT-SEATED"
+  }
+ },
+ "qash": {
+  "weighings": {
+   "QASH": 45,
+   "QIRA": 45,
+   "TOKEN": 65,
+   "RESERVE": 92,
+   "PAR": 35
+  },
+  "default_gates": {
+   "licensed_professional_seated": false,
+   "founder_ruling": false,
+   "testnet": false,
+   "supply_cap_seated": false
+  },
+  "label": "SPEC+BOUNDARY"
+ }
+}

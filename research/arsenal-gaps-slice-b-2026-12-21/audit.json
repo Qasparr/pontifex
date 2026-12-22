@@ -1,0 +1,1045 @@
+{
+ "instrument": "ARSENAL GAPS Slice B -- buildable gaps built",
+ "date": "2026-12-21",
+ "tier": "DERIVED/CONSTRUCTED entire; nothing canonized",
+ "tookie_osint": {
+  "seat": {
+   "word": "TOOKIE",
+   "value": 75,
+   "bank": "English ordinal",
+   "tier": "DERIVED",
+   "reasoning": "audit term weighed only; toolkit structure built, dossier NOT-SEATED pending founder scope+Line ruling"
+  },
+  "status": "STRUCTURE BUILT / DOSSIER NOT-SEATED",
+  "allowed_fields": [
+   "claim",
+   "falsifier",
+   "public_record_basis",
+   "reasoning",
+   "seat_label",
+   "source_citation",
+   "source_date",
+   "tier"
+  ],
+  "refused_fields": [
+   "account",
+   "address",
+   "date_of_birth",
+   "device",
+   "dob",
+   "email",
+   "employer_private",
+   "family",
+   "ip_address",
+   "location",
+   "password",
+   "phone",
+   "relatives",
+   "ssn",
+   "whereabouts"
+  ],
+  "proofs": {
+   "unseated_scope_refuses": {
+    "accepted": false,
+    "gate": "SCOPE-NOT-SEATED",
+    "reasoning": "no founder scope/source pack + public-record ruling of record (Slice A BOUNDARY)",
+    "lift": "founder supplies scope + sources, rules public-record-only"
+   },
+   "seated_scope_accepts_synthetic": {
+    "accepted": true,
+    "sha256": "3292166e0d14e0378c3f60fc195a55e73467349bd4c2781065e67608a0aa6816",
+    "reasoning": "public-record schema complete; tier as printed"
+   },
+   "private_field_refuses": {
+    "accepted": false,
+    "gate": "PRIVATE-FIELD-REFUSED",
+    "fields": [
+     "address"
+    ],
+    "reasoning": "the Line: public is public, private is private",
+    "lift": "none -- private fields never enter, at any scope"
+   },
+   "identifier_shape_refuses": {
+    "accepted": false,
+    "gate": "IDENTIFIER-SHAPE-REFUSED",
+    "reasoning": "identifier-shaped value in a public field",
+    "lift": "remove the identifier; it has no seat here"
+   },
+   "incomplete_refuses": {
+    "accepted": false,
+    "gate": "INCOMPLETE-REFUSED",
+    "fields": [
+     "falsifier",
+     "public_record_basis",
+     "reasoning",
+     "source_citation",
+     "source_date",
+     "tier"
+    ],
+    "reasoning": "claim without source/basis/falsifier is a CLAIM, not a finding (gate law 2026-12-14)",
+    "lift": "supply source_citation, public_record_basis, falsifier"
+   }
+  },
+  "lift": "founder scope + source pack + public-record ruling"
+ },
+ "vpan": {
+  "word": "VPAN",
+  "value": 53,
+  "bank": "English ordinal",
+  "tier": "DERIVED",
+  "reasoning": "name weighed only; expansion NOT invented, no seat in scoped trees/memory (Slice B)",
+  "status": "NOT-SEATED",
+  "spec": {
+   "definition": null,
+   "expansion": null,
+   "office": null,
+   "inputs": null,
+   "processes": null,
+   "outputs": null,
+   "tolerances": null,
+   "falsifier": null,
+   "founder_source": null
+  },
+  "lift": "founder definition/source seating the name",
+  "validation": {
+   "seated": false,
+   "status": "NOT-SEATED (empty, honest)",
+   "lift": "founder definition/source seating the name"
+  }
+ },
+ "roadrunner": {
+  "word": "ROADRUNNER",
+  "value": 128,
+  "bank": "English ordinal",
+  "tier": "DERIVED",
+  "reasoning": "128 of record (Slice B), correspondence only; office NOT invented",
+  "status": "NOT-SEATED",
+  "spec": {
+   "definition": null,
+   "expansion": null,
+   "office": null,
+   "inputs": null,
+   "processes": null,
+   "outputs": null,
+   "tolerances": null,
+   "falsifier": null,
+   "founder_source": null
+  },
+  "lift": "founder definition/source seating the name",
+  "validation": {
+   "seated": false,
+   "status": "NOT-SEATED (empty, honest)",
+   "lift": "founder definition/source seating the name"
+  }
+ },
+ "abrahadabra_plate": {
+  "word": "ABRAHADABRA",
+  "value": 57,
+  "not_93": true,
+  "letters": [
+   {
+    "position": 1,
+    "letter": "A",
+    "ordinal": 1,
+    "cumulative": 1,
+    "mirror_position": 11,
+    "reasoning": "letter 1 of 11; cumulative bank walk"
+   },
+   {
+    "position": 2,
+    "letter": "B",
+    "ordinal": 2,
+    "cumulative": 3,
+    "mirror_position": 10,
+    "reasoning": "letter 2 of 11; cumulative bank walk"
+   },
+   {
+    "position": 3,
+    "letter": "R",
+    "ordinal": 18,
+    "cumulative": 21,
+    "mirror_position": 9,
+    "reasoning": "letter 3 of 11; cumulative bank walk"
+   },
+   {
+    "position": 4,
+    "letter": "A",
+    "ordinal": 1,
+    "cumulative": 22,
+    "mirror_position": 8,
+    "reasoning": "letter 4 of 11; cumulative bank walk"
+   },
+   {
+    "position": 5,
+    "letter": "H",
+    "ordinal": 8,
+    "cumulative": 30,
+    "mirror_position": 7,
+    "reasoning": "letter 5 of 11; cumulative bank walk"
+   },
+   {
+    "position": 6,
+    "letter": "A",
+    "ordinal": 1,
+    "cumulative": 31,
+    "mirror_position": 6,
+    "reasoning": "letter 6 of 11; cumulative bank walk"
+   },
+   {
+    "position": 7,
+    "letter": "D",
+    "ordinal": 4,
+    "cumulative": 35,
+    "mirror_position": 5,
+    "reasoning": "letter 7 of 11; cumulative bank walk"
+   },
+   {
+    "position": 8,
+    "letter": "A",
+    "ordinal": 1,
+    "cumulative": 36,
+    "mirror_position": 4,
+    "reasoning": "letter 8 of 11; cumulative bank walk"
+   },
+   {
+    "position": 9,
+    "letter": "B",
+    "ordinal": 2,
+    "cumulative": 38,
+    "mirror_position": 3,
+    "reasoning": "letter 9 of 11; cumulative bank walk"
+   },
+   {
+    "position": 10,
+    "letter": "R",
+    "ordinal": 18,
+    "cumulative": 56,
+    "mirror_position": 2,
+    "reasoning": "letter 10 of 11; cumulative bank walk"
+   },
+   {
+    "position": 11,
+    "letter": "A",
+    "ordinal": 1,
+    "cumulative": 57,
+    "mirror_position": 1,
+    "reasoning": "letter 11 of 11; cumulative bank walk"
+   }
+  ],
+  "counts": {
+   "A": 5,
+   "B": 2,
+   "D": 1,
+   "H": 1,
+   "R": 2
+  },
+  "nested_rows": [
+   {
+    "row": 1,
+    "text": "ABRAHADABRA",
+    "length": 11,
+    "ordinal_sum": 57,
+    "x_offset": 0,
+    "reasoning": "nested triangular reduction 11-9-7-5-3-1"
+   },
+   {
+    "row": 2,
+    "text": "BRAHADABR",
+    "length": 9,
+    "ordinal_sum": 55,
+    "x_offset": 1,
+    "reasoning": "nested triangular reduction 11-9-7-5-3-1"
+   },
+   {
+    "row": 3,
+    "text": "RAHADAB",
+    "length": 7,
+    "ordinal_sum": 35,
+    "x_offset": 2,
+    "reasoning": "nested triangular reduction 11-9-7-5-3-1"
+   },
+   {
+    "row": 4,
+    "text": "AHADA",
+    "length": 5,
+    "ordinal_sum": 15,
+    "x_offset": 3,
+    "reasoning": "nested triangular reduction 11-9-7-5-3-1"
+   },
+   {
+    "row": 5,
+    "text": "HAD",
+    "length": 3,
+    "ordinal_sum": 13,
+    "x_offset": 4,
+    "reasoning": "nested triangular reduction 11-9-7-5-3-1"
+   },
+   {
+    "row": 6,
+    "text": "A",
+    "length": 1,
+    "ordinal_sum": 1,
+    "x_offset": 5,
+    "reasoning": "nested triangular reduction 11-9-7-5-3-1"
+   }
+  ],
+  "reverse": "ARBADAHARBA",
+  "palindrome": false,
+  "factorisation": "57=3x19",
+  "digit_sum": 12,
+  "digital_root": 3,
+  "tier": "DERIVED",
+  "status": "PLATE DATA BUILT / office+other banks NOT-SEATED",
+  "lift": "founder names bank + seal office",
+  "reasoning": "geometry from measured structure; assumed-93 seal would fail its own audit (Slice A)"
+ },
+ "plates1001": {
+  "seats": 1001,
+  "crt_unique": 1001,
+  "candidate_joint": 13,
+  "blank": 988,
+  "canonized": 0,
+  "div7": 143,
+  "div11": 91,
+  "div13": 77,
+  "bank_joint_seats": [
+   51,
+   56,
+   65,
+   76,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   100,
+   101,
+   108,
+   111,
+   121,
+   144
+  ],
+  "reasoning": "divisibility counts are floor(1001/p) per factor; bank joints are seat-number coincidences, correspondence tier, not offices"
+ },
+ "banks_strikes": [
+  {
+   "bank": 92,
+   "seats": [
+    {
+     "word": "EQUALFIELD",
+     "value": 92,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "equal-field compound; flanks 91 by one (of record)"
+    },
+    {
+     "word": "EMANATION",
+     "value": 92,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "procession seat; pairs the field with outflow"
+    },
+    {
+     "word": "EDUCATION",
+     "value": 92,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "second Group of the enterprise; Academy seat"
+    },
+    {
+     "word": "RELATIVE",
+     "value": 92,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "pairs ABSOLUTE 95 across the queue; parting printed"
+    }
+   ],
+   "status": "candidates struck, queue != Bank"
+  },
+  {
+   "bank": 93,
+   "seats": [
+    {
+     "word": "CRUCIFIX",
+     "value": 93,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "of record 2026-12-15 jury court; Will number seat"
+    },
+    {
+     "word": "SATURN",
+     "value": 93,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "Binah planet seat beside the Will number"
+    },
+    {
+     "word": "ELEMENTS",
+     "value": 93,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "the fourfold ground, plural seat"
+    },
+    {
+     "word": "SEVENTH",
+     "value": 93,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "ordinal of completion; 7-seat beside 93"
+    }
+   ],
+   "status": "candidates struck, queue != Bank"
+  },
+  {
+   "bank": 94,
+   "seats": [
+    {
+     "word": "COVENANT",
+     "value": 94,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "binding-agreement seat beside 93; handshake road"
+    },
+    {
+     "word": "CONTRACT",
+     "value": 94,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "law seat; pairs COVENANT, duty-multiplied road"
+    },
+    {
+     "word": "HARMONY",
+     "value": 94,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "concord seat; music-law joint"
+    },
+    {
+     "word": "RESONANCE",
+     "value": 94,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "Resonantia root term; the house DAW's ground"
+    }
+   ],
+   "status": "candidates struck, queue != Bank"
+  },
+  {
+   "bank": 95,
+   "seats": [
+    {
+     "word": "CONCORDANCE",
+     "value": 95,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "Twelve-Tongue aim named by founder 2026-12-08"
+    },
+    {
+     "word": "ABSOLUTE",
+     "value": 95,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "pairs RELATIVE 92; delta 3 printed, not smoothed"
+    },
+    {
+     "word": "PENTAGRAM",
+     "value": 95,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "fivefold star seat; man-seat of the plate"
+    },
+    {
+     "word": "KINDNESS",
+     "value": 95,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "virtue seat; Chesed register in plain English"
+    }
+   ],
+   "status": "candidates struck, queue != Bank"
+  },
+  {
+   "bank": 96,
+   "seats": [
+    {
+     "word": "KNOWLEDGE",
+     "value": 96,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "gnosis seat; 96=32x3 (Slice B bank96)"
+    },
+    {
+     "word": "RHETORIC",
+     "value": 96,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "Trivium seat (Slice B)"
+    },
+    {
+     "word": "STALEMATE",
+     "value": 96,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "Diplomatic Key seat (Slice B)"
+    },
+    {
+     "word": "METAPHOR",
+     "value": 96,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "bridge seat; carrying-across, the gematria purpose"
+    }
+   ],
+   "status": "candidates struck, queue != Bank"
+  },
+  {
+   "bank": 97,
+   "seats": [
+    {
+     "word": "SCIENTIFIC",
+     "value": 97,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "Method seat; flanks 96 by one"
+    },
+    {
+     "word": "CAPRICORN",
+     "value": 97,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "Sol in Sagittarius turning to Capricorn; season seat"
+    },
+    {
+     "word": "EQUATOR",
+     "value": 97,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "equal-field's geographic witness; zero line"
+    },
+    {
+     "word": "ALIGNEDPATH",
+     "value": 97,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "weighing ONLY; definition NOT-SEATED, founder pen (Resonantia Engine NS seat) -- number seated, meaning not invented"
+    }
+   ],
+   "status": "candidates struck, queue != Bank"
+  },
+  {
+   "bank": 100,
+   "seats": [
+    {
+     "word": "ANALYSIS",
+     "value": 100,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "fills slice-c EMPTY by measurement; marked supersession, empty was honest then, candidates seated now"
+    },
+    {
+     "word": "TEMPERANCE",
+     "value": 100,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "virtue/Atu seat; 100=10x10 square of completion"
+    },
+    {
+     "word": "TAURUS",
+     "value": 100,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "zodiac seat; earth fixed sign"
+    },
+    {
+     "word": "ENHARMONIC",
+     "value": 100,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "same pitch, two names -- correspondence doctrine in one word; Tonnetz joint"
+    }
+   ],
+   "status": "candidates struck, queue != Bank"
+  },
+  {
+   "bank": 101,
+   "seats": [
+    {
+     "word": "TRITONE",
+     "value": 101,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "Tonnetz tritone seat (311/611/911 stations)"
+    },
+    {
+     "word": "LIVINGMAN",
+     "value": 101,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "authority seat; joints TRITONE, correspondence"
+    },
+    {
+     "word": "TONGUES",
+     "value": 101,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "the Twelve Tongues' own word joints the authority seat"
+    },
+    {
+     "word": "BOOKSHOP",
+     "value": 101,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "the shop seat; revenue road named in the queue"
+    }
+   ],
+   "status": "candidates struck, queue != Bank"
+  },
+  {
+   "bank": 108,
+   "seats": [
+    {
+     "word": "GEOMETRY",
+     "value": 108,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "Quadrivium seat; 108=12x9"
+    },
+    {
+     "word": "GENERATION",
+     "value": 108,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "begetting seat; pairs GEOMETRY"
+    },
+    {
+     "word": "ONEHUNDRED",
+     "value": 108,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "the hundred named lands at 108, not 100 -- parting coordinate printed"
+    }
+   ],
+   "status": "candidates struck, queue != Bank"
+  },
+  {
+   "bank": 111,
+   "seats": [
+    {
+     "word": "PERFECTION",
+     "value": 111,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "111=3x37; beside 777=3x7x37"
+    },
+    {
+     "word": "STRENGTH",
+     "value": 111,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "virtue/Atu seat; pairs PERFECTION"
+    },
+    {
+     "word": "FUNDAMENTAL",
+     "value": 111,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "root-tone seat; harmonic ground of Resonantia"
+    }
+   ],
+   "status": "candidates struck, queue != Bank"
+  },
+  {
+   "bank": 121,
+   "seats": [
+    {
+     "word": "EQUATIONS",
+     "value": 121,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "11x11; 56+65 joint of record"
+    },
+    {
+     "word": "REVELATION",
+     "value": 121,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "unveiling seat; joints EQUATIONS"
+    },
+    {
+     "word": "UNIVERSAL",
+     "value": 121,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "Universal Denunciation seat; all-tongues claim tier printed DERIVED, not attested"
+    }
+   ],
+   "status": "candidates struck, queue != Bank"
+  },
+  {
+   "bank": 144,
+   "seats": [
+    {
+     "word": "FORTYFOUR",
+     "value": 144,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "12x12 of record 2026-12-21; lift-seat number"
+    },
+    {
+     "word": "SAGITTARIUS",
+     "value": 144,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "present Sol sign seat; Archer, Sage Archer joint"
+    },
+    {
+     "word": "MULTIVERSE",
+     "value": 144,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "nesting-AVD/blooming-onion register; correspondence"
+    },
+    {
+     "word": "DISTILLATION",
+     "value": 144,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "alchemical operation seat; spirit drawn off"
+    }
+   ],
+   "status": "candidates struck, queue != Bank"
+  }
+ ],
+ "catches": [
+  {
+   "order": 1,
+   "catch": "Southern pooled",
+   "killing_evidence": "pooling manufacturing agreement",
+   "first_test": "unpool per-tongue, pooled-vs-single delta",
+   "real_execution": {
+    "catch": "Southern pooled",
+    "killing_evidence": "pooling manufacturing agreement",
+    "first_test": "unpool per-tongue, pooled-vs-single delta",
+    "status": "NOT-RUN",
+    "promotion": "REFUSED",
+    "reasoning": "no held-out corpus seated; scoped BUILT != attested composition",
+    "lift": "held-out corpus + printed margin vs killing evidence"
+   },
+   "synthetic_proof": {
+    "catch": "Southern pooled",
+    "killing_evidence": "pooling manufacturing agreement",
+    "first_test": "unpool per-tongue, pooled-vs-single delta",
+    "status": "EXECUTED-SYNTHETIC",
+    "margin": 0.0,
+    "margin_threshold": 0.0,
+    "margin_passes": true,
+    "promotion": "STILL REFUSED pending court",
+    "reasoning": "synthetic fixture proves mechanism only; attestation needs real held-out corpus + court"
+   },
+   "unnamed_margin_proof": {
+    "catch": "Southern pooled",
+    "killing_evidence": "pooling manufacturing agreement",
+    "first_test": "unpool per-tongue, pooled-vs-single delta",
+    "status": "RUNNABLE-BLOCKED",
+    "promotion": "REFUSED",
+    "gate": "UNNAMED-MARGIN-REFUSED",
+    "lift": "printed margin AND named threshold before court"
+   },
+   "status": "SCOPED + HARNESS EXECUTED / dive NOT-RUN",
+   "lift": "held-out corpus per catch, then Deep Dive court"
+  },
+  {
+   "order": 2,
+   "catch": "Nahuatl",
+   "killing_evidence": "Spanish-list seat parted it",
+   "first_test": "native-corpus battery without Spanish list",
+   "real_execution": {
+    "catch": "Nahuatl",
+    "killing_evidence": "Spanish-list seat parted it",
+    "first_test": "native-corpus battery without Spanish list",
+    "status": "NOT-RUN",
+    "promotion": "REFUSED",
+    "reasoning": "no held-out corpus seated; scoped BUILT != attested composition",
+    "lift": "held-out corpus + printed margin vs killing evidence"
+   },
+   "synthetic_proof": {
+    "catch": "Nahuatl",
+    "killing_evidence": "Spanish-list seat parted it",
+    "first_test": "native-corpus battery without Spanish list",
+    "status": "EXECUTED-SYNTHETIC",
+    "margin": 0.0,
+    "margin_threshold": 0.0,
+    "margin_passes": true,
+    "promotion": "STILL REFUSED pending court",
+    "reasoning": "synthetic fixture proves mechanism only; attestation needs real held-out corpus + court"
+   },
+   "unnamed_margin_proof": {
+    "catch": "Nahuatl",
+    "killing_evidence": "Spanish-list seat parted it",
+    "first_test": "native-corpus battery without Spanish list",
+    "status": "RUNNABLE-BLOCKED",
+    "promotion": "REFUSED",
+    "gate": "UNNAMED-MARGIN-REFUSED",
+    "lift": "printed margin AND named threshold before court"
+   },
+   "status": "SCOPED + HARNESS EXECUTED / dive NOT-RUN",
+   "lift": "held-out corpus per catch, then Deep Dive court"
+  },
+  {
+   "order": 3,
+   "catch": "Qur'an S.91",
+   "killing_evidence": "single-surah scope",
+   "first_test": "whole-Qur'an battery, S.91 margin vs corpus",
+   "real_execution": {
+    "catch": "Qur'an S.91",
+    "killing_evidence": "single-surah scope",
+    "first_test": "whole-Qur'an battery, S.91 margin vs corpus",
+    "status": "NOT-RUN",
+    "promotion": "REFUSED",
+    "reasoning": "no held-out corpus seated; scoped BUILT != attested composition",
+    "lift": "held-out corpus + printed margin vs killing evidence"
+   },
+   "synthetic_proof": {
+    "catch": "Qur'an S.91",
+    "killing_evidence": "single-surah scope",
+    "first_test": "whole-Qur'an battery, S.91 margin vs corpus",
+    "status": "EXECUTED-SYNTHETIC",
+    "margin": 0.0,
+    "margin_threshold": 0.0,
+    "margin_passes": true,
+    "promotion": "STILL REFUSED pending court",
+    "reasoning": "synthetic fixture proves mechanism only; attestation needs real held-out corpus + court"
+   },
+   "unnamed_margin_proof": {
+    "catch": "Qur'an S.91",
+    "killing_evidence": "single-surah scope",
+    "first_test": "whole-Qur'an battery, S.91 margin vs corpus",
+    "status": "RUNNABLE-BLOCKED",
+    "promotion": "REFUSED",
+    "gate": "UNNAMED-MARGIN-REFUSED",
+    "lift": "printed margin AND named threshold before court"
+   },
+   "status": "SCOPED + HARNESS EXECUTED / dive NOT-RUN",
+   "lift": "held-out corpus per catch, then Deep Dive court"
+  },
+  {
+   "order": 4,
+   "catch": "Igbo",
+   "killing_evidence": "survivor accounting margin",
+   "first_test": "held-out corpus battery, margin printed",
+   "real_execution": {
+    "catch": "Igbo",
+    "killing_evidence": "survivor accounting margin",
+    "first_test": "held-out corpus battery, margin printed",
+    "status": "NOT-RUN",
+    "promotion": "REFUSED",
+    "reasoning": "no held-out corpus seated; scoped BUILT != attested composition",
+    "lift": "held-out corpus + printed margin vs killing evidence"
+   },
+   "synthetic_proof": {
+    "catch": "Igbo",
+    "killing_evidence": "survivor accounting margin",
+    "first_test": "held-out corpus battery, margin printed",
+    "status": "EXECUTED-SYNTHETIC",
+    "margin": 0.0,
+    "margin_threshold": 0.0,
+    "margin_passes": true,
+    "promotion": "STILL REFUSED pending court",
+    "reasoning": "synthetic fixture proves mechanism only; attestation needs real held-out corpus + court"
+   },
+   "unnamed_margin_proof": {
+    "catch": "Igbo",
+    "killing_evidence": "survivor accounting margin",
+    "first_test": "held-out corpus battery, margin printed",
+    "status": "RUNNABLE-BLOCKED",
+    "promotion": "REFUSED",
+    "gate": "UNNAMED-MARGIN-REFUSED",
+    "lift": "printed margin AND named threshold before court"
+   },
+   "status": "SCOPED + HARNESS EXECUTED / dive NOT-RUN",
+   "lift": "held-out corpus per catch, then Deep Dive court"
+  },
+  {
+   "order": 5,
+   "catch": "Yoruba",
+   "killing_evidence": "tone-stripping manufacturing conjunction",
+   "first_test": "tone-preserved vs stripped delta",
+   "real_execution": {
+    "catch": "Yoruba",
+    "killing_evidence": "tone-stripping manufacturing conjunction",
+    "first_test": "tone-preserved vs stripped delta",
+    "status": "NOT-RUN",
+    "promotion": "REFUSED",
+    "reasoning": "no held-out corpus seated; scoped BUILT != attested composition",
+    "lift": "held-out corpus + printed margin vs killing evidence"
+   },
+   "synthetic_proof": {
+    "catch": "Yoruba",
+    "killing_evidence": "tone-stripping manufacturing conjunction",
+    "first_test": "tone-preserved vs stripped delta",
+    "status": "EXECUTED-SYNTHETIC",
+    "margin": 0.0,
+    "margin_threshold": 0.0,
+    "margin_passes": true,
+    "promotion": "STILL REFUSED pending court",
+    "reasoning": "synthetic fixture proves mechanism only; attestation needs real held-out corpus + court"
+   },
+   "unnamed_margin_proof": {
+    "catch": "Yoruba",
+    "killing_evidence": "tone-stripping manufacturing conjunction",
+    "first_test": "tone-preserved vs stripped delta",
+    "status": "RUNNABLE-BLOCKED",
+    "promotion": "REFUSED",
+    "gate": "UNNAMED-MARGIN-REFUSED",
+    "lift": "printed margin AND named threshold before court"
+   },
+   "status": "SCOPED + HARNESS EXECUTED / dive NOT-RUN",
+   "lift": "held-out corpus per catch, then Deep Dive court"
+  },
+  {
+   "order": 6,
+   "catch": "Mapudungun",
+   "killing_evidence": "in-court list seat",
+   "first_test": "held-out text battery, list dissection",
+   "real_execution": {
+    "catch": "Mapudungun",
+    "killing_evidence": "in-court list seat",
+    "first_test": "held-out text battery, list dissection",
+    "status": "NOT-RUN",
+    "promotion": "REFUSED",
+    "reasoning": "no held-out corpus seated; scoped BUILT != attested composition",
+    "lift": "held-out corpus + printed margin vs killing evidence"
+   },
+   "synthetic_proof": {
+    "catch": "Mapudungun",
+    "killing_evidence": "in-court list seat",
+    "first_test": "held-out text battery, list dissection",
+    "status": "EXECUTED-SYNTHETIC",
+    "margin": 0.0,
+    "margin_threshold": 0.0,
+    "margin_passes": true,
+    "promotion": "STILL REFUSED pending court",
+    "reasoning": "synthetic fixture proves mechanism only; attestation needs real held-out corpus + court"
+   },
+   "unnamed_margin_proof": {
+    "catch": "Mapudungun",
+    "killing_evidence": "in-court list seat",
+    "first_test": "held-out text battery, list dissection",
+    "status": "RUNNABLE-BLOCKED",
+    "promotion": "REFUSED",
+    "gate": "UNNAMED-MARGIN-REFUSED",
+    "lift": "printed margin AND named threshold before court"
+   },
+   "status": "SCOPED + HARNESS EXECUTED / dive NOT-RUN",
+   "lift": "held-out corpus per catch, then Deep Dive court"
+  },
+  {
+   "order": 7,
+   "catch": "Wayuu",
+   "killing_evidence": "in-court list seat",
+   "first_test": "held-out text battery, list dissection",
+   "real_execution": {
+    "catch": "Wayuu",
+    "killing_evidence": "in-court list seat",
+    "first_test": "held-out text battery, list dissection",
+    "status": "NOT-RUN",
+    "promotion": "REFUSED",
+    "reasoning": "no held-out corpus seated; scoped BUILT != attested composition",
+    "lift": "held-out corpus + printed margin vs killing evidence"
+   },
+   "synthetic_proof": {
+    "catch": "Wayuu",
+    "killing_evidence": "in-court list seat",
+    "first_test": "held-out text battery, list dissection",
+    "status": "EXECUTED-SYNTHETIC",
+    "margin": 0.0,
+    "margin_threshold": 0.0,
+    "margin_passes": true,
+    "promotion": "STILL REFUSED pending court",
+    "reasoning": "synthetic fixture proves mechanism only; attestation needs real held-out corpus + court"
+   },
+   "unnamed_margin_proof": {
+    "catch": "Wayuu",
+    "killing_evidence": "in-court list seat",
+    "first_test": "held-out text battery, list dissection",
+    "status": "RUNNABLE-BLOCKED",
+    "promotion": "REFUSED",
+    "gate": "UNNAMED-MARGIN-REFUSED",
+    "lift": "printed margin AND named threshold before court"
+   },
+   "status": "SCOPED + HARNESS EXECUTED / dive NOT-RUN",
+   "lift": "held-out corpus per catch, then Deep Dive court"
+  },
+  {
+   "order": 8,
+   "catch": "Muisca",
+   "killing_evidence": "extinct corpus thinness/reconstruction",
+   "first_test": "corpus census + survivor accounting",
+   "real_execution": {
+    "catch": "Muisca",
+    "killing_evidence": "extinct corpus thinness/reconstruction",
+    "first_test": "corpus census + survivor accounting",
+    "status": "NOT-RUN",
+    "promotion": "REFUSED",
+    "reasoning": "no held-out corpus seated; scoped BUILT != attested composition",
+    "lift": "held-out corpus + printed margin vs killing evidence"
+   },
+   "synthetic_proof": {
+    "catch": "Muisca",
+    "killing_evidence": "extinct corpus thinness/reconstruction",
+    "first_test": "corpus census + survivor accounting",
+    "status": "EXECUTED-SYNTHETIC",
+    "margin": 0.0,
+    "margin_threshold": 0.0,
+    "margin_passes": true,
+    "promotion": "STILL REFUSED pending court",
+    "reasoning": "synthetic fixture proves mechanism only; attestation needs real held-out corpus + court"
+   },
+   "unnamed_margin_proof": {
+    "catch": "Muisca",
+    "killing_evidence": "extinct corpus thinness/reconstruction",
+    "first_test": "corpus census + survivor accounting",
+    "status": "RUNNABLE-BLOCKED",
+    "promotion": "REFUSED",
+    "gate": "UNNAMED-MARGIN-REFUSED",
+    "lift": "printed margin AND named threshold before court"
+   },
+   "status": "SCOPED + HARNESS EXECUTED / dive NOT-RUN",
+   "lift": "held-out corpus per catch, then Deep Dive court"
+  }
+ ],
+ "cant_seats": [
+  {
+   "seat": "Tookie dossier",
+   "label": "NOT-SEATED+BOUNDARY",
+   "lift": "founder scope + sources + public-record ruling"
+  },
+  {
+   "seat": "VPAN/Roadrunner definitions",
+   "label": "NOT-SEATED",
+   "lift": "founder definition/source"
+  },
+  {
+   "seat": "ABRAHADABRA office/other banks",
+   "label": "NOT-SEATED",
+   "lift": "founder names bank + office"
+  },
+  {
+   "seat": "1001 plate offices",
+   "label": "BLANK 988 / canonized 0",
+   "lift": "founder plate-office definition + pen per seat"
+  },
+  {
+   "seat": "Bank canonization 92-144",
+   "label": "QUEUE",
+   "lift": "founder pen per Bank"
+  },
+  {
+   "seat": "8 catch Deep Dives",
+   "label": "NOT-RUN",
+   "lift": "held-out corpora per catch"
+  }
+ ]
+}
