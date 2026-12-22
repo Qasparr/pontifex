@@ -1,0 +1,245 @@
+{
+  "artifact": {
+    "path": "artifacts/thirteen-throne-encoder-test.mp4",
+    "size_bytes": 321274,
+    "sha256": "87f05a40a254e856a98d67cbf0cb2c086a621c1c208de492412cd996afa5768d",
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration_s": 3.0,
+    "bit_rate": "856730",
+    "moov_offset": 40,
+    "mdat_offset": 5285,
+    "faststart_moov_before_mdat": true,
+    "streams": [
+      {
+        "index": 0,
+        "codec_type": "video",
+        "codec_name": "h264",
+        "profile": "High",
+        "width": 640,
+        "height": 360,
+        "pix_fmt": "yuv420p",
+        "avg_frame_rate": "30/1",
+        "channels": null,
+        "channel_layout": null,
+        "sample_rate": null,
+        "bit_rate": "71090",
+        "duration": "3.000000",
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc63.24.100 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_type": "audio",
+        "codec_name": "aac",
+        "profile": "LC",
+        "width": null,
+        "height": null,
+        "pix_fmt": null,
+        "avg_frame_rate": "0/0",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "sample_rate": "48000",
+        "bit_rate": "319220",
+        "duration": "3.000000",
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "name": "Stereo (house render)"
+        }
+      },
+      {
+        "index": 2,
+        "codec_type": "audio",
+        "codec_name": "eac3",
+        "profile": null,
+        "width": null,
+        "height": null,
+        "pix_fmt": null,
+        "avg_frame_rate": "0/0",
+        "channels": 6,
+        "channel_layout": "5.1(side)",
+        "sample_rate": "48000",
+        "bit_rate": "448000",
+        "duration": "3.000000",
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler",
+          "name": "5.1 channel bed (house spatial render; not an object mix)"
+        }
+      }
+    ],
+    "format_tags": {
+      "major_brand": "isom",
+      "minor_version": "512",
+      "compatible_brands": "isomdby1iso2avc1mp41",
+      "title": "Thirteen Throne -- encoder seat test (house render)",
+      "encoder": "Lavf63.16.100",
+      "comment": "Resonantia in-house encoder seat; AmbiX FOA master retained separately"
+    }
+  },
+  "checks": {
+    "one_h264_video": true,
+    "geometry_even_sworn": true,
+    "pix_fmt_yuv420p": true,
+    "aac_stereo": true,
+    "eac3_bed51": true,
+    "faststart": true,
+    "duration_within_tol": true
+  },
+  "frames_piped": 90,
+  "fps": 30,
+  "duration_sworn_s": 3.0,
+  "audio": {
+    "samples": 144000,
+    "peak_before_cap": 1.300173558785348,
+    "cap_gain": 0.6845239960359281,
+    "peak_cap": 0.89,
+    "orbit": "360 deg lap, front->right->back->left",
+    "tones_hz": [
+      220,
+      440
+    ]
+  },
+  "wavs": {
+    "stereo": {
+      "path": "artifacts/thirteen-throne-encoder-test.stereo.wav",
+      "channels": 2,
+      "frames": 144000,
+      "clipped_samples": 0,
+      "peak": 0.8899468888594437
+    },
+    "bed51": {
+      "path": "artifacts/thirteen-throne-encoder-test.bed51.wav",
+      "channels": 6,
+      "frames": 144000,
+      "clipped_samples": 0,
+      "peak": 0.89
+    },
+    "ambix_foa": {
+      "path": "artifacts/thirteen-throne-encoder-test.ambix-foa.wav",
+      "channels": 4,
+      "frames": 144000,
+      "clipped_samples": 0,
+      "peak": 0.5932917582487202
+    }
+  },
+  "ambix_master": "artifacts/thirteen-throne-encoder-test.ambix-foa.wav",
+  "argv": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-y",
+    "-f",
+    "rawvideo",
+    "-pix_fmt",
+    "rgb24",
+    "-s",
+    "640x360",
+    "-r",
+    "30",
+    "-i",
+    "pipe:0",
+    "-i",
+    "artifacts/thirteen-throne-encoder-test.stereo.wav",
+    "-i",
+    "artifacts/thirteen-throne-encoder-test.bed51.wav",
+    "-map",
+    "0:v:0",
+    "-map",
+    "1:a:0",
+    "-map",
+    "2:a:0",
+    "-c:v",
+    "libx264",
+    "-pix_fmt",
+    "yuv420p",
+    "-preset",
+    "medium",
+    "-crf",
+    "18",
+    "-r",
+    "30",
+    "-c:a:0",
+    "aac",
+    "-b:a:0",
+    "320000",
+    "-ac:a:0",
+    "2",
+    "-ar:a:0",
+    "48000",
+    "-metadata:s:a:0",
+    "title=Stereo (house render)",
+    "-c:a:1",
+    "eac3",
+    "-b:a:1",
+    "448000",
+    "-ac:a:1",
+    "6",
+    "-ar:a:1",
+    "48000",
+    "-metadata:s:a:1",
+    "title=5.1 channel bed (house spatial render; not an object mix)",
+    "-metadata",
+    "title=Thirteen Throne -- encoder seat test (house render)",
+    "-metadata",
+    "comment=Resonantia in-house encoder seat; AmbiX FOA master retained separately",
+    "-movflags",
+    "+faststart",
+    "-shortest",
+    "artifacts/thirteen-throne-encoder-test.mp4"
+  ],
+  "toolchain": {
+    "ffmpeg": {
+      "path": "/usr/bin/ffmpeg",
+      "version": "ffmpeg version 9.1 Copyright (c) 2000-2026 the FFmpeg developers",
+      "seat": "SEATED"
+    },
+    "ffprobe": {
+      "path": "/usr/bin/ffprobe",
+      "version": "ffprobe version 9.1 Copyright (c) 2007-2026 the FFmpeg developers",
+      "seat": "SEATED"
+    },
+    "encoders": {
+      "libx264": true,
+      "aac": true,
+      "eac3": true,
+      "ac3": true,
+      "libopus": true,
+      "h264_vulkan": false,
+      "h264_nvenc": true,
+      "h264_vaapi": true,
+      "h264_qsv": true
+    },
+    "hwaccels": [
+      "vdpau",
+      "cuda",
+      "vaapi",
+      "qsv",
+      "drm",
+      "opencl"
+    ],
+    "vulkan": {
+      "ffmpeg_hwaccel": false,
+      "h264_vulkan_encoder": false,
+      "dev_dri_present": false,
+      "vulkaninfo": null,
+      "seat": "NOT-SEATED",
+      "reasoning": "Vulkan Video encode needs a physical device exposing VK_KHR_video_encode_h264 and a video-encode queue family; none is measured on this host, so the seat is printed, not pretended.",
+      "lift": "run on a host/device with a Vulkan Video capable GPU + driver, enumerate the extension and queue family, encode the throne test and ffprobe-verify against libx264 (see claim_court seat 1)."
+    }
+  },
+  "labels": [
+    "H.264 MP4 (house render)",
+    "AAC stereo",
+    "5.1 channel bed (E-AC-3)",
+    "AmbiX FOA master (ACN/SN3D)"
+  ],
+  "not_claimed": [
+    "Dolby Atmos",
+    "THX Certified",
+    "Vulkan Video encode (NOT-SEATED here)"
+  ]
+}
