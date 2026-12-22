@@ -1,0 +1,174 @@
+{
+  "instrument": "Mosaic Course Dial",
+  "archive_seat": "013",
+  "authorship": "Johnathan 'Qasparr' Monroe",
+  "invocation": [
+    "All Rights Reserved without Prejudice.",
+    "Under the Authority of the Living Man, standing in his Reservation."
+  ],
+  "classification": "Enterprise - Educational - Research & Development",
+  "method": "Method of Science, Aim of Religion",
+  "course_count": 13,
+  "course_width_deg": 27.692307692307693,
+  "default_latitude_deg": 42.29,
+  "courses": [
+    {
+      "index": 1,
+      "roman": "I",
+      "start_azimuth_deg": 0.0,
+      "end_azimuth_deg": 27.692307692307693,
+      "centre_azimuth_deg": 13.846153846153847,
+      "is_threshold": false
+    },
+    {
+      "index": 2,
+      "roman": "II",
+      "start_azimuth_deg": 27.692307692307693,
+      "end_azimuth_deg": 55.38461538461539,
+      "centre_azimuth_deg": 41.53846153846154,
+      "is_threshold": false
+    },
+    {
+      "index": 3,
+      "roman": "III",
+      "start_azimuth_deg": 55.38461538461539,
+      "end_azimuth_deg": 83.07692307692308,
+      "centre_azimuth_deg": 69.23076923076923,
+      "is_threshold": false
+    },
+    {
+      "index": 4,
+      "roman": "IV",
+      "start_azimuth_deg": 83.07692307692308,
+      "end_azimuth_deg": 110.76923076923077,
+      "centre_azimuth_deg": 96.92307692307693,
+      "is_threshold": false
+    },
+    {
+      "index": 5,
+      "roman": "V",
+      "start_azimuth_deg": 110.76923076923077,
+      "end_azimuth_deg": 138.46153846153845,
+      "centre_azimuth_deg": 124.61538461538461,
+      "is_threshold": false
+    },
+    {
+      "index": 6,
+      "roman": "VI",
+      "start_azimuth_deg": 138.46153846153845,
+      "end_azimuth_deg": 166.15384615384616,
+      "centre_azimuth_deg": 152.30769230769232,
+      "is_threshold": false
+    },
+    {
+      "index": 7,
+      "roman": "VII",
+      "start_azimuth_deg": 166.15384615384616,
+      "end_azimuth_deg": 193.84615384615387,
+      "centre_azimuth_deg": 180.0,
+      "is_threshold": false
+    },
+    {
+      "index": 8,
+      "roman": "VIII",
+      "start_azimuth_deg": 193.84615384615387,
+      "end_azimuth_deg": 221.53846153846155,
+      "centre_azimuth_deg": 207.6923076923077,
+      "is_threshold": false
+    },
+    {
+      "index": 9,
+      "roman": "IX",
+      "start_azimuth_deg": 221.53846153846155,
+      "end_azimuth_deg": 249.23076923076923,
+      "centre_azimuth_deg": 235.3846153846154,
+      "is_threshold": false
+    },
+    {
+      "index": 10,
+      "roman": "X",
+      "start_azimuth_deg": 249.23076923076923,
+      "end_azimuth_deg": 276.9230769230769,
+      "centre_azimuth_deg": 263.0769230769231,
+      "is_threshold": false
+    },
+    {
+      "index": 11,
+      "roman": "XI",
+      "start_azimuth_deg": 276.9230769230769,
+      "end_azimuth_deg": 304.61538461538464,
+      "centre_azimuth_deg": 290.7692307692308,
+      "is_threshold": false
+    },
+    {
+      "index": 12,
+      "roman": "XII",
+      "start_azimuth_deg": 304.61538461538464,
+      "end_azimuth_deg": 332.3076923076923,
+      "centre_azimuth_deg": 318.46153846153845,
+      "is_threshold": false
+    },
+    {
+      "index": 13,
+      "roman": "XIII",
+      "start_azimuth_deg": 332.3076923076923,
+      "end_azimuth_deg": 360.0,
+      "centre_azimuth_deg": 346.1538461538462,
+      "is_threshold": true
+    }
+  ],
+  "threshold_course": {
+    "roman": "XIII",
+    "opens_at_deg": 332.3076923076923,
+    "motto": "PER TERTIVM DECIMVM PORTA"
+  },
+  "motto_seats": {
+    "gnomon": "VMBRA ELIGIT",
+    "courses": "TREDECIM CVRSVS",
+    "witnesses": "SOL ET LVNA TESTES",
+    "threshold_xiii": "PER TERTIVM DECIMVM PORTA",
+    "number_369": "CIRCVLVS ET NOVEM"
+  },
+  "witnesses": {
+    "sol": "casts the shadow; position recorded entire on every reading",
+    "luna": "attests the phase from moon age; NOT-SEATED when no age is supplied, never invented",
+    "chooser": "the gnomon shadow, by azimuth"
+  },
+  "number_369": {
+    "number": 369,
+    "digits": [
+      3,
+      6,
+      9
+    ],
+    "circle_plus_nine": {
+      "circle": 360,
+      "remainder": 9
+    },
+    "digit_sum": 18,
+    "digital_root": 9,
+    "digit_product": 162,
+    "prime_factorization": {
+      "3": 2,
+      "41": 1
+    },
+    "nine_times": {
+      "multiplier": 9,
+      "cofactor": 41,
+      "exact": true
+    },
+    "against_thirteen_courses": {
+      "quotient": 28,
+      "remainder": 5,
+      "exact": false
+    },
+    "motto": "CIRCVLVS ET NOVEM"
+  },
+  "content_test": {
+    "inputs": "latitude_deg (default 42.29), day_of_year 1..366, solar_time_hours [0,24), optional moon_age_days, optional gnomon_height > 0",
+    "processes": "Cooper declination -> hour angle -> sun altitude/azimuth -> shadow azimuth -> course by 360/13 -> XIII state -> witness seats",
+    "outputs": "ShadowReading record; JSON manifest",
+    "tolerances": "geometry exact to 1e-9 deg; declination approx. +/-0.5 deg (Cooper), boundary distance reported on every reading"
+  },
+  "fail_closed": "night, NaN, infinity, out-of-seat inputs, and non-positive gnomon height raise with reasoning and lift condition; no reading is invented"
+}
