@@ -1,0 +1,75 @@
+{
+  "schema": "roadrunner-hw/1",
+  "instance": "roadrunner-0",
+  "index": 0,
+  "machine": "virt",
+  "arch": "aarch64",
+  "cpu": "max",
+  "accel": "tcg",
+  "smp": 4,
+  "ram_mib": 4096,
+  "boot_chain": [
+    {
+      "stage": "firmware",
+      "kind": "edk2-uefi",
+      "path": "~/workspace/avd/edk2/QEMU_EFI-AARCH64.fd"
+    },
+    {
+      "stage": "kernel",
+      "kind": "linux-arm64-image",
+      "path": "~/workspace/avd/img/root/Image-7.3-avd",
+      "append": "console=ttyAMA0,38400 root=/dev/vda androidboot.hardware=virt androidboot.verifiedbootstate=orange"
+    },
+    {
+      "stage": "system",
+      "kind": "android-system-image",
+      "path": null,
+      "standing": "NOT-SEATED: no system image yet"
+    }
+  ],
+  "storage": [
+    {
+      "seat": "data",
+      "bus": "virtio-blk",
+      "format": "qcow2",
+      "size_gib": 8,
+      "path": "data.qcow2"
+    },
+    {
+      "seat": "sdcard",
+      "bus": "virtio-blk",
+      "format": "qcow2",
+      "size_gib": 256,
+      "path": "~/workspace/avd/img/sdcard-256g.qcow2"
+    }
+  ],
+  "nic": {
+    "model": "virtio-net-device",
+    "mac": "52:54:00:2b:2e:3e",
+    "guest_ip": "10.93.0.10",
+    "subnet": "10.93.0.0/24",
+    "gateway": "10.93.0.1",
+    "dns": "10.93.0.1"
+  },
+  "virtio_devices": [
+    "virtio-net-device",
+    "virtio-blk-device",
+    "virtio-rng-device",
+    "virtio-serial-device"
+  ],
+  "display": "none",
+  "serial": "stdio",
+  "isolation": {
+    "host_fs_share": false,
+    "privileged_devices": false,
+    "monitor": "none"
+  },
+  "snapshot": {
+    "mode": "ephemeral"
+  },
+  "boundaries": [
+    "no /dev/kvm on this host: TCG emulation only, slow",
+    "no Android system image: kernel+firmware seats only",
+    "no qemu-system-aarch64 binary found on this host"
+  ]
+}

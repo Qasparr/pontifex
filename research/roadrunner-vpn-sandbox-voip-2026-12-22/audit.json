@@ -1,0 +1,27 @@
+{
+  "commission": "2026-12-22 04:13 EST Roadrunner vpn sandbox AVD hardware voip",
+  "tests": {
+    "slice_a_vpn": 24,
+    "slice_b_sandbox": 24,
+    "slice_c_voip": 41,
+    "total": 89
+  },
+  "address_plan": "10.93.0.0/24 gateway .1 peers .2+ guest .10 voip inside subnet",
+  "labels": {
+    "vpn": "BUILT dry-run",
+    "sandbox": "BUILT dry-run, boot NOT-SEATED no qemu-system-aarch64",
+    "voip": "BUILT gate-first dry-run, owned numbers only"
+  },
+  "tabvla": {
+    "ROADRUNNER": 128,
+    "VPAN": 53,
+    "VPN": 52,
+    "TUNNEL": 86,
+    "SANDBOX": 79,
+    "HARDWARE": 78,
+    "VOIP": 62,
+    "CALLER": 51,
+    "REGISTRY": 121,
+    "ATTESTATION": 144
+  }
+}

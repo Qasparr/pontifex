@@ -1,0 +1,84 @@
+{
+  "standing": "PASS",
+  "faults": [],
+  "net_mode": "tap",
+  "argv": [
+    "qemu-system-aarch64",
+    "-machine",
+    "virt,accel=tcg",
+    "-cpu",
+    "max",
+    "-smp",
+    "4",
+    "-m",
+    "4096M",
+    "-bios",
+    "/home/hatch/workspace/avd/edk2/QEMU_EFI-AARCH64.fd",
+    "-kernel",
+    "/home/hatch/workspace/avd/img/root/Image-7.3-avd",
+    "-append",
+    "console=ttyAMA0,38400 root=/dev/vda androidboot.hardware=virt androidboot.verifiedbootstate=orange",
+    "-drive",
+    "file=/home/hatch/workspace/pontifex/research/roadrunner-vpn-sandbox-voip-2026-12-22/slice-b-sandbox/data.qcow2,format=qcow2,if=virtio",
+    "-drive",
+    "file=/home/hatch/workspace/avd/img/sdcard-256g.qcow2,format=qcow2,if=virtio",
+    "-device",
+    "virtio-net-device,netdev=net0,mac=52:54:00:2b:2e:3e",
+    "-netdev",
+    "tap,id=net0,ifname=rr-roadrunner-0,script=no,downscript=no",
+    "-device",
+    "virtio-rng-device",
+    "-serial",
+    "stdio",
+    "-display",
+    "none",
+    "-monitor",
+    "none",
+    "-snapshot"
+  ],
+  "staged_files_present": {
+    "firmware": true,
+    "kernel": true
+  },
+  "qemu_system_aarch64": null,
+  "qemu_seats_checked": [
+    "PATH",
+    "/home/hatch/workspace/bin",
+    "/home/hatch/workspace/avd/tools/x/usr/bin",
+    "/usr/bin",
+    "/usr/local/bin"
+  ],
+  "kvm_present": false,
+  "snapshot_create": [
+    [
+      "qemu-img",
+      "snapshot",
+      "-c",
+      "roadrunner-base",
+      "/home/hatch/workspace/pontifex/research/roadrunner-vpn-sandbox-voip-2026-12-22/slice-b-sandbox/data.qcow2"
+    ],
+    [
+      "qemu-img",
+      "snapshot",
+      "-c",
+      "roadrunner-base",
+      "/home/hatch/workspace/avd/img/sdcard-256g.qcow2"
+    ]
+  ],
+  "snapshot_rollback": [
+    [
+      "qemu-img",
+      "snapshot",
+      "-a",
+      "roadrunner-base",
+      "/home/hatch/workspace/pontifex/research/roadrunner-vpn-sandbox-voip-2026-12-22/slice-b-sandbox/data.qcow2"
+    ],
+    [
+      "qemu-img",
+      "snapshot",
+      "-a",
+      "roadrunner-base",
+      "/home/hatch/workspace/avd/img/sdcard-256g.qcow2"
+    ]
+  ]
+}
