@@ -1,0 +1,343 @@
+{
+ "work": "THE UNBUILT PARTS \u2014 MASTER MAGVS TEACHER'S REVISION",
+ "date": "2026-12-21",
+ "tests": "50/50 (14+10+15+11)",
+ "lex_v4": {
+  "faces": 31,
+  "union_cmap": 54286,
+  "broken": 0,
+  "improved": "no outline altered",
+  "discovered_vs_shipped_v3_zip": 1709,
+  "discovered_vs_family66_core": 18486,
+  "zip_bytes": 37669262,
+  "zip_link": "https://muse.ai/files/1236666022872766/1179457081738016/mgjrhp0hyuzj4i3rj6lklew3/Lex-Stellarrvm-Familia-v4.zip",
+  "zip_link_expires": "2026-12-24T04:35:15+00:00"
+ },
+ "invocation": [
+  "All Rights Reserved without Prejudice.",
+  "Under the Authority of the Living Man, standing in his Reservation."
+ ],
+ "files": {
+  "PLATE-MASTER-THE-UNBUILT-PARTS.png": {
+   "sha256": "f9b908e13afe58bca1fb07f612695963fdd36fc8bdf5d39e0320890b0eb9b866",
+   "bytes": 130692
+  },
+  "THE-UNBUILT-PARTS-MASTER-MAGVS-TEACHERS-REVISION.md": {
+   "sha256": "fc55b18cc36ddb86356db06824ae1da6892fe17cb8639d2794c9f2443a26582e",
+   "bytes": 12478
+  },
+  "THE-UNBUILT-PARTS-MASTER-MAGVS-TEACHERS-REVISION.pdf": {
+   "sha256": "c46d1335103ac6ab164ce6a9ae59ef3c4429e69673c9aef62ed9e76804068f18",
+   "bytes": 964660
+  },
+  "build_master_magvs.py": {
+   "sha256": "0250e60862de3aaa146157da75741c5fc7a97012a58432d027a192ec12af447a",
+   "bytes": 20132
+  },
+  "slice-a-ojibwe-mohawk/DESIGN-FREEZE.md": {
+   "sha256": "1680ba2809740a671cd763961de795f590053b5973a95f3e6703976c1d2eddf6",
+   "bytes": 11481
+  },
+  "slice-a-ojibwe-mohawk/PLATE-I-THE-EIGHT-STRIKES.png": {
+   "sha256": "13bd088e3311ca11150c0640c01bd2849922afc89dffdc55cff1231ac95b4ee2",
+   "bytes": 236768
+  },
+  "slice-a-ojibwe-mohawk/THE-UNBUILT-PARTS-SLICE-A-MAGVS.md": {
+   "sha256": "62920e72ffe6dc52e6840ac8b262e7a0eb11ee6f0535a8425a3486461b5ff41a",
+   "bytes": 17384
+  },
+  "slice-a-ojibwe-mohawk/audit.json": {
+   "sha256": "6ce61c6565180f5986801a604555e213dcc5fbf16f98d863c7739f83ef10f7bf",
+   "bytes": 798389
+  },
+  "slice-a-ojibwe-mohawk/build_plate.py": {
+   "sha256": "5adb79ca5a2fdae5141c1c78fda6cb1d01d20869b8ce27c4e899621d145c707c",
+   "bytes": 5274
+  },
+  "slice-a-ojibwe-mohawk/phrase_segmenter.py": {
+   "sha256": "25d690a9c5ccdbd5a8b7396060d5847d4ed1b98b1f018ea55d005845d685405d",
+   "bytes": 9922
+  },
+  "slice-a-ojibwe-mohawk/raw/claus1786-primer_djvu.txt": {
+   "sha256": "869d3cd6cad81f28d740fae625308853e92ccf66288ca7d7df35950768da0a48",
+   "bytes": 73511
+  },
+  "slice-a-ojibwe-mohawk/raw/prayer1787-mohawk_djvu.txt": {
+   "sha256": "999881f1f0e4f812f1b0fcc89de05274691e530e084a85fc72738ea10f06ca61",
+   "bytes": 746927
+  },
+  "slice-a-ojibwe-mohawk/raw/tatoeba-moh_sentences.tsv.bz2": {
+   "sha256": "765b01ef88eb9986dab31d467bacd3a443c6eac3761e34ec7b126ecc8b53cbbc",
+   "bytes": 1312
+  },
+  "slice-a-ojibwe-mohawk/raw/tatoeba-oji_sentences.tsv.bz2": {
+   "sha256": "99ab8dfb6bc97b95ef310bea9f9e9ee34499483ee292b481ef624a4da5e5ee0e",
+   "bytes": 1350
+  },
+  "slice-a-ojibwe-mohawk/second_design_arms.py": {
+   "sha256": "a6642b427517c4f2ee934135814d0e21cefdf20af9485703c10b3610cb544798",
+   "bytes": 6044
+  },
+  "slice-a-ojibwe-mohawk/strike_expanded.py": {
+   "sha256": "9d36eede0b26403874ce36dbf50976835a84d10a6180a04f2ced52ccfca788ab",
+   "bytes": 13562
+  },
+  "slice-a-ojibwe-mohawk/test_slice_a.py": {
+   "sha256": "d5c4940534f89265a874727afbd69517f3023315f862815bf9884a0ed2be275e",
+   "bytes": 8090
+  },
+  "slice-b-prince-english/PRINCE-ENGLISH-RESTRIKES-MAGVS-TEACHERS-REVISION.md": {
+   "sha256": "ea75c6d4bfab1d62e62018d183b50b863ebf05f13af1a2fc6cf5802652d15061",
+   "bytes": 12333
+  },
+  "slice-b-prince-english/audit.json": {
+   "sha256": "4cbf00dabcf56fca60a600096b1f7cb3100fb8e22d59ab9aa3b3092180fe02e0",
+   "bytes": 11265
+  },
+  "slice-b-prince-english/bilingual_differential.py": {
+   "sha256": "5aedd59941d4dd91a0da6f2b4f1d5a575f9fb2060a4295c9200eb7de34547d7b",
+   "bytes": 9246
+  },
+  "slice-b-prince-english/build_plate.py": {
+   "sha256": "f6a2594419ecd23d5cbf52801693613d8c47fa7331bd4b42a6223b430bf9140e",
+   "bytes": 3430
+  },
+  "slice-b-prince-english/data/prince-detmold-en.txt": {
+   "sha256": "5989e853a4b11ee430ae826ab492cb7877bc0c1e73b798d1e2e46801d295e461",
+   "bytes": 192132
+  },
+  "slice-b-prince-english/data/prince-marriott-en.txt": {
+   "sha256": "33496a305f7a4b933784fb5aec95f920fbc3d4687794817e4cc444aa6578d2e4",
+   "bytes": 308019
+  },
+  "slice-b-prince-english/data/prince-thomson-en.txt": {
+   "sha256": "61b93c8166152ef57c6b4c907a0d7740e0ca87bbe5fcaa849683b46028f68c61",
+   "bytes": 180281
+  },
+  "slice-b-prince-english/fetch_wikisource_prince.py": {
+   "sha256": "e4c61f6ce1f09f562461cae325f0a127096df1d5756f6c12a7ac94c127753ecf",
+   "bytes": 7498
+  },
+  "slice-b-prince-english/plates/PLATE-I-TVD-FLOOR.png": {
+   "sha256": "7b7825231fa41a45a1bbc1a121b207da196f5941c5db0f68f13bda02ea95658d",
+   "bytes": 87059
+  },
+  "slice-b-prince-english/prince_english_restrike.py": {
+   "sha256": "3a4230561fb6f376d0d17cc0a7439589a79ea73c882946141388781b7174c62e",
+   "bytes": 8425
+  },
+  "slice-b-prince-english/test_bilingual_differential.py": {
+   "sha256": "2774137675aa1122d7f044783179aff38cffb165eea33d69f27391e5719f5329",
+   "bytes": 5656
+  },
+  "slice-c-standing/THE-UNBUILT-PARTS-SLICE-C-MAGVS.md": {
+   "sha256": "691e6b9a9b6103b7ef39b4c57c388a49790c194f5f891ee9af36d5817fb169a1",
+   "bytes": 9314
+  },
+  "slice-c-standing/audit.json": {
+   "sha256": "29cc73dc47f1aa1b077dd92b63b541c600303919a6d6d446df6c5becd41fb88c",
+   "bytes": 11429
+  },
+  "slice-c-standing/banks-queue-extension.csv": {
+   "sha256": "ac60657a5a5869a0038e71f267893acc41b9df065288cbf9e3d721eda2cbf5d7",
+   "bytes": 1206
+  },
+  "slice-c-standing/instruments.py": {
+   "sha256": "29ed5e5bc3beb53cefaa9fbd01dd2fb474aef6c9ab880dddb011f8df1d7a3ae9",
+   "bytes": 11704
+  },
+  "slice-c-standing/plates/PLATE-I-THE-UNBUILT-BUILT.png": {
+   "sha256": "26e38be3a975bf36be56c0ee949b10abcab0464303b677fe107238e71b631580",
+   "bytes": 106493
+  },
+  "slice-c-standing/plates1001-registry.csv": {
+   "sha256": "049b10bde724a70a32ca87f964a7d38394e5c2e4d4920eddff3619ea49a6d777",
+   "bytes": 73557
+  },
+  "slice-c-standing/test_instruments.py": {
+   "sha256": "d2597810da9e6a827b88af9739d3842b50180093ec287d44cee9f20f56e69fea",
+   "bytes": 3172
+  },
+  "slice-d-lex-v4/LEX-V4-AUDIT.json": {
+   "sha256": "06f268b4791b658624d0e7e9d2e6b89192f625f960ab5d837d82d145937de242",
+   "bytes": 379468
+  },
+  "slice-d-lex-v4/PLATE-I-LEX-V4-SPECIMEN.png": {
+   "sha256": "f0e8e8e3267610a9c4c662cb36a6d19778b3ae35e84528aacc0bede8990f289a",
+   "bytes": 228370
+  },
+  "slice-d-lex-v4/build_lex_v4.py": {
+   "sha256": "d41129831a7e73b1af3cf2258e26474446ef8926045f78f675e6dbb02d875809",
+   "bytes": 9282
+  },
+  "slice-d-lex-v4/census.json": {
+   "sha256": "d3715853686e80e5b11ec005fadb1918bc079152fe34d233a433478a1dacaa27",
+   "bytes": 3119
+  },
+  "slice-d-lex-v4/census.py": {
+   "sha256": "79e74460627aac57f9c1e171048ba405b4ab7419525b1c7bd06510320c34e42b",
+   "bytes": 4923
+  },
+  "slice-d-lex-v4/package/DejaVu-LICENSE-as-in-font.txt": {
+   "sha256": "f12b0e3eb708f834555977b454848d125afd8a87fdae1c2f1da7739724f8e9eb",
+   "bytes": 2587
+  },
+  "slice-d-lex-v4/package/LEX-V4-AUDIT.json": {
+   "sha256": "06f268b4791b658624d0e7e9d2e6b89192f625f960ab5d837d82d145937de242",
+   "bytes": 379468
+  },
+  "slice-d-lex-v4/package/OFL-1.1.txt": {
+   "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a",
+   "bytes": 4396
+  },
+  "slice-d-lex-v4/package/PLATE-I-LEX-V4-SPECIMEN.png": {
+   "sha256": "f0e8e8e3267610a9c4c662cb36a6d19778b3ae35e84528aacc0bede8990f289a",
+   "bytes": 228370
+  },
+  "slice-d-lex-v4/package/README.md": {
+   "sha256": "9f6ae3b4d03ddaa39696b6c4c1f6da12ec90ee625ce60d1012e14c52e19d60c4",
+   "bytes": 3290
+  },
+  "slice-d-lex-v4/package/census.json": {
+   "sha256": "d3715853686e80e5b11ec005fadb1918bc079152fe34d233a433478a1dacaa27",
+   "bytes": 3119
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-ABC.ttf": {
+   "sha256": "efa286138c4b23d158cc7cef1c86bb39baf02347b85ddd0fbe5627ed1f17b6b1",
+   "bytes": 377032
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Arabic.ttf": {
+   "sha256": "f9f354204b5dbabccae99c51e676c2e43a27cfd0fae83789528e2f7526891348",
+   "bytes": 177444
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Armenian.ttf": {
+   "sha256": "bc7593b0b79040abf16620faed7743c8e99062eb9fc8bfc0c72e45a5f6e653fb",
+   "bytes": 32904
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-CanadianAboriginal.ttf": {
+   "sha256": "9642de359d60d662e34666a77abdd9ac62080b89034818d225c9373853772b04",
+   "bytes": 88188
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Cherokee.ttf": {
+   "sha256": "32e68ec1fdb4170f0ecb477178b2cb618e864bcd5feedb23e8dfec8ffaf69769",
+   "bytes": 96292
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Coptic.ttf": {
+   "sha256": "3cd9416bd3ab3b0caa2d63b7e28b09a8b6bf408e57d04a776d88c184f0df8272",
+   "bytes": 46748
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Cyrillic.ttf": {
+   "sha256": "179672ae43b32b3c5139e34fe74f8f9e30a4679c5cde14af332b4be55161c056",
+   "bytes": 382016
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-EgyptianHieroglyphs.ttf": {
+   "sha256": "b78866a011183f6f83c57681eb745e9c81a7a1c3aaab9f0c32841c35b0718dae",
+   "bytes": 587376
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Geez.ttf": {
+   "sha256": "56acf2319258e379e1d0a4797a7d39cc09299401096c3beea1a7ca8a8a8fbaf4",
+   "bytes": 344840
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Georgian.ttf": {
+   "sha256": "63d1b8bfeb135e656a3c3bb843397f51a6f83bbeb58ed0ea44fdd357bfb9437a",
+   "bytes": 54700
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Glagolitic.ttf": {
+   "sha256": "6199c5b751b93d966d7980f09beb075d35311908b38e8aa84fd078a1dc1bdf2e",
+   "bytes": 41572
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Greek.ttf": {
+   "sha256": "adf9f3d2a18442eff4da3f5d02dd5133550d376e034659dc14ccf2185a9d01db",
+   "bytes": 381968
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Gurmukhi.ttf": {
+   "sha256": "9c1db138f0b07cf757e300d0e43e8b86f93a81e41392775204008ec56e034103",
+   "bytes": 54552
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Hebrew.ttf": {
+   "sha256": "da0e3059ce264b3ba9ec9b9e09ff4a113ce19b47de061dae4efe7c09eba20665",
+   "bytes": 32868
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-ImperialAramaic.ttf": {
+   "sha256": "54cc9aa0e13e18af1a695155f49402692c9c6a11698675b544cfcb24c1afa137",
+   "bytes": 7556
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Japanese.ttf": {
+   "sha256": "a79cd33dc50e932995463cef757268074dd408051510666f0e573533e0f6aa0f",
+   "bytes": 5768516
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-JapaneseFull.ttf": {
+   "sha256": "cd639cb05ce8780cb4a0a635baabedafdafeb640e4535c9076e015d14f9319c6",
+   "bytes": 16468756
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Korean.ttf": {
+   "sha256": "e1f2ded6ed9ab82c8cac65072c3fd2b14167497246d086f1e4270fb9308db7ca",
+   "bytes": 6226468
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-KoreanFull.ttf": {
+   "sha256": "dee9ae93a33bd7d654a49b09ab36ef9c31bf78581d5ec2942a65c3b6e43e9246",
+   "bytes": 16434108
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Latin.ttf": {
+   "sha256": "8f72c29f15db679adc52664357f327ba1941d7dbd786f746a6f4f86559243b8d",
+   "bytes": 381972
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Manus.ttf": {
+   "sha256": "d12c1d9944d6811b31fbe5611dcfe15d9f02dc7066148f686a10273ab27c8f7b",
+   "bytes": 441688
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Oblique.ttf": {
+   "sha256": "d26864f14c6ff4b55309ac2c1544eb0180cc00222d77157b0c4dd0e8faa832d1",
+   "bytes": 254324
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Sans.ttf": {
+   "sha256": "4d366bb54da3663ef6625e07c7726e7081bae10a17600971cc61745e609c158f",
+   "bytes": 759616
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Script.ttf": {
+   "sha256": "785150b4da18c4ba236d34f3f2034633bd5e46489b91b4e041d401d77b2b8b83",
+   "bytes": 380016
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Serif.ttf": {
+   "sha256": "afc237ea8455a59396de606893d37032695c8db98eb44d0f2d7d487b53690cd5",
+   "bytes": 381372
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-SerifBold.ttf": {
+   "sha256": "d28fdb0ba9194b54b074ca0c2a2a8acea0367a8ac642e18313a2c3adc5a33cd0",
+   "bytes": 357376
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Signs.ttf": {
+   "sha256": "d7f7e5328f3ed305a8c6073a41d6f5395f3c817f457249ccca3f637aa56e70e1",
+   "bytes": 513932
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Symbols.ttf": {
+   "sha256": "f3150ab6801e9ba9940dc29df97a01f99764b453f6a9371651a4698fc1b2dc12",
+   "bytes": 259372
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Syriac.ttf": {
+   "sha256": "8af6a4a89355acb2d0fabd27c06fcff6303cdf20a12efc119b3a3cf94796b18d",
+   "bytes": 234728
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm-Tifinagh.ttf": {
+   "sha256": "ee4de09f142d79e6038e53a97b0c008ff315ee58547c5feee0f66af205dd7ef9",
+   "bytes": 40900
+  },
+  "slice-d-lex-v4/package/fonts/LexStellarrvm.ttf": {
+   "sha256": "9869be873b6435b7286b38b85e05519a6a239e32602fd54d15514190fd9d01e1",
+   "bytes": 381884
+  },
+  "slice-d-lex-v4/package/render-report.json": {
+   "sha256": "4c551e58f9c016eaefca5fd746248c3d1adb9bfe1698a18ff8938a5da1cf41a3",
+   "bytes": 4810
+  },
+  "slice-d-lex-v4/specimen.py": {
+   "sha256": "75056012ece95494add0d103d54bec6dc32417fefd333b74baa82e48cb94df1e",
+   "bytes": 6114
+  },
+  "slice-d-lex-v4/test_lex_v4.py": {
+   "sha256": "b60dcf19f0aadb544ef4838ea7a49c05dd2176c2f3a7b8d9e6fa9e954bb8efa6",
+   "bytes": 3538
+  }
+ },
+ "file_count": 80
+}

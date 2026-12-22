@@ -1,0 +1,499 @@
+{
+ "instrument": "UNBUILT PARTS Slice C standing -- built instruments",
+ "date": "2026-12-21",
+ "tier": "DERIVED/CONSTRUCTED entire; nothing canonized",
+ "equal_field": {
+  "seats": [
+   {
+    "word": "EQUAL",
+    "value": 56,
+    "bank": "English ordinal",
+    "tier": "DERIVED",
+    "reasoning": "joint to built 56 Bank (LIGHT/WILL/SIGIL of record); the equality seat itself"
+   },
+   {
+    "word": "FIELD",
+    "value": 36,
+    "bank": "English ordinal",
+    "tier": "DERIVED",
+    "reasoning": "the ground equality is measured over; 36=6x6, square seat"
+   },
+   {
+    "word": "EQUALFIELD",
+    "value": 92,
+    "bank": "English ordinal",
+    "tier": "DERIVED",
+    "reasoning": "compound 56+36; flanks 91 Bank by one -- parting, not identity"
+   },
+   {
+    "word": "FLOW",
+    "value": 56,
+    "bank": "English ordinal",
+    "tier": "DERIVED",
+    "reasoning": "joint witness: flow joins EQUAL/WILL at 56 (Bruce Lee seat cross-joint)"
+   }
+  ],
+  "audit_56_bank_joint": {
+   "n": 3,
+   "min": 56,
+   "max": 56,
+   "spread": 0,
+   "mean": 56.0,
+   "sd": 0.0,
+   "tolerance": 0.0,
+   "equal": true,
+   "parting_coordinate": null
+  },
+  "audit_equal_vs_field": {
+   "n": 2,
+   "min": 36,
+   "max": 56,
+   "spread": 20,
+   "mean": 46.0,
+   "sd": 10.0,
+   "tolerance": 0.0,
+   "equal": false,
+   "parting_coordinate": {
+    "low_seat": 1,
+    "high_seat": 0,
+    "delta": 20
+   }
+  }
+ },
+ "abrahadabra": {
+  "word": "ABRAHADABRA",
+  "value": 57,
+  "letters": 11,
+  "counts": {
+   "A": 5,
+   "B": 2,
+   "D": 1,
+   "H": 1,
+   "R": 2
+  },
+  "factorisation": "57=3x19",
+  "digit_sum": 12,
+  "digital_root": 3,
+  "palindrome": false,
+  "nested_rows": [
+   "ABRAHADABRA",
+   "BRAHADABR",
+   "RAHADAB",
+   "AHADA",
+   "HAD",
+   "A"
+  ],
+  "row_lengths": [
+   11,
+   9,
+   7,
+   5,
+   3,
+   1
+  ],
+  "tier": "DERIVED",
+  "not_93": true,
+  "reasoning": "seal geometry from measured structure only; office/bank beyond ordinal NOT-SEATED, founder pen"
+ },
+ "bruce_lee": {
+  "seats": [
+   {
+    "word": "BRUCE",
+    "value": 49,
+    "bank": "English ordinal",
+    "tier": "DERIVED",
+    "reasoning": "forename seat; 49=7x7"
+   },
+   {
+    "word": "LEE",
+    "value": 22,
+    "bank": "English ordinal",
+    "tier": "DERIVED",
+    "reasoning": "surname seat; 22 paths/letters seat"
+   },
+   {
+    "word": "BRUCELEE",
+    "value": 71,
+    "bank": "English ordinal",
+    "tier": "DERIVED",
+    "reasoning": "compound 49+22=71; correspondence tier only"
+   },
+   {
+    "word": "JEET",
+    "value": 40,
+    "bank": "English ordinal",
+    "tier": "DERIVED",
+    "reasoning": "intercepting seat of the compound name; 40=4x10"
+   },
+   {
+    "word": "KUNE",
+    "value": 51,
+    "bank": "English ordinal",
+    "tier": "DERIVED",
+    "reasoning": "fist seat; exact joint to built 51 Bank"
+   },
+   {
+    "word": "DO",
+    "value": 19,
+    "bank": "English ordinal",
+    "tier": "DERIVED",
+    "reasoning": "way seat; prime 19"
+   },
+   {
+    "word": "JEETKUNEDO",
+    "value": 110,
+    "bank": "English ordinal",
+    "tier": "DERIVED",
+    "reasoning": "compound 40+51+19; =TRVVTH 110 correspondence, not identity"
+   },
+   {
+    "word": "WATER",
+    "value": 67,
+    "bank": "English ordinal",
+    "tier": "DERIVED",
+    "reasoning": "formlessness term weighed as candidate only; doctrine claim NOT-SEATED"
+   },
+   {
+    "word": "TRVVTH",
+    "value": 110,
+    "bank": "English ordinal",
+    "tier": "DERIVED",
+    "reasoning": "house witness for the 110 joint; inscriptional VV dress"
+   }
+  ],
+  "claim_slots": [
+   {
+    "slot": "interception",
+    "claim": null,
+    "source": null,
+    "status": "NOT-SEATED",
+    "lift": "founder names claim + source"
+   },
+   {
+    "slot": "formlessness/water",
+    "claim": null,
+    "source": null,
+    "status": "NOT-SEATED",
+    "lift": "founder names claim + source"
+   },
+   {
+    "slot": "no-style",
+    "claim": null,
+    "source": null,
+    "status": "NOT-SEATED",
+    "lift": "founder names claim + source"
+   },
+   {
+    "slot": "economy-of-motion",
+    "claim": null,
+    "source": null,
+    "status": "NOT-SEATED",
+    "lift": "founder names claim + source"
+   }
+  ]
+ },
+ "banks_queue": [
+  {
+   "bank": 92,
+   "seats": [
+    {
+     "word": "EQUALFIELD",
+     "value": 92,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "equal-field compound; flanks 91 by one"
+    },
+    {
+     "word": "EMANATION",
+     "value": 92,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "procession seat; pairs the field with outflow"
+    }
+   ],
+   "status": "candidates seated, queue != Bank"
+  },
+  {
+   "bank": 93,
+   "seats": [
+    {
+     "word": "CRUCIFIX",
+     "value": 93,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "of record 2026-12-15 jury court; Will number seat"
+    }
+   ],
+   "status": "candidates seated, queue != Bank"
+  },
+  {
+   "bank": 94,
+   "seats": [
+    {
+     "word": "COVENANT",
+     "value": 94,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "binding-agreement seat beside 93; handshake road"
+    }
+   ],
+   "status": "candidates seated, queue != Bank"
+  },
+  {
+   "bank": 95,
+   "seats": [
+    {
+     "word": "CONCORDANCE",
+     "value": 95,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "the Twelve-Tongue aim named by the founder 2026-12-08"
+    }
+   ],
+   "status": "candidates seated, queue != Bank"
+  },
+  {
+   "bank": 96,
+   "seats": [
+    {
+     "word": "KNOWLEDGE",
+     "value": 96,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "gnosis seat; 96=32x3 (Slice B bank96)"
+    },
+    {
+     "word": "RHETORIC",
+     "value": 96,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "Trivium seat (Slice B)"
+    },
+    {
+     "word": "STALEMATE",
+     "value": 96,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "third seat of record (Slice B)"
+    }
+   ],
+   "status": "candidates seated, queue != Bank"
+  },
+  {
+   "bank": 97,
+   "seats": [
+    {
+     "word": "SCIENTIFIC",
+     "value": 97,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "Method seat; flanks 96 by one"
+    }
+   ],
+   "status": "candidates seated, queue != Bank"
+  },
+  {
+   "bank": 100,
+   "seats": [],
+   "status": "EMPTY honest"
+  },
+  {
+   "bank": 101,
+   "seats": [
+    {
+     "word": "TRITONE",
+     "value": 101,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "Tonnetz tritone seat (Slice C stations 311/611/911)"
+    },
+    {
+     "word": "LIVINGMAN",
+     "value": 101,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "authority seat; joints TRITONE, correspondence tier"
+    }
+   ],
+   "status": "candidates seated, queue != Bank"
+  },
+  {
+   "bank": 108,
+   "seats": [
+    {
+     "word": "GEOMETRY",
+     "value": 108,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "Quadrivium seat; 108=12x9"
+    },
+    {
+     "word": "GENERATION",
+     "value": 108,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "begetting seat; pairs GEOMETRY at 108"
+    }
+   ],
+   "status": "candidates seated, queue != Bank"
+  },
+  {
+   "bank": 111,
+   "seats": [
+    {
+     "word": "PERFECTION",
+     "value": 111,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "111=3x37; completion seat beside 777=3x7x37"
+    }
+   ],
+   "status": "candidates seated, queue != Bank"
+  },
+  {
+   "bank": 121,
+   "seats": [
+    {
+     "word": "EQUATIONS",
+     "value": 121,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "11x11; 56+65 joint of record"
+    },
+    {
+     "word": "REVELATION",
+     "value": 121,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "unveiling seat; joints EQUATIONS"
+    }
+   ],
+   "status": "candidates seated, queue != Bank"
+  },
+  {
+   "bank": 144,
+   "seats": [
+    {
+     "word": "FORTYFOUR",
+     "value": 144,
+     "bank": "English ordinal",
+     "tier": "DERIVED",
+     "reasoning": "12x12 of record 2026-12-21; lift-seat number"
+    }
+   ],
+   "status": "candidates seated, queue != Bank"
+  }
+ ],
+ "plates1001": {
+  "seats": 1001,
+  "candidate_joint": 13,
+  "blank": 988,
+  "canonized": 0
+ },
+ "catches": [
+  {
+   "order": 1,
+   "catch": "Southern pooled",
+   "killing_evidence": "pooling manufacturing agreement",
+   "first_test": "unpool per-tongue, pooled-vs-single delta",
+   "battery": {
+    "catch": "Southern pooled",
+    "status": "NOT-RUN",
+    "promotion": "REFUSED",
+    "reasoning": "catch law: scoped BUILT != attested composition",
+    "lift": "held-out corpus + printed margin vs killing evidence"
+   }
+  },
+  {
+   "order": 2,
+   "catch": "Nahuatl",
+   "killing_evidence": "Spanish-list seat parted it",
+   "first_test": "native-corpus battery without Spanish list",
+   "battery": {
+    "catch": "Nahuatl",
+    "status": "NOT-RUN",
+    "promotion": "REFUSED",
+    "reasoning": "catch law: scoped BUILT != attested composition",
+    "lift": "held-out corpus + printed margin vs killing evidence"
+   }
+  },
+  {
+   "order": 3,
+   "catch": "Qur'an S.91",
+   "killing_evidence": "single-surah scope",
+   "first_test": "whole-Qur'an battery, S.91 margin vs corpus",
+   "battery": {
+    "catch": "Qur'an S.91",
+    "status": "NOT-RUN",
+    "promotion": "REFUSED",
+    "reasoning": "catch law: scoped BUILT != attested composition",
+    "lift": "held-out corpus + printed margin vs killing evidence"
+   }
+  },
+  {
+   "order": 4,
+   "catch": "Igbo",
+   "killing_evidence": "survivor accounting margin",
+   "first_test": "held-out corpus battery, margin printed",
+   "battery": {
+    "catch": "Igbo",
+    "status": "NOT-RUN",
+    "promotion": "REFUSED",
+    "reasoning": "catch law: scoped BUILT != attested composition",
+    "lift": "held-out corpus + printed margin vs killing evidence"
+   }
+  },
+  {
+   "order": 5,
+   "catch": "Yoruba",
+   "killing_evidence": "tone-stripping manufacturing conjunction",
+   "first_test": "tone-preserved vs stripped delta",
+   "battery": {
+    "catch": "Yoruba",
+    "status": "NOT-RUN",
+    "promotion": "REFUSED",
+    "reasoning": "catch law: scoped BUILT != attested composition",
+    "lift": "held-out corpus + printed margin vs killing evidence"
+   }
+  },
+  {
+   "order": 6,
+   "catch": "Mapudungun",
+   "killing_evidence": "in-court list seat",
+   "first_test": "held-out text battery, list dissection",
+   "battery": {
+    "catch": "Mapudungun",
+    "status": "NOT-RUN",
+    "promotion": "REFUSED",
+    "reasoning": "catch law: scoped BUILT != attested composition",
+    "lift": "held-out corpus + printed margin vs killing evidence"
+   }
+  },
+  {
+   "order": 7,
+   "catch": "Wayuu",
+   "killing_evidence": "in-court list seat",
+   "first_test": "held-out text battery, list dissection",
+   "battery": {
+    "catch": "Wayuu",
+    "status": "NOT-RUN",
+    "promotion": "REFUSED",
+    "reasoning": "catch law: scoped BUILT != attested composition",
+    "lift": "held-out corpus + printed margin vs killing evidence"
+   }
+  },
+  {
+   "order": 8,
+   "catch": "Muisca",
+   "killing_evidence": "extinct corpus thinness/reconstruction",
+   "first_test": "corpus census + survivor accounting",
+   "battery": {
+    "catch": "Muisca",
+    "status": "NOT-RUN",
+    "promotion": "REFUSED",
+    "reasoning": "catch law: scoped BUILT != attested composition",
+    "lift": "held-out corpus + printed margin vs killing evidence"
+   }
+  }
+ ]
+}

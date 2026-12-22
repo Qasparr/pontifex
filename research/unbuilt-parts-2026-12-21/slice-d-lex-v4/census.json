@@ -1,0 +1,98 @@
+{
+ "v3_faces": {
+  "LexStellarrvm-ABC.ttf": 3447,
+  "LexStellarrvm-Arabic.ttf": 1122,
+  "LexStellarrvm-Armenian.ttf": 104,
+  "LexStellarrvm-CanadianAboriginal.ttf": 722,
+  "LexStellarrvm-Cherokee.ttf": 186,
+  "LexStellarrvm-Coptic.ttf": 188,
+  "LexStellarrvm-Cyrillic.ttf": 3447,
+  "LexStellarrvm-EgyptianHieroglyphs.ttf": 1078,
+  "LexStellarrvm-Geez.ttf": 505,
+  "LexStellarrvm-Georgian.ttf": 186,
+  "LexStellarrvm-Glagolitic.ttf": 141,
+  "LexStellarrvm-Greek.ttf": 3447,
+  "LexStellarrvm-Gurmukhi.ttf": 154,
+  "LexStellarrvm-Hebrew.ttf": 145,
+  "LexStellarrvm-Japanese.ttf": 16732,
+  "LexStellarrvm-Korean.ttf": 23174,
+  "LexStellarrvm-Latin.ttf": 3447,
+  "LexStellarrvm-Manus.ttf": 3507,
+  "LexStellarrvm-Script.ttf": 3450,
+  "LexStellarrvm-Tifinagh.ttf": 76,
+  "LexStellarrvm.ttf": 3447
+ },
+ "v3_face_count": 21,
+ "v3_union_cmap": 35800,
+ "tonight_distinct_codepoints": 150,
+ "tonight_covered": 148,
+ "gap_count": 2,
+ "gaps": [
+  {
+   "codepoint": "U+0009",
+   "char": "\t",
+   "name": "<unnamed>",
+   "category": "Cc",
+   "files": [
+    "slice-a-ojibwe-mohawk/raw/tatoeba-moh_sentences.tsv.bz2",
+    "slice-a-ojibwe-mohawk/raw/tatoeba-oji_sentences.tsv.bz2"
+   ]
+  },
+  {
+   "codepoint": "U+000A",
+   "char": "\n",
+   "name": "<unnamed>",
+   "category": "Cc",
+   "files": [
+    "slice-a-ojibwe-mohawk/DESIGN-FREEZE.md",
+    "slice-a-ojibwe-mohawk/THE-UNBUILT-PARTS-SLICE-A-MAGVS.md",
+    "slice-a-ojibwe-mohawk/audit.json",
+    "slice-a-ojibwe-mohawk/build_plate.py",
+    "slice-a-ojibwe-mohawk/phrase_segmenter.py",
+    "slice-a-ojibwe-mohawk/raw/claus1786-primer_djvu.txt",
+    "slice-a-ojibwe-mohawk/raw/prayer1787-mohawk_djvu.txt",
+    "slice-a-ojibwe-mohawk/raw/tatoeba-moh_sentences.tsv.bz2",
+    "slice-a-ojibwe-mohawk/raw/tatoeba-oji_sentences.tsv.bz2",
+    "slice-a-ojibwe-mohawk/second_design_arms.py",
+    "slice-a-ojibwe-mohawk/strike_expanded.py",
+    "slice-a-ojibwe-mohawk/test_slice_a.py",
+    "slice-b-prince-english/PRINCE-ENGLISH-RESTRIKES-MAGVS-TEACHERS-REVISION.md",
+    "slice-b-prince-english/audit.json",
+    "slice-b-prince-english/bilingual_differential.py",
+    "slice-b-prince-english/build_plate.py",
+    "slice-b-prince-english/data/prince-detmold-en.txt",
+    "slice-b-prince-english/data/prince-marriott-en.txt",
+    "slice-b-prince-english/data/prince-thomson-en.txt",
+    "slice-b-prince-english/fetch_wikisource_prince.py",
+    "slice-b-prince-english/prince_english_restrike.py",
+    "slice-b-prince-english/test_bilingual_differential.py",
+    "slice-c-standing/THE-UNBUILT-PARTS-SLICE-C-MAGVS.md",
+    "slice-c-standing/audit.json",
+    "slice-c-standing/banks-queue-extension.csv",
+    "slice-c-standing/instruments.py",
+    "slice-c-standing/plates1001-registry.csv",
+    "slice-c-standing/test_instruments.py"
+   ]
+  }
+ ],
+ "per_slice": {
+  "slice-a-ojibwe-mohawk": {
+   "files": 12,
+   "distinct": 132,
+   "gap_count": 2
+  },
+  "slice-b-prince-english": {
+   "files": 10,
+   "distinct": 123,
+   "gap_count": 1
+  },
+  "slice-c-standing": {
+   "files": 6,
+   "distinct": 99,
+   "gap_count": 1
+  }
+ },
+ "decode_failures": [],
+ "non_ascii_used": 53,
+ "non_ascii_covered": 53
+}
