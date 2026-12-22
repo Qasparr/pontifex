@@ -1,0 +1,111 @@
+{
+ "instrument": "SLICE B \u2014 Dec 18-19 arsenal recovery",
+ "date": "2026-12-21",
+ "pcm48": {
+  "bytes_per_sample": 6,
+  "int48_range": [
+   -140737488355328,
+   140737488355327
+  ],
+  "round_trip_exact": true,
+  "max_quant_error_432hz_sine": 3.552713678800501e-15,
+  "theoretical_dynamic_range_db": 288.99,
+  "float32_ceiling": "float32 mantissa 24 bit cannot hold int48; gain requires float64 path",
+  "sample_rate_joint": "96 kHz is the natural rate seat for the 96 Bank / 48-bit pair (2x48)"
+ },
+ "bank96": [
+  {
+   "word": "KNOWLEDGE",
+   "bank": "English ordinal",
+   "value": 96,
+   "tier": "DERIVED",
+   "reasoning": "gnosis seat in plain English (Slice A queue); 96 = 32x3, triad of the 32-paths seat"
+  },
+  {
+   "word": "RHETORIC",
+   "bank": "English ordinal",
+   "value": 96,
+   "tier": "DERIVED",
+   "reasoning": "Trivium seat (Slice A queue); the spoken bar's art, paired with KNOWLEDGE at 96"
+  },
+  {
+   "word": "STALEMATE",
+   "bank": "English ordinal",
+   "value": 96,
+   "tier": "DERIVED",
+   "reasoning": "founder's Diplomatic-Key gloss ('Stalemate strategy by defense of G4', pontifex/diplomatic.py) weighs 96 \u2014 the Dec 18-19 Stalemate seat and the 96 Bank are the same seat"
+  }
+ ],
+ "joints": [
+  {
+   "a": "SILICON",
+   "b": "VULKAN",
+   "value": 81,
+   "reasoning": "silicon gate and Vulkan layer weigh equal \u2014 the hardware seat and its graphics/compute door"
+  },
+  {
+   "a": "DIALPAD",
+   "b": null,
+   "value": 47,
+   "reasoning": "dialpad weighs 47, the 47 Trinity number"
+  },
+  {
+   "a": "GATEKEEPER",
+   "b": "FIRMWARE",
+   "value": 93,
+   "reasoning": "both 93, the Will's number \u2014 gate keys and firmware under one weighing"
+  }
+ ],
+ "dialpad_usable": [
+  {
+   "code": "*#06#",
+   "name": "IMEI display",
+   "class": "read-only",
+   "note": "standard GSM; shows IMEI(s)"
+  },
+  {
+   "code": "*#*#4636#*#*",
+   "name": "Testing menu (phone/battery/usage info)",
+   "class": "read-only",
+   "note": "AOSP; Samsung may block on some builds"
+  },
+  {
+   "code": "*#0*#",
+   "name": "Samsung hardware diagnostic menu",
+   "class": "read-only",
+   "note": "Samsung service menu; sub-tests vary, some emit sound/vibration"
+  },
+  {
+   "code": "*#0228#",
+   "name": "Battery status",
+   "class": "read-only",
+   "note": "Samsung; may be absent on newer One UI"
+  },
+  {
+   "code": "*#1234#",
+   "name": "Firmware/AP/CP/CSC versions",
+   "class": "read-only",
+   "note": "Samsung; version readout only"
+  },
+  {
+   "code": "*#*#225#*#*",
+   "name": "Calendar storage info",
+   "class": "read-only",
+   "note": "AOSP legacy; often inert on modern builds"
+  },
+  {
+   "code": "*#*#426#*#*",
+   "name": "FCM diagnostics",
+   "class": "read-only",
+   "note": "Google services; may be inert"
+  }
+ ],
+ "dialpad_refused": [
+  {
+   "code": "*#*#8351#*#*",
+   "name": "Voice dialer logging toggle",
+   "class": "state-changing",
+   "note": "REFUSED seat: toggles logging \u2014 listed as refused example, not usable"
+  }
+ ]
+}

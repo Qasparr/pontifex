@@ -1,0 +1,116 @@
+{
+ "instrument": "BANKS QUEUE -- week arsenal recovery Slice A",
+ "date": "2026-12-21",
+ "built_banks": [
+  51,
+  56,
+  65,
+  76,
+  91
+ ],
+ "queue_next": [
+  96,
+  92,
+  93,
+  94,
+  95,
+  97,
+  100,
+  101,
+  108,
+  111,
+  121,
+  144
+ ],
+ "seats": [
+  {
+   "word": "KNOWLEDGE",
+   "bank": "English ordinal",
+   "value": 96,
+   "tier": "DERIVED",
+   "reasoning": "gnosis seat in plain English; 96=32x3, triad of the 32 paths seat",
+   "joint_to_built": null
+  },
+  {
+   "word": "RHETORIC",
+   "bank": "English ordinal",
+   "value": 96,
+   "tier": "DERIVED",
+   "reasoning": "Trivium seat; pairs KNOWLEDGE in the 96 queue, art of the spoken bar",
+   "joint_to_built": null
+  },
+  {
+   "word": "EQUAL",
+   "bank": "English ordinal",
+   "value": 56,
+   "tier": "DERIVED",
+   "reasoning": "JOINT to built 56 Bank (LIGHT/WILL/SIGIL); equal-field term of the Dec14-17 audit, seated here as joint candidate only",
+   "joint_to_built": "56-65-banks"
+  },
+  {
+   "word": "EQUALFIELD",
+   "bank": "English ordinal",
+   "value": 92,
+   "tier": "DERIVED",
+   "reasoning": "equal-field compound as one word; 92 flanks 91 Bank by one -- parting coordinate, not identity",
+   "joint_to_built": null
+  },
+  {
+   "word": "ABRAHADABRA",
+   "bank": "English ordinal",
+   "value": 57,
+   "tier": "DERIVED",
+   "reasoning": "seal word of the audit; ordinal 57, NOT 93/96 -- printed as measured, seal itself UNBUILT",
+   "joint_to_built": null
+  },
+  {
+   "word": "BRUCE",
+   "bank": "English ordinal",
+   "value": 49,
+   "tier": "DERIVED",
+   "reasoning": "Bruce Lee audit term, forename seat; 49=7x7",
+   "joint_to_built": null
+  },
+  {
+   "word": "LEE",
+   "bank": "English ordinal",
+   "value": 22,
+   "tier": "DERIVED",
+   "reasoning": "Bruce Lee audit term, surname seat; 22 paths/letters seat",
+   "joint_to_built": null
+  },
+  {
+   "word": "BRUCELEE",
+   "bank": "English ordinal",
+   "value": 71,
+   "tier": "DERIVED",
+   "reasoning": "compound seat 49+22=71; correspondence tier only",
+   "joint_to_built": null
+  },
+  {
+   "word": "TOOKIE",
+   "bank": "English ordinal",
+   "value": 75,
+   "tier": "DERIVED",
+   "reasoning": "audit term weighed only; no OSINT dossier built (BOUNDARY seat in SLICE-A)",
+   "joint_to_built": null
+  },
+  {
+   "word": "QASH",
+   "bank": "English ordinal",
+   "value": 45,
+   "tier": "DERIVED",
+   "reasoning": "joint to QIRA 45 of record (sphinx-cluster); token itself SPEC/BOUNDARY, pen seat S08",
+   "joint_to_built": null
+  },
+  {
+   "word": "SCIENTIFIC",
+   "bank": "English ordinal",
+   "value": 97,
+   "tier": "DERIVED",
+   "reasoning": "Method seat; 97 flanks 96 by one, queue neighbour",
+   "joint_to_built": null
+  }
+ ],
+ "verdict": "queue seated; 96 has 2 verified DERIVED seats; no Bank canonized, founder's pen"
+}

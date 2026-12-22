@@ -1,0 +1,1770 @@
+{
+ "weighings_ordinal": {
+  "DURACELL": 76,
+  "URACIL": 64,
+  "URIEL": 65,
+  "HEKALU": 58,
+  "HAYKAL": 58,
+  "LAKEYAH": 63,
+  "HAYEKAL": 63,
+  "DOKKODO": 75,
+  "TONNETZ": 114,
+  "BIOCOMPUTER": 137,
+  "CODONS": 70,
+  "BRANCHES": 70,
+  "EQUATIONS": 121,
+  "PAVORE": 77,
+  "AXONEME": 77,
+  "MUSASHI": 90
+ },
+ "tonnetz": {
+  "root_hz": 432,
+  "nodes": [
+   {
+    "fifths": -4,
+    "major_thirds": -3,
+    "pitch_class": 8,
+    "freq_just_hz": 43.6907,
+    "freq_folded_hz": 699.0507,
+    "cents_folded": 833.24,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -4,
+    "major_thirds": -2,
+    "pitch_class": 0,
+    "freq_just_hz": 54.6133,
+    "freq_folded_hz": 436.9067,
+    "cents_folded": 19.55,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -4,
+    "major_thirds": -1,
+    "pitch_class": 4,
+    "freq_just_hz": 68.2667,
+    "freq_folded_hz": 546.1333,
+    "cents_folded": 405.87,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -4,
+    "major_thirds": 0,
+    "pitch_class": 8,
+    "freq_just_hz": 85.3333,
+    "freq_folded_hz": 682.6667,
+    "cents_folded": 792.18,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -4,
+    "major_thirds": 1,
+    "pitch_class": 0,
+    "freq_just_hz": 106.6667,
+    "freq_folded_hz": 853.3333,
+    "cents_folded": 1178.49,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -4,
+    "major_thirds": 2,
+    "pitch_class": 4,
+    "freq_just_hz": 133.3333,
+    "freq_folded_hz": 533.3333,
+    "cents_folded": 364.81,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -4,
+    "major_thirds": 3,
+    "pitch_class": 8,
+    "freq_just_hz": 166.6667,
+    "freq_folded_hz": 666.6667,
+    "cents_folded": 751.12,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -3,
+    "major_thirds": -3,
+    "pitch_class": 3,
+    "freq_just_hz": 65.536,
+    "freq_folded_hz": 524.288,
+    "cents_folded": 335.19,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -3,
+    "major_thirds": -2,
+    "pitch_class": 7,
+    "freq_just_hz": 81.92,
+    "freq_folded_hz": 655.36,
+    "cents_folded": 721.51,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -3,
+    "major_thirds": -1,
+    "pitch_class": 11,
+    "freq_just_hz": 102.4,
+    "freq_folded_hz": 819.2,
+    "cents_folded": 1107.82,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -3,
+    "major_thirds": 0,
+    "pitch_class": 3,
+    "freq_just_hz": 128.0,
+    "freq_folded_hz": 512.0,
+    "cents_folded": 294.13,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -3,
+    "major_thirds": 1,
+    "pitch_class": 7,
+    "freq_just_hz": 160.0,
+    "freq_folded_hz": 640.0,
+    "cents_folded": 680.45,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -3,
+    "major_thirds": 2,
+    "pitch_class": 11,
+    "freq_just_hz": 200.0,
+    "freq_folded_hz": 800.0,
+    "cents_folded": 1066.76,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -3,
+    "major_thirds": 3,
+    "pitch_class": 3,
+    "freq_just_hz": 250.0,
+    "freq_folded_hz": 500.0,
+    "cents_folded": 253.08,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -2,
+    "major_thirds": -3,
+    "pitch_class": 10,
+    "freq_just_hz": 98.304,
+    "freq_folded_hz": 786.432,
+    "cents_folded": 1037.15,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -2,
+    "major_thirds": -2,
+    "pitch_class": 2,
+    "freq_just_hz": 122.88,
+    "freq_folded_hz": 491.52,
+    "cents_folded": 223.46,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -2,
+    "major_thirds": -1,
+    "pitch_class": 6,
+    "freq_just_hz": 153.6,
+    "freq_folded_hz": 614.4,
+    "cents_folded": 609.78,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -2,
+    "major_thirds": 0,
+    "pitch_class": 10,
+    "freq_just_hz": 192.0,
+    "freq_folded_hz": 768.0,
+    "cents_folded": 996.09,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -2,
+    "major_thirds": 1,
+    "pitch_class": 2,
+    "freq_just_hz": 240.0,
+    "freq_folded_hz": 480.0,
+    "cents_folded": 182.4,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -2,
+    "major_thirds": 2,
+    "pitch_class": 6,
+    "freq_just_hz": 300.0,
+    "freq_folded_hz": 600.0,
+    "cents_folded": 568.72,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -2,
+    "major_thirds": 3,
+    "pitch_class": 10,
+    "freq_just_hz": 375.0,
+    "freq_folded_hz": 750.0,
+    "cents_folded": 955.03,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -1,
+    "major_thirds": -3,
+    "pitch_class": 5,
+    "freq_just_hz": 147.456,
+    "freq_folded_hz": 589.824,
+    "cents_folded": 539.1,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -1,
+    "major_thirds": -2,
+    "pitch_class": 9,
+    "freq_just_hz": 184.32,
+    "freq_folded_hz": 737.28,
+    "cents_folded": 925.42,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -1,
+    "major_thirds": -1,
+    "pitch_class": 1,
+    "freq_just_hz": 230.4,
+    "freq_folded_hz": 460.8,
+    "cents_folded": 111.73,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -1,
+    "major_thirds": 0,
+    "pitch_class": 5,
+    "freq_just_hz": 288.0,
+    "freq_folded_hz": 576.0,
+    "cents_folded": 498.04,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -1,
+    "major_thirds": 1,
+    "pitch_class": 9,
+    "freq_just_hz": 360.0,
+    "freq_folded_hz": 720.0,
+    "cents_folded": 884.36,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -1,
+    "major_thirds": 2,
+    "pitch_class": 1,
+    "freq_just_hz": 450.0,
+    "freq_folded_hz": 450.0,
+    "cents_folded": 70.67,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": -1,
+    "major_thirds": 3,
+    "pitch_class": 5,
+    "freq_just_hz": 562.5,
+    "freq_folded_hz": 562.5,
+    "cents_folded": 456.99,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 0,
+    "major_thirds": -3,
+    "pitch_class": 0,
+    "freq_just_hz": 221.184,
+    "freq_folded_hz": 442.368,
+    "cents_folded": 41.06,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 0,
+    "major_thirds": -2,
+    "pitch_class": 4,
+    "freq_just_hz": 276.48,
+    "freq_folded_hz": 552.96,
+    "cents_folded": 427.37,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 0,
+    "major_thirds": -1,
+    "pitch_class": 8,
+    "freq_just_hz": 345.6,
+    "freq_folded_hz": 691.2,
+    "cents_folded": 813.69,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 0,
+    "major_thirds": 0,
+    "pitch_class": 0,
+    "freq_just_hz": 432.0,
+    "freq_folded_hz": 432.0,
+    "cents_folded": 0.0,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 0,
+    "major_thirds": 1,
+    "pitch_class": 4,
+    "freq_just_hz": 540.0,
+    "freq_folded_hz": 540.0,
+    "cents_folded": 386.31,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 0,
+    "major_thirds": 2,
+    "pitch_class": 8,
+    "freq_just_hz": 675.0,
+    "freq_folded_hz": 675.0,
+    "cents_folded": 772.63,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 0,
+    "major_thirds": 3,
+    "pitch_class": 0,
+    "freq_just_hz": 843.75,
+    "freq_folded_hz": 843.75,
+    "cents_folded": 1158.94,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 1,
+    "major_thirds": -3,
+    "pitch_class": 7,
+    "freq_just_hz": 331.776,
+    "freq_folded_hz": 663.552,
+    "cents_folded": 743.01,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 1,
+    "major_thirds": -2,
+    "pitch_class": 11,
+    "freq_just_hz": 414.72,
+    "freq_folded_hz": 829.44,
+    "cents_folded": 1129.33,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 1,
+    "major_thirds": -1,
+    "pitch_class": 3,
+    "freq_just_hz": 518.4,
+    "freq_folded_hz": 518.4,
+    "cents_folded": 315.64,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 1,
+    "major_thirds": 0,
+    "pitch_class": 7,
+    "freq_just_hz": 648.0,
+    "freq_folded_hz": 648.0,
+    "cents_folded": 701.96,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 1,
+    "major_thirds": 1,
+    "pitch_class": 11,
+    "freq_just_hz": 810.0,
+    "freq_folded_hz": 810.0,
+    "cents_folded": 1088.27,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 1,
+    "major_thirds": 2,
+    "pitch_class": 3,
+    "freq_just_hz": 1012.5,
+    "freq_folded_hz": 506.25,
+    "cents_folded": 274.58,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 1,
+    "major_thirds": 3,
+    "pitch_class": 7,
+    "freq_just_hz": 1265.625,
+    "freq_folded_hz": 632.8125,
+    "cents_folded": 660.9,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 2,
+    "major_thirds": -3,
+    "pitch_class": 2,
+    "freq_just_hz": 497.664,
+    "freq_folded_hz": 497.664,
+    "cents_folded": 244.97,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 2,
+    "major_thirds": -2,
+    "pitch_class": 6,
+    "freq_just_hz": 622.08,
+    "freq_folded_hz": 622.08,
+    "cents_folded": 631.28,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 2,
+    "major_thirds": -1,
+    "pitch_class": 10,
+    "freq_just_hz": 777.6,
+    "freq_folded_hz": 777.6,
+    "cents_folded": 1017.6,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 2,
+    "major_thirds": 0,
+    "pitch_class": 2,
+    "freq_just_hz": 972.0,
+    "freq_folded_hz": 486.0,
+    "cents_folded": 203.91,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 2,
+    "major_thirds": 1,
+    "pitch_class": 6,
+    "freq_just_hz": 1215.0,
+    "freq_folded_hz": 607.5,
+    "cents_folded": 590.22,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 2,
+    "major_thirds": 2,
+    "pitch_class": 10,
+    "freq_just_hz": 1518.75,
+    "freq_folded_hz": 759.375,
+    "cents_folded": 976.54,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 2,
+    "major_thirds": 3,
+    "pitch_class": 2,
+    "freq_just_hz": 1898.4375,
+    "freq_folded_hz": 474.6094,
+    "cents_folded": 162.85,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 3,
+    "major_thirds": -3,
+    "pitch_class": 9,
+    "freq_just_hz": 746.496,
+    "freq_folded_hz": 746.496,
+    "cents_folded": 946.92,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 3,
+    "major_thirds": -2,
+    "pitch_class": 1,
+    "freq_just_hz": 933.12,
+    "freq_folded_hz": 466.56,
+    "cents_folded": 133.24,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 3,
+    "major_thirds": -1,
+    "pitch_class": 5,
+    "freq_just_hz": 1166.4,
+    "freq_folded_hz": 583.2,
+    "cents_folded": 519.55,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 3,
+    "major_thirds": 0,
+    "pitch_class": 9,
+    "freq_just_hz": 1458.0,
+    "freq_folded_hz": 729.0,
+    "cents_folded": 905.87,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 3,
+    "major_thirds": 1,
+    "pitch_class": 1,
+    "freq_just_hz": 1822.5,
+    "freq_folded_hz": 455.625,
+    "cents_folded": 92.18,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 3,
+    "major_thirds": 2,
+    "pitch_class": 5,
+    "freq_just_hz": 2278.125,
+    "freq_folded_hz": 569.5312,
+    "cents_folded": 478.49,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 3,
+    "major_thirds": 3,
+    "pitch_class": 9,
+    "freq_just_hz": 2847.6562,
+    "freq_folded_hz": 711.9141,
+    "cents_folded": 864.81,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 4,
+    "major_thirds": -3,
+    "pitch_class": 4,
+    "freq_just_hz": 1119.744,
+    "freq_folded_hz": 559.872,
+    "cents_folded": 448.88,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 4,
+    "major_thirds": -2,
+    "pitch_class": 8,
+    "freq_just_hz": 1399.68,
+    "freq_folded_hz": 699.84,
+    "cents_folded": 835.19,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 4,
+    "major_thirds": -1,
+    "pitch_class": 0,
+    "freq_just_hz": 1749.6,
+    "freq_folded_hz": 437.4,
+    "cents_folded": 21.51,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 4,
+    "major_thirds": 0,
+    "pitch_class": 4,
+    "freq_just_hz": 2187.0,
+    "freq_folded_hz": 546.75,
+    "cents_folded": 407.82,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 4,
+    "major_thirds": 1,
+    "pitch_class": 8,
+    "freq_just_hz": 2733.75,
+    "freq_folded_hz": 683.4375,
+    "cents_folded": 794.13,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 4,
+    "major_thirds": 2,
+    "pitch_class": 0,
+    "freq_just_hz": 3417.1875,
+    "freq_folded_hz": 854.2969,
+    "cents_folded": 1180.45,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   },
+   {
+    "fifths": 4,
+    "major_thirds": 3,
+    "pitch_class": 4,
+    "freq_just_hz": 4271.4844,
+    "freq_folded_hz": 533.9355,
+    "cents_folded": 366.76,
+    "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+   }
+  ],
+  "stations": {
+   "311": {
+    "station_hz": 311,
+    "prime": true,
+    "cents_vs_432": -568.94,
+    "ratio_vs_432": 0.719907,
+    "nearest_tonnetz_node": {
+     "fifths": 2,
+     "major_thirds": -2,
+     "pitch_class": 6,
+     "freq_just_hz": 622.08,
+     "freq_folded_hz": 622.08,
+     "cents_folded": 631.28,
+     "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+    },
+    "folded_hz": 622,
+    "cents_to_nearest_folded": -0.22
+   },
+   "611": {
+    "station_hz": 611,
+    "prime": false,
+    "cents_vs_432": 600.17,
+    "ratio_vs_432": 1.414352,
+    "nearest_tonnetz_node": {
+     "fifths": -2,
+     "major_thirds": -1,
+     "pitch_class": 6,
+     "freq_just_hz": 153.6,
+     "freq_folded_hz": 614.4,
+     "cents_folded": 609.78,
+     "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+    },
+    "folded_hz": 611,
+    "cents_to_nearest_folded": -9.61
+   },
+   "911": {
+    "station_hz": 911,
+    "prime": true,
+    "cents_vs_432": 1291.7,
+    "ratio_vs_432": 2.108796,
+    "nearest_tonnetz_node": {
+     "fifths": 3,
+     "major_thirds": 1,
+     "pitch_class": 1,
+     "freq_just_hz": 1822.5,
+     "freq_folded_hz": 455.625,
+     "cents_folded": 92.18,
+     "reasoning": "Tonnetz node: a perfect fifths (3/2) by b major thirds (5/4) from 432 root; folded by octaves into [432,864)"
+    },
+    "folded_hz": 455.5,
+    "cents_to_nearest_folded": -0.48
+   }
+  }
+ },
+ "codons64": [
+  {
+   "seat": 1,
+   "codon": "UUU",
+   "amino_acid": "F",
+   "bits": 0,
+   "bit_string": "000000",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 2,
+   "codon": "UUC",
+   "amino_acid": "F",
+   "bits": 1,
+   "bit_string": "000001",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 3,
+   "codon": "UUA",
+   "amino_acid": "L",
+   "bits": 2,
+   "bit_string": "000010",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 4,
+   "codon": "UUG",
+   "amino_acid": "L",
+   "bits": 3,
+   "bit_string": "000011",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 5,
+   "codon": "UCU",
+   "amino_acid": "S",
+   "bits": 4,
+   "bit_string": "000100",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 6,
+   "codon": "UCC",
+   "amino_acid": "S",
+   "bits": 5,
+   "bit_string": "000101",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 7,
+   "codon": "UCA",
+   "amino_acid": "S",
+   "bits": 6,
+   "bit_string": "000110",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 8,
+   "codon": "UCG",
+   "amino_acid": "S",
+   "bits": 7,
+   "bit_string": "000111",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 9,
+   "codon": "UAU",
+   "amino_acid": "Y",
+   "bits": 8,
+   "bit_string": "001000",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 10,
+   "codon": "UAC",
+   "amino_acid": "Y",
+   "bits": 9,
+   "bit_string": "001001",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 11,
+   "codon": "UAA",
+   "amino_acid": "*",
+   "bits": 10,
+   "bit_string": "001010",
+   "stop": true,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 12,
+   "codon": "UAG",
+   "amino_acid": "*",
+   "bits": 11,
+   "bit_string": "001011",
+   "stop": true,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 13,
+   "codon": "UGU",
+   "amino_acid": "C",
+   "bits": 12,
+   "bit_string": "001100",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 14,
+   "codon": "UGC",
+   "amino_acid": "C",
+   "bits": 13,
+   "bit_string": "001101",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 15,
+   "codon": "UGA",
+   "amino_acid": "*",
+   "bits": 14,
+   "bit_string": "001110",
+   "stop": true,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 16,
+   "codon": "UGG",
+   "amino_acid": "W",
+   "bits": 15,
+   "bit_string": "001111",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 17,
+   "codon": "CUU",
+   "amino_acid": "L",
+   "bits": 16,
+   "bit_string": "010000",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 18,
+   "codon": "CUC",
+   "amino_acid": "L",
+   "bits": 17,
+   "bit_string": "010001",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 19,
+   "codon": "CUA",
+   "amino_acid": "L",
+   "bits": 18,
+   "bit_string": "010010",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 20,
+   "codon": "CUG",
+   "amino_acid": "L",
+   "bits": 19,
+   "bit_string": "010011",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 21,
+   "codon": "CCU",
+   "amino_acid": "P",
+   "bits": 20,
+   "bit_string": "010100",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 22,
+   "codon": "CCC",
+   "amino_acid": "P",
+   "bits": 21,
+   "bit_string": "010101",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 23,
+   "codon": "CCA",
+   "amino_acid": "P",
+   "bits": 22,
+   "bit_string": "010110",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 24,
+   "codon": "CCG",
+   "amino_acid": "P",
+   "bits": 23,
+   "bit_string": "010111",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 25,
+   "codon": "CAU",
+   "amino_acid": "H",
+   "bits": 24,
+   "bit_string": "011000",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 26,
+   "codon": "CAC",
+   "amino_acid": "H",
+   "bits": 25,
+   "bit_string": "011001",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 27,
+   "codon": "CAA",
+   "amino_acid": "Q",
+   "bits": 26,
+   "bit_string": "011010",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 28,
+   "codon": "CAG",
+   "amino_acid": "Q",
+   "bits": 27,
+   "bit_string": "011011",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 29,
+   "codon": "CGU",
+   "amino_acid": "R",
+   "bits": 28,
+   "bit_string": "011100",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 30,
+   "codon": "CGC",
+   "amino_acid": "R",
+   "bits": 29,
+   "bit_string": "011101",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 31,
+   "codon": "CGA",
+   "amino_acid": "R",
+   "bits": 30,
+   "bit_string": "011110",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 32,
+   "codon": "CGG",
+   "amino_acid": "R",
+   "bits": 31,
+   "bit_string": "011111",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 33,
+   "codon": "AUU",
+   "amino_acid": "I",
+   "bits": 32,
+   "bit_string": "100000",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 34,
+   "codon": "AUC",
+   "amino_acid": "I",
+   "bits": 33,
+   "bit_string": "100001",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 35,
+   "codon": "AUA",
+   "amino_acid": "I",
+   "bits": 34,
+   "bit_string": "100010",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 36,
+   "codon": "AUG",
+   "amino_acid": "M",
+   "bits": 35,
+   "bit_string": "100011",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 37,
+   "codon": "ACU",
+   "amino_acid": "T",
+   "bits": 36,
+   "bit_string": "100100",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 38,
+   "codon": "ACC",
+   "amino_acid": "T",
+   "bits": 37,
+   "bit_string": "100101",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 39,
+   "codon": "ACA",
+   "amino_acid": "T",
+   "bits": 38,
+   "bit_string": "100110",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 40,
+   "codon": "ACG",
+   "amino_acid": "T",
+   "bits": 39,
+   "bit_string": "100111",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 41,
+   "codon": "AAU",
+   "amino_acid": "N",
+   "bits": 40,
+   "bit_string": "101000",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 42,
+   "codon": "AAC",
+   "amino_acid": "N",
+   "bits": 41,
+   "bit_string": "101001",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 43,
+   "codon": "AAA",
+   "amino_acid": "K",
+   "bits": 42,
+   "bit_string": "101010",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 44,
+   "codon": "AAG",
+   "amino_acid": "K",
+   "bits": 43,
+   "bit_string": "101011",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 45,
+   "codon": "AGU",
+   "amino_acid": "S",
+   "bits": 44,
+   "bit_string": "101100",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 46,
+   "codon": "AGC",
+   "amino_acid": "S",
+   "bits": 45,
+   "bit_string": "101101",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 47,
+   "codon": "AGA",
+   "amino_acid": "R",
+   "bits": 46,
+   "bit_string": "101110",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 48,
+   "codon": "AGG",
+   "amino_acid": "R",
+   "bits": 47,
+   "bit_string": "101111",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 49,
+   "codon": "GUU",
+   "amino_acid": "V",
+   "bits": 48,
+   "bit_string": "110000",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 50,
+   "codon": "GUC",
+   "amino_acid": "V",
+   "bits": 49,
+   "bit_string": "110001",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 51,
+   "codon": "GUA",
+   "amino_acid": "V",
+   "bits": 50,
+   "bit_string": "110010",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 52,
+   "codon": "GUG",
+   "amino_acid": "V",
+   "bits": 51,
+   "bit_string": "110011",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 53,
+   "codon": "GCU",
+   "amino_acid": "A",
+   "bits": 52,
+   "bit_string": "110100",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 54,
+   "codon": "GCC",
+   "amino_acid": "A",
+   "bits": 53,
+   "bit_string": "110101",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 55,
+   "codon": "GCA",
+   "amino_acid": "A",
+   "bits": 54,
+   "bit_string": "110110",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 56,
+   "codon": "GCG",
+   "amino_acid": "A",
+   "bits": 55,
+   "bit_string": "110111",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 57,
+   "codon": "GAU",
+   "amino_acid": "D",
+   "bits": 56,
+   "bit_string": "111000",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 58,
+   "codon": "GAC",
+   "amino_acid": "D",
+   "bits": 57,
+   "bit_string": "111001",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 59,
+   "codon": "GAA",
+   "amino_acid": "E",
+   "bits": 58,
+   "bit_string": "111010",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 60,
+   "codon": "GAG",
+   "amino_acid": "E",
+   "bits": 59,
+   "bit_string": "111011",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 61,
+   "codon": "GGU",
+   "amino_acid": "G",
+   "bits": 60,
+   "bit_string": "111100",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 62,
+   "codon": "GGC",
+   "amino_acid": "G",
+   "bits": 61,
+   "bit_string": "111101",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 63,
+   "codon": "GGA",
+   "amino_acid": "G",
+   "bits": 62,
+   "bit_string": "111110",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  },
+  {
+   "seat": 64,
+   "codon": "GGG",
+   "amino_acid": "G",
+   "bits": 63,
+   "bit_string": "111111",
+   "stop": false,
+   "reasoning": "seat-1 = 6-bit value (codon756 identity); standard genetic code order U,C,A,G"
+  }
+ ],
+ "branches66": [
+  {
+   "branch": 1,
+   "pair": "Hebrew-Greek",
+   "tongue_a": "Hebrew",
+   "tongue_b": "Greek",
+   "codon_seat": 1,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 2,
+   "pair": "Hebrew-Latin",
+   "tongue_a": "Hebrew",
+   "tongue_b": "Latin",
+   "codon_seat": 2,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 3,
+   "pair": "Hebrew-Arabic",
+   "tongue_a": "Hebrew",
+   "tongue_b": "Arabic",
+   "codon_seat": 3,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 4,
+   "pair": "Hebrew-Aramaic",
+   "tongue_a": "Hebrew",
+   "tongue_b": "Aramaic",
+   "codon_seat": 4,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 5,
+   "pair": "Hebrew-Sanskrit",
+   "tongue_a": "Hebrew",
+   "tongue_b": "Sanskrit",
+   "codon_seat": 5,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 6,
+   "pair": "Hebrew-Ge'ez",
+   "tongue_a": "Hebrew",
+   "tongue_b": "Ge'ez",
+   "codon_seat": 6,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 7,
+   "pair": "Hebrew-Coptic",
+   "tongue_a": "Hebrew",
+   "tongue_b": "Coptic",
+   "codon_seat": 7,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 8,
+   "pair": "Hebrew-Armenian",
+   "tongue_a": "Hebrew",
+   "tongue_b": "Armenian",
+   "codon_seat": 8,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 9,
+   "pair": "Hebrew-Chinese",
+   "tongue_a": "Hebrew",
+   "tongue_b": "Chinese",
+   "codon_seat": 9,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 10,
+   "pair": "Hebrew-Japanese",
+   "tongue_a": "Hebrew",
+   "tongue_b": "Japanese",
+   "codon_seat": 10,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 11,
+   "pair": "Hebrew-Korean",
+   "tongue_a": "Hebrew",
+   "tongue_b": "Korean",
+   "codon_seat": 11,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 12,
+   "pair": "Greek-Latin",
+   "tongue_a": "Greek",
+   "tongue_b": "Latin",
+   "codon_seat": 12,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 13,
+   "pair": "Greek-Arabic",
+   "tongue_a": "Greek",
+   "tongue_b": "Arabic",
+   "codon_seat": 13,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 14,
+   "pair": "Greek-Aramaic",
+   "tongue_a": "Greek",
+   "tongue_b": "Aramaic",
+   "codon_seat": 14,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 15,
+   "pair": "Greek-Sanskrit",
+   "tongue_a": "Greek",
+   "tongue_b": "Sanskrit",
+   "codon_seat": 15,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 16,
+   "pair": "Greek-Ge'ez",
+   "tongue_a": "Greek",
+   "tongue_b": "Ge'ez",
+   "codon_seat": 16,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 17,
+   "pair": "Greek-Coptic",
+   "tongue_a": "Greek",
+   "tongue_b": "Coptic",
+   "codon_seat": 17,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 18,
+   "pair": "Greek-Armenian",
+   "tongue_a": "Greek",
+   "tongue_b": "Armenian",
+   "codon_seat": 18,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 19,
+   "pair": "Greek-Chinese",
+   "tongue_a": "Greek",
+   "tongue_b": "Chinese",
+   "codon_seat": 19,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 20,
+   "pair": "Greek-Japanese",
+   "tongue_a": "Greek",
+   "tongue_b": "Japanese",
+   "codon_seat": 20,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 21,
+   "pair": "Greek-Korean",
+   "tongue_a": "Greek",
+   "tongue_b": "Korean",
+   "codon_seat": 21,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 22,
+   "pair": "Latin-Arabic",
+   "tongue_a": "Latin",
+   "tongue_b": "Arabic",
+   "codon_seat": 22,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 23,
+   "pair": "Latin-Aramaic",
+   "tongue_a": "Latin",
+   "tongue_b": "Aramaic",
+   "codon_seat": 23,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 24,
+   "pair": "Latin-Sanskrit",
+   "tongue_a": "Latin",
+   "tongue_b": "Sanskrit",
+   "codon_seat": 24,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 25,
+   "pair": "Latin-Ge'ez",
+   "tongue_a": "Latin",
+   "tongue_b": "Ge'ez",
+   "codon_seat": 25,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 26,
+   "pair": "Latin-Coptic",
+   "tongue_a": "Latin",
+   "tongue_b": "Coptic",
+   "codon_seat": 26,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 27,
+   "pair": "Latin-Armenian",
+   "tongue_a": "Latin",
+   "tongue_b": "Armenian",
+   "codon_seat": 27,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 28,
+   "pair": "Latin-Chinese",
+   "tongue_a": "Latin",
+   "tongue_b": "Chinese",
+   "codon_seat": 28,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 29,
+   "pair": "Latin-Japanese",
+   "tongue_a": "Latin",
+   "tongue_b": "Japanese",
+   "codon_seat": 29,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 30,
+   "pair": "Latin-Korean",
+   "tongue_a": "Latin",
+   "tongue_b": "Korean",
+   "codon_seat": 30,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 31,
+   "pair": "Arabic-Aramaic",
+   "tongue_a": "Arabic",
+   "tongue_b": "Aramaic",
+   "codon_seat": 31,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 32,
+   "pair": "Arabic-Sanskrit",
+   "tongue_a": "Arabic",
+   "tongue_b": "Sanskrit",
+   "codon_seat": 32,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 33,
+   "pair": "Arabic-Ge'ez",
+   "tongue_a": "Arabic",
+   "tongue_b": "Ge'ez",
+   "codon_seat": 33,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 34,
+   "pair": "Arabic-Coptic",
+   "tongue_a": "Arabic",
+   "tongue_b": "Coptic",
+   "codon_seat": 34,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 35,
+   "pair": "Arabic-Armenian",
+   "tongue_a": "Arabic",
+   "tongue_b": "Armenian",
+   "codon_seat": 35,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 36,
+   "pair": "Arabic-Chinese",
+   "tongue_a": "Arabic",
+   "tongue_b": "Chinese",
+   "codon_seat": 36,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 37,
+   "pair": "Arabic-Japanese",
+   "tongue_a": "Arabic",
+   "tongue_b": "Japanese",
+   "codon_seat": 37,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 38,
+   "pair": "Arabic-Korean",
+   "tongue_a": "Arabic",
+   "tongue_b": "Korean",
+   "codon_seat": 38,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 39,
+   "pair": "Aramaic-Sanskrit",
+   "tongue_a": "Aramaic",
+   "tongue_b": "Sanskrit",
+   "codon_seat": 39,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 40,
+   "pair": "Aramaic-Ge'ez",
+   "tongue_a": "Aramaic",
+   "tongue_b": "Ge'ez",
+   "codon_seat": 40,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 41,
+   "pair": "Aramaic-Coptic",
+   "tongue_a": "Aramaic",
+   "tongue_b": "Coptic",
+   "codon_seat": 41,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 42,
+   "pair": "Aramaic-Armenian",
+   "tongue_a": "Aramaic",
+   "tongue_b": "Armenian",
+   "codon_seat": 42,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 43,
+   "pair": "Aramaic-Chinese",
+   "tongue_a": "Aramaic",
+   "tongue_b": "Chinese",
+   "codon_seat": 43,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 44,
+   "pair": "Aramaic-Japanese",
+   "tongue_a": "Aramaic",
+   "tongue_b": "Japanese",
+   "codon_seat": 44,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 45,
+   "pair": "Aramaic-Korean",
+   "tongue_a": "Aramaic",
+   "tongue_b": "Korean",
+   "codon_seat": 45,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 46,
+   "pair": "Sanskrit-Ge'ez",
+   "tongue_a": "Sanskrit",
+   "tongue_b": "Ge'ez",
+   "codon_seat": 46,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 47,
+   "pair": "Sanskrit-Coptic",
+   "tongue_a": "Sanskrit",
+   "tongue_b": "Coptic",
+   "codon_seat": 47,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 48,
+   "pair": "Sanskrit-Armenian",
+   "tongue_a": "Sanskrit",
+   "tongue_b": "Armenian",
+   "codon_seat": 48,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 49,
+   "pair": "Sanskrit-Chinese",
+   "tongue_a": "Sanskrit",
+   "tongue_b": "Chinese",
+   "codon_seat": 49,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 50,
+   "pair": "Sanskrit-Japanese",
+   "tongue_a": "Sanskrit",
+   "tongue_b": "Japanese",
+   "codon_seat": 50,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 51,
+   "pair": "Sanskrit-Korean",
+   "tongue_a": "Sanskrit",
+   "tongue_b": "Korean",
+   "codon_seat": 51,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 52,
+   "pair": "Ge'ez-Coptic",
+   "tongue_a": "Ge'ez",
+   "tongue_b": "Coptic",
+   "codon_seat": 52,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 53,
+   "pair": "Ge'ez-Armenian",
+   "tongue_a": "Ge'ez",
+   "tongue_b": "Armenian",
+   "codon_seat": 53,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 54,
+   "pair": "Ge'ez-Chinese",
+   "tongue_a": "Ge'ez",
+   "tongue_b": "Chinese",
+   "codon_seat": 54,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 55,
+   "pair": "Ge'ez-Japanese",
+   "tongue_a": "Ge'ez",
+   "tongue_b": "Japanese",
+   "codon_seat": 55,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 56,
+   "pair": "Ge'ez-Korean",
+   "tongue_a": "Ge'ez",
+   "tongue_b": "Korean",
+   "codon_seat": 56,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 57,
+   "pair": "Coptic-Armenian",
+   "tongue_a": "Coptic",
+   "tongue_b": "Armenian",
+   "codon_seat": 57,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 58,
+   "pair": "Coptic-Chinese",
+   "tongue_a": "Coptic",
+   "tongue_b": "Chinese",
+   "codon_seat": 58,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 59,
+   "pair": "Coptic-Japanese",
+   "tongue_a": "Coptic",
+   "tongue_b": "Japanese",
+   "codon_seat": 59,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 60,
+   "pair": "Coptic-Korean",
+   "tongue_a": "Coptic",
+   "tongue_b": "Korean",
+   "codon_seat": 60,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 61,
+   "pair": "Armenian-Chinese",
+   "tongue_a": "Armenian",
+   "tongue_b": "Chinese",
+   "codon_seat": 61,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 62,
+   "pair": "Armenian-Japanese",
+   "tongue_a": "Armenian",
+   "tongue_b": "Japanese",
+   "codon_seat": 62,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 63,
+   "pair": "Armenian-Korean",
+   "tongue_a": "Armenian",
+   "tongue_b": "Korean",
+   "codon_seat": 63,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 64,
+   "pair": "Chinese-Japanese",
+   "tongue_a": "Chinese",
+   "tongue_b": "Japanese",
+   "codon_seat": 64,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 65,
+   "pair": "Chinese-Korean",
+   "tongue_a": "Chinese",
+   "tongue_b": "Korean",
+   "codon_seat": 1,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  },
+  {
+   "branch": 66,
+   "pair": "Japanese-Korean",
+   "tongue_a": "Japanese",
+   "tongue_b": "Korean",
+   "codon_seat": 2,
+   "reasoning": "66=C(12,2) covenant pairing (2026-12-08 seating); codon seat cycles 1..64, branches 65-66 wrap to seats 1-2, orphan codons none, wrap printed not hidden"
+  }
+ ],
+ "math777": {
+  "n": 777,
+  "factorization": "3 x 7 x 37",
+  "digit_sum": 21,
+  "digital_root": 3,
+  "checks": {
+   "seven_cubed_plus_434": 777,
+   "triple_seven": 777,
+   "ordinal_SEVEN": 65
+  },
+  "reasoning": "777=3*7*37 exact; SEVEN weighs 65 (65 Bank seat), 777 itself is arithmetic, not a weighing claim"
+ },
+ "dokkodo": {
+  "weighing": 75,
+  "precepts": 21,
+  "reasoning": "Dokkodo = Musashi's 21 precepts (1645, attested count); house plate data = 21 seats, text paraphrase-only pending source seating"
+ }
+}
