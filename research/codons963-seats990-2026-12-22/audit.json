@@ -1,0 +1,26 @@
+{
+  "codons": 963,
+  "seats": 990,
+  "gates": 27,
+  "registers": 15,
+  "stations": {
+    "311": 315,
+    "611": 330,
+    "911": 318
+  },
+  "built": 825,
+  "boundary": 165,
+  "tests": {
+    "core": 27,
+    "tuning": 25,
+    "drivers": 22,
+    "total": 74
+  },
+  "crown_hz": 680.94,
+  "not_seated": [
+    "Glagolitic pairing definition",
+    "BUILT/BOUNDARY founder intent",
+    "reserve 1111 seating",
+    "direct hardware drivers"
+  ]
+}
