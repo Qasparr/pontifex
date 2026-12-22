@@ -1,0 +1,106 @@
+{
+  "title": "Block the Mouth, Not the Vault \u2014 Updated to the New Design, with House OTA Server",
+  "date": "2026-12-22",
+  "tests": {
+    "mouth_block": "63/63",
+    "ota_server": "47/47",
+    "total": "110/110",
+    "command": "python3 -m unittest discover -s tests"
+  },
+  "court": {
+    "claims": 15,
+    "verified": 8,
+    "verified_with_parted": 3,
+    "described": 1,
+    "not_seated": 1,
+    "fails": 2
+  },
+  "wells": 23,
+  "prior_seats_audited": 16,
+  "registers": "R01-R15",
+  "gates": "G-01..G-14",
+  "parting": "Code road seats SM-A166B/E/M only and refuses SM-S166V; founder handset road is manual Settings/advice seat (Slice A), no desk application, no executor. Lift: founder-ruled strike to seat SM-S166V dry-run checklist generation in code.",
+  "ota": {
+    "own_device": "VERIFIED architecture + built core",
+    "forced_locked_SM-S166V": "FAILS signing boundary",
+    "fota_impersonation": "REFUSED by construction",
+    "lift": "ownership + unlocked/custom trust enrolment + founder's own keys"
+  },
+  "tabvla": {
+    "MOUTH": 77,
+    "VAULT": 76,
+    "GATE": 33,
+    "SILENCE": 67,
+    "KNOX": 64,
+    "SEAL": 37,
+    "BLOCK": 43,
+    "UPDATE": 67,
+    "SERVER": 87,
+    "MANIFEST": 87,
+    "FORCED": 51,
+    "DOWNGRADE": 91
+  },
+  "device_act": "none",
+  "files": [
+    {
+      "path": "THE-BLOCK-MOUTH-NEW-DESIGN-MAGVS.md",
+      "bytes": 25146,
+      "sha256": "99a05e0f3560046862e7a839d28b1a6aebf454deb51670f259d45b038105ab1f"
+    },
+    {
+      "path": "THE-BLOCK-MOUTH-NEW-DESIGN-MAGVS.pdf",
+      "bytes": 354194,
+      "sha256": "f296e9311327b3a396e7a6b91054cf0c680f56abe9a70d46b2c9843cf5363d6a"
+    },
+    {
+      "path": "plates/PLATE-I-BLOCK-MOUTH-NEW-DESIGN.png",
+      "bytes": 218946,
+      "sha256": "70db5b2aacf305e2095c8ab301263eb66534f776bb95eee300e3dc254c5d6ce0"
+    },
+    {
+      "path": "research/SLICE-A-AUDIT-AND-DESIGN.md",
+      "bytes": 52631,
+      "sha256": "c9b94b071559f6dcfea3a0e754e8551092ebce3d50c287460537aea89e5ea1be"
+    },
+    {
+      "path": "research/WELLS-AND-COURT.md",
+      "bytes": 49327,
+      "sha256": "b2e26780cc50b392443249b787651197e1448fa51ddd1e3845bb867c38a59e3b"
+    },
+    {
+      "path": "core/mouth_block.py",
+      "bytes": 88805,
+      "sha256": "b3c81d6cc1fc0b32ae2fe1b964b8c80f9978012d0de78e08afa6a6bf6f80bd7f"
+    },
+    {
+      "path": "tests/test_mouth_block.py",
+      "bytes": 26957,
+      "sha256": "a97adda46d8d7e6e656534cbb5bc035241f7b8561c6a4a2d5f354e26e5769135"
+    },
+    {
+      "path": "ota/ota_server.py",
+      "bytes": 98240,
+      "sha256": "3200f960ba7759041807fe3a65ec7f33d34a135667e7ca35067774d885e565d1"
+    },
+    {
+      "path": "ota/OTA-COURT.md",
+      "bytes": 17936,
+      "sha256": "605cd1dc410c242a05ccf6e1725448f0069907d92339a58554d8e07e22554954"
+    },
+    {
+      "path": "ota/__init__.py",
+      "bytes": 713,
+      "sha256": "e3df6e4efbddb10ea4527fad8ff045ba5f2791f8207be7613153c60b4eb06b27"
+    },
+    {
+      "path": "tests/test_ota_server.py",
+      "bytes": 26794,
+      "sha256": "cb4e222761d08cb69fbb43dad58947e29b957fa165d7d997b5662f1b22dd1cc7"
+    },
+    {
+      "path": "build_plate_pdf.py",
+      "bytes": 6102,
+      "sha256": "97851556f99ff05092baf78ecf26a303fac9ca30a55a02ce17fb66561c510ff2"
+    }
+  ]
+}
