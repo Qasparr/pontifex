@@ -1,0 +1,30 @@
+{
+  "weighings": {
+    "PAYMENT": 94,
+    "CONTRACT": 94,
+    "COVENANT": 94,
+    "PROMISE": 95,
+    "ACCORD": 44,
+    "FAITH": 44,
+    "DEBT": 31,
+    "CASH": 31,
+    "TENDER": 66,
+    "LEDGER": 51,
+    "ACCOUNT": 77,
+    "NOVATION": 110,
+    "LEGAL": 37,
+    "PROMISSORY": 167,
+    "NOTE": 54
+  },
+  "verdicts": {
+    "VERIFIED": 8,
+    "PARTED": 2,
+    "FAILS": 2
+  },
+  "checklist": [
+    "taken vs tendered",
+    "suspension vs discharge",
+    "bank exception 3-310(a)",
+    "accord obtained payment 3-311"
+  ]
+}
