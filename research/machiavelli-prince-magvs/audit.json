@@ -1,0 +1,228 @@
+{
+ "sources": {
+  "prince-ricci-en.txt": "644c656e3ffc19f4e0b2872e570994b34eea525572dab9297842c1b38ce3995f",
+  "principe-it.html": "ef134262876df3909f26c4c33eabd0e1c805eb088d2489d0cb19ad590cdebf7c"
+ },
+ "chapters_en": 26,
+ "chapters_it": 26,
+ "english": {
+  "notes": 44377,
+  "counts": {
+   "A": 9987,
+   "B": 2224,
+   "C": 3465,
+   "D": 5383,
+   "E": 17670,
+   "F": 3398,
+   "G": 2250
+  },
+  "pct": {
+   "A": 22.5,
+   "B": 5.01,
+   "C": 7.81,
+   "D": 12.13,
+   "E": 39.82,
+   "F": 7.66,
+   "G": 5.07
+  },
+  "modal": "E",
+  "modal_share": 0.3982,
+  "chapters_modal_agree": "26/26",
+  "key_holds": true,
+  "chi2": 297.5,
+  "p": 2.8185921568814197e-61,
+  "tvd": 0.0368,
+  "not_tongue_frequency": false,
+  "repeated_8grams": 4842,
+  "musical_candidates": 4578,
+  "examples": [
+   [
+    "DEABCEAE",
+    2
+   ],
+   [
+    "EABCEAEE",
+    2
+   ],
+   [
+    "ABCEAEEA",
+    2
+   ],
+   [
+    "EDAAEADD",
+    2
+   ],
+   [
+    "AEEDAEAD",
+    2
+   ]
+  ],
+  "chapter_notes": [
+   228,
+   405,
+   4340,
+   1440,
+   682,
+   1716,
+   3855,
+   2235,
+   1768,
+   1044,
+   1330,
+   2573,
+   1443,
+   1217,
+   668,
+   1196,
+   1529,
+   1342,
+   5356,
+   2249,
+   1724,
+   615,
+   969,
+   783,
+   1673,
+   1997
+  ],
+  "finalis": "EEFDEGEFFFDAEBGDDAEEEEDBCD",
+  "composition_built": false
+ },
+ "italian": {
+  "notes": 43909,
+  "counts": {
+   "A": 12219,
+   "B": 1180,
+   "C": 5692,
+   "D": 4780,
+   "E": 16582,
+   "F": 1541,
+   "G": 1915
+  },
+  "pct": {
+   "A": 27.83,
+   "B": 2.69,
+   "C": 12.96,
+   "D": 10.89,
+   "E": 37.76,
+   "F": 3.51,
+   "G": 4.36
+  },
+  "modal": "E",
+  "modal_share": 0.3776,
+  "chapters_modal_agree": "26/26",
+  "key_holds": true,
+  "chi2": 762.9,
+  "p": 1.5811406378538567e-161,
+  "tvd": 0.0575,
+  "not_tongue_frequency": true,
+  "repeated_8grams": 5982,
+  "musical_candidates": 5771,
+  "examples": [
+   [
+    "ADAEAGEE",
+    4
+   ],
+   [
+    "DAEAGEEC",
+    2
+   ],
+   [
+    "GEECAECE",
+    3
+   ],
+   [
+    "AECEDACG",
+    2
+   ],
+   [
+    "EDACGAED",
+    2
+   ]
+  ],
+  "chapter_notes": [
+   153,
+   364,
+   4096,
+   1367,
+   657,
+   1697,
+   3701,
+   2235,
+   1650,
+   1039,
+   1248,
+   2481,
+   1780,
+   1361,
+   747,
+   1190,
+   1580,
+   1381,
+   5190,
+   2166,
+   1819,
+   611,
+   961,
+   692,
+   1680,
+   2063
+  ],
+  "finalis": "EAEEAEACEEDAEEEDEAEAAAGAAE",
+  "composition_built": true
+ },
+ "weighings": {
+  "MACHIAVELLI": 95,
+  "PRINCE": 65,
+  "PRINCIPE": 90,
+  "VIRTV": 91,
+  "VIRTU": 90,
+  "FORTVNA": 96,
+  "FORTUNA": 95,
+  "FORTUNE": 99,
+  "STATE": 65,
+  "STATO": 75,
+  "ARMS": 51,
+  "ARMI": 41,
+  "LAWS": 55,
+  "LEGGI": 40,
+  "FOX": 45,
+  "VOLPE": 70,
+  "LION": 50,
+  "LEONE": 51,
+  "FEAR": 30,
+  "LOVE": 54,
+  "CRUELTY": 104,
+  "CRUDELTA": 84,
+  "FAITH": 44,
+  "FEDE": 20,
+  "APPEARANCE": 80,
+  "NECESSITY": 119,
+  "NECESSITA": 95,
+  "POWER": 77,
+  "POTERE": 79,
+  "PEOPLE": 69,
+  "POPOLO": 89,
+  "NOBLES": 67,
+  "GRANDI": 53,
+  "LIBERTY": 91,
+  "LIBERTA": 67,
+  "ITALY": 67,
+  "ITALIA": 52,
+  "FLORENCE": 78,
+  "FIRENZE": 83,
+  "MEDICI": 43,
+  "CESARE": 51,
+  "BORGIA": 52,
+  "VALENTINO": 112,
+  "SAVONAROLA": 118,
+  "PROPHET": 98,
+  "PROFETA": 81,
+  "ENDS": 42,
+  "MEANS": 52,
+  "MERCENARY": 102,
+  "MERCENARI": 86,
+  "OWN": 52,
+  "PROPRIE": 97
+ }
+}
