@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#0b0b12"/>
+  <text x="600" y="52" text-anchor="middle" font-family="serif" font-size="34" fill="#d4af37">THE A16 SHIM — PLATE I</text>
+  <text x="600" y="84" text-anchor="middle" font-family="serif" font-size="17" fill="#c9c9d6">Two seats, never blurred · 2026-12-22 · chamber BUILT / physical UNBUILT</text>
+
+  <!-- Chamber seat -->
+  <rect x="50" y="120" width="500" height="430" rx="14" fill="#14142a" stroke="#3fae6a" stroke-width="3"/>
+  <text x="300" y="158" text-anchor="middle" font-family="serif" font-size="24" fill="#3fae6a">CHAMBER SEAT — BUILT</text>
+  <rect x="110" y="185" width="380" height="62" rx="8" fill="#1d1d3d" stroke="#d4af37"/>
+  <text x="300" y="212" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#ffffff">whatever boots next</text>
+  <text x="300" y="236" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#c9c9d6">house interface upward</text>
+  <rect x="110" y="275" width="380" height="72" rx="8" fill="#241a3d" stroke="#d4af37" stroke-width="2"/>
+  <text x="300" y="305" text-anchor="middle" font-family="serif" font-size="22" fill="#d4af37">UEFI SHIM · SHIM 49 = 7²</text>
+  <text x="300" y="330" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#c9c9d6">interpose · measure · refuse on disagreement</text>
+  <rect x="110" y="375" width="380" height="62" rx="8" fill="#1d1d3d" stroke="#7aa2f7"/>
+  <text x="300" y="402" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#ffffff">EDK2 UEFI firmware</text>
+  <text x="300" y="426" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#c9c9d6">house-signed boot chain · reversible</text>
+  <rect x="110" y="462" width="380" height="62" rx="8" fill="#12261a" stroke="#3fae6a"/>
+  <text x="300" y="489" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#ffffff">VERIFIER — fail-closed</text>
+  <text x="300" y="513" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#c9c9d6">measurement chain checked before handoff</text>
+
+  <!-- Boundary wall -->
+  <rect x="575" y="120" width="50" height="430" fill="#3a1420" stroke="#c0392b" stroke-width="2"/>
+  <text x="600" y="335" text-anchor="middle" font-family="serif" font-size="17" fill="#e57373" transform="rotate(-90 600 335)">BOUNDARY — no claim crosses</text>
+
+  <!-- Physical seat -->
+  <rect x="650" y="120" width="500" height="430" rx="14" fill="#1a1016" stroke="#c0392b" stroke-width="3"/>
+  <text x="900" y="158" text-anchor="middle" font-family="serif" font-size="24" fill="#e57373">PHYSICAL A16 — UNBUILT</text>
+  <rect x="710" y="185" width="380" height="62" rx="8" fill="#26141c" stroke="#c0392b"/>
+  <text x="900" y="212" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#ffffff">locked Verizon bootloader</text>
+  <text x="900" y="236" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#c9c9d6">Samsung/Verizon-signed images only</text>
+  <rect x="710" y="275" width="380" height="72" rx="8" fill="#26141c" stroke="#c0392b" stroke-dasharray="7 5"/>
+  <text x="900" y="305" text-anchor="middle" font-family="serif" font-size="22" fill="#e57373">SHIM SEAT — EMPTY, MARKED</text>
+  <text x="900" y="330" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#c9c9d6">no shim runs on the A16</text>
+  <rect x="710" y="375" width="380" height="62" rx="8" fill="#26141c" stroke="#c0392b"/>
+  <text x="900" y="402" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#ffffff">TEEGRIS closed · no house TA</text>
+  <text x="900" y="426" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#c9c9d6">lift: Samsung account + SDK, never circumvented</text>
+  <rect x="710" y="462" width="380" height="62" rx="8" fill="#2a1a08" stroke="#d4af37"/>
+  <text x="900" y="489" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#ffffff">KNOX FUSE — UNSPENT · VAULT 76</text>
+  <text x="900" y="513" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#c9c9d6">block the MOUTH 77, not the Vault</text>
+
+  <!-- Weighings strip -->
+  <rect x="50" y="580" width="1100" height="110" rx="12" fill="#14142a" stroke="#d4af37"/>
+  <text x="600" y="614" text-anchor="middle" font-family="serif" font-size="19" fill="#d4af37">WEIGHINGS · ordinal bank · recomputed · correspondence tier</text>
+  <text x="600" y="650" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#ffffff">SHIM 49 = 7² · VAULT 76 = DRIVER 76 · MOUTH 77 · ENCLAVE 62 = HOST 62 · FIRMWARE 93</text>
+  <text x="600" y="678" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#c9c9d6">hashes / tests: coordinator placeholders in THE-A16-SHIM-MAGVS.md — unknown is not pass</text>
+
+  <text x="600" y="735" text-anchor="middle" font-family="serif" font-size="15" fill="#c9c9d6">Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice</text>
+  <text x="600" y="765" text-anchor="middle" font-family="serif" font-size="15" fill="#d4af37">93 — Live, Love, and let Love, Live.</text>
+</svg>

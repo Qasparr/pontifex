@@ -1,0 +1,25 @@
+{
+ "this_host": {
+  "gates": {
+   "iron_or_kvm_host": "FAIL",
+   "official_media": "FAIL",
+   "licence": "UNKNOWN-NOT-PASS",
+   "tpm2": "UNKNOWN-NOT-PASS",
+   "secure_boot": "UNKNOWN-NOT-PASS",
+   "virtio_win_drivers": "FAIL",
+   "edk2_vars_writable": "FAIL",
+   "storage_pool_sized": "UNKNOWN-NOT-PASS"
+  },
+  "verdict": "SPEC",
+  "lifts": {
+   "iron_or_kvm_host": "ARM64 KVM host (guest road) or X Elite-class iron (native road, BOOTSTRAP s0.1)",
+   "official_media": "official Microsoft Win11 ARM64 image, hash-verified (BOOTSTRAP sI.1; no third-party ISO, ever)",
+   "licence": "a licence the founder holds \u2014 the desk does not supply or bypass one",
+   "tpm2": "TPM 2.0 present+enabled (native) or swtpm seated by founder ruling (guest)",
+   "secure_boot": "Secure Boot ON for bootstrap (BOOTSTRAP s0.4); OFF is a separate day's decision",
+   "virtio_win_drivers": "virtio-win ARM64 drivers for guest storage/net (guest road only)",
+   "edk2_vars_writable": "pflash VARS copy writable \u2014 -bios alone cannot persist UEFI variables",
+   "storage_pool_sized": "storage sized for pool + rollback headroom (BOOTSTRAP s0.5)"
+  }
+ }
+}

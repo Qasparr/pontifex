@@ -1,0 +1,89 @@
+{
+ "host": {
+  "arch": "x86_64",
+  "kernel": "7.0.0-58-generic",
+  "dev_kvm": false,
+  "dev_ntsync": false,
+  "qemu_aarch64": "/usr/bin/qemu-system-aarch64",
+  "cross_gcc": "/usr/bin/aarch64-linux-gnu-gcc",
+  "cpus": 4
+ },
+ "artifacts": {
+  "kernel_image": {
+   "path": "/home/hatch/workspace/avd/img/root/Image-7.3-avd",
+   "exists": true,
+   "bytes": 52726272,
+   "sha256": "99343b16dd4869a1c5cb40559bc930663049c2590cc5f8040022558ff8e56354",
+   "arm64_magic_ARM\\x64": true,
+   "image_size_field": "0x3320000"
+  },
+  "edk2_firmware": {
+   "path": "/home/hatch/workspace/avd/edk2/QEMU_EFI-AARCH64.fd",
+   "exists": true,
+   "bytes": 2097152,
+   "sha256": "cba478441b8d9427e06b32ca8faf65413ed8ccf741fe8f8fcbeb9c0d3ae13f9d",
+   "_FVH_offset": 4136
+  },
+  "sdcard_qcow2": {
+   "path": "/home/hatch/workspace/avd/img/sdcard-256g.qcow2",
+   "exists": true,
+   "bytes": 200704,
+   "sha256": "7754df68dc4e38616c345b90a6948d551d11940b09d1fa53875f2a9b8c5a4f4f"
+  },
+  "system_image": {
+   "path": "/home/hatch/workspace/avd/img/root/system-android17.img",
+   "exists": false,
+   "bytes": null,
+   "sha256": null
+  },
+  "config_ini": {
+   "path": "/home/hatch/workspace/avd/clean.avd/config.ini",
+   "exists": true,
+   "bytes": 2057,
+   "sha256": "8024a1f292841921047cd7d769c8c34b13ddd36522e710ebddbc41f54428e5e8"
+  },
+  "launch_script": {
+   "path": "/home/hatch/workspace/avd/launch-qemu-aarch64.sh",
+   "exists": true,
+   "bytes": 2614,
+   "sha256": "94f73947f312f86d38e1532f859711bb32724dd2faa4000389d3768635c2be6e"
+  },
+  "kernel_config": {
+   "path": "/home/hatch/workspace/avd/kernel/linux-7.3-rc5/.config",
+   "exists": true,
+   "bytes": 325190,
+   "sha256": "a199acfc3a63879db489ee6a75f6deb14e8af4b0fce43ca9a49fede607e1ba16"
+  },
+  "system_map": {
+   "path": "/home/hatch/workspace/avd/kernel/linux-7.3-rc5/System.map",
+   "exists": true,
+   "bytes": 9420295,
+   "sha256": "c320906b6dae979725118a0c66f01a8647c3561014812294ba2d6e658c3446a2"
+  }
+ },
+ "config_seats": {
+  "CONFIG_NTSYNC": "y",
+  "CONFIG_ANDROID_BINDER_IPC": "y",
+  "CONFIG_VIRTIO_BLK": "y",
+  "CONFIG_VIRTIO_NET": "y",
+  "CONFIG_SERIAL_AMBA_PL011": "y",
+  "CONFIG_USB_CONFIGFS_MASS_STORAGE": "y",
+  "CONFIG_ARM64_SVE": "y",
+  "CONFIG_BLK_DEV_INITRD": "y",
+  "CONFIG_RD_GZIP": "y",
+  "CONFIG_KVM": "y",
+  "_CONFIG_lines": 4956
+ },
+ "ntsync_symbols_in_system_map": 15,
+ "stale_text": [
+  "launch-qemu-aarch64.sh says 'NOT-YET-BUILT' but kernel_image exists (52726272 B) \u2014 STALE, marked not vanished",
+  "clean.avd/config.ini says 'NOT-YET-BUILT' but kernel_image exists (52726272 B) \u2014 STALE, marked not vanished",
+  "README.md says 'Building' but kernel_image exists (52726272 B) \u2014 STALE, marked not vanished",
+  "asw/README.md says 'No kernel has been built yet' but the NTSYNC kernel Image exists and boots (TCG probe) \u2014 STALE"
+ ],
+ "blockers": [
+  "Android 17 system image absent (not downloaded, not built)",
+  "no /dev/kvm on this host (TCG only; KVM boot unproven)"
+ ],
+ "verdict": "KERNEL+NTSYNC BUILT-AND-TCG-BOOTED; ANDROID USERSPACE + KVM HOST UNBUILT"
+}

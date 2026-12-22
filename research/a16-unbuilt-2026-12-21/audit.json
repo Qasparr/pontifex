@@ -1,0 +1,130 @@
+{
+ "device": "Galaxy A16 5G SM-S166V Exynos 1330 (s5e8535/a16x)",
+ "seats": [
+  {
+   "seat": "variant-guard (silicon ruler)",
+   "label": "BUILT",
+   "path": "workspace/samsungknoxxxedtf-out/toolbox/variant-guard/variant_guard.py",
+   "sha256": "0ad4ceaa39b8e6f38c3f357f3e66d5b53731e753142d0e7fe3f9a739f1d93cdb",
+   "bytes": 12241
+  },
+  {
+   "seat": "mouth-block manifest+scripts",
+   "label": "BUILT",
+   "path": "workspace/samsungknoxxxedtf-out/toolbox/mouth-block/packages.tsv",
+   "sha256": "a8243adc0897671ce65fa33f04aa81dad88e5e817aca2f78e1efa67f5d408332",
+   "bytes": 4591
+  },
+  {
+   "seat": "keystore client (Java, source-reviewed)",
+   "label": "BUILT-SOURCE",
+   "path": "workspace/samsungknoxxxedtf-out/toolbox/keystore-client/android/PqvtpmKeystoreClient.java",
+   "sha256": "b3002a6adc349062df170a0c5ec6788a6b56d235e9328ae3beaf54d6e907257f",
+   "bytes": 16852
+  },
+  {
+   "seat": "keystore bench (labelled stand-in)",
+   "label": "BUILT",
+   "path": "workspace/samsungknoxxxedtf-out/toolbox/keystore-client/bench/keystore_bench.py",
+   "sha256": "7ba6ce59cb07e0e019d08a5284f4b7148323707e2a0d5f41d04a9a8f0da0c663",
+   "bytes": 9468
+  },
+  {
+   "seat": "knox platform wrappers (compile)",
+   "label": "BUILT",
+   "path": "workspace/samsungknoxxxedtf-out/knox-ndk-toolbox/wrappers/java/com/qasparr/knoxbridge/PlatformPolicyReader.java",
+   "sha256": "7f481fc3ab1c386301077756d65531147f5d9eb6284ea2c0c83b3a45a04f67e1",
+   "bytes": 4863
+  },
+  {
+   "seat": "knox room wrappers (Samsung JAR)",
+   "label": "ACCOUNT-GATED",
+   "path": "workspace/samsungknoxxxedtf-out/knox-ndk-toolbox/wrappers/java/com/qasparr/knoxbridge/KnoxPolicyReader.java",
+   "sha256": "18e5914db3850de13ca53152eaf059b2ce01cf49b2851b0ea9721eed8f14de23",
+   "bytes": 5123
+  },
+  {
+   "seat": "provisioning manifest builder",
+   "label": "BUILT",
+   "path": "workspace/samsungknoxxxedtf-out/knox-ndk-toolbox/provisioning/provision-manifest.py",
+   "sha256": "0f208c95723dc49c4d36bb465f335907e9b70ff9298e4dfcbf2729bdb8c4005a",
+   "bytes": 8656
+  },
+  {
+   "seat": "A16X bring-up pack (parts census)",
+   "label": "BUILT",
+   "path": "workspace/s5e8535/A16X-BRINGUP-PACK.md",
+   "sha256": "f028782af40c1af1abbbaf715f18232e87a1e55cfce371e52094fa99af3505df",
+   "bytes": 6114
+  },
+  {
+   "seat": "prior slice Knox shim spec instrument",
+   "label": "BUILT-SPEC",
+   "path": "workspace/pontifex/research/arsenal-slice-a-enclave-spec-2026-12-21/knox_shim_spec.py",
+   "sha256": "bda48e63483b3eabd88fcdcc387f95b612fbc1dff3b662414c00d47a157ea50a",
+   "bytes": 8155
+  },
+  {
+   "seat": "this slice enrollment join",
+   "label": "BUILT",
+   "path": "workspace/pontifex/research/a16-unbuilt-2026-12-21/enrollment.py",
+   "sha256": "b97e942883acd31c26995f5da683f30ec86e12a9a479f5b0538f835f3c01deb3",
+   "bytes": 2630
+  }
+ ],
+ "cant": [
+  {
+   "seat": "shim running on A16 / PQVTPM hardware quote",
+   "label": "UNBUILT",
+   "reasoning": "TEEGRIS closed, no open TA tooling; ML-DSA/ML-KEM library not seated",
+   "proof": "enclave record; prior slice \u00a7II.1",
+   "lift": "Samsung dev program + attestation round-trip on unit; PQ library seated"
+  },
+  {
+   "seat": "Knox SDK compile/run, license activation, Samsung attestation",
+   "label": "ACCOUNT-GATED",
+   "reasoning": "SDK distributed under Samsung license via Knox Partner Program",
+   "proof": "knox-ndk-toolbox README gate",
+   "lift": "founder Samsung account + KPE key + seated JAR"
+  },
+  {
+   "seat": "mouth-block apply / permission audit on unit",
+   "label": "DEVICE-GATED",
+   "reasoning": "pm disable-user for other packages needs ADB/host; desk does not flip phone settings",
+   "proof": "toolbox README device ledger",
+   "lift": "founder host+cable+word; plan+undo already proven dry-run"
+  },
+  {
+   "seat": "keystore client on device",
+   "label": "DEVICE-GATED",
+   "reasoning": "needs build/deploy to unit; word of record is 'strike'",
+   "proof": "keystore-client README",
+   "lift": "founder word + Android build road"
+  },
+  {
+   "seat": "Enclave OS on physical A16",
+   "label": "BOUNDARY",
+   "reasoning": "locked Verizon bootloader; root/unlock spends Knox fuse, Vault dies",
+   "proof": "GOAL.md paper-target seat; enclave record",
+   "lift": "no lift on this unit; Enclave OS seats on AVD/host nodes"
+  },
+  {
+   "seat": "camera CIS / panel vendor / 24 I2C seats",
+   "label": "NOT-SEATED",
+   "reasoning": "export names no CIS model; addresses unidentified",
+   "proof": "A16X bring-up pack open seats",
+   "lift": "readout from a unit probing those seats"
+  },
+  {
+   "seat": "enclave master zip pull",
+   "label": "DEVICE-GATED",
+   "reasoning": "sole copy on phone; Termux server not up at probe",
+   "proof": "enclave record 2026-11-15",
+   "lift": "founder says 'up' with server awake; verify size+hash, Git LFS"
+  }
+ ],
+ "counts": {
+  "seats": 10,
+  "cant": 7
+ }
+}
