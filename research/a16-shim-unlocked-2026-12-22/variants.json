@@ -1,0 +1,156 @@
+{
+  "_authorship": "Authorship attributed exclusively to Johnathan 'Qasparr' Monroe (Greek, -ARR, All Rights Reserved, Without Prejudice). All Rights Reserved without Prejudice. Under the Authority of the Living Man, standing in his Reservation. EE-ARR-FR 1.2 — Free to Learn, Visible Credit, Billions Clause. Source-Available, NOT Open-Source. Scientific Illuminism.",
+  "_doctrine": "Block the mouth, not the Vault. The founder's Verizon SM-S166V stays locked, Knox fuse unspent, and is REFUSED a bundle by construction. Bundles seat only for variants with an official OEM-unlock road, and even there the road is conditional (see one_ui_8_warning). The bundled BOOTAA64.EFI is the chamber UEFI shim of record (a16-shim-2026-12-22): it rehearses measure/print/refuse/return in a UEFI chamber or AVD. It is NOT a flashable Samsung boot/vbmeta image, Samsung phones expose no UEFI shell and no fastboot flashing, and no bundle here claims to boot on, unlock, or speak to a physical handset.",
+  "_epigraph": "93 — Galaxy A16 unlocked-variant shim manifest. XXII day of December, Dies Martis, Anno V:xii e.n. (2026 e.v.)",
+  "_flagpole": "Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice. Right of claim hereby reserved and coined under the authority of the Living Man.",
+  "_four_element_test": {
+    "inputs": "this manifest; chamber BOOTAA64.EFI from ../a16-shim-2026-12-22/efi/ (sha256 recorded per bundle at packaging time)",
+    "outputs": "bundles/<MODEL>/{BOOTAA64.EFI, policy.json, SHA256SUMS, README-<MODEL>.md}",
+    "processes": "package_bundles.py builds one bundle per ELIGIBLE-CONDITIONAL variant; validate_bundles.py re-derives every hash and refuses any bundle seated for a REFUSED or NOT-SEATED model",
+    "tolerances": "unknown model = refused; hash mismatch = invalid; a bundle directory for a refused model = invalid whole; chipset per model is NOT-SEATED unless the house record attests it — verify on the unit"
+  },
+  "_sources": [
+    "Model roster (10 codes): samfrew.com/devices/galaxy-a16-5g and gsmarena.com/samsung_galaxy_a16_5g-13346.php, read 2026-12-22",
+    "Unlock eligibility by suffix (U/U1/W no official road; B/E/F/N historically yes) and One UI 8 toggle-removal reports: firmwareindex.com/guides/samsung-bootloader-unlock/, read 2026-12-22; Samsung has published no list — tier: REPORTED, not attested",
+    "SM-A166B/DS One UI 8.5 OEM-toggle-hidden report: community.samsung.com thread eu_15296527, read 2026-12-22 — tier: REPORTED",
+    "Dimensity 6100+/6300 Knox-tripped 5G-loss report (A16 5G named): bootloader-unlock-wall-of-shame Samsung page via deepwiki, read 2026-12-22 — tier: REPORTED, unverified by this desk",
+    "House record: a16-shim-2026-12-22/docs/THE-A16-SHIM-MAGVS.md (SM-S166V locked, TEEGRIS closed, fuse unspent); device law 2026-11-15/16"
+  ],
+  "common_warnings": {
+    "avb": "Any future custom boot chain must reckon with Android Verified Boot: a modified vbmeta (e.g. --disable-verity / --disable-verification flags) puts the device in orange/yellow verified-boot state, forces a data wipe on flag change, fails Play Integrity device verdicts, and removes the tamper-evidence AVB exists to provide. This bundle ships NO vbmeta image and NO boot image; disabling verity is documented as a risk seat, not performed or packaged here.",
+    "data": "Bootloader unlock factory-resets the device. Back up first; FRP requires the owner's Google/Samsung account credentials after reset.",
+    "knox": "Unlocking and booting unofficial software sets the Knox warranty bit (e-fuse) to 0x1 permanently. Relocking and reflashing stock firmware does NOT reset it. Samsung Wallet/Pay, Secure Folder, and Samsung Pass stop working for good; some banking apps refuse the device. On Dimensity 6300 units, Knox-tripped 5G loss persisting after relock is REPORTED (unverified here) — treat as a live risk, not a settled fact.",
+    "warranty": "Samsung may refuse warranty repairs for damage caused by modified software; the Knox bit makes the modification permanently visible to a service centre. EU statutory warranty for unrelated hardware faults may still apply — expect a discussion. Carrier/insurance terms are the owner's to check."
+  },
+  "one_ui_8_warning": "REPORTED (Samsung unpublished): since One UI 8 (2025) the OEM unlocking switch has disappeared from firmware it reached, including an SM-A166B/DS report on Android 16 / One UI 8.5. If the toggle is absent in Developer options, there is currently no official unlock road and downgrading below the installed bootloader bit is blocked. Eligibility below is therefore ELIGIBLE-CONDITIONAL: the toggle's presence on the actual unit is the gate, checked before anything else. A KG STATE of Checking/Prenormal in Download mode also hides the toggle until Samsung's device-lock service clears it.",
+  "variants": [
+    {
+      "chipset": "Exynos 1330 (s5e8535/a16x, Slice A)",
+      "eligibility": "ELIGIBLE-CONDITIONAL",
+      "image_format": "Bundle carries chamber BOOTAA64.EFI (AArch64 PE/COFF UEFI application) + policy.json. No Odin .tar, no boot.img, no vbmeta.img is built or claimed flashable.",
+      "market": "International / Europe (incl. SM-A166B/DS dual-SIM)",
+      "model": "SM-A166B",
+      "unlock_road": "Official Samsung road where the OEM unlocking toggle is present (historically yes for B-suffix; One UI 8+ reportedly removes it — check the unit first): enable Developer options, switch on OEM unlocking, then Download mode long-press Volume Up to Device unlock mode and confirm. No fastboot; Samsung unlock is Download-mode only.",
+      "warnings": [
+        "knox",
+        "avb",
+        "warranty",
+        "data"
+      ]
+    },
+    {
+      "chipset": "Exynos 1330 (s5e8535/a16x, Slice A)",
+      "eligibility": "ELIGIBLE-CONDITIONAL",
+      "image_format": "Bundle carries chamber BOOTAA64.EFI (AArch64 PE/COFF UEFI application) + policy.json. No Odin .tar, no boot.img, no vbmeta.img is built or claimed flashable.",
+      "market": "International (4 CSC regions of record)",
+      "model": "SM-A166E",
+      "unlock_road": "Official Samsung road where the OEM unlocking toggle is present (E-suffix historically yes; One UI 8+ reportedly removes it — check the unit first): Developer options OEM unlocking on, then Download mode long-press Volume Up, confirm. No fastboot.",
+      "warnings": [
+        "knox",
+        "avb",
+        "warranty",
+        "data"
+      ]
+    },
+    {
+      "chipset": "NOT-SEATED per model (Exynos 1330 or Dimensity 6300 by region — verify on unit)",
+      "eligibility": "ELIGIBLE-CONDITIONAL",
+      "image_format": "Bundle carries chamber BOOTAA64.EFI (AArch64 PE/COFF UEFI application) + policy.json. No Odin .tar, no boot.img, no vbmeta.img is built or claimed flashable.",
+      "market": "Latin America / multi-region (35 CSC regions of record)",
+      "model": "SM-A166M",
+      "unlock_road": "Official Samsung road where the OEM unlocking toggle is present (M-suffix international; One UI 8+ reportedly removes it — check the unit first): Developer options OEM unlocking on, then Download mode long-press Volume Up, confirm. No fastboot. Carrier-locked units may hide the toggle until carrier/Samsung lock services clear.",
+      "warnings": [
+        "knox",
+        "avb",
+        "warranty",
+        "data"
+      ]
+    },
+    {
+      "chipset": "Dimensity 6300 (Slice A research, 38 sources)",
+      "eligibility": "REFUSED",
+      "image_format": "None. No bundle is built for this model.",
+      "market": "International incl. India / New Zealand (26 CSC regions of record)",
+      "model": "SM-A166P",
+      "unlock_road": "EXCLUDED by Slice A court: Dimensity 6300 boot chain differs from Exynos a16x shim target; reported permanent 5G loss after unlock on Dimensity 6300 Samsung devices. No bundle; lift is a Dimensity-specific port + attested 5G-safe unlock.",
+      "warnings": [
+        "knox",
+        "avb",
+        "warranty",
+        "data"
+      ]
+    },
+    {
+      "chipset": "Exynos 1330 (s5e8535 / a16x, house record)",
+      "eligibility": "REFUSED",
+      "image_format": "None. No bundle is built for this model.",
+      "market": "Verizon, United States — THE FOUNDER'S UNIT",
+      "model": "SM-S166V",
+      "unlock_road": "None. Locked Verizon bootloader, TEEGRIS closed to unsigned TAs. House device law 2026-11-15/16: block the mouth, not the Vault; no root, no unlock, Knox fuse unspent — ever. This model is refused a bundle by construction: the packager's deny-list names it first and the validator fails whole if a bundle directory for it exists.",
+      "warnings": [
+        "knox",
+        "warranty"
+      ]
+    },
+    {
+      "chipset": "NOT-SEATED per model (verify on unit)",
+      "eligibility": "REFUSED",
+      "image_format": "None. No bundle is built for this model.",
+      "market": "US carriers",
+      "model": "SM-A166U",
+      "unlock_road": "None official: U-suffix US models expose no OEM unlocking toggle and Samsung offers no unlock road. Paid third-party unlock services are outside this package and outside house law — not used, not recommended, not documented as a road.",
+      "warnings": [
+        "knox",
+        "warranty"
+      ]
+    },
+    {
+      "chipset": "NOT-SEATED per model (verify on unit)",
+      "eligibility": "REFUSED",
+      "image_format": "None. No bundle is built for this model.",
+      "market": "US unlocked (carrier-unlocked is not bootloader-unlocked)",
+      "model": "SM-A166U1",
+      "unlock_road": "None official: U1-suffix US models expose no OEM unlocking toggle despite the 'unlocked' retail name, which refers to carrier SIM lock only.",
+      "warnings": [
+        "knox",
+        "warranty"
+      ]
+    },
+    {
+      "chipset": "NOT-SEATED per model (verify on unit)",
+      "eligibility": "REFUSED",
+      "image_format": "None. No bundle is built for this model.",
+      "market": "Canada",
+      "model": "SM-A166W",
+      "unlock_road": "None official: W-suffix Canadian models follow the US rule — no OEM unlocking toggle, no Samsung unlock road.",
+      "warnings": [
+        "knox",
+        "warranty"
+      ]
+    },
+    {
+      "chipset": "NOT-SEATED per model (verify on unit)",
+      "eligibility": "NOT-SEATED",
+      "image_format": "None. No bundle is built for this model.",
+      "market": "China / Hong Kong",
+      "model": "SM-A1660",
+      "unlock_road": "NOT-SEATED: this desk found no verified unlock road for the 0-suffix China/HK model in the sources read 2026-12-22. No bundle until a road is attested on a unit or in Samsung documentation; unknown is not pass.",
+      "warnings": [
+        "knox",
+        "warranty"
+      ]
+    },
+    {
+      "chipset": "NOT-SEATED per model (verify on unit)",
+      "eligibility": "NOT-SEATED",
+      "image_format": "None. No bundle is built for this model.",
+      "market": "South Korea (Galaxy Buddy4, LG Uplus)",
+      "model": "SM-A166L",
+      "unlock_road": "NOT-SEATED: Korean N-suffix models historically unlock, but this L-suffix carrier variant's road was not verified in the sources read 2026-12-22. No bundle until attested; unknown is not pass.",
+      "warnings": [
+        "knox",
+        "warranty"
+      ]
+    }
+  ]
+}

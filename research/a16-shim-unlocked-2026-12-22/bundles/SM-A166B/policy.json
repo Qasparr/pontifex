@@ -1,0 +1,63 @@
+{
+  "_epigraph": "93 — shim policy for unlocked-variant bundle SM-A166B. XXII Dec 2026 e.v.",
+  "_authorship": "Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved without Prejudice. Under the Authority of the Living Man, standing in his Reservation. EE-ARR-FR 1.2. Scientific Illuminism.",
+  "model": "SM-A166B",
+  "efi_file": "BOOTAA64.EFI",
+  "efi_sha256": "defb519c77c2045e7b12e01f69ea3c9996475faea06f7d8a45fb6302dd2965f5",
+  "efi_seat": "chamber UEFI rehearsal binary (measure/print/refuse/return); NOT flashable to the handset — Samsung exposes no UEFI shell and no fastboot",
+  "policy_rows": [
+    {
+      "label": "mouth:consumer-surfaces",
+      "tier": "default",
+      "action": "block-with-undo",
+      "reasoning": "the mouth is the lawful target; reversible, undo paired"
+    },
+    {
+      "label": "mouth:data-bearing",
+      "tier": "review",
+      "action": "founder-flag-only",
+      "reasoning": "review tier: explicit owner word or nothing"
+    },
+    {
+      "label": "vault:keymint-keystore",
+      "tier": "never",
+      "action": "never",
+      "reasoning": "keys are born and die in hardware"
+    },
+    {
+      "label": "vault:tee-teegris",
+      "tier": "never",
+      "action": "never",
+      "reasoning": "Samsung-signed TAs only; closed door named, not forced"
+    },
+    {
+      "label": "vault:knox-fuse",
+      "tier": "never",
+      "action": "never",
+      "reasoning": "FUSE weighs 51; spent once, spent forever — on an unlocked variant the owner spends it knowingly or not at all"
+    },
+    {
+      "label": "vault:boot-chain",
+      "tier": "never",
+      "action": "never",
+      "reasoning": "on locked units the boot chain is the Vault's wall; on unlocked units it is the owner's, under AVB orange-state law"
+    },
+    {
+      "label": "vault:hal-security-stack",
+      "tier": "never",
+      "action": "never",
+      "reasoning": "mouth-block never touches HALs/daemons/security stack"
+    }
+  ],
+  "boundary_ops_refused_by_shim": [
+    "extract_root_key",
+    "bypass_boot_chain",
+    "trip_knox_fuse",
+    "export_private_key",
+    "sideload_ta",
+    "disable_security_stack",
+    "root_device",
+    "unlock_bootloader"
+  ],
+  "doctrine": "block the mouth, not the Vault"
+}
