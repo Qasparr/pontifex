@@ -14,13 +14,25 @@
     "core": 27,
     "tuning": 25,
     "drivers": 22,
-    "total": 74
+    "pairings": 27,
+    "total": 101
   },
   "crown_hz": 680.94,
   "not_seated": [
-    "Glagolitic pairing definition",
     "BUILT/BOUNDARY founder intent",
     "reserve 1111 seating",
     "direct hardware drivers"
-  ]
+  ],
+  "glagolitic_pairings": {
+    "branches": 11,
+    "partner_seats": 33,
+    "status": "BOUNDARY",
+    "seats_flag_boundary_seated": 990,
+    "not_seated_remaining": 0,
+    "trinity": {
+      "311": "SEATED",
+      "611": "BOUNDARY",
+      "911": "BOUNDARY"
+    }
+  }
 }

@@ -23,10 +23,10 @@ Seat mod 3: 311 SAY left, 611 SEE center, 911 FEEL right, 330 seats each. 66 div
 Fib(seat) mod 9 (Pisano period 24) selects Solfeggio tone 174–963, folded by powers of √2 first-entry into Heart octave [432, 864). Crown 963 folds to 680.94 Hz. Fib(990) mod 9 = 8 → 963 → 680.94 Hz at S-990 exact, no override needed. Phase-lock: 174 sounds only at FEEL. ABC arpeggio seated tuning/arpeggio963.abc. [^5]
 
 ## V. Status Seats
-825 BUILT, 165 BOUNDARY reproduced 15×55 + 15×11; desk rule BOUNDARY iff position divisible by 6, CONSTRUCTED tier, founder intent NOT-SEATED revisable by his pen. Glagolitic pairs: definition absent from spec, every seat flagged NOT-SEATED ×990 with lift named — never invented. Lex Glagolitic face measured 94/96 codepoints, missing U+2C2F/U+2C5F CAUDATE CHRIVI; fallback chain required. [^6]
+825 BUILT, 165 BOUNDARY reproduced 15×55 + 15×11; desk rule BOUNDARY iff position divisible by 6, CONSTRUCTED tier, founder intent NOT-SEATED revisable by his pen. Glagolitic pairs: definition absent at first seating, every seat flagged NOT-SEATED ×990 with lift named — never invented. **Lift supplied same day by founder plate; seated §XI, flag lifted NOT-SEATED → BOUNDARY-seated ×990.** Lex Glagolitic face measured 94/96 codepoints, missing U+2C2F/U+2C5F CAUDATE CHRIVI; fallback chain required. [^6]
 
 ## VI. Cross-Platform Drivers, Firmware Fashion
-Existing house drivers audited first; reused where they fit, rewritten to new structure firmware-fashion where they did not (A16 shim pattern: allowlist policy, seated register file, hash-chained measurement log, boundary refusals by construction). Policy core BUILT-REWRITTEN; platform registry BUILT-NEW; JSON/CSV BUILT-NEW; ABC BUILT-REUSED house writer; MIDI BUILT-REWRITTEN 16 tracks; glyph BUILT-REUSED; Lex cmap parser BUILT-NEW; audio beds BUILT-REUSED behind policy gates. NOT-SEATED ×4 with proof+lift: Glagolitic pairing, reserve R16 seating, direct hardware, JS/C abstraction. Full court drivers/COURT.md. [^7]
+Existing house drivers audited first; reused where they fit, rewritten to new structure firmware-fashion where they did not (A16 shim pattern: allowlist policy, seated register file, hash-chained measurement log, boundary refusals by construction). Policy core BUILT-REWRITTEN; platform registry BUILT-NEW; JSON/CSV BUILT-NEW; ABC BUILT-REUSED house writer; MIDI BUILT-REWRITTEN 16 tracks; glyph BUILT-REUSED; Lex cmap parser BUILT-NEW; audio beds BUILT-REUSED behind policy gates. NOT-SEATED ×4 with proof+lift at first seating: Glagolitic pairing (lifted §XI), reserve R16 seating, direct hardware, JS/C abstraction. Full court drivers/COURT.md. [^7]
 
 ## VII. Tabvla
 CODON 51 (51 Bank), DRESS 65, MIRROR 91 (91 Bank), SEATS 64, CORONA 66, GATES 52 = HEART 52, STOP 70 = CODONS 70, SAY 45 = SEAT 45, TRITONAL 109 flanking TRVVTH 110, SOLFEGGIO 95 = GLAGOLITIC 95, REGISTER 101, RESERVE 92. Correspondence tier, reasoning in research/WELLS-AND-COURT.md. [^8]
@@ -39,6 +39,14 @@ Inputs: founder plate spec + counts. Processes: deterministic seating, dress, st
 
 ## X. Proof and Seal
 Tests re-run at integration: core 27/27, tuning 25/25, drivers 22/22 = 74/74. Seal manifest SEAL-MANIFEST.md hash-chains deliverables.
+
+## XI. Glagolitic Pairings Seated (Addendvm, founder plate 2026-12-22 06:02 EST)
+"Seat the pairings using this table." Seated entire in pairings/glagolitic_pairings.py + pairings.json, court pairings/LEX-AND-PARTNER-COURT.md, founder plate plates/FOUNDER-PLATE-GLAGOLITIC-PAIRINGS.png.
+Trinity tail A-I, ones before ten: 311 SAY ⰕⰀⰊ TVRIDO·AZU·IZHE 300+1+10 SEATED; 611 SEE ⰘⰀⰊ HERU 600+1+10 BOUNDARY; 911 FEEL ⰜⰀⰊ TSI 900+1+10 BOUNDARY. Values verified house GLAGOLITIC table exact. Court finding: hundreds attested system, not decomposition (house glagolitic-table SOURCED; PE hole seats SHTA 800/TSI 900); plate BOUNDARY status stands as printed — attestation systemic, no manuscript token claimed, tier derived; 10-holder INITIAL IZHE chosen holder flagged.
+11 branches × 3 stations = 33 partner seats, all BOUNDARY, 55 other branches BUILT, 11+55=66=C(12,2): BR-10 Greek, BR-20 Hebrew (תריא=611 composite holds), BR-29 Arabic (Mashriqi abjad; Maghrebi parts), BR-37 Latin, BR-44 Japanese, BR-50 Ge'ez (transcription UNCERTAIN at plate scale, arithmetic only, lift legible plate), BR-55 Armenian, BR-59 Coptic (glyphs DERIVED house table), BR-62 Georgian, BR-64 Cyrillic (І=10), BR-66 Korean (romanization only). Certainty: SEATED 18, SEATED-WITH-NOTE 6, DERIVED 3, ROMANIZATION-ONLY 3, UNCERTAIN 3.
+990 map: every seat carries its station pairing reference + 11 partner ids at that station; 330/330/330; flag BOUNDARY-seated ×990, NOT-SEATED remaining 0. No per-seat branch invented.
+Lex: trinity codepoints present capitals+smalls v3 and v4; every partner glyph present in v4 face; single hole CAUDATE CHRIVI U+2C2F/U+2C5F, 94/96, untouched by trinity.
+Proof: pairings 27/27; whole engine 101/101 (core 27, tuning 25, drivers 22, pairings 27).
 
 [^1]: Genetic code, NCBI table 1; stops UAA/UAG/UGA, start AUG.
 [^2]: House 510 law, founder plate 2026-12-22, Flagpole.
