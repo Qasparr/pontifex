@@ -1,0 +1,31 @@
+# CoreDNS split horizon, house fix 2026-12-23. Two binds, two views:
+# host loopback sees 127.0.0.1; guest bridge sees 10.77.0.0/24.
+# DoT cert seat NOT-SEATED until issued on device (no key in repo).
+# Authorship: Johnathan 'Qasparr' Monroe, -ARR.
+# All Rights Reserved without Prejudice.
+# Under the Authority of the Living Man, standing in his Reservation.
+axone.me:53 {
+    bind 127.0.0.1
+    file /etc/coredns/axone.me.host.zone
+    log
+    errors
+}
+axone.me:53 {
+    bind 10.77.0.10
+    file /etc/coredns/axone.me.guest.zone
+    log
+    errors
+}
+.:53 {
+    bind 10.77.0.10
+    forward . tls://1.1.1.1 tls://9.9.9.9 {
+        tls_servername cloudflare-dns.com
+        health_check 5s
+    }
+    cache 300
+    log
+}
+tls://.:853 {
+    tls /etc/coredns/dns.axone.me.crt /etc/coredns/dns.axone.me.key
+    forward . 127.0.0.1:53
+}

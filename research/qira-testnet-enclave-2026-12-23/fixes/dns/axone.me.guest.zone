@@ -1,0 +1,28 @@
+; axone.me guest/LAN view — house fix 2026-12-23 (sealed zone kept entire,
+; roadrunner seat preserved). Authorship: Johnathan 'Qasparr' Monroe, -ARR.
+; All Rights Reserved without Prejudice.
+; Under the Authority of the Living Man, standing in his Reservation.
+$ORIGIN axone.me.
+$TTL 60
+@       IN A     10.77.0.11
+@       IN MX 10 mail.axone.me.
+@       IN TXT   "v=spf1 mx -all"
+_dmarc  IN TXT   "v=DMARC1; p=none; rua=mailto:postmaster@axone.me"
+dns     IN A     10.77.0.10
+bleats  IN A     10.77.0.11
+mail    IN A     10.77.0.12
+git     IN A     10.77.0.13
+qira    IN A     10.77.0.14
+resonantia IN A  10.77.0.15
+nas     IN A     10.77.0.16
+tower   IN A     10.77.0.17
+roadrunner IN A  10.77.0.18
+kon77   IN A     10.77.0.2
+node1   IN A     10.77.0.20
+node2   IN A     10.77.0.21
+node3   IN A     10.77.0.22
+node4   IN A     10.77.0.23
+node5   IN A     10.77.0.24
+_qira._tcp IN SRV 0 5 7707 qira.axone.me.
+_imaps._tcp IN SRV 0 1 993 mail.axone.me.
+_submission._tcp IN SRV 0 1 587 mail.axone.me.

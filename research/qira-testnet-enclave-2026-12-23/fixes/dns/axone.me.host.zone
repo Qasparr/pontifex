@@ -1,0 +1,10 @@
+; axone.me HOST view — the split-horizon second zone the sealed set
+; lacked (Slice A row 25). House fix 2026-12-23.
+; Authorship: Johnathan 'Qasparr' Monroe, -ARR.
+; All Rights Reserved without Prejudice.
+; Under the Authority of the Living Man, standing in his Reservation.
+$ORIGIN axone.me.
+$TTL 60
+@       IN A     127.0.0.1
+bleats  IN A     127.0.0.1
+dns     IN A     127.0.0.1

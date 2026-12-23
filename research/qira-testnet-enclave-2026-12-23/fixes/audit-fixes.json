@@ -1,0 +1,73 @@
+{
+  "register": {
+    "entries": 8192,
+    "width": 128,
+    "height": 64,
+    "distinct_colours": 8192,
+    "distinct_codons": 4096,
+    "gate_split": [
+      4096,
+      4096
+    ],
+    "corner_tl": [
+      0,
+      0,
+      0
+    ],
+    "corner_br": [
+      255,
+      255,
+      255
+    ],
+    "colovr_roundtrip_failures": 0,
+    "codon_roundtrip_failures": 0
+  },
+  "field_box": [
+    240,
+    980,
+    2160,
+    2068
+  ],
+  "plates": {
+    "PLATE-III-8192-CODONS-CORRECTED.png": {
+      "bytes": 351328,
+      "sha256": "30cf9b3f237f1358d5f5efb37a8e2b17cfa92b7e87873815826a09322291036b"
+    },
+    "8192_Codons_Colovrs_Plate_128x64.png": {
+      "bytes": 15994,
+      "sha256": "d5539abecc3374c9b0b2bc6a268f526dae5aff68bbbbae4004484984bba75b83"
+    },
+    "WORKING-1-27-HEXAGRAM-TRIFOLD.png": {
+      "bytes": 394389,
+      "sha256": "67a2ba71a7e6f210cdc32e62304a6a2830a8e405d71277eefdb4d9a08888d92b"
+    },
+    "WORKING-2-ENCLAVE-7-4-STACK.png": {
+      "bytes": 406100,
+      "sha256": "0485662b40f659ee598249e47ef6ad07e7ea9ad3b4b51ad6c06505805e1900b2"
+    },
+    "WORKING-3-ENN-TRIUNE-FLOW.png": {
+      "bytes": 379929,
+      "sha256": "13711107e738d9e8f4faff95a7f904eb9de842375d9a3bb11bfc9d4565a648df"
+    },
+    "WORKING-4-EXYNOS1330-DRIVER-MATRIX.png": {
+      "bytes": 449834,
+      "sha256": "3d0a6a127e669248585269742acb43c0459ce281c8365b0f34b47fb7a6ab4b83"
+    },
+    "WORKING-5-KON77-INTEGRATION.png": {
+      "bytes": 381348,
+      "sha256": "1ea20096ecfdda308f5c5c3c7a20155fba7df09c64564cce02378bec5e853bb7"
+    },
+    "WORKING-6-SCALAR-VECTOR-MATRIX.png": {
+      "bytes": 379384,
+      "sha256": "77970139085daf6629f03f62ea9484f6fa2e363dd1c075500f87753709a56082"
+    },
+    "WORKING-7-8192-ON-11CUBED.png": {
+      "bytes": 380296,
+      "sha256": "6480629a972fddd1cbc54e91846b33a933631075f22f2be001c52b0e8353a55e"
+    },
+    "WORKING-8-TRINITY-TRIDECIM-64.png": {
+      "bytes": 394896,
+      "sha256": "001d3a98457a7b93b1d18350a66216255a065ac1b4afb850b821361a1ba93be7"
+    }
+  }
+}
