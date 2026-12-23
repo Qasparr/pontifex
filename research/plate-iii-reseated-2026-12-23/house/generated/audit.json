@@ -1,0 +1,121 @@
+{
+  "register": {
+    "entries": 8192,
+    "width": 128,
+    "height": 64,
+    "distinct_colours": 8192,
+    "distinct_codons": 4096,
+    "gate_split": [
+      4096,
+      4096
+    ],
+    "layout_unique": 8192,
+    "corner_tl": "#000000",
+    "corner_br": "#FFFFFF",
+    "colovr_roundtrip_failures": 0,
+    "codon_roundtrip_failures": 0,
+    "structured_unique": 8192,
+    "fingerprint_unique": 8192,
+    "colovr16_unique": 8192
+  },
+  "ops": {
+    "invert_seated": 8192,
+    "invert_involution_failures": 0,
+    "invert_fixed_points": 0,
+    "gate_toggle_seated": 8192,
+    "swap_rb_seated": 8192,
+    "swap_rb_fixed_points": 512,
+    "rotate_g5_seated": 8192,
+    "cube_roundtrip_failures": 0,
+    "cube_reflect_seated": [
+      7986,
+      8156,
+      8184
+    ],
+    "cube_rotate_seated": 8006,
+    "stratum_sizes_per_anchor": [
+      1331,
+      1331,
+      1331,
+      103
+    ]
+  },
+  "firmware_table": {
+    "entries": 8192,
+    "entry_bytes": 8,
+    "table_bytes": 65536,
+    "colovr16_unique": 8192,
+    "colovr16_pad_bits_always_zero": true,
+    "cell11_max": 1330,
+    "stratum_counts": [
+      2662,
+      2662,
+      2662,
+      206
+    ]
+  },
+  "reseated_plate": {
+    "path": "/home/hatch/workspace/user/files/Meta_AI_MAGVS_Plate_III_Codons_Colovrs_RESEATED_20261223_100532_8_m60m.png",
+    "format_by_magic": "JPEG",
+    "bytes": 475355,
+    "sha256": "8703c3d4ead4a91bb10a10ba576a24f4d4ed3f3adee955efc210bd5f92f16946",
+    "size_px": [
+      1638,
+      2048
+    ],
+    "distinct_whole": 941816,
+    "field_coarse_box": {
+      "box": [
+        164,
+        382,
+        1476,
+        1346
+      ],
+      "mean_abs_error": 2.5093587239583335,
+      "exact_cells": 69,
+      "snap_recovered": 7069,
+      "distinct_sampled": 8192
+    },
+    "field_searched_box": {
+      "box": [
+        164,
+        381,
+        1474,
+        1344
+      ],
+      "mean_abs_error": 2.40869140625,
+      "snap_recovered": 7277
+    }
+  },
+  "lex_caption_coverage": {
+    "face": "LexStellarrvm-Serif.ttf",
+    "cmap_codepoints": 3447,
+    "caption_distinct_chars": 54,
+    "missing": [],
+    "glagolitic_hole_seat": [
+      "U+2C2F",
+      "U+2C5F"
+    ]
+  },
+  "tests": "8/8",
+  "teacher_plate_redo": {
+    "file": "generated/PLATE-III-RESEATED-TEACHER.png",
+    "format": "PNG",
+    "size_px": [
+      2400,
+      3000
+    ],
+    "field_box": [
+      240,
+      980,
+      2160,
+      1940
+    ],
+    "pitch_px": 15,
+    "field_distinct_colours": 8192,
+    "exact_cells": 8192,
+    "bytes": 299225,
+    "sha256": "4e12c7be4a1c79b5c2f55b71043571564adc9acf4c7cc7443be133be81b81371",
+    "pirates_ship_seat": "Detroit Pirate vessel motif, gold line-art brig, drawn house-side"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "8192 Codons Colovrs Register",
+  "house_name": "Tridecim Codon Colovr Register 8192",
+  "version": "1.2-house-reseated",
+  "status": "BUILT arithmetic / HELD correspondence",
+  "binding": "EE-ARR-FR 1.2 (Source-Available, NOT Open-Source)",
+  "invocation": [
+    "All Rights Reserved without Prejudice.",
+    "Under the Authority of the Living Man, standing in his Reservation."
+  ],
+  "functions": [
+    "index_to_codon",
+    "codon_to_index",
+    "index_to_colovr",
+    "colovr_to_index",
+    "index_to_256bit",
+    "plate_render_128x64",
+    "register_audit"
+  ],
+  "functions_seat": "plate_iii_house/register_full.py + fixes_house/register_plate.py, tested",
+  "files": {
+    "8192_Codons_Colovrs_Plate_128x64.png": {
+      "bytes": 15994,
+      "sha256": "d5539abecc3374c9b0b2bc6a268f526dae5aff68bbbbae4004484984bba75b83",
+      "format_by_magic": "PNG",
+      "seat": "house exact raw register field 128x64, 8192 colours"
+    },
+    "Meta_AI_MAGVS_Plate_III_Codons_Colovrs_RESEATED.png": {
+      "bytes": 475355,
+      "sha256": "8703c3d4ead4a91bb10a10ba576a24f4d4ed3f3adee955efc210bd5f92f16946",
+      "format_by_magic": "JPEG",
+      "seat": "reseated plate as received; JPEG by magic, lossy field, snap-recoverable; own seat, seats no prior hash"
+    },
+    "enclave_register_table.h": {
+      "bytes": 303453,
+      "sha256": "cc936b56bf3779358be9428fec896a8d8804a1a2400b83eb6bbbae95c0adab0f",
+      "format_by_magic": "OTHER",
+      "seat": "8192x8B firmware entry table, colovr16=index<<3 house definition"
+    }
+  },
+  "dispositions": [
+    {
+      "seat": "sealed Arsenal plate reference",
+      "sealed": "8192_Codons_Colovrs_Plate_128x64.png 4016 B sha256 d4c07ba990ee0546a43a526e2d9f7500c1e0a2d004d4b7e99bbfe173aa143827 \u2014 file absent, hash matches nothing in sealed set",
+      "verdict": "FAILS, preserved marked; no later plate retroactively verifies it"
+    }
+  ],
+  "lex_glagolitic_hole": [
+    "U+2C2F",
+    "U+2C5F"
+  ]
+}
