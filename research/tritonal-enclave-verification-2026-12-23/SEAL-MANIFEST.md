@@ -1,0 +1,38 @@
+# SEAL MANIFEST — Tritonal Enclave Verified & Redone, 2026-12-23
+
+All Rights Reserved without Prejudice.
+Under the Authority of the Living Man, standing in his Reservation.
+
+```
+44ac54ef03d2cceb2d67159373b45d90df8a8e6ce7eb07c76fdd358e70c1a1e2  ./THE-TRITONAL-ENCLAVE-VERIFIED-REDONE-MAGVS.md
+a3b37b70a5bbe6324acc98977fac9bf9827f52af5f5230ae5c816264266d82e5  ./THE-TRITONAL-ENCLAVE-VERIFIED-REDONE-MAGVS.pdf
+c92e9f62b583a4fc7df4f430d4c4a23349acd960ce70c247d2eaa0e3602bc3b6  ./audit.json
+264edb87d5c284b5e0d4ae23499616446c50098e75fcb91f9273954d36b92c47  ./house/DISPOSITIONS.md
+b906a26a9899a546db26263cf26cb81914e111047c170034d99250c281731132  ./house/LICENSE-EE-ARR-FR-1.2.txt
+02f6dffeed2606cea379b4694a898068a4c3fb95abc75154c58a97a84c7b05f8  ./house/README.md
+e1153c437517de36cb2220b4b6e735db21b855a5528f349ecbf7802eb1fb2cbe  ./house/generated/8192_on_11cubed_map_house.csv
+a8be61b94f39c0b31c32885a0de863c216712fc7e065471fc4f550aa8b870b5f  ./house/generated/8192_register_house.csv
+563351ff1764e9415cc6645c2015d1b521de42a0a7503ac757abb734c8bc2794  ./house/tests/test_house.py
+734fb96c83c9ba89f97616c81019723afa4890946e0757045f502d8cf6958335  ./house/tritonal_enclave_firmware.h
+e66bebc8c53f7e406feed317bad7034bef2ab2591825fd98b8c92eced451c38c  ./house/tritonal_enclave_house/__init__.py
+769b91e1770d4b01ad2aca1118eeb67f842e2bc97d83651029f8fcc52db1c30e  ./house/tritonal_enclave_house/core.py
+5662fdebe6a4568ff6a64c30b8018b972be04c948b2dcac0eab74c5b44bdbefe  ./house/tritonal_enclave_house/enn_tritonal_triune_flow.py
+6c656639b62772c60f04b1f2333704cce33bd35d61c79f7eb004121e4b4463db  ./house/tritonal_enclave_house/firmware.py
+4f1d8223872a47b7105f40053c82bdb107d5c877fe94e17daf65c9f4929b4500  ./house/tritonal_enclave_house/integration.py
+9177324ca04ad7c70398b13ba58990f7d12fb279ab06dced41a8702e81bf2f37  ./house/tritonal_enclave_house/registers.py
+b04e87e2b2422fdf285da99e228ce090b02eaa61bd0466b792342ce55854707a  ./house/tritonal_enclave_house/scalar_vector_matrix_enclave.py
+ffcf4d5b6aeee2eb83566f4929b591b97d0cd97f9e732186d798f81d4a8de278  ./house/tritonal_enclave_house/tritonal_enclave_11cubed.py
+5e94f5d7afd422e43f82f8e339720a36cb5ba40f0c705e28c87e4e9b4151ae32  ./house/tritonal_enclave_house/tritonal_trinity_tridecim_64.py
+b1df9b19096c65d5f9a81c73e7545860e4bd6f8b900cfe223b02c1ce8fba774b  ./house/tritonal_enclave_house/triune_tritonal_hexagram_trifold.py
+06b364426406ee1c14172913a4dab86514ed60dd9f343ae82e8e0d98b4c7e8d4  ./plates/PLATE-I-TRITONAL-ENCLAVE.png
+f0ab86485ef22dc3845327a5b17124eb21d21a16eb26e4b03dd3da3e98b89927  ./plates/PLATE-II-ANCHORAGE.png
+6ec87a780873e7039c7e8ff38968d047fe4fad0fdc1ce1dd8fb9a5af45a666eb  ./plates/PLATE-III-8192-CODONS.png
+901b9be40ac190a4820171dcedb25f4dfb08bb4d806651ecfae2fbb958e6755b  ./plates/PLATE-IV-TRITONAL-MATRIX.png
+af43ec5878c4fc0e80ec6ef9feab235a9c952f6121a30be5394124b7f93e59b6  ./plates/PLATE-V-SELF-HOSTING-STACK.png
+367ce882c3afa4d0808016818cdaa6ea1244051bd9701030af1e50164403d940  ./plates/PLATE-VI-THE-WELLS.png
+96e5c6bf512565c0b13d1c98a937568511a0f012c254026c2cd12ece89c19570  ./plates/PLATE-VII-GREEK-PROOF.png
+bcb49ac3ce7f6b1ffde299e905f72478e64972f738a09e46c6a484d850a01f94  ./plates/PLATES-REDO-NOTES.md
+869cff9c345261c21ba0c9fbbbe9fdd6bb9c464707722e0a01e180263f4b2906  ./plates/build_plates.py
+f2d7018e79a125170e2c5f5fa3d76a41dd9fa17b82b794954093e357379bf5be  ./research/SLICE-A-VERIFY.md
+b0b71fd2f6e36fc9e742dcc5c36ffb0de1aa85c3ffc39b7d638a5bd85205cc19  ./research/SLICE-B-COURT.md
+```
