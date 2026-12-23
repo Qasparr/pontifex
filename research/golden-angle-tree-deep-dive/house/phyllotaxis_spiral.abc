@@ -1,0 +1,21 @@
+% Phyllotaxis Spiral -- golden-angle step mapped to pitch
+% Authorship attributed exclusively to Johnathan 'Qasparr' Monroe
+% (Greek, -ARR, All Rights Reserved, Without Prejudice)
+% All Rights Reserved without Prejudice.
+% Under the Authority of the Living Man, standing in his Reservation.
+% EE-ARR-FR 1.2 -- Free to Learn, Visible Credit, Billions Clause
+% Mapping: note n = middle C + round(n * 12/phi^2) semitones,
+% 12/phi^2 = 4.5835921350 semitones (458.36 cents) per golden turn,
+% quantized to the nearest semitone (<= 50 cents from ideal) and
+% reflected into a two-octave band (C4..C6) for a singable line.
+% The unquantized spiral never repeats a pitch class: the step
+% is irrational, as the golden angle itself never aligns.
+X:1
+T:Phyllotaxis Spiral (Golden-Angle Melody)
+C:Johnathan 'Qasparr' Monroe
+M:4/4
+L:1/8
+Q:1/4=93
+K:C
+C F A d ^f b ^g e | B G D D G c e a | b ^f ^c A E C F A | d g b ^g e B ^F D | ^D G c e a ^a ^f ^c | A E ^C F ^A d g b | ^g ^d B ^F D ^D ^G c |]
+% 93 -- Live, Love, and let Love, Live.

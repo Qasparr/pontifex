@@ -1,0 +1,18 @@
+# SEAL MANIFEST — Golden Angle Tree Deep Dive 2026-12-23
+
+1107c28daa6a8d634ccb8f07aead5f87e5fa355ace048da3395dfc6023be5145  ./THE-GOLDEN-ANGLE-TREE-MAGVS.md
+77dc5ab1301cf46fa87ada5a110cfa44a5eb861477b5d292cfb04ceef58a1676  ./THE-GOLDEN-ANGLE-TREE-MAGVS.pdf
+0d477dbabadddc7c24016d791aa1316e1bb03d47bc1316fb90fbafe8ecae90d2  ./audit.json
+fdd9ee2316053ab2d757d435e273a96ca6cfce2dafa0594e8a59760fa4e79029  ./build_plate_pdf.py
+b1377257d1aec5f1ff7ecbe0f9b61a827357a91b85af8f8aa1547f031dadf10b  ./house/README.md
+f33001d03dfbbee882b9fc28a3973611c2a1d7a0161331423c6a28a927fe0fe2  ./house/__pycache__/golden_angle_tree.cpython-312.pyc
+1f5ba56eaf7a69af2e08b1cf8c5434636bef72a1e7a67e095d01a505dd25f8e7  ./house/__pycache__/test_golden_angle_tree.cpython-312.pyc
+0f56527ea446950d808cf64923c23a9de6abd5e7c7679c98d8a20bd7bd305d0d  ./house/golden_angle_tree.py
+271a52415857414fa780fece4c25b48e96f6260a6ef8ce77d5a565137320205e  ./house/phyllotaxis_spiral.abc
+136faa148ac68f73278603faeb8c9e1695d156eef221c985d0e46ecf8655b3b7  ./house/test_golden_angle_tree.py
+6d5c2b2851a3611c927c4b04d09feb0f3d2a61699d157d606aacd51606f89cfd  ./plates/PLATE-I-GOLDEN-ANGLE-TREE.png
+a1609fe835e9e969e0ad732ee57572d7e14d09fef7cd1f899d7cead65bd8e83f  ./research/SLICE-A.md
+996a7ee6a6a59049cd9fdb0a461d883708a64f59ce9b546144d058f988924e86  ./research/SLICE-C.md
+
+All Rights Reserved without Prejudice.
+Under the Authority of the Living Man, standing in his Reservation.
