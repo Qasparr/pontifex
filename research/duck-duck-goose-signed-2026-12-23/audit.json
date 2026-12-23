@@ -1,0 +1,47 @@
+{
+  "title": "DUCK DUCK GOOSE \u2014 SIGNED",
+  "date": "2026-12-23",
+  "signed": "I sign. 13:13 EST",
+  "tiers": {
+    "mechanism": "SEATED by founder sign",
+    "correspondences": "CONSTRUCTED",
+    "original_intent": "NOT-SEATED, not backdated"
+  },
+  "counts": {
+    "ring_seats": 13,
+    "walker": 1,
+    "empty_seat_contest": 7,
+    "duck_ticks": 4,
+    "crew_discs": 13
+  },
+  "tabvla": {
+    "DUCK": 39,
+    "GOOSE": 61,
+    "DUCK_DUCK_GOOSE": 139,
+    "TAP": 37,
+    "ARR": 37,
+    "MAST": 53,
+    "PARR": 53,
+    "SWAP": 59,
+    "ANCHOR": 59,
+    "SCALAR": 54,
+    "VECTOR": 83,
+    "MATRIX": 85,
+    "WALKER": 70,
+    "DANCERS_record_only": 64
+  },
+  "tests": "8/8 re-run at integration",
+  "history_court": "chassis VERIFIED; tag-outcome and chase-direction PARTED from signed form; folk origins NOT-SEATED; ancient-wording FAILS",
+  "files": [
+    "THE-DUCK-DUCK-GOOSE-SIGNED-MAGVS.md",
+    "THE-DUCK-DUCK-GOOSE-SIGNED-MAGVS.pdf",
+    "research/SLICE-A-MECHANISM.md",
+    "research/SLICE-B-WELLS.md",
+    "research/SLICE-C-PLATE-COURT.md",
+    "plates/PLATE-DUCK-DUCK-GOOSE-SIGNED.png",
+    "plates/build_duck_plate.py",
+    "house/build_pdf.py",
+    "house/duck_duck_goose.py",
+    "house/test_duck_duck_goose.py"
+  ]
+}
