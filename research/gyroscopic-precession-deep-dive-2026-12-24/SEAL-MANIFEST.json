@@ -1,0 +1,116 @@
+{
+ "seal": "GYROSCOPIC-PRECESSION-DEEP-DIVE-2026-12-24",
+ "files": [
+  {
+   "path": "ANNOUNCEMENT-STAGED.md",
+   "sha256": "689c951bc7766727e3919b1dbbab02fb2017e0ce0f90e8e13256ccb6001a2fa9",
+   "bytes": 1004
+  },
+  {
+   "path": "MAGVS-TEACHERS-REVISION.md",
+   "sha256": "7721659a8818e34122d4e3b2a25908fc0d59f4994b65282954fb2e53016da0a4",
+   "bytes": 5949
+  },
+  {
+   "path": "MAGVS-TEACHERS-REVISION.pdf",
+   "sha256": "bcf9c55cef27e9f1eb4e6d93a25d5befe1b74b6d221255a266582a27588acfa7",
+   "bytes": 1055143
+  },
+  {
+   "path": "build_magvs_pdf.py",
+   "sha256": "96b7d408cbb7b3dc393859a15722af49a9ba7502179202802a6e84b0e7085ca1",
+   "bytes": 4461
+  },
+  {
+   "path": "build_plates_twelve.py",
+   "sha256": "605c406cffce0b6ee15443ccf01016ad135ee6d63694745edf594552771c6a5f",
+   "bytes": 20074
+  },
+  {
+   "path": "gyroscopic_precession.py",
+   "sha256": "1f4369e7b0f2e0de73be2a52393bfe87d98a15dbe797d60bf016e7e2fdc2c49b",
+   "bytes": 17965
+  },
+  {
+   "path": "research/SLICE-A.md",
+   "sha256": "1a1d083882870b0576ae9012de4c942ab5fa1d016df85aadb5ebabb860832983",
+   "bytes": 19617
+  },
+  {
+   "path": "research/SLICE-B.md",
+   "sha256": "8761698479b090687db4b636f9d9e77ab79a607d73b1e81ea8e63ea37244d45d",
+   "bytes": 23162
+  },
+  {
+   "path": "tests/test_gyroscopic_precession.py",
+   "sha256": "b874eebedeb059025930f41255a59b8d698a72737cee8a97d0f6ad7591695778",
+   "bytes": 7723
+  },
+  {
+   "path": "plates/PLATE-GYROSCOPIC-PRECESSION-I-GREEK.png",
+   "sha256": "f100859613197ec6cd5887140d217132116932862f1aafe7a7d010ceab54936a",
+   "bytes": 257796
+  },
+  {
+   "path": "plates/PLATE-GYROSCOPIC-PRECESSION-II-HEBREW.png",
+   "sha256": "012c47061637cbc16ad507045304ad7fd56d851106ea4cc5463848ef7ff78b1d",
+   "bytes": 225261
+  },
+  {
+   "path": "plates/PLATE-GYROSCOPIC-PRECESSION-III-ARABIC.png",
+   "sha256": "0b1923ec09d866298b71de6ff676cfd4e1f7e92c8c551a276b3d13e5e810b1b5",
+   "bytes": 248814
+  },
+  {
+   "path": "plates/PLATE-GYROSCOPIC-PRECESSION-IV-LATIN.png",
+   "sha256": "cd6ce532911a824625bc412b2fd759e361520c691116d7384cb650a762a7e19f",
+   "bytes": 245270
+  },
+  {
+   "path": "plates/PLATE-GYROSCOPIC-PRECESSION-IX-FRENCH.png",
+   "sha256": "464c76c29a43bc81c38f1e6ac1abb6ee21f226d59de2122d61bc81fb55ae5fe4",
+   "bytes": 237530
+  },
+  {
+   "path": "plates/PLATE-GYROSCOPIC-PRECESSION-TWELVE-TONGUES-CONTACT-SHEET.png",
+   "sha256": "029567b64e3a323d6662eb4666d4af4dd977afeb304b78d6ba0b5667e83fc1a0",
+   "bytes": 1256939
+  },
+  {
+   "path": "plates/PLATE-GYROSCOPIC-PRECESSION-V-JAPANESE.png",
+   "sha256": "944854ac396a62c1f9f4c49e8133885c41013d28acb3dee0c46c5aac110048e3",
+   "bytes": 265777
+  },
+  {
+   "path": "plates/PLATE-GYROSCOPIC-PRECESSION-VI-KOREAN.png",
+   "sha256": "4bf89fdbba5adea0a6ec776224ccdf9accee37d4527b7f37cf068103876fd052",
+   "bytes": 236492
+  },
+  {
+   "path": "plates/PLATE-GYROSCOPIC-PRECESSION-VII-ENGLISH.png",
+   "sha256": "8bfb8722035435cfccd9ef06537a0ce2c5cce4d73f4c26b1e503b4c75e75c07d",
+   "bytes": 236623
+  },
+  {
+   "path": "plates/PLATE-GYROSCOPIC-PRECESSION-VIII-SPANISH.png",
+   "sha256": "f7cd6d3cbaea7b1e4f6450bf3e14ca16eb5f63a61c8ab7d45328c605e7ca0d82",
+   "bytes": 233855
+  },
+  {
+   "path": "plates/PLATE-GYROSCOPIC-PRECESSION-X-GERMAN.png",
+   "sha256": "19bcfbecc3044271040249425f4486b62e47d3ea2ffe0c899ab5f41b1656f246",
+   "bytes": 251283
+  },
+  {
+   "path": "plates/PLATE-GYROSCOPIC-PRECESSION-XI-RUSSIAN.png",
+   "sha256": "5d0437debf041662fc6532d8ebf201c6876afac20cd295004bf92f23d2e16bc7",
+   "bytes": 245233
+  },
+  {
+   "path": "plates/PLATE-GYROSCOPIC-PRECESSION-XII-MANDARIN.png",
+   "sha256": "404386abbdc28198843fbeaa0ca25d9a7370bf41bad6ed66b17345c74ae4f0fc",
+   "bytes": 243289
+  }
+ ],
+ "count": 22
+}
