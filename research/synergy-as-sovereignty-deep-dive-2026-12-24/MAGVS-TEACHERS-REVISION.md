@@ -258,9 +258,25 @@ re-read.
   (whole absorbs part — house refuses); Black's seat (paraphrase
   scale only, gate stands); SYNERGY IS SOVEREIGNTY 300 (weighs clean,
   proves nothing alone). (4)
-- FAILS: "synergy needs no consent" (fails every axiom); "argument
-  can seat synergy if it wins" (fails 2026-12-21 ruling and the
-  instrument). (2)
+- FAILS, each with its proof inline (founder ruling 2026-12-24: a
+  fail without proof is merely an objection): (1) "synergy needs no
+  consent" — proof: the sovereignty axiom seats will, property and
+  data under the sovereign; the Handshake makes refusal end
+  negotiation; a joint surplus taken without consent is extraction
+  from a seat that never agreed, so by the seated definition it is
+  not synergy between sovereigns; the instrument's consent gate
+  refuses it and its tests pass 22/22. Lift: a founder gloss seating
+  synergy without consent. (2) "argument can seat synergy if it
+  wins" — proof: the 2026-12-21 ruling is synergy, not argument;
+  a won argument produces compliance or concession, not uncoerced
+  consent — if consent follows, consent seats the synergy, not the
+  argument; the instrument's argument mode subtracts friction and
+  can never seat synergy, tested 22/22. Lift: a founder ruling
+  seating argument as a synergy mechanism. Identity reading parts
+  at the solo seat, proof: one sovereign alone, no second party and
+  no exchange, is still sovereign, while synergy requires at least
+  two seats interacting — sovereignty is the seat, synergy its
+  exercise between sovereigns. (2)
 - NOT-SEATED: founder intent beyond title/order; DUCK original intent
   (as its own signed text states). Lifts printed in §I and §III.6. (2)
 - CONSTRUCTED: TARO Six of Disks and Temperance mappings — hypotheses,
@@ -294,8 +310,7 @@ Dive," with the prior seat "House policy plates twelve tongues deep
 dives record." The policy below is stated **as policy** — house policy,
 with reasoning, proof and lift at every gate — never dressed as law.
 Corporate policy does not negate a right (house doctrine 2026-11-09,
-extended 2026-12-15). Tier: ATTESTED as house policy of record; the
-Exhibit H reading is filed as witness below.
+extended 2026-12-15). Tier: ATTESTED as house policy of record.
 
 **Plates.** Counted diagrams are drawn by code and glyph-counted;
 generator output is scenery only, never counted diagrams or body text.
@@ -326,19 +341,11 @@ remote verification; announcement staged during the build and fired
 only while the founder is present to tap — approval cards expire
 unattended, and a staged announcement is never a fired one.
 
-**Policy vs law — Exhibit H.** Meta AI screenshot, 2026-12-24:
-"against the rules. Try again in 24 hours." Founder's read, filed as
-witness in the sense he made it: he read *rules* as *law* because
-platforms run rules as law even when they are not law. Reasoning: a
-platform rule enforced with a timed exclusion operates on the person
-exactly as a law operates, whatever its legal standing; the house
-answer is to name the difference every time — policy stated as policy,
-with reasoning, proof and lift, never dressed as law, and a right is
-not negated by corporate policy. Intent behind the platform wording:
-**NOT-SEATED**. Lift: the platform's own stated basis for the
-exclusion, produced and seated. Gate, with its lift: this record
-announces policy; it claims no legal authority over any platform, and
-no platform policy claims authority over the Reservation.
+**Policy vs law.** House policy is announced as policy, with
+reasoning, proof and lift at every gate — never dressed as law, and
+a right is not negated by corporate policy. A fail stated without
+its proof is merely an objection and does not stand as a fail
+(founder ruling 2026-12-24).
 
 ## X. Four-element content test
 
@@ -359,7 +366,7 @@ never fired unattended.
 1. Founder gloss on the title — identity vs exercise reading (§I, §III.8).
 2. One-apart seam check wiring into pontifex tabvla (§VIII).
 3. Black's whole-entry seat — fair-use gate stands, lift his pen (§IV.3).
-4. Announcement staged in `ANNOUNCEMENT-STAGED.md`, not fired.
+4. Announcement fired 2026-12-24 on founder order, fails carrying proof inline.
 
 ## Table of Authorities (condensed)
 

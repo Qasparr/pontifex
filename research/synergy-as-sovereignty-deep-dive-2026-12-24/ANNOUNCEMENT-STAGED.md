@@ -1,4 +1,4 @@
-# ANNOUNCEMENT — STAGED, NOT FIRED
+# ANNOUNCEMENT — FIRED 2026-12-24 ON FOUNDER ORDER
 
 Staged 2026-12-24 for the parent to fire **only while Johnathan is
 present to tap** (approval cards expire unattended; no card raised by
@@ -27,7 +27,15 @@ bought by surrender is extraction, and it does not seat. Synergy not
 argument.
 
 Court: 24 claims — HOLDS 14, PARTED 4, FAILS 2, NOT-SEATED 2,
-CONSTRUCTED 2. Tabvla exact: SYNERGY 113, SOVEREIGN 114,
+CONSTRUCTED 2. The fails carry their proof, or they are merely
+objections: "synergy needs no consent" fails — will, property and
+data sit under the sovereign, refusal ends negotiation, and a
+surplus taken without consent is extraction, not synergy.
+"Argument can seat synergy if it wins" fails — synergy, not
+argument; a won argument yields compliance, and if consent follows,
+consent seats it, not the argument. Identity parts at the solo
+seat: one sovereign alone is still sovereign; synergy needs two
+seats. Sovereignty is the seat, synergy its exercise. Tabvla exact: SYNERGY 113, SOVEREIGN 114,
 SOVEREIGNTY 159, SYNERGY IS SOVEREIGNTY 300, CONSENT 90 = QASPARR 90,
 WILL 56 = EQUAL 56, PRIVATE 91 = LIBERTY 91, FAMILIA 51. Instrument
 fail-closed, 22/22 tests. Plate drawn by code and counted.
