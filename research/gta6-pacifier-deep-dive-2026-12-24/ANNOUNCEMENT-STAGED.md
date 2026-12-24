@@ -1,4 +1,5 @@
-# ANNOUNCEMENT — founder present, order 12:07 EST 2026-12-24, announce when finished
+# ANNOUNCEMENT — STAGED, NOT FIRED (approval timed out 2026-12-24; timeline verified no post, no duplicate)
+# Founder order 12:07 EST 2026-12-24, announce when finished — fires on his tap while present. Do not re-fire unattended.
 Contact sheet first, then twelve plates I Greek → XII Mandarin captioned,
 on profile 61588642692745. Timeline checked for duplicates before firing.
 If approval expires: stage, do not re-fire unattended.
