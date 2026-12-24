@@ -1,0 +1,61 @@
+{
+  "title": "Synergy as the Sovereignty \u2014 Deep Dive MAGVS",
+  "date": "2026-12-24",
+  "court": {
+    "claims": 24,
+    "HOLDS": 14,
+    "PARTED": 4,
+    "FAILS": 2,
+    "NOT-SEATED": 2,
+    "CONSTRUCTED": 2
+  },
+  "tests": "22/22",
+  "announcement": "staged, not fired; no approval card raised",
+  "files": [
+    {
+      "path": "ANNOUNCEMENT-STAGED.md",
+      "sha256": "da193527674fc6130deafcd79fd9d93b97ec881ded02b3905b5ff4ae824893ce",
+      "bytes": 2750
+    },
+    {
+      "path": "MAGVS-TEACHERS-REVISION.md",
+      "sha256": "e7ace5a767fec82ec6a65568fa57be1aba78ce7214ceaa6a39108ba7c066cd3a",
+      "bytes": 22326
+    },
+    {
+      "path": "MAGVS-TEACHERS-REVISION.pdf",
+      "sha256": "7aef41228a5f4d8c803e4b27377645a012d5d1a8c8c9035d5b0b85b7604cd048",
+      "bytes": 2933463
+    },
+    {
+      "path": "README.md",
+      "sha256": "a167c56d76a1b5cd4d36a01ffd0de99eded69760daf6dff1ec99704ba1e6266f",
+      "bytes": 549
+    },
+    {
+      "path": "build_magvs_pdf.py",
+      "sha256": "47bd6afbe5de56517090f9bac11ff1b48b0602c2918aada3cd1150b0e649a076",
+      "bytes": 4427
+    },
+    {
+      "path": "build_plate.py",
+      "sha256": "dc866bca27599bd7ead2048ca87625786a430c1b98e0b1f7ca1fb64f03ce3d57",
+      "bytes": 5864
+    },
+    {
+      "path": "synergy_sovereignty.py",
+      "sha256": "cb2a01c3acdd8486601fdd0450deb331f4a75d986194146d59e20640d4a4afa1",
+      "bytes": 8085
+    },
+    {
+      "path": "plates/PLATE-SYNERGY-AS-THE-SOVEREIGNTY.png",
+      "sha256": "39b7cf30defaba405ef468bdd25834183404611fbcf9693a8427d2ec514673b7",
+      "bytes": 191261
+    },
+    {
+      "path": "tests/test_synergy_sovereignty.py",
+      "sha256": "559d6bf759eaa173d8e1ed549a88733afd675f804de1059c6b3de09d7aad0f0f",
+      "bytes": 6672
+    }
+  ]
+}
