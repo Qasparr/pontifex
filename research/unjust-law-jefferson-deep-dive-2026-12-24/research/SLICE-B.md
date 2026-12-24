@@ -254,7 +254,7 @@ only while Johnathan is present to tap.
 
 ## II. Court of Claims
 
-### Claim 1 — "Laws of man mean nothing," read literally and universally
+### Claim 1 — "Laws of man mean nothing" (as printed; literature is read literally)
 **Verdict: FAILS (proof + lift printed).**
 - **Proof:** (a) Aquinas — the tradition's own architect — holds unjust
   law *retains* law-character from authority and may bind practically to
@@ -263,10 +263,15 @@ only while Johnathan is present to tap.
   judges bound thereby. (c) Romans 13 / Qur'an 4:59 print an obedience
   presumption. A universal "mean nothing" is contradicted inside every
   well that supposedly supports it.
-- **Lift:** Restate as natural-law supremacy — *unjust* human law does not
-  bind in conscience and is no true law in the focal sense, while just
-  human law declares/enforces natural right (Jefferson). That restatement
-  HOLDS across wells 1, 2, 4, 7, 8, 12, 13.
+- **Correction (2026-12-24, founder):** "Fails if read literally is
+  literally a failure itself. Because all literature is read literally."
+  The literal seat is the seat; the earlier lift-by-restatement hedged
+  this verdict and is withdrawn, marked here, not vanished.
+- **Different claim, own seat:** natural-law supremacy — *unjust* human
+  law does not bind in conscience and is no true law in the focal sense,
+  while just human law declares/enforces natural right (Jefferson).
+  That claim HOLDS across wells 1, 2, 4, 7, 8, 12, 13. It does not
+  rescue Claim 1 and does not lift its FAIL.
 - **Falsifier of this FAIL:** a primary text in any well denying *just*
   human law all force. None found.
 
@@ -312,7 +317,7 @@ and a command to do injustice does not bind.** They part at three
 coordinates: (1) remedy — conscience (Thoreau) vs method (King) vs
 institutions (Founders) vs measure/timing (I Ching); (2) obligation vs
 right (Claim 2 boundary); (3) mechanism — natural law supreme in
-conscience, positive law supreme in court (Claim 1 lift). No well seated
+conscience, positive law supreme in court (Claim 1's different-claim seat). No well seated
 here supports literal universal nullity of human law.
 
 ---
