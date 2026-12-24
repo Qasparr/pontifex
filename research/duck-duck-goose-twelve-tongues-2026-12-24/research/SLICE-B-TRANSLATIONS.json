@@ -1,0 +1,543 @@
+{
+  "meta": {
+    "slice": "B — translations only",
+    "date": "2026-12-24",
+    "tier": "CONSTRUCTED desk translations",
+    "panel": "1600x2000 per tongue panel; short lines, 8 body lines max",
+    "order": [
+      "I Greek",
+      "II Hebrew",
+      "III Arabic",
+      "IV Latin",
+      "V Japanese",
+      "VI Korean",
+      "VII English",
+      "VIII Spanish",
+      "IX French",
+      "X German",
+      "XI Russian",
+      "XII Mandarin"
+    ],
+    "invariants": {
+      "plate1": [
+        "QASPARR",
+        "DUCK DUCK GOOSE (bound sequence)",
+        "0-12",
+        "13",
+        "DUCK39",
+        "GOOSE61",
+        "TAP37",
+        "MAST53",
+        "SWAP59"
+      ],
+      "plate2": [
+        "QASPARR",
+        "SYNERGY113",
+        "SOVEREIGN114",
+        "CONSENT90=QASPARR"
+      ]
+    },
+    "notes": [
+      "Latin inscriptional V for U; U appears only inside invariant tokens.",
+      "Hebrew and Arabic are RTL; invariant Latin/number lines are LTR islands.",
+      "Translated duck/goose titles are literal calques unless reasoning says otherwise; the bound sequence DUCK DUCK GOOSE is printed invariant in every subtitle/title.",
+      "NOT-SEATED kept invariant on Plate 1 footers (house tier term).",
+      "Oz×Duty kept invariant on Plate 2."
+    ],
+    "approval": "STAGED FOR APPROVAL — not posted, not pushed, no approval card raised by this slice."
+  },
+  "plates": [
+    {
+      "id": "plate-1-duck-duck-goose-signed",
+      "name": "DUCK DUCK GOOSE — SIGNED (mechanism plate)",
+      "tongues": [
+        {
+          "seat": "I",
+          "tongue": "Greek",
+          "code": "el",
+          "dir": "ltr",
+          "title": "Πάπια Πάπια Χήνα — Υπογεγραμμένο",
+          "subtitle": "Ο υπογεγραμμένος μηχανισμός • «DUCK DUCK GOOSE» δεσμευμένη ακολουθία",
+          "body": [
+            "Δακτύλιος: θέσεις 0–12, δεκατρείς θέσεις.",
+            "Περιπατητής 13, η Άγκυρα, απ' έξω.",
+            "Πάπια: άγγιγμα περάσματος, καμία αλλαγή.",
+            "Χήνα: ο εκλεγμένος σηκώνεται, αρχίζει η καταδίωξη.",
+            "Κενή θέση: διεκδίκηση έναντι αγγίγματος.",
+            "Ο ηττημένος περπατά· οι ρόλοι αλλάζουν.",
+            "DUCK39 • GOOSE61 • TAP37",
+            "MAST53 • SWAP59 • QASPARR"
+          ],
+          "footer": "Υπογραφή 2026-12-23 • αρχική πρόθεση: NOT-SEATED",
+          "reasoning": "πάπια/χήνα = ordinary duck/goose, literal calque of the bound sequence, no native game name claimed. συνέργεια is the native root word (syn- + ergon), so synergy needs no loan; κυριαρχία = sovereignty/dominion, κυρίαρχος the sovereign person. αφέντης = master/overlord for 'no master'."
+        },
+        {
+          "seat": "II",
+          "tongue": "Hebrew",
+          "code": "he",
+          "dir": "rtl",
+          "title": "ברווז ברווז אווז — חתום",
+          "subtitle": "המנגנון החתום • «DUCK DUCK GOOSE» רצף כבול",
+          "body": [
+            "טבעת: מושבים 0–12, שלושה־עשר מושבים.",
+            "ההולך 13, העוגן, מחוץ לטבעת.",
+            "ברווז: נגיעת מעבר, דבר אינו משתנה.",
+            "אווז: הנבחר קם, המרדף מתחיל.",
+            "מושב ריק: תביעה מול נגיעה.",
+            "המפסיד הולך; התפקידים מתחלפים.",
+            "DUCK39 • GOOSE61 • TAP37",
+            "MAST53 • SWAP59 • QASPARR"
+          ],
+          "footer": "נחתם 2026-12-23 • הכוונה המקורית: NOT-SEATED",
+          "reasoning": "ברווז/אווז = duck/goose, literal calque; no traditional Hebrew game name claimed. סינרגיה is the established loan; ריבונות = sovereignty, ריבון = sovereign. הסכמה = consent/agreement. RTL: render right-to-left; invariant Latin/number lines stay LTR islands."
+        },
+        {
+          "seat": "III",
+          "tongue": "Arabic",
+          "code": "ar",
+          "dir": "rtl",
+          "title": "بطة بطة إوزة — موقَّع",
+          "subtitle": "الآلية الموقَّعة • «DUCK DUCK GOOSE» تسلسل مربوط",
+          "body": [
+            "حلقة: مقاعد 0–12، ثلاثة عشر مقعدًا.",
+            "الماشي 13، المرساة، خارج الحلقة.",
+            "بطة: لمسة مرور، لا شيء يتغيّر.",
+            "إوزة: ينهض المختار، تبدأ المطاردة.",
+            "المقعد الخالي: مطالبة في وجه لمسة.",
+            "الخاسر يمشي؛ تتبدّل الأدوار.",
+            "DUCK39 • GOOSE61 • TAP37",
+            "MAST53 • SWAP59 • QASPARR"
+          ],
+          "footer": "وُقّع 2026-12-23 • القصد الأصلي: NOT-SEATED",
+          "reasoning": "بطة/إوزة = duck/goose (feminine forms as commonly cited), literal calque; no native game name claimed. التآزر = synergy/mutual support, native word preferred over loan سينرجي; السيادة = sovereignty, الرضا = consent (willing acceptance, stronger than mere permission). لا سيّد فوق سيّد = 'no master over a master', carries the peer seat. RTL shaping required; invariants are LTR islands."
+        },
+        {
+          "seat": "IV",
+          "tongue": "Latin",
+          "code": "la",
+          "dir": "ltr",
+          "title": "ANAS ANAS ANSER — SVBSCRIPTVM",
+          "subtitle": "MACHINA SVBSCRIPTA • «DUCK DUCK GOOSE» SEQVENTIA VINCTA",
+          "body": [
+            "CIRCVLVS: SEDES 0–12, TREDECIM SEDES.",
+            "AMBVLATOR 13, ANCORA, EXTRA CIRCVLVM.",
+            "ANAS: TACTVS TRANSIT, NIHIL MVTATVR.",
+            "ANSER: ELECTVS SVRGIT, INSECVTIO INCIPIT.",
+            "SEDES VACVA: VINDICATIO CONTRA TACTVM.",
+            "VICTVS AMBVLAT; PARTES MVTANTVR.",
+            "DUCK39 • GOOSE61 • TAP37",
+            "MAST53 • SWAP59 • QASPARR"
+          ],
+          "footer": "SVBSCRIPTVM 2026-12-23 • INTENTIO PRIMA: NOT-SEATED",
+          "reasoning": "ANAS/ANSER = duck/goose in classical Latin, literal calque. Inscriptional orthography throughout: V for U (CIRCVLVS, SVBSCRIPTVM, VT), I for J; the only U on either Latin panel sits inside invariant tokens (DUCK, Oz×Duty), exempt by the invariant rule. SVPREMA POTESTAS = supreme power for sovereignty; CONSENSV (ablative) = by consent; DOMINVS = master."
+        },
+        {
+          "seat": "V",
+          "tongue": "Japanese",
+          "code": "ja",
+          "dir": "ltr",
+          "title": "アヒル アヒル ガチョウ — 署名済み",
+          "subtitle": "署名された仕組み • «DUCK DUCK GOOSE» 結ばれた列",
+          "body": [
+            "輪：席は0–12、十三席。",
+            "歩く者13、アンカーは輪の外。",
+            "アヒル：通過のタップ、変化なし。",
+            "ガチョウ：選ばれた者が立ち、追跡開始。",
+            "空席：確保かタッチか。",
+            "敗者が歩く。役割は交代する。",
+            "DUCK39 • GOOSE61 • TAP37",
+            "MAST53 • SWAP59 • QASPARR"
+          ],
+          "footer": "2026-12-23署名 • 当初の意図はNOT-SEATED",
+          "reasoning": "アヒル = domestic duck, ガチョウ = goose; literal calque, no native game name claimed (Japanese circle-tag analogues exist but are not equated here). シナジー is the standard loan for synergy; 主権 = sovereignty, 主権者 = sovereign. 主人はなし = 'no master'."
+        },
+        {
+          "seat": "VI",
+          "tongue": "Korean",
+          "code": "ko",
+          "dir": "ltr",
+          "title": "오리 오리 거위 — 서명됨",
+          "subtitle": "서명된 메커니즘 • «DUCK DUCK GOOSE» 묶인 순서",
+          "body": [
+            "고리: 자리 0–12, 열세 자리.",
+            "걷는 이 13, 앵커는 고리 밖에.",
+            "오리: 지나가는 탭, 변화 없음.",
+            "거위: 선택된 이가 일어서고 추격 시작.",
+            "빈자리: 차지하기 대 태그.",
+            "진 사람이 걷는다; 역할이 바뀐다.",
+            "DUCK39 • GOOSE61 • TAP37",
+            "MAST53 • SWAP59 • QASPARR"
+          ],
+          "footer": "2026-12-23 서명 • 원래 의도는 NOT-SEATED",
+          "reasoning": "오리/거위 = duck/goose, literal calque; no native game name claimed. 시너지 is the standard loan; 주권 = sovereignty, 동의 = consent. 주인은 없다 = 'there is no master'."
+        },
+        {
+          "seat": "VII",
+          "tongue": "English",
+          "code": "en",
+          "dir": "ltr",
+          "title": "DUCK DUCK GOOSE — SIGNED",
+          "subtitle": "The signed mechanism • bound sequence, never DUCK alone",
+          "body": [
+            "Ring: seats 0–12, thirteen seats.",
+            "Walker 13, the Anchor, outside.",
+            "DUCK: pass tap, nothing changes.",
+            "GOOSE: the chosen rises, chase begins.",
+            "Empty seat: claim against tag.",
+            "Loser walks; roles swap, persons kept.",
+            "DUCK39 • GOOSE61 • TAP37",
+            "MAST53 • SWAP59 • QASPARR"
+          ],
+          "footer": "Signed 2026-12-23 • original intent: NOT-SEATED",
+          "reasoning": "Source tongue and canonical wording for both plates. Gray Duck is the attested regional variant (Minnesota and some Wisconsin, in print by Foster and Headley 1936, per the signed MAGVS history court) — named here as variant, not seated on the plate face. DUCK seats bound to the full sequence, never standalone."
+        },
+        {
+          "seat": "VIII",
+          "tongue": "Spanish",
+          "code": "es",
+          "dir": "ltr",
+          "title": "Pato Pato Ganso — Firmado",
+          "subtitle": "El mecanismo firmado • «DUCK DUCK GOOSE», secuencia ligada",
+          "body": [
+            "Anillo: asientos 0–12, trece asientos.",
+            "Caminante 13, el Ancla, fuera del anillo.",
+            "Pato: toque de paso, nada cambia.",
+            "Ganso: el elegido se levanta; empieza la persecución.",
+            "Asiento vacío: reclamar contra tocar.",
+            "El perdedor camina; los roles se intercambian.",
+            "DUCK39 • GOOSE61 • TAP37",
+            "MAST53 • SWAP59 • QASPARR"
+          ],
+          "footer": "Firmado 2026-12-23 • intención original: NOT-SEATED",
+          "reasoning": "pato/ganso = duck/goose; 'pato, pato, ganso' is the literal Spanish rendering in common classroom use, seated here as calque, not claimed as a traditional native game name. sinergia/soberanía/consentimiento are the standard terms; sin amo = without a master."
+        },
+        {
+          "seat": "IX",
+          "tongue": "French",
+          "code": "fr",
+          "dir": "ltr",
+          "title": "Canard Canard Oie — Signé",
+          "subtitle": "Le mécanisme signé • «DUCK DUCK GOOSE», suite liée",
+          "body": [
+            "Anneau : sièges 0–12, treize sièges.",
+            "Marcheur 13, l'Ancre, hors de l'anneau.",
+            "Canard : touche de passage, rien ne change.",
+            "Oie : l'élu se lève, la poursuite commence.",
+            "Siège vide : revendiquer contre toucher.",
+            "Le perdant marche ; les rôles s'échangent.",
+            "DUCK39 • GOOSE61 • TAP37",
+            "MAST53 • SWAP59 • QASPARR"
+          ],
+          "footer": "Signé le 2026-12-23 • intention première : NOT-SEATED",
+          "reasoning": "canard/oie = duck/goose, literal calque; no native game name claimed (French circle-tapping analogues are NOT-SEATED as equivalents here). synergie/souveraineté/consentement standard; aucun maître = no master. French spacing before ':' and ';' kept."
+        },
+        {
+          "seat": "X",
+          "tongue": "German",
+          "code": "de",
+          "dir": "ltr",
+          "title": "Ente Ente Gans — Unterschrieben",
+          "subtitle": "Der unterschriebene Mechanismus • «DUCK DUCK GOOSE», gebundene Folge",
+          "body": [
+            "Ring: Sitze 0–12, dreizehn Sitze.",
+            "Geher 13, der Anker, außerhalb des Rings.",
+            "Ente: Vorbeigeh-Tipp, nichts ändert sich.",
+            "Gans: Der Gewählte steht auf, die Jagd beginnt.",
+            "Leerer Sitz: Beanspruchen gegen Berühren.",
+            "Der Verlierer geht; die Rollen tauschen.",
+            "DUCK39 • GOOSE61 • TAP37",
+            "MAST53 • SWAP59 • QASPARR"
+          ],
+          "footer": "Unterschrieben 2026-12-23 • ursprüngliche Absicht: NOT-SEATED",
+          "reasoning": "Ente/Gans = duck/goose, literal calque; no native game name claimed (German circle-game analogues NOT-SEATED as equivalents). Synergie/Souveränität/Zustimmung standard; kein Herr = no master. Geher coined plainly for walker to keep the line short."
+        },
+        {
+          "seat": "XI",
+          "tongue": "Russian",
+          "code": "ru",
+          "dir": "ltr",
+          "title": "Утка Утка Гусь — Подписано",
+          "subtitle": "Подписанный механизм • «DUCK DUCK GOOSE», связанная последовательность",
+          "body": [
+            "Кольцо: места 0–12, тринадцать мест.",
+            "Идущий 13, Якорь, вне кольца.",
+            "Утка: проходное касание, ничего не меняется.",
+            "Гусь: избранный встаёт, начинается погоня.",
+            "Пустое место: занять против касания.",
+            "Проигравший идёт; роли меняются.",
+            "DUCK39 • GOOSE61 • TAP37",
+            "MAST53 • SWAP59 • QASPARR"
+          ],
+          "footer": "Подписано 2026-12-23 • первоначальный замысел: NOT-SEATED",
+          "reasoning": "утка/гусь = duck/goose, literal calque; no native game name claimed. синергия is the standard loan; суверенитет = sovereignty, согласие = consent. нет господина = there is no master."
+        },
+        {
+          "seat": "XII",
+          "tongue": "Mandarin",
+          "code": "zh",
+          "dir": "ltr",
+          "title": "鸭子 鸭子 鹅 — 已签署",
+          "subtitle": "已签署的机制 • «DUCK DUCK GOOSE» 绑定的序列",
+          "body": [
+            "圆圈：座位0–12，共十三个座位。",
+            "行走者13，锚，在圈外。",
+            "鸭子：经过的一拍，什么都不变。",
+            "鹅：被选者起身，追逐开始。",
+            "空座位：抢座对拍到。",
+            "输者行走；角色互换。",
+            "DUCK39 • GOOSE61 • TAP37",
+            "MAST53 • SWAP59 • QASPARR"
+          ],
+          "footer": "2026-12-23签署 • 原初意图：NOT-SEATED",
+          "reasoning": "鸭子/鹅 = duck/goose, literal calque in Simplified characters; no native game name claimed. 协同 = synergy/coordination (native compound, preferred over loan), 主权 = sovereignty, 同意 = consent. 没有主人 = there is no master."
+        }
+      ]
+    },
+    {
+      "id": "plate-2-synergy-as-the-sovereignty",
+      "name": "SYNERGY AS THE SOVEREIGNTY",
+      "tongues": [
+        {
+          "seat": "I",
+          "tongue": "Greek",
+          "code": "el",
+          "dir": "ltr",
+          "title": "Η Συνέργεια ως Κυριαρχία",
+          "subtitle": "Η κυριαρχία είναι η θέση· η συνέργεια, η κοινή της άσκηση",
+          "body": [
+            "Ένας κυρίαρχος μόνος: κυριαρχία ολόκληρη.",
+            "Μαζί με συναίνεση: γεννιέται πλεόνασμα.",
+            "Καθένας κρατά θέληση, ιδιοκτησία, δεδομένα.",
+            "Κάθε δικαίωμα φέρει το καθήκον του: Oz×Duty.",
+            "Η άρνηση λήγει τη διαπραγμάτευση. Κανένας αφέντης.",
+            "Το δημόσιο είναι δημόσιο. Το ιδιωτικό, ιδιωτικό.",
+            "SYNERGY113 • SOVEREIGN114",
+            "CONSENT90 = QASPARR (90)"
+          ],
+          "footer": "Συνέργεια, όχι αντιπαράθεση • απόδειξη, σφραγίδα, συμφωνία",
+          "reasoning": "πάπια/χήνα = ordinary duck/goose, literal calque of the bound sequence, no native game name claimed. συνέργεια is the native root word (syn- + ergon), so synergy needs no loan; κυριαρχία = sovereignty/dominion, κυρίαρχος the sovereign person. αφέντης = master/overlord for 'no master'."
+        },
+        {
+          "seat": "II",
+          "tongue": "Hebrew",
+          "code": "he",
+          "dir": "rtl",
+          "title": "הסינרגיה כריבונות",
+          "subtitle": "הריבונות היא המושב; הסינרגיה היא מימושה המשותף",
+          "body": [
+            "ריבון אחד לבדו: ריבונות שלמה.",
+            "יחד בהסכמה: נולד עודף.",
+            "כל אחד שומר רצון, רכוש, נתונים.",
+            "כל זכות נושאת את חובתה: Oz×Duty.",
+            "סירוב מסיים משא ומתן. אין אדון.",
+            "הציבורי ציבורי. הפרטי פרטי.",
+            "SYNERGY113 • SOVEREIGN114",
+            "CONSENT90 = QASPARR (90)"
+          ],
+          "footer": "סינרגיה, לא ויכוח • הוכחה, חותם, עסקה",
+          "reasoning": "ברווז/אווז = duck/goose, literal calque; no traditional Hebrew game name claimed. סינרגיה is the established loan; ריבונות = sovereignty, ריבון = sovereign. הסכמה = consent/agreement. RTL: render right-to-left; invariant Latin/number lines stay LTR islands."
+        },
+        {
+          "seat": "III",
+          "tongue": "Arabic",
+          "code": "ar",
+          "dir": "rtl",
+          "title": "التآزر بوصفه السيادة",
+          "subtitle": "السيادة هي المقعد؛ والتآزر ممارستها المشتركة",
+          "body": [
+            "سيّد واحد وحده: سيادة كاملة.",
+            "معًا بالرضا: يولد فائض.",
+            "كلٌّ يحتفظ بالإرادة والملك والبيانات.",
+            "كل حقّ يحمل واجبه: Oz×Duty.",
+            "الرفض ينهي التفاوض. لا سيّد فوق سيّد.",
+            "العام عام. والخاص خاص.",
+            "SYNERGY113 • SOVEREIGN114",
+            "CONSENT90 = QASPARR (90)"
+          ],
+          "footer": "تآزر، لا جدال • برهان، ختم، اتفاق",
+          "reasoning": "بطة/إوزة = duck/goose (feminine forms as commonly cited), literal calque; no native game name claimed. التآزر = synergy/mutual support, native word preferred over loan سينرجي; السيادة = sovereignty, الرضا = consent (willing acceptance, stronger than mere permission). لا سيّد فوق سيّد = 'no master over a master', carries the peer seat. RTL shaping required; invariants are LTR islands."
+        },
+        {
+          "seat": "IV",
+          "tongue": "Latin",
+          "code": "la",
+          "dir": "ltr",
+          "title": "SYNERGIA VT SVPREMA POTESTAS",
+          "subtitle": "POTESTAS SEDES EST; SYNERGIA, EIVS EXERCITIVM COMMVNE",
+          "body": [
+            "VNVS SVPREMVS SOLVS: POTESTAS INTEGRA.",
+            "SIMVL CONSENSV: ABVNDANTIA NASCITVR.",
+            "QVISQVE VOLVNTATEM, PROPRIETATEM, DATA SERVAT.",
+            "OMNE IVS OFFICIVM SVVM FERT: Oz×Duty.",
+            "RECVSATIO NEGOTIVM FINIT. NVLLVS DOMINVS.",
+            "PVBLICVM PVBLICVM EST. PRIVATVM PRIVATVM.",
+            "SYNERGY113 • SOVEREIGN114",
+            "CONSENT90 = QASPARR (90)"
+          ],
+          "footer": "SYNERGIA, NON CONTENTIO • PROBATIO, SIGILLVM, PACTVM",
+          "reasoning": "ANAS/ANSER = duck/goose in classical Latin, literal calque. Inscriptional orthography throughout: V for U (CIRCVLVS, SVBSCRIPTVM, VT), I for J; the only U on either Latin panel sits inside invariant tokens (DUCK, Oz×Duty), exempt by the invariant rule. SVPREMA POTESTAS = supreme power for sovereignty; CONSENSV (ablative) = by consent; DOMINVS = master."
+        },
+        {
+          "seat": "V",
+          "tongue": "Japanese",
+          "code": "ja",
+          "dir": "ltr",
+          "title": "主権としてのシナジー",
+          "subtitle": "主権は席。シナジーはその共同の行使",
+          "body": [
+            "一人の主権者だけでも、主権は完全。",
+            "同意して共にあれば、余剰が生まれる。",
+            "各人が意志・財産・データを保持する。",
+            "すべての権利は義務を伴う：Oz×Duty。",
+            "拒否で交渉は終わる。主人はなし。",
+            "公のものは公に、私のものは私に。",
+            "SYNERGY113 • SOVEREIGN114",
+            "CONSENT90 = QASPARR (90)"
+          ],
+          "footer": "シナジーであって言い争いではない • 証明・封印・合意",
+          "reasoning": "アヒル = domestic duck, ガチョウ = goose; literal calque, no native game name claimed (Japanese circle-tag analogues exist but are not equated here). シナジー is the standard loan for synergy; 主権 = sovereignty, 主権者 = sovereign. 主人はなし = 'no master'."
+        },
+        {
+          "seat": "VI",
+          "tongue": "Korean",
+          "code": "ko",
+          "dir": "ltr",
+          "title": "주권으로서의 시너지",
+          "subtitle": "주권은 자리, 시너지는 그 공동의 행사",
+          "body": [
+            "혼자인 주권자도 주권은 온전하다.",
+            "동의로 함께하면 잉여가 태어난다.",
+            "각자는 의지·재산·데이터를 지킨다.",
+            "모든 권리는 의무를 동반한다: Oz×Duty.",
+            "거부는 협상을 끝낸다. 주인은 없다.",
+            "공적인 것은 공적으로. 사적인 것은 사적으로.",
+            "SYNERGY113 • SOVEREIGN114",
+            "CONSENT90 = QASPARR (90)"
+          ],
+          "footer": "논쟁이 아닌 시너지 • 증명, 봉인, 합의",
+          "reasoning": "오리/거위 = duck/goose, literal calque; no native game name claimed. 시너지 is the standard loan; 주권 = sovereignty, 동의 = consent. 주인은 없다 = 'there is no master'."
+        },
+        {
+          "seat": "VII",
+          "tongue": "English",
+          "code": "en",
+          "dir": "ltr",
+          "title": "SYNERGY AS THE SOVEREIGNTY",
+          "subtitle": "Sovereignty is the seat; synergy, its joint exercise",
+          "body": [
+            "One sovereign alone: sovereignty entire.",
+            "Together by consent: surplus is born.",
+            "Each keeps will, property, data.",
+            "Every right carries its duty: Oz×Duty.",
+            "Refusal ends negotiation. No master.",
+            "Public is public. Private is private.",
+            "SYNERGY113 • SOVEREIGN114",
+            "CONSENT90 = QASPARR (90)"
+          ],
+          "footer": "Synergy, not argument • proof, seal, deal",
+          "reasoning": "Source tongue and canonical wording for both plates. Gray Duck is the attested regional variant (Minnesota and some Wisconsin, in print by Foster and Headley 1936, per the signed MAGVS history court) — named here as variant, not seated on the plate face. DUCK seats bound to the full sequence, never standalone."
+        },
+        {
+          "seat": "VIII",
+          "tongue": "Spanish",
+          "code": "es",
+          "dir": "ltr",
+          "title": "La sinergia como soberanía",
+          "subtitle": "La soberanía es el asiento; la sinergia, su ejercicio conjunto",
+          "body": [
+            "Un soberano solo: soberanía entera.",
+            "Juntos por consentimiento: nace el excedente.",
+            "Cada uno conserva voluntad, propiedad, datos.",
+            "Todo derecho lleva su deber: Oz×Duty.",
+            "La negativa termina la negociación. Sin amo.",
+            "Lo público es público. Lo privado, privado.",
+            "SYNERGY113 • SOVEREIGN114",
+            "CONSENT90 = QASPARR (90)"
+          ],
+          "footer": "Sinergia, no discusión • prueba, sello, trato",
+          "reasoning": "pato/ganso = duck/goose; 'pato, pato, ganso' is the literal Spanish rendering in common classroom use, seated here as calque, not claimed as a traditional native game name. sinergia/soberanía/consentimiento are the standard terms; sin amo = without a master."
+        },
+        {
+          "seat": "IX",
+          "tongue": "French",
+          "code": "fr",
+          "dir": "ltr",
+          "title": "La synergie comme souveraineté",
+          "subtitle": "La souveraineté est le siège ; la synergie, son exercice commun",
+          "body": [
+            "Un souverain seul : souveraineté entière.",
+            "Ensemble par consentement : naît le surplus.",
+            "Chacun garde volonté, propriété, données.",
+            "Tout droit porte son devoir : Oz×Duty.",
+            "Le refus met fin à la négociation. Aucun maître.",
+            "Le public est public. Le privé, privé.",
+            "SYNERGY113 • SOVEREIGN114",
+            "CONSENT90 = QASPARR (90)"
+          ],
+          "footer": "Synergie, non dispute • preuve, sceau, accord",
+          "reasoning": "canard/oie = duck/goose, literal calque; no native game name claimed (French circle-tapping analogues are NOT-SEATED as equivalents here). synergie/souveraineté/consentement standard; aucun maître = no master. French spacing before ':' and ';' kept."
+        },
+        {
+          "seat": "X",
+          "tongue": "German",
+          "code": "de",
+          "dir": "ltr",
+          "title": "Synergie als Souveränität",
+          "subtitle": "Souveränität ist der Sitz; Synergie ihre gemeinsame Ausübung",
+          "body": [
+            "Ein Souverän allein: Souveränität ganz.",
+            "Gemeinsam durch Zustimmung: Überschuss entsteht.",
+            "Jeder behält Willen, Eigentum und Daten.",
+            "Jedes Recht trägt seine Pflicht: Oz×Duty.",
+            "Ablehnung beendet die Verhandlung. Kein Herr.",
+            "Öffentliches ist öffentlich. Privates ist privat.",
+            "SYNERGY113 • SOVEREIGN114",
+            "CONSENT90 = QASPARR (90)"
+          ],
+          "footer": "Synergie, nicht Streit • Beweis, Siegel, Einigung",
+          "reasoning": "Ente/Gans = duck/goose, literal calque; no native game name claimed (German circle-game analogues NOT-SEATED as equivalents). Synergie/Souveränität/Zustimmung standard; kein Herr = no master. Geher coined plainly for walker to keep the line short."
+        },
+        {
+          "seat": "XI",
+          "tongue": "Russian",
+          "code": "ru",
+          "dir": "ltr",
+          "title": "Синергия как суверенитет",
+          "subtitle": "Суверенитет — место; синергия — его совместное осуществление",
+          "body": [
+            "Один суверен сам: суверенитет полон.",
+            "Вместе по согласию: рождается излишек.",
+            "Каждый сохраняет волю, собственность, данные.",
+            "Каждое право несёт свой долг: Oz×Duty.",
+            "Отказ завершает переговоры. Нет господина.",
+            "Публичное — публично. Частное — частно.",
+            "SYNERGY113 • SOVEREIGN114",
+            "CONSENT90 = QASPARR (90)"
+          ],
+          "footer": "Синергия, не спор • доказательство, печать, сделка",
+          "reasoning": "утка/гусь = duck/goose, literal calque; no native game name claimed. синергия is the standard loan; суверенитет = sovereignty, согласие = consent. нет господина = there is no master."
+        },
+        {
+          "seat": "XII",
+          "tongue": "Mandarin",
+          "code": "zh",
+          "dir": "ltr",
+          "title": "作为主权的协同",
+          "subtitle": "主权是座位；协同是它的共同行使",
+          "body": [
+            "一位主权者独处，主权依然完整。",
+            "以同意相聚，盈余由此而生。",
+            "人人保留意志、财产与数据。",
+            "每项权利都承载其义务：Oz×Duty。",
+            "拒绝即结束谈判。没有主人。",
+            "公开归公开，私密归私密。",
+            "SYNERGY113 • SOVEREIGN114",
+            "CONSENT90 = QASPARR (90)"
+          ],
+          "footer": "协同，而非争论 • 证明、封印、达成",
+          "reasoning": "鸭子/鹅 = duck/goose, literal calque in Simplified characters; no native game name claimed. 协同 = synergy/coordination (native compound, preferred over loan), 主权 = sovereignty, 同意 = consent. 没有主人 = there is no master."
+        }
+      ]
+    }
+  ]
+}
