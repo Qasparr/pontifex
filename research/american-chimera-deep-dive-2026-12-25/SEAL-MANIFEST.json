@@ -1,0 +1,389 @@
+{
+  "policy": "Deep Dive plates in all Twelve Tongues (founder order 2026-12-24)",
+  "plate": "THE AMERICAN CHIMERA",
+  "verdict_line": "Composite HOLDS; heads PARTED; parts preserved not dissolved",
+  "tabvla": {
+    "AMERICAN": 64,
+    "CHIMERA": 57,
+    "AMERICAN CHIMERA": 121,
+    "bank": "English ordinal",
+    "tier": "correspondence"
+  },
+  "counted": {
+    "ring": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "anchor": 13,
+    "codon_dots": 64,
+    "heads": 3
+  },
+  "translation_tier": "CONSTRUCTED",
+  "order": [
+    "Greek",
+    "Hebrew",
+    "Arabic",
+    "Latin",
+    "Japanese",
+    "Korean",
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Russian",
+    "Mandarin"
+  ],
+  "rtl_tongues": [
+    "Hebrew",
+    "Arabic"
+  ],
+  "tongues": [
+    {
+      "seat": "I",
+      "tongue": "Greek",
+      "face": "LexStellarrvm-Greek.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-AMERICAN-CHIMERA-I-GREEK.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sha256": "d9bf56c78352763a076988498b3eac09f2a186a27867cb524cdd3bf13e60eb90"
+    },
+    {
+      "seat": "II",
+      "tongue": "Hebrew",
+      "face": "LexStellarrvm-Hebrew.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-AMERICAN-CHIMERA-II-HEBREW.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sha256": "69f1abef9ce4dfcfe2b96b504eec265022cd257bd575deead4b3e953261d4adc"
+    },
+    {
+      "seat": "III",
+      "tongue": "Arabic",
+      "face": "LexStellarrvm-Arabic.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-AMERICAN-CHIMERA-III-ARABIC.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sha256": "8b8046ba70cbc282dd7784bf05d228de9446c5924ef3361f32d482401018b710"
+    },
+    {
+      "seat": "IV",
+      "tongue": "Latin",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-AMERICAN-CHIMERA-IV-LATIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sha256": "7759f88921016ff9f0511165b05fb61d10256656d7ac947f0e92d2a65b17774c"
+    },
+    {
+      "seat": "V",
+      "tongue": "Japanese",
+      "face": "LexStellarrvm-Japanese.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-AMERICAN-CHIMERA-V-JAPANESE.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sha256": "cba8a8d9cfe2c7b83a1d3d356b67ee15ae3f052d628e891602173a83d391febc"
+    },
+    {
+      "seat": "VI",
+      "tongue": "Korean",
+      "face": "LexStellarrvm-Korean.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-AMERICAN-CHIMERA-VI-KOREAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sha256": "d64cdc96a6f1d81763ef2c37118c62d7f951e59e7c7c18f44e7f515f934a367a"
+    },
+    {
+      "seat": "VII",
+      "tongue": "English",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-AMERICAN-CHIMERA-VII-ENGLISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sha256": "7a436a8339198797e49aae4e881db110774c01feeae87265cc329290f92bc7f2"
+    },
+    {
+      "seat": "VIII",
+      "tongue": "Spanish",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-AMERICAN-CHIMERA-VIII-SPANISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sha256": "30c51a1945d46f0a502366708944e1f8ba8f839e47616b1987478344f7ea91d9"
+    },
+    {
+      "seat": "IX",
+      "tongue": "French",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-AMERICAN-CHIMERA-IX-FRENCH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sha256": "b5cb00873d65759619c555c4b6b49102c5c9ae7932b36ef9820962f7bdf951d8"
+    },
+    {
+      "seat": "X",
+      "tongue": "German",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-AMERICAN-CHIMERA-X-GERMAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sha256": "ea0633549e568dbd22c0a510d750a0cc5a8c4de45f304153fd4803b52c050cd1"
+    },
+    {
+      "seat": "XI",
+      "tongue": "Russian",
+      "face": "LexStellarrvm-Cyrillic.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-AMERICAN-CHIMERA-XI-RUSSIAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sha256": "4ef151fc5747d8eae5dea01c6a03cdc22cb2a790f6d69be47ca60cd10aa6ac96"
+    },
+    {
+      "seat": "XII",
+      "tongue": "Mandarin",
+      "face": "LexStellarrvm-JapaneseFull.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-AMERICAN-CHIMERA-XII-MANDARIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "sha256": "1c56b9a6885b79476f89d547bbce7c2b3977834b23a9b03aeaabaf23ecfb52d0"
+    }
+  ],
+  "contact_sheet": {
+    "file": "plates/PLATE-AMERICAN-CHIMERA-TWELVE-TONGUES-CONTACT-SHEET.png",
+    "size": [
+      2000,
+      3420
+    ],
+    "grid": "3x4",
+    "sha256": "78a53d50a6dbbb28093bad138f41a53ea243d3f6e8f0f87a3ebe46fa0405d173"
+  },
+  "cmap_guard": {
+    "chars_checked": 6710,
+    "missing": 0
+  }
+}
