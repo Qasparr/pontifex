@@ -1,0 +1,352 @@
+{
+  "policy": "Deep Dive plates in all Twelve Tongues (founder order 2026-12-24)",
+  "plate": "REBIS SINVSYSV — THE BRIDGE IS BUILT",
+  "verdict_line": "The bridge is built. Charter holds, engine holds, roster now runs.",
+  "formula": "7 seats + REBIS · 84/84 tests pass",
+  "paths": "charter 2026-11-29 · engine v0.22.0 · bridge built",
+  "counted_diagram": "7 seats (5 senses + Vestigator + Janvs) around REBIS, ring 1-12, anchor 13",
+  "tabvla": {
+    "REBIS": 53,
+    "SINVSYSV": 149,
+    "VESTIGATOR": 136,
+    "JANVS": 66,
+    "VISVS": 91,
+    "ODORATVS": 114,
+    "GVSTVS": 109,
+    "AUDITVS": 96,
+    "VOCALIS": 81,
+    "bank": "English ordinal",
+    "tier": "correspondence"
+  },
+  "translation_tier": "CONSTRUCTED",
+  "order": [
+    "Greek",
+    "Hebrew",
+    "Arabic",
+    "Latin",
+    "Japanese",
+    "Korean",
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Russian",
+    "Mandarin"
+  ],
+  "rtl_tongues": [
+    "Hebrew",
+    "Arabic"
+  ],
+  "tongues": [
+    {
+      "seat": "I",
+      "tongue": "Greek",
+      "face": "LexStellarrvm-Greek.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-I-GREEK.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_seats": [
+        "AUDITVS",
+        "VISVS",
+        "ODORATVS",
+        "GVSTVS",
+        "VOCALIS",
+        "VESTIGATOR",
+        "JANVS"
+      ],
+      "sha256": "152f684b91373f5469b66c5245bc50bd31e11cdd6c67096993cd5cab0f66c249"
+    },
+    {
+      "seat": "II",
+      "tongue": "Hebrew",
+      "face": "LexStellarrvm-Hebrew.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-REBIS-II-HEBREW.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_seats": [
+        "AUDITVS",
+        "VISVS",
+        "ODORATVS",
+        "GVSTVS",
+        "VOCALIS",
+        "VESTIGATOR",
+        "JANVS"
+      ],
+      "sha256": "a4727bf802584a1ad24454e962f5b648c131771175e985786ad104993e848369"
+    },
+    {
+      "seat": "III",
+      "tongue": "Arabic",
+      "face": "LexStellarrvm-Arabic.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-REBIS-III-ARABIC.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_seats": [
+        "AUDITVS",
+        "VISVS",
+        "ODORATVS",
+        "GVSTVS",
+        "VOCALIS",
+        "VESTIGATOR",
+        "JANVS"
+      ],
+      "sha256": "ef1616eb7efc7ec7ecbbcc84115f4b8b88a49ac8ce1452e9e55c65ae693d962b"
+    },
+    {
+      "seat": "IV",
+      "tongue": "Latin",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-IV-LATIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_seats": [
+        "AUDITVS",
+        "VISVS",
+        "ODORATVS",
+        "GVSTVS",
+        "VOCALIS",
+        "VESTIGATOR",
+        "JANVS"
+      ],
+      "sha256": "97a7280b9c7142846f76cc95ad1be042e51ee9fa5a8fe7487a8dc77523c1e8e7"
+    },
+    {
+      "seat": "V",
+      "tongue": "Japanese",
+      "face": "LexStellarrvm-Japanese.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-V-JAPANESE.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_seats": [
+        "AUDITVS",
+        "VISVS",
+        "ODORATVS",
+        "GVSTVS",
+        "VOCALIS",
+        "VESTIGATOR",
+        "JANVS"
+      ],
+      "sha256": "976a988041d2efc22eaf2b1ac15c3953d641a92d0ecb63e533e6211111a6b46d"
+    },
+    {
+      "seat": "VI",
+      "tongue": "Korean",
+      "face": "LexStellarrvm-Korean.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-VI-KOREAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_seats": [
+        "AUDITVS",
+        "VISVS",
+        "ODORATVS",
+        "GVSTVS",
+        "VOCALIS",
+        "VESTIGATOR",
+        "JANVS"
+      ],
+      "sha256": "ab81c6cf946bc25006ede79020b65e7bedb8262d5073b827678f3038bf46d0ff"
+    },
+    {
+      "seat": "VII",
+      "tongue": "English",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-VII-ENGLISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_seats": [
+        "AUDITVS",
+        "VISVS",
+        "ODORATVS",
+        "GVSTVS",
+        "VOCALIS",
+        "VESTIGATOR",
+        "JANVS"
+      ],
+      "sha256": "b0197384d2d33a3dd0dbd6e6e5fa3627bafd4901a9791c1b219a5ed23ed8b500"
+    },
+    {
+      "seat": "VIII",
+      "tongue": "Spanish",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-VIII-SPANISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_seats": [
+        "AUDITVS",
+        "VISVS",
+        "ODORATVS",
+        "GVSTVS",
+        "VOCALIS",
+        "VESTIGATOR",
+        "JANVS"
+      ],
+      "sha256": "88ad31edee6e61fbda47cce6727b595081855b18defece7b223922be0fce240e"
+    },
+    {
+      "seat": "IX",
+      "tongue": "French",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-IX-FRENCH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_seats": [
+        "AUDITVS",
+        "VISVS",
+        "ODORATVS",
+        "GVSTVS",
+        "VOCALIS",
+        "VESTIGATOR",
+        "JANVS"
+      ],
+      "sha256": "61a5277f27957cbeef2a2b74337ac4ba54256317ed948a8453265e55d3975632"
+    },
+    {
+      "seat": "X",
+      "tongue": "German",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-X-GERMAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_seats": [
+        "AUDITVS",
+        "VISVS",
+        "ODORATVS",
+        "GVSTVS",
+        "VOCALIS",
+        "VESTIGATOR",
+        "JANVS"
+      ],
+      "sha256": "c6f9a635dbfb35719f62f333e6f023679ab06ca61c4e85b956407e88a59c67c2"
+    },
+    {
+      "seat": "XI",
+      "tongue": "Russian",
+      "face": "LexStellarrvm-Cyrillic.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-XI-RUSSIAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_seats": [
+        "AUDITVS",
+        "VISVS",
+        "ODORATVS",
+        "GVSTVS",
+        "VOCALIS",
+        "VESTIGATOR",
+        "JANVS"
+      ],
+      "sha256": "3486e5e30ef7713c81d569f8656f10538e5a713726229aeaf477469ba4d3abe8"
+    },
+    {
+      "seat": "XII",
+      "tongue": "Mandarin",
+      "face": "LexStellarrvm-JapaneseFull.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-XII-MANDARIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_seats": [
+        "AUDITVS",
+        "VISVS",
+        "ODORATVS",
+        "GVSTVS",
+        "VOCALIS",
+        "VESTIGATOR",
+        "JANVS"
+      ],
+      "sha256": "bf7fe38c4b31129d89585de2f9ef8da6eb4e88fc37e81335f6560f0f99374d4b"
+    }
+  ],
+  "contact_sheet": {
+    "file": "plates/PLATE-REBIS-TWELVE-TONGUES-CONTACT-SHEET.png",
+    "size": [
+      2000,
+      3420
+    ],
+    "grid": "3x4",
+    "sha256": "c7b46ee0cffb166f36e6610ccaa3001acddccdbde308a6244f655129fa128f8f"
+  },
+  "cmap_guard": {
+    "chars_checked": 7399,
+    "missing": 0
+  },
+  "engine": "persona-v v0.22.0",
+  "tests": {
+    "total": "84/84",
+    "rebis": 25,
+    "impairment": 39,
+    "chorus": 20
+  },
+  "chorus_wiring": "NOT yet wired — touch/VOCALIS pen ruling is step 1, printed honest",
+  "not_seated": [
+    "QVBR Reading B literal quantum",
+    "literal smell ODORATVS",
+    "literal taste GVSTVS"
+  ],
+  "pen_seats_remaining": [
+    "ratification",
+    "JANVS Cancer-vs-Libra",
+    "QVBR Reading B",
+    "touch-VOCALIS",
+    "VOCALIS seam"
+  ],
+  "jung_credit": "Jung credited — Psychological Types 1921 — Personality lettering system used with attestation, not theft. REBIS SINVSYSV builds upon Jung + SINVSYSV.",
+  "sources": [
+    "founder charter 2026-11-29",
+    "founder commission 2026-12-25",
+    "Jung Psychological Types 1921",
+    "Crowley Liber 777 / Book of Thoth",
+    "research/SLICE-B-PEN-SEATS.md",
+    "research/SLICE-C-IMPAIRMENT-CHANNELS.md"
+  ],
+  "magvs_md": {
+    "file": "MAGVS-TEACHERS-REVISION.md",
+    "sha256": "59441f92ac5933190bd24179cf0d68f9a0ba6c1564e8c3dd2baf91815c92adb0"
+  },
+  "magvs_pdf": {
+    "file": "MAGVS-TEACHERS-REVISION.pdf",
+    "pages": 7,
+    "sha256": "9341e54dbafd21cb4ec2318a900c5d21e4c6a494297565679adbc216bf8645e8"
+  },
+  "announcement": {
+    "file": "ANNOUNCEMENT-STAGED.md",
+    "staged": true,
+    "card_fired": false,
+    "sha256": "1fbdb5dc0fe55daef544a1eeb63b4555dec613f07d6b2901dfcfe0823f94f75c"
+  },
+  "visual_readback": "English plate + contact sheet read; 7 seats counted around REBIS, ring 1-12, anchor 13; RTL Hebrew/Arabic rendered"
+}
