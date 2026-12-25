@@ -1,0 +1,360 @@
+{
+  "policy": "Deep Dive plates in all Twelve Tongues (founder order 2026-12-24)",
+  "plate": "THE ENGINE OF INFINITY, 0-TO-3",
+  "verdict_line": "Bounded state, unbounded run",
+  "counted_diagram": "0-1-2-3 circuit, ring 1-12, anchor 13",
+  "tabvla": {
+    "RECURRENCE": 110,
+    "TRVVTH": 110,
+    "ZERO_RESET": 131,
+    "ARCHITECTURE": 131,
+    "bank": "English ordinal",
+    "tier": "correspondence"
+  },
+  "translation_tier": "CONSTRUCTED",
+  "order": [
+    "Greek",
+    "Hebrew",
+    "Arabic",
+    "Latin",
+    "Japanese",
+    "Korean",
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Russian",
+    "Mandarin"
+  ],
+  "rtl_tongues": [
+    "Hebrew",
+    "Arabic"
+  ],
+  "tongues": [
+    {
+      "seat": "I",
+      "tongue": "Greek",
+      "face": "LexStellarrvm-Greek.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-ENGINE-INFINITY-I-GREEK.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "41714b9d72763b7c0edc75ba17142c4355d64f3e7b94befb1be17aeb070b164f"
+    },
+    {
+      "seat": "II",
+      "tongue": "Hebrew",
+      "face": "LexStellarrvm-Hebrew.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-ENGINE-INFINITY-II-HEBREW.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "99c7070d2185a0e125086d3e2c44de78c34ac4aebd545d7fc1cdc7fe5df16998"
+    },
+    {
+      "seat": "III",
+      "tongue": "Arabic",
+      "face": "LexStellarrvm-Arabic.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-ENGINE-INFINITY-III-ARABIC.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "e1ffcdc7d6ef0c3e6573abd5bdee4e0d7eb354e112fd2061e55c12dfe7f8e9f2"
+    },
+    {
+      "seat": "IV",
+      "tongue": "Latin",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-ENGINE-INFINITY-IV-LATIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "f3624564d6ef54243180a5d538d137da62d0c51020342ff222efcb04aa59b47f"
+    },
+    {
+      "seat": "V",
+      "tongue": "Japanese",
+      "face": "LexStellarrvm-Japanese.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-ENGINE-INFINITY-V-JAPANESE.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "131f6e8622e342fa67f2920d38a6524b15da5af3e05905ce760c5ae49a4aacde"
+    },
+    {
+      "seat": "VI",
+      "tongue": "Korean",
+      "face": "LexStellarrvm-Korean.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-ENGINE-INFINITY-VI-KOREAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "3d7dbdddec37ee0c20401c9d9dfb380e3b06a47f5a673000b17689fe0414fdf2"
+    },
+    {
+      "seat": "VII",
+      "tongue": "English",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-ENGINE-INFINITY-VII-ENGLISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "412f467b019f42d3e5ce41f85c78351fea32d2da189dc44d787d0fc793d1fb57"
+    },
+    {
+      "seat": "VIII",
+      "tongue": "Spanish",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-ENGINE-INFINITY-VIII-SPANISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "62fe8922afba1ee1db3c16ae8999803b4f1c9ad6fc1165584d3dfea3ad0eed53"
+    },
+    {
+      "seat": "IX",
+      "tongue": "French",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-ENGINE-INFINITY-IX-FRENCH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "ffb3b0efbcca2bdc0302ade26f011e3df2b43fcc05c70ab07373d84227f80b01"
+    },
+    {
+      "seat": "X",
+      "tongue": "German",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-ENGINE-INFINITY-X-GERMAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "1abe10358d2d8e1268013b0689b9714f5be21cd9685bc79a7ca2cc74c3f5208b"
+    },
+    {
+      "seat": "XI",
+      "tongue": "Russian",
+      "face": "LexStellarrvm-Cyrillic.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-ENGINE-INFINITY-XI-RUSSIAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "bdf9d9393aef7ca33c2b24987ac0d4bc071c2943e468a5fc0637a79921dfd828"
+    },
+    {
+      "seat": "XII",
+      "tongue": "Mandarin",
+      "face": "LexStellarrvm-JapaneseFull.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-ENGINE-INFINITY-XII-MANDARIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "e3cf3ad8122b8a1d7a3afd83baf7ea1d29aab4a20c078a6524ab1fffef11ea85"
+    }
+  ],
+  "contact_sheet": {
+    "file": "plates/PLATE-ENGINE-INFINITY-TWELVE-TONGUES-CONTACT-SHEET.png",
+    "size": [
+      2000,
+      3420
+    ],
+    "grid": "3x4",
+    "sha256": "59d20537b6065760dc1079aff0fb04344760c57edb7be6cc949167784dcecfaf"
+  },
+  "cmap_guard": {
+    "chars_checked": 5680,
+    "missing": 0
+  }
+}
