@@ -1,0 +1,362 @@
+{
+  "policy": "Deep Dive plates in all Twelve Tongues (founder order 2026-12-24)",
+  "plate": "THE TWO-DOLLAR BILL, FOLDED EVERY WAY",
+  "verdict_line": "The fold hides nothing; the words carry the numbers",
+  "counted_diagram": "bill fold lines both axes+diagonals, 42 figure dots, ring 1-12, anchor 13",
+  "tabvla": {
+    "JEFFERSON": 98,
+    "INDEPENDENCE": 98,
+    "MIRROR": 91,
+    "VISVS": 91,
+    "LIBERTY": 91,
+    "DETROIT": 91,
+    "bank": "English ordinal",
+    "tier": "correspondence"
+  },
+  "translation_tier": "CONSTRUCTED",
+  "order": [
+    "Greek",
+    "Hebrew",
+    "Arabic",
+    "Latin",
+    "Japanese",
+    "Korean",
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Russian",
+    "Mandarin"
+  ],
+  "rtl_tongues": [
+    "Hebrew",
+    "Arabic"
+  ],
+  "tongues": [
+    {
+      "seat": "I",
+      "tongue": "Greek",
+      "face": "LexStellarrvm-Greek.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TWO-DOLLAR-I-GREEK.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "1e00d69e34a882c9260c5665902ddcf7a6f50ce94d298bc02e61bcb386d3a350"
+    },
+    {
+      "seat": "II",
+      "tongue": "Hebrew",
+      "face": "LexStellarrvm-Hebrew.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-TWO-DOLLAR-II-HEBREW.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "6cc3bbd749016bb269ecf42ab11454bcf6605d7c13d3a99ac0413e7c6bb888ab"
+    },
+    {
+      "seat": "III",
+      "tongue": "Arabic",
+      "face": "LexStellarrvm-Arabic.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-TWO-DOLLAR-III-ARABIC.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "b787321a387e07fefb6aa35b5fd6a6ead7e8dfc9edb187e57ad7885ece4e9124"
+    },
+    {
+      "seat": "IV",
+      "tongue": "Latin",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TWO-DOLLAR-IV-LATIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "d03daa7210139a0e76351416f1542e1390cb46ce551f23411802e3816718d4a4"
+    },
+    {
+      "seat": "V",
+      "tongue": "Japanese",
+      "face": "LexStellarrvm-Japanese.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TWO-DOLLAR-V-JAPANESE.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "28173ee94bc1b08760012819ec74d10ba5cd171a64135117a1dbdd474be31ae7"
+    },
+    {
+      "seat": "VI",
+      "tongue": "Korean",
+      "face": "LexStellarrvm-Korean.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TWO-DOLLAR-VI-KOREAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "6227ce0213f7c46f0ba30c0704947febd83f84bf1c2cead75e59c84d37d6ac69"
+    },
+    {
+      "seat": "VII",
+      "tongue": "English",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TWO-DOLLAR-VII-ENGLISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "706129097b0971448599391a05075447df4ee8f9893bda68e6efee4337765f3c"
+    },
+    {
+      "seat": "VIII",
+      "tongue": "Spanish",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TWO-DOLLAR-VIII-SPANISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "269f4b04b7badff8b41e728ab113b2d5b0b879600a2298dbc24aaee303729430"
+    },
+    {
+      "seat": "IX",
+      "tongue": "French",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TWO-DOLLAR-IX-FRENCH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "fbbef57855698e12fb295fbd5e92695208f3ff9b7ac0a0d1d8517432e439727f"
+    },
+    {
+      "seat": "X",
+      "tongue": "German",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TWO-DOLLAR-X-GERMAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "b8074ee71df7dc4daa5b451d09c9881ce7e21bdb4dd01547f99ce085a7e63254"
+    },
+    {
+      "seat": "XI",
+      "tongue": "Russian",
+      "face": "LexStellarrvm-Cyrillic.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TWO-DOLLAR-XI-RUSSIAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "6023133648ada9cdef4388f683bab94e3b3513106a993699826229a3ed0e9fc1"
+    },
+    {
+      "seat": "XII",
+      "tongue": "Mandarin",
+      "face": "LexStellarrvm-JapaneseFull.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TWO-DOLLAR-XII-MANDARIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "6ab3eb3698d281e2fe8c409cc1239310e1ed90055afab7a5deda0a8c373d0be1"
+    }
+  ],
+  "contact_sheet": {
+    "file": "plates/PLATE-TWO-DOLLAR-TWELVE-TONGUES-CONTACT-SHEET.png",
+    "size": [
+      2000,
+      3420
+    ],
+    "grid": "3x4",
+    "sha256": "d9bac446a584b84bfc75e33d5fd452a018f935fa9ddfaf9291a1266786a8ea66"
+  },
+  "cmap_guard": {
+    "chars_checked": 5828,
+    "missing": 0
+  }
+}
