@@ -1,0 +1,369 @@
+{
+  "policy": "Deep Dive plates in all Twelve Tongues (founder order 2026-12-24)",
+  "plate": "TREASURE DEEP DIVE B SOLVERS",
+  "verdict_line": "53 seats HOLDS 34 PARTED 10 FAILS 7 NOT-SEATED 2",
+  "formula": "53 seats · 30/30 tests · 4 troves one at a time",
+  "paths": "HOLDS 34 · PARTED 10 · FAILS 7 proofed · NOT-SEATED 2",
+  "counted_diagram": "ring 1-12 distinct + anchor 13, four trove arcs + return arc",
+  "tabvla": {
+    "NEWTON": 91,
+    "SOLVER": 91,
+    "TESLA": 57,
+    "EQVAL": 57,
+    "ENTROPY": 113,
+    "SYNERGY": 113,
+    "SHANNON": 85,
+    "KALMAN": 52,
+    "HOLONOMY": 117,
+    "SYNAPSIS": 122,
+    "KERBEROS": 93,
+    "bank": "English ordinal",
+    "tier": "correspondence"
+  },
+  "translation_tier": "CONSTRUCTED",
+  "order": [
+    "Greek",
+    "Hebrew",
+    "Arabic",
+    "Latin",
+    "Japanese",
+    "Korean",
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Russian",
+    "Mandarin"
+  ],
+  "rtl_tongues": [
+    "Hebrew",
+    "Arabic"
+  ],
+  "tongues": [
+    {
+      "seat": "I",
+      "tongue": "Greek",
+      "face": "LexStellarrvm-Greek.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-SOLVERS-I-GREEK.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "b621fe3a0c59e7c55024f1ded0adc2291a7b180e54456edefdc1f96314bd005a"
+    },
+    {
+      "seat": "II",
+      "tongue": "Hebrew",
+      "face": "LexStellarrvm-Hebrew.ttf",
+      "rtl": true,
+      "file": "plates/twelve/PLATE-SOLVERS-II-HEBREW.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "a830e9e29432febe5bc58dc0f1b11d260158285f77a3d98a63a071b0972c76de"
+    },
+    {
+      "seat": "III",
+      "tongue": "Arabic",
+      "face": "LexStellarrvm-Arabic.ttf",
+      "rtl": true,
+      "file": "plates/twelve/PLATE-SOLVERS-III-ARABIC.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "ac0827080da7290f62a973581eff049e19a71184f65371c89643e968431fa882"
+    },
+    {
+      "seat": "IV",
+      "tongue": "Latin",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-SOLVERS-IV-LATIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "b03c71c1331434e9dbfeefcf20798f8e58f88d7f99857ebcea8e5fa3b45ecd0f"
+    },
+    {
+      "seat": "V",
+      "tongue": "Japanese",
+      "face": "LexStellarrvm-Japanese.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-SOLVERS-V-JAPANESE.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "d844cef63aa30782f3298e1e26f2d1c205d2ad1d7d2d1263ff34a6c9b51c28f5"
+    },
+    {
+      "seat": "VI",
+      "tongue": "Korean",
+      "face": "LexStellarrvm-Korean.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-SOLVERS-VI-KOREAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "5e9d067a0f399342f06e80b907252edb7c01049d2acc18352dbf5e8bf4ffbc09"
+    },
+    {
+      "seat": "VII",
+      "tongue": "English",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-SOLVERS-VII-ENGLISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "db59afb272ba2e1e623c536cb24f8af665dbfec84abc0c2780de9830aaaf18ea"
+    },
+    {
+      "seat": "VIII",
+      "tongue": "Spanish",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-SOLVERS-VIII-SPANISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "8921fbc63fb38314f224b6556983526230eaccf4e08e9c0e3e91beaef21f97af"
+    },
+    {
+      "seat": "IX",
+      "tongue": "French",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-SOLVERS-IX-FRENCH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "03b1ab59681f92f049ba7d67e11b2f03b42794b0f2b111367740b9d475000c00"
+    },
+    {
+      "seat": "X",
+      "tongue": "German",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-SOLVERS-X-GERMAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "0d2e8f386bc76d27d80e6da9330c1447ff5c7d72eb120be6acb2df3ec55b995c"
+    },
+    {
+      "seat": "XI",
+      "tongue": "Russian",
+      "face": "LexStellarrvm-Cyrillic.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-SOLVERS-XI-RUSSIAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "7f41a26a24db14051b42c3f16bcd4ae0f2bd3f48c1d344cce68d0b48717adc01"
+    },
+    {
+      "seat": "XII",
+      "tongue": "Mandarin",
+      "face": "LexStellarrvm-JapaneseFull.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-SOLVERS-XII-MANDARIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "8a9c195f412596eb3412f89ccd975ee70149b5bbc7b28e7f1d34cb16c2879dec"
+    }
+  ],
+  "contact_sheet": {
+    "file": "plates/twelve/PLATE-SOLVERS-TWELVE-TONGUES-CONTACT-SHEET.png",
+    "size": [
+      2000,
+      3420
+    ],
+    "grid": "3x4",
+    "sha256": "d32a02b504191e11a725ed8dc1e95977ddaff8e8de179f41b9c0f55f4d0164ff"
+  },
+  "cmap_guard": {
+    "chars_checked": 6526,
+    "missing": 0
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "policy": "Deep Dive plates in all Twelve Tongues (founder order 2026-12-24)",
+  "plate": "TREASURE DEEP DIVE A — GOVERNANCE",
+  "verdict_line": "Cluster A four findings, 12/12 tests",
+  "formula": "24 cells 8/16 · 18/18 denied · 7/7 leaks caught",
+  "paths": "CHAMBER 50 = ACCESS 50 · GOVERNOR 114 · 12/12 tests",
+  "counted_diagram": "six governance nodes 1-6 distinct + GOVERNOR 114 anchor, three keyring arcs",
+  "tabvla": {
+    "MASTER": 76,
+    "SPLIT": 76,
+    "HOUSE": 68,
+    "ROOT": 68,
+    "CHAMBER": 50,
+    "ACCESS": 50,
+    "GOVERNOR": 114,
+    "KERBEROS": 93,
+    "CAPABILITY": 98,
+    "TRUST": 98,
+    "KEYRING": 89,
+    "VESTIGATOR": 136,
+    "TABVLA": 58,
+    "JANVS": 66,
+    "bank": "English ordinal",
+    "tier": "correspondence"
+  },
+  "translation_tier": "CONSTRUCTED",
+  "order": [
+    "Greek",
+    "Hebrew",
+    "Arabic",
+    "Latin",
+    "Japanese",
+    "Korean",
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Russian",
+    "Mandarin"
+  ],
+  "rtl_tongues": [
+    "Hebrew",
+    "Arabic"
+  ],
+  "tongues": [
+    {
+      "seat": "I",
+      "tongue": "Greek",
+      "face": "LexStellarrvm-Greek.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-GOVERNANCE-A-I-GREEK.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "d6dcbba37cc7b31b6ecda2c1157d14a629a360715f28e8c5bd1ee826de97a0bd"
+    },
+    {
+      "seat": "II",
+      "tongue": "Hebrew",
+      "face": "LexStellarrvm-Hebrew.ttf",
+      "rtl": true,
+      "file": "plates/twelve/PLATE-GOVERNANCE-A-II-HEBREW.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "8aefadb88c0792a155f70db3ac098d963c2e8db8b7c76fcf5ab86798c0f5cd61"
+    },
+    {
+      "seat": "III",
+      "tongue": "Arabic",
+      "face": "LexStellarrvm-Arabic.ttf",
+      "rtl": true,
+      "file": "plates/twelve/PLATE-GOVERNANCE-A-III-ARABIC.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "6b24e6698a54030c5fde1346d2ccab4decf2ce0038d7ce094c0a95b10b61dff3"
+    },
+    {
+      "seat": "IV",
+      "tongue": "Latin",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-GOVERNANCE-A-IV-LATIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "302b81fdf1840b5276b5106b9b5bd30878baaf08ea12c00d0b7e09852c713818"
+    },
+    {
+      "seat": "V",
+      "tongue": "Japanese",
+      "face": "LexStellarrvm-Japanese.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-GOVERNANCE-A-V-JAPANESE.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "490d799d11e5f629edd9f93224b38384f71ffd94f2c5f5162978d26774fafcba"
+    },
+    {
+      "seat": "VI",
+      "tongue": "Korean",
+      "face": "LexStellarrvm-Korean.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-GOVERNANCE-A-VI-KOREAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "76c2537bf864410ad96249f3d818d87cb638a9ae64d915056bdf4337834e9c8a"
+    },
+    {
+      "seat": "VII",
+      "tongue": "English",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-GOVERNANCE-A-VII-ENGLISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "e687eded025c12814c0231da041cba1d4088fb9e60a4c4bb95ad8d126fc0756a"
+    },
+    {
+      "seat": "VIII",
+      "tongue": "Spanish",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-GOVERNANCE-A-VIII-SPANISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "b1c98c8dd48d3037f5974fee5d5ef4dbaa33b359f0b1937c4b57f5b8b5fd3971"
+    },
+    {
+      "seat": "IX",
+      "tongue": "French",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-GOVERNANCE-A-IX-FRENCH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "68cb0f206e490d8706040681f4118809b4354a4e04adcb9b8b407173fec054e3"
+    },
+    {
+      "seat": "X",
+      "tongue": "German",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-GOVERNANCE-A-X-GERMAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "c8428e3c8935f4ee7d8b67cd938e00823e07bd6bb00da3795db7beaf0f36a9fb"
+    },
+    {
+      "seat": "XI",
+      "tongue": "Russian",
+      "face": "LexStellarrvm-Cyrillic.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-GOVERNANCE-A-XI-RUSSIAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "2c5abb0788755ddaa3d1168ae593682b5336a74b624ad1f475bc267ad822b5d9"
+    },
+    {
+      "seat": "XII",
+      "tongue": "Mandarin",
+      "face": "LexStellarrvm-JapaneseFull.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-GOVERNANCE-A-XII-MANDARIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "63bd2d3c659911cac57de9911b99fd66b9bd01632a7fafbadb390182cb3a0a99"
+    }
+  ],
+  "contact_sheet": {
+    "file": "plates/twelve/PLATE-GOVERNANCE-A-TWELVE-TONGUES-CONTACT-SHEET.png",
+    "size": [
+      2000,
+      3420
+    ],
+    "grid": "3x4",
+    "sha256": "2d55157bde2d61f306cdefa5303233cb82412168b42cf34d8e9e7a9d644e4018"
+  },
+  "cmap_guard": {
+    "chars_checked": 6681,
+    "missing": 0
+  }
+}
