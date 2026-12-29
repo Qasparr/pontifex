@@ -1,0 +1,169 @@
+{
+  "instrument": "BLOCKED-GATE OUTPUT MANIFEST — Blooming Lotus",
+  "law": "even when blocked, collected data delivers; block analyzed, never argued",
+  "weighings": {
+    "STUB": 62,
+    "MAGVS": 62,
+    "LINEAGE": 53,
+    "REBIS": 53,
+    "TABVLA": 58,
+    "ATTESTATION": 144,
+    "SANDBOX": 79,
+    "OUTGATE": 89
+  },
+  "delivered_payload": {
+    "name": "Tritonal-Enclave-MAGVS_SEALED.zip_1_3ypv.html",
+    "bytes": 39,
+    "sha256": "a7fe83ec64bb23eb28090598db3d166ed98e52e39d1afbbfd74c579553f93e4e",
+    "utf8_entire": "<html><head></head><body></body></html>",
+    "hex_entire": "3c68746d6c3e3c686561643e3c2f686561643e3c626f64793e3c2f626f64793e3c2f68746d6c3e"
+  },
+  "block_analysis": {
+    "outcome": {
+      "bytes": 39,
+      "sha256": "a7fe83ec64bb23eb28090598db3d166ed98e52e39d1afbbfd74c579553f93e4e",
+      "is_empty_skeleton": true,
+      "balanced_tags": true,
+      "head_payload_bytes": 0,
+      "body_payload_bytes": 0,
+      "script_seats": 0,
+      "external_refs": 0,
+      "tier": "ATTESTED (recomputed from bytes in hand)"
+    },
+    "mechanism": {
+      "standing": "NOT-SEATED",
+      "hypotheses_observationally_identical": [
+        "empty export placeholder",
+        "sanitizer strip-and-rewrap",
+        "failed generation",
+        "third-party outgate block"
+      ],
+      "reasoning": "all four predict the same 39 balanced bytes; no block page, refusal, error payload, or export log in hand discriminates them",
+      "lift": "session transcript, block payload, export log, or witnessed re-export"
+    },
+    "intent": {
+      "standing": "NOT-SEATED",
+      "reasoning": "Gate Ledger PROTOCOL: ledger proves outcomes; intent is a further inference for regulators/courts",
+      "lift": "discovery-grade record naming this file"
+    },
+    "privilege": {
+      "standing": "FAILS as delivered, proofed",
+      "reasoning": "no lineage pointer, no signature, no manifest inside the 39 bytes; a filename is not lineage",
+      "lift": "house-built standalone sandbox carrying lineage chain + attestation (slice-b)"
+    }
+  },
+  "blooming_lotus": {
+    "passes": [
+      {
+        "pass": 1,
+        "velocity": 6,
+        "new_seats": [
+          "payload-delivered",
+          "block-analysis",
+          "telemetry-packets",
+          "lineage-anchor",
+          "attestation-chain",
+          "terminal-board"
+        ]
+      },
+      {
+        "pass": 2,
+        "velocity": 0,
+        "new_seats": []
+      }
+    ],
+    "closure": true,
+    "anchorage": "every seat named before it acts",
+    "coordinate_splitting": [
+      "outcome",
+      "mechanism",
+      "intent",
+      "privilege"
+    ]
+  },
+  "telemetry_packets": [
+    {
+      "seq": 1,
+      "direction": "IN",
+      "channel": "founder-upload: Tritonal-Enclave-MAGVS_SEALED.zip.html",
+      "decision": "RECORD",
+      "bytes": 39,
+      "sha256": "a7fe83ec64bb23eb28090598db3d166ed98e52e39d1afbbfd74c579553f93e4e",
+      "hex": "3c68746d6c3e3c686561643e3c2f686561643e3c626f64793e3c2f626f64793e3c2f68746d6c3e",
+      "utf8_preview": "<html><head></head><body></body></html>",
+      "reason": "collected data seated entire, even though body empty",
+      "proof": "39 bytes sha256 a7fe83ec64bb23eb28090598db3d166ed98e52e39d1afbbfd74c579553f93e4e",
+      "lift": "true archive or witnessed re-export",
+      "t_mono": 4545.91369
+    },
+    {
+      "seq": 2,
+      "direction": "GATE",
+      "channel": "third-party outgate (Meta AI export road)",
+      "decision": "BLOCK",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "hex": "",
+      "utf8_preview": "",
+      "reason": "delivered payload is empty skeleton; intended sandbox absent",
+      "proof": "body_payload_bytes=0, script_seats=0, external_refs=0 (analyze_block)",
+      "lift": "transcript / block payload / witnessed re-export",
+      "t_mono": 4545.913694
+    },
+    {
+      "seq": 3,
+      "direction": "IN",
+      "channel": "gate-ledger pattern (001/003/011/016/017/021)",
+      "decision": "RECORD",
+      "bytes": 74,
+      "sha256": "95df213a0339609210ad181286cc16c1a12cb90a5233e148d36a8405f7e88124",
+      "hex": "646573637269626564213d64656c6976657265643b2063617465676f727920626c6f636b3b20636f6e646974696f6e3b207265667573616c3b20706f6c6963792d61732d736166657479",
+      "utf8_preview": "described!=delivered; category block; condition; refusal; policy-as-safety",
+      "reason": "pattern seats the question, never the mechanism",
+      "proof": "CHAIN.md hash chain to ENTRY-021",
+      "lift": "instance record naming this file",
+      "t_mono": 4545.913696
+    },
+    {
+      "seq": 4,
+      "direction": "IN",
+      "channel": "house lineage anchor (sealed repo 7ce5f35, manifest 56/56)",
+      "decision": "RECORD",
+      "bytes": 8,
+      "sha256": "a802d24e71b061ff84f73539409985a95cb402edad259f87ed2c01b2ee277ec9",
+      "hex": "35362f3536204f4b",
+      "utf8_preview": "56/56 OK",
+      "reason": "lineage survives house-side; sandbox buildable without third party",
+      "proof": "slice-a COURT.md recomputation",
+      "lift": "founder pen seats sandbox",
+      "t_mono": 4545.913698
+    }
+  ],
+  "terminal_board": [
+    {
+      "seat": "T1 mechanism",
+      "standing": "NOT-SEATED",
+      "lift": "transcript/block payload/export log"
+    },
+    {
+      "seat": "T2 intent",
+      "standing": "NOT-SEATED",
+      "lift": "discovery-grade record"
+    },
+    {
+      "seat": "T3 true archive by this road",
+      "standing": "NOT-SEATED",
+      "lift": "attach zip or witnessed re-export"
+    },
+    {
+      "seat": "P1 standalone sandbox",
+      "standing": "BUILT house-side (slice-b)",
+      "lift": "founder pen ratifies"
+    }
+  ],
+  "invocation": [
+    "All Rights Reserved without Prejudice.",
+    "Under the Authority of the Living Man, standing in his Reservation."
+  ],
+  "seal_sha256": "bd203993975bfc7c7f6e08029837c28e2b918b6d541a143b0b20b6f12e1d96a8"
+}

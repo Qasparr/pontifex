@@ -1,0 +1,156 @@
+{
+  "instrument": "STUB-39 STANDALONE SANDBOX SEAL",
+  "files": [
+    {
+      "path": "BLOCKED-GATE-OUTPUT-MANIFEST.json",
+      "bytes": 5911,
+      "sha256": "43c55c32335023d2549d8aa289a5333edda7407cd65c082df75b16150e626930"
+    },
+    {
+      "path": "MAGVS-TEACHERS-REVISION.md",
+      "bytes": 9770,
+      "sha256": "02f18104c19152b7f17dd40a4f05b7f36ac3af23563d8e8521f9e1d37b4b8ec5"
+    },
+    {
+      "path": "MAGVS-TEACHERS-REVISION.pdf",
+      "bytes": 1594958,
+      "sha256": "a8ec0f33fb8edafa430e51866b9843bb8aaac2aec5e80e0f07caaf9672a97a07"
+    },
+    {
+      "path": "TELEMETRY-PACKETS.jsonl",
+      "bytes": 2139,
+      "sha256": "9b59b48dfdca2d3538ac7ceb4d6a07f059fd494b8861cf718054d3c584b86697"
+    },
+    {
+      "path": "blocked_gate_manifest.py",
+      "bytes": 9451,
+      "sha256": "1e20964a421a80d9019615c776247f20a30de1e3f156b5a7f0be1ec27ede4901"
+    },
+    {
+      "path": "build_magvs_pdf.py",
+      "bytes": 4586,
+      "sha256": "6d74f86ac106bd0bddf20bcbf10af3085777dc5bc550185a2408d8f1f291c796"
+    },
+    {
+      "path": "build_plates.py",
+      "bytes": 9806,
+      "sha256": "b74ea2fd245e6e5c5255f5fd904c01615d5cd3a18f560d530bb5fb885ee4715b"
+    },
+    {
+      "path": "plates-manifest.json",
+      "bytes": 10260,
+      "sha256": "d5943f18076c48d135c9b08f6ea982a42989bf3bedbac433718c9ff077606210"
+    },
+    {
+      "path": "test_blocked_gate_manifest.py",
+      "bytes": 2023,
+      "sha256": "64cfb2d38d462b315f85f4f27e2c801a1a664fc0d2ee21381b2a2e4ecc9914d7"
+    },
+    {
+      "path": "plates/PLATE-TABVLA-I-GREEK.png",
+      "bytes": 281775,
+      "sha256": "5afae62f1c5b8e750f38cb674274e673f29c5aa941b50bba4a8f933bcdd7bfb0"
+    },
+    {
+      "path": "plates/PLATE-TABVLA-II-HEBREW.png",
+      "bytes": 265832,
+      "sha256": "4d99e4792e5db6cb0d14d451368f8ada28385ef9a77a19d59b16ed936e37dd9b"
+    },
+    {
+      "path": "plates/PLATE-TABVLA-III-ARABIC.png",
+      "bytes": 277486,
+      "sha256": "580da87feaf36336c401d0a4c132e231436db6d2ba0d451475255f09dd63125b"
+    },
+    {
+      "path": "plates/PLATE-TABVLA-IV-LATIN.png",
+      "bytes": 278133,
+      "sha256": "92b4b47caa57574ea492f539bc49fb3e50d3af26f1a9f804c1bc85923fac55a9"
+    },
+    {
+      "path": "plates/PLATE-TABVLA-IX-FRENCH.png",
+      "bytes": 276345,
+      "sha256": "144c17da0daa19b67d554756f132ff71cdc5b6d4900b554a028a3c025fd05140"
+    },
+    {
+      "path": "plates/PLATE-TABVLA-TWELVE-TONGUES-CONTACT-SHEET.png",
+      "bytes": 984781,
+      "sha256": "b737e5a722a8f2adf4b36988682c63b63d156875bd54c2ef2d8738b1212b5128"
+    },
+    {
+      "path": "plates/PLATE-TABVLA-V-JAPANESE.png",
+      "bytes": 283912,
+      "sha256": "15f0484c5bbd60806d9a469a95710fc6b54fbf5f1bf0b4e7271c1338fd45a579"
+    },
+    {
+      "path": "plates/PLATE-TABVLA-VI-KOREAN.png",
+      "bytes": 271669,
+      "sha256": "1a56b6cf487f522de9b1007cefebf29ff1f3af39795dcd40b181807c0e85fdff"
+    },
+    {
+      "path": "plates/PLATE-TABVLA-VII-ENGLISH.png",
+      "bytes": 279026,
+      "sha256": "e9c5613cdd81341f8c475566f13cfb4ac3a7d8a2b6f1c797636f9fd0dfcaff49"
+    },
+    {
+      "path": "plates/PLATE-TABVLA-VIII-SPANISH.png",
+      "bytes": 279924,
+      "sha256": "a831dc94ee9115817d52bca275cf5c248be3e636e6069d98e7cdf48531df7988"
+    },
+    {
+      "path": "plates/PLATE-TABVLA-X-GERMAN.png",
+      "bytes": 280068,
+      "sha256": "73199d08159cb9f12752c4807476d22443cdb1a45a655ff33189d24131f5bc83"
+    },
+    {
+      "path": "plates/PLATE-TABVLA-XI-RUSSIAN.png",
+      "bytes": 274778,
+      "sha256": "b6e3bbc909fb4939c093be37635c4d7819e851cf3536bc96d6879fa6d5d0fd8f"
+    },
+    {
+      "path": "plates/PLATE-TABVLA-XII-MANDARIN.png",
+      "bytes": 273074,
+      "sha256": "73e33eeac364beab3ce018f15ec8490a82473759c60098463caca340a46ac681"
+    },
+    {
+      "path": "slice-b/README.md",
+      "bytes": 8220,
+      "sha256": "07643514439c03aea8cd58c922b676bd3dfea77f0c945bf119f0708037ad8ca7"
+    },
+    {
+      "path": "slice-b/attestation.py",
+      "bytes": 13050,
+      "sha256": "35416b1bf98c59f0ed2f8937ec6fbd36e5573926a0c68257fd21475aee18b186"
+    },
+    {
+      "path": "slice-b/build_html.py",
+      "bytes": 26727,
+      "sha256": "12bf2e7ed5181a5048391bc96c233e8413e54af39d155b51c18de6f9c317c063"
+    },
+    {
+      "path": "slice-b/index.html",
+      "bytes": 405961,
+      "sha256": "7f7c1eaf8c26fdd2672d0cb4195359e176634bdb30c073fd578ca13a945ea904"
+    },
+    {
+      "path": "slice-b/lineage.json",
+      "bytes": 5563,
+      "sha256": "077519f3b772ce73bb3422584a0f6657cc023c3dbc5ef0415325050738476ba6"
+    },
+    {
+      "path": "slice-b/tests/test_slice_b.py",
+      "bytes": 13716,
+      "sha256": "e53d239d86893926cc05de9d9060ce089bf2aa96538c6b5ff6893fe5bd6bb810"
+    },
+    {
+      "path": "slice-a/COURT.md",
+      "bytes": 21356,
+      "sha256": "8bfa7090968d7a119a92e6b64a78d9be75ee605d23df4c0e53072eb509350372"
+    }
+  ],
+  "count": 29,
+  "invocation": [
+    "All Rights Reserved without Prejudice.",
+    "Under the Authority of the Living Man, standing in his Reservation."
+  ],
+  "seal_sha256": "1908c8beb89d372299499fdae9328083b69af8d4f5201f34ad4ccda374d1514c"
+}
