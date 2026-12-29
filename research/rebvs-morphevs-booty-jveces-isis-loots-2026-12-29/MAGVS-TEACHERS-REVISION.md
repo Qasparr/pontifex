@@ -177,3 +177,23 @@ Rights Reserved, Without Prejudice. Right of claim hereby reserved
 and coined under the authority of the Living Man.
 
 93 — Live, Love, and let Love, Live.
+
+## VIII. Correction addendum — marked, original preserved
+
+Deep court returned after first binding; corrections marked, never
+vanished. Full token court 23 claims: HOLDS 11 · PARTED 7 · FAILS
+2 proofed · NOT-SEATED 3, superseding the §II tally summary.
+Morpheus as ancient Greek cult god FAILS at strict classical seat
+(Ovid sole ancient mention; generalized dream-god medieval).
+Buttocks-BOOTY derived from pirate BOOTY FAILS proofed — homonyms,
+distinct histories. ISIS throne etymology PARTED, disputed.
+LOOTS ordinary plural noun NOT-SEATED; verb form HOLDS.
+Whole-dictation proposition NOT-SEATED absent founder gloss.
+
+Synergy refinements: MORPHEVS 116 = THRONVS 116. ISIS already
+seated in-house Flavor 28, the Gatherer — office overlay, not
+duplicate, not fourth mother. MORPHEVS proposed RSV-T4 office
+beside PROPRIOCEPTIO G, between runs, INFERENCE only — proposal
+tier, founder pen seats or strikes; nothing seated in persona-v
+by this strike. JVECES court = VESTIGATOR + JANVS + REBIS +
+founder pen, no new judges. BOOTY CHEEKS profile of RSV-T3.
