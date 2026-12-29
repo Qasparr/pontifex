@@ -1,0 +1,32 @@
+<!-- 93 — DAMN NFO Viewer manifest seat (test unit only)
+     Authorship attributed exclusively to Johnathan 'Qasparr' Monroe
+     (Greek, -ARR, All Rights Reserved, Without Prejudice)
+     All Rights Reserved without Prejudice.
+     Under the Authority of the Living Man, standing in his Reservation.
+     SPDX: LicenseRef-EE-ARR-FR-1.2
+     MECHANISM: Vulkan declared, not required (chamber/host fallback
+     prints honestly); USB-host seat for UART-over-USB-serial is
+     permission-gated at runtime. NO Knox privileged permission, NO
+     device-admin, NO accessibility mouth. SM-S166V excluded in native
+     gate() before any Surface exists. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="me.axone.damn">
+    <uses-feature android:name="android.hardware.vulkan.version"
+        android:version="0x401000" android:required="false" />
+    <uses-feature android:name="android.hardware.usb.host"
+        android:required="false" />
+    <application android:label="DAMN NFO Viewer" android:hasCode="true">
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" android:pathPattern=".*\\.nfo" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
+<!-- 93 — Live, Love, and let Love, Live. -->

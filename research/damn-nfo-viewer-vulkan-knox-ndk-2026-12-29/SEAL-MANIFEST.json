@@ -1,0 +1,379 @@
+{
+  "policy": "Deep Dive plates in all Twelve Tongues (founder order 2026-12-24)",
+  "plate": "DAMN NFO VIEWER — ASCII ANSI UART 2D, VULKAN-KNOX NDK",
+  "verdict_line": "SM-S166V EXCLUDED · KNOX UNSPENT · CHAMBER ONLY",
+  "formula": "80 cols · CP437 · ANSI SGR · UART 115200 8N1",
+  "paths": "SM-S166V EXCLUDED · KNOX UNSPENT · CHAMBER ONLY",
+  "counted_diagram": "10x8=80 cells, ring stations 1-12",
+  "tabvla": {
+    "ASCII": 41,
+    "HOME": 41,
+    "DAMN": 32,
+    "CELL": 32,
+    "KNOX": 64,
+    "SERIAL": 64,
+    "ANSI": 43,
+    "UART": 60,
+    "NFO": 35,
+    "bank": "English ordinal",
+    "tier": "correspondence"
+  },
+  "translation_tier": "CONSTRUCTED",
+  "order": [
+    "Greek",
+    "Hebrew",
+    "Arabic",
+    "Latin",
+    "Japanese",
+    "Korean",
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Russian",
+    "Mandarin"
+  ],
+  "rtl_tongues": [
+    "Hebrew",
+    "Arabic"
+  ],
+  "tongues": [
+    {
+      "seat": "I",
+      "tongue": "Greek",
+      "face": "LexStellarrvm-Greek.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-DAMN-I-GREEK.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "counted_cells": 80,
+      "sha256": "5fcd8a360b43677867926b2c19fb1f84a0d696e93184a1ae7a52269937e426e9"
+    },
+    {
+      "seat": "II",
+      "tongue": "Hebrew",
+      "face": "LexStellarrvm-Hebrew.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-DAMN-II-HEBREW.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "counted_cells": 80,
+      "sha256": "f8a0f9d58e13dfde2466d6ce6a5b6b15866c5318303872d097164b8a429d4db2"
+    },
+    {
+      "seat": "III",
+      "tongue": "Arabic",
+      "face": "LexStellarrvm-Arabic.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-DAMN-III-ARABIC.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "counted_cells": 80,
+      "sha256": "2174013cfe8d0b3dcc0ad73319ed1d947d14abe8daa283b95a7ecd99031e40cb"
+    },
+    {
+      "seat": "IV",
+      "tongue": "Latin",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-DAMN-IV-LATIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "counted_cells": 80,
+      "sha256": "befdfd78d3e9b1aed399b71160fb554d1f0b6b0c17e4bf44c9ed9ddc272d3a55"
+    },
+    {
+      "seat": "V",
+      "tongue": "Japanese",
+      "face": "LexStellarrvm-Japanese.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-DAMN-V-JAPANESE.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "counted_cells": 80,
+      "sha256": "4dcba2f5780d6d4d1f862d974b2b2fbadd061c0a3cf946e3c1616888a90776de"
+    },
+    {
+      "seat": "VI",
+      "tongue": "Korean",
+      "face": "LexStellarrvm-Korean.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-DAMN-VI-KOREAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "counted_cells": 80,
+      "sha256": "5417346334874bdd9249f10014289397ad9a10f222359665046edeb66668cc4d"
+    },
+    {
+      "seat": "VII",
+      "tongue": "English",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-DAMN-VII-ENGLISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "counted_cells": 80,
+      "sha256": "5a46473796db9b14f7093032f5e41f7f4f2534e4f86a84dcb0ae85b7f0c61a22"
+    },
+    {
+      "seat": "VIII",
+      "tongue": "Spanish",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-DAMN-VIII-SPANISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "counted_cells": 80,
+      "sha256": "7b2bb7699ec8eabd3aabb87b72ec9b241d5b1eecbc78fa8285107a86253d21cc"
+    },
+    {
+      "seat": "IX",
+      "tongue": "French",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-DAMN-IX-FRENCH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "counted_cells": 80,
+      "sha256": "67c6b65552f106c2144395de4aef5eef3bf8f37145f4d476ebadeb6633343c5e"
+    },
+    {
+      "seat": "X",
+      "tongue": "German",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-DAMN-X-GERMAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "counted_cells": 80,
+      "sha256": "3ca11feae326a55bfe182350146f9d3fc0d02341fb22c4c5efd8d783f0e8a39c"
+    },
+    {
+      "seat": "XI",
+      "tongue": "Russian",
+      "face": "LexStellarrvm-Cyrillic.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-DAMN-XI-RUSSIAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "counted_cells": 80,
+      "sha256": "a6fa770df253732bb3213aa2a15e1e577dcbcf1fb2cf11f022fb9196f1340e58"
+    },
+    {
+      "seat": "XII",
+      "tongue": "Mandarin",
+      "face": "LexStellarrvm-JapaneseFull.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-DAMN-XII-MANDARIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "counted_cells": 80,
+      "sha256": "c4b4df375552b2718542257386ea619b2f516c8f08f70d6441400990fa7057ce"
+    }
+  ],
+  "contact_sheet": {
+    "file": "plates/PLATE-DAMN-TWELVE-TONGUES-CONTACT-SHEET.png",
+    "size": [
+      2000,
+      3420
+    ],
+    "grid": "3x4",
+    "sha256": "57b95108aedaf6009d9ff9e947b969cb469a3c539b9d72418e1da20891a4094d"
+  },
+  "cmap_guard": {
+    "chars_checked": 6991,
+    "missing": 0
+  }
+}

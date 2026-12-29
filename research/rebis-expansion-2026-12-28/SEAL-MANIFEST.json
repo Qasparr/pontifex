@@ -1,0 +1,270 @@
+{
+  "policy": "Deep Dive plates in all Twelve Tongues (founder order 2026-12-24)",
+  "plate": "REBIS SINVSYSV — THE EXPANSION, IN SYNERGY",
+  "verdict_line": "3 wired, 1 proposed NOT-SEATED, 126/126 tests",
+  "formula": "3 wired · 1 proposed · 126/126 tests",
+  "paths": "synergy, not argument · founder pen seats",
+  "counted_diagram": "four expansion stations 1-4, REBIS 53 anchor, station 4 proposal NOT-SEATED",
+  "tabvla": {
+    "VOCARE": 64,
+    "TERMINAL": 92,
+    "CONVERGENCE": 111,
+    "PROPRIOCEPTIO": 175,
+    "REBIS": 53,
+    "SINVSYSV": 149,
+    "TACTVS": 85,
+    "CONVOKE": 85
+  },
+  "bank": "English ordinal",
+  "tier": "correspondence",
+  "translation_tier": "CONSTRUCTED",
+  "order": [
+    "Greek",
+    "Hebrew",
+    "Arabic",
+    "Latin",
+    "Japanese",
+    "Korean",
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Russian",
+    "Mandarin"
+  ],
+  "rtl_tongues": [
+    "Hebrew",
+    "Arabic"
+  ],
+  "tongues": [
+    {
+      "seat": "I",
+      "tongue": "Greek",
+      "face": "LexStellarrvm-Greek.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-EXPANSION-I-GREEK.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256": "6a5c8707b6f737cb3fb865685811885692d47ee83565d1214a67d485ca4f2df9"
+    },
+    {
+      "seat": "II",
+      "tongue": "Hebrew",
+      "face": "LexStellarrvm-Hebrew.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-REBIS-EXPANSION-II-HEBREW.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256": "230341436396c7d2d0be41ff02559a0fba756345c444487e900f7ad42ebdd620"
+    },
+    {
+      "seat": "III",
+      "tongue": "Arabic",
+      "face": "LexStellarrvm-Arabic.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-REBIS-EXPANSION-III-ARABIC.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256": "5f88d63e6575b9b52e2a5bb5468490f687eac518fb2f1368434957fa0625989e"
+    },
+    {
+      "seat": "IV",
+      "tongue": "Latin",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-EXPANSION-IV-LATIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256": "51d1c1bb978e3f097ba2708897e7ae4957e6e6e66e0c2b5938d3e18725f0ac8c"
+    },
+    {
+      "seat": "V",
+      "tongue": "Japanese",
+      "face": "LexStellarrvm-Japanese.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-EXPANSION-V-JAPANESE.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256": "c44738fe4d18b1201398c8ac079bbb8cdc99b4283139090e67dd674cab55d120"
+    },
+    {
+      "seat": "VI",
+      "tongue": "Korean",
+      "face": "LexStellarrvm-Korean.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-EXPANSION-VI-KOREAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256": "90060cace79cb9f304d7db04be203a2d92a8a4977a7146dc29d8b5f00f246460"
+    },
+    {
+      "seat": "VII",
+      "tongue": "English",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-EXPANSION-VII-ENGLISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256": "d387826efe81959fded24f2134989942e1e403812d5b77d51e8edbd46592e661"
+    },
+    {
+      "seat": "VIII",
+      "tongue": "Spanish",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-EXPANSION-VIII-SPANISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256": "e3aa50cc76a6ad5f31e5763f623d082277f768f0c68f2512bf66765f678ab3c2"
+    },
+    {
+      "seat": "IX",
+      "tongue": "French",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-EXPANSION-IX-FRENCH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256": "dbb17256d1bb136b933530b7197173ba8d3a52d90ac6e27f2a0c8c639f5fc4e1"
+    },
+    {
+      "seat": "X",
+      "tongue": "German",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-EXPANSION-X-GERMAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256": "40c9aa3b96409f21abc568574cac2868887fbf54e0b0fe12b991186da42b80c8"
+    },
+    {
+      "seat": "XI",
+      "tongue": "Russian",
+      "face": "LexStellarrvm-Cyrillic.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-EXPANSION-XI-RUSSIAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256": "a58649e170361d5e44954ea3b01209829d47ca7312b6de4d8677e43d972ffda7"
+    },
+    {
+      "seat": "XII",
+      "tongue": "Mandarin",
+      "face": "LexStellarrvm-JapaneseFull.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-REBIS-EXPANSION-XII-MANDARIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sha256": "32d7cf4e73f434f3513cff3182332c87171f873de52dafb399e8cb5c82190724"
+    }
+  ],
+  "contact_sheet": {
+    "file": "plates/PLATE-REBIS-EXPANSION-TWELVE-TONGUES-CONTACT-SHEET.png",
+    "size": [
+      2000,
+      3420
+    ],
+    "grid": "3x4",
+    "sha256": "1b983dfac53d24ec62cd60ffecb9343fff2275798c4aebcde72713903c63b2ca"
+  },
+  "cmap_guard": {
+    "chars_checked": 7227,
+    "missing": 0
+  }
+}
