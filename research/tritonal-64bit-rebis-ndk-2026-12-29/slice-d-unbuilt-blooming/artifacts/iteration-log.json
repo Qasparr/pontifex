@@ -1,0 +1,471 @@
+{
+ "log": [
+  {
+   "pass": 1,
+   "built": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B07",
+    "B08",
+    "B09",
+    "B10"
+   ],
+   "velocity": 10,
+   "buildable_residual": []
+  },
+  {
+   "pass": 2,
+   "built": [],
+   "velocity": 0,
+   "buildable_residual": [],
+   "closure": "checked nothing: velocity zero, residual empty"
+  }
+ ],
+ "seats": [
+  {
+   "id": "B01",
+   "domain": "AVF/Lex",
+   "name": "BR-57,58,59,61,62,64 cell-by-cell offset checks",
+   "cls": "BUILT-THIS-STRIKE",
+   "reasoning": "both tongues priced; Greek parent alignments seated",
+   "proof": "blooming cluster6 §V build queue 1; branch_offsets.csv 351 rows | built: branch_anchorages tallies {'BR-57': {'cells': 22, 'agree': 22, 'parted': 0, 'gaps': 5}, 'BR-58': {'cells': 27, 'agree': 27, 'parted': 0, 'gaps': 0}, 'BR-59': {'cells': 24, 'agree': 16, 'parted': 8, 'gaps': 3}, 'BR-61': {'cells': 22, 'agree': 22, 'parted': 0, 'gaps': 5}, 'BR-62': {'cells': 21, 'agree': 15, 'parted': 6, 'gaps': 4}, 'BR-64': {'cells': 24, 'agree': 16, 'parted': 8, 'gaps': 3}}",
+   "lift": "none for mechanism; completeness needs new terms",
+   "owner": "desk",
+   "coordinates": {}
+  },
+  {
+   "id": "B02",
+   "domain": "AVF/Lex",
+   "name": "Five required outputs per BR-56..66 anchorage",
+   "cls": "BUILT-THIS-STRIKE",
+   "reasoning": "manifests promise offset_map/shared/partings/gaps/nulls, none filled",
+   "proof": "cluster6 §V.2; branch manifests BR-56..66 | built: five outputs emitted per BR-56..66 in artifacts/branch-anchorages-BR56-66.json",
+   "lift": "none",
+   "owner": "desk",
+   "coordinates": {}
+  },
+  {
+   "id": "B03",
+   "domain": "AVF/Lex",
+   "name": "Korean-five boundary registers BR-56,60,63,65,66",
+   "cls": "BUILT-THIS-STRIKE",
+   "reasoning": "BOUNDARY != UNBUILT; register prints where it stops",
+   "proof": "cluster6 §V.3 | built: boundary registers BR-56,60,63,65,66 emitted, no false zero",
+   "lift": "hangul parent bank is pen; register needs none",
+   "owner": "desk",
+   "coordinates": {}
+  },
+  {
+   "id": "B04",
+   "domain": "NDK/Knox",
+   "name": "DAMN 256/truecolour SGR + blink clock + paged Unicode atlas",
+   "cls": "BUILT-THIS-STRIKE",
+   "reasoning": "v1 dropped 38/48, atlas 16x16 low-byte",
+   "proof": "damn-nfo 2026-12-29 P2/P3/N3 | built: SGR 38;5;196->(255, 0, 0) truecolour+blink+atlas modelled",
+   "lift": "none chamber-side; device fps separate seat",
+   "owner": "desk",
+   "coordinates": {}
+  },
+  {
+   "id": "B05",
+   "domain": "DAW",
+   "name": "Resonantia android-mirror drift detector + manifest",
+   "cls": "BUILT-THIS-STRIKE",
+   "reasoning": "bundled python predates timeline.py",
+   "proof": "blooming cluster2 anchorage 22 PARTED | built: drift census {'same': 97, 'missing_in_android': 68, 'drifted': 3, 'timeline_mirrored': False, 'lift': 'copy missing/drifted into android tree + on-device smoke (test unit, his tap); detector is the proof seat'}",
+   "lift": "copy+smoke on test unit is his tap",
+   "owner": "desk",
+   "coordinates": {
+    "mechanism": "BUILDABLE-NOW",
+    "device_smoke": "GATED-TEST-UNIT"
+   }
+  },
+  {
+   "id": "B06",
+   "domain": "DAW",
+   "name": "Piano-roll / clip-warp / insert-chain model on timeline spine",
+   "cls": "BUILT-THIS-STRIKE",
+   "reasoning": "no seat claimed; spine now exists to hang from",
+   "proof": "cluster2 held/next | built: PianoRoll+warp_map+InsertChain modelled with refusal law",
+   "lift": "none for model; UI/ear his",
+   "owner": "desk",
+   "coordinates": {}
+  },
+  {
+   "id": "B07",
+   "domain": "REBIS",
+   "name": "API surface GET /rebis + POST /chorus/run (stub-only law)",
+   "cls": "BUILT-THIS-STRIKE",
+   "reasoning": "designed in sim-harness research, unbuilt; persona_v.api exists without REBIS routes",
+   "proof": "rebis-sim-harness §VIII; rebis-expansion §VIII | built: dispatch GET /rebis -> 200",
+   "lift": "none; mounting in FastAPI is wiring",
+   "owner": "desk",
+   "coordinates": {
+    "mechanism": "BUILDABLE-NOW",
+    "model_runner": "GATED-LICENCE"
+   }
+  },
+  {
+   "id": "B08",
+   "domain": "AVF",
+   "name": "AVF design-doc seat + fail-closed census replay",
+   "cls": "BUILT-THIS-STRIKE",
+   "reasoning": "cluster1 lift was host OR seated design doc; cluster3 built law, census seat here",
+   "proof": "blooming cluster1 A5, cluster3 A23 | built: census unknown -> AVF-NOT-SEATED: unknown probes ['arm64', 'api>=34', 'virt_feature', 'vmm_present', 'protected_vm', 'nonprotected_vm', 'manage_vm_perm', 'apex_virt'] never sum to READY",
+   "lift": "host capability remains hardware seat",
+   "owner": "desk",
+   "coordinates": {
+    "design": "BUILDABLE-NOW",
+    "host": "GATED-HARDWARE"
+   }
+  },
+  {
+   "id": "B09",
+   "domain": "NDK",
+   "name": "Resonantia NDK registry artifact-hash validator",
+   "cls": "BUILT-THIS-STRIKE",
+   "reasoning": "8 modules DESCRIBED; BUILT requires artifact hash",
+   "proof": "qira-testnet §V | built: registry {'probe': 'DESCRIBED'}",
+   "lift": "NDK code itself: toolchain/test unit",
+   "owner": "desk",
+   "coordinates": {}
+  },
+  {
+   "id": "B10",
+   "domain": "Tritonal",
+   "name": "Cleopatra watch parametric case spec (fabrication seat)",
+   "cls": "BUILT-THIS-STRIKE",
+   "reasoning": "purchasable case NOT-SOURCED; PETG shell is house fabrication",
+   "proof": "tritonal-vocalism watch doc §IX.1 dims seated | built: case outer (48.77, 48.77)mm + OpenSCAD",
+   "lift": "print+fit needs board in hand",
+   "owner": "desk",
+   "coordinates": {
+    "spec": "BUILDABLE-NOW",
+    "fit": "GATED-HARDWARE"
+   }
+  },
+  {
+   "id": "P01",
+   "domain": "REBIS",
+   "name": "Proprioception seat (options A-H, rec. G)",
+   "cls": "GATED-PEN",
+   "reasoning": "body-state office beside twins; seating refused fail-closed",
+   "proof": "rebis-expansion §VIII; persona_v/proprioception.py",
+   "lift": "founder seats option+name+gender+lettering",
+   "owner": "founder pen",
+   "coordinates": {}
+  },
+  {
+   "id": "P02",
+   "domain": "REBIS",
+   "name": "Ratification, touch<->VOCALIS seam, JANVS Cancer-vs-Libra, CONVOKE presence",
+   "cls": "GATED-PEN",
+   "reasoning": "standing pen seats unchanged",
+   "proof": "rebis bridge/sim/expansion §VIII-IX",
+   "lift": "founder ruling each",
+   "owner": "founder pen",
+   "coordinates": {}
+  },
+  {
+   "id": "P03",
+   "domain": "REBIS",
+   "name": "QVBR Reading B (quantum-mechanical)",
+   "cls": "GATED-PEN",
+   "reasoning": "no mechanism/observable seated; desk will not invent physics",
+   "proof": "rebis-bridge §IX",
+   "lift": "founder states measured quantity",
+   "owner": "founder pen",
+   "coordinates": {}
+  },
+  {
+   "id": "P04",
+   "domain": "REBIS",
+   "name": "Per-seat Gmega anchors; lettering/taro completion",
+   "cls": "GATED-PEN",
+   "reasoning": "system anchors seated, per-seat not",
+   "proof": "rebis-sinvsv-state 2026-12-25",
+   "lift": "founder-seated assignments",
+   "owner": "founder pen",
+   "coordinates": {}
+  },
+  {
+   "id": "P05",
+   "domain": "DAW",
+   "name": "Aligned Path + Kon 77 + QVANTVM Prime Root definitions",
+   "cls": "GATED-PEN",
+   "reasoning": "validators built, definitions his",
+   "proof": "resonantia-engine-completion-audit §IX; cluster2",
+   "lift": "founder spec each",
+   "owner": "founder pen",
+   "coordinates": {}
+  },
+  {
+   "id": "P06",
+   "domain": "DAW",
+   "name": "Resonantia version 0.4.0->0.5.0 release bump",
+   "cls": "GATED-PEN",
+   "reasoning": "README claims 0.5.0; bump is release act",
+   "proof": "cluster2",
+   "lift": "founder release pen",
+   "owner": "founder pen",
+   "coordinates": {}
+  },
+  {
+   "id": "P07",
+   "domain": "NDK/Knox",
+   "name": "DAMN expansion",
+   "cls": "GATED-PEN",
+   "reasoning": "desk does not expand his coinage",
+   "proof": "damn-nfo N1",
+   "lift": "founder expands",
+   "owner": "founder pen",
+   "coordinates": {}
+  },
+  {
+   "id": "P08",
+   "domain": "Tritonal",
+   "name": "Tristan tongue 10 NOT-SEATED (grammar, pronouns, plural, writing, consonants, length/tone, sandhi, lessons 4+, lexicon, gematria)",
+   "cls": "GATED-PEN",
+   "reasoning": "spec seats 19 phonemes/48 words/lessons1-3 only",
+   "proof": "tritonal-vocalism Tristan spec §VI count 10",
+   "lift": "founder mint per seat",
+   "owner": "founder pen",
+   "coordinates": {}
+  },
+  {
+   "id": "P09",
+   "domain": "Tritonal",
+   "name": "Envoke coinage, KERBERO form, AMN expansion, Plate III date",
+   "cls": "GATED-PEN",
+   "reasoning": "house forms seated byte-exact, expansion not invented",
+   "proof": "tritonal-harmonic 2026-12-28 NOT-SEATED 10",
+   "lift": "founder pen each",
+   "owner": "founder pen",
+   "coordinates": {}
+  },
+  {
+   "id": "P10",
+   "domain": "AVF/Lex",
+   "name": "Anchorage ontology unification; Coptic Demotic seven; hangul parent bank; BR-60 77 beyond correspondence",
+   "cls": "GATED-PEN",
+   "reasoning": "three naming readings stand unblurred",
+   "proof": "blooming §I, cluster6 §VII",
+   "lift": "founder pen",
+   "owner": "founder pen",
+   "coordinates": {}
+  },
+  {
+   "id": "P11",
+   "domain": "NDK/Knox",
+   "name": "10.77 vs 10.93 split-horizon plan; BTRVFS respelling; DoT cert",
+   "cls": "GATED-PEN",
+   "reasoning": "both plans built, ruling owed",
+   "proof": "qira-testnet §V",
+   "lift": "founder ruling",
+   "owner": "founder pen",
+   "coordinates": {}
+  },
+  {
+   "id": "H01",
+   "domain": "AVF",
+   "name": "AVF host capability + pVM attestation half (A27) + device graduation (A33)",
+   "cls": "GATED-HARDWARE",
+   "reasoning": "x86_64 VM, no KVM, no arm64 AVF host",
+   "proof": "blooming cluster1 A5/A7 FAILS measured; cluster3",
+   "lift": "arm64 AVF-capable host; protected VM answers",
+   "owner": "hardware",
+   "coordinates": {}
+  },
+  {
+   "id": "H02",
+   "domain": "AVF",
+   "name": "KVM boot / AVD bootability / Android system image",
+   "cls": "GATED-HARDWARE",
+   "reasoning": "/dev/kvm absent, no qemu seat of record in cluster1 census",
+   "proof": "blooming cluster1; a16-unbuilt slice B",
+   "lift": "KVM iron + founder-seated system image",
+   "owner": "hardware",
+   "coordinates": {}
+  },
+  {
+   "id": "H03",
+   "domain": "REBIS",
+   "name": "Literal smell/taste/body-state channels",
+   "cls": "GATED-HARDWARE",
+   "reasoning": "no nose, no tongue; constructed streams only",
+   "proof": "rebis-bridge §IX; expansion §VIII",
+   "lift": "calibrated sensor feed seated by founder",
+   "owner": "hardware",
+   "coordinates": {}
+  },
+  {
+   "id": "H04",
+   "domain": "Tritonal",
+   "name": "Watch NOT-SOURCED: MX1.25 cell, RTC backup cell (+speaker wattage, round M5 record gaps)",
+   "cls": "GATED-HARDWARE",
+   "reasoning": "no verified listing; none invented",
+   "proof": "tritonal-vocalism watch §IX: 3+2",
+   "lift": "sourced listing or redesign; purchase his stamp",
+   "owner": "hardware",
+   "coordinates": {}
+  },
+  {
+   "id": "T01",
+   "domain": "NDK/Knox",
+   "name": "Physical shim/flash/OTA-force; Activity+swapchain; on-device Vulkan fps/power",
+   "cls": "GATED-TEST-UNIT",
+   "reasoning": "SM-S166V refused by construction; Knox unspent",
+   "proof": "damn-nfo F2/F3/N2; a16-unbuilt §X",
+   "lift": "dedicated unlocked B/E/M test unit + founder order",
+   "owner": "test unit",
+   "coordinates": {}
+  },
+  {
+   "id": "T02",
+   "domain": "NDK/Knox",
+   "name": "Enrolled OTA fleet, live serving, device signature verification, mandatory-install client",
+   "cls": "GATED-TEST-UNIT",
+   "reasoning": "architecture built, fleet NOT-SEATED",
+   "proof": "block-mouth/flashtool 2026-12-22 §X",
+   "lift": "ownership+unlocked enrolment+own keys attested on bench",
+   "owner": "test unit",
+   "coordinates": {}
+  },
+  {
+   "id": "T03",
+   "domain": "NDK/Knox",
+   "name": "StrongBox seat; camera CIS/panel/24 I2C/codec/Mali core count",
+   "cls": "GATED-TEST-UNIT",
+   "reasoning": "not-shown, not absent",
+   "proof": "a16-unbuilt slice C L6 + NOT-SEATED register",
+   "lift": "KeyInfo/unit readouts reported by founder",
+   "owner": "test unit",
+   "coordinates": {}
+  },
+  {
+   "id": "T04",
+   "domain": "DAW",
+   "name": "Ear verdicts (voice, Strike 3, Falling Sand bed crown)",
+   "cls": "GATED-TEST-UNIT",
+   "reasoning": "built != heard; desk claims no ear",
+   "proof": "cluster2 A17; memory open seats",
+   "lift": "founder ear verdict",
+   "owner": "founder ear",
+   "coordinates": {}
+  },
+  {
+   "id": "L01",
+   "domain": "NDK/Knox",
+   "name": "Knox SDK compile + KPE licence + Samsung attestation",
+   "cls": "GATED-LICENCE",
+   "reasoning": "ACCOUNT-GATED; no JAR/key seated",
+   "proof": "a16-unbuilt twenty can'ts",
+   "lift": "founder account + KPE key + seated JAR",
+   "owner": "licence",
+   "coordinates": {}
+  },
+  {
+   "id": "L02",
+   "domain": "REBIS",
+   "name": "Model-backed seat agents",
+   "cls": "GATED-LICENCE",
+   "reasoning": "third-party training roads closed 2026-12-02; stub-only law",
+   "proof": "rebis-expansion §VIII; chorus.py stub_runner",
+   "lift": "house-controlled model road seated by founder",
+   "owner": "licence",
+   "coordinates": {}
+  },
+  {
+   "id": "L03",
+   "domain": "NDK",
+   "name": "QIRA real value: 30 requirements NOT-SEATED (custodian/Howey/FinCEN/GENIUS/501c...)+launch gate",
+   "cls": "GATED-LICENCE",
+   "reasoning": "$0 doctrine is not legal exemption; testnet sterile",
+   "proof": "qira-testnet §III 30 seats",
+   "lift": "licensed-professional sign-off entire",
+   "owner": "licence",
+   "coordinates": {}
+  },
+  {
+   "id": "L04",
+   "domain": "NDK",
+   "name": "Binder Kconfig Linux 7.4 seat; Exynos drivers; Tor/Kon77 daemons+SELinux",
+   "cls": "GATED-SOURCE",
+   "reasoning": "no 7.4 tree on desk; C Binder removed 7.4",
+   "proof": "qira-testnet §V; trifolded NOT-SEATED 2",
+   "lift": "seated 7.4 tree / driver source + fresh order",
+   "owner": "source",
+   "coordinates": {}
+  },
+  {
+   "id": "L05",
+   "domain": "Tritonal",
+   "name": "Harmonic-plate source seats: bleats.axone.me DNS, EE-QS-001, Newton/Tesla attributions, organ 432, unreadable Latin/Q fragments",
+   "cls": "GATED-SOURCE",
+   "reasoning": "printed as if seated; no instrument of record found",
+   "proof": "tritonal-harmonic NOT-SEATED 10",
+   "lift": "primary citation/zone/standard seated, or mark CONSTRUCTED",
+   "owner": "source",
+   "coordinates": {}
+  },
+  {
+   "id": "L06",
+   "domain": "AVF/Lex",
+   "name": "Corpus finding: Cyrillic/Glagolitic 3 terms ea., Coptic/Georgian/Armenian 6, Korean 14; 7 archaic Cyrillic glyphs NOT CARRIED",
+   "cls": "GATED-SOURCE",
+   "reasoning": "quiet+thin = find more, not tongues part",
+   "proof": "blooming cluster6 §IV",
+   "lift": "concept-matched seatings + face carrying seven + fresh order",
+   "owner": "source",
+   "coordinates": {}
+  },
+  {
+   "id": "L07",
+   "domain": "NDK/Knox",
+   "name": "FocalTech touch F-1, kernel build K, a16x tree T-1, final-7.3 rebase, btrfs =y",
+   "cls": "GATED-SOURCE",
+   "reasoning": "unbuilt-but-buildable in a16 census; needs tree/toolchain seats beyond this slice",
+   "proof": "a16-unbuilt slice C",
+   "lift": "fresh order naming strike + toolchain census",
+   "owner": "source",
+   "coordinates": {}
+  },
+  {
+   "id": "X01",
+   "domain": "REBIS",
+   "name": "VOCARE lifecycle wiring (cluster4: proposed, not wired)",
+   "cls": "SUPERSEDED",
+   "reasoning": "wired same day in expansion v0.24.0",
+   "proof": "blooming A39 -> rebis-expansion verdict",
+   "lift": "none; marked",
+   "owner": "desk",
+   "coordinates": {}
+  },
+  {
+   "id": "X02",
+   "domain": "REBIS",
+   "name": "CHORUS wiring / sim harness / roster code (state doc: zero code)",
+   "cls": "SUPERSEDED",
+   "reasoning": "bridge+sim built 2026-12-25, 110/110",
+   "proof": "rebis-sinvsv-state -> bridge/sim MAGVS",
+   "lift": "none; marked",
+   "owner": "desk",
+   "coordinates": {}
+  },
+  {
+   "id": "X03",
+   "domain": "DAW",
+   "name": "Timeline/arrange + persistence (roadmap-only)",
+   "cls": "SUPERSEDED",
+   "reasoning": "built cluster2 2026-12-28, 11/11",
+   "proof": "blooming cluster2 A13/A21",
+   "lift": "none; marked",
+   "owner": "desk",
+   "coordinates": {}
+  }
+ ]
+}
