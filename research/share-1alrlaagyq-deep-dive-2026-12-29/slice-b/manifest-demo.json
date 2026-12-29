@@ -1,0 +1,88 @@
+{
+  "method": "Blooming Lotus Manifest Method (Slice B)",
+  "petals": 12,
+  "seed": 0,
+  "anchor": 13,
+  "matrix": [
+    128,
+    64
+  ],
+  "codons": 8192,
+  "scalars": [
+    432,
+    611,
+    864
+  ],
+  "placements": [
+    {
+      "text": "TRVVTH",
+      "home": 4354,
+      "codon": 4354,
+      "cell": [
+        68,
+        2
+      ],
+      "petal": 10,
+      "steps": 0
+    },
+    {
+      "text": "QASPARR",
+      "home": 6127,
+      "codon": 6127,
+      "cell": [
+        95,
+        47
+      ],
+      "petal": 7,
+      "steps": 0
+    },
+    {
+      "text": "REBIS",
+      "home": 804,
+      "codon": 804,
+      "cell": [
+        12,
+        36
+      ],
+      "petal": 0,
+      "steps": 0
+    },
+    {
+      "text": "LOTVS",
+      "home": 2031,
+      "codon": 2031,
+      "cell": [
+        31,
+        47
+      ],
+      "petal": 3,
+      "steps": 0
+    },
+    {
+      "text": "ANCHOR",
+      "home": 3827,
+      "codon": 3827,
+      "cell": [
+        59,
+        51
+      ],
+      "petal": 11,
+      "steps": 0
+    }
+  ],
+  "petal_counts": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+  ],
+  "seal": "b6cd4ee3982d58d7cb69ed80a7b6d5c97c21f497b1d31da9ebed3519702bb89d"
+}
