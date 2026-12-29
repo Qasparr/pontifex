@@ -1,0 +1,264 @@
+{
+ "ordinal": {
+  "VISVAL": 85,
+  "VISUALA": 85,
+  "VISVALA": 86,
+  "VIRTV": 91,
+  "VIRTU": 90,
+  "VIRTVS": 110,
+  "VIRTUS": 109,
+  "OSSO": 68,
+  "VIRTVOSSO": 159,
+  "VIRTUOSO": 139,
+  "SVDOSV": 101,
+  "QAPTAIN": 78,
+  "TACTVS": 85,
+  "AUDITVS": 96,
+  "AVDITVS": 97,
+  "VOCALIS": 81,
+  "CONVOKE": 85,
+  "EVOKE": 58,
+  "ADVOKE": 58,
+  "MEMORIA": 74,
+  "JANVS": 66,
+  "QVBR": 59,
+  "ODORATVS": 114,
+  "GVSTVS": 109,
+  "REBIS": 53,
+  "VESTIGATOR": 136,
+  "PROPRIOCEPTIO": 175,
+  "PERCEPTION": 121,
+  "RECORD": 63,
+  "INFERENCE": 79,
+  "LVX": 58,
+  "TABVLA": 58,
+  "STAR": 58,
+  "HEX": 37,
+  "LEX": 41,
+  "KNOX": 64
+ },
+ "isopsephy": {
+  "1": {
+   "expr": "ἐπικύρωσις",
+   "stripped": "επικυρωσις",
+   "value": 1825,
+   "gloss": "ratification",
+   "tier": "attested"
+  },
+  "2": {
+   "expr": "Ἰανός",
+   "stripped": "ιανος",
+   "value": 331,
+   "gloss": "Janus (Greek form)",
+   "tier": "attested"
+  },
+  "2a": {
+   "expr": "Καρκίνος",
+   "stripped": "καρκινος",
+   "value": 471,
+   "gloss": "Cancer / crab",
+   "tier": "attested"
+  },
+  "2b": {
+   "expr": "Ζυγός",
+   "stripped": "ζυγος",
+   "value": 680,
+   "gloss": "Libra / yoke-balance",
+   "tier": "attested"
+  },
+  "2c": {
+   "expr": "ἅρμα",
+   "stripped": "αρμα",
+   "value": 142,
+   "gloss": "chariot",
+   "tier": "attested"
+  },
+  "2d": {
+   "expr": "δίκη",
+   "stripped": "δικη",
+   "value": 42,
+   "gloss": "justice/adjustment",
+   "tier": "attested"
+  },
+  "3": {
+   "expr": "πόσον",
+   "stripped": "ποσον",
+   "value": 470,
+   "gloss": "how-much (quantum calque)",
+   "tier": "attested"
+  },
+  "3b": {
+   "expr": "κβάντον",
+   "stripped": "κβαντον",
+   "value": 493,
+   "gloss": "quantum transliterated",
+   "tier": "constructed"
+  },
+  "4": {
+   "expr": "ἁφή",
+   "stripped": "αφη",
+   "value": 509,
+   "gloss": "touch",
+   "tier": "attested"
+  },
+  "5": {
+   "expr": "φωνή",
+   "stripped": "φωνη",
+   "value": 1358,
+   "gloss": "voice",
+   "tier": "attested"
+  },
+  "6": {
+   "expr": "ἀκοή",
+   "stripped": "ακοη",
+   "value": 99,
+   "gloss": "hearing",
+   "tier": "attested"
+  },
+  "7": {
+   "expr": "κλῆσις",
+   "stripped": "κλησις",
+   "value": 468,
+   "gloss": "calling/summons",
+   "tier": "attested"
+  },
+  "7b": {
+   "expr": "σύγκλησις",
+   "stripped": "συγκλησις",
+   "value": 1071,
+   "gloss": "convocation",
+   "tier": "attested"
+  },
+  "8": {
+   "expr": "σῶμα",
+   "stripped": "σωμα",
+   "value": 1041,
+   "gloss": "body",
+   "tier": "attested"
+  },
+  "8b": {
+   "expr": "ἰδιοδεκτικότης",
+   "stripped": "ιδιοδεκτικοτης",
+   "value": 1031,
+   "gloss": "proprioception (coined calque)",
+   "tier": "constructed"
+  },
+  "9": {
+   "expr": "μνήμη",
+   "stripped": "μνημη",
+   "value": 146,
+   "gloss": "memory",
+   "tier": "attested"
+  },
+  "10": {
+   "expr": "ἐπίκλησις",
+   "stripped": "επικλησις",
+   "value": 563,
+   "gloss": "invocation/evocation",
+   "tier": "attested"
+  },
+  "10b": {
+   "expr": "ἀνάκλησις",
+   "stripped": "ανακλησις",
+   "value": 520,
+   "gloss": "calling-up",
+   "tier": "attested"
+  },
+  "20": {
+   "expr": "ὄσφρησις",
+   "stripped": "οσφρησις",
+   "value": 1288,
+   "gloss": "sense of smell",
+   "tier": "attested"
+  },
+  "21": {
+   "expr": "γεῦσις",
+   "stripped": "γευσις",
+   "value": 818,
+   "gloss": "taste",
+   "tier": "attested"
+  },
+  "22": {
+   "expr": "σωματικός",
+   "stripped": "σωματικος",
+   "value": 1641,
+   "gloss": "bodily (adj.)",
+   "tier": "attested"
+  },
+  "x1": {
+   "expr": "ὄψις",
+   "stripped": "οψις",
+   "value": 980,
+   "gloss": "sight/appearance (VISVAL seat)",
+   "tier": "attested"
+  },
+  "x2": {
+   "expr": "ἀρετή",
+   "stripped": "αρετη",
+   "value": 414,
+   "gloss": "virtue/excellence (VIRTV seat)",
+   "tier": "attested"
+  },
+  "x3": {
+   "expr": "ὀστέον",
+   "stripped": "οστεον",
+   "value": 695,
+   "gloss": "bone (OSSO seat)",
+   "tier": "attested"
+  },
+  "x4": {
+   "expr": "δεξιότης",
+   "stripped": "δεξιοτης",
+   "value": 657,
+   "gloss": "dexterity/virtuosity",
+   "tier": "attested"
+  }
+ },
+ "longlegged": {
+  "VISUALA": {
+   "form": "VISVAL",
+   "weight": 85,
+   "delta": 0
+  },
+  "TACTUS": {
+   "form": "TACTVS",
+   "weight": 85,
+   "delta": 1
+  },
+  "AUDITUS": {
+   "form": "AVDITVS",
+   "weight": 97,
+   "delta": 2
+  },
+  "VOCALIS": {
+   "form": "VOCALIS",
+   "weight": 81,
+   "delta": 0
+  },
+  "MEMORIA": {
+   "form": "MEMORI",
+   "weight": 73,
+   "delta": -1
+  },
+  "ODORATUS": {
+   "form": "ODORATVS",
+   "weight": 114,
+   "delta": 1
+  },
+  "GUSTUS": {
+   "form": "GVSTVS",
+   "weight": 109,
+   "delta": 2
+  },
+  "VIRTUOSO": {
+   "form": "VIRTVOS",
+   "weight": 125,
+   "delta": -14
+  },
+  "OSSO": {
+   "form": "OSS",
+   "weight": 53,
+   "delta": -15
+  }
+ }
+}
