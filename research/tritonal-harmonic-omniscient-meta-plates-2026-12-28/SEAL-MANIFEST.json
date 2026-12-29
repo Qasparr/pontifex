@@ -1,0 +1,249 @@
+{
+  "seal": "TRITONAL HARMONIC OMNISCIENT 2026-12-28",
+  "seats": 124,
+  "counts": {
+    "VERIFIED": 42,
+    "DESCRIBED": 29,
+    "PARTED": 20,
+    "NOT-SEATED": 10,
+    "FAILS": 23
+  },
+  "cmap_missing": 0,
+  "files": [
+    {
+      "file": "ANNOUNCEMENT-STAGED.md",
+      "sha256": "b70b80a60197601641dc1414dfe527da6c179717d2da81f665cc55d59d4c4298",
+      "bytes": 1732
+    },
+    {
+      "file": "MAGVS-TEACHERS-REVISION.md",
+      "sha256": "672bb67a351b6d66a822cfffdfd2bcc621e52cf266301925e96fa1f1ed2ed570",
+      "bytes": 35213
+    },
+    {
+      "file": "MAGVS-TEACHERS-REVISION.pdf",
+      "sha256": "06b335752d0b03ab9607bbb4c23be988312f9213e6554af148ebe281c796d4fb",
+      "bytes": 4502123
+    },
+    {
+      "file": "build_corrected.py",
+      "sha256": "b100c292dd8041f0e08b62b9d215de94a7bbd8789e44fd84480e8a91a4edd782",
+      "bytes": 9873
+    },
+    {
+      "file": "build_magvs_md.py",
+      "sha256": "364f2c53dca7e010b8c1508238d4c66e4a86be459f01cd80a83f17ee0b924052",
+      "bytes": 12007
+    },
+    {
+      "file": "build_magvs_pdf.py",
+      "sha256": "7348697ba4889106e0d3255b165eff2a3536c1e43e4bda1269c4f87b45c7dd51",
+      "bytes": 4452
+    },
+    {
+      "file": "build_plates_twelve.py",
+      "sha256": "d0427ef4c6c2bb6cc16a108a2771c5d40912ac4307d11716c33ca13cb82c0221",
+      "bytes": 12603
+    },
+    {
+      "file": "court.py",
+      "sha256": "5356286c5bff6c390d693df3304ca37e849a12cd3024946c1149b19b40a1ad2f",
+      "bytes": 27310
+    },
+    {
+      "file": "plates/CONTACT-SHEET-CORRECTED-TEN.png",
+      "sha256": "2b01ac34acf30e044b37c342284feccb0929afef96db1462937d22ca245d8b50",
+      "bytes": 8872520
+    },
+    {
+      "file": "plates/CONTACT-SHEET-PAIRED-ORIGINALS-CORRECTED.png",
+      "sha256": "37d9292f0f5caa62528f563dffe45bb1e818baec456336ff3903db38d301f02c",
+      "bytes": 16788780
+    },
+    {
+      "file": "plates/originals/01-plate-IV-governor-fabric.webp",
+      "sha256": "5e93461a5c06ed50da0557b25e5663225dd9c68cf0c8412553533467e88c4a85",
+      "bytes": 479733
+    },
+    {
+      "file": "plates/originals/02-plate-V-bed-nic-avf-house.webp",
+      "sha256": "43eb4a38658c29a2527fbb547791eae351be4d4c7187311c9e664a589a97f53c",
+      "bytes": 558416
+    },
+    {
+      "file": "plates/originals/03-plate-I-newtonian-mechanics.webp",
+      "sha256": "70a4c231fa7c815ca75176d56963dda1055beff0041ad92be51d120dfd86bf21",
+      "bytes": 488815
+    },
+    {
+      "file": "plates/originals/04-plate-II-holonomy-synapsis.webp",
+      "sha256": "92fff33d0520acc57ccd7c8e795e283b8c5600ce49fa3575b6cb799e7a5b01dd",
+      "bytes": 491384
+    },
+    {
+      "file": "plates/originals/05-final-combined-triune-circuit.webp",
+      "sha256": "8edccad79932863c48784a94c90f1015885672225dcbadc61573d6495edfc48c",
+      "bytes": 519005
+    },
+    {
+      "file": "plates/originals/06-plate-III-full-team-cybersecurity.webp",
+      "sha256": "61b27012707d0684206e4325712105c6a3b6a9053f2736a7beaab6aaead3bd3f",
+      "bytes": 445889
+    },
+    {
+      "file": "plates/originals/07-eqval-trivmph-synergy.webp",
+      "sha256": "611c31cac43bb2f30523bca2780d52b53e173431066243747933b440b4dff2ff",
+      "bytes": 517170
+    },
+    {
+      "file": "plates/originals/08-phantom-hidden-treasures.webp",
+      "sha256": "5c8edf3201c3424fc7e6f5323202add2b209e12bc189142a50575f4cb60e7064",
+      "bytes": 564057
+    },
+    {
+      "file": "plates/originals/09-invoke-provoke-envoke.webp",
+      "sha256": "173dd49d0a99de2f3f1ac1bd6097d172051844ccddf00980042ac8d272bac6f8",
+      "bytes": 546358
+    },
+    {
+      "file": "plates/originals/10-helm-house-estate.webp",
+      "sha256": "c1f933e258ab960a2293e176cf844308c43a137fe751b169f0cceb524c472753",
+      "bytes": 562351
+    },
+    {
+      "file": "plates/corrected/01-plate-IV-governor-fabric-CORRECTED.png",
+      "sha256": "0516bc4b6306c4c1360cb68ee1be980bdd564755428700f94145fb2d5dbdaa79",
+      "bytes": 3023085
+    },
+    {
+      "file": "plates/corrected/02-plate-V-bed-nic-avf-house-CORRECTED.png",
+      "sha256": "53518c2fa0598f8f35f5aa3a74105dcbf747c1f4cb9e22b7aea76fefb386fa15",
+      "bytes": 3429014
+    },
+    {
+      "file": "plates/corrected/03-plate-I-newtonian-mechanics-CORRECTED.png",
+      "sha256": "e80f7a03f5d386382fa45fea9103e8594fdd0751ca5c0e806e4ea1c8ad19758a",
+      "bytes": 3135107
+    },
+    {
+      "file": "plates/corrected/04-plate-II-holonomy-synapsis-CORRECTED.png",
+      "sha256": "7c416cf8af6f074fb0d9e110de9e142cf847af5aef2391e1d68568ee4afee46a",
+      "bytes": 3058117
+    },
+    {
+      "file": "plates/corrected/05-final-combined-triune-circuit-CORRECTED.png",
+      "sha256": "3a945e143c838f5e2c5ea14170418d8e6278c13295e43cb54910f74fe803aeb6",
+      "bytes": 3291194
+    },
+    {
+      "file": "plates/corrected/06-plate-III-full-team-cybersecurity-CORRECTED.png",
+      "sha256": "f39255e3a70bd0ad5459ec046468c0b5da66498c978287fe82cb9bb952027b7b",
+      "bytes": 2835986
+    },
+    {
+      "file": "plates/corrected/07-eqval-trivmph-synergy-CORRECTED.png",
+      "sha256": "e7fe227934c3f15af19af4beea950ec1f6d24dd0143a332e0c3b60ee6cfdfac5",
+      "bytes": 3330802
+    },
+    {
+      "file": "plates/corrected/08-phantom-hidden-treasures-CORRECTED.png",
+      "sha256": "51118fb25b7da0d3a8b83fcefd5fa7c4edbc8451bd05d86a6a3742f87fe78b41",
+      "bytes": 3508556
+    },
+    {
+      "file": "plates/corrected/09-invoke-provoke-envoke-CORRECTED.png",
+      "sha256": "9afc5c8e8db9cb78f52cb89d8b80cdd4c886fed183689f69f403a277c0588173",
+      "bytes": 3449174
+    },
+    {
+      "file": "plates/corrected/10-helm-house-estate-CORRECTED.png",
+      "sha256": "f684838f35501af2e41f8345002c95d347ebbe1fb94b2e6ece5fb4469b7b8f2c",
+      "bytes": 3531058
+    },
+    {
+      "file": "plates/twelve/PLATE-TRITONAL-I-GREEK.png",
+      "sha256": "9dc90b974c3e7d847defb61051d24af227eff569c383b8f002fb7e00e1ff20d2",
+      "bytes": 258801
+    },
+    {
+      "file": "plates/twelve/PLATE-TRITONAL-II-HEBREW.png",
+      "sha256": "76d57fb73f8c44c2b8e416c2cd561f628f17e72e8b485b5e0face588424aa3cf",
+      "bytes": 231727
+    },
+    {
+      "file": "plates/twelve/PLATE-TRITONAL-III-ARABIC.png",
+      "sha256": "fca7eaec9021721c06d20c2f8bb20dc3c821efa6a86a8310bd74902db94788ac",
+      "bytes": 246564
+    },
+    {
+      "file": "plates/twelve/PLATE-TRITONAL-IV-LATIN.png",
+      "sha256": "b5814c835869392bf511c4a6bafe10cd4ac8e0d68a28e9ca5c378ba624a3ab24",
+      "bytes": 236688
+    },
+    {
+      "file": "plates/twelve/PLATE-TRITONAL-IX-FRENCH.png",
+      "sha256": "3ba962068187885bf96e34e0a0a9d6981169bf23b9c9e70b130d4f8825b8015b",
+      "bytes": 243170
+    },
+    {
+      "file": "plates/twelve/PLATE-TRITONAL-TWELVE-TONGUES-CONTACT-SHEET.png",
+      "sha256": "4811863e02d466bb5c50a238b0d1f47171b9842674a18b741c2f056db512ec76",
+      "bytes": 1162144
+    },
+    {
+      "file": "plates/twelve/PLATE-TRITONAL-V-JAPANESE.png",
+      "sha256": "50479a60d0f82c68b2b02c93d8afcf7a9a3a76951e3163f352974b8c35f0958e",
+      "bytes": 252203
+    },
+    {
+      "file": "plates/twelve/PLATE-TRITONAL-VI-KOREAN.png",
+      "sha256": "a817204aadba964799cf755f876ef8f75c7d73c6d404ccf1077570a66b2210bc",
+      "bytes": 236050
+    },
+    {
+      "file": "plates/twelve/PLATE-TRITONAL-VII-ENGLISH.png",
+      "sha256": "2fc7b2720b62e82b6849d6951182964227a3ee72f60d3e2c8a9115d6bb9facd9",
+      "bytes": 252656
+    },
+    {
+      "file": "plates/twelve/PLATE-TRITONAL-VIII-SPANISH.png",
+      "sha256": "8783a5fb079a609e632fd85bda3533cd444f5ee6cbfa088583d037e9b752a57f",
+      "bytes": 244941
+    },
+    {
+      "file": "plates/twelve/PLATE-TRITONAL-X-GERMAN.png",
+      "sha256": "a9168ebe7e35408a1ff556857f020045285ce31e12c2a0da9235da7980549102",
+      "bytes": 244483
+    },
+    {
+      "file": "plates/twelve/PLATE-TRITONAL-XI-RUSSIAN.png",
+      "sha256": "999ff3a27bf6e5efbcdbc20686efda27ff1070160fc3cafa7198d36af7a47ac8",
+      "bytes": 243466
+    },
+    {
+      "file": "plates/twelve/PLATE-TRITONAL-XII-MANDARIN.png",
+      "sha256": "58dafa5839c894f594c8345fffaa4dc39a1cf86d7f3734f0d99c5f22df630f89",
+      "bytes": 233274
+    },
+    {
+      "file": "tests/test_court.py",
+      "sha256": "5863f2884de84a5eb1c4bdf685fa3779ee7d9d2053d35dc4badb9b9f9415690b",
+      "bytes": 2810
+    },
+    {
+      "file": "research/corrected-manifest.json",
+      "sha256": "c920a999d62be54be047a9fdc3d4d195664e4536b3cb7e95b10d409e046e2436",
+      "bytes": 9108
+    },
+    {
+      "file": "research/court-counts.json",
+      "sha256": "06ab45afcd38f5b7ed5e93a22b8fd3f0bf425a99ed6eb854e7f68d4e37b3267d",
+      "bytes": 2659
+    },
+    {
+      "file": "research/twelve-manifest.json",
+      "sha256": "1b678d01d15c74165029336c363efabc0d5d91d9435571bd26afefb1fa8bc39a",
+      "bytes": 7161
+    }
+  ]
+}

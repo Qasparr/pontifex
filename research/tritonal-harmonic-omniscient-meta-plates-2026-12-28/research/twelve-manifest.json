@@ -1,0 +1,368 @@
+{
+  "policy": "Deep Dive plates in all Twelve Tongues (founder order 2026-12-24)",
+  "plate": "TRITONAL HARMONIC OMNISCIENT",
+  "verdict_line": "124 seats: V42 D29 P20 NS10 F23",
+  "formula": "124 seats · V42 D29 P20 NS10 F23 · f0 = 1/(2π√LC)",
+  "paths": "KAOS 46 · KERBEROS 93 · KRONOS 92 · NOX 53 · PAX 41 · AMN 28",
+  "counted_diagram": "ring 1-12 distinct + anchor 13, three arcs + revoke return",
+  "tabvla": {
+    "NEWTON": 91,
+    "TESLA": 57,
+    "EQVAL": 57,
+    "ABRAHADABRA_ORDINAL": 57,
+    "ABRAHADABRA_HEBREW": 418,
+    "INVOKE": 76,
+    "REVOKE": 76,
+    "HARMONIC": 81,
+    "OMNISCIENT": 121,
+    "SYNERGY": 113,
+    "bank": "English ordinal + Hebrew",
+    "tier": "correspondence"
+  },
+  "translation_tier": "CONSTRUCTED",
+  "order": [
+    "Greek",
+    "Hebrew",
+    "Arabic",
+    "Latin",
+    "Japanese",
+    "Korean",
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Russian",
+    "Mandarin"
+  ],
+  "rtl_tongues": [
+    "Hebrew",
+    "Arabic"
+  ],
+  "tongues": [
+    {
+      "seat": "I",
+      "tongue": "Greek",
+      "face": "LexStellarrvm-Greek.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-TRITONAL-I-GREEK.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "9dc90b974c3e7d847defb61051d24af227eff569c383b8f002fb7e00e1ff20d2"
+    },
+    {
+      "seat": "II",
+      "tongue": "Hebrew",
+      "face": "LexStellarrvm-Hebrew.ttf",
+      "rtl": true,
+      "file": "plates/twelve/PLATE-TRITONAL-II-HEBREW.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "76d57fb73f8c44c2b8e416c2cd561f628f17e72e8b485b5e0face588424aa3cf"
+    },
+    {
+      "seat": "III",
+      "tongue": "Arabic",
+      "face": "LexStellarrvm-Arabic.ttf",
+      "rtl": true,
+      "file": "plates/twelve/PLATE-TRITONAL-III-ARABIC.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "fca7eaec9021721c06d20c2f8bb20dc3c821efa6a86a8310bd74902db94788ac"
+    },
+    {
+      "seat": "IV",
+      "tongue": "Latin",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-TRITONAL-IV-LATIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "b5814c835869392bf511c4a6bafe10cd4ac8e0d68a28e9ca5c378ba624a3ab24"
+    },
+    {
+      "seat": "V",
+      "tongue": "Japanese",
+      "face": "LexStellarrvm-Japanese.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-TRITONAL-V-JAPANESE.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "50479a60d0f82c68b2b02c93d8afcf7a9a3a76951e3163f352974b8c35f0958e"
+    },
+    {
+      "seat": "VI",
+      "tongue": "Korean",
+      "face": "LexStellarrvm-Korean.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-TRITONAL-VI-KOREAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "a817204aadba964799cf755f876ef8f75c7d73c6d404ccf1077570a66b2210bc"
+    },
+    {
+      "seat": "VII",
+      "tongue": "English",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-TRITONAL-VII-ENGLISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "2fc7b2720b62e82b6849d6951182964227a3ee72f60d3e2c8a9115d6bb9facd9"
+    },
+    {
+      "seat": "VIII",
+      "tongue": "Spanish",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-TRITONAL-VIII-SPANISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "8783a5fb079a609e632fd85bda3533cd444f5ee6cbfa088583d037e9b752a57f"
+    },
+    {
+      "seat": "IX",
+      "tongue": "French",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-TRITONAL-IX-FRENCH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "3ba962068187885bf96e34e0a0a9d6981169bf23b9c9e70b130d4f8825b8015b"
+    },
+    {
+      "seat": "X",
+      "tongue": "German",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-TRITONAL-X-GERMAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "a9168ebe7e35408a1ff556857f020045285ce31e12c2a0da9235da7980549102"
+    },
+    {
+      "seat": "XI",
+      "tongue": "Russian",
+      "face": "LexStellarrvm-Cyrillic.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-TRITONAL-XI-RUSSIAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "999ff3a27bf6e5efbcdbc20686efda27ff1070160fc3cafa7198d36af7a47ac8"
+    },
+    {
+      "seat": "XII",
+      "tongue": "Mandarin",
+      "face": "LexStellarrvm-JapaneseFull.ttf",
+      "rtl": false,
+      "file": "plates/twelve/PLATE-TRITONAL-XII-MANDARIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "sha256": "58dafa5839c894f594c8345fffaa4dc39a1cf86d7f3734f0d99c5f22df630f89"
+    }
+  ],
+  "contact_sheet": {
+    "file": "plates/twelve/PLATE-TRITONAL-TWELVE-TONGUES-CONTACT-SHEET.png",
+    "size": [
+      2000,
+      3420
+    ],
+    "grid": "3x4",
+    "sha256": "4811863e02d466bb5c50a238b0d1f47171b9842674a18b741c2f056db512ec76"
+  },
+  "cmap_guard": {
+    "chars_checked": 6701,
+    "missing": 0
+  }
+}
