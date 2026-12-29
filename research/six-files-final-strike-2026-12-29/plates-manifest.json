@@ -1,0 +1,299 @@
+{
+  "plate": "TABVLA MAGVS SIX-FILES FINAL STRIKE",
+  "seal_headed": true,
+  "order": [
+    "Greek",
+    "Hebrew",
+    "Arabic",
+    "Latin",
+    "Japanese",
+    "Korean",
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Russian",
+    "Mandarin"
+  ],
+  "rtl_tongues": [
+    "Hebrew",
+    "Arabic"
+  ],
+  "tongues": [
+    {
+      "seat": "I",
+      "tongue": "Greek",
+      "face": "LexStellarrvm-Greek.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TABVLA-I-GREEK.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "9e79e2dce0b1322f8edc141d0f0922fb456ced2ba6dacd92445eafccc81912bd"
+    },
+    {
+      "seat": "II",
+      "tongue": "Hebrew",
+      "face": "LexStellarrvm-Hebrew.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-TABVLA-II-HEBREW.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "bca3f1878246d6cf6bb78171f8678af8a11e28f675b3bafaaa0f9dbf405e0ca4"
+    },
+    {
+      "seat": "III",
+      "tongue": "Arabic",
+      "face": "LexStellarrvm-Arabic.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-TABVLA-III-ARABIC.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "7939becfbac2598af30c83284eb0f61170f38680d85b2743481dafb6b704c217"
+    },
+    {
+      "seat": "IV",
+      "tongue": "Latin",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TABVLA-IV-LATIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "f44504957e561970887cfff7acf32b983856332f18be4d738a87cca51cc8bfbe"
+    },
+    {
+      "seat": "V",
+      "tongue": "Japanese",
+      "face": "LexStellarrvm-Japanese.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TABVLA-V-JAPANESE.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "cf3e9b516704894cd15566ddf249fb06b66c47a7850d84a897aedcf71b04c029"
+    },
+    {
+      "seat": "VI",
+      "tongue": "Korean",
+      "face": "LexStellarrvm-Korean.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TABVLA-VI-KOREAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "0694b4aedd3a895a8219ed6894d54df237821004a4747d9444fe2999488224a2"
+    },
+    {
+      "seat": "VII",
+      "tongue": "English",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TABVLA-VII-ENGLISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "f0ea7b1ae5c0e79cc8933777865f656aead9412e9fb32270d6ac4f66adfed723"
+    },
+    {
+      "seat": "VIII",
+      "tongue": "Spanish",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TABVLA-VIII-SPANISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "131b21a385736ff6080dcf3bc68250a6c49180ac1c81ad9c59b8a2d9208b1022"
+    },
+    {
+      "seat": "IX",
+      "tongue": "French",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TABVLA-IX-FRENCH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "504b55697203f255512bcadf2e35ce066f0a01865a50d13e035d649df4d994e4"
+    },
+    {
+      "seat": "X",
+      "tongue": "German",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TABVLA-X-GERMAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "0a98d0f126d4354cd8b87f6d4c231f90530f2190ce32eea18cfc956517b48bcc"
+    },
+    {
+      "seat": "XI",
+      "tongue": "Russian",
+      "face": "LexStellarrvm-Cyrillic.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TABVLA-XI-RUSSIAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "8d393d61aeff033550c1fa0759aebf59df8a0d3b44c897477b456ffb2fd99f62"
+    },
+    {
+      "seat": "XII",
+      "tongue": "Mandarin",
+      "face": "LexStellarrvm-JapaneseFull.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-TABVLA-XII-MANDARIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "bf24bf392e0000b7b08c3ae13cd145f5c95827b64997921024a18ad0e4989c13"
+    }
+  ],
+  "contact_sheet": {
+    "file": "plates/PLATE-TABVLA-TWELVE-TONGUES-CONTACT-SHEET.png",
+    "size": [
+      2000,
+      3420
+    ],
+    "grid": "3x4",
+    "sha256": "049b368eb018f383c7b591d3b3b0b82e22bd32f6ec1d3f80c6aef22dfc0f6c0d"
+  },
+  "blueprints": [
+    {
+      "file": "plates/BLUEPRINT-I-64BIT-FIELD-MAP.png",
+      "title": "I · 64-BIT FIELD MAP",
+      "sha256": "556508799444c67ac343277e9bf4bb55f55d74f50d3e248eb4ac71a5f0c7853d"
+    },
+    {
+      "file": "plates/BLUEPRINT-II-ENN8192-LAYERS.png",
+      "title": "II · ENN-8192 LAYERS",
+      "sha256": "c261f07e638f832717017e2a464db8f7e35f4d51f046fc66288e674d2ce07ba7"
+    },
+    {
+      "file": "plates/BLUEPRINT-III-BLOCKED-PLATES-OPERATORS.png",
+      "title": "III · BLOCKED PLATES OPERATORS",
+      "sha256": "e21a7e9416edf94884db25c5b64e0f55c1de358096d7c98b9774d949e03f4b76"
+    },
+    {
+      "file": "plates/BLUEPRINT-IV-BLEATS-GOVERNOR-STACK.png",
+      "title": "IV · BLEATS GOVERNOR STACK",
+      "sha256": "3b3e4a3c819ac791470f31765cb43fff479d7b5c7cf5acd91836566d7c132aaf"
+    }
+  ],
+  "cmap_guard": {
+    "chars_checked": 7341,
+    "missing": 0
+  }
+}
