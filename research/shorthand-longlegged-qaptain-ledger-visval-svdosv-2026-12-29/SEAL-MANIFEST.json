@@ -1,0 +1,296 @@
+{
+  "policy": "Deep Dive plates in all Twelve Tongues (founder order 2026-12-24)",
+  "plate": "SVDOSV — QAPTAIN LEDGER",
+  "verdict_line": "VISVAL 85 longlegged, sequence sum 255, equation fails literal",
+  "formula": "HEX+LEX=QAPTAIN 78 · sum 255",
+  "paths": "longlegged shorthand · ledger sealed",
+  "counted_diagram": "six sequence stations 1-6 founder order HEX LEX LVX XVL LVX C, chords HEX-LEX and LVX-XVL, SVDOSV 101 anchor",
+  "tabvla": {
+    "HEX": 37,
+    "LEX": 41,
+    "LVX": 58,
+    "XVL": 58,
+    "C": 3,
+    "VISVAL": 85,
+    "SVDOSV": 101,
+    "QAPTAIN": 78,
+    "KNOX": 64,
+    "SHORTHAND": 107
+  },
+  "bank": "English ordinal",
+  "tier": "correspondence",
+  "translation_tier": "CONSTRUCTED",
+  "order": [
+    "Greek",
+    "Hebrew",
+    "Arabic",
+    "Latin",
+    "Japanese",
+    "Korean",
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Russian",
+    "Mandarin"
+  ],
+  "rtl_tongues": [
+    "Hebrew",
+    "Arabic"
+  ],
+  "tongues": [
+    {
+      "seat": "I",
+      "tongue": "Greek",
+      "face": "LexStellarrvm-Greek.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-SVDOSV-I-GREEK.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "07373b11f1886d58d943be0c58612444624e62a0ff8966c466ff3e149d97adb3"
+    },
+    {
+      "seat": "II",
+      "tongue": "Hebrew",
+      "face": "LexStellarrvm-Hebrew.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-SVDOSV-II-HEBREW.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "2b7f6989258ebc8e3b1d980f4aa605b464229f3298c14d6f59e14d181dd1fc21"
+    },
+    {
+      "seat": "III",
+      "tongue": "Arabic",
+      "face": "LexStellarrvm-Arabic.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-SVDOSV-III-ARABIC.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "784a5c75d89e5ed80a287781b0e99f58c51f75ab29e9c2266fcd63a208552ebe"
+    },
+    {
+      "seat": "IV",
+      "tongue": "Latin",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-SVDOSV-IV-LATIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "6d35631f97340613fafb38bb71ffe444924eb4344200617aa24e0525808036cd"
+    },
+    {
+      "seat": "V",
+      "tongue": "Japanese",
+      "face": "LexStellarrvm-Japanese.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-SVDOSV-V-JAPANESE.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "807f66dfb33cb7c4147682a83aab4960f4aa952a4435d55a924d3d411e35b080"
+    },
+    {
+      "seat": "VI",
+      "tongue": "Korean",
+      "face": "LexStellarrvm-Korean.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-SVDOSV-VI-KOREAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "c333fbe94a2e3f43ff6758f26b9dd371419b9e58da6c2c706e0803363ef88413"
+    },
+    {
+      "seat": "VII",
+      "tongue": "English",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-SVDOSV-VII-ENGLISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "187bbccc74065e2c59da8692fb36eb708ecb1adcf181807c6eaa4ad7405fc4aa"
+    },
+    {
+      "seat": "VIII",
+      "tongue": "Spanish",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-SVDOSV-VIII-SPANISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "3a9305def45010f6e4d35eb046f2c27a8d30899dd7a1d24ddc0b9f0d4862ca22"
+    },
+    {
+      "seat": "IX",
+      "tongue": "French",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-SVDOSV-IX-FRENCH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "62b4d626120b3505d871d19485b96e5bfddc62f663d746b357e583afaa8ab3ee"
+    },
+    {
+      "seat": "X",
+      "tongue": "German",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-SVDOSV-X-GERMAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "cbc16e2a7f9aa7ed5f639b5a2141ecf833fb285a2436bee1755f41fd216d8b58"
+    },
+    {
+      "seat": "XI",
+      "tongue": "Russian",
+      "face": "LexStellarrvm-Cyrillic.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-SVDOSV-XI-RUSSIAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "8d3bbf9bb156e89f5e6c27ed0e274f9f517c36e1e13bebe53492d5612cd62f16"
+    },
+    {
+      "seat": "XII",
+      "tongue": "Mandarin",
+      "face": "LexStellarrvm-JapaneseFull.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-SVDOSV-XII-MANDARIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "sha256": "26840ad2c1622f944d58ae37d8f7c13874a0ef23d0d256a7fb8faf60012a9be0"
+    }
+  ],
+  "contact_sheet": {
+    "file": "plates/PLATE-SVDOSV-TWELVE-TONGUES-CONTACT-SHEET.png",
+    "size": [
+      2000,
+      3420
+    ],
+    "grid": "3x4",
+    "sha256": "9d95314c2e4041030559a8ebced0ccb040c8032309a9c74a7af5ac37f8e615a6"
+  },
+  "cmap_guard": {
+    "chars_checked": 6499,
+    "missing": 0
+  }
+}
