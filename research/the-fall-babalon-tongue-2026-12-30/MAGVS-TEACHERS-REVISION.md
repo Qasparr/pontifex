@@ -159,3 +159,39 @@ NATIVE 71 · METADATA 65 = METHOD 65 · GEMINI 57.** Instrument
 41/41. Arsenal gain: the voice registry as fail-closed seating
 instrument for every future sheet. Announcement staged and held —
 fires only after master and founder ear verdict.
+
+## IX. Addendum — Punjabi Seated, Fourth Tongue (2026-12-30)
+
+Founder correction same day 08:20 EST: "And Punjabi the Sorrors
+also do Punjabi. Sorry i forgot that one." Seated in synergy, not
+argument: the Sorrors' assigned tongues are **four — Moorish,
+French, Punjabi, and Swahili**. Punjabi is of record in the house
+trilingual seats (French · Punjabi · Swahili, La Dame Volée and
+Miel et Marteau); Moorish is the Brightmoor home dialect riding
+under all four as cadence. No fourth voice invented: **V1 Sorror
+Center carries Moorish and Punjabi**, the section header declaring
+which tongue each bar is in — same voice, never a swap; V2 French
+only, V3 Swahili only, Punjabi never handed to V2, V3, Lilith, or
+the choir. Punjabi printed romanized, glossed every line, for
+renderer pronunciation and the Lex Stellarrvm Familia v4 face;
+glosses never sung.
+
+Sheets redrafted entire under the four-tongue rotation Moorish →
+French → Punjabi → Swahili: Verse I Moorish 6, French 5, Punjabi 5,
+Swahili 5 = 21; hook bars 22–29 and 51–58 sung by all three
+Sorrors in harmony, language rotating through all four tongues,
+tritonal harmonic cadence arpeggio and solfeggio tuning unchanged;
+tag-team and dance cells re-seated in the same rotation (dance
+Sorror seats Moorish, French, Punjabi, Swahili, Moorish, French,
+Punjabi, Swahili). Voice registry, Gemini render prompt, and shop
+updated from the one seat; prior sheets preserved marked
+(LYRICS-PRIOR-PUNJABI-ADDITION-2026-12-30.md and companions),
+never vanished. **No announcement until master** — staged
+announcement remains held; ear verdict the founder's.
+
+**PUNJABI 73 · FOUR 60 = KEEPER 60 = WORD 60 · TONGUES 101 =
+SVDOSV 101 · DHOL 39 · MOORISH 97 · FRENCH 54 = VOICE 54 =
+DIALECT 54 · SWAHILI 81.** Correspondence tier; reasoning inline,
+intent unclaimed. Arsenal gain: the voice registry now seats a
+two-tongue lead without a swap road — header-declared tongue,
+unmoving voice, fail-closed render check.
