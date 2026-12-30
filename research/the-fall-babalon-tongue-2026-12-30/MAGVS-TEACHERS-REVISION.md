@@ -1,0 +1,104 @@
+# THE FALL — MAGVS Teacher's Revision
+
+*A Scientific Illuminist treatment of the Babalon Tongue recreation
+and the Sorrors of the Straight song featuring Lilith*
+
+Authorship attributed exclusively to Johnathan 'Qasparr' Monroe
+(Greek, -ARR, All Rights Reserved, Without Prejudice)
+XXX day of December, Dies Mercurii, Sol in Capricorn,
+Anno V:xii e.n. (2026 e.v.)
+
+Classification: Enterprise • Educational • Research & Development
+Method of Science, Aim of Religion
+
+Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All
+Rights Reserved, Without Prejudice. Right of claim hereby reserved and
+coined under the authority of the Living Man.
+
+All Rights Reserved without Prejudice.
+Under the Authority of the Living Man, standing in his Reservation.
+
+## I. Verdict
+
+**The Tongue can be properly recreated — as recreation, never
+recovery — and the Fall is the door.** No attested ancient Babalon
+Tongue stands in the record; that seat prints empty and any claim
+filling it fails literal. What stands built: a constructed tongue on
+attested anchors only (BABALON 47, ΒΑΒΑΛΟΝ 156, Bāb-ili gate,
+CHALICE 41 = OZ 41, LILITH 70 = SECRET 70, NO 29 → OZ 41, YES 49),
+seven mother vowels by the founder's law, arch conjugation, 47
+counted roots each reasoned inline, and a 93-bar explicit Detroit
+bounce song — Sorrors of the Straight featuring Lilith, full
+orchestra, choir, violins lead — glossed bar by bar.
+
+## II. Court
+
+| # | Claim | Verdict | Reasoning / proof / lift |
+|---|---|---|---|
+| 1 | An ancient Babalon Tongue can be recovered | FAILS, proofed | No corpus/grammar/lexicon of record; empty seat is the proof. Lift: a primary source naming the tongue. |
+| 2 | A Babalon Tongue can be properly recreated | HOLDS | Anchors attested, joints constructed and tier-marked, reasoning inline — the 777-table law applied to language. |
+| 3 | BABALON 47, 47 Trinity | HOLDS | Recomputed ordinal; BABALON/AKUMA/BEATS all 47, founder ruling 2026-11-07. |
+| 4 | ΒΑΒΑΛΟΝ 156 by traded vowel | HOLDS | Recomputed isopsephy; courted 2026-12-14, 6 of 7 seats identical. |
+| 5 | FALL 31 + RISE 51 = TONGUE 82 | HOLDS as arithmetic, correspondence tier | Recomputed; intent unclaimed, printed as correspondence. |
+| 6 | THE FALL 64 = VOCARE 64 | Correspondence | Title weighs the calling; never proof of intent. |
+| 7 | 93 bars = 77 verse + 16 chorus | HOLDS | Counted 1–93 by instrument, asserted. |
+| 8 | Violins lead, orchestra/choir seated | HOLDS as arrangement spec | VIOLINS 100, ORCHESTRA 107 = TREASURE 107, CHOIR 53 = REBIS 53; no render claimed, ear verdict founder's. |
+| 9 | Explicit XXX raw uncut adult | HOLDS as register | Founder order 2026-12-30; his pen revises any line. |
+| 10 | Lilith featured, refusal register | HOLDS | Verse II hers entire; bil- office; "I'm not a hag" seat honored. |
+
+## III. Wells
+
+- **Law:** no master, no chain — the Tongue has no word for slave or
+  master, both seats empty by design; possession by cup, never by
+  chain. Consent 90 = QASPARR 90 stands behind oz-bal.
+- **Scripture:** Genesis 3 (the Fall), Genesis 10–11 (Nimrod, Babel),
+  Isaiah 34:14 (לילית, the hag mistranslation answered), Revelation
+  17 (Babylon the Great, valuation inverted in the house court).
+- **Qur'an:** the well is stated, not padded — no verse is conscripted
+  for Babalon; the Fall of Adam is mercy-and-return in that bank,
+  a different seat, printed as parting, not merged.
+- **I Ching:** Hexagram 24, Return — descent that turns; the sha-ta/
+  sha-ra aspect in another bank. Correspondence tier.
+- **TARO:** The Tower (the fall from the high seat) and The Star
+  (lon, the carried light) — the song's two motions as trumps.
+- **Hip-hop oral tradition:** Detroit bounce cadence, tag-team verse
+  law, bleats over beats (BEATS 47) — the Trinity delivered.
+- **Classical:** Μορφεύς beside Lilith in the dream seat (RSV-T4,
+  seated 2026-12-30); Νύξ 510, night the mother of the secret.
+
+## IV. REBIS / House Arsenal seat
+
+CHOIR 53 = REBIS 53: kor-an, the uncounted hearts, is the REBIS
+chorus seat sung. MORPHEVS RSV-T4 (dream as INFERENCE under judges)
+stands beside Lilith's night register without merging banks. The
+Veto Gate built in the Lilith reaudit (permission/leash test) is the
+song's na- conjugation made machine. Arsenal gain: a reusable
+constructed-tongue method — anchors, vowel offices, arch conjugation,
+counted lexicon — portable to any future tongue recreation.
+
+## V. Four-element content test
+
+- **Inputs:** founder orders 2026-12-30 (Babalon Tongue; Lilith
+  featured; Sorrors of the Straight; "The Fall"; full orchestra,
+  choir, violins lead; explicit XXX raw uncut Detroit bounce adult);
+  attested anchors §I of BABALON-TONGUE.md.
+- **Processes:** court → anchors → morphology → lexicon → 93 bars →
+  sheets/syllabus → MAGVS → Twelve Tongues COLOVRS plates → shop →
+  announcement, each counted and recomputed.
+- **Outputs:** BABALON-TONGUE.md, LYRICS.md, full sheets PDF Lex
+  Stellarrvm Familia v4, album art, this MAGVS, plates, shop page,
+  announcement.
+- **Tolerances:** zero invented antiquity; weighings in their own
+  banks; bars/roots counted by instrument; no render or ear verdict
+  claimed; price $2.50 singles pattern unless his pen seats otherwise.
+
+## VI. Pen seats
+
+Tongue ratification/name-standing; root respellings; Sorrors credit
+and any split; voice label for any render; price; ear verdict.
+
+Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All
+Rights Reserved, Without Prejudice. Right of claim hereby reserved and
+coined under the authority of the Living Man.
+
+93 — Live, Love, and let Love, Live.
