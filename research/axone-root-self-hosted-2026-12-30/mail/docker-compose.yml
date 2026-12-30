@@ -1,0 +1,14 @@
+# root@axone.me — self-hosted mail root (Stalwart: SMTP/IMAP/JMAP, DKIM, DMARC reports)
+services:
+  mail:
+    image: stalwartlabs/stalwart:latest
+    container_name: axone-mail
+    restart: unless-stopped
+    ports: ["25:25", "465:465", "587:587", "993:993", "443:443"]
+    volumes: ["./stalwart:/opt/stalwart-mail"]
+    environment:
+      - STALWART_DOMAIN=axone.me
+      - STALWART_HOSTNAME=mail.axone.me
+      - STALWART_ADMIN_USER=root@axone.me
+# First run: set admin password in the web UI on first boot; never in git.
+# Accounts seated: root@axone.me (founder), postmaster@, abuse@ aliases -> root@.

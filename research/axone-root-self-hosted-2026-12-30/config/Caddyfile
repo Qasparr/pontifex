@@ -1,0 +1,19 @@
+# axone.me root + root.tv.axone.me broadcast root — automatic TLS
+axone.me, www.axone.me {
+    root * /srv/axone/web
+    file_server
+    header Strict-Transport-Security "max-age=63072000; includeSubDomains"
+}
+root.tv.axone.me, tv.axone.me {
+    root * /srv/axone/web/tv
+    file_server
+    header Strict-Transport-Security "max-age=63072000; includeSubDomains"
+    # HLS seat: /live/index.m3u8 served from the broadcast encoder output
+    handle_path /live/* {
+        root * /srv/axone/live
+        file_server
+    }
+}
+root.axone.me {
+    reverse_proxy 127.0.0.1:8080
+}

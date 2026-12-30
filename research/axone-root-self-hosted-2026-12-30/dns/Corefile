@@ -1,0 +1,17 @@
+# CoreDNS — self-hosted authoritative root for axone.me
+# MECHANISM: serves the house zone from file; localhost AVF legacy
+# names answer 127.0.0.1 so the guest never leaves the device.
+axone.me:53 {
+    file /etc/coredns/axone.me.zone
+    log
+    errors
+    health :8081
+    ready :8181
+    prometheus :9153
+}
+.:53 {
+    forward . 1.1.1.1 9.9.9.9
+    cache 300
+    log
+    errors
+}

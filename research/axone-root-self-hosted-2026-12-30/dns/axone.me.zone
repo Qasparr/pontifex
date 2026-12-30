@@ -1,0 +1,24 @@
+; axone.me — self-made root zone (authoritative seat)
+; Replace ROOT_IPV4 / ROOT_IPV6 with the host's public addresses at activation.
+; localhost + avf seats are legacy-local by design: 127.0.0.1, never public payload.
+$ORIGIN axone.me.
+$TTL 300
+@        IN SOA ns1.axone.me. root.axone.me. ( 2026123001 7200 3600 1209600 300 )
+@        IN NS  ns1.axone.me.
+@        IN NS  ns2.axone.me.
+@        IN A   ROOT_IPV4
+@        IN MX  10 mail.axone.me.
+@        IN TXT "v=spf1 mx -all"
+_dmarc   IN TXT "v=DMARC1; p=quarantine; rua=mailto:root@axone.me; adkim=s; aspf=s"
+mail     IN A   ROOT_IPV4
+root     IN A   ROOT_IPV4
+tv       IN A   ROOT_IPV4
+root.tv  IN A   ROOT_IPV4
+www      IN CNAME axone.me.
+ns1      IN A   ROOT_IPV4
+ns2      IN A   ROOT_IPV4
+localhost IN A  127.0.0.1
+avf      IN A   127.0.0.1
+legacy   IN A   127.0.0.1
+; DKIM: publish selector output of mail/gen-dkim.sh as:
+; axone._domainkey IN TXT "v=DKIM1; k=rsa; p=<PUBLIC_KEY>"
