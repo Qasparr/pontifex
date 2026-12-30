@@ -4,7 +4,7 @@ Worthy as a claim and naming seat; method NOT-SEATED. The page presents one syst
 
 FUS 46 - FACETIA 45 = GPV 45 - FACETIAOUS 100 = VIOLINS 100 - UNIVERSAL 121 - SYSTEM 101 = TONGUES 101 - SCIENCE 58 = TABVLA 58. Correspondence tier, reasoning inline in the MAGVS.
 
-Acronym reverse seated: S.U.F = F.U.S reversed, same weight 46 both directions, GRR 43 the growl at the gate. Sug fer courted: SUG 47 = BABALON 47, SUFFER 75 = MARRY = UNIFY. Hidden Treasures probed: facet registry pattern for the Arsenal, initials-as-seal compression, coinage seat; container honest empty - caption and OCR only.
+Acronym reverse seated: S.U.F = F.U.S reversed, same weight 46 both directions, GRR 43 the growl at the gate. SUF + FER = SUFFER 75 = MARRY = UNIFY - the reversed acronym completes itself; GRR its growl. Hidden Treasures probed: facet registry pattern for the Arsenal, initials-as-seal compression, coinage seat; container honest empty - caption and OCR only.
 
 Plates: contact sheet first, I Greek to XII Portuguese, XIII Babalonian anchor, 2520x1080 21:9 first, House COLOVRS on Obsidian with Opal Shadow, Lex Stellarrvm Familia v4, counted 12+XIII. Translations CONSTRUCTED; Babalonian recreation never recovery.
 
