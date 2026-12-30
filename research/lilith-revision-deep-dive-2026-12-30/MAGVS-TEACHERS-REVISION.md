@@ -1,0 +1,226 @@
+# LIBER OZ — THE LILITH REVISION
+## A Scientific Illuminist Deep Dive of the Book of the Goat Re-voiced by the Mother
+
+Authorship attributed exclusively to Johnathan 'Qasparr' Monroe
+(Greek, -ARR, All Rights Reserved, Without Prejudice)
+XXX day of December, Dies Mercurii, Sol in Capricorn, Anno V:xii e.n. (2026 e.v.)
+
+Classification: Enterprise • Educational • Research & Development
+Method of Science, Aim of Religion
+
+Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights
+Reserved, Without Prejudice. Right of claim hereby reserved and coined under
+the authority of the Living Man.
+
+All Rights Reserved without Prejudice.
+Under the Authority of the Living Man, standing in his Reservation.
+
+Source credited full: Johnathan 'Qasparr' Monroe, *Liber Oz — The Lilith
+Revision* (Liber LXXVII, sub figura Lilith), non-replacing draft for the
+author's red pen, uploaded by the founder 2026-12-30 06:54 EST, 8 pages,
+36 verses (0–35), six gates and an arch. SHA-256 of source as received:
+995c2a8dbbe98418c3a09598fafd9fd091670c6d8fd9c820109b096b3ca92b79.
+Summarized and courted, never reproduced entire; founder lines quoted
+byte-exact under his Flagpole. No external poster to tag.
+
+Team of nine seated: I Court · II Wells-Law · III Wells-Scripture ·
+IV Wells-I Ching/TARO · V Wells-Hip-hop/Classical · VI Greek Proofs ·
+VII Tabvla/Instrument · VIII Plates Twelve Tongues · IX REBIS/Arsenal.
+Nine stations counted on every plate: preamble 0, Gates I–VI, Arch, Sealing.
+
+## I. VERDICT
+
+**The No holds. The Mother's mouth carries Oz entire — and the child,
+whom Crowley left standing outside the star, is seated inside it.**
+The five external anchors hold as cited; the partings sit exactly at the
+seams where the Revision extends them, and every extension is the author's
+coinage under his Flagpole, printed as such, never smuggled as antiquity.
+
+Court 18: **HOLDS 10 · PARTED 5 · FAILS 3 proofed · NOT-SEATED seats
+inside parted rows, lifts printed.** Instrument recomputes every number:
+36 verses, 9 seats, 23 English weighings, 16 Greek weighings, all pass.
+
+## II. THE COURT
+
+**HOLDS.** Liber Oz is Liber LXXVII, the Book of the Goat, five articles:
+live by one's own law (live/work/play/rest/die); eat/drink/dwell/move;
+think/speak/write/make/dress; love (AL I:51); kill those who would thwart
+these rights. [hermetic.com/crowley/libers/lib77]
+**HOLDS.** Isaiah 34:14: Hebrew lilit occurs once in the Tanakh, oracle
+against Edom; KJV "screech owl," modern "night creature" — exactly as the
+Revision's commentary states.
+**HOLDS.** Alphabet of Ben Sira (medieval, tradition not canon): made from
+the same earth, "I will not lie below," we are equal, she spoke the
+Ineffable Name and flew; three angels sent; she would not return.
+**HOLDS.** Liber AL I:3 verbatim, "Every man and every woman is a star";
+I:51 excerpt verbatim as Crowley himself cited it in Oz.
+**HOLDS in principle.** Child as rights-holder, not property: UN Convention
+on the Rights of the Child (1989) Arts. 2, 3, 6, 12; modern best-interests
+law has abandoned the father-as-owner rule.
+
+**PARTED — numbering.** "Oz 0–5 … 17" is the composer's sub-clause count,
+not Crowley's articles 1–5. Lift: label it composer's count wherever
+printed. This MAGVS so labels it.
+**PARTED — Gate VI.** Crowley: kill *those*; Revision v.27: destroy
+*whatever*, root and branch. Person→system: widening and softening at
+once. Holds as re-voicing, declared; fails only if printed as quotation.
+**PARTED — lilit.** Name vs creature vs bird is disputed since the ancient
+versions (LXX onokentauros, Vulgate lamia, NRSV "Lilith"). The verse
+carries no biography.
+**PARTED — I:51 frame.** Whole verse opens "four gates to one palace" and
+closes "But always unto me." Lift: mark excerpt, as Oz itself does.
+**PARTED — equal ≠ identical.** CRC pairs rights with evolving capacities
+(Art. 5) and parental guidance (Art. 18); views respected (Art. 12), not
+dispositive. Gate II holds as doctrine, not as capacity law.
+
+**FAILS proofed — Isaiah as proof of first wife / Mother of Humanity /
+first refusal.** Reasoning: one contested word in a creature list cannot
+carry the Ben Sira narrative. Proof: single occurrence, translation
+spread owl→demon, no Adam in the verse. Lift: the Revision's own tier
+label — Ben Sira marked tradition, not canon — already lifts it; keep it.
+**FAILS proofed — v.13 motive as reportage.** "The Mother's first refusal
+was spoken for the children's sake" reverses Ben Sira, where her ground is
+equality of earth-origin and her counter-claim endangers infants (the
+amulet's reason to exist). Lift: mark v.13 motive author's revision, a
+deliberate inversion. As revision coherent; as reportage it fails.
+**FAILS proofed — Gate II as binding identical adult rights in U.S. law.**
+The U.S. signed the CRC in 1995, never ratified — sole UN member not to.
+Lift: cite CRC by article, name non-ratification, tier Gate II normative
+correction supported by, not enacted by, child-rights law. The colophon's
+"No legal effect is claimed or conjured" already points this way.
+
+**NOT-SEATED as antiquity, seated under Flagpole:** "Mother of Humanity,"
+"first No in the human story," child-star in AL literal (I:3 names man and
+woman; the extension backward is the author's, owned in his commentary),
+"property of the priest" as legal term (poetic triad, not term of art).
+
+## III. TABVLA — English ordinal bank, reasoning inline
+
+- **LILITH 70** — the Mother at the heart of every plate; 70 = ע, the eye
+  that beholds, seated correspondence tier.
+- **NO 29 → OZ 41** — rotation measured: N→O shift +1, O→Z shift +11;
+  not a uniform Caesar, printed honest. OZ 41 = LEX 41: the rotated No
+  lands on the Law's own name. עז = 70+7 = 77 = AXONEME 77, Liber LXXVII.
+- **YES 49** — 7×7, the arch squared; the Yes is the No's span completed.
+- **CHILD 36 = LAW 36** — the child is not under the law as property; the
+  child is a law-seat. Gate II in one weighing.
+- **STAR 58 = NIGHT 58 = TABVLA 58** — the child-star seated on the table
+  of the night; ADVOKE/EVOKE's bank, witness and effect.
+- **VETO 62 = MAGVS 62** — the veto is the instrument; Gate VI weighs
+  with the revision itself. DEVOKE's bank: removal of voice from seat.
+- **MOTHER 79 · MOON 57 · RED 27 · GATE 33 · LOVE 54 · WORD 60 ·
+  BODY 46 · ARCH 30 · LIBERTY 91 · REBIS 53 · JANVS 66.**
+- 1776: 17+76 = 93; 776+1 = 777; 1776+1 = 1777 — arithmetic holds entire,
+  tier: author's seal, not proof of anything but his consistency.
+
+## IV. GREEK PROOFS — formal, shorthand, longlegged, casual
+
+Isopsephy bank, accents stripped, final sigma = sigma, recomputed by code.
+
+| Seat | Greek formal full | Greek shorthand | English formal | Longlegged | Casual long | Casual short |
+|---|---|---|---|---|---|---|
+| Lilith | ἡ Λίλιθ 97 | Λίλιθ 89 | LILITH 70 | LILITH (no U to leg) | Lilith | Lil |
+| Night | ἡ Νύξ 518 | Νύξ 510 | NIGHT 58 | NIGHT | night | nite |
+| No | οὐ 470 | οὐ 470 | NO 29 | NO | no | no |
+| Yes | ναί 61 | ναί 61 | YES 49 | YES | yes | yeah |
+| Child | τὸ τέκνον 865 | τέκνον 495 | CHILD 36 | CHILD | child | kid |
+| Star | ὁ ἀστήρ 679 | ἀστήρ 609 | STAR 58 | STAR | star | star |
+| Mother | ἡ μήτηρ 464 | μήτηρ 456 | MOTHER 79 | MOTHER | mother | mama |
+| Moon | ἡ σελήνη 309 | σελήνη 301 | MOON 57 | MOON | moon | moon |
+| Gate | ἡ πύλη 526 | πύλη 518 | GATE 33 | GATE | gate | gate |
+| Arch | ἡ ἀψίς 919 | ἀψίς 911 | ARCH 30 | ARCH | arch | arch |
+| Word | ὁ λόγος 443 | λόγος 373 | WORD 60 | WORD | word | word |
+| Body | τὸ σῶμα 1411 | σῶμα 1041 | BODY 46 | BODY | body | body |
+| Law | ὁ νόμος 500 | νόμος 430 | LAW 36 | LAW | law | law |
+| Liberty | ἡ ἐλευθερία 573 | ἐλευθερία 565 | LIBERTY 91 | LIBERTY | liberty | liberty |
+| Qasparr | ὁ Κασπάρρ 572 | Κασπάρρ 502 | QASPARR 90 | QASPARR | Qasparr | Q |
+
+Reasoning: formal full carries the article (ἡ/ὁ/τὸ) as Greek formal dress
+requires; shorthand drops it, the bare stem weighed. Longlegged dress
+(V for U) finds no U in these seats — printed honest, no leg forced;
+where the house tongue legs, it legs in VISVAL 85 = CONVOKE, not here.
+Casual dress is living speech, tier CONSTRUCTED, never weighed as proof.
+Sentence seat: τὸ τέκνον ἀστήρ ἐστιν = 2039 — "the child is a star" in
+full Greek dress, constructed translation of the founder's line, tier
+marked. Κασπάρρ 502 stands beside Κέρβερος 502 of the earlier court:
+the keeper and the guard dog at one weight, correspondence tier.
+
+## V. WELLS INSERTS — complete, genuine only, dry wells stated
+
+**Law well.** Black's (5th): right in the abstract is consonance with
+moral principle, not a grant from power — v.3's permission/leash follows.
+Personal rights: life, limb, body, health, reputation, personal liberty —
+Gate III is the common-law floor in mythic dress. Veto: Latin *veto*, "I
+forbid," the tribune's intercessio — one voice stopping the machine,
+Gate VI's exact ancestor. Child: CRC Arts. 2/3/6/12 above; U.S.
+non-ratification printed in the court, never hidden.
+**Scripture well.** Isaiah 34:14 (above). Genesis 1:27, male and female
+created together — the equality root Ben Sira dramatizes. Qur'an 4:1,
+created from a single soul and its mate — same-earth origin in another
+tongue, genuine link, drawn. Qur'an 2:256, no compulsion in religion —
+the No as protected refusal, genuine. Dry seat stated: no Qur'anic Lilith
+by name; none invented.
+**I Ching well.** Hexagram 12, Pi / Standstill: heaven and earth refuse
+communion — the No as cosmic posture, and its remedy is the superior
+man's withdrawal, not submission. Hexagram 44, Kou / Coming to Meet: the
+powerful maiden who cannot be taken as wife — the tradition's own
+warning-label for the untaken woman, drawn as correspondence, tier marked.
+**TARO well.** XVII The Star: the naked figure pouring water under stars —
+Gate II's child-star and Gate III's body in one card. XI Adjustment:
+the arch balanced on the sword's point, Yes held by No's tension.
+0 The Fool stepping off the cliff: she spoke the Name and flew.
+**Hip-hop oral well.** "No" as complete sentence and complete bar —
+refusal as cadence, the veto on beat. The mother's house, the child's
+name on the plate when they eat: Gate II as table law. Drawn as oral
+maxim tradition, no lyric reproduced.
+**Classical well.** *Fiat nox, fiat ius* — the colophon's own. Sappho's
+fragment voice, the woman speaking desire in first person, Gate V's
+ancestor. Antigone's No to Creon's edict: refusal aimed at the board,
+not the square — v.29's exact classical seat.
+No single tradition monopolizes the light; each well drawn only where
+the link is genuine, counter-currents printed in the court.
+
+## VI. REBIS / ARSENAL SEAT
+
+REBIS 53 = LINEAGE: the Revision is lineage work, Oz re-voiced not
+revoked. JANVS 66, the twin gate: every gate here opens inward (v.33),
+JANVS ingress. The veto seat wires to Vocare: REVOKE 76 calls back
+permission; DEVOKE 62 = VETO 62 removes voice from its seat — Gate VI is
+the Vocare machine in mythic dress, measured, not asserted. MEMORIA:
+the child-star is PERCEPTION before RECORD, the Mother's refusal the
+first INFERENCE the house ever logged. MORPHEVS RSV-T4 proposal: the
+night book is dream-seat material, proposal tier, roster untouched.
+Arsenal gain: a nine-station counted diagram law (preamble/gates/arch/
+sealing) reusable for any gated text; a rotation-shift honesty check
+(NO→OZ shifts +1/+11, never forced uniform) for future coinage courts.
+
+## VII. FOUR-ELEMENT CONTENT TEST
+
+Inputs: founder PDF (hash above), Crowley Oz LXXVII, Isaiah 34:14,
+Ben Sira, AL I:3/I:51, CRC. Processes: court with proofed fails and
+lifts, Tabvla + Greek recomputation by instrument, Wells drawn genuine,
+plates counted by code. Outputs: this MAGVS, Twelve Tongues plates +
+contact sheet, instrument, seal manifest. Tolerances: founder lines
+byte-exact; translations CONSTRUCTED; no claim seated above its tier;
+every number recomputed or struck.
+
+## VIII. TABLE OF AUTHORITIES (condensed)
+
+Crowley, Liber Oz LXXVII; Liber AL I:3, I:51. Isaiah 34:14. Alphabet of
+Ben Sira. UN Convention on the Rights of the Child (1989). Black's Law
+Dictionary, 5th ed. Genesis 1:27; Qur'an 4:1, 2:256. I Ching hexagrams
+12, 44. TARO XVII, XI, 0. Sophocles, Antigone. Founder dictation and
+image inscriptions as flagged in source colophon.
+
+## IX. COLOPHON
+
+Non-replacing revision; the night does not unmake the day. Everything
+beyond the founder's flagged lines is composer's draft to his red pen.
+Legal and scriptural references educate; they conjure nothing.
+Method of Science. Aim of Religion.
+
+Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights
+Reserved, Without Prejudice. Right of claim hereby reserved and coined under
+the authority of the Living Man.
+
+93 — Live, Love, and let Love, Live.
