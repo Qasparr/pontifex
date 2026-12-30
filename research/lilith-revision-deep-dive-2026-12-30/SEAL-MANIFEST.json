@@ -1,7 +1,17 @@
 {
   "policy": "Deep Dive plates in all Twelve Tongues (founder order 2026-12-24)",
   "plate": "LILITH REVISION — NO ROTATES TO OZ",
-  "counted_diagram": "9 stations counted by code: preamble 0, Gates I-VI (II Child green), ARCH, SEAL; chords 0-ARCH and VI-ARCH; red moon; LILITH 70 heart, Greek 89",
+  "counted_diagram": "9 stations counted by code cycling House COLOVRS: preamble 0, Gates I-VI (II Child green), ARCH, SEAL; chords 0-ARCH purple and VI-ARCH green; purple moon; LILITH 70 heart, Greek 89; counted COLOVRS swatches 3",
+  "house_colovrs": {
+    "PURPLE": 88,
+    "GOLD": 38,
+    "GREEN": 49,
+    "triad": 175,
+    "COLOVR": 85,
+    "COLOVRS": 104,
+    "font": "Lex Stellarrvm Familia v4",
+    "prior_plates": "plates-prior-2026-12-30/ preserved marked, never vanished"
+  },
   "tabvla": {
     "LILITH": 70,
     "NO": 29,
@@ -62,7 +72,7 @@
         "ARCH",
         "SEAL"
       ],
-      "sha256": "19f69c0b4a409e8b222968c7dfad31c67999f2431eb9923dbfefaba804861e78"
+      "sha256": "ef4cfcc64fe813df19637b12473fededf787251b480854624052aeda9072e62d"
     },
     {
       "seat": "II",
@@ -85,7 +95,7 @@
         "ARCH",
         "SEAL"
       ],
-      "sha256": "456e153ad7f1d908249e209eef3c2b4c41f21057e942c4309d599b3df4696c68"
+      "sha256": "d6b71ab565213804d0f2572d229718070498c451056c9c2409b2adf5ec023272"
     },
     {
       "seat": "III",
@@ -108,7 +118,7 @@
         "ARCH",
         "SEAL"
       ],
-      "sha256": "cef747b7e978fee745b46abff2beb9002da6a4227e6d25d9eab41aaa368813ef"
+      "sha256": "122eb3bbcbb2f07d9d18b849209d72b37d74024be0fae55fdacf15c6e306514d"
     },
     {
       "seat": "IV",
@@ -131,7 +141,7 @@
         "ARCH",
         "SEAL"
       ],
-      "sha256": "73f4c2bb549514048c52a4eb8e53530f43c8b3a4904394df7b99319ff82dad25"
+      "sha256": "da73f14eee10ccb571a3ed048810fa64081239a8b6f4dd4ebbdcef181c7c196e"
     },
     {
       "seat": "V",
@@ -154,7 +164,7 @@
         "ARCH",
         "SEAL"
       ],
-      "sha256": "4824718a79d965ead70cf46ab4827fbb499aa08555ea894537252b2efc0c7d6c"
+      "sha256": "5dc3698ecf80987fcb9fd7d5fd4d93c01a3f58e3c119715ee8c5c2d51ed0e445"
     },
     {
       "seat": "VI",
@@ -177,7 +187,7 @@
         "ARCH",
         "SEAL"
       ],
-      "sha256": "1a001bf2ec5d5df45709b0adbfc7ec147193606550f744269c73cd333f2e5eec"
+      "sha256": "4cecd139fb4cf920e0ab2bf87c0367a744c015d87b1f2901ae04d38f9c02b764"
     },
     {
       "seat": "VII",
@@ -200,7 +210,7 @@
         "ARCH",
         "SEAL"
       ],
-      "sha256": "1fc47378489885bd779c55e74b4180fb928871ab7b0b0bca6951c9f6a6628392"
+      "sha256": "2c1fe7165adc4ea7a5e74204bd58699d66d06aadf82205bd87f0a110e102520b"
     },
     {
       "seat": "VIII",
@@ -223,7 +233,7 @@
         "ARCH",
         "SEAL"
       ],
-      "sha256": "520522d0efcffc242f5bfbd1703b2357e81defcaa907e7d0d16cdd32954a2fbe"
+      "sha256": "b2688dd25a9642e11712d104de2d647d445a6e82fbb821aa856e82afb0cbb9a4"
     },
     {
       "seat": "IX",
@@ -246,7 +256,7 @@
         "ARCH",
         "SEAL"
       ],
-      "sha256": "b8b8015e70ac1825015a1beecea3fd4b077d86b26806e81732ed4601473212b2"
+      "sha256": "7e6a79e86db167acff28b03bb5ac3a1af0ba80dc7eb01b94ff7d52cc46350981"
     },
     {
       "seat": "X",
@@ -269,7 +279,7 @@
         "ARCH",
         "SEAL"
       ],
-      "sha256": "71ece851bdbb22dba3315e5128f36f4f10bda7be8c07e6e804186ef6e78452ac"
+      "sha256": "7da73705dcb57e0a4127a12f11bd975c2168270201d905284e01e8bf68f29d22"
     },
     {
       "seat": "XI",
@@ -292,7 +302,7 @@
         "ARCH",
         "SEAL"
       ],
-      "sha256": "bd0630e29a209d29a2e511ce4e19268837835f3475886b337266ba634a8a0ba3"
+      "sha256": "332a81eda1b96982f31191f87827ae1dfd1ca69b26571ee962a06beb6670ac20"
     },
     {
       "seat": "XII",
@@ -315,7 +325,7 @@
         "ARCH",
         "SEAL"
       ],
-      "sha256": "fbd4e7124da00a6b59b6ec00bcaa4454562303b3211cfd6aa845441113ba6722"
+      "sha256": "3ac1d53a9b1c1db8bd398b16184e84036fb464e17f9d0ac6142ec49e37bb0d96"
     }
   ],
   "contact_sheet": {
@@ -325,10 +335,10 @@
       3420
     ],
     "grid": "3x4",
-    "sha256": "62c7cdbee20589f3505cb5d24fc7fcd13fd13c0b467229c9ec72594d7bc21baa"
+    "sha256": "4a995916099a68a2c6bbd00ce9e92ce06ca372171b76ada25f312d948309a767"
   },
   "cmap_guard": {
-    "chars_checked": 5838,
+    "chars_checked": 6724,
     "missing": 0
   }
 }

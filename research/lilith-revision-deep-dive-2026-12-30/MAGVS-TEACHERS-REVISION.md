@@ -247,3 +247,20 @@ Reserved, Without Prejudice. Right of claim hereby reserved and coined under
 the authority of the Living Man.
 
 93 — Live, Love, and let Love, Live.
+
+## X. HOUSE COLOVRS ADDENDUM (founder order 2026-12-30)
+
+Plates redone entire in House COLOVRS — PURPLE 88 · GOLD 38 · GREEN 49,
+triad 175, COLOVR 85 = CONVOKE, COLOVRS 104 — triple frame
+purple/gold/green, nine stations cycling the triad (II Child lands
+green), purple moon, counted swatches (3) with weighings on every
+plate, red accents struck. Font entire Lex Stellarrvm Familia v4,
+cmap guard 6,724 checked / 0 missing, RTL Hebrew/Arabic verified in
+pixels. Prior plates preserved marked in plates-prior-2026-12-30/,
+never vanished. Reasoning: house law over plate habit; the No keeps
+its seat, only its dress changes. Inputs: founder order, prior plates.
+Processes: recolor by code, recount, cmap guard, visual readback.
+Outputs: Twelve Tongues plates + contact sheet, seal manifest.
+Tolerances: zero on counts and weighings.
+
+93 — Live, Love, and let Love, Live.
