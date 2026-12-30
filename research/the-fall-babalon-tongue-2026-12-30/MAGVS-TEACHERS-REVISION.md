@@ -102,3 +102,22 @@ Rights Reserved, Without Prejudice. Right of claim hereby reserved and
 coined under the authority of the Living Man.
 
 93 — Live, Love, and let Love, Live.
+
+## VII. Addendum — Trilingual Arpeggio Dance Verses (2026-12-30)
+
+Founder order same day: trilingual arpeggio dance verses, Lilith in
+her native tongue, Sorrors in his usual emcee register, blueprints,
+Arsenal synergy. Built: **24 dance bars, 8 arpeggio cells × 3
+tongues** — Babalon Tongue (Cup) → Hebrew, Lilith's native tongue
+(לילית, Isaiah 34:14 seat; simple lines, glossed, banks unmerged) →
+English emcee (Sorrors usual, Detroit bounce). The 93 stand
+byte-exact; dance break seats after bar 58 in performance.
+**ARPEGGIO 78 = QAPTAIN 78 · EMCEE 31 = FALL 31 · ARSENAL 70 =
+LILITH 70 = SECRET 70 · DANCE 27 · TRILINGUAL 123 · BLUEPRINT 117 ·
+SYNERGY 113.** Blueprint extracted and reusable: anchor tongue,
+native tongue, emcee tongue, counted cells, glossed every line,
+violins arpeggiate per cell, choir kor-an answers every third bar.
+Arsenal gain of function: the Tongue now dances, 21 of 47 roots
+exercised in performance order. Sheets rebuilt 12pp, Hebrew seated
+in Lex Stellarrvm Hebrew face, mixed-script lines split by run,
+zero missing glyphs.
