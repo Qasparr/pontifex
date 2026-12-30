@@ -76,6 +76,20 @@ ck("genre seated lyrics+registry+prompt", "Gangsta Rap" in lyr and "Gangsta Rap 
 ck("emcee blueprints B1-B8 seated", all(f"**B{i} " in lyr for i in range(1,9)))
 ck("punchline signature seated", lyr.count("Fuck a cage, fuck a leash")>=2 and "run this block" in lyr)
 ck("prior gangsta sheets preserved", (BASE/"LYRICS-PRIOR-GANGSTA-REDRAFT-2026-12-30.md").exists() and (BASE/"DANCE-VERSES-PRIOR-GANGSTA-REDRAFT-2026-12-30.md").exists())
+
+# --- symphony / master spec update 2026-12-30
+ck("SYMPHONY 135 PIANO 55 HIHATS 65 = METHOD", o("SYMPHONY")==135 and o("PIANO")==55 and o("HIHATS")==65==o("METHOD"))
+ck("KICK 34 TOMS 67 CYMBALS 75", (o("KICK"),o("TOMS"),o("CYMBALS"))==(34,67,75))
+ck("JOINT 68 STEREO 82 = TONGUE MASTER 76 = INVOKE", o("JOINT")==68 and o("STEREO")==82==o("TONGUE") and o("MASTER")==76==o("INVOKE"))
+ck("SYLLABUS 111 SHEETS 76", o("SYLLABUS")==111 and o("SHEETS")==76)
+spec=(BASE/"MASTER-SPEC.md").read_text(encoding="utf-8")
+for seat in ["Symphony orchestra","violins lead","grand piano","hihats","kick","toms","cymbals","93 bars","32 bit","joint stereo","QVBR","320 kbps","ID3v2.4","USLT","GEOB","No announcement until master"]:
+    ck(f"master spec seats {seat}", seat.lower() in spec.lower())
+ck("arrangement in lyrics+registry+prompt", all(s.lower() in lyr.lower() and s.lower() in reg.lower() and s.lower() in prompt.lower() for s in ["grand piano supports","hihats","cymbals"]))
+ck("master spec in syllabus", "Master spec:" in lyr and "32-bit" in lyr)
+ck("dance kit seats", "grand piano supports" in dance and "cymbals crash" in dance)
+ck("encode road built", (BASE/"master_encode_tag.py").exists() and "joint_stereo" in (BASE/"master_encode_tag.py").read_text())
+ck("prior symphony sheets preserved", (BASE/"LYRICS-PRIOR-SYMPHONY-MASTER-SPEC-2026-12-30.md").exists() and (BASE/"VOICE-ASSIGNMENTS-DEFAULTS-PRIOR-SYMPHONY-MASTER-SPEC-2026-12-30.md").exists())
 print(f"{len(checks)}/{len(checks)} checks green")
 for n,_ in checks: print(" -", n)
 # Method of Science. Aim of Religion.

@@ -226,3 +226,42 @@ reasoning inline, intent unclaimed. Instrument 57/57. Arsenal
 gain: Emcee Blueprints B1–B8 as reusable verse law for every crew
 sheet, genre seated beside voice defaults so no renderer softens
 the track or swaps a tongue again.
+
+## XI. Addendum — Symphony Arrangement and Master Spec (2026-12-30)
+
+Founder update same day: symphony orchestra and choir, violins
+lead, grand piano supports, hihats, kick, toms, and cymbals;
+93-bar 32-bit 48 kHz joint stereo 320k QVBR MP3 with full ID3v2.4 tags,
+embedded lyrics with Syllabus and Full Sheets. Seated entire:
+arrangement seat map in lyrics metadata, syllabus, registry
+§VIII, dance metadata, and Gemini prompt — violins lead the Fall
+figure and cadence arpeggio, grand piano harmonic support never
+the lead, hihats bounce sixteenths, kick with 808 under, toms
+fill section turns, cymbals crash hook heads and swell the choir
+bridge; a render missing any named seat is rejected, never
+mastered. MASTER-SPEC.md seats the encode literal: 93 bars at
+93 BPM 4/4 = 4:00 (24 dance bars the break option in the sheets,
+not inside the 93 unless the founder orders extended); **32 bit / 48 kHz
+(corrected by the founder same day over the first 22-bit seat,
+marked, never vanished) is the pre-encode master word length
+and sample rate** — MP3 frames carry no PCM
+bit depth, printed honest wherever the spec prints, never rescued
+as a container claim; joint stereo forced, QVBR quality 0 with a
+320 kbps ceiling, 48 kHz. Full ID3v2.4 on the finished master:
+TIT2/TPE1/TPE2/TALB/TCOM/TPUB/TCOP/TCON/TBPM/TKEY/TDRC/TDOR/TRCK,
+COMM, TXXX voice/arrangement/master seats, USLT embedded lyrics
+carrying Syllabus and Full Sheets text entire, APIC art, GEOB
+Full Sheets PDF embedded entire. Encode/tag road built
+(master_encode_tag.py: decode → 32-bit TPDF dither/quantize →
+joint-stereo QVBR encode → hand-written ID3v2.4 → parse-back
+verify) and tone-tested; tags bind the finished master only,
+Gemini metadata stays delimited DO NOT SING. **No master claimed,
+no announcement until master and founder ear verdict** — staged
+announcement remains held.
+
+**SYMPHONY 135 · PIANO 55 · HIHATS 65 = METHOD 65 · KICK 34 ·
+TOMS 67 · CYMBALS 75 · JOINT 68 · STEREO 82 = TONGUE 82 · MASTER
+76 = INVOKE 76 · SYLLABUS 111 · SHEETS 76.** Correspondence tier;
+reasoning inline, intent unclaimed. Arsenal gain: a reusable
+master road — arrangement reject law plus 32-bit 48 kHz/joint-stereo/
+QVBR/ID3v2.4-with-sheets encode — for every crew track after.
