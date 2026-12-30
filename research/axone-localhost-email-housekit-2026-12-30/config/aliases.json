@@ -1,0 +1,8 @@
+{
+  "domain": "axone.me",
+  "mailbox": "root@axone.me",
+  "aliases": ["root","postmaster","abuse","shop","store","kit","tv","bleats","carrier","broadcast","defense","pentest"],
+  "store_alias": {"paths": ["/store","/shop"], "hosts": ["store.axone.me","shop.axone.me"], "target": "https://qasparr.github.io/bookshop/", "status": 302},
+  "localhost": {"bind": "127.0.0.1", "http": 8080, "smtp": 2525, "pop3": 1110, "imap": 1143},
+  "public_seats": {"smtp": 25, "submission": 587, "imaps": 993, "pop3s": 995, "note": "public ports seat behind TLS/DNS activation; localhost ports run today"}
+}

@@ -1,0 +1,10 @@
+# AXONE HOUSE KIT public face (activation seat; localhost kit runs today)
+store.axone.me, shop.axone.me {
+	redir https://qasparr.github.io/bookshop/ 302
+}
+root.axone.me, kit.axone.me, axone.me {
+	reverse_proxy 127.0.0.1:8080
+}
+root.tv.axone.me {
+	reverse_proxy 127.0.0.1:8080
+}

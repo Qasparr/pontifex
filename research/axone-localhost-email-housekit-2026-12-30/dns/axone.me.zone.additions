@@ -1,0 +1,13 @@
+; AXONE HOUSE KIT additions — publish with the root zone at activation
+; store/shop alias to the GitHub store page (CNAME seat; redirect at Caddy/kit)
+store    IN CNAME qasparr.github.io.
+shop     IN CNAME qasparr.github.io.
+kit      IN A     ROOT_IPV4
+mail     IN A     ROOT_IPV4
+@        IN MX 10 mail.axone.me.
+@        IN TXT "v=spf1 mx -all"
+_dmarc   IN TXT "v=DMARC1; p=quarantine; rua=mailto:root@axone.me; adkim=s; aspf=s"
+; localhost pathway seats, never public payload:
+localhost IN A 127.0.0.1
+avf       IN A 127.0.0.1
+legacy    IN A 127.0.0.1
