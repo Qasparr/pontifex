@@ -1,0 +1,4004 @@
+{
+  "court": "house kernel fragment symbol court",
+  "date": "2026-12-30",
+  "kernel_tree": "/home/hatch/workspace/avd/kernel/linux-7.3-rc5",
+  "kconfig_files_indexed": 1943,
+  "distinct_symbols_indexed": 21639,
+  "fragments": [
+    {
+      "fragment": "house-7.3.fragment",
+      "requested_count": 245,
+      "seated": 245,
+      "pending_7_4": [],
+      "missing": [],
+      "duplicates": [],
+      "rows": [
+        {
+          "symbol": "ANDROID_BINDER_IPC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/android/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ANDROID_BINDERFS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/android/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ANDROID_BINDER_DEVICES",
+          "requested": "\"binder,hwbinder,vndbinder\"",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/android/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ARM64",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/arm64/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MMU",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/alpha/Kconfig",
+            "arch/arc/Kconfig",
+            "arch/arm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ARM64_SVE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/arm64/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ARM64_PTR_AUTH",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/arm64/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ARM64_BTI",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/arm64/Kconfig"
+          ]
+        },
+        {
+          "symbol": "RANDOMIZE_BASE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/arm64/Kconfig",
+            "arch/loongarch/Kconfig",
+            "arch/mips/Kconfig"
+          ]
+        },
+        {
+          "symbol": "NAMESPACES",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "UTS_NS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "IPC_NS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USER_NS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PID_NS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "NET_NS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CGROUPS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MEMCG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CGROUP_FREEZER",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CPUSETS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CGROUP_SCHED",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CGROUP_PIDS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CGROUP_BPF",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BLK_CGROUP",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECCOMP",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECCOMP_FILTER",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PSI",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BPF",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/bpf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BPF_SYSCALL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/bpf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BPF_JIT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/bpf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BPF_JIT_ALWAYS_ON",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/bpf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BPF_LSM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/bpf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "IO_URING",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "NTSYNC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/misc/Kconfig"
+          ]
+        },
+        {
+          "symbol": "AUDIT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECURITY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECURITY_NETWORK",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECURITY_SELINUX",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/selinux/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECURITY_SELINUX_BOOTPARAM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/selinux/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECURITYFS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECURITY_YAMA",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/yama/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECURITY_LANDLOCK",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/landlock/Kconfig"
+          ]
+        },
+        {
+          "symbol": "LSM",
+          "requested": "\"landlock,lockdown,yama,selinux,bpf\"",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/Kconfig"
+          ]
+        },
+        {
+          "symbol": "INTEGRITY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/integrity/Kconfig"
+          ]
+        },
+        {
+          "symbol": "IMA",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/integrity/ima/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EVM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/integrity/evm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "KEYS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/keys/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SYSTEM_TRUSTED_KEYRING",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "certs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BTRFS_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/btrfs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BTRFS_FS_POSIX_ACL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/btrfs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "F2FS_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/f2fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "F2FS_FS_XATTR",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/f2fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "F2FS_FS_POSIX_ACL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/f2fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "F2FS_FS_SECURITY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/f2fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "F2FS_FS_COMPRESSION",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/f2fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "F2FS_STAT_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/f2fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EROFS_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/erofs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EROFS_FS_XATTR",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/erofs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EROFS_FS_POSIX_ACL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/erofs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EROFS_FS_SECURITY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/erofs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EROFS_FS_ZIP",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/erofs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EROFS_FS_ZIP_ZSTD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/erofs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "OVERLAY_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/overlayfs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "OVERLAY_FS_REDIRECT_DIR",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/overlayfs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "OVERLAY_FS_INDEX",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/overlayfs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "OVERLAY_FS_XINO_AUTO",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/overlayfs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EXT4_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/ext4/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EXT4_FS_POSIX_ACL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/ext4/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EXT4_FS_SECURITY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/ext4/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VFAT_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/fat/Kconfig"
+          ]
+        },
+        {
+          "symbol": "TMPFS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "TMPFS_XATTR",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "TMPFS_POSIX_ACL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SQUASHFS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/squashfs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "FUSE_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/fuse/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/fuse/Kconfig"
+          ]
+        },
+        {
+          "symbol": "FS_ENCRYPTION",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "FS_VERITY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/verity/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MEMFD_CREATE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "mm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PROC_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/proc/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SYSFS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/sysfs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DEVTMPFS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/base/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DEVTMPFS_MOUNT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/base/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DEBUG_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "lib/Kconfig.debug"
+          ]
+        },
+        {
+          "symbol": "BLK_DEV_DM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/md/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DM_BUFIO",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/md/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DM_CRYPT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/md/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DM_VERITY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/md/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DM_VERITY_FEC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/md/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DM_SNAPSHOT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/md/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DM_UEVENT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/md/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DM_INTEGRITY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/md/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BLK_DEV_LOOP",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/block/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BLK_DEV_INITRD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "RD_ZSTD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "usr/Kconfig"
+          ]
+        },
+        {
+          "symbol": "RD_XZ",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "usr/Kconfig"
+          ]
+        },
+        {
+          "symbol": "RD_GZIP",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "usr/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_AES",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_XTS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_SHA256",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_SHA512",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_GCM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_CHACHA20",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_USER_API_HASH",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_USER_API_SKCIPHER",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_USER_API_AEAD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_MENU",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_PCI",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_MMIO",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_BLK",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/block/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_NET",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/net/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_CONSOLE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/char/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_BALLOON",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_INPUT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "LIBNVDIMM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/nvdimm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_PMEM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "HW_RANDOM_VIRTIO",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/char/hw_random/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VSOCKETS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/vmw_vsock/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_VSOCKETS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/vmw_vsock/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VSOCKETS_DIAG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/vmw_vsock/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PCI",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/pci/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PCI_HOST_GENERIC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/pci/controller/Kconfig"
+          ]
+        },
+        {
+          "symbol": "OF",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/of/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ACPI",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/acpi/Kconfig"
+          ]
+        },
+        {
+          "symbol": "IOMMU_SUPPORT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/iommu/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_IOMMU",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/iommu/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DRM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpu/drm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DRM_VIRTIO_GPU",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpu/drm/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DRM_VIRTIO_GPU_KMS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpu/drm/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DRM_SIMPLEDRM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpu/drm/sysfb/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DRM_FBDEV_EMULATION",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpu/drm/clients/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DRM_PANFROST",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpu/drm/panfrost/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DRM_PANTHOR",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpu/drm/panthor/Kconfig"
+          ]
+        },
+        {
+          "symbol": "FB",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/video/fbdev/Kconfig"
+          ]
+        },
+        {
+          "symbol": "FRAMEBUFFER_CONSOLE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/video/console/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VT_CONSOLE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/Kconfig"
+          ]
+        },
+        {
+          "symbol": "TTY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SERIAL_EARLYCON",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/serial/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ARM_AMBA",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/amba/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SERIAL_AMBA_PL011",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/serial/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SERIAL_AMBA_PL011_CONSOLE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/serial/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SERIAL_8250",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/serial/8250/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SERIAL_8250_CONSOLE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/serial/8250/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SERIAL_8250_DW",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/serial/8250/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SERIAL_SAMSUNG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/serial/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SERIAL_SAMSUNG_CONSOLE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/serial/Kconfig"
+          ]
+        },
+        {
+          "symbol": "RTC_DRV_PL031",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/rtc/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_SUPPORT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_GADGET",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_CONFIGFS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_CONFIGFS_MASS_STORAGE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_CONFIGFS_SERIAL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_CONFIGFS_ACM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_CONFIGFS_NCM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_CONFIGFS_RNDIS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_CONFIGFS_F_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_F_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_DWC2",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/dwc2/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_DWC3",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/dwc3/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_DWC3_GADGET",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/dwc3/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_XHCI_HCD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/host/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_EHCI_HCD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/host/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_STORAGE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/storage/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ARCH_EXYNOS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/arm64/Kconfig.platforms",
+            "arch/arm/mach-exynos/Kconfig"
+          ]
+        },
+        {
+          "symbol": "COMMON_CLK_SAMSUNG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/clk/samsung/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PINCTRL_SAMSUNG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/pinctrl/samsung/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PINCTRL_EXYNOS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/pinctrl/samsung/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PINCTRL_EXYNOS_ARM64",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/pinctrl/samsung/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DRM_EXYNOS",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpu/drm/exynos/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EXYNOS_ACPM_PROTOCOL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/firmware/samsung/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ARM_SMMU",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/iommu/arm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ARM_SMMU_V3",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/iommu/arm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SCSI",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/scsi/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SCSI_UFSHCD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/ufs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SCSI_UFSHCD_PLATFORM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/ufs/host/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MMC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/mmc/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MMC_BLOCK",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/mmc/core/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BLK_DEV_SD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/scsi/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SYNC_FILE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/dma-buf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SW_SYNC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/dma-buf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "UDMABUF",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/dma-buf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DMABUF_HEAPS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/dma-buf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DMABUF_HEAPS_SYSTEM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/dma-buf/heaps/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MODULES",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/module/Kconfig",
+            "scripts/kconfig/tests/conditional_dep/Kconfig",
+            "scripts/kconfig/tests/transitional/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MODULE_UNLOAD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/module/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MODULE_SIG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/module/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MODULE_SIG_ALL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/module/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MODULE_SIG_SHA256",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/module/Kconfig"
+          ]
+        },
+        {
+          "symbol": "IKCONFIG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "IKCONFIG_PROC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "KALLSYMS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "STACKPROTECTOR_STRONG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/Kconfig"
+          ]
+        },
+        {
+          "symbol": "FORTIFY_SOURCE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/Kconfig.hardening"
+          ]
+        },
+        {
+          "symbol": "STRICT_KERNEL_RWX",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/Kconfig"
+          ]
+        },
+        {
+          "symbol": "STRICT_MODULE_RWX",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/Kconfig"
+          ]
+        },
+        {
+          "symbol": "INIT_ON_ALLOC_DEFAULT_ON",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/Kconfig.hardening"
+          ]
+        },
+        {
+          "symbol": "INIT_ON_FREE_DEFAULT_ON",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/Kconfig.hardening"
+          ]
+        },
+        {
+          "symbol": "HARDENED_USERCOPY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/Kconfig.hardening"
+          ]
+        },
+        {
+          "symbol": "SLAB_FREELIST_RANDOM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "mm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SLAB_FREELIST_HARDENED",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "mm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SHUFFLE_PAGE_ALLOCATOR",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "mm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PERF_EVENTS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "FTRACE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/trace/Kconfig"
+          ]
+        },
+        {
+          "symbol": "KPROBES",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/Kconfig"
+          ]
+        },
+        {
+          "symbol": "UPROBES",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/Kconfig"
+          ]
+        },
+        {
+          "symbol": "FW_LOADER",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/base/firmware_loader/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ZRAM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/block/zram/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ZSMALLOC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "mm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SWAP",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "mm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "NET",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/Kconfig"
+          ]
+        },
+        {
+          "symbol": "INET",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/Kconfig"
+          ]
+        },
+        {
+          "symbol": "IPV6",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/ipv6/Kconfig"
+          ]
+        },
+        {
+          "symbol": "NETFILTER",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/Kconfig"
+          ]
+        },
+        {
+          "symbol": "NF_TABLES",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/netfilter/Kconfig"
+          ]
+        },
+        {
+          "symbol": "WIRELESS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CFG80211",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/wireless/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MAC80211",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/mac80211/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BT",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/bluetooth/Kconfig"
+          ]
+        },
+        {
+          "symbol": "RFKILL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/rfkill/Kconfig"
+          ]
+        },
+        {
+          "symbol": "INPUT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/input/Kconfig"
+          ]
+        },
+        {
+          "symbol": "INPUT_EVDEV",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/input/Kconfig"
+          ]
+        },
+        {
+          "symbol": "HID",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/hid/Kconfig"
+          ]
+        },
+        {
+          "symbol": "HID_GENERIC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/hid/Kconfig"
+          ]
+        },
+        {
+          "symbol": "I2C",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/i2c/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SPI",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/spi/Kconfig"
+          ]
+        },
+        {
+          "symbol": "GPIOLIB",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "REGULATOR",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/regulator/Kconfig"
+          ]
+        },
+        {
+          "symbol": "THERMAL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/thermal/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CPU_FREQ",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/cpufreq/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CPU_IDLE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/cpuidle/Kconfig"
+          ]
+        },
+        {
+          "symbol": "RTC_CLASS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/rtc/Kconfig"
+          ]
+        },
+        {
+          "symbol": "POWER_SUPPLY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/power/supply/Kconfig"
+          ]
+        },
+        {
+          "symbol": "WATCHDOG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/watchdog/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MEDIA_SUPPORT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/media/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIDEO_DEV",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/media/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIDEOBUF2_CORE",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/media/common/videobuf2/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIDEOBUF2_MEMOPS",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/media/common/videobuf2/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIDEOBUF2_DMA_CONTIG",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/media/common/videobuf2/Kconfig"
+          ]
+        },
+        {
+          "symbol": "V4L2_MEM2MEM_DEV",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/media/v4l2-core/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SOUND",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "sound/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SND",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "sound/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SND_SOC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "sound/soc/Kconfig"
+          ]
+        }
+      ]
+    },
+    {
+      "fragment": "house-7.4.fragment",
+      "requested_count": 246,
+      "seated": 242,
+      "pending_7_4": [
+        {
+          "symbol": "RUST",
+          "requested": "y",
+          "standing": "PENDING-7.4-SOURCE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ANDROID_BINDER_IPC_RUST",
+          "requested": "y",
+          "standing": "PENDING-7.4-SOURCE",
+          "kconfig_homes": [
+            "drivers/android/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ANDROID_BINDERFS",
+          "requested": "y",
+          "standing": "PENDING-7.4-SOURCE",
+          "kconfig_homes": [
+            "drivers/android/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ANDROID_BINDER_DEVICES",
+          "requested": "\"binder,hwbinder,vndbinder\"",
+          "standing": "PENDING-7.4-SOURCE",
+          "kconfig_homes": [
+            "drivers/android/Kconfig"
+          ]
+        }
+      ],
+      "missing": [],
+      "duplicates": [],
+      "rows": [
+        {
+          "symbol": "RUST",
+          "requested": "y",
+          "standing": "PENDING-7.4-SOURCE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ANDROID_BINDER_IPC_RUST",
+          "requested": "y",
+          "standing": "PENDING-7.4-SOURCE",
+          "kconfig_homes": [
+            "drivers/android/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ANDROID_BINDERFS",
+          "requested": "y",
+          "standing": "PENDING-7.4-SOURCE",
+          "kconfig_homes": [
+            "drivers/android/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ANDROID_BINDER_DEVICES",
+          "requested": "\"binder,hwbinder,vndbinder\"",
+          "standing": "PENDING-7.4-SOURCE",
+          "kconfig_homes": [
+            "drivers/android/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ARM64",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/arm64/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MMU",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/alpha/Kconfig",
+            "arch/arc/Kconfig",
+            "arch/arm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ARM64_SVE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/arm64/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ARM64_PTR_AUTH",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/arm64/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ARM64_BTI",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/arm64/Kconfig"
+          ]
+        },
+        {
+          "symbol": "RANDOMIZE_BASE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/arm64/Kconfig",
+            "arch/loongarch/Kconfig",
+            "arch/mips/Kconfig"
+          ]
+        },
+        {
+          "symbol": "NAMESPACES",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "UTS_NS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "IPC_NS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USER_NS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PID_NS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "NET_NS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CGROUPS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MEMCG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CGROUP_FREEZER",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CPUSETS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CGROUP_SCHED",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CGROUP_PIDS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CGROUP_BPF",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BLK_CGROUP",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECCOMP",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECCOMP_FILTER",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PSI",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BPF",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/bpf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BPF_SYSCALL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/bpf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BPF_JIT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/bpf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BPF_JIT_ALWAYS_ON",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/bpf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BPF_LSM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/bpf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "IO_URING",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "NTSYNC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/misc/Kconfig"
+          ]
+        },
+        {
+          "symbol": "AUDIT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECURITY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECURITY_NETWORK",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECURITY_SELINUX",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/selinux/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECURITY_SELINUX_BOOTPARAM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/selinux/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECURITYFS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECURITY_YAMA",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/yama/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SECURITY_LANDLOCK",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/landlock/Kconfig"
+          ]
+        },
+        {
+          "symbol": "LSM",
+          "requested": "\"landlock,lockdown,yama,selinux,bpf\"",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/Kconfig"
+          ]
+        },
+        {
+          "symbol": "INTEGRITY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/integrity/Kconfig"
+          ]
+        },
+        {
+          "symbol": "IMA",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/integrity/ima/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EVM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/integrity/evm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "KEYS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/keys/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SYSTEM_TRUSTED_KEYRING",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "certs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BTRFS_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/btrfs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BTRFS_FS_POSIX_ACL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/btrfs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "F2FS_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/f2fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "F2FS_FS_XATTR",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/f2fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "F2FS_FS_POSIX_ACL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/f2fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "F2FS_FS_SECURITY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/f2fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "F2FS_FS_COMPRESSION",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/f2fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "F2FS_STAT_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/f2fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EROFS_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/erofs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EROFS_FS_XATTR",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/erofs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EROFS_FS_POSIX_ACL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/erofs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EROFS_FS_SECURITY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/erofs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EROFS_FS_ZIP",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/erofs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EROFS_FS_ZIP_ZSTD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/erofs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "OVERLAY_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/overlayfs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "OVERLAY_FS_REDIRECT_DIR",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/overlayfs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "OVERLAY_FS_INDEX",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/overlayfs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "OVERLAY_FS_XINO_AUTO",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/overlayfs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EXT4_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/ext4/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EXT4_FS_POSIX_ACL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/ext4/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EXT4_FS_SECURITY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/ext4/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VFAT_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/fat/Kconfig"
+          ]
+        },
+        {
+          "symbol": "TMPFS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "TMPFS_XATTR",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "TMPFS_POSIX_ACL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SQUASHFS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/squashfs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "FUSE_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/fuse/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/fuse/Kconfig"
+          ]
+        },
+        {
+          "symbol": "FS_ENCRYPTION",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "FS_VERITY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/verity/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MEMFD_CREATE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "mm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PROC_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/proc/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SYSFS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "fs/sysfs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DEVTMPFS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/base/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DEVTMPFS_MOUNT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/base/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DEBUG_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "lib/Kconfig.debug"
+          ]
+        },
+        {
+          "symbol": "BLK_DEV_DM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/md/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DM_BUFIO",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/md/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DM_CRYPT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/md/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DM_VERITY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/md/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DM_VERITY_FEC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/md/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DM_SNAPSHOT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/md/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DM_UEVENT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/md/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DM_INTEGRITY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/md/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BLK_DEV_LOOP",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/block/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BLK_DEV_INITRD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "RD_ZSTD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "usr/Kconfig"
+          ]
+        },
+        {
+          "symbol": "RD_XZ",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "usr/Kconfig"
+          ]
+        },
+        {
+          "symbol": "RD_GZIP",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "usr/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_AES",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_XTS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_SHA256",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_SHA512",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_GCM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_CHACHA20",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_USER_API_HASH",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_USER_API_SKCIPHER",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CRYPTO_USER_API_AEAD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "crypto/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_MENU",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_PCI",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_MMIO",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_BLK",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/block/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_NET",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/net/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_CONSOLE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/char/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_BALLOON",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_INPUT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "LIBNVDIMM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/nvdimm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_PMEM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "HW_RANDOM_VIRTIO",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/char/hw_random/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VSOCKETS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/vmw_vsock/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_VSOCKETS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/vmw_vsock/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VSOCKETS_DIAG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/vmw_vsock/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PCI",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/pci/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PCI_HOST_GENERIC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/pci/controller/Kconfig"
+          ]
+        },
+        {
+          "symbol": "OF",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/of/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ACPI",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/acpi/Kconfig"
+          ]
+        },
+        {
+          "symbol": "IOMMU_SUPPORT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/iommu/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIRTIO_IOMMU",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/iommu/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DRM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpu/drm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DRM_VIRTIO_GPU",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpu/drm/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DRM_VIRTIO_GPU_KMS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpu/drm/virtio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DRM_SIMPLEDRM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpu/drm/sysfb/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DRM_FBDEV_EMULATION",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpu/drm/clients/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DRM_PANFROST",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpu/drm/panfrost/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DRM_PANTHOR",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpu/drm/panthor/Kconfig"
+          ]
+        },
+        {
+          "symbol": "FB",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/video/fbdev/Kconfig"
+          ]
+        },
+        {
+          "symbol": "FRAMEBUFFER_CONSOLE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/video/console/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VT_CONSOLE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/Kconfig"
+          ]
+        },
+        {
+          "symbol": "TTY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SERIAL_EARLYCON",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/serial/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ARM_AMBA",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/amba/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SERIAL_AMBA_PL011",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/serial/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SERIAL_AMBA_PL011_CONSOLE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/serial/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SERIAL_8250",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/serial/8250/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SERIAL_8250_CONSOLE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/serial/8250/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SERIAL_8250_DW",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/serial/8250/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SERIAL_SAMSUNG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/serial/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SERIAL_SAMSUNG_CONSOLE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/tty/serial/Kconfig"
+          ]
+        },
+        {
+          "symbol": "RTC_DRV_PL031",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/rtc/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_SUPPORT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_GADGET",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_CONFIGFS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_CONFIGFS_MASS_STORAGE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_CONFIGFS_SERIAL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_CONFIGFS_ACM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_CONFIGFS_NCM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_CONFIGFS_RNDIS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_CONFIGFS_F_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_F_FS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/gadget/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_DWC2",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/dwc2/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_DWC3",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/dwc3/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_DWC3_GADGET",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/dwc3/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_XHCI_HCD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/host/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_EHCI_HCD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/host/Kconfig"
+          ]
+        },
+        {
+          "symbol": "USB_STORAGE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/usb/storage/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ARCH_EXYNOS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/arm64/Kconfig.platforms",
+            "arch/arm/mach-exynos/Kconfig"
+          ]
+        },
+        {
+          "symbol": "COMMON_CLK_SAMSUNG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/clk/samsung/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PINCTRL_SAMSUNG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/pinctrl/samsung/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PINCTRL_EXYNOS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/pinctrl/samsung/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PINCTRL_EXYNOS_ARM64",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/pinctrl/samsung/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DRM_EXYNOS",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpu/drm/exynos/Kconfig"
+          ]
+        },
+        {
+          "symbol": "EXYNOS_ACPM_PROTOCOL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/firmware/samsung/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ARM_SMMU",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/iommu/arm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ARM_SMMU_V3",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/iommu/arm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SCSI",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/scsi/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SCSI_UFSHCD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/ufs/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SCSI_UFSHCD_PLATFORM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/ufs/host/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MMC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/mmc/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MMC_BLOCK",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/mmc/core/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BLK_DEV_SD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/scsi/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SYNC_FILE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/dma-buf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SW_SYNC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/dma-buf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "UDMABUF",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/dma-buf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DMABUF_HEAPS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/dma-buf/Kconfig"
+          ]
+        },
+        {
+          "symbol": "DMABUF_HEAPS_SYSTEM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/dma-buf/heaps/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MODULES",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/module/Kconfig",
+            "scripts/kconfig/tests/conditional_dep/Kconfig",
+            "scripts/kconfig/tests/transitional/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MODULE_UNLOAD",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/module/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MODULE_SIG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/module/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MODULE_SIG_ALL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/module/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MODULE_SIG_SHA256",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/module/Kconfig"
+          ]
+        },
+        {
+          "symbol": "IKCONFIG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "IKCONFIG_PROC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "KALLSYMS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "STACKPROTECTOR_STRONG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/Kconfig"
+          ]
+        },
+        {
+          "symbol": "FORTIFY_SOURCE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/Kconfig.hardening"
+          ]
+        },
+        {
+          "symbol": "STRICT_KERNEL_RWX",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/Kconfig"
+          ]
+        },
+        {
+          "symbol": "STRICT_MODULE_RWX",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/Kconfig"
+          ]
+        },
+        {
+          "symbol": "INIT_ON_ALLOC_DEFAULT_ON",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/Kconfig.hardening"
+          ]
+        },
+        {
+          "symbol": "INIT_ON_FREE_DEFAULT_ON",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/Kconfig.hardening"
+          ]
+        },
+        {
+          "symbol": "HARDENED_USERCOPY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "security/Kconfig.hardening"
+          ]
+        },
+        {
+          "symbol": "SLAB_FREELIST_RANDOM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "mm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SLAB_FREELIST_HARDENED",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "mm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SHUFFLE_PAGE_ALLOCATOR",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "mm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "PERF_EVENTS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "init/Kconfig"
+          ]
+        },
+        {
+          "symbol": "FTRACE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "kernel/trace/Kconfig"
+          ]
+        },
+        {
+          "symbol": "KPROBES",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/Kconfig"
+          ]
+        },
+        {
+          "symbol": "UPROBES",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "arch/Kconfig"
+          ]
+        },
+        {
+          "symbol": "FW_LOADER",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/base/firmware_loader/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ZRAM",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/block/zram/Kconfig"
+          ]
+        },
+        {
+          "symbol": "ZSMALLOC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "mm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SWAP",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "mm/Kconfig"
+          ]
+        },
+        {
+          "symbol": "NET",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/Kconfig"
+          ]
+        },
+        {
+          "symbol": "INET",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/Kconfig"
+          ]
+        },
+        {
+          "symbol": "IPV6",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/ipv6/Kconfig"
+          ]
+        },
+        {
+          "symbol": "NETFILTER",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/Kconfig"
+          ]
+        },
+        {
+          "symbol": "NF_TABLES",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/netfilter/Kconfig"
+          ]
+        },
+        {
+          "symbol": "WIRELESS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CFG80211",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/wireless/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MAC80211",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/mac80211/Kconfig"
+          ]
+        },
+        {
+          "symbol": "BT",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/bluetooth/Kconfig"
+          ]
+        },
+        {
+          "symbol": "RFKILL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "net/rfkill/Kconfig"
+          ]
+        },
+        {
+          "symbol": "INPUT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/input/Kconfig"
+          ]
+        },
+        {
+          "symbol": "INPUT_EVDEV",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/input/Kconfig"
+          ]
+        },
+        {
+          "symbol": "HID",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/hid/Kconfig"
+          ]
+        },
+        {
+          "symbol": "HID_GENERIC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/hid/Kconfig"
+          ]
+        },
+        {
+          "symbol": "I2C",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/i2c/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SPI",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/spi/Kconfig"
+          ]
+        },
+        {
+          "symbol": "GPIOLIB",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/gpio/Kconfig"
+          ]
+        },
+        {
+          "symbol": "REGULATOR",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/regulator/Kconfig"
+          ]
+        },
+        {
+          "symbol": "THERMAL",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/thermal/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CPU_FREQ",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/cpufreq/Kconfig"
+          ]
+        },
+        {
+          "symbol": "CPU_IDLE",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/cpuidle/Kconfig"
+          ]
+        },
+        {
+          "symbol": "RTC_CLASS",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/rtc/Kconfig"
+          ]
+        },
+        {
+          "symbol": "POWER_SUPPLY",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/power/supply/Kconfig"
+          ]
+        },
+        {
+          "symbol": "WATCHDOG",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/watchdog/Kconfig"
+          ]
+        },
+        {
+          "symbol": "MEDIA_SUPPORT",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/media/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIDEO_DEV",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/media/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIDEOBUF2_CORE",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/media/common/videobuf2/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIDEOBUF2_MEMOPS",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/media/common/videobuf2/Kconfig"
+          ]
+        },
+        {
+          "symbol": "VIDEOBUF2_DMA_CONTIG",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/media/common/videobuf2/Kconfig"
+          ]
+        },
+        {
+          "symbol": "V4L2_MEM2MEM_DEV",
+          "requested": "m",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "drivers/media/v4l2-core/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SOUND",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "sound/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SND",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "sound/Kconfig"
+          ]
+        },
+        {
+          "symbol": "SND_SOC",
+          "requested": "y",
+          "standing": "SEATED-IN-7.3-TREE",
+          "kconfig_homes": [
+            "sound/soc/Kconfig"
+          ]
+        }
+      ]
+    }
+  ]
+}

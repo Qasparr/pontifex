@@ -1,0 +1,158 @@
+{
+  "bank": "English ordinal A1Z26, code-recomputed",
+  "tier": "correspondence",
+  "ordinal_A1Z26": {
+    "KERNEL": 65,
+    "ANDROID": 65,
+    "VULKAN": 81,
+    "MALI": 35,
+    "GPV": 45,
+    "BTRUFD": 71,
+    "REBIS": 53,
+    "JANVS": 66,
+    "KNOX": 64,
+    "UART": 60,
+    "ASCII": 41,
+    "ANSI": 43,
+    "BLOOMING": 87,
+    "LOTUS": 87,
+    "MANIFEST": 87,
+    "NDK": 29,
+    "AOSP": 51
+  },
+  "reasoning": {
+    "KERNEL": "11+5+18+14+5+12=65; seat of the two lanes 7.3/7.4, weighed not assumed",
+    "ANDROID": "1+14+4+18+15+9+4=65; equals KERNEL exactly — correspondence tier",
+    "VULKAN": "22+21+12+11+1+14=81; inscriptional V already in the trade name's house dress",
+    "MALI": "13+1+12+9=35; the GPU family seat beside Vulkan",
+    "GPV": "7+16+22=45; GPU 44 +1 inscriptional V-leg, no drop, NOT longlegged",
+    "BTRUFD": "2+20+18+21+6+4=71; house instrument seat as ordered, spelling byte-exact",
+    "REBIS": "18+5+2+9+19=53; the anchor seat, heart-adjacent station",
+    "JANVS": "10+1+14+22+19=66; two-faced gate seat, inscriptional V",
+    "KNOX": "11+14+15+24=64; bounds, never accelerates; unspent",
+    "UART": "21+1+18+20=60; serial seat of the ASCII/ANSI terminal triad",
+    "ASCII": "1+19+3+9+9=41; the 7-bit seat",
+    "ANSI": "1+14+19+9=43; ASCII 41 +2, the escape-sequence seat",
+    "BLOOMING": "2+12+15+15+13+9+14+7=87; Blooming Lotus first word",
+    "LOTUS": "12+15+20+21+19=87; equals BLOOMING — the flower weighs its blooming",
+    "MANIFEST": "13+1+14+9+6+5+19+20=87; third 87 — the manifest weighs the lotus",
+    "NDK": "14+4+11=29; native seat, chamber-side",
+    "AOSP": "1+15+19+16=51; open-source seat beside Android 65"
+  },
+  "extra": {
+    "GPU": 44,
+    "DAMN": 32,
+    "PURPLE": 88,
+    "GOLD": 38,
+    "GREEN": 49,
+    "COLOVR": 85,
+    "COLOVRS": 104,
+    "QASPARR": 90
+  },
+  "identities": [
+    "KERNEL 65 = ANDROID 65",
+    "BLOOMING 87 = LOTUS 87 = MANIFEST 87",
+    "GPV 45 = GPU 44 + 1 inscriptional, NOT longlegged"
+  ],
+  "greek_isopsephy": {
+    "kernel_formal": {
+      "form": "πυρήν",
+      "value": 638,
+      "reasoning": "attested: nucleus/kernel; π80 υ400 ρ100 η8 ν50"
+    },
+    "kernel_shorthand": {
+      "form": "πυρ.",
+      "value": 580,
+      "reasoning": "CONSTRUCTED truncation+point; πυρ also='fire', collision marked"
+    },
+    "kernel_longlegged": {
+      "form": "κέρνελ",
+      "value": 210,
+      "reasoning": "CONSTRUCTED transliteration; 210 != 638, longlegged FAILS here, printed"
+    },
+    "gpv_formal": {
+      "form": "μονάδα επεξεργασίας γραφικών",
+      "value": 2320,
+      "reasoning": "graphics processing unit word-for-word"
+    },
+    "gpv_shorthand": {
+      "form": "ΓΠΥ",
+      "value": 483,
+      "reasoning": "CONSTRUCTED Greek initials; γ3 π80 υ400"
+    },
+    "gpv_longlegged": {
+      "form": "ΓΠΥ / GPV",
+      "value": 483,
+      "reasoning": "different banks (483 isopsephy vs 45 ordinal); no equality claimed"
+    }
+  },
+  "station_count": 11,
+  "stations": [
+    {
+      "n": 1,
+      "label": "7.3",
+      "seat": "KERNEL LANE 7.3",
+      "reasoning": "first kernel lane as ordered"
+    },
+    {
+      "n": 2,
+      "label": "7.4",
+      "seat": "KERNEL LANE 7.4",
+      "reasoning": "second kernel lane as ordered"
+    },
+    {
+      "n": 3,
+      "label": "NDK",
+      "seat": "NDK 29",
+      "reasoning": "native seat"
+    },
+    {
+      "n": 4,
+      "label": "BTRUFD",
+      "seat": "BTRUFD 71",
+      "reasoning": "house instrument seat"
+    },
+    {
+      "n": 5,
+      "label": "REBIS",
+      "seat": "REBIS 53",
+      "reasoning": "anchor seat"
+    },
+    {
+      "n": 6,
+      "label": "2D",
+      "seat": "DAMN 2D",
+      "reasoning": "DAMN 32, flat seat"
+    },
+    {
+      "n": 7,
+      "label": "3D",
+      "seat": "DAMN 3D",
+      "reasoning": "DAMN 32, depth seat"
+    },
+    {
+      "n": 8,
+      "label": "KNOX",
+      "seat": "KNOX 64",
+      "reasoning": "bound, unspent"
+    },
+    {
+      "n": 9,
+      "label": "VULKAN",
+      "seat": "VULKAN 81",
+      "reasoning": "graphics API seat"
+    },
+    {
+      "n": 10,
+      "label": "MALI",
+      "seat": "MALI 35",
+      "reasoning": "GPV family seat"
+    },
+    {
+      "n": 11,
+      "label": "GPV",
+      "seat": "GPV 45",
+      "reasoning": "inscriptional GPU, +1 printed"
+    }
+  ]
+}

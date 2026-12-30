@@ -1,0 +1,492 @@
+{
+  "policy": "Deep Dive plates in all Twelve Tongues (founder order 2026-12-24)",
+  "plate": "KERNEL 7.3/7.4 · ANDROID 17 · NDK — HOUSE ARSENAL",
+  "counted_diagram": "11 stations counted by code cycling House COLOVRS: 7.3, 7.4, NDK, BTRUFD, REBIS, DAMN 2D, DAMN 3D, KNOX, VULKAN, MALI, GPV; chords 7.3-7.4 purple, VULKAN-GPV green; seal heart; counted COLOVRS swatches 3",
+  "station_count": 11,
+  "stations": [
+    {
+      "n": 1,
+      "label": "7.3",
+      "seat": "KERNEL LANE 7.3",
+      "reasoning": "first kernel lane as ordered"
+    },
+    {
+      "n": 2,
+      "label": "7.4",
+      "seat": "KERNEL LANE 7.4",
+      "reasoning": "second kernel lane as ordered"
+    },
+    {
+      "n": 3,
+      "label": "NDK",
+      "seat": "NDK 29",
+      "reasoning": "native seat"
+    },
+    {
+      "n": 4,
+      "label": "BTRUFD",
+      "seat": "BTRUFD 71",
+      "reasoning": "house instrument seat"
+    },
+    {
+      "n": 5,
+      "label": "REBIS",
+      "seat": "REBIS 53",
+      "reasoning": "anchor seat"
+    },
+    {
+      "n": 6,
+      "label": "2D",
+      "seat": "DAMN 2D",
+      "reasoning": "DAMN 32, flat seat"
+    },
+    {
+      "n": 7,
+      "label": "3D",
+      "seat": "DAMN 3D",
+      "reasoning": "DAMN 32, depth seat"
+    },
+    {
+      "n": 8,
+      "label": "KNOX",
+      "seat": "KNOX 64",
+      "reasoning": "bound, unspent"
+    },
+    {
+      "n": 9,
+      "label": "VULKAN",
+      "seat": "VULKAN 81",
+      "reasoning": "graphics API seat"
+    },
+    {
+      "n": 10,
+      "label": "MALI",
+      "seat": "MALI 35",
+      "reasoning": "GPV family seat"
+    },
+    {
+      "n": 11,
+      "label": "GPV",
+      "seat": "GPV 45",
+      "reasoning": "inscriptional GPU, +1 printed"
+    }
+  ],
+  "house_colovrs": {
+    "PURPLE": 88,
+    "GOLD": 38,
+    "GREEN": 49,
+    "triad": 175,
+    "COLOVR": 85,
+    "COLOVRS": 104,
+    "font": "Lex Stellarrvm Familia v4"
+  },
+  "weighings": {
+    "KERNEL": 65,
+    "ANDROID": 65,
+    "VULKAN": 81,
+    "MALI": 35,
+    "GPV": 45,
+    "BTRUFD": 71,
+    "REBIS": 53,
+    "JANVS": 66,
+    "KNOX": 64,
+    "UART": 60,
+    "ASCII": 41,
+    "ANSI": 43,
+    "BLOOMING": 87,
+    "LOTUS": 87,
+    "MANIFEST": 87,
+    "NDK": 29,
+    "AOSP": 51
+  },
+  "reasoning": {
+    "KERNEL": "11+5+18+14+5+12=65; seat of the two lanes 7.3/7.4, weighed not assumed",
+    "ANDROID": "1+14+4+18+15+9+4=65; equals KERNEL exactly — correspondence tier",
+    "VULKAN": "22+21+12+11+1+14=81; inscriptional V already in the trade name's house dress",
+    "MALI": "13+1+12+9=35; the GPU family seat beside Vulkan",
+    "GPV": "7+16+22=45; GPU 44 +1 inscriptional V-leg, no drop, NOT longlegged",
+    "BTRUFD": "2+20+18+21+6+4=71; house instrument seat as ordered, spelling byte-exact",
+    "REBIS": "18+5+2+9+19=53; the anchor seat, heart-adjacent station",
+    "JANVS": "10+1+14+22+19=66; two-faced gate seat, inscriptional V",
+    "KNOX": "11+14+15+24=64; bounds, never accelerates; unspent",
+    "UART": "21+1+18+20=60; serial seat of the ASCII/ANSI terminal triad",
+    "ASCII": "1+19+3+9+9=41; the 7-bit seat",
+    "ANSI": "1+14+19+9=43; ASCII 41 +2, the escape-sequence seat",
+    "BLOOMING": "2+12+15+15+13+9+14+7=87; Blooming Lotus first word",
+    "LOTUS": "12+15+20+21+19=87; equals BLOOMING — the flower weighs its blooming",
+    "MANIFEST": "13+1+14+9+6+5+19+20=87; third 87 — the manifest weighs the lotus",
+    "NDK": "14+4+11=29; native seat, chamber-side",
+    "AOSP": "1+15+19+16=51; open-source seat beside Android 65"
+  },
+  "greek_isopsephy": {
+    "kernel_formal": {
+      "form": "πυρήν",
+      "value": 638,
+      "reasoning": "attested: nucleus/kernel; π80 υ400 ρ100 η8 ν50"
+    },
+    "kernel_shorthand": {
+      "form": "πυρ.",
+      "value": 580,
+      "reasoning": "CONSTRUCTED truncation+point; πυρ also='fire', collision marked"
+    },
+    "kernel_longlegged": {
+      "form": "κέρνελ",
+      "value": 210,
+      "reasoning": "CONSTRUCTED transliteration; 210 != 638, longlegged FAILS here, printed"
+    },
+    "gpv_formal": {
+      "form": "μονάδα επεξεργασίας γραφικών",
+      "value": 2320,
+      "reasoning": "graphics processing unit word-for-word"
+    },
+    "gpv_shorthand": {
+      "form": "ΓΠΥ",
+      "value": 483,
+      "reasoning": "CONSTRUCTED Greek initials; γ3 π80 υ400"
+    },
+    "gpv_longlegged": {
+      "form": "ΓΠΥ / GPV",
+      "value": 483,
+      "reasoning": "different banks (483 isopsephy vs 45 ordinal); no equality claimed"
+    }
+  },
+  "bank": "English ordinal A1Z26",
+  "tier": "correspondence",
+  "translation_tier": "CONSTRUCTED",
+  "order": [
+    "Greek",
+    "Hebrew",
+    "Arabic",
+    "Latin",
+    "Japanese",
+    "Korean",
+    "English",
+    "Spanish",
+    "French",
+    "German",
+    "Russian",
+    "Mandarin"
+  ],
+  "rtl_tongues": [
+    "Hebrew",
+    "Arabic"
+  ],
+  "rtl_verified": true,
+  "seal_asset": "~/workspace/templates/doctrine-logo.png (byte-identical house asset)",
+  "seal_sha256": "e981eea57dc6d1c6c8ab2d37eb6a0633cb366d1459257e51f28ee8da1ecdce8c",
+  "tongues": [
+    {
+      "seat": "I",
+      "tongue": "Greek",
+      "face": "LexStellarrvm-Greek.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-KERNEL7374-I-GREEK.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        "7.3",
+        "7.4",
+        "NDK",
+        "BTRUFD",
+        "REBIS",
+        "2D",
+        "3D",
+        "KNOX",
+        "VULKAN",
+        "MALI",
+        "GPV"
+      ],
+      "sha256": "4d5494d27d19fe9c5c1f97e9af33120a6138abf3f9b44cd0d8dba8745abe8ec6"
+    },
+    {
+      "seat": "II",
+      "tongue": "Hebrew",
+      "face": "LexStellarrvm-Hebrew.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-KERNEL7374-II-HEBREW.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        "7.3",
+        "7.4",
+        "NDK",
+        "BTRUFD",
+        "REBIS",
+        "2D",
+        "3D",
+        "KNOX",
+        "VULKAN",
+        "MALI",
+        "GPV"
+      ],
+      "sha256": "85d6c34e390eb21ad56f53b66d6eaf37b5326e7d20fd42d1f70b1cf1c9350bc0"
+    },
+    {
+      "seat": "III",
+      "tongue": "Arabic",
+      "face": "LexStellarrvm-Arabic.ttf",
+      "rtl": true,
+      "file": "plates/PLATE-KERNEL7374-III-ARABIC.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        "7.3",
+        "7.4",
+        "NDK",
+        "BTRUFD",
+        "REBIS",
+        "2D",
+        "3D",
+        "KNOX",
+        "VULKAN",
+        "MALI",
+        "GPV"
+      ],
+      "sha256": "1368ebbb9975613b4441063e3fb3bcaeac6808b64882869ade708002a3e1d4d5"
+    },
+    {
+      "seat": "IV",
+      "tongue": "Latin",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-KERNEL7374-IV-LATIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        "7.3",
+        "7.4",
+        "NDK",
+        "BTRUFD",
+        "REBIS",
+        "2D",
+        "3D",
+        "KNOX",
+        "VULKAN",
+        "MALI",
+        "GPV"
+      ],
+      "sha256": "9a238cd9d8fc534b5a2598ee31bd0be3ea0598626ffc47f93bc1186277262b66"
+    },
+    {
+      "seat": "V",
+      "tongue": "Japanese",
+      "face": "LexStellarrvm-Japanese.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-KERNEL7374-V-JAPANESE.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        "7.3",
+        "7.4",
+        "NDK",
+        "BTRUFD",
+        "REBIS",
+        "2D",
+        "3D",
+        "KNOX",
+        "VULKAN",
+        "MALI",
+        "GPV"
+      ],
+      "sha256": "295228ca40443b02da92becec36008340129debe1652902bba2f67eab4f54759"
+    },
+    {
+      "seat": "VI",
+      "tongue": "Korean",
+      "face": "LexStellarrvm-Korean.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-KERNEL7374-VI-KOREAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        "7.3",
+        "7.4",
+        "NDK",
+        "BTRUFD",
+        "REBIS",
+        "2D",
+        "3D",
+        "KNOX",
+        "VULKAN",
+        "MALI",
+        "GPV"
+      ],
+      "sha256": "9fe70e02e3fb79e418dba68e42097cf23ae9f05aa1f01f2849f11b6f0778c792"
+    },
+    {
+      "seat": "VII",
+      "tongue": "English",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-KERNEL7374-VII-ENGLISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        "7.3",
+        "7.4",
+        "NDK",
+        "BTRUFD",
+        "REBIS",
+        "2D",
+        "3D",
+        "KNOX",
+        "VULKAN",
+        "MALI",
+        "GPV"
+      ],
+      "sha256": "143f4e6dc0a10b128454f5e9c71f5f06f3ff5ec235c9f8057e7ac289341a3d54"
+    },
+    {
+      "seat": "VIII",
+      "tongue": "Spanish",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-KERNEL7374-VIII-SPANISH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        "7.3",
+        "7.4",
+        "NDK",
+        "BTRUFD",
+        "REBIS",
+        "2D",
+        "3D",
+        "KNOX",
+        "VULKAN",
+        "MALI",
+        "GPV"
+      ],
+      "sha256": "c991406f6a52e582678867c932ad02daed92f46201a67704899256d84b4729b7"
+    },
+    {
+      "seat": "IX",
+      "tongue": "French",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-KERNEL7374-IX-FRENCH.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        "7.3",
+        "7.4",
+        "NDK",
+        "BTRUFD",
+        "REBIS",
+        "2D",
+        "3D",
+        "KNOX",
+        "VULKAN",
+        "MALI",
+        "GPV"
+      ],
+      "sha256": "957e1637657eb26129820c0b962432ad5d05dfea69758de90e3e310da8f61e53"
+    },
+    {
+      "seat": "X",
+      "tongue": "German",
+      "face": "LexStellarrvm-Latin.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-KERNEL7374-X-GERMAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        "7.3",
+        "7.4",
+        "NDK",
+        "BTRUFD",
+        "REBIS",
+        "2D",
+        "3D",
+        "KNOX",
+        "VULKAN",
+        "MALI",
+        "GPV"
+      ],
+      "sha256": "190e1cc1a9465261a55b72fba43a4afb57c703bfc8e72b9f20d4ef100b307bcd"
+    },
+    {
+      "seat": "XI",
+      "tongue": "Russian",
+      "face": "LexStellarrvm-Cyrillic.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-KERNEL7374-XI-RUSSIAN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        "7.3",
+        "7.4",
+        "NDK",
+        "BTRUFD",
+        "REBIS",
+        "2D",
+        "3D",
+        "KNOX",
+        "VULKAN",
+        "MALI",
+        "GPV"
+      ],
+      "sha256": "1638bd91492c7fd53d7e4d4821e891a3623449a641b99cc47b09fdc2ad8b455f"
+    },
+    {
+      "seat": "XII",
+      "tongue": "Mandarin",
+      "face": "LexStellarrvm-JapaneseFull.ttf",
+      "rtl": false,
+      "file": "plates/PLATE-KERNEL7374-XII-MANDARIN.png",
+      "size": [
+        1600,
+        2000
+      ],
+      "counted_labels": [
+        "7.3",
+        "7.4",
+        "NDK",
+        "BTRUFD",
+        "REBIS",
+        "2D",
+        "3D",
+        "KNOX",
+        "VULKAN",
+        "MALI",
+        "GPV"
+      ],
+      "sha256": "0c4fb80fe61c9f1a7010eadb0539b1b96e4ac2afb1d01d5efb2c0c0f194a1fe0"
+    }
+  ],
+  "contact_sheet": {
+    "file": "plates/PLATE-KERNEL7374-TWELVE-TONGUES-CONTACT-SHEET.png",
+    "size": [
+      2000,
+      3420
+    ],
+    "grid": "3x4",
+    "sha256": "ef8ceb0058c30b55af47e267e09dc1ecc2a1531b0b1014155d7ba592b89fa793"
+  },
+  "cmap_guard": {
+    "chars_checked": 8034,
+    "missing": 0
+  }
+}

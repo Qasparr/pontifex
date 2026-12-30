@@ -1,0 +1,118 @@
+{
+  "court": "merge + olddefconfig dependency court",
+  "date": "2026-12-30",
+  "kernel_tree": "/home/hatch/workspace/avd/kernel/linux-7.3-rc5",
+  "scratch": "/tmp/house-kernel-merge-probe",
+  "toolchain": [
+    "host: x86_64",
+    "clang: /usr/local/bin/clang Ubuntu clang version 23.1.8 (++20261201074025+07d1eed783f3-1~exp1~20261201194036.104)",
+    "ld.lld: /usr/local/bin/ld.lld",
+    "gcc: /usr/bin/gcc",
+    "aarch64-linux-gnu-gcc: ABSENT",
+    "rustc: ABSENT",
+    "bindgen: ABSENT",
+    "ndk clang: /home/hatch/workspace/pqpe-ndk/ndk/android-ndk-r30/toolchains/llvm/prebuilt/linux-x86_64/bin/clang",
+    "/dev/kvm: ABSENT"
+  ],
+  "lanes": {
+    "house-7.3.fragment": {
+      "merge_exit": 0,
+      "make_olddefconfig_exit": 2,
+      "make_olddefconfig_tail": [
+        "*** The source tree is not clean, please run 'make ARCH=arm64 mrproper'",
+        "*** in /home/hatch/workspace/avd/kernel/linux-7.3-rc5",
+        "***",
+        "make[2]: *** [/home/hatch/workspace/avd/kernel/linux-7.3-rc5/Makefile:709: outputmakefile] Error 1",
+        "make[1]: *** [/home/hatch/workspace/avd/kernel/linux-7.3-rc5/Makefile:248: __sub-make] Error 2",
+        "make: *** [Makefile:248: __sub-make] Error 2"
+      ],
+      "olddefconfig_exit": 0,
+      "olddefconfig_stderr": [],
+      "requested": 245,
+      "kept": 245,
+      "dropped": [],
+      "merge_warnings": [
+        "Value of CONFIG_RFKILL is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.3.fragment:",
+        "Value of CONFIG_EXYNOS_ACPM_PROTOCOL is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.3.fragment:",
+        "Value of CONFIG_BLK_DEV_DM is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.3.fragment:",
+        "Value of CONFIG_MEDIA_SUPPORT is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.3.fragment:",
+        "Value of CONFIG_DRM is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.3.fragment:",
+        "Value of CONFIG_SOUND is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.3.fragment:",
+        "Value of CONFIG_SND is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.3.fragment:",
+        "Value of CONFIG_SND_SOC is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.3.fragment:",
+        "Value of CONFIG_USB_CONFIGFS is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.3.fragment:",
+        "Value of CONFIG_DMABUF_HEAPS_SYSTEM is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.3.fragment:",
+        "Value of CONFIG_BTRFS_FS is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.3.fragment:",
+        "Value of CONFIG_FUSE_FS is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.3.fragment:",
+        "Value of CONFIG_OVERLAY_FS is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.3.fragment:",
+        "Value of CONFIG_CRYPTO_CHACHA20 is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.3.fragment:",
+        "Value of CONFIG_FTRACE is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.3.fragment:"
+      ],
+      "olddefconfig_tail": [
+        "#",
+        "# configuration written to /tmp/house-kernel-merge-probe/7.3/resolved/.config",
+        "#"
+      ]
+    },
+    "house-7.4.fragment": {
+      "merge_exit": 0,
+      "make_olddefconfig_exit": 2,
+      "make_olddefconfig_tail": [
+        "*** The source tree is not clean, please run 'make ARCH=arm64 mrproper'",
+        "*** in /home/hatch/workspace/avd/kernel/linux-7.3-rc5",
+        "***",
+        "make[2]: *** [/home/hatch/workspace/avd/kernel/linux-7.3-rc5/Makefile:709: outputmakefile] Error 1",
+        "make[1]: *** [/home/hatch/workspace/avd/kernel/linux-7.3-rc5/Makefile:248: __sub-make] Error 2",
+        "make: *** [Makefile:248: __sub-make] Error 2"
+      ],
+      "olddefconfig_exit": 0,
+      "olddefconfig_stderr": [],
+      "requested": 246,
+      "kept": 242,
+      "dropped": [
+        {
+          "symbol": "ANDROID_BINDERFS",
+          "requested": "y",
+          "resolved": "ABSENT"
+        },
+        {
+          "symbol": "ANDROID_BINDER_DEVICES",
+          "requested": "\"binder,hwbinder,vndbinder\"",
+          "resolved": "ABSENT"
+        },
+        {
+          "symbol": "ANDROID_BINDER_IPC_RUST",
+          "requested": "y",
+          "resolved": "ABSENT"
+        },
+        {
+          "symbol": "RUST",
+          "requested": "y",
+          "resolved": "ABSENT"
+        }
+      ],
+      "merge_warnings": [
+        "Value of CONFIG_RFKILL is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.4.fragment:",
+        "Value of CONFIG_EXYNOS_ACPM_PROTOCOL is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.4.fragment:",
+        "Value of CONFIG_BLK_DEV_DM is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.4.fragment:",
+        "Value of CONFIG_MEDIA_SUPPORT is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.4.fragment:",
+        "Value of CONFIG_DRM is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.4.fragment:",
+        "Value of CONFIG_SOUND is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.4.fragment:",
+        "Value of CONFIG_SND is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.4.fragment:",
+        "Value of CONFIG_SND_SOC is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.4.fragment:",
+        "Value of CONFIG_USB_CONFIGFS is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.4.fragment:",
+        "Value of CONFIG_DMABUF_HEAPS_SYSTEM is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.4.fragment:",
+        "Value of CONFIG_BTRFS_FS is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.4.fragment:",
+        "Value of CONFIG_FUSE_FS is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.4.fragment:",
+        "Value of CONFIG_OVERLAY_FS is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.4.fragment:",
+        "Value of CONFIG_CRYPTO_CHACHA20 is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.4.fragment:",
+        "Value of CONFIG_FTRACE is redefined by fragment /home/hatch/workspace/pontifex/research/kernel-73-74-android17-ndk-2026-12-30/kernel/house-7.4.fragment:"
+      ],
+      "olddefconfig_tail": [
+        "#",
+        "# configuration written to /tmp/house-kernel-merge-probe/7.4/resolved/.config",
+        "#"
+      ]
+    }
+  }
+}

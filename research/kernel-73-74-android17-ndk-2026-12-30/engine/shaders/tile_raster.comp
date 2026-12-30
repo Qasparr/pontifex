@@ -1,0 +1,69 @@
+// 93
+// SLICE B — TILE RASTER COMPUTE SHADER (Vulkan / Mali-GPV seat)
+// XXX day of December, Dies Mercurii, Sol in Capricorn, Anno V:xii e.n. (2026 e.v.)
+// Authorship attributed exclusively to Johnathan 'Qasparr' Monroe
+// (Greek, -ARR, All Rights Reserved, Without Prejudice)
+// Scientific Illuminism — Method of Science, Aim of Religion
+// All Rights Reserved without Prejudice.
+// Under the Authority of the Living Man, standing in his Reservation.
+// EE-ARR-FR 1.2 — Free to Learn, Visible Credit, Billions Clause
+// SPDX: LicenseRef-EE-ARR-FR-1.2
+// MECHANISM: one 16x16 workgroup (256 invocations, inside the 512 floor)
+//   rasterizes one screen tile: each invocation owns one cell, walks the
+//   triangle list, edge-function tests the cell centre, keeps nearest
+//   depth, and writes glyph+truecolor packed exactly as the CPU reference
+//   framebuffer dresses it — the shader must match the chamber cell-for-
+//   cell, or the court fails it. Compiled with NDK glslc, spirv-val courted.
+// DOCTRINE: hardware acceleration is Vulkan userspace only; Knox is a
+//   boundary, never a renderer. Runtime is device-gated, printed honest.
+// 93 — Live, Love, and let Love, Live.
+#version 450
+
+layout(local_size_x = 16, local_size_y = 16) in;
+
+struct Tri {
+    vec2 a; vec2 b; vec2 c;      // screen-space cell coordinates
+    float da; float db; float dc; // depths at vertices
+    uint rgba;                    // packed truecolor fg
+    uint glyph;                   // CP437 byte in low 8 bits
+    uint pad0; uint pad1;
+};
+layout(std430, binding = 0) readonly buffer Tris { Tri tris[]; };
+layout(std430, binding = 1) writeonly buffer Cells { uvec2 cells[]; };
+// cells[i] = (glyph | rgba<<8 packed low, depth bits) — see CPU Cell dress.
+layout(push_constant) uniform Push {
+    uint tri_count;
+    uint fb_width;
+    uint fb_height;
+    uint tile_x;   // tile origin in cells
+    uint tile_y;
+} pc;
+
+void main() {
+    uint x = pc.tile_x + gl_LocalInvocationID.x;
+    uint y = pc.tile_y + gl_LocalInvocationID.y;
+    if (x >= pc.fb_width || y >= pc.fb_height) return;
+    vec2 p = vec2(float(x) + 0.5, float(y) + 0.5);
+    float best_depth = 1e30;
+    uint best_glyph = 32u;        // space
+    uint best_rgba = 0xFFFFFFFFu; // white on black, CPU clear dress
+    for (uint i = 0u; i < pc.tri_count; ++i) {
+        Tri t = tris[i];
+        float area = (t.b.x - t.a.x) * (t.c.y - t.a.y)
+                   - (t.b.y - t.a.y) * (t.c.x - t.a.x);
+        if (area == 0.0) continue;
+        float w0 = ((t.b.x - p.x) * (t.c.y - p.y)
+                  - (t.b.y - p.y) * (t.c.x - p.x)) / area;
+        float w1 = ((t.c.x - p.x) * (t.a.y - p.y)
+                  - (t.c.y - p.y) * (t.a.x - p.x)) / area;
+        float w2 = 1.0 - w0 - w1;
+        if (w0 < 0.0 || w1 < 0.0 || w2 < 0.0) continue;
+        float d = w0 * t.da + w1 * t.db + w2 * t.dc;
+        if (d > best_depth) continue;   // nearer wins; equal keeps first
+        best_depth = d;
+        best_glyph = t.glyph & 0xFFu;
+        best_rgba = t.rgba;
+    }
+    cells[y * pc.fb_width + x] =
+        uvec2(best_glyph | (best_rgba << 8), floatBitsToUint(best_depth));
+}

@@ -1,0 +1,231 @@
+{
+ "sealed": "2026-12-30",
+ "files": [
+  {
+   "path": "ANNOUNCEMENT-STAGED.md",
+   "sha256": "2b275bb08c1595711e9c2c4961f113adede14784c1748b1e0da396dd67b5463d",
+   "bytes": 2483
+  },
+  {
+   "path": "MAGVS-TEACHERS-REVISION.md",
+   "sha256": "7aa021d428b42b4ea92df9c68d7a84c1186a17ab0a0da99bb5589c8cf584311f",
+   "bytes": 15798
+  },
+  {
+   "path": "MAGVS-TEACHERS-REVISION.pdf",
+   "sha256": "9b9d492e9c94593cb04d61ccd3f424be9addeacdd1ac1c210844444550a2afcd",
+   "bytes": 2337320
+  },
+  {
+   "path": "build_magvs_pdf.py",
+   "sha256": "febbeecb772b9f45d9c44e4e6e3e5bd9b68db5773b0555b99d4827112772c3f7",
+   "bytes": 4445
+  },
+  {
+   "path": "weighings.json",
+   "sha256": "2a762d05794b22d01d2fa68f8daf2fd72f0fbb72c3e589cce99468d509e9883b",
+   "bytes": 4333
+  },
+  {
+   "path": "engine/CMakeLists.txt",
+   "sha256": "c6c2c229d8090632ea6d7e75b88dc9b3a12057797fd0a947ad22884623193670",
+   "bytes": 2436
+  },
+  {
+   "path": "engine/README.md",
+   "sha256": "2b32a0b978f8a79b941f9b6722aa9ce862ae8cb7d1256d10eb8752240f760a5b",
+   "bytes": 5114
+  },
+  {
+   "path": "engine/include/btrufd.hpp",
+   "sha256": "fac2a2778e963ebd3b992f3cde01b957a71cc866c1478f8a97865493d277de49",
+   "bytes": 6275
+  },
+  {
+   "path": "engine/include/common.hpp",
+   "sha256": "18084c8ac73d433d17f170828c64ef150205c6a316ee01d2fe4ec53e571334aa",
+   "bytes": 6498
+  },
+  {
+   "path": "engine/include/engine.hpp",
+   "sha256": "e15f8773d22e5426964adff99796ec3645f7859ddcd6f8db796591cff24eaf31",
+   "bytes": 1048
+  },
+  {
+   "path": "engine/include/framebuffer.hpp",
+   "sha256": "a088309ac06d68e2bdc73f7f420a5379b45813940808cbc19898f8395cca0410",
+   "bytes": 13276
+  },
+  {
+   "path": "engine/include/knox_gate.hpp",
+   "sha256": "904fbd96fc74b081970491acc28349b63ad53e5874f4c772699c63d0f2ec59b2",
+   "bytes": 4012
+  },
+  {
+   "path": "engine/include/rebis.hpp",
+   "sha256": "d71be55219b6fe502f833f44f82444d397862f62c7f5a28ee03af4e13d7d0490",
+   "bytes": 3890
+  },
+  {
+   "path": "engine/include/vulkan_probe.hpp",
+   "sha256": "a8c421d4ae4b9604b329be1aa71ae5590754e8e5c5a1899b77942a8a84eafb06",
+   "bytes": 7106
+  },
+  {
+   "path": "engine/src/engine.cpp",
+   "sha256": "05d16da9c7c72b8e6a8d6dd58ce8f8abfddc9a9c3ce495a42d0d768e91694612",
+   "bytes": 1169
+  },
+  {
+   "path": "engine/tests/test_engine.cpp",
+   "sha256": "2f53b2a925b8033807fe11608a18984a22e682022f0b8cf09067ec2a9d59ec3e",
+   "bytes": 10759
+  },
+  {
+   "path": "engine/shaders/parallel_sum.comp",
+   "sha256": "8140b9dd067a90af87056f700fc810729e539092bb502c6250b6235d0b888dca",
+   "bytes": 1725
+  },
+  {
+   "path": "engine/shaders/parallel_sum.spv",
+   "sha256": "3ca9e3b11d6fc4eaf2c78f6b8a6e3075666df271d9112a593861d10c4bf10e99",
+   "bytes": 1888
+  },
+  {
+   "path": "engine/shaders/tile_raster.comp",
+   "sha256": "14e3330c2037c144164ca5f9752254abf99e85142db80bdb32f72ecf604efd34",
+   "bytes": 3140
+  },
+  {
+   "path": "engine/shaders/tile_raster.spv",
+   "sha256": "ae9d34635a639d126100e855370ae5d130b2972e0be7d2690a00efdba98ca58c",
+   "bytes": 3984
+  },
+  {
+   "path": "engine/tools/probe_main.cpp",
+   "sha256": "d18fc1cb5afffc5d5a40f0041d153cced03f00790d0280f1497e4baa6a366125",
+   "bytes": 1968
+  },
+  {
+   "path": "plates/PLATE-KERNEL7374-I-GREEK.png",
+   "sha256": "4d5494d27d19fe9c5c1f97e9af33120a6138abf3f9b44cd0d8dba8745abe8ec6",
+   "bytes": 325854
+  },
+  {
+   "path": "plates/PLATE-KERNEL7374-II-HEBREW.png",
+   "sha256": "85d6c34e390eb21ad56f53b66d6eaf37b5326e7d20fd42d1f70b1cf1c9350bc0",
+   "bytes": 315054
+  },
+  {
+   "path": "plates/PLATE-KERNEL7374-III-ARABIC.png",
+   "sha256": "1368ebbb9975613b4441063e3fb3bcaeac6808b64882869ade708002a3e1d4d5",
+   "bytes": 316887
+  },
+  {
+   "path": "plates/PLATE-KERNEL7374-IV-LATIN.png",
+   "sha256": "9a238cd9d8fc534b5a2598ee31bd0be3ea0598626ffc47f93bc1186277262b66",
+   "bytes": 315929
+  },
+  {
+   "path": "plates/PLATE-KERNEL7374-IX-FRENCH.png",
+   "sha256": "957e1637657eb26129820c0b962432ad5d05dfea69758de90e3e310da8f61e53",
+   "bytes": 319724
+  },
+  {
+   "path": "plates/PLATE-KERNEL7374-TWELVE-TONGUES-CONTACT-SHEET.png",
+   "sha256": "ef8ceb0058c30b55af47e267e09dc1ecc2a1531b0b1014155d7ba592b89fa793",
+   "bytes": 1195593
+  },
+  {
+   "path": "plates/PLATE-KERNEL7374-V-JAPANESE.png",
+   "sha256": "295228ca40443b02da92becec36008340129debe1652902bba2f67eab4f54759",
+   "bytes": 330636
+  },
+  {
+   "path": "plates/PLATE-KERNEL7374-VI-KOREAN.png",
+   "sha256": "9fe70e02e3fb79e418dba68e42097cf23ae9f05aa1f01f2849f11b6f0778c792",
+   "bytes": 314906
+  },
+  {
+   "path": "plates/PLATE-KERNEL7374-VII-ENGLISH.png",
+   "sha256": "143f4e6dc0a10b128454f5e9c71f5f06f3ff5ec235c9f8057e7ac289341a3d54",
+   "bytes": 321833
+  },
+  {
+   "path": "plates/PLATE-KERNEL7374-VIII-SPANISH.png",
+   "sha256": "c991406f6a52e582678867c932ad02daed92f46201a67704899256d84b4729b7",
+   "bytes": 317547
+  },
+  {
+   "path": "plates/PLATE-KERNEL7374-X-GERMAN.png",
+   "sha256": "190e1cc1a9465261a55b72fba43a4afb57c703bfc8e72b9f20d4ef100b307bcd",
+   "bytes": 321475
+  },
+  {
+   "path": "plates/PLATE-KERNEL7374-XI-RUSSIAN.png",
+   "sha256": "1638bd91492c7fd53d7e4d4821e891a3623449a641b99cc47b09fdc2ad8b455f",
+   "bytes": 317328
+  },
+  {
+   "path": "plates/PLATE-KERNEL7374-XII-MANDARIN.png",
+   "sha256": "0c4fb80fe61c9f1a7010eadb0539b1b96e4ac2afb1d01d5efb2c0c0f194a1fe0",
+   "bytes": 321333
+  },
+  {
+   "path": "plates/SEAL-MANIFEST.json",
+   "sha256": "129b0c1cb7c997b561cfd07420c168ff1c09f22020194f672b64fafb16ef3364",
+   "bytes": 11588
+  },
+  {
+   "path": "plates/build_plates_twelve.py",
+   "sha256": "4539e1b4d61442d9a23caf74baaef95b8f94d2e37b3387947a3afa55a2266492",
+   "bytes": 21007
+  },
+  {
+   "path": "kernel/KERNEL-LANES.md",
+   "sha256": "7cf3c20ca0c2c8e2c24a029734f1d714ffa07bcf0dd978ecab188a5e09fea12d",
+   "bytes": 29337
+  },
+  {
+   "path": "kernel/house-7.3.fragment",
+   "sha256": "22fbd93eb6f4c5eaa0c3068064c0ac3c9e452a6abce47cd9727613d95a83eedb",
+   "bytes": 13153
+  },
+  {
+   "path": "kernel/house-7.4.fragment",
+   "sha256": "7feb4e2d3b78ab57e9b7b9ff1c294b61852df3aaa8aecde32f265fe6688bfb9e",
+   "bytes": 13822
+  },
+  {
+   "path": "kernel/merge-proof.json",
+   "sha256": "a1c62d27260c6d2dc3c3ab754c8dbfcba6c778ce8c050299e308651a45e6dd8a",
+   "bytes": 7962
+  },
+  {
+   "path": "kernel/merge-proof.md",
+   "sha256": "5f0e6b975946902e63ac3ea0432aabe6c1c5ad20017a4440687be5898337be6f",
+   "bytes": 6489
+  },
+  {
+   "path": "kernel/merge_probe.sh",
+   "sha256": "0e73e3acd277ff813c14329b3b38a42cae7d8c4e6f0b2f213d0364cadfde2671",
+   "bytes": 9912
+  },
+  {
+   "path": "kernel/verify-proof.json",
+   "sha256": "a4d055eb65ad94768486a79c530c666edfde039a1c742c8f5ab37c848e314faf",
+   "bytes": 102322
+  },
+  {
+   "path": "kernel/verify-proof.md",
+   "sha256": "c9c8cd19c2dad84d53b3bd4143af2eb1a33b6fc19d6d2b5f65245bacd3ea99a4",
+   "bytes": 1324
+  },
+  {
+   "path": "kernel/verify_fragments.py",
+   "sha256": "f3d1eab2e6c6a2c128db682c52caa1b2b96cae8a3b8b6f8e6f4337ff74093625",
+   "bytes": 8590
+  }
+ ],
+ "count": 45
+}

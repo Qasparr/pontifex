@@ -1,0 +1,39 @@
+// 93
+// SLICE B — PARALLEL SUM COMPUTE SHADER (int64 accumulator seat)
+// XXX day of December, Dies Mercurii, Sol in Capricorn, Anno V:xii e.n. (2026 e.v.)
+// Authorship attributed exclusively to Johnathan 'Qasparr' Monroe
+// (Greek, -ARR, All Rights Reserved, Without Prejudice)
+// Scientific Illuminism — Method of Science, Aim of Religion
+// All Rights Reserved without Prejudice.
+// Under the Authority of the Living Man, standing in his Reservation.
+// EE-ARR-FR 1.2 — Free to Learn, Visible Credit, Billions Clause
+// SPDX: LicenseRef-EE-ARR-FR-1.2
+// MECHANISM: 512-invocation workgroup (the house floor itself) reduces a
+//   uint64 array through shared memory; this is the seat that makes
+//   shaderInt64 a floor feature rather than a wish. Deterministic tree
+//   reduction: same input, same sum, every dispatch.
+// DOCTRINE: a floor feature named without its seat is a claim; this shader
+//   is the seat. Runtime device-gated; chamber courts compile+validate.
+// 93 — Live, Love, and let Love, Live.
+#version 450
+#extension GL_ARB_gpu_shader_int64 : require
+
+layout(local_size_x = 512) in;
+
+layout(std430, binding = 0) readonly buffer In { uint64_t data[]; };
+layout(std430, binding = 1) writeonly buffer Out { uint64_t partials[]; };
+layout(push_constant) uniform Push { uint count; } pc;
+
+shared uint64_t scratch[512];
+
+void main() {
+    uint tid = gl_LocalInvocationID.x;
+    uint gid = gl_GlobalInvocationID.x;
+    scratch[tid] = (gid < pc.count) ? data[gid] : uint64_t(0);
+    barrier();
+    for (uint stride = 256u; stride > 0u; stride >>= 1) {
+        if (tid < stride) scratch[tid] += scratch[tid + stride];
+        barrier();
+    }
+    if (tid == 0u) partials[gl_WorkGroupID.x] = scratch[0];
+}

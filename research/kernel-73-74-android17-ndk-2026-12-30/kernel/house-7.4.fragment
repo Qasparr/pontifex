@@ -1,0 +1,403 @@
+# house-7.4.fragment - Linux 7.4 mainline lane (delta seats pending)
+# A Scientific Illuminist config fragment of the Enclave kernel lanes.
+# Authorship attributed exclusively to Johnathan 'Qasparr' Monroe
+# (Greek, -ARR, All Rights Reserved, Without Prejudice)
+# XXX day of December, Dies Mercurii, Sol in Capricorn, Anno V:xii e.n. (2026 e.v.)
+# Classification: Enterprise - Educational - Research & Development
+# Method of Science, Aim of Religion.  93
+#
+# All Rights Reserved without Prejudice.
+# Under the Authority of the Living Man, standing in his Reservation.
+# EE-ARR-FR 1.2 - Free to Learn, Visible Credit, Billions Clause
+# SPDX: LicenseRef-EE-ARR-FR-1.2
+# (EE-ARR-FR header seated 2026-11-29; '#' prefix is the fragment's
+#  comment dress so Kconfig can read the file - words unchanged.)
+#
+# Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All
+# Rights Reserved, Without Prejudice. Right of claim hereby reserved and
+# coined under the authority of the Living Man.
+#
+# CHAMBER BOUNDARY (HARD): QEMU virt / AVD / protected-VM guest seat only.
+# SM-S166V (locked Verizon Galaxy A16) excluded by construction; Knox
+# unspent; no flash, no root, no boot claim on the handset is made or
+# implied by this fragment. Desk VM is x86_64 with no /dev/kvm.
+# NDK r30 builds userspace native code only - it does not build this
+# kernel and does not build platform HAL services (sealed spec truth).
+#
+# Inputs: arch/arm64/configs/defconfig + this fragment, merged by
+#   scripts/kconfig/merge_config.sh, then olddefconfig.
+# Processes: merge -> olddefconfig -> dropped-symbol audit (verify script).
+# Outputs: a .config whose every requested symbol is accounted for.
+# Tolerances: zero silently-dropped symbols; a drop prints with its
+#   reasoning, proof, and lift, or it stands as an objection, not a fail.
+
+
+# --- Android Binder - 7.4 mainline lane: Rust Binder sole seat ---
+# Web-verified 2026-12-30 (parent handoff): Linux 7.4 removed the C
+# Binder; Rust Binder is the sole implementation. No 7.4 tree is on
+# this desk, so every delta seat below is SOURCE-VERIFICATION-
+# PENDING: the symbol names are the 7.3-rc5 names carried forward as
+# the hypothesis to verify against 7.4 source when it lands.
+# ANDROID_BINDER_IPC is deliberately NOT listed - if 7.4 source
+# still carries it, that is a finding against the web claim, to be
+# printed, not silently seated. BINDERFS dependency in 7.4 is
+# unknown (7.3 ties it to the C driver) - pending seat, same law.
+# RUST=y additionally requires a rustc+bindgen toolchain the desk
+# does not have today (probed absent) - lift named in KERNEL-LANES.md.
+# SEAT-PENDING-7.4: CONFIG_RUST (source-verification-pending, no 7.4 tree on desk)
+CONFIG_RUST=y
+# SEAT-PENDING-7.4: CONFIG_ANDROID_BINDER_IPC_RUST (source-verification-pending, no 7.4 tree on desk)
+CONFIG_ANDROID_BINDER_IPC_RUST=y
+# SEAT-PENDING-7.4: CONFIG_ANDROID_BINDERFS (source-verification-pending, no 7.4 tree on desk)
+CONFIG_ANDROID_BINDERFS=y
+# SEAT-PENDING-7.4: CONFIG_ANDROID_BINDER_DEVICES (source-verification-pending, no 7.4 tree on desk)
+CONFIG_ANDROID_BINDER_DEVICES="binder,hwbinder,vndbinder"
+
+# --- arm64 base ---
+# The chamber is arm64 (QEMU virt, AVD); SVE/pointer-auth/BTI are the
+# ARMv9 substrate seats, harmless where the guest CPU lacks them.
+CONFIG_ARM64=y
+CONFIG_MMU=y
+CONFIG_ARM64_SVE=y
+CONFIG_ARM64_PTR_AUTH=y
+CONFIG_ARM64_BTI=y
+CONFIG_RANDOMIZE_BASE=y
+
+# --- namespaces, cgroups, seccomp - the Android process model ---
+# Android isolates apps by uid + SELinux + seccomp-bpf inside cgroups;
+# without these seats init and zygote have no floor to stand on.
+CONFIG_NAMESPACES=y
+CONFIG_UTS_NS=y
+CONFIG_IPC_NS=y
+CONFIG_USER_NS=y
+CONFIG_PID_NS=y
+CONFIG_NET_NS=y
+CONFIG_CGROUPS=y
+CONFIG_MEMCG=y
+CONFIG_CGROUP_FREEZER=y
+CONFIG_CPUSETS=y
+CONFIG_CGROUP_SCHED=y
+CONFIG_CGROUP_PIDS=y
+CONFIG_CGROUP_BPF=y
+CONFIG_BLK_CGROUP=y
+CONFIG_SECCOMP=y
+CONFIG_SECCOMP_FILTER=y
+CONFIG_PSI=y
+
+# --- BPF - Android's traffic, cgroup and LSM hooks ride eBPF ---
+# BPF_SYSCALL + JIT is the AOSP floor (netd, lmkd-adjacent hooks);
+# ALWAYS_ON removes the interpreter seat from the attack surface.
+CONFIG_BPF=y
+CONFIG_BPF_SYSCALL=y
+CONFIG_BPF_JIT=y
+CONFIG_BPF_JIT_ALWAYS_ON=y
+CONFIG_BPF_LSM=y
+
+# --- io_uring + NTSYNC - the two modern syscall seats ---
+# io_uring is the async I/O road for the house engine and BTRUFD
+# tooling; NTSYNC is the NT sync-primitive seat (Wine/Proton-class
+# workloads and sync-object research), tristate upstream, built-in here
+# so the chamber needs no module load to prove it.
+CONFIG_IO_URING=y
+CONFIG_NTSYNC=y
+
+# --- SELinux + audit + integrity - Android's mandatory floor ---
+# AOSP17/API37 policy assumes SELinux enforcing with audit; LSM list
+# is ordered explicitly so selinux and bpf both seat, nothing implicit.
+# SECURITY_SELINUX_DISABLE and DEFAULT_SECURITY_SELINUX do NOT exist
+# in 7.3-rc5 (verified absent) and are therefore not listed.
+CONFIG_AUDIT=y
+CONFIG_SECURITY=y
+CONFIG_SECURITY_NETWORK=y
+CONFIG_SECURITY_SELINUX=y
+CONFIG_SECURITY_SELINUX_BOOTPARAM=y
+CONFIG_SECURITYFS=y
+CONFIG_SECURITY_YAMA=y
+CONFIG_SECURITY_LANDLOCK=y
+CONFIG_LSM="landlock,lockdown,yama,selinux,bpf"
+CONFIG_INTEGRITY=y
+CONFIG_IMA=y
+CONFIG_EVM=y
+CONFIG_KEYS=y
+CONFIG_SYSTEM_TRUSTED_KEYRING=y
+
+# --- filesystems - BTRUFD root, Android data, read-only system ---
+# BTRFS=y (built-in, never =m): the rootfs must mount before any
+# module can load - this is the BTRUFD seat. F2FS is Android /data's
+# native tongue; EROFS is the compressed read-only system/vendor
+# seat; overlay carries the chamber's writable-over-readonly work.
+# EXT4/VFAT stay for interchange images. FS_ENCRYPTION is fscrypt
+# (the FSCRYPT symbol does not exist in 7.3-rc5; verified absent).
+CONFIG_BTRFS_FS=y
+CONFIG_BTRFS_FS_POSIX_ACL=y
+CONFIG_F2FS_FS=y
+CONFIG_F2FS_FS_XATTR=y
+CONFIG_F2FS_FS_POSIX_ACL=y
+CONFIG_F2FS_FS_SECURITY=y
+CONFIG_F2FS_FS_COMPRESSION=y
+CONFIG_F2FS_STAT_FS=y
+CONFIG_EROFS_FS=y
+CONFIG_EROFS_FS_XATTR=y
+CONFIG_EROFS_FS_POSIX_ACL=y
+CONFIG_EROFS_FS_SECURITY=y
+CONFIG_EROFS_FS_ZIP=y
+CONFIG_EROFS_FS_ZIP_ZSTD=y
+CONFIG_OVERLAY_FS=y
+CONFIG_OVERLAY_FS_REDIRECT_DIR=y
+CONFIG_OVERLAY_FS_INDEX=y
+CONFIG_OVERLAY_FS_XINO_AUTO=y
+CONFIG_EXT4_FS=y
+CONFIG_EXT4_FS_POSIX_ACL=y
+CONFIG_EXT4_FS_SECURITY=y
+CONFIG_VFAT_FS=y
+CONFIG_TMPFS=y
+CONFIG_TMPFS_XATTR=y
+CONFIG_TMPFS_POSIX_ACL=y
+CONFIG_SQUASHFS=y
+CONFIG_FUSE_FS=y
+CONFIG_VIRTIO_FS=y
+CONFIG_FS_ENCRYPTION=y
+CONFIG_FS_VERITY=y
+CONFIG_MEMFD_CREATE=y
+CONFIG_PROC_FS=y
+CONFIG_SYSFS=y
+CONFIG_DEVTMPFS=y
+CONFIG_DEVTMPFS_MOUNT=y
+CONFIG_DEBUG_FS=y
+
+# --- device-mapper - dm-crypt, dm-verity, snapshots ---
+# Android verified boot is dm-verity (+FEC) over the system seat;
+# dm-crypt carries file/metadata encryption under fscrypt; snapshot
+# is the virtual A/B road. All built-in: they sit on the boot path.
+CONFIG_BLK_DEV_DM=y
+CONFIG_DM_BUFIO=y
+CONFIG_DM_CRYPT=y
+CONFIG_DM_VERITY=y
+CONFIG_DM_VERITY_FEC=y
+CONFIG_DM_SNAPSHOT=y
+CONFIG_DM_UEVENT=y
+CONFIG_DM_INTEGRITY=y
+CONFIG_BLK_DEV_LOOP=y
+CONFIG_BLK_DEV_INITRD=y
+CONFIG_RD_ZSTD=y
+CONFIG_RD_XZ=y
+CONFIG_RD_GZIP=y
+
+# --- crypto API floor ---
+# dm-crypt/fscrypt/verity name these algorithms; generic seats here,
+# arm64 CE acceleration selects itself where the guest offers it.
+CONFIG_CRYPTO=y
+CONFIG_CRYPTO_AES=y
+CONFIG_CRYPTO_XTS=y
+CONFIG_CRYPTO_SHA256=y
+CONFIG_CRYPTO_SHA512=y
+CONFIG_CRYPTO_GCM=y
+CONFIG_CRYPTO_CHACHA20=y
+# CRYPTO_USER_API itself is promptless (driven by children; a direct
+# =y request fell to =m in the merge court) - seat the AF_ALG children:
+CONFIG_CRYPTO_USER_API_HASH=y
+CONFIG_CRYPTO_USER_API_SKCIPHER=y
+CONFIG_CRYPTO_USER_API_AEAD=y
+
+# --- virtio + vsock - the chamber's only hardware truth ---
+# QEMU virt presents virtio-pci/mmio; vsock is the host<->guest
+# control road (the REBIS/AVF lair seat). VIRTIO_FS pairs with the
+# filesystem seat above for host-shared trees.
+CONFIG_VIRTIO_MENU=y
+CONFIG_VIRTIO=y
+CONFIG_VIRTIO_PCI=y
+CONFIG_VIRTIO_MMIO=y
+CONFIG_VIRTIO_BLK=y
+CONFIG_VIRTIO_NET=y
+CONFIG_VIRTIO_CONSOLE=y
+CONFIG_VIRTIO_BALLOON=y
+CONFIG_VIRTIO_INPUT=y
+# LIBNVDIMM: VIRTIO_PMEM depends on it (merge-court finding 2026-12-30)
+CONFIG_LIBNVDIMM=y
+CONFIG_VIRTIO_PMEM=y
+CONFIG_HW_RANDOM_VIRTIO=y
+CONFIG_VSOCKETS=y
+CONFIG_VIRTIO_VSOCKETS=y
+CONFIG_VSOCKETS_DIAG=y
+CONFIG_PCI=y
+CONFIG_PCI_HOST_GENERIC=y
+CONFIG_OF=y
+CONFIG_ACPI=y
+CONFIG_IOMMU_SUPPORT=y
+CONFIG_VIRTIO_IOMMU=y
+
+# --- DRM - virtio-gpu in chamber, Mali seats forward ---
+# DRM_VIRTIO_GPU=y is the chamber display (QEMU virtio-gpu, the
+# ASCII/ANSI/UART 2D+3D engine's first canvas). DRM_PANFROST=m and
+# DRM_PANTHOR=m are the Mali GPV (inscriptional GPU) forward seats:
+# Panfrost is the Midgard/Bifrost driver, Panthor the CSF driver;
+# Exynos 1330's Mali-G68 (Valhall) coverage is NOT claimed here -
+# upstream Panfrost GLES / PanVK Vulkan standing is recorded in
+# KERNEL-LANES.md, and the vendor kbase blob road stays separate.
+# Modules, not built-in: GPU kernel driver and userspace blob are a
+# matched pair, swapped together, never baked into the boot seat.
+CONFIG_DRM=y
+CONFIG_DRM_VIRTIO_GPU=y
+CONFIG_DRM_VIRTIO_GPU_KMS=y
+CONFIG_DRM_SIMPLEDRM=y
+CONFIG_DRM_FBDEV_EMULATION=y
+CONFIG_DRM_PANFROST=m
+CONFIG_DRM_PANTHOR=m
+CONFIG_FB=y
+CONFIG_FRAMEBUFFER_CONSOLE=y
+CONFIG_VT=y
+CONFIG_VT_CONSOLE=y
+
+# --- UART serial - the first light and the last witness ---
+# PL011 is QEMU virt's ttyAMA0; 8250 covers the PCI serial seat;
+# SERIAL_SAMSUNG is the Exynos UART forward seat (tier-0 console on
+# any future bare-metal lane). Earlycon so the kernel speaks before
+# drivers load - the UART engine's kernel half.
+CONFIG_TTY=y
+CONFIG_SERIAL_EARLYCON=y
+CONFIG_ARM_AMBA=y
+CONFIG_SERIAL_AMBA_PL011=y
+CONFIG_SERIAL_AMBA_PL011_CONSOLE=y
+CONFIG_SERIAL_8250=y
+CONFIG_SERIAL_8250_CONSOLE=y
+CONFIG_SERIAL_8250_DW=y
+CONFIG_SERIAL_SAMSUNG=y
+CONFIG_SERIAL_SAMSUNG_CONSOLE=y
+CONFIG_RTC_DRV_PL031=y
+
+# --- USB gadget / configfs - the device-side road ---
+# Android's USB gadget (adb, MTP, mass-storage, FunctionFS) is
+# configfs-composed; DWC2/DWC3 are the SoC controller forward seats.
+# Host side XHCI/EHCI/storage for chamber passthrough images.
+CONFIG_USB=y
+CONFIG_USB_SUPPORT=y
+CONFIG_USB_GADGET=y
+CONFIG_USB_CONFIGFS=y
+CONFIG_USB_CONFIGFS_MASS_STORAGE=y
+CONFIG_USB_CONFIGFS_SERIAL=y
+CONFIG_USB_CONFIGFS_ACM=y
+CONFIG_USB_CONFIGFS_NCM=y
+CONFIG_USB_CONFIGFS_RNDIS=y
+CONFIG_USB_CONFIGFS_F_FS=y
+CONFIG_USB_F_FS=y
+CONFIG_USB_DWC2=y
+CONFIG_USB_DWC3=y
+CONFIG_USB_DWC3_GADGET=y
+CONFIG_USB_XHCI_HCD=y
+CONFIG_USB_EHCI_HCD=y
+CONFIG_USB_STORAGE=y
+
+# --- Exynos forward seats - tier-0 names that exist upstream ---
+# Only symbols verified present in 7.3-rc5 are listed. There is NO
+# CLK_SAMSUNG_EXYNOS1330, NO DRM_SAMSUNG, NO UFS_EXYNOS in this tree
+# (verified absent): Exynos 1330 clock/display/UFS seats are vendor
+# forward-port work, recorded as terminal remainder, not wished in.
+# ARCH_EXYNOS + Samsung pinctrl/clock-common + DRM_EXYNOS + ACPM are
+# the upstream anchors the forward port builds between.
+CONFIG_ARCH_EXYNOS=y
+CONFIG_COMMON_CLK_SAMSUNG=y
+CONFIG_PINCTRL_SAMSUNG=y
+CONFIG_PINCTRL_EXYNOS=y
+CONFIG_PINCTRL_EXYNOS_ARM64=y
+CONFIG_DRM_EXYNOS=m
+CONFIG_EXYNOS_ACPM_PROTOCOL=y
+CONFIG_ARM_SMMU=y
+CONFIG_ARM_SMMU_V3=y
+CONFIG_SCSI=y
+CONFIG_SCSI_UFSHCD=y
+CONFIG_SCSI_UFSHCD_PLATFORM=y
+CONFIG_MMC=y
+CONFIG_MMC_BLOCK=y
+CONFIG_BLK_DEV_SD=y
+
+# --- dma-buf / sync - the Android graphics buffer road ---
+# SYNC_FILE + dma-buf heaps + udmabuf are the gralloc/HWC substrate;
+# ASHMEM and ION do NOT exist in 7.3-rc5 (verified absent - memfd
+# replaced ashmem upstream); listing them would be a false seat.
+CONFIG_SYNC_FILE=y
+CONFIG_SW_SYNC=y
+CONFIG_UDMABUF=y
+CONFIG_DMABUF_HEAPS=y
+CONFIG_DMABUF_HEAPS_SYSTEM=y
+
+# --- modules, hardening, observability ---
+# Signed modules only (matched-pair driver discipline); IKCONFIG so
+# the running kernel can testify to its own config; stack protector
+# + fortify + strict RWX are the cheap seats that never come out.
+CONFIG_MODULES=y
+CONFIG_MODULE_UNLOAD=y
+CONFIG_MODULE_SIG=y
+CONFIG_MODULE_SIG_ALL=y
+CONFIG_MODULE_SIG_SHA256=y
+CONFIG_IKCONFIG=y
+CONFIG_IKCONFIG_PROC=y
+CONFIG_KALLSYMS=y
+CONFIG_STACKPROTECTOR_STRONG=y
+CONFIG_FORTIFY_SOURCE=y
+CONFIG_STRICT_KERNEL_RWX=y
+CONFIG_STRICT_MODULE_RWX=y
+CONFIG_INIT_ON_ALLOC_DEFAULT_ON=y
+CONFIG_INIT_ON_FREE_DEFAULT_ON=y
+CONFIG_HARDENED_USERCOPY=y
+CONFIG_SLAB_FREELIST_RANDOM=y
+CONFIG_SLAB_FREELIST_HARDENED=y
+CONFIG_SHUFFLE_PAGE_ALLOCATOR=y
+CONFIG_PERF_EVENTS=y
+CONFIG_FTRACE=y
+CONFIG_KPROBES=y
+CONFIG_UPROBES=y
+CONFIG_FW_LOADER=y
+CONFIG_ZRAM=y
+CONFIG_ZSMALLOC=y
+CONFIG_SWAP=y
+
+# --- network floor ---
+# NET/INET/IPV6 + netfilter/nftables: netd's floor. WiFi/BT stacks
+# seat here; their SoC drivers are tier-1 forward-port work.
+CONFIG_NET=y
+CONFIG_INET=y
+CONFIG_IPV6=y
+CONFIG_NETFILTER=y
+CONFIG_NF_TABLES=y
+CONFIG_WIRELESS=y
+CONFIG_CFG80211=m
+CONFIG_MAC80211=m
+CONFIG_BT=m
+CONFIG_RFKILL=y
+
+# --- input / media / sound substrate ---
+# evdev + HID for chamber input; V4L2 mem2mem + ALSA SoC substrate
+# so tier-1 camera/audio forward ports land on a prepared floor.
+CONFIG_INPUT=y
+CONFIG_INPUT_EVDEV=y
+CONFIG_HID=y
+CONFIG_HID_GENERIC=y
+CONFIG_I2C=y
+CONFIG_SPI=y
+CONFIG_GPIOLIB=y
+CONFIG_REGULATOR=y
+CONFIG_THERMAL=y
+CONFIG_CPU_FREQ=y
+CONFIG_CPU_IDLE=y
+CONFIG_RTC_CLASS=y
+CONFIG_POWER_SUPPLY=y
+CONFIG_WATCHDOG=y
+CONFIG_MEDIA_SUPPORT=y
+CONFIG_VIDEO_DEV=y
+# VIDEOBUF2_* and V4L2_MEM2MEM_DEV are promptless tristates: their
+# value is selector-driven and a direct =y fell to =m in the merge
+# court. =m is their honest seat until a built-in codec driver
+# selects them upward.
+CONFIG_VIDEOBUF2_CORE=m
+CONFIG_VIDEOBUF2_MEMOPS=m
+CONFIG_VIDEOBUF2_DMA_CONTIG=m
+CONFIG_V4L2_MEM2MEM_DEV=m
+CONFIG_SOUND=y
+CONFIG_SND=y
+CONFIG_SND_SOC=y
+
+# --- closing ---
+# Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All
+# Rights Reserved, Without Prejudice. Right of claim hereby reserved and
+# coined under the authority of the Living Man.
+# 93 - Live, Love, and let Love, Live.
