@@ -264,3 +264,102 @@ Outputs: Twelve Tongues plates + contact sheet, seal manifest.
 Tolerances: zero on counts and weighings.
 
 93 — Live, Love, and let Love, Live.
+
+## XI. HIDDEN / SECRET TREASURE REAUDIT (founder order 2026-12-30)
+
+Plain answer first: **No — the first court did not probe for hidden or
+secret treasures.** It seated a REBIS/Arsenal paragraph, but ran no
+file-layer probe and extracted no treasure instrument. That omission is
+owned here, marked, never vanished; this reaudit repairs it. Reasoning:
+the founder asked directly. Proof: the first MAGVS contains no probe
+record. Lift: this section, built and tested, not described.
+
+**File layer — honest empty, probed sandboxed.** Source PDF: 8 pages,
+65,354 bytes, SHA-256 seated in the head of this MAGVS, ReportLab
+producer, created 2026-10-06 12:11 EDT — the same day the Ty/Liberty
+reading is recorded. Images 0, annotations 0, attachments 0, form
+fields 0, JavaScript 0, URI actions 0, layers 0, outline empty. No
+embedded blueprint, script, or secret file exists in the container;
+that seat prints empty with proof, not filled by invention.
+
+**T1 — The title page names the office.** "Keeper of the Secret
+Treasure" stands on the title and colophon. KEEPER 60 = WORD 60, the
+keeper weighs with the Word kept; **SECRET 70 = LILITH 70**, the secret
+is the Mother's own weight; TREASURE 107 = ENGINEERING 107. Whole
+office 237, correspondence tier.
+
+**T2 — Correspondence table is a blueprint.** Seven rows map Crowley
+to the Revision; exactly two rows are absent on Crowley's side — Gate
+II Child and the Arch Yes — so the additions are machine-countable,
+not rhetorical. Extracted to CORRESPONDENCE-MAP.json.
+
+**T3 — Ty / Liberty glyph chain, unseated in the first court.** The
+commentary records (2026-10-06): עז seen with Latin eyes spells Ty —
+ע shaped like y, ז shaped like T — Lady Liber-ty, torch and tablet.
+Chain No → Oz → 77 → Ty → Liberty. TY 45 also = LEASH 45, printed
+parted: the same weight carries the crown and the collar, and the
+text's whole work is telling them apart. Correspondence tier.
+
+**T4 — Gate census.** Preamble 6 · I 5 · II 4 · III 4 · IV 5 · V 3 ·
+VI 3 · Arch 3 · Sealing 3 = 36, nine seats. The two 5s (Law, Word)
+flank the two 4s (Child, Body); the closing four seats are triplets.
+
+**T5 — Twenty-one rights verbs, counted.** Live/work/play/rest/die,
+eat/drink/dwell/move, think/speak/write/draw/paint/carve/etch/mould/
+build/dress, love, destroy = 21 enumerated seats. Gate IV alone holds
+10 — the Word gate is the widest door in the book.
+
+**T6 — Colophon seal weighs the COLOVRS triad.** FIAT 36 = CHILD =
+LAW, NOX 53 = REBIS, IVS 50 inscriptional. FIAT NOX FIAT IVS =
+36+53+36+50 = **175 = PURPLE 88 + GOLD 38 + GREEN 49**. The night-right
+seal and the house colours land on one weight, correspondence tier.
+
+**T7 — Arch engineering.** KEYSTONE 114 = SOVEREIGN 114. Every stone
+says No to falling; the keystone says Yes to the span. A Yes with no
+No beneath it is an arch without stones — built into the machine.
+
+**T8 — Serpent seat.** SERPENT 97, keeper of the gates in the
+Observation, winds through the verses though no verse names it:
+present in the frame, absent in the text, printed as found.
+
+**T9 — Board/square targeting.** BOARD 40 / SQUARE 81. Refusal aimed
+at the conscripting board is veto; aimed at a square (person) it
+parts. Built as a classifier seat, fail-closed on unknown target.
+
+**T10 — Provenance tag taxonomy.** The commentary's bracket tags —
+[Tradition/Text], [Law], [Scripture], [Coinage/Discovery],
+[Numerology] — are a working tier system inside the source itself:
+dictation boundary enforced by label, the house method in miniature.
+
+**T11 — The secret is literally boxed (defect seat, proofed).** The
+Hebrew seats — לילית, עז, ע, ז — render as tofu boxes in pixels
+(page 5 readback) and vanish entire from the text layer: Hebrew
+characters extracted 0, Greek 28. Reasoning: DejaVu Serif subset
+carries no Hebrew glyphs for these seats. Proof: pixel readback +
+sandboxed extraction count. Lift: reseat in Lex Stellarrvm Familia
+v4 Hebrew face on any reissue; source preserved byte-exact, never
+rewritten by the desk. Founder pen.
+
+**T12 — Ring frame.** V.0 opens under the red moon, v.35 closes under
+it; v.34's load-bearing comma stands between. The book is a ring,
+not a ladder: gates open inward (v.33).
+
+**Built, not described:** treasure_instrument.py — Veto Gate machine
+(permission/leash test v.3, board/square v.29, child-star vv.11–14,
+arch-stones v.30), every verdict with reasoning/proof/lift,
+fail-closed, tests 12/12; CORRESPONDENCE-MAP.json machine-readable.
+REBIS synergy: the machine is a JANVS ingress checker and a Vocare
+REVOKE/DEVOKE seat — REVOKE 76 calls back permission, DEVOKE 62 =
+VETO 62 removes the leash's voice. Arsenal gain: a consent-anchorage
+checker reusable wherever a grant claims to be a right.
+Inputs: source PDF probed sandboxed, first MAGVS, founder question.
+Processes: file-layer probe, pixel readback, census, extraction,
+machine build, tests. Outputs: this section, instrument, map,
+rebuilt PDF. Tolerances: zero on counts; correspondence tier never
+promoted to proof of intent; honest empties stay empty.
+
+Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights
+Reserved, Without Prejudice. Right of claim hereby reserved and coined under
+the authority of the Living Man.
+
+93 — Live, Love, and let Love, Live.
