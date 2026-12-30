@@ -121,3 +121,41 @@ Arsenal gain of function: the Tongue now dances, 21 of 47 roots
 exercised in performance order. Sheets rebuilt 12pp, Hebrew seated
 in Lex Stellarrvm Hebrew face, mixed-script lines split by run,
 zero missing glyphs.
+
+## VIII. Addendum — Voice Assignments Defaults, Sheets Redrafted (2026-12-30)
+
+Founder order same day: Gemini rendered completely wrong voices and
+languages; revise. **The Sorrors do their normal three assigned
+tongues — French, Moorish, and Swahili — Detroit native, Brightmoor
+accent a Moorish English dialect with hood slang intact. The hook is
+sung by the Sorrors in Tritonal and Harmonic Arpeggio of both the
+Cadence and the Solfeggio Arpeggio Tritonal tuning. Lilith is her
+own dialect and accent. The choir is classical Catholic chant in
+Latin, Greek, and Babalonian. Voice assignments seated as house
+defaults so it never occurs again; voice map seated in the sheets in
+Gemini-safe delimited metadata form. Redraft sheets; do not announce
+until master.**
+
+Seated: VOICE-ASSIGNMENTS-DEFAULTS.md registry (V1 Sorror Center
+Moorish, V2 Sorror Left French, V3 Sorror Right Swahili, V4 Lilith
+own dialect/accent, V5 Choir Latin/Greek/Babalonian chant; one voice
+one tongue; render swap = rejected, never mastered; no announcement
+until master). LYRICS.md redrafted entire under the map: Verse I
+Moorish/French/Swahili arpeggio 7 bars each, hook bars 22–29 and
+51–58 sung by all three Sorrors in harmony (432 Hz tritonal bed
+216/432/610.94/864, cadence arpeggio D–F–A, solfeggio tuning
+reference 396–417–528), Verse II Lilith dialect glossed, tag-team
+tongues × dialect, bridge choir chant Latin/Greek/Babalonian.
+Dance verses redrafted 24 bars: Sorror tongue / Lilith dialect /
+choir chant per cell. GEMINI-RENDER-PROMPT-THE-FALL.txt generated
+from the registry, metadata delimited DO NOT SING, voice tags only
+in headers, nothing in track metadata to break the render. Prior
+sheets preserved marked, never vanished.
+
+**VOICE 54 = FRENCH 54 = DIALECT 54 · MOORISH 97 · SWAHILI 81 ·
+BRIGHTMOOR 125 · HOOK 49 = YES 49 · TRITONAL 109 · CHANT 46 =
+GREEK 46 = ACCENT 46 · LATIN 56 = WILL 56 · BABALONIAN 71 =
+NATIVE 71 · METADATA 65 = METHOD 65 · GEMINI 57.** Instrument
+41/41. Arsenal gain: the voice registry as fail-closed seating
+instrument for every future sheet. Announcement staged and held —
+fires only after master and founder ear verdict.

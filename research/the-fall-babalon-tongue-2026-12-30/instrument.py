@@ -36,6 +36,27 @@ roots = re.findall(r"^\| (\d+) \|", tongue, re.M)
 ck("47 lexicon roots counted", [int(r) for r in roots]==list(range(1,48)))
 ck("explicit register seated", "Explicit XXX" in lyr)
 ck("violins lead seated", "violins lead" in lyr.lower())
+
+# --- voice defaults redraft 2026-12-30
+ck("VOICE 54 = FRENCH 54 = DIALECT 54", o("VOICE")==54==o("FRENCH")==o("DIALECT"))
+ck("MOORISH 97 SWAHILI 81 BRIGHTMOOR 125", (o("MOORISH"),o("SWAHILI"),o("BRIGHTMOOR"))==(97,81,125))
+ck("HOOK 49 = YES 49 TRITONAL 109", o("HOOK")==49==o("YES") and o("TRITONAL")==109)
+ck("CHANT 46 = GREEK 46 = ACCENT 46", o("CHANT")==46==o("GREEK")==o("ACCENT"))
+ck("LATIN 56 = WILL 56 BABALONIAN 71 = NATIVE 71", o("LATIN")==56==o("WILL") and o("BABALONIAN")==71==o("NATIVE"))
+ck("METADATA 65 = METHOD 65", o("METADATA")==65==o("METHOD"))
+reg=(BASE/"VOICE-ASSIGNMENTS-DEFAULTS.md").read_text(encoding="utf-8")
+for seat in ["V1","V2","V3","V4","V5","French, Moorish, and Swahili","hood slang intact","No announcement until master","DO NOT SING"]:
+    ck(f"registry seats {seat}", seat in reg)
+ck("lyrics metadata delimited", "[BEGIN PERFORMANCE METADATA" in lyr and "[END PERFORMANCE METADATA]" in lyr)
+ck("hook Sorrors sung seated", "Hook — Sorrors sung, tritonal harmonic arpeggio" in lyr)
+ck("lilith own dialect seated", "her own dialect and accent" in lyr)
+ck("choir chant seated", "Choir chant, Latin/Greek/Babalonian" in lyr)
+dance=(BASE/"DANCE-VERSES-TRILINGUAL-ARPEGGIO.md").read_text(encoding="utf-8")
+dbars=[int(m) for m in re.findall(r"^(\d+)\.\s",dance,re.M)]
+ck("dance bars 1-24 counted", dbars==list(range(1,25)))
+prompt=(BASE/"GEMINI-RENDER-PROMPT-THE-FALL.txt").read_text(encoding="utf-8")
+ck("gemini prompt voice map", "V1 Moorish only, V2 French only, V3" in prompt and "DO NOT SING" in prompt)
+ck("prior sheets preserved", (BASE/"LYRICS-PRIOR-2026-12-30.md").exists() and (BASE/"DANCE-VERSES-PRIOR-2026-12-30.md").exists())
 print(f"{len(checks)}/{len(checks)} checks green")
 for n,_ in checks: print(" -", n)
 # Method of Science. Aim of Religion.
