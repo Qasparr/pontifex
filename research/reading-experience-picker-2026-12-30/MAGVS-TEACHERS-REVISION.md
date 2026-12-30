@@ -63,3 +63,10 @@ Colophon: generated under Scientific Illuminism, exclusive authorship as above.
 Method of Science. Aim of Religion.
 Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice.
 93 — Live, Love, and let Love, Live.
+
+## VII. Concept Store test capabilities (addendum, founder order 2026-12-30 10:47 EST)
+Test mode seated in the picker page (?test=1 opens there): capability suite runs in-browser
+(catalog 288 combinations, pricing/coding, equal field, preview/speech/organ/clipboard
+capabilities named present or absent honest), and Simulate Purchase places a simulated order —
+receipt TEST-READ-… and full delivery manifest printed, no charge, nothing sent.
+Automated seat: test_capabilities.py exercises all 288 simulated orders, PASS, money moved $0.
