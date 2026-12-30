@@ -62,6 +62,12 @@ assert ord('O') - ord('N') == 1 and ord('Z') - ord('O') == 11
 assert 17 + 76 == 93 and 776 + 1 == 777 and 1776 + 1 == 1777
 # Oz strength 77 seat: AXONEME bank, Hebrew עז = 70+7
 assert ordinal("AXONEME") == 77 and 70 + 7 == 77
+# SVDOSV / OZ addendum: longlegged legs measured, Greek regalia recomputed
+assert ordinal("SVDOSV") == 101 and ordinal("SUDOSU") == 99
+assert ordinal("SVDOSV") - ordinal("SUDOSU") == 2  # two U->V legs, +1 each
+assert ordinal("SVDSV") == 86 and ordinal("REGALIA") == 53 == ordinal("REBIS")
+assert isopsephy("Σβδόσβ") == 478 and isopsephy("ἡ Σβδόσβ") == 486
+assert isopsephy("Ὄζ") == 77 and isopsephy("ὁ Ὄζ") == 147
 
 if __name__ == "__main__":
     print("instrument: 36 verses, 9 seats, tabvla", len(TABVLA),

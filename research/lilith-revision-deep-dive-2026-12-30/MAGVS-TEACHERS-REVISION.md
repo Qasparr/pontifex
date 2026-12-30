@@ -145,6 +145,29 @@ full Greek dress, constructed translation of the founder's line, tier
 marked. Κασπάρρ 502 stands beside Κέρβερος 502 of the earlier court:
 the keeper and the guard dog at one weight, correspondence tier.
 
+
+### SVDOSV and OZ — proofs in every dress (addendum, founder order)
+
+| Seat | Greek Regalia long | Greek shorthand | English formal | Longlegged | Casual long | Casual shorthand |
+|---|---|---|---|---|---|---|
+| SVDOSV | ἡ Σβδόσβ 486 | Σβδόσβ 478 | SVDOSV 101 | SVDOSV 101 (SUDOSU 99 + 2 legs) | sudosu 99 | SVDSV 86 |
+| OZ | ὁ Ὄζ 147 | Ὄζ 77 | OZ 41 | OZ 41, Δ0 no U to leg | oz 41 | Z 26 |
+
+Reasoning inline: SVDOSV is the longlegged seat itself — SUDOSU 99 with
+both U raised to V, each leg +1, net **SVDOSV 101**, prime, two legs over
+the casual dress; shorthand skeleton SVDSV 86 drops the vowel O (−15)
+and stands beside VISVALA 86, correspondence tier. Greek Σβδόσβ is a
+CONSTRUCTED transliteration (Σ for S, β for V/B-seat, δ for D, ό for O),
+478 bare, 486 in Regalia long dress with article ἡ; no classical Greek
+noun claimed, no gloss invented — SVDOSV expansion remains founder pen,
+NOT-SEATED here. OZ in Greek shorthand Ὄζ = 70+7 = **77 = LXXVII**,
+Liber Oz's own number at correspondence tier, never proof of intent;
+Regalia long ὁ Ὄζ 147 carries the article openly (+70). Ὦζ 807 would
+claim a long ō and is not seated. **REGALIA 53 = REBIS 53** — the dress
+weighs with the lineage, correspondence tier. NO 29 rotates to OZ 41
+(English bank) and οὐ 470 stands against Ὄζ 77 (Greek bank): each word
+in its own tongue, bridges printed, banks never merged.
+
 ## V. WELLS INSERTS — complete, genuine only, dry wells stated
 
 **Law well.** Black's (5th): right in the abstract is consonance with
