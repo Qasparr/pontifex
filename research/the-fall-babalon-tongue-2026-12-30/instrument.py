@@ -67,6 +67,15 @@ ck("dance Punjabi cells", dance.count("Punjabi")>=5 and "[V1 — Punjabi]" in da
 ck("prior punjabi sheets preserved", (BASE/"LYRICS-PRIOR-PUNJABI-ADDITION-2026-12-30.md").exists() and (BASE/"DANCE-VERSES-PRIOR-PUNJABI-ADDITION-2026-12-30.md").exists() and (BASE/"VOICE-ASSIGNMENTS-PRIOR-PUNJABI-ADDITION-2026-12-30.md").exists())
 ck("no stale three-tongue seat", "normal three assigned" not in reg and "three assigned tongues are French" not in lyr)
 ck("prior sheets preserved", (BASE/"LYRICS-PRIOR-2026-12-30.md").exists() and (BASE/"DANCE-VERSES-PRIOR-2026-12-30.md").exists())
+
+# --- gangsta redraft 2026-12-30
+ck("GANGSTA 69 RAP 35 EMCEE 31 = FALL", o("GANGSTA")==69 and o("RAP")==35 and o("EMCEE")==31==o("FALL"))
+ck("BLUEPRINT 117 CREW 49 = HOOK STYLE 81 = SWAHILI", o("BLUEPRINT")==117 and o("CREW")==49==o("HOOK") and o("STYLE")==81==o("SWAHILI"))
+ck("PUNCHLINE 102 = STRAIGHT HUSTLE 85 = CONVOKE", o("PUNCHLINE")==102==o("STRAIGHT") and o("HUSTLE")==85==o("CONVOKE"))
+ck("genre seated lyrics+registry+prompt", "Gangsta Rap" in lyr and "Gangsta Rap genre seat" in reg and "Gangsta Rap proper" in prompt)
+ck("emcee blueprints B1-B8 seated", all(f"**B{i} " in lyr for i in range(1,9)))
+ck("punchline signature seated", lyr.count("Fuck a cage, fuck a leash")>=2 and "run this block" in lyr)
+ck("prior gangsta sheets preserved", (BASE/"LYRICS-PRIOR-GANGSTA-REDRAFT-2026-12-30.md").exists() and (BASE/"DANCE-VERSES-PRIOR-GANGSTA-REDRAFT-2026-12-30.md").exists())
 print(f"{len(checks)}/{len(checks)} checks green")
 for n,_ in checks: print(" -", n)
 # Method of Science. Aim of Religion.

@@ -195,3 +195,34 @@ DIALECT 54 · SWAHILI 81.** Correspondence tier; reasoning inline,
 intent unclaimed. Arsenal gain: the voice registry now seats a
 two-tongue lead without a swap road — header-declared tongue,
 unmoving voice, fail-closed render check.
+
+## X. Addendum — Gangsta Rap Redraft, Emcee Blueprints (2026-12-30)
+
+Founder order same day: redraft to updated lyrics with the correct
+language sets, verses fit the Emcee Blueprints, crew style and
+genre properly Gangsta Rap. Seated: genre seat in the voice
+registry (§II) and Emcee Blueprints B1–B8 in the sheets syllabus —
+B1 claim first, B2 internal multis, B3 punchline law, B4 tongue
+arpeggio, B5 hook sung, B6 featured answer, B7 tag-team, B8 chant
+outro. Verse I rebuilt bar by bar in the four-tongue rotation
+Moorish → French → Punjabi → Swahili (6/5/5/5 = 21), gangsta
+register entire: crew claim, block, rent, crown, refusal signature
+"fuck a cage, fuck a leash, fuck a lock on the gate", hood slang
+intact, Brightmoor cadence under all four tongues. Verse II Lilith
+boss register in her own dialect/accent; Verse III tag-team answers
+top each bar; dance Sorror seats hardened to the same law; hook
+unchanged sung by the Sorrors tritonal harmonic cadence +
+solfeggio tuning; choir Latin/Greek/Babalonian chant unchanged.
+Gemini render prompt regenerated from the registry with genre seat
+and final check; metadata delimited DO NOT SING. Prior sheets
+preserved marked (LYRICS-PRIOR-GANGSTA-REDRAFT-2026-12-30.md and
+companions), never vanished. **No announcement until master** —
+staged announcement remains held; ear verdict the founder's.
+
+**GANGSTA 69 · RAP 35 · EMCEE 31 = FALL 31 · BLUEPRINT 117 ·
+CREW 49 = HOOK 49 · STYLE 81 = SWAHILI 81 · PUNCHLINE 102 =
+STRAIGHT 102 · HUSTLE 85 = CONVOKE 85.** Correspondence tier;
+reasoning inline, intent unclaimed. Instrument 57/57. Arsenal
+gain: Emcee Blueprints B1–B8 as reusable verse law for every crew
+sheet, genre seated beside voice defaults so no renderer softens
+the track or swaps a tongue again.
