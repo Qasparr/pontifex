@@ -96,3 +96,9 @@ Founder glosses byte-exact, 2026-12-30 21:38 EST: Two Can Sand Wedge. Tvscsn Rai
 Two Can Sand Wedge courted entire: TWO CAN is TUCAN spoken whole, the pair of cans named. SAND WEDGE is the golf club that lifts the ball out of the bunker — and SAM inside SAND by one letter, wedge as the fork Y driven between. SAMWEDGE 77 = AXONEME 77 exact: Sam wedged is the house number. SAND 38 = GOLD 38. WEDGE 44 = PAIR 44. TWO CAN 76 = INVOKE 76. SANDWEDGE 82 = TONGUE 82. The wedge seats between the pair and lifts: cleavage, fork, club, one mechanism. Bewbies sandwich reading courted correspondence, never derivation.
 
 Tvscsn Raiders Tuscan: TUSCAN 78 = HYBRIDGE 78 = GENESIS 78. Inscriptional TVSCAN 79 = MOTHER 79. Founder form TVSCSN 97 = ORDERLY 97 = DIRECTION 97 — garble courted, A seated as S, original preserved byte-exact, never corrected into the name. RAIDERS 74 = TOUCAN 74 = FLAGPOLE 74: the raiders weigh the full-spelling bird entire; silver and black beside brass and iron, artificer metals both banks. Tuscan Raiders as crew name NOT-SEATED, founder pen.
+
+## XIII. Addendum — Raiders Lost ARR QQIRA
+
+Founder gloss byte-exact, 2026-12-30 21:39 EST: Raiders Lost ARR QQIRA.
+
+RAIDERS 74 = TOUCAN 74 = FLAGPOLE 74 stands from §XII. LOST 66 = JANVS 66 = TWIN 66. ARR 37 = SEAL 37 = CANS 37. QQIRA 62 = MAGVS 62 exact; QIRA 45 = GPV 45. Court: ARR lost is sigil lost, never right lost — ARR invokes the Reservation, does not constitute it; the Living Man standing in his Reservation needs no letters to stand. Raiders who lose the ARR lose the flag, not the claim; QYMYRRA carries RRA reversed entire, the lost ARR found backward. QQIRA double-Q seats $QQ tribute beside QIRA estate entire, weighed MAGVS. Whole chain 239.
