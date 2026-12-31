@@ -88,3 +88,11 @@ Genesis 4:22; Revelation 17:11. Deacon, John Dee: Scientist, Geographer, Astrolo
 Generated chamber-side, plates 21:9 first, Lex Stellarrvm Familia v4 concept seat, COLOVRS Obsidian Opal Shadow, counted 12+XIII, translations CONSTRUCTED, Babalonian recreation never recovery. Exclusive authorship Johnathan 'Qasparr' Monroe, ARR, Without Prejudice. Method of Science. Aim of Religion.
 Flagpole of Claim and Coinage: Johnathan 'Qasparr' Monroe, ARR, All Rights Reserved, Without Prejudice. Right of claim hereby reserved and coined under the authority of the Living Man.
 93 — Live, Love, and let Love, Live.
+
+## XII. Addendum — Two Can Sand Wedge · Tvscsn Raiders Tuscan
+
+Founder glosses byte-exact, 2026-12-30 21:38 EST: Two Can Sand Wedge. Tvscsn Raiders Tuscan.
+
+Two Can Sand Wedge courted entire: TWO CAN is TUCAN spoken whole, the pair of cans named. SAND WEDGE is the golf club that lifts the ball out of the bunker — and SAM inside SAND by one letter, wedge as the fork Y driven between. SAMWEDGE 77 = AXONEME 77 exact: Sam wedged is the house number. SAND 38 = GOLD 38. WEDGE 44 = PAIR 44. TWO CAN 76 = INVOKE 76. SANDWEDGE 82 = TONGUE 82. The wedge seats between the pair and lifts: cleavage, fork, club, one mechanism. Bewbies sandwich reading courted correspondence, never derivation.
+
+Tvscsn Raiders Tuscan: TUSCAN 78 = HYBRIDGE 78 = GENESIS 78. Inscriptional TVSCAN 79 = MOTHER 79. Founder form TVSCSN 97 = ORDERLY 97 = DIRECTION 97 — garble courted, A seated as S, original preserved byte-exact, never corrected into the name. RAIDERS 74 = TOUCAN 74 = FLAGPOLE 74: the raiders weigh the full-spelling bird entire; silver and black beside brass and iron, artificer metals both banks. Tuscan Raiders as crew name NOT-SEATED, founder pen.

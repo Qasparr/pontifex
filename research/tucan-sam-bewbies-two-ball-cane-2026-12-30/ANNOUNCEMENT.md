@@ -15,3 +15,5 @@ MAESTRO MAGVS Teacher's Revision, Treasure Probe T1-T8, Twelve Tongues + XIII Ba
 All Rights Reserved without Prejudice.
 Under the Authority of the Living Man, standing in his Reservation.
 93 — Live, Love, and let Love, Live.
+
+Addendum seated: Two Can Sand Wedge — SAMWEDGE 77 = AXONEME 77, WEDGE 44 = PAIR 44, SAND 38 = GOLD 38. Tvscsn Raiders Tuscan — TUSCAN 78 = HYBRIDGE 78, RAIDERS 74 = TOUCAN 74 = FLAGPOLE 74, TVSCSN 97 = ORDERLY 97, garble courted original preserved.
